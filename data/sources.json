@@ -29029,5 +29029,3362 @@
       "evidence_url": "https://doi.org/10.1029/2025gb008735",
       "review_packet": "config/cold_seep_reviewed.json"
     }
+  },
+  {
+    "id": "src:gcs-av-araon-smtz-genomes",
+    "citation_key": "GCSAvAraonSmtzGenomes",
+    "doi": "10.1016/j.marenvres.2026.107959",
+    "title": "Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea",
+    "year": 2026,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "genomes",
+      "methane"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Hydrate–reference comparison with genome-resolved metagenomics",
+    "study_profile": {
+      "spatial_scope": "ARAON Mounds and reference sediments, Chukchi Sea; sediment horizons and hydrate occurrence are distinct comparisons.",
+      "temporal_scope": "Sampling year and cruise identifier were not extracted from the inspected abstract; the mound name does not establish a particular ARAON voyage.",
+      "sample_design": "Compare archaeal and bacterial assemblages across hydrate-bearing, non-hydrate and reference sediments; reconstruct ANME and partner MAGs at the sulfate–methane transition zone.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Compare archaeal and bacterial assemblages across hydrate-bearing, non-hydrate and reference sediments; reconstruct ANME and partner MAGs at the sulfate–methane transition zone."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "ANME distributions differed by site and sediment depth. ANME-1b and ANME-2c MAGs from AM6 encoded AOM-associated genes, while ETH-SRB1 encoded sulfate reduction; other MAGs suggested fermentative and hydrogen-associated roles."
+    ],
+    "limitations": [
+      "Co-occurrence and gene content indicate metabolic potential, not demonstrated partner-specific electron transfer or measured in situ AOM rates."
+    ],
+    "cite_for": [
+      "Use as a Pacific Arctic seep comparator, matching SMTZ depth and hydrate status before comparing with South China Sea sediments.",
+      "ANME distributions differed by site and sediment depth. ANME-1b and ANME-2c MAGs from AM6 encoded AOM-associated genes, while ETH-SRB1 encoded sulfate reduction; other MAGs suggested fermentative and hydrogen-associated roles."
+    ],
+    "do_not_overcite": [
+      "Co-occurrence and gene content indicate metabolic potential, not demonstrated partner-specific electron transfer or measured in situ AOM rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; abstract-scoped findings only.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/article/MED/41797015",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Regional comparator; named cruise unresolved.",
+      "description_zh": "区域比较；具体航次待核实。",
+      "locator": "Abstract: site/depth contrasts and MAG metabolic interpretation.",
+      "evidence_url": "https://doi.org/10.1016/j.marenvres.2026.107959",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-cape-dyer-water-baseline",
+    "citation_key": "GCSAvCapeDyerWaterBaseline",
+    "doi": "10.1007/s00300-024-03316-y",
+    "title": "Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut",
+    "year": 2024,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "water-column"
+    ],
+    "topics": [
+      "community",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Water-column baseline near suspected hydrocarbon seepage",
+    "study_profile": {
+      "spatial_scope": "Six stations off Cape Dyer, western Baffin Bay; 8–12 sampled depths per station.",
+      "temporal_scope": "23 August–4 September 2018, CCGS Hudson.",
+      "sample_design": "CTD and hydrocarbon chemistry with 16S/18S amplicons; 500 mL seawater filtered at 0.22 µm for community DNA.",
+      "habitats": [
+        "habitat:seep-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "CTD and hydrocarbon chemistry with 16S/18S amplicons; 500 mL seawater filtered at 0.22 µm for community DNA."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Community differences tracked water-column depth, temperature, salinity and nutrients. Chemistry supported regional petrogenic methane occurrence but did not confirm active seepage at the targeted sampling areas."
+    ],
+    "limitations": [
+      "This is not a confirmed active-seep microbiome or a metagenomic functional assay; background stratification must not be attributed to seepage."
+    ],
+    "cite_for": [
+      "Provides an essential negative/baseline comparison for interpreting water filters collected near acoustic or suspected seep targets.",
+      "Community differences tracked water-column depth, temperature, salinity and nutrients. Chemistry supported regional petrogenic methane occurrence but did not confirm active seepage at the targeted sampling areas."
+    ],
+    "do_not_overcite": [
+      "This is not a confirmed active-seep microbiome or a metagenomic functional assay; background stratification must not be attributed to seepage."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00300-024-03316-y",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:hudson-cape-dyer-2018"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition, not the Sanya voyage.",
+      "description_zh": "其他北极调查，并非三亚出发航次。",
+      "locator": "Abstract; Materials and methods: Sample collection.",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00300-024-03316-y",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-storbanken-transient-seep",
+    "citation_key": "GCSAvStorbankenTransientSeep",
+    "doi": "10.1016/j.dsr.2023.104156",
+    "title": "Implications of transient methane flux on associated biological communities in high-arctic seep habitats, Storbanken, Norwegian Barents Sea",
+    "year": 2023,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment",
+      "interface"
+    ],
+    "topics": [
+      "community",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Repeated-survey seep habitat and fauna comparison",
+    "study_profile": {
+      "spatial_scope": "Storbanken Crater, Barents Sea, 120–300 m water depth; crater and non-crater habitats.",
+      "temporal_scope": "CAGE17-2, 2017, compared with 2015 observations; RV Helmer Hanssen.",
+      "sample_design": "Fourteen camera surveys, seafloor imagery, multibeam observations and sediment cores linked habitat distributions with methane indicators.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Fourteen camera surveys, seafloor imagery, multibeam observations and sediment cores linked habitat distributions with methane indicators."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+    ],
+    "limitations": [
+      "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
+    ],
+    "cite_for": [
+      "Useful counterexample to assuming that every methane flare supports a persistent, conspicuous chemosynthetic community.",
+      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+    ],
+    "do_not_overcite": [
+      "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; abstract-scoped findings only.",
+      "access_level": "publisher_abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:cage17-2"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition.",
+      "description_zh": "其他北极科考航次。",
+      "locator": "Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-scott-inlet-methane-microbiome",
+    "citation_key": "GCSAvScottInletMethaneMicrobiome",
+    "doi": "10.1016/j.scitotenv.2020.143961",
+    "title": "Characterization of marine microbial communities around an Arctic seabed hydrocarbon seep at Scott Inlet, Baffin Bay",
+    "year": 2021,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "water-column",
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Seep-to-water-column microbial and hydrocarbon survey",
+    "study_profile": {
+      "spatial_scope": "Scott Inlet, Baffin Bay, approximately 260 m water depth; seep, downstream and off-axis waters.",
+      "temporal_scope": "Summer 2018 field sampling; first online in December 2020 and journal issue in 2021. Retained as an older baseline.",
+      "sample_design": "Visual observations and hydrocarbon chemistry combined with sediment/water 16S rRNA and pmoA amplicon surveys.",
+      "habitats": [
+        "habitat:seep-water-column",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Visual observations and hydrocarbon chemistry combined with sediment/water 16S rRNA and pmoA amplicon surveys."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Bottom-water methane and putative methanotrophs were enriched near and downstream of the seep; pmoA was detected in sediments and waters up to 5 km away."
+    ],
+    "limitations": [
+      "Marker detection and relative abundance do not quantify methane oxidation flux or prove that every detected cell originated from the seep."
+    ],
+    "cite_for": [
+      "Foundational regional design for pairing seabed sampling with upstream/downstream water filters and off-axis controls.",
+      "Bottom-water methane and putative methanotrophs were enriched near and downstream of the seep; pmoA was detected in sediments and waters up to 5 km away."
+    ],
+    "do_not_overcite": [
+      "Marker detection and relative abundance do not quantify methane oxidation flux or prove that every detected cell originated from the seep."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; abstract-scoped findings only.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/article/MED/33373752",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic field survey; exact cruise identifier not extracted.",
+      "description_zh": "其他北极现场调查；未提取具体航次编号。",
+      "locator": "Abstract: summer-2018 sampling, methane distribution and pmoA/16S evidence.",
+      "evidence_url": "https://doi.org/10.1016/j.scitotenv.2020.143961",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-barents-methane-sulfur-nitrogen",
+    "citation_key": "GCSAvBarentsMethaneSulfurNitrogen",
+    "doi": "10.3390/microorganisms9112362",
+    "title": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea",
+    "year": 2021,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "sulfur",
+      "nitrogen"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Radiotracer rates with sediment marker-gene profiles",
+    "study_profile": {
+      "spatial_scope": "Five northern Barents Sea stations, including a methane-seep station in Storfjord trough; 101–1514 m water depth.",
+      "temporal_scope": "August 2020, 80th cruise of RV Akademik Mstislav Keldysh.",
+      "sample_design": "Measure sediment methane oxidation and sulfate reduction with radiotracers; profile geochemistry, 16S and pmoA, with a depth series at one station.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Measure sediment methane oxidation and sulfate reduction with radiotracers; profile geochemistry, 16S and pmoA, with a depth series at one station."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Measured methane oxidation decreased below the oxic surface; sulfate reduction and ANME/SRB distributions supported depth-dependent coupling of methane, sulfur and nitrogen transformations."
+    ],
+    "limitations": [
+      "The measured process rates and taxonomically inferred metabolic assignments are different evidence layers; not every proposed coupling was experimentally isolated."
+    ],
+    "cite_for": [
+      "Prioritize porewater and depth-resolved rate assays alongside sequencing rather than assigning function from taxa alone.",
+      "Measured methane oxidation decreased below the oxic surface; sulfate reduction and ANME/SRB distributions supported depth-dependent coupling of methane, sulfur and nitrogen transformations."
+    ],
+    "do_not_overcite": [
+      "The measured process rates and taxonomically inferred metabolic assignments are different evidence layers; not every proposed coupling was experimentally isolated."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/article/MED/34835487",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:amk80-2020"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition.",
+      "description_zh": "其他北极科考航次。",
+      "locator": "Abstract; sections 2.1 and 3.1: station design and seep identification.",
+      "evidence_url": "https://europepmc.org/articles/PMC8625253",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-laptev-thermospore-dispersal",
+    "citation_key": "GCSAvLaptevThermosporeDispersal",
+    "doi": "10.1111/gbi.12618",
+    "title": "A Spatially Restricted Distribution of Thermophilic Endospores in Laptev Sea Shelf Sediments Suggests a Limited Dispersal by Local Geofluids",
+    "year": 2024,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "sulfur"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Heated-sediment enrichment and microbial dispersal inference",
+    "study_profile": {
+      "spatial_scope": "Three outer Laptev Sea shelf sites: two in a thermogenic-methane seep region and one reference site.",
+      "temporal_scope": "Field sampling date and cruise ID were not extracted from the inspected abstract.",
+      "sample_design": "High-temperature incubations, radiotracer growth and sulfate-reduction measurements, and 16S sequencing identify viable thermospore populations.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "High-temperature incubations, radiotracer growth and sulfate-reduction measurements, and 16S sequencing identify viable thermospore populations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "One seep site showed more pronounced heating-induced thermophilic activity and enrichment of endospore-forming sulfate reducers, consistent with localized dispersal from deep environments."
+    ],
+    "limitations": [
+      "Activity induced by heating demonstrates viable dormant populations, not thermophilic growth in the cold seabed; proposed dispersal sources remain inferred."
+    ],
+    "cite_for": [
+      "Helps separate transported or dormant microbial signatures from locally active methane-cycling communities.",
+      "One seep site showed more pronounced heating-induced thermophilic activity and enrichment of endospore-forming sulfate reducers, consistent with localized dispersal from deep environments."
+    ],
+    "do_not_overcite": [
+      "Activity induced by heating demonstrates viable dormant populations, not thermophilic growth in the cold seabed; proposed dispersal sources remain inferred."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; abstract-scoped findings only.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/article/MED/39262196",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Regional comparator; cruise unresolved.",
+      "description_zh": "区域比较；航次待核实。",
+      "locator": "Abstract: heated seep/reference sediments and thermospore interpretation.",
+      "evidence_url": "https://doi.org/10.1111/gbi.12618",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-laptev-triple-isotope-sources",
+    "citation_key": "GCSAvLaptevTripleIsotopeSources",
+    "doi": "10.1038/s43247-026-03222-7",
+    "title": "Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea",
+    "year": 2026,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "water-column"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Multi-expedition methane isotope source apportionment",
+    "study_profile": {
+      "spatial_scope": "Inner Laptev Sea methane hotspots, distinguished from outer-shelf thermogenic seep regions.",
+      "temporal_scope": "Four ship expeditions in 2016, 2018, 2019 and 2020; published in 2026.",
+      "sample_design": "Dissolved methane with carbon, hydrogen and radiocarbon isotopes; Bayesian source mixing and repeated hotspot observations.",
+      "habitats": [
+        "habitat:seep-water-column"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Dissolved methane with carbon, hydrogen and radiocarbon isotopes; Bayesian source mixing and repeated hotspot observations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:methanogenesis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The isotope data favored release of old microbial methane from preformed pools in the subsea-permafrost system, contrasting with previously reported outer-shelf thermogenic sources."
+    ],
+    "limitations": [
+      "Source apportionment is not a microbial taxonomic survey; ancient microbial methane does not demonstrate rapid present-day methanogenesis or a quantified future atmospheric pulse."
+    ],
+    "cite_for": [
+      "Use isotope provenance to distinguish substrate origin from present microbial diversity and methane oxidation activity.",
+      "The isotope data favored release of old microbial methane from preformed pools in the subsea-permafrost system, contrasting with previously reported outer-shelf thermogenic sources."
+    ],
+    "do_not_overcite": [
+      "Source apportionment is not a microbial taxonomic survey; ancient microbial methane does not demonstrate rapid present-day methanogenesis or a quantified future atmospheric pulse."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03222-7",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Four other Arctic expeditions; specific cruise codes not extracted.",
+      "description_zh": "其他四次北极科考；未提取具体航次代码。",
+      "locator": "Abstract; Results and discussion: elevated methane and radiocarbon signatures; Figure 2 sampling years.",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03222-7",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-langseth-fossil-seep-sponges",
+    "citation_key": "GCSAvLangsethFossilSeepSponges",
+    "doi": "10.1038/s41467-022-28129-7",
+    "title": "Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life",
+    "year": 2022,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "symbiosis",
+      "organic-substrate"
+    ],
+    "topics": [
+      "community",
+      "carbon",
+      "symbioses"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep symbioses",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Seafloor imaging, isotope ecology and sponge multi-omics",
+    "study_profile": {
+      "spatial_scope": "Langseth Ridge seamount summits near 87°N in the Central Arctic Ocean.",
+      "temporal_scope": "September–October 2016, RV Polarstern PS101.",
+      "sample_design": "Map sponge grounds and sample sponges, worm-tube detritus, sediments and water; combine isotopes, biomarkers, metagenomes and expressed genes.",
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:seep-organic-substrate"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics",
+        "method:lipid-biomarker-analysis",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Map sponge grounds and sample sponges, worm-tube detritus, sediments and water; combine isotopes, biomarkers, metagenomes and expressed genes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Dense sponge grounds and their microbiomes were associated with refractory material including fossil seep-community remains; isotope and expression evidence supported use of additional food sources beyond contemporary surface export."
+    ],
+    "limitations": [
+      "No active venting or degassing was detected in this survey; a fossil seep legacy must not be presented as a newly active methane seep."
+    ],
+    "cite_for": [
+      "Adds the post-seep/legacy habitat category and distinguishes living microbiome function from present seep activity.",
+      "Dense sponge grounds and their microbiomes were associated with refractory material including fossil seep-community remains; isotope and expression evidence supported use of additional food sources beyond contemporary surface export."
+    ],
+    "do_not_overcite": [
+      "No active venting or degassing was detected in this survey; a fossil seep legacy must not be presented as a newly active methane seep."
+    ],
+    "data_accessions": [
+      "PRJNA454581",
+      "10.1594/PANGAEA.871550"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/article/MED/35136058",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps101"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Central Arctic expedition; extinct-seep context.",
+      "description_zh": "其他中央北极航次；古冷泉背景。",
+      "locator": "Abstract; Methods: Sample collection; Discussion: sponges associated with fossil seep detritus.",
+      "evidence_url": "https://europepmc.org/articles/PMC8826442",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:gcs-av-storfjord-foraminifer-feeding-test",
+    "citation_key": "GCSAvStorfjordForaminiferFeedingTest",
+    "doi": "10.5194/bg-19-3897-2022",
+    "title": "Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph",
+    "year": 2022,
+    "poles": [],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "symbiosis",
+      "sediment"
+    ],
+    "topics": [
+      "microeukaryotes",
+      "community"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep eukaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Short feeding experiment and ultrastructural microscopy",
+    "study_profile": {
+      "spatial_scope": "Nonionellina labradorica from active Storfjordrenna methane seep, Barents Sea.",
+      "temporal_scope": "20-hour laboratory feeding assay; field cruise/date not extracted from the inspected abstract.",
+      "sample_design": "Offer Methyloprofundus sedimenti and inspect degradation vacuoles/aperture by TEM.",
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Offer Methyloprofundus sedimenti and inspect degradation vacuoles/aperture by TEM."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-predation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sediment ingestion was evident; bacteria in some degradation vacuoles could not be confirmed as the offered methanotroph, and no bacterial endobionts were observed."
+    ],
+    "limitations": [
+      "Possible untargeted grazing is not confirmed methanotroph-specific feeding or a demonstrated chemosynthetic endosymbiosis."
+    ],
+    "cite_for": [
+      "Important negative/limited-evidence comparator for assigning microbial–protist interactions from co-occurrence.",
+      "Sediment ingestion was evident; bacteria in some degradation vacuoles could not be confirmed as the offered methanotroph, and no bacterial endobionts were observed."
+    ],
+    "do_not_overcite": [
+      "Possible untargeted grazing is not confirmed methanotroph-specific feeding or a demonstrated chemosynthetic endosymbiosis."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; abstract-scoped findings only.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.5194/bg-19-3897-2022",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Regional Arctic seep experiment; cruise unresolved.",
+      "description_zh": "区域北极冷泉实验；航次待核实。",
+      "locator": "Abstract: feeding assay, TEM findings and unconfirmed methanotroph identity.",
+      "evidence_url": "https://doi.org/10.5194/bg-19-3897-2022",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-western-arctic-methane-balance",
+    "citation_key": "AVWesternArcticMethaneBalance",
+    "doi": "10.1002/lno.70299",
+    "title": "Stable carbon isotopes of methane reveal that the central Arctic Ocean is a potential sink of atmospheric methane",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Shelf–basin methane profiles and isotope mass balance",
+    "study_profile": {
+      "spatial_scope": "Western Arctic, 73–87°N: northern Chukchi Sea, Canada Basin, under-ice waters and surface sediments.",
+      "temporal_scope": "19 July–14 August 2024; under-ice sampling 7–14 August. Online 2025; issue year 2026.",
+      "sample_design": "Methane concentration and δ13C profiles with shelf/offshore contrasts and mass-balance estimates; paired ice-related sampling.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Methane concentration and δ13C profiles with shelf/offshore contrasts and mass-balance estimates; paired ice-related sampling."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Shelf waters were methane-enriched while offshore waters were near or below atmospheric equilibrium; mass balances indicated substantial production and removal within the sampled system."
+    ],
+    "limitations": [
+      "The summertime regional sink estimate is uncertain and is not an annual pan-Arctic budget; isotope-inferred oxidation is not a direct community-specific rate assay."
+    ],
+    "cite_for": [
+      "Do not extrapolate seep-source behavior to the entire Arctic water column; pair methane chemistry with current and ice regime."
+    ],
+    "do_not_overcite": [
+      "The summertime regional sink estimate is uncertain and is not an annual pan-Arctic budget; isotope-inferred oxidation is not a direct community-specific rate assay."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70299",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Western Arctic cruise in 2024; vessel/CHINARE number not established by inspected passages.",
+      "description_zh": "2024 年西北冰洋航次；所核查段落未确定船名或 CHINARE 序号。",
+      "locator": "Abstract; Materials and methods: Sample collection.",
+      "evidence_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70299",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-schulz-in-situ-sponge-fluxes",
+    "citation_key": "AVSchulzInSituSpongeFluxes",
+    "doi": "10.1038/s41598-026-41798-4",
+    "title": "Unveiling in situ oxygen, carbon and nutrient cycling of a sponge-driven biological hotspot in the arctic",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "ROV-deployed in situ benthic chamber experiments",
+    "study_profile": {
+      "spatial_scope": "Schulz Bank summit, approximately 580 m depth; communities differing in prominent sponge biomass.",
+      "temporal_scope": "20 July–6 August 2017, RV G.O. Sars cruise; published in 2026.",
+      "sample_design": "Six 4–6 hour chamber incubations measured oxygen consumption, prokaryote removal and inorganic nutrient fluxes under in situ conditions.",
+      "habitats": [
+        "habitat:sponge-holobiont",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-incubation",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Six 4–6 hour chamber incubations measured oxygen consumption, prokaryote removal and inorganic nutrient fluxes under in situ conditions."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sponge-rich benthos had substantial respiration and released inorganic nitrogen and phosphate, with nutrient fluxes related to sponge biomass."
+    ],
+    "limitations": [
+      "Low-biomass controls were not sponge-free soft sediment; whole-community chamber fluxes cannot be assigned entirely to microbial symbionts."
+    ],
+    "cite_for": [
+      "Provides a functional-assay comparator for moving from microbiome annotations to measured benthic nutrient turnover, not active-seep evidence."
+    ],
+    "do_not_overcite": [
+      "Low-biomass controls were not sponge-free soft sediment; whole-community chamber fluxes cannot be assigned entirely to microbial symbionts."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12949020",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:go-sars-schulz-2017"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; non-seep benthic comparator.",
+      "description_zh": "其他北极航次；非冷泉底栖比较。",
+      "locator": "Abstract; In-situ incubations: design and control limitations.",
+      "evidence_url": "https://europepmc.org/articles/PMC12949020",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-arctic-vent-biofilm-biosynthesis",
+    "citation_key": "AVArcticVentBiofilmBiosynthesis",
+    "doi": "10.1038/s41467-026-77384-5",
+    "title": "Diverse biosynthetic pathways in Arctic hydrothermal biofilms",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Genome-resolved metagenomics and long-read RNA sequencing",
+    "study_profile": {
+      "spatial_scope": "Nine biofilms from three Arctic Mid-Ocean Ridge vent fields, spanning shallow and deep sites.",
+      "temporal_scope": "RV G.O. Sars campaigns in 2017, 2020, 2021 and 2022; published September 2026.",
+      "sample_design": "ROV biosyringe sampling with bacterial/archaeal MAG reconstruction and Nanopore RNA to examine biosynthetic gene clusters and transcripts.",
+      "habitats": [
+        "habitat:hydrothermal-biofilm"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:metatranscriptomics"
+      ],
+      "measured_or_derived": [
+        "ROV biosyringe sampling with bacterial/archaeal MAG reconstruction and Nanopore RNA to examine biosynthetic gene clusters and transcripts."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The authors recovered 1,140 medium/high-quality MAGs and found diverse BGCs, with RiPP and NRP pathways among expressed transcripts and candidate cyanogenesis pathways in archaeal genomes."
+    ],
+    "limitations": [
+      "Genes and RNA do not establish metabolite structures, drug efficacy or archaeal HCN production; this is hydrothermal, not cold-seep sampling."
+    ],
+    "cite_for": [
+      "Recent deep-biosphere resource and expression comparator for screening Arctic functional novelty with clear validation requirements."
+    ],
+    "do_not_overcite": [
+      "Genes and RNA do not establish metabolite structures, drug efficacy or archaeal HCN production; this is hydrothermal, not cold-seep sampling."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13635244",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic hydrothermal campaigns on RV G.O. Sars, not the Sanya voyage.",
+      "description_zh": "G.O. Sars 号其他北极热液调查，并非三亚出发航次。",
+      "locator": "Abstract; Methods: Sampling sites and collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC13635244",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-gakkel-plume-chemoautotrophy",
+    "citation_key": "AVGakkelPlumeChemoautotrophy",
+    "doi": "10.3389/fmicb.2024.1473822",
+    "title": "Hydrothermal vents supporting persistent plumes and microbial chemoautotrophy at Gakkel Ridge (Arctic Ocean)",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Hydrothermal plume incubations, geochemistry and transcripts",
+    "study_profile": {
+      "spatial_scope": "Aurora and Polaris hydrothermal plumes, ice-covered Gakkel Ridge; plume and background waters.",
+      "temporal_scope": "RV Polarstern PS86 in 2014 and PS101 in 2016.",
+      "sample_design": "CTD and high-volume filtration, 14C-bicarbonate uptake, hydrogen/methane incubations and community/transcript profiling.",
+      "habitats": [
+        "habitat:hydrothermal-plume"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:laboratory-incubation",
+        "method:metatranscriptomics",
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "CTD and high-volume filtration, 14C-bicarbonate uptake, hydrogen/methane incubations and community/transcript profiling."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:carbon-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Plume carbon fixation exceeded background levels; hydrogen/sulfur-associated taxa and transcripts were enriched, and tested non-buoyant plume samples consumed hydrogen without detectable methane consumption."
+    ],
+    "limitations": [
+      "Measured incubations are not a whole-ridge budget, and vent-derived methane does not imply methane-driven production. Shared samples with related Gakkel papers are not independent replication."
+    ],
+    "cite_for": [
+      "Strong counterexample for separating methane, hydrogen and sulfide as energy sources in seep/vent comparisons."
+    ],
+    "do_not_overcite": [
+      "Measured incubations are not a whole-ridge budget, and vent-derived methane does not imply methane-driven production. Shared samples with related Gakkel papers are not independent replication."
+    ],
+    "data_accessions": [
+      "PRJEB48226"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11484012",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps86",
+      "expedition:polarstern-ps101"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expeditions; hydrothermal comparator with possible shared data across papers.",
+      "description_zh": "其他北极航次；热液比较，与相关论文可能共享数据。",
+      "locator": "Abstract; Results: Identification of active vent fields and Hydrogen consumption in the plumes.",
+      "evidence_url": "https://europepmc.org/articles/PMC11484012",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-gakkel-85e-heterotrophs",
+    "citation_key": "AVGakkel85EHeterotrophs",
+    "doi": "10.3390/biology14081036",
+    "title": "High-Abundance Heterotrophic Bacteria Inhabit the 85° E Hydrothermal Plume of the Explosive Volcanic Zone at Gakkel Ridge, Arctic Ocean",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Plume and sediment marker-gene/genomic comparison",
+    "study_profile": {
+      "spatial_scope": "Eastern Gakkel Ridge near 85°E; plume water at 3000–3500 m and nearby sediment/volcanic material.",
+      "temporal_scope": "August 2021 JASMInE expedition aboard Xuelong 2.",
+      "sample_design": "CTD plume detection; 4 L water filtered at 0.22 µm, sediment cores, 16S/MAG analyses and carbon/hydrocarbon chemistry.",
+      "habitats": [
+        "habitat:hydrothermal-plume",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "CTD plume detection; 4 L water filtered at 0.22 µm, sediment cores, 16S/MAG analyses and carbon/hydrocarbon chemistry."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:hydrocarbon-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Some plume samples had high Alcanivorax relative abundance and alkane-degradation gene potential, contrasting with Aurora/Polaris community patterns."
+    ],
+    "limitations": [
+      "The proposed explosive-volcanism mechanism is interpretive; taxonomic abundance and MAGs do not establish an accelerated in situ carbon-turnover rate."
+    ],
+    "cite_for": [
+      "A documented Chinese Arctic expedition comparator for filter-based plume metagenomics, not evidence from Tansuo-3."
+    ],
+    "do_not_overcite": [
+      "The proposed explosive-volcanism mechanism is interpretive; taxonomic abundance and MAGs do not establish an accelerated in situ carbon-turnover rate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12383903",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:jasmine-2021"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Chinese Arctic expedition; distinct vessel and year.",
+      "description_zh": "其他中国北极航次；船舶与年份不同。",
+      "locator": "Abstract; sections 2.1–2.2; Discussion 4.2.",
+      "evidence_url": "https://europepmc.org/articles/PMC12383903",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-gakkel-sup05-genome-resource",
+    "citation_key": "AVGakkelSup05GenomeResource",
+    "doi": "10.1128/mra.00121-24",
+    "title": "High-quality draft genome of Gammaproteobacterial SUP05 cluster from non-buoyant hydrothermal plumes of ultraslow spreading Gakkel Ridge (Central Arctic Ocean)",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Genome resource from plume metagenomes",
+    "study_profile": {
+      "spatial_scope": "Two non-buoyant hydrothermal plumes at Gakkel Ridge.",
+      "temporal_scope": "Sampling dates not independently re-extracted from this announcement; related plume studies provide the detailed cruise context.",
+      "sample_design": "In situ pumped 0.2 µm filters, metagenomic assembly and manual bin refinement for SUP05/Thioglobaceae.",
+      "habitats": [
+        "habitat:hydrothermal-plume"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "In situ pumped 0.2 µm filters, metagenomic assembly and manual bin refinement for SUP05/Thioglobaceae."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Three high-completeness SUP05 MAGs were recovered, including two closely related bins and a more divergent genome."
+    ],
+    "limitations": [
+      "A genome announcement is not a separate process-rate experiment; the three MAGs are not three independent Arctic cruises."
+    ],
+    "cite_for": [
+      "Reference genomes for read recruitment and taxonomic comparisons of filter membranes from Arctic plume waters."
+    ],
+    "do_not_overcite": [
+      "A genome announcement is not a separate process-rate experiment; the three MAGs are not three independent Arctic cruises."
+    ],
+    "data_accessions": [
+      "PRJEB36324"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11008202",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Linked Arctic plume resource; avoid double-counting related samples.",
+      "description_zh": "北极羽状体配套资源；避免重复计算相关样品。",
+      "locator": "Abstract; Announcement; Data availability.",
+      "evidence_url": "https://europepmc.org/articles/PMC11008202",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-aurora-geochemical-setting",
+    "citation_key": "AVAuroraGeochemicalSetting",
+    "doi": "10.1038/s41467-022-34014-0",
+    "title": "Volcanically hosted venting with indications of ultramafic influence at Aurora hydrothermal field on Gakkel Ridge",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Deep-tow mapping and hydrothermal tracer study",
+    "study_profile": {
+      "spatial_scope": "Aurora vent field, western Gakkel Ridge and its deep-water plume.",
+      "temporal_scope": "RV Polarstern PS86, 2014 water-column and deep-tow observations; published in 2022.",
+      "sample_design": "Seafloor imagery/sidescan and CTD plume sampling with methane, manganese and helium tracers.",
+      "habitats": [
+        "habitat:hydrothermal-plume"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Seafloor imagery/sidescan and CTD plume sampling with methane, manganese and helium tracers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:hydrothermal-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A large vent/deposit field on a volcanic mound and elevated plume methane-to-manganese ratios were consistent with ultramafic influence beneath a volcanically hosted site."
+    ],
+    "limitations": [
+      "Geochemical inference does not prove a specific microbial pathway or abiotic synthesis mechanism; this is a vent system, not a cold seep."
+    ],
+    "cite_for": [
+      "Essential geochemical context for interpreting Gakkel biological samples without equating all methane-rich fluids with cold seeps."
+    ],
+    "do_not_overcite": [
+      "Geochemical inference does not prove a specific microbial pathway or abiotic synthesis mechanism; this is a vent system, not a cold seep."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC9622739",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps86"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; hydrothermal geological comparator.",
+      "description_zh": "其他北极航次；热液地质比较。",
+      "locator": "Abstract; Methods: Hydrothermal plume sampling and analyses.",
+      "evidence_url": "https://europepmc.org/articles/PMC9622739",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-hacon21-under-ice-rov",
+    "citation_key": "AVHacon21UnderIceRov",
+    "doi": "10.5670/oceanog.2023.103",
+    "title": "Hot Vents Beneath an Icy Ocean: The Aurora Vent Field, Gakkel Ridge, Revealed",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Under-ice ROV methods and vent-field observations",
+    "study_profile": {
+      "spatial_scope": "Aurora vent field at approximately 3888 m depth beneath permanent Arctic sea ice.",
+      "temporal_scope": "2021 field operations; published in 2023.",
+      "sample_design": "Describe ROV operations under drifting ice and collection of vent fluids, rocks, microbes and fauna.",
+      "habitats": [
+        "habitat:hydrothermal-biofilm",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:marine-geophysics"
+      ],
+      "measured_or_derived": [
+        "Describe ROV operations under drifting ice and collection of vent fluids, rocks, microbes and fauna."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:hydrothermal-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "ROV dives documented three active black smokers and diffuse flow and enabled direct sampling of biological communities dominated by small gastropods and amphipods."
+    ],
+    "limitations": [
+      "An operations/ecological description does not establish metagenomic functions; ROV results are distinct from manned dives during the 2025 Sanya voyage."
+    ],
+    "cite_for": [
+      "Useful precedent for ice-drift-aware station planning and co-located geochemical, sediment and microbial collection."
+    ],
+    "do_not_overcite": [
+      "An operations/ecological description does not establish metagenomic functions; ROV results are distinct from manned dives during the 2025 Sanya voyage."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic ROV expedition, not manned Sanya sampling.",
+      "description_zh": "其他北极 ROV 航次，非三亚载人采样。",
+      "locator": "Publisher-deposited abstract: 2021 ROV operations and Aurora field description.",
+      "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-aurora-plume-dispersal",
+    "citation_key": "AVAuroraPlumeDispersal",
+    "doi": "10.1029/2024gc012016",
+    "title": "Properties and Dispersal of a Hydrothermal Plume in a Weakly Stratified Under‐Ice Environment",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Under-ice plume hydrography and trace-element geochemistry",
+    "study_profile": {
+      "spatial_scope": "Aurora vent field, western Gakkel Ridge; plume water and proximal sediments.",
+      "temporal_scope": "Sampling dates not extracted from the inspected abstract; published 2025.",
+      "sample_design": "Turbidity, redox, dissolved gas/metal tracers and particle/sediment chemistry.",
+      "habitats": [
+        "habitat:hydrothermal-plume"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:trace-metal-analysis"
+      ],
+      "measured_or_derived": [
+        "Turbidity, redox, dissolved gas/metal tracers and particle/sediment chemistry."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:hydrothermal-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Weak stratification allowed a plume extending vertically over 500 m, diluting methane and metals; particle chemistry was consistent with iron-oxyhydroxide scavenging."
+    ],
+    "limitations": [
+      "Dilution and scavenging are not microbial methane oxidation; no community-specific methane consumption was measured."
+    ],
+    "cite_for": [
+      "Match dilution, stratification and sampling height before interpreting vertical filter differences."
+    ],
+    "do_not_overcite": [
+      "Dilution and scavenging are not microbial methane oxidation; no community-specific methane consumption was measured."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.1029/2024gc012016",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic hydrothermal study; cruise unresolved.",
+      "description_zh": "其他北极热液研究；航次待核实。",
+      "locator": "Abstract: plume dimensions and tracers.",
+      "evidence_url": "https://doi.org/10.1029/2024gc012016",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-aurora-nui-3d-mapping",
+    "citation_key": "AVAuroraNui3DMapping",
+    "doi": "10.1080/17445647.2024.2404878",
+    "title": "High-resolution bathymetry coupled with 3D models of hydrothermal vents from opportunistically-acquired imagery: Aurora vent field, Arctic Ocean",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Under-ice vehicle mapping and photogrammetry",
+    "study_profile": {
+      "spatial_scope": "Aurora vent field and a 230 m vent-alignment ridge.",
+      "temporal_scope": "July 2023, Nereid Under Ice during Polarstern PS137.",
+      "sample_design": "AUV/ROV bathymetry and structure-from-motion models from exploration imagery.",
+      "habitats": [
+        "habitat:hydrothermal-biofilm"
+      ],
+      "methods": [
+        "method:multibeam-bathymetry",
+        "method:marine-geophysics"
+      ],
+      "measured_or_derived": [
+        "AUV/ROV bathymetry and structure-from-motion models from exploration imagery."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:hydrothermal-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Mapping expanded the known vent field with seven additional black smokers and resolved chimney dimensions and structural alignments."
+    ],
+    "limitations": [
+      "Morphology does not establish microbial functions; expanded observations do not necessarily indicate recent vent formation."
+    ],
+    "cite_for": [
+      "Supports georeferencing and habitat-stratified biological sampling under ice."
+    ],
+    "do_not_overcite": [
+      "Morphology does not establish microbial functions; expanded observations do not necessarily indicate recent vent formation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.1080/17445647.2024.2404878",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps137"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; unmanned vehicle study.",
+      "description_zh": "其他北极航次；无人航行器研究。",
+      "locator": "Abstract; section 1.1 Aurora vent field: 2023 NUI/PS137 context.",
+      "evidence_url": "https://doi.org/10.1080/17445647.2024.2404878",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-aurora-seismic-controls-2026",
+    "citation_key": "AVAuroraSeismicControls2026",
+    "doi": "10.1029/2025gc012799",
+    "title": "The Aurora Vent Field at the Transition From Magmatic Accretion to Tectonic Extension on Gakkel Ridge: Constraints From Microseismicity and Aeromagnetic Observations",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Ocean-bottom seismic and aeromagnetic observations",
+    "study_profile": {
+      "spatial_scope": "Aurora, western Gakkel Ridge–Lena Trough transition.",
+      "temporal_scope": "Polarstern PS137, 2023, and approximately eleven months of seismic recording; published October 2026.",
+      "sample_design": "Eight ice-going ocean-bottom seismometers and aeromagnetic surveys.",
+      "habitats": [
+        "habitat:hydrothermal-biofilm"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:airborne-geophysics"
+      ],
+      "measured_or_derived": [
+        "Eight ice-going ocean-bottom seismometers and aeromagnetic surveys."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:seafloor-spreading"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Seismicity and magnetics supported a transition toward colder, thicker lithosphere and persistent tectonic influence; a localized heat source was proposed."
+    ],
+    "limitations": [
+      "An inferred heat source is not directly imaged microbial habitat or evidence of methane-producing biology."
+    ],
+    "cite_for": [
+      "Latest geological context for Gakkel sampling, separate from cold-seep microbiology."
+    ],
+    "do_not_overcite": [
+      "An inferred heat source is not directly imaged microbial habitat or evidence of methane-producing biology."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.1029/2025gc012799",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps137"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition documented in the abstract.",
+      "description_zh": "摘要记录的其他北极航次。",
+      "locator": "Abstract: PS137 design and interpretation.",
+      "evidence_url": "https://doi.org/10.1029/2025gc012799",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-canada-basin-acetone-carboxylation",
+    "citation_key": "AVCanadaBasinAcetoneCarboxylation",
+    "doi": "10.1038/s41467-026-78082-y",
+    "title": "Evidence of an acetone carboxylation pathway in photoheterotrophic bacteria from the Arctic Ocean",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Metagenomic/transcriptomic transect with related-isolate testing",
+    "study_profile": {
+      "spatial_scope": "Canada Basin water-column metagenomes and multi-year Arctic surveys.",
+      "temporal_scope": "Joint Ocean Ice Study samples, 2017–2023; published September 2026.",
+      "sample_design": "MAG/read recruitment and RNA expression; acetone-supported growth tested in a related cultured Porticoccus species.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics",
+        "method:cultivation"
+      ],
+      "measured_or_derived": [
+        "MAG/read recruitment and RNA expression; acetone-supported growth tested in a related cultured Porticoccus species."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:carbon-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Porticoccus arcticus encoded acetone carboxylation and proteorhodopsins with strong transcriptional representation in oligotrophic surface waters."
+    ],
+    "limitations": [
+      "Growth of a related isolate does not validate all physiology in the uncultured Arctic population; carboxylation does not establish autotrophy."
+    ],
+    "cite_for": [
+      "Links route metagenomes to expression and cultivation while retaining inference boundaries."
+    ],
+    "do_not_overcite": [
+      "Growth of a related isolate does not validate all physiology in the uncultured Arctic population; carboxylation does not establish autotrophy."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13714315",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:jois-2017-2023"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic multi-cruise program.",
+      "description_zh": "其他北极多航次计划。",
+      "locator": "Abstract; Results: acetone growth and gene expression; Joint Ocean Ice Study sample collection paragraph.",
+      "evidence_url": "https://europepmc.org/articles/PMC13714315",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-chinare9-japan-arctic-transect",
+    "citation_key": "AVChinare9JapanArcticTransect",
+    "doi": "10.1128/spectrum.00517-25",
+    "title": "Underlying mechanisms of spatial distribution of prokaryotic community in surface seawater from Arctic Ocean to the Sea of Japan",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Chinese Arctic expedition latitudinal 16S transect",
+    "study_profile": {
+      "spatial_scope": "22 stations, 35–76°N, from the Sea of Japan through Bering/Chukchi Seas to the Arctic Ocean.",
+      "temporal_scope": "Summer 2018, CHINARE-9 aboard Xuelong; published 2025.",
+      "sample_design": "Surface chemistry and 16S from 0.22 µm filters; diversity, null-model assembly and co-occurrence analyses.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:network-analysis",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Surface chemistry and 16S from 0.22 µm filters; diversity, null-model assembly and co-occurrence analyses."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Communities varied with temperature and salinity; broad-scale assembly estimates differed from the stronger homogeneous-selection signal within Arctic stations."
+    ],
+    "limitations": [
+      "Amplicons/null models do not measure functions or establish temperature causality; the inspected record does not document departure from Sanya."
+    ],
+    "cite_for": [
+      "A close route-style comparator for long-distance underway filter sampling."
+    ],
+    "do_not_overcite": [
+      "Amplicons/null models do not measure functions or establish temperature causality; the inspected record does not document departure from Sanya."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12211067",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:chinare9-2018"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Chinese Arctic expedition; not Tansuo-3.",
+      "description_zh": "其他中国北极航次，非探索三号。",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC12211067",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-chinare7-bering-chukchi-sediments",
+    "citation_key": "AVChinare7BeringChukchiSediments",
+    "doi": "10.3389/fmicb.2023.1312419",
+    "title": "Community structure and association network of prokaryotic community in surface sediments from the Bering-Chukchi shelf and adjacent sea areas",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Multi-station Arctic sediment metabarcoding",
+    "study_profile": {
+      "spatial_scope": "26 stations from Bering/Chukchi shelves to Chukchi Plateau, Mendeleev Ridge and Canada Basin.",
+      "temporal_scope": "July–September 2016, CHINARE-7/Xuelong; published January 2024.",
+      "sample_design": "Triplicate top-1 cm sediment samples, 16S metabarcoding and environmental/co-occurrence comparisons.",
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:network-analysis",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Triplicate top-1 cm sediment samples, 16S metabarcoding and environmental/co-occurrence comparisons."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Shelf/deep-sea assemblages differed and tracked latitude, water depth and nutrients; intermediate-abundance OTUs occupied statistical network keystone positions."
+    ],
+    "limitations": [
+      "Network links are not demonstrated cooperation or functional necessity; these are background, not seep-targeted samples."
+    ],
+    "cite_for": [
+      "Sediment background for separating seep effects from shelf–basin gradients."
+    ],
+    "do_not_overcite": [
+      "Network links are not demonstrated cooperation or functional necessity; these are background, not seep-targeted samples."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10803617",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:chinare7-2016"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Chinese Arctic expedition; sediment background.",
+      "description_zh": "其他中国北极航次；沉积物背景。",
+      "locator": "Abstract; Methods: Sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC10803617",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-chinare-ciliate-water-masses",
+    "citation_key": "AVChinareCiliateWaterMasses",
+    "doi": "10.3389/fmicb.2022.881048",
+    "title": "Hydrographic Feature Variation Caused Pronounced Differences in Planktonic Ciliate Community in the Pacific Arctic Region in the Summer of 2016 and 2019",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "study_type": "Two-expedition hydrography and ciliate microscopy",
+    "study_profile": {
+      "spatial_scope": "Bering Sea–Bering Strait–Pacific Arctic transects, upper 200 m or shallower water.",
+      "temporal_scope": "CHINARE-7/Xuelong, 2016, and CHINARE-10/Xiangyanghong 01, 2019.",
+      "sample_design": "Hydrography, chlorophyll and preserved ciliate abundance/biomass compared between cruises.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Hydrography, chlorophyll and preserved ciliate abundance/biomass compared between cruises."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Warmer/saltier 2019 waters had altered ciliate composition and northward range extensions of selected tintinnids."
+    ],
+    "limitations": [
+      "Cruise tracks and years confound attribution; microscopy does not establish metagenomic functions."
+    ],
+    "cite_for": [
+      "Include microeukaryotes and water masses in tropical-to-Arctic comparisons."
+    ],
+    "do_not_overcite": [
+      "Cruise tracks and years confound attribution; microscopy does not establish metagenomic functions."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC9221986",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:chinare7-2016",
+      "expedition:chinare10-2019"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Two other Chinese Arctic expeditions with distinct vessels.",
+      "description_zh": "两次其他中国北极航次，船舶不同。",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC9221986",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-kongsfjord-cultured-dmsp",
+    "citation_key": "AVKongsfjordCulturedDmsp",
+    "doi": "10.1128/aem.01806-21",
+    "title": "Novel Insights into Dimethylsulfoniopropionate Catabolism by Cultivable Bacteria in the Arctic Kongsfjorden",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Isolate growth, genomic and biochemical DMSP study",
+    "study_profile": {
+      "spatial_scope": "Cultivable bacteria from Arctic Kongsfjorden samples.",
+      "temporal_scope": "Sampling/cruise not extracted; first online November 2021, issue year 2022.",
+      "sample_design": "DMSP-utilizing isolates, representative growth/products, genomes and biochemical analyses.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:biochemical-assay",
+        "method:isolate-genome-sequencing"
+      ],
+      "measured_or_derived": [
+        "DMSP-utilizing isolates, representative growth/products, genomes and biochemical analyses."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:dmsp-cycling"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Four gammaproteobacterial genera grew on DMSP; representative strains produced DMS and methanethiol, supporting multiple catabolic routes."
+    ],
+    "limitations": [
+      "Culture selection does not quantify community-wide flux or validate every proposed enzyme."
+    ],
+    "cite_for": [
+      "Mechanistic reference for cultivation/enzymatic follow-up of expedition metagenomes."
+    ],
+    "do_not_overcite": [
+      "Culture selection does not quantify community-wide flux or validate every proposed enzyme."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC8788697",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Regional mechanism comparator; Sanya linkage unverified.",
+      "description_zh": "区域机制比较；三亚联系未核实。",
+      "locator": "Abstract: growth and DMS/MT production.",
+      "evidence_url": "https://europepmc.org/articles/PMC8788697",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-north-water-shotgun-flexibility",
+    "citation_key": "AVNorthWaterShotgunFlexibility",
+    "doi": "10.1093/ismeco/ycaf007",
+    "title": "Shotgun metagenomics reveals the flexibility and diversity of Arctic marine microbiomes",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Cross-current/interannual metagenomic comparison",
+    "study_profile": {
+      "spatial_scope": "Two sides of North Water polynya, northern Baffin Bay; surface and chlorophyll maximum.",
+      "temporal_scope": "July 2017 and August 2018, ArcticNet/CCGS Amundsen.",
+      "sample_design": "Eight metagenomes from sequentially filtered seawater; bacterial/eukaryotic MAGs compared across currents, depths and years.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:coastal-polynya"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Eight metagenomes from sequentially filtered seawater; bacterial/eukaryotic MAGs compared across currents, depths and years."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential."
+    ],
+    "limitations": [
+      "Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations."
+    ],
+    "cite_for": [
+      "Match surface/SCM and water masses rather than interpreting latitude alone."
+    ],
+    "do_not_overcite": [
+      "Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11847657",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:arcticnet-2017-2018"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition program.",
+      "description_zh": "其他北极航次计划。",
+      "locator": "Abstract; Methods: Field sampling; Results: Environmental setting.",
+      "evidence_url": "https://europepmc.org/articles/PMC11847657",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-arctic-isolate-genomic-adaptation",
+    "citation_key": "AVArcticIsolateGenomicAdaptation",
+    "doi": "10.1128/mbio.01555-25",
+    "title": "Genomic diversity and adaptation in Arctic marine bacteria",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Cultivation-based population genomics",
+    "study_profile": {
+      "spatial_scope": "Fram Strait under-ice seawater near 81°N.",
+      "temporal_scope": "18–21 May 2023, RV Kronprins Haakon.",
+      "sample_design": "Dilution-to-extinction culture and complete genomes of 34 isolates, compared with time-series data.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:isolate-genome-sequencing"
+      ],
+      "measured_or_derived": [
+        "Dilution-to-extinction culture and complete genomes of 34 isolates, compared with time-series data."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:cold-adaptation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Abundant Arctic lineages were cultured; SAR11 genomes showed species/subspecies variation and islands potentially related to glycine-betaine use."
+    ],
+    "limitations": [
+      "Adaptive gene roles need testing; the companion 34-genome announcement is the same culture resource, not independent confirmation."
+    ],
+    "cite_for": [
+      "Provides a closed-genome/culture validation route for abundant filter-derived organisms."
+    ],
+    "do_not_overcite": [
+      "Adaptive gene roles need testing; the companion 34-genome announcement is the same culture resource, not independent confirmation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12421898",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:kph-2023007008"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; linked to the 34-genome resource.",
+      "description_zh": "其他北极航次；与 34 基因组资源关联。",
+      "locator": "Abstract; Methods: Sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC12421898",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-arctic-34-closed-genomes",
+    "citation_key": "AVArctic34ClosedGenomes",
+    "doi": "10.1128/mra.00158-25",
+    "title": "Complete genome sequences of 34 Arctic marine bacteria",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Closed-genome data announcement",
+    "study_profile": {
+      "spatial_scope": "Fram Strait under-ice bacterial culture collection.",
+      "temporal_scope": "May 2023, cruise 2023007008; published 2025.",
+      "sample_design": "Cryopreserved seawater, dilution cultivation and complete genome sequencing.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:isolate-genome-sequencing"
+      ],
+      "measured_or_derived": [
+        "Cryopreserved seawater, dilution cultivation and complete genome sequencing."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:cold-adaptation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The resource includes 16 Pelagibacter, four Pseudothioglobus, two SAR116 and four Njordibacter genomes among 34 isolates."
+    ],
+    "limitations": [
+      "This shares the culture collection with the mBio analysis; genome number is not independent sample or voyage number."
+    ],
+    "cite_for": [
+      "Reference sequences for bin validation and future cultivation."
+    ],
+    "do_not_overcite": [
+      "This shares the culture collection with the mBio analysis; genome number is not independent sample or voyage number."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12509534",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:kph-2023007008"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Companion resource from the same Arctic culture collection.",
+      "description_zh": "同一北极培养库的配套资源。",
+      "locator": "Abstract; Announcement; Acknowledgments: cruise 2023007008.",
+      "evidence_url": "https://europepmc.org/articles/PMC12509534",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-ao2022-ice-horizon-functions",
+    "citation_key": "AVAo2022IceHorizonFunctions",
+    "doi": "10.1128/spectrum.01291-25",
+    "title": "Distinct bacterial community structures with abundant carbon degradation and sulfur metabolisms found in different sea-ice types from the Central Arctic Ocean",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Ice-horizon long-read amplicons and pooled metagenomes",
+    "study_profile": {
+      "spatial_scope": "North Pole, western Amundsen and Nansen basins; top/middle/bottom of three ice floes.",
+      "temporal_scope": "July–August 2022, AO2022/Kronprins Haakon.",
+      "sample_design": "18 long-read 16S samples; three station-level metagenomes pooled across horizons. Ice melted without added seawater, then filtered at 0.22 µm.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:long-read-metagenomics"
+      ],
+      "measured_or_derived": [
+        "18 long-read 16S samples; three station-level metagenomes pooled across horizons. Ice melted without added seawater, then filtered at 0.22 µm."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:sulfur-reduction"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Communities differed among floes, ice types and horizons; pooled metagenomes encoded carbon-degradation and sulfur-metabolism potential."
+    ],
+    "limitations": [
+      "Ice age/location are confounded; pooled metagenomes do not resolve layer functions, and 48–60 h melting may affect community representation."
+    ],
+    "cite_for": [
+      "Record layer, ice age, melting and biological versus pooled metagenomic replication in ice-filter work."
+    ],
+    "do_not_overcite": [
+      "Ice age/location are confounded; pooled metagenomes do not resolve layer functions, and 48–60 h melting may affect community representation."
+    ],
+    "data_accessions": [
+      "PRJNA1172671"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12584769",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:ao2022"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; ice-layer comparator.",
+      "description_zh": "其他北极航次；海冰分层比较。",
+      "locator": "Abstract; Methods: ice cores and DNA/metagenome sequencing.",
+      "evidence_url": "https://europepmc.org/articles/PMC12584769",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-sas-bathypelagic-nitrogen-potential",
+    "citation_key": "AVSasBathypelagicNitrogenPotential",
+    "doi": "10.1111/1758-2229.70173",
+    "title": "Nitrogen Fixation Potential in Bathypelagic Sediment of the Ice‐Covered Arctic Ocean Revealed Through Long‐Term Stable Isotope Incubations",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Long-term 15N2 incubations and nifH survey",
+    "study_profile": {
+      "spatial_scope": "Five Lomonosov Ridge/Morris Jessup Rise stations, approximately 900–1500 m depth.",
+      "temporal_scope": "26 July–19 September 2021, Oden Synoptic Arctic Survey.",
+      "sample_design": "Surface sediments incubated with 15N2 for over 280 days, with nifH sequencing.",
+      "habitats": [
+        "habitat:marine-sediment",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:laboratory-incubation",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Surface sediments incubated with 15N2 for over 280 days, with nifH sequencing."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Low but detectable nitrogen incorporation at selected deep stations demonstrated nitrogen-fixation potential beyond Arctic shelves."
+    ],
+    "limitations": [
+      "Long-term potential assays are not instantaneous field rates or a pan-Arctic nitrogen budget."
+    ],
+    "cite_for": [
+      "Distinguish diazotroph genes, long-incubation potential and field flux."
+    ],
+    "do_not_overcite": [
+      "Long-term potential assays are not instantaneous field rates or a pan-Arctic nitrogen budget."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12410090",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:sas-oden-2021"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expedition; potential assay.",
+      "description_zh": "其他北极航次；潜力实验。",
+      "locator": "Abstract; Methods: Study regions and sampling.",
+      "evidence_url": "https://europepmc.org/articles/PMC12410090",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-barents-particle-diazotroph-rates",
+    "citation_key": "AVBarentsParticleDiazotrophRates",
+    "doi": "10.1038/s41467-026-75354-5",
+    "title": "Particle-associated diazotrophs drive nitrogen fixation in Arctic subsurface waters of the Barents Sea",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Particle-fraction fixation rates and nifH",
+    "study_profile": {
+      "spatial_scope": "Fourteen Barents Sea stations, 10 m below deep chlorophyll maximum.",
+      "temporal_scope": "9 July–13 August 2023, Discovery DY167/N-ARC GEOTRACES GApr19.",
+      "sample_design": "Marine snow catcher fractions suspended/slow/fast-sinking particles for rate assays and nifH.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:size-fractionation",
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Marine snow catcher fractions suspended/slow/fast-sinking particles for rate assays and nifH."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Particle-associated non-cyanobacterial diazotrophs were important nitrogen fixers in sampled subsurface waters."
+    ],
+    "limitations": [
+      "Not a pan-Arctic budget; fractionation and incubation conditions must match before rate comparison."
+    ],
+    "cite_for": [
+      "Add particle fractions and rate assays to long-distance membrane surveys."
+    ],
+    "do_not_overcite": [
+      "Not a pan-Arctic budget; fractionation and incubation conditions must match before rate comparison."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13478305",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:discovery-dy167-2023"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic GEOTRACES expedition.",
+      "description_zh": "其他北极 GEOTRACES 航次。",
+      "locator": "Abstract; Methods: Particle sampling.",
+      "evidence_url": "https://europepmc.org/articles/PMC13478305",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-pacific-arctic-sediment-ice-diazotrophs",
+    "citation_key": "AVPacificArcticSedimentIceDiazotrophs",
+    "doi": "10.1111/1758-2229.70372",
+    "title": "Sediments as Potential Sources of Non‐Cyanobacterial Diazotrophs in Arctic Sea Ice and Seawater",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Cross-habitat prokaryotic/diazotroph metabarcoding",
+    "study_profile": {
+      "spatial_scope": "Pacific Arctic landfast ice, seawater and sediments, including Point Barrow.",
+      "temporal_scope": "Point Barrow ice/water: 12–15 May 2023; other dates require the complete station table.",
+      "sample_design": "Compare nifH, prokaryotic assemblages and shared ASVs among habitats.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-water-column",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Compare nifH, prokaryotic assemblages and shared ASVs among habitats."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Extensive sea-ice/sediment diazotroph overlap was consistent with a sediment reservoir and possible resuspension."
+    ],
+    "limitations": [
+      "Shared ASVs do not prove transport direction, viability or nitrogen-fixation rates."
+    ],
+    "cite_for": [
+      "Pair ice, water and sediments when investigating connectivity."
+    ],
+    "do_not_overcite": [
+      "Shared ASVs do not prove transport direction, viability or nitrogen-fixation rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13238701",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic coastal campaign, not an ocean-crossing cruise.",
+      "description_zh": "其他北极沿岸调查，非跨洋航次。",
+      "locator": "Abstract; Methods: sea ice and seawater around Pt. Barrow.",
+      "evidence_url": "https://europepmc.org/articles/PMC13238701",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-mosaic-oxygen-community-prediction",
+    "citation_key": "AVMosaicOxygenCommunityPrediction",
+    "doi": "10.1002/lno.70125",
+    "title": "Predictive links between microbial communities and biological oxygen utilization in the Arctic Ocean",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Amplicons and oxygen/argon with machine learning",
+    "study_profile": {
+      "spatial_scope": "Seasonal and depth-resolved Central Arctic drift transect.",
+      "temporal_scope": "2019–2020 MOSAiC expedition.",
+      "sample_design": "16S/18S community profiles paired with biological oxygen utilization from O2/Ar; self-organizing maps and random forests.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:machine-learning",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "16S/18S community profiles paired with biological oxygen utilization from O2/Ar; self-organizing maps and random forests."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Seasonal/depth community structure predicted biological oxygen concentrations; the sampled water column was predominantly net heterotrophic with intermittent surface supersaturation."
+    ],
+    "limitations": [
+      "Prediction is not causal taxon-function attribution or proof of transferability to another voyage; O2/Ar requires physical-context interpretation."
+    ],
+    "cite_for": [
+      "Design paired molecular and activity sampling to validate ecological-function predictions."
+    ],
+    "do_not_overcite": [
+      "Prediction is not causal taxon-function attribution or proof of transferability to another voyage; O2/Ar requires physical-context interpretation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.1002/lno.70125",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:mosaic-2019-2020"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic drift expedition.",
+      "description_zh": "其他北极漂流航次。",
+      "locator": "Abstract: paired observations and predictive modeling.",
+      "evidence_url": "https://doi.org/10.1002/lno.70125",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-mosaic-functional-ecotypes",
+    "citation_key": "AVMosaicFunctionalEcotypes",
+    "doi": "10.3389/fmicb.2026.1786397",
+    "title": "From microbial diversity to functional potential using dimensionality reduction",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Comparative dimensionality reduction of drift microbiomes",
+    "study_profile": {
+      "spatial_scope": "215 surface seawater samples along the MOSAiC drift, with 18 matched metagenomic dates.",
+      "temporal_scope": "29 October 2019–18 September 2020; published May 2026.",
+      "sample_design": "Compare self-organizing maps, PCoA and WGCNA using 16S profiles and metagenomic functional associations.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:machine-learning",
+        "method:network-analysis"
+      ],
+      "measured_or_derived": [
+        "Compare self-organizing maps, PCoA and WGCNA using 16S profiles and metagenomic functional associations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Four seasonal community ecotypes had distinct taxonomic and functional associations; self-organizing maps better represented selected seasonal transitions."
+    ],
+    "limitations": [
+      "Functional mapping is not a rate assay; seasonal succession and drifting water masses covary. Related MOSAiC papers can share samples."
+    ],
+    "cite_for": [
+      "An analysis comparator for integrating large route amplicon datasets with a smaller metagenomic subset."
+    ],
+    "do_not_overcite": [
+      "Functional mapping is not a rate assay; seasonal succession and drifting water masses covary. Related MOSAiC papers can share samples."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13224340",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:mosaic-2019-2020"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic drift; related datasets are not independent replications.",
+      "description_zh": "其他北极漂流；关联数据集不是独立重复。",
+      "locator": "Abstract; Methods: Sample selection and collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC13224340",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-green-edge-under-ice-eukaryotes",
+    "citation_key": "AVGreenEdgeUnderIceEukaryotes",
+    "doi": "10.1093/ismeco/ycaf075",
+    "title": "Temporal dynamics and biogeography of sympagic and planktonic photosynthetic microbial eukaryotes during the under-ice Arctic bloom",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "study_type": "Size-fractionated ice/water eukaryote time series",
+    "study_profile": {
+      "spatial_scope": "Landfast ice off Qikiqtarjuaq, Baffin Bay; bottom ice and four under-ice water depths.",
+      "temporal_scope": "4 May–18 July 2016, Green Edge ice camp; published 2025.",
+      "sample_design": "18S metabarcoding of three size fractions with global reference biogeography; ice melted in filtered seawater.",
+      "habitats": [
+        "habitat:bottom-sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:size-fractionation"
+      ],
+      "measured_or_derived": [
+        "18S metabarcoding of three size fractions with global reference biogeography; ice melted in filtered seawater."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:phytoplankton-community-shift"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Bloom development involved taxonomic succession and a shift toward polar-temperate taxa, particularly in the smallest fraction; ice/pelagic ecotypes were distinguished."
+    ],
+    "limitations": [
+      "Ice-camp succession is not a geographic cruise transect; 18S proportions do not directly measure biomass or productivity."
+    ],
+    "cite_for": [
+      "Include 18S and ice/water pairs so bacterial-only filters do not omit major producers and protists."
+    ],
+    "do_not_overcite": [
+      "Ice-camp succession is not a geographic cruise transect; 18S proportions do not directly measure biomass or productivity."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12121357",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:green-edge-2016"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic ice camp, not a ship transect.",
+      "description_zh": "其他北极冰站，非船舶断面。",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC12121357",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-nansen-legacy-seasonal-prokaryotes",
+    "citation_key": "AVNansenLegacySeasonalProkaryotes",
+    "doi": "10.3389/fmicb.2023.1213718",
+    "title": "Seasonality of the bacterial and archaeal community composition of the Northern Barents Sea",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Four-season shelf-to-basin 16S survey",
+    "study_profile": {
+      "spatial_scope": "Nansen Legacy P1–P7 transect east of Svalbard, with surface to deep-water samples.",
+      "temporal_scope": "Kronprins Haakon campaigns in August/November–December 2019 and March/April–May 2021.",
+      "sample_design": "16S metabarcoding, flow cytometry and hydrography/nutrients across seasons and depths.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:flow-cytometry",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "16S metabarcoding, flow cytometry and hydrography/nutrients across seasons and depths."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Winter assemblages included SAR11 and nitrifiers, while spring/summer communities contained phytoplankton-associated heterotrophs."
+    ],
+    "limitations": [
+      "Seasonal metabolic emphasis is inferred from taxa; seasonal cruises also span different years, and abundance does not quantify nitrification."
+    ],
+    "cite_for": [
+      "A summer voyage alone cannot characterize the annual Arctic microbiome or winter functional states."
+    ],
+    "do_not_overcite": [
+      "Seasonal metabolic emphasis is inferred from taxa; seasonal cruises also span different years, and abundance does not quantify nitrification."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10360405",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:nansen-legacy-seasonal-2019-2021"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic multi-season expeditions.",
+      "description_zh": "其他北极多季节航次。",
+      "locator": "Abstract; section 2.1: Sampling and environmental parameters.",
+      "evidence_url": "https://europepmc.org/articles/PMC10360405",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-lena-laptev-salinity-networks",
+    "citation_key": "AVLenaLaptevSalinityNetworks",
+    "doi": "10.1128/spectrum.02115-22",
+    "title": "Assembly and Network Stability of Planktonic Microorganisms under the Influence of Salinity Gradient: an Arctic Case Study from the Lena River Estuary to the Laptev Sea",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Estuary–shelf prokaryote/eukaryote metabarcoding",
+    "study_profile": {
+      "spatial_scope": "20 surface stations from Lena River estuary to Laptev continental shelf.",
+      "temporal_scope": "September–October 2018; vessel/cruise identifier not extracted.",
+      "sample_design": "Sequential 3/0.22 µm filtration and community/network comparisons across salinity.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:network-analysis",
+        "method:size-fractionation"
+      ],
+      "measured_or_derived": [
+        "Sequential 3/0.22 µm filtration and community/network comparisons across salinity."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Diversity and community structure differed with salinity; less-abundant taxa had influential positions in inferred networks."
+    ],
+    "limitations": [
+      "Network topology does not demonstrate ecological stability, causal interactions or resistance to future disturbance."
+    ],
+    "cite_for": [
+      "River–shelf endmember comparator for separating freshwater influence from seep-derived effects."
+    ],
+    "do_not_overcite": [
+      "Network topology does not demonstrate ecological stability, causal interactions or resistance to future disturbance."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10100684",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic transect; cruise unresolved.",
+      "description_zh": "其他北极断面；航次待核实。",
+      "locator": "Abstract; Methods: Sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC10100684",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-canada-basin-nine-year-microbiome",
+    "citation_key": "AVCanadaBasinNineYearMicrobiome",
+    "doi": "10.1093/ismeco/ycad004",
+    "title": "A multiyear time series (2004–2012) of bacterial and archaeal community dynamics in a changing Arctic Ocean",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Repeated-cruise microbial time series",
+    "study_profile": {
+      "spatial_scope": "Canada Basin stratified surface, upper Arctic and Pacific-origin waters.",
+      "temporal_scope": "2004–2012 sampling aboard Louis S. St-Laurent; published 2024.",
+      "sample_design": "Compare bacterial/archaeal richness and composition over nine years and across water layers.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Compare bacterial/archaeal richness and composition over nine years and across water layers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Richness declined and community composition shifted, with timing differing among water layers."
+    ],
+    "limitations": [
+      "Recent publication does not represent contemporary samples; long-term associations do not isolate climate causality."
+    ],
+    "cite_for": [
+      "Shows why voyage year, water mass and legacy samples must remain explicit in trend comparisons."
+    ],
+    "do_not_overcite": [
+      "Recent publication does not represent contemporary samples; long-term associations do not isolate climate causality."
+    ],
+    "data_accessions": [
+      "PRJNA1040775"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10809757",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:bgep-2004-2012"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other repeated Arctic cruises; historical observations.",
+      "description_zh": "其他北极重复航次；历史观测。",
+      "locator": "Abstract; Acknowledgements: BGEP and Louis S. St-Laurent sampling.",
+      "evidence_url": "https://europepmc.org/articles/PMC10809757",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-mosaic-low-light-photosynthesis",
+    "citation_key": "AVMosaicLowLightPhotosynthesis",
+    "doi": "10.1038/s41467-024-51636-8",
+    "title": "Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "study_type": "Under-ice light and productivity time series",
+    "study_profile": {
+      "spatial_scope": "Central Arctic drifting ice and upper mixed layer near 86°N.",
+      "temporal_scope": "February–April 2020, MOSAiC/Polarstern.",
+      "sample_design": "Under-ice irradiance, chlorophyll and potential primary-production measurements through polar spring.",
+      "habitats": [
+        "habitat:bottom-sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:primary-production-assay",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Under-ice irradiance, chlorophyll and potential primary-production measurements through polar spring."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:ice-algal-primary-production"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Photosynthetic growth resumed at extremely low daily mean light, not more than 0.04 ± 0.02 µmol photons m−2 s−1."
+    ],
+    "limitations": [
+      "The observed threshold is site/season dependent; it does not establish activity in every dark ice sample or validate gene-based productivity estimates."
+    ],
+    "cite_for": [
+      "Capture light and season alongside ice microbiome filters, including low-light spring conditions."
+    ],
+    "do_not_overcite": [
+      "The observed threshold is site/season dependent; it does not establish activity in every dark ice sample or validate gene-based productivity estimates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11375000",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:mosaic-2019-2020"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic drift expedition.",
+      "description_zh": "其他北极漂流航次。",
+      "locator": "Abstract; Methods: study period, water-column and sea-ice sampling.",
+      "evidence_url": "https://europepmc.org/articles/PMC11375000",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-sas-atwaice-nitrogen-fixation",
+    "citation_key": "AVSasAtwaiceNitrogenFixation",
+    "doi": "10.1038/s43247-025-02782-4",
+    "title": "Nitrogen fixation under declining Arctic sea ice",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Multi-cruise nitrogen fixation, composition and expression",
+    "study_profile": {
+      "spatial_scope": "Central Arctic multiyear ice and Eurasian marginal ice zone, with different ice regimes.",
+      "temporal_scope": "Oden SAS, 2021, and Polarstern PS131/ATWAICE, 2022.",
+      "sample_design": "Rate assays with diazotroph community/expression and environmental comparisons across ice regimes.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing",
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "Rate assays with diazotroph community/expression and environmental comparisons across ice regimes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Nitrogen fixation occurred beneath sea ice and varied across stations and ice-edge blooms; active non-cyanobacterial diazotrophs were detected."
+    ],
+    "limitations": [
+      "Different cruise regions, methods and years prevent treating ice stages as a controlled temporal experiment or deriving a pan-Arctic annual flux."
+    ],
+    "cite_for": [
+      "Pair nifH/transcripts with rates and account for particle and bloom context."
+    ],
+    "do_not_overcite": [
+      "Different cruise regions, methods and years prevent treating ice stages as a controlled temporal experiment or deriving a pan-Arctic annual flux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12537486",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:sas-oden-2021",
+      "expedition:polarstern-ps131-2022"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Two other Arctic expeditions, not repeated Sanya voyages.",
+      "description_zh": "其他两次北极航次，非三亚重复航次。",
+      "locator": "Abstract; Methods: Study regions; Results: separate cruise analyses.",
+      "evidence_url": "https://europepmc.org/articles/PMC12537486",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-arctic-biological-pump-regimes",
+    "citation_key": "AVArcticBiologicalPumpRegimes",
+    "doi": "10.1038/s41467-025-65285-y",
+    "title": "Sea Ice Loss leads to regime shifts in the arctic biological pump",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Cruise-constrained satellite retrieval and Earth-system models",
+    "study_profile": {
+      "spatial_scope": "Arctic Ocean, satellite synthesis with extensive underway cruise data.",
+      "temporal_scope": "2003–2022 observations and historical/future model simulations; published November 2025.",
+      "sample_design": "Construct net-community-production estimates from satellite, pCO2 observations and machine learning, then assess modeled long-term change.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:machine-learning",
+        "method:ocean-biogeochemical-model"
+      ],
+      "measured_or_derived": [
+        "Construct net-community-production estimates from satellite, pCO2 observations and machine learning, then assess modeled long-term change."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:biological-carbon-pump"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The reconstructed biological pump increased during early sea-ice decline and later plateaued; models projected weaker performance under near-ice-free conditions."
+    ],
+    "limitations": [
+      "Satellite/model inference is not direct microbial activity or sequestration at each station; future projections are conditional and NCP differs from deep export."
+    ],
+    "cite_for": [
+      "Large-scale carbon context for voyage findings, not a substitute for direct microbial process assays."
+    ],
+    "do_not_overcite": [
+      "Satellite/model inference is not direct microbial activity or sequestration at each station; future projections are conditional and NCP differs from deep export."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12644881",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Multi-cruise synthesis; 193 cruise records are not 193 new curated papers or Sanya voyages.",
+      "description_zh": "多航次综合；193 份航次记录不是 193 篇新增精选论文，也非三亚航次。",
+      "locator": "Abstract; Methods: Data sources and processing.",
+      "evidence_url": "https://europepmc.org/articles/PMC12644881",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-sas-atlantic-pacific-biogeochemistry",
+    "citation_key": "AVSasAtlanticPacificBiogeochemistry",
+    "doi": "10.1038/s41467-023-41960-w",
+    "title": "Atlantic-origin water extension into the Pacific Arctic induced an anomalous biogeochemical event",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Coordinated multi-ship hydrographic survey",
+    "study_profile": {
+      "spatial_scope": "Western Arctic shelf/slope and basins, including a frontal region near an ocean ridge.",
+      "temporal_scope": "2020 Louis S. St-Laurent, Araon and Mirai expeditions.",
+      "sample_design": "Combine hydrography, oxygen and carbonate chemistry with circulation interpretation across ship surveys.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "Combine hydrography, oxygen and carbonate chemistry with circulation interpretation across ship surveys."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:atlantification"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Unusually low oxygen and acidified water in the Pacific-side Arctic coincided with a proposed northward pathway of Atlantic-origin water along a front."
+    ],
+    "limitations": [
+      "Transport interpretation does not establish a microbial causal mechanism; coordinated cruises are not identical simultaneous station samples."
+    ],
+    "cite_for": [
+      "Account for water-mass origin before attributing microbial differences to latitude, temperature or seep exposure."
+    ],
+    "do_not_overcite": [
+      "Transport interpretation does not establish a microbial causal mechanism; coordinated cruises are not identical simultaneous station samples."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10622542",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:sas-multiship-2020"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other coordinated Arctic expeditions.",
+      "description_zh": "其他北极协同航次。",
+      "locator": "Abstract; Methods: Ship-based sampling campaign in 2020.",
+      "evidence_url": "https://europepmc.org/articles/PMC10622542",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-pacific-arctic-wind-mixing",
+    "citation_key": "AVPacificArcticWindMixing",
+    "doi": "10.1038/s41467-024-54733-w",
+    "title": "Enhanced wind mixing and deepened mixed layer in the Pacific Arctic shelf seas with low summer sea ice",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Multi-cruise hydrographic and reanalysis synthesis",
+    "study_profile": {
+      "spatial_scope": "Pacific Arctic continental shelf seas.",
+      "temporal_scope": "Observations and model reanalysis, 1996–2021; published 2024.",
+      "sample_design": "Estimate summer mixed-layer depths and associations with sea ice and atmospheric forcing.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "Estimate summer mixed-layer depths and associations with sea ice and atmospheric forcing."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:turbulent-nutrient-supply"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Earlier mixed-layer shoaling reversed after 2007 toward deepening, associated with longer open-water duration and stronger wind mixing."
+    ],
+    "limitations": [
+      "This is physical context, not a direct microbial dataset; it does not test how a particular taxon responds to mixing."
+    ],
+    "cite_for": [
+      "Match mixed-layer position and stratification when comparing surface filters from distant stations."
+    ],
+    "do_not_overcite": [
+      "This is physical context, not a direct microbial dataset; it does not test how a particular taxon responds to mixing."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11607310",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Historical multi-cruise synthesis, not direct Sanya sampling.",
+      "description_zh": "历史多航次综合，非直接三亚采样。",
+      "locator": "Abstract; Data availability: multi-cruise sources, including CHINARE/Mirai/Araon.",
+      "evidence_url": "https://europepmc.org/articles/PMC11607310",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-cassandra-greenland-cell-activity",
+    "citation_key": "AVCassandraGreenlandCellActivity",
+    "doi": "10.3934/microbiol.2025041",
+    "title": "Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude)",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Water-column viability and respiratory staining",
+    "study_profile": {
+      "spatial_scope": "Greenland Sea transect at 75°N, including intermediate and deep water masses.",
+      "temporal_scope": "29 August–14 September 2021, CASSANDRA/Laura Bassi; published 2025.",
+      "sample_design": "CTD/Niskin samples; LIVE/DEAD BacLight and CTC staining with nutrients and hydrography.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:viability-staining",
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "CTD/Niskin samples; LIVE/DEAD BacLight and CTC staining with nutrients and hydrography."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-growth"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Membrane-intact and CTC-positive fractions varied vertically and differed from total cell abundance; associations involved water-mass nutrient conditions."
+    ],
+    "limitations": [
+      "Staining operationally measures membrane integrity or dye reduction, not all viability states or metagenomic ecological functions."
+    ],
+    "cite_for": [
+      "Pair preserved DNA filters with independent cell/activity measurements when feasible."
+    ],
+    "do_not_overcite": [
+      "Staining operationally measures membrane integrity or dye reduction, not all viability states or metagenomic ecological functions."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC12782940",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:cassandra-2021"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic transect expedition.",
+      "description_zh": "其他北极断面航次。",
+      "locator": "Abstract; Methods: Sampling area and activities.",
+      "evidence_url": "https://europepmc.org/articles/PMC12782940",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-hausgarten-pelagic-benthic-edna",
+    "citation_key": "AVHausgartenPelagicBenthicEdna",
+    "doi": "10.1038/s41467-024-55221-x",
+    "title": "Unveiling pelagic-benthic coupling associated with the biological carbon pump in the Fram Strait (Arctic Ocean)",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "study_type": "Long-term sinking-particle/sediment eDNA comparison",
+    "study_profile": {
+      "spatial_scope": "HAUSGARTEN, Fram Strait; sediment traps and multiple seafloor stations.",
+      "temporal_scope": "Trap records 2000–2012 and sediment sampling 2003–2018; published 2025.",
+      "sample_design": "18S-V4 eDNA with carbon flux and sediment properties across long-term observation series.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:edna-metabarcoding",
+        "method:sediment-trap",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "18S-V4 eDNA with carbon flux and sediment properties across long-term observation series."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:carbon-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Many pelagic groups appeared in benthic records; selected diatoms and other taxa tracked export patterns, and parasites showed vertical connectivity."
+    ],
+    "limitations": [
+      "eDNA transport is not living colonization; associations do not establish causal parasite enhancement, and traps/cores have nonidentical sampling windows."
+    ],
+    "cite_for": [
+      "Separate deposition from active sediment organisms in voyage metagenomes."
+    ],
+    "do_not_overcite": [
+      "eDNA transport is not living colonization; associations do not establish causal parasite enhancement, and traps/cores have nonidentical sampling windows."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC11747630",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:hausgarten-2000-2018"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic repeated expeditions/observatory.",
+      "description_zh": "其他北极重复航次及观测站。",
+      "locator": "Abstract; Methods: Collection and treatment of pelagic and benthic samples.",
+      "evidence_url": "https://europepmc.org/articles/PMC11747630",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-chinare12-allohahella-genome",
+    "citation_key": "AVChinare12AllohahellaGenome",
+    "doi": "10.1128/mra.00638-26",
+    "title": "Complete genome sequence of Allohahella sp. A8 isolated from the east Gakkel Ridge sediment",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Cultured isolate genome announcement",
+    "study_profile": {
+      "spatial_scope": "Eastern Gakkel Ridge sediment at 4475 m water depth.",
+      "temporal_scope": "CHINARE-12 aboard Xuelong 2; first online September 2026, issue October 2026.",
+      "sample_design": "Gravity-core sediment, agar cultivation and complete genome sequencing of one isolate.",
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:isolate-genome-sequencing"
+      ],
+      "measured_or_derived": [
+        "Gravity-core sediment, agar cultivation and complete genome sequencing of one isolate."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Allohahella sp. A8 had a closed 4,665,952 bp chromosome, 56.0% GC and 4103 reported coding genes."
+    ],
+    "limitations": [
+      "One strain grown at 28°C is not a census of in situ cold-adapted microbes; genomic sequence alone does not establish field ecological function."
+    ],
+    "cite_for": [
+      "Recent documented Chinese Gakkel isolate resource; distinguish sample origin from laboratory growth conditions."
+    ],
+    "do_not_overcite": [
+      "One strain grown at 28°C is not a census of in situ cold-adapted microbes; genomic sequence alone does not establish field ecological function."
+    ],
+    "data_accessions": [
+      "MCCC 1K10341"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC13689463",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:jasmine-2021"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Chinese Arctic expedition, not Tansuo-3.",
+      "description_zh": "其他中国北极航次，非探索三号。",
+      "locator": "Abstract; Announcement: source, CHINARE-12 and culture conditions.",
+      "evidence_url": "https://europepmc.org/articles/PMC13689463",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-gakkel-hydrogenotrophic-sulfurimonas",
+    "citation_key": "AVGakkelHydrogenotrophicSulfurimonas",
+    "doi": "10.1038/s41564-023-01342-w",
+    "title": "A hydrogenotrophic Sulfurimonas is globally abundant in deep-sea oxygen-saturated hydrothermal plumes",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "study_type": "Multi-ridge genome/transcript and metabolic comparison",
+    "study_profile": {
+      "spatial_scope": "Gakkel Aurora/Polaris and Southwest Indian Ridge, with global plume comparisons.",
+      "temporal_scope": "Polarstern PS81/2013, PS86/2014 and PS101/2016; published 2023.",
+      "sample_design": "High-volume in situ filtration and genomic/metabolic analyses across plume/reference waters.",
+      "habitats": [
+        "habitat:hydrothermal-plume"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "High-volume in situ filtration and genomic/metabolic analyses across plume/reference waters."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:trace-gas-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A streamlined Sulfurimonas pluma lineage was widespread and active in oxygenated plumes, with hydrogen-based chemolithotrophic signatures and loss of nitrate/nitrite reduction genes."
+    ],
+    "limitations": [
+      "Taxon name alone does not imply sulfur-based metabolism; global occurrence does not make every plume function identical. Related Gakkel publications share cruise material."
+    ],
+    "cite_for": [
+      "Use genome-resolved metabolic variation rather than genus-level labels to compare seep and vent functions."
+    ],
+    "do_not_overcite": [
+      "Taxon name alone does not imply sulfur-based metabolism; global occurrence does not make every plume function identical. Related Gakkel publications share cruise material."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://europepmc.org/articles/PMC10066037",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [
+      "expedition:polarstern-ps86",
+      "expedition:polarstern-ps101"
+    ],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic expeditions plus an explicitly non-Arctic comparison.",
+      "description_zh": "其他北极航次，并包含明确的非北极比较。",
+      "locator": "Abstract; Methods: Sample collection.",
+      "evidence_url": "https://europepmc.org/articles/PMC10066037",
+      "checked_at": "2026-11-09"
+    }
+  },
+  {
+    "id": "src:av-aurora-dom-water-column",
+    "citation_key": "AVAuroraDomWaterColumn",
+    "doi": "10.5194/bg-19-2101-2022",
+    "title": "Compositions of dissolved organic matter in the ice-covered waters above the Aurora hydrothermal vent system, Gakkel Ridge, Arctic Ocean",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "study_type": "Vertical DOM molecular composition survey",
+    "study_profile": {
+      "spatial_scope": "Six hydrocasts above Aurora, from sea ice to deep plume-influenced waters.",
+      "temporal_scope": "Cruise dates not extracted from the inspected abstract; published 2022.",
+      "sample_design": "Compare vertical DOM molecular signatures inside/outside hydrothermal influence.",
+      "habitats": [
+        "habitat:hydrothermal-plume",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ft-icr-ms",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Compare vertical DOM molecular signatures inside/outside hydrothermal influence."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Plume-influenced DOM was less molecularly diverse and contained fewer lipid/protein-like formulas than background waters."
+    ],
+    "limitations": [
+      "Formula categories are chemical proxies, not confirmed molecular structures or measured microbial production pathways."
+    ],
+    "cite_for": [
+      "Adds organic-substrate context beyond bulk carbon when comparing deep-water filter communities."
+    ],
+    "do_not_overcite": [
+      "Formula categories are chemical proxies, not confirmed molecular structures or measured microbial production pathways."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
+      "access_level": "abstract",
+      "last_verified": "2026-11-09",
+      "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
+      "review_packet": "config/arctic_voyage_reviewed.json"
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Other Arctic hydrothermal survey.",
+      "description_zh": "其他北极热液调查。",
+      "locator": "Abstract: six hydrocasts and plume/background DOM differences.",
+      "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
+      "checked_at": "2026-11-09"
+    }
   }
 ]

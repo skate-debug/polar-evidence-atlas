@@ -2026,5 +2026,179 @@
     "type": "Region",
     "label": "Bothnian Sea",
     "description": "Named comparison area; exact stations and sample scope follow each source."
+  },
+  {
+    "id": "habitat:hydrothermal-plume",
+    "type": "Habitat",
+    "label": "Hydrothermal plume",
+    "description": "Water influenced by hydrothermal discharge; not automatically a methane-driven cold seep."
+  },
+  {
+    "id": "habitat:hydrothermal-biofilm",
+    "type": "Habitat",
+    "label": "Hydrothermal biofilm and vent substrate",
+    "description": "Biofilms and associated substrates at hydrothermal vents, distinct from cold-seep sediments."
+  },
+  {
+    "id": "method:microscopy",
+    "type": "Method",
+    "label": "Microscopy and cell imaging",
+    "description": "Study-specific optical or electron microscopy; morphology alone does not establish a metabolic pathway."
+  },
+  {
+    "id": "method:viability-staining",
+    "type": "Method",
+    "label": "Cell viability and respiratory staining",
+    "description": "Operational membrane-integrity or dye-reduction measurements; assay limitations remain source-specific."
+  },
+  {
+    "id": "expedition:chinare10-2019",
+    "type": "Expedition",
+    "label": "CHINARE-10, 2019",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xiangyanghong 01. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:polarstern-ps131-2022",
+    "type": "Expedition",
+    "label": "Polarstern PS131 / ATWAICE, 2022",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:hudson-cape-dyer-2018",
+    "type": "Expedition",
+    "label": "Hudson Cape Dyer survey, 2018",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Hudson. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:cage17-2",
+    "type": "Expedition",
+    "label": "CAGE17-2, 2017",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Helmer Hanssen. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:amk80-2020",
+    "type": "Expedition",
+    "label": "Akademik Mstislav Keldysh cruise 80, 2020",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Akademik Mstislav Keldysh. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:polarstern-ps101",
+    "type": "Expedition",
+    "label": "Polarstern PS101, 2016",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:go-sars-schulz-2017",
+    "type": "Expedition",
+    "label": "G.O. Sars Schulz Bank cruise, 2017",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV G.O. Sars. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:jasmine-2021",
+    "type": "Expedition",
+    "label": "JASMInE / CHINARE-12, 2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong 2. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:polarstern-ps86",
+    "type": "Expedition",
+    "label": "Polarstern PS86, 2014",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:polarstern-ps137",
+    "type": "Expedition",
+    "label": "Polarstern PS137, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:jois-2017-2023",
+    "type": "Expedition",
+    "label": "Joint Ocean Ice Study sampling, 2017–2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:chinare9-2018",
+    "type": "Expedition",
+    "label": "CHINARE-9, 2018",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:chinare7-2016",
+    "type": "Expedition",
+    "label": "CHINARE-7, 2016",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:arcticnet-2017-2018",
+    "type": "Expedition",
+    "label": "ArcticNet Amundsen campaigns, 2017–2018",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Amundsen. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:kph-2023007008",
+    "type": "Expedition",
+    "label": "Kronprins Haakon cruise 2023007008, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ao2022",
+    "type": "Expedition",
+    "label": "Arctic Ocean AO2022 expedition",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:sas-oden-2021",
+    "type": "Expedition",
+    "label": "Synoptic Arctic Survey Oden, 2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IB Oden. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:discovery-dy167-2023",
+    "type": "Expedition",
+    "label": "Discovery DY167 / N-ARC GEOTRACES GApr19, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RRS Discovery. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:mosaic-2019-2020",
+    "type": "Expedition",
+    "label": "MOSAiC drift expedition, 2019–2020",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:green-edge-2016",
+    "type": "Expedition",
+    "label": "Green Edge ice camp, 2016",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:nansen-legacy-seasonal-2019-2021",
+    "type": "Expedition",
+    "label": "Nansen Legacy seasonal cruises, 2019–2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:bgep-2004-2012",
+    "type": "Expedition",
+    "label": "Beaufort Gyre Exploration / JOIS, 2004–2012",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Louis S. St-Laurent. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:sas-multiship-2020",
+    "type": "Expedition",
+    "label": "Western Arctic coordinated surveys, 2020",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:cassandra-2021",
+    "type": "Expedition",
+    "label": "CASSANDRA cruise, 2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Laura Bassi. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:hausgarten-2000-2018",
+    "type": "Expedition",
+    "label": "HAUSGARTEN observation/cruise series, 2000–2018",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
   }
 ]

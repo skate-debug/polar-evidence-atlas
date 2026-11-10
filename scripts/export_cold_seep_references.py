@@ -69,6 +69,8 @@ def sentence_case(title):
     protected += GENERA
     protected += ["Gulf of Cadiz", "Gulf of Cádiz", "Gulf of California", "Costa Rica", "Scotian Basin", "Scotian Slope", "West Spitsbergen", "Svalbard", "Spitsbergen", "Laptev", "Barents Sea", "Barents", "Chukchi", "Mediterranean", "Caspian", "Black Sea", "North Sea", "Point Dume", "Monterey Bay", "Guaymas Basin", "Ginsburg", "Hikurangi Margin", "New Zealand", "Krishna-Godavari", "Cauvery-Mannar", "Okinawa", "Northeast Pacific", "Eastern North Pacific", "Atlantic", "Pacific Ocean", "Pacific", "Indian Ocean", "Arctic Ocean", "East Siberian Sea", "East Siberian", "Haakon Mosby", "Vestnesa Ridge", "Vestnesa", "Fram Strait", "Hydrate Ridge", "Leirdjupet", "Arctic", "Antarctic", "Southern Ocean", "Congo", "NanoSIMS", "FISH", "eDNA", "nifH", "mcrA", "nifHDK", "ANME-SRB", "SEEP-SRB", "SparCC", "PICRUSt2", "Hola", "LoVe", "Lofoten", "Vesterålen", "Norway", "Methanoliparia", "Argoarchaeum", "Syntrophoarchaeum", "Idas", "Methanoperedens"]
     protected += ["Nyegga", "Storegga", "Molloy Ridge", "Molloy", "Borealis", "Saglek", "Beaufort", "Mackenzie", "Frigidoalvania", "Primnoa", "Svyatogor", "Hornsund", "Polaris", "Hœnir", "Hoenir", "Prins Karls Forland", "OA-ICOS", "GDGT", "GDGTs", "Astoria Canyon", "Greenland Sea", "Labrador", "Weichselian", "Holocene", "Pleistocene", "Miocene", "ANME-1b", "ANME-2", "U-Th", "UAV"]
+    protected += ["Gakkel Ridge", "Gakkel", "Aurora", "Langseth Ridge", "Lena Trough", "Lena River", "Canada Basin", "Canadian Arctic", "Baffin Bay", "Cape Dyer", "Nunavut", "Scott Inlet", "Storbanken", "Storfjordrenna", "Kongsfjorden", "Pikialasorsuaq", "North Water", "North Pole", "Sea of Japan", "Bering-Chukchi", "Bering", "Chukchi Sea", "Greenland", "Nonionellina", "Methyloprofundus", "Porticoccus", "Allohahella", "Pelagibacter", "Pseudothioglobus", "Njordibacter", "MOSAiC", "SUP05", "SAR11", "SAR116", "ANME", "PCoA", "WGCNA", "RiPP", "RiPPs"]
+    protected += ["Laptev Sea", "Norwegian", "3D", "75°N", "Aurora Vent Field"]
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = re.compile(r"(?<![A-Za-z])" + re.escape(term) + r"(?![A-Za-z])", 0 if len(term) == 1 else re.I)
@@ -96,7 +98,12 @@ def author_text(author):
         return author.get("literal") or author.get("fullName", "")
     if family.isupper():
         family = family.title()
-    initials = " ".join("-".join(piece[0].upper() + "." for piece in part.split("-") if piece) for part in given.split() if part)
+    def initial(piece):
+        groups = re.findall(r"[^\W\d_]+", piece, re.UNICODE)
+        if groups and all(len(group) == 1 for group in groups):
+            return " ".join(group.upper() + "." for group in groups)
+        return groups[0][0].upper() + "." if groups else ""
+    initials = " ".join("-".join(initial(piece) for piece in part.split("-") if piece) for part in given.split() if part)
     return family + (", " + initials if initials else "")
 
 

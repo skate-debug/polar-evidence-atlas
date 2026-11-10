@@ -4,6 +4,8 @@
 
 [Cold seeps across regions / 全球冷泉比较](https://skate-debug.github.io/polar-evidence-atlas/?collection=global-cold-seeps) · [Discussion comparison guide / 讨论比较指南](article/cold-seep-discussion-comparisons.md)
 
+[Sanya–Arctic voyage reading guide / 三亚至北极航次阅读指南](article/sanya-arctic-voyage-literature-guide.md) · [64-reference APA 7 reading set / 64 篇专题参考文献](references/arctic-voyage-apa7.md)
+
 Formerly **Polar Evidence Atlas**. The broader name covers the new South China Sea cold-seep collection alongside the original polar research. The existing repository URL and legacy explorer file remain available.
 
 An updateable, citation-first knowledge graph for:
@@ -47,23 +49,29 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `dist/global-cold-seep-evidence-profiles.md` and `references/global-cold-seep-curated-apa7.md` — comparison profiles and their APA 7 references.
 - `dist/global-cold-seep-literature.csv` and `dist/global-cold-seep-review-summary.md` — international discovery inventory and remaining review work.
 - `article/cold-seep-discussion-comparisons.md` — thematic SCS/international comparison guide with sampling and citation limits.
+- `config/arctic_voyage_reviewed.json` and `data/arctic_voyage_reviews.json` — 48 explicitly inspected bilingual voyage/seep packets, with sampling and publication dates, evidence access, citation limits and cruise provenance kept separate.
+- `data/arctic_voyage_candidates.json` — abstract-free five-year discovery queue; records overlap existing sources and never become claims automatically.
+- `dist/arctic-voyage-evidence-profiles.md`, `dist/arctic-voyage-review-summary.md` and `references/arctic-voyage-apa7.md` — detailed profiles, pending review/version work and a 64-reference reading set.
+- `article/sanya-arctic-voyage-literature-guide.md` — separates the documented 2025 Sanya voyage, the 2026 mission announcement and published results from other expeditions.
 
-The polar collection prioritizes 2024–2026 literature and retains older mechanistic baselines. The SCS collection covers a rolling ten-year window whose start remains 12 October 2016; this release extends the end to 5 November 2026 so papers first released after 12 October 2026 stay inside. Discovery uses first publication date; citations use the version-of-record bibliographic year. Global comparison studies enter the SCS collection only when SCS sampling is documented.
+The polar collection prioritizes recent literature and retains older mechanistic baselines. The new Arctic-voyage reading set prioritizes the five years from 9 November 2021 through 9 November 2026. The SCS cumulative discovery window remains 12 October 2016–5 November 2026; the international active window is now 9 November 2016–9 November 2026, with older baselines preserved in its archive. Discovery uses first publication date; citations use the version-of-record bibliographic year. Global comparison studies enter the SCS collection only when SCS sampling is documented.
 
 ## Current snapshot
 
-Source-review update: **5 November 2026** for the follow-on cold-seep bibliography. SCS discovery window: **12 October 2016–5 November 2026**; international discovery window: **13 October 2016–5 November 2026**.
+Arctic-voyage source-review update: **9 November 2026**. The current remote baseline was 406 sources; stale README counts from earlier agent updates have been reconciled against the data. Older review dates are preserved.
 
-- 373 unique curated source profiles: 72 polar papers, 179 SCS studies and 122 international comparison sources
-- 392 evidence claims, with every curated paper represented
-- 328 controlled concepts; exact generated node and edge totals are available in `dist/graph.json`
-- 311 unique SCS inventory DOI records with independently retrieved bibliographic metadata, including 9 labeled preprints and 3 correction notices; DOI records are not a count of independent studies
-- All 311 inventory records have a screening or review decision: 179 curated, 42 awaiting supporting source text, 68 screened as context, 12 excluded, 3 linked correction notices, and 7 awaiting publication-version checks
-- Of the 179 curated SCS profiles, 129 are limited to abstract evidence, 12 use only the verified bibliographic record, and 38 draw on inspected full-text passages; full-text passages do not imply every figure or supplement was reviewed
-- The international view contains 126 curated comparisons: 122 international sources and four shared SCS/global sources. Ninety-one are limited to an abstract, 12 use only the verified bibliographic record, and 23 use inspected full-text passages
-- 500 active international inventory DOI records, plus 18 archived historical baselines outside the rolling window: 108 curated in the active inventory, 336 awaiting source review, 55 awaiting version checks and one withdrawn preprint excluded from evidence
-- SCS/international active-inventory overlap is 17 DOIs: 311 + 500 − 17 = 794 unique active cold-seep inventory DOI records, with 18 additional archived baselines. This includes preprints and notices and is not an independent-study total
-- 165 inventory records have a provisional microbial-priority tag; thematic tags overlap and are not additive paper counts
+- **454 unique curated source records = 111 polar + 198 SCS + 145 international sources**. This batch adds 48 to the 406-source baseline; it does not add the 16 reused references again
+- **473 evidence claims = 425 pre-existing + 48 new**; all 406 pre-existing source records and 425 claims were preserved unchanged
+- 358 controlled concepts, including 25 documented expedition/program nodes; 825 graph nodes and 4,386 edges in this build
+- New Arctic packet access: 37 inspected full-text-passage profiles and 11 abstract-scoped profiles; 47 papers first published inside the recent five-year window and one older Scott Inlet baseline
+- 329 SCS inventory DOI records with retrieved metadata, including 9 labeled preprints and 3 correction notices; DOI records are not independent studies
+- SCS decisions: 198 curated, 41 awaiting supporting source text, 68 screened as context, 12 excluded, 3 linked notices and 7 awaiting version checks
+- SCS access: 143 abstract-scoped, 41 inspected full-text-passage profiles and 14 legacy bibliographic-only records. Bibliographic-only records must not be used as verified scientific-result evidence
+- The international view contains 150 curated records: 145 primary international sources plus five shared SCS/global sources, counted once in the atlas. Access: 103 abstract-scoped, 33 inspected full-text-passage profiles and 14 legacy bibliographic-only records
+- International inventory: 514 active DOI records and 20 archived baselines. Active decisions: 130 curated, 328 awaiting source review, 55 awaiting version checks and one withdrawn preprint excluded from evidence
+- SCS/international active overlap: 18 DOIs, so **329 + 514 − 18 = 825 unique active cold-seep inventory records**. This separate inventory total happens to equal the graph-node total; they are not the same objects
+- Focused Arctic discovery: 100 provisional DOI records, comprising 53 already represented in the atlas, 34 awaiting source review, 12 awaiting version checks and one linked preprint. These overlap the other inventories and cannot be added to their paper totals
+- 176 SCS inventory records have a provisional microbial-priority tag; thematic tags overlap and are not additive paper counts
 - Nine compartment labels, including explicit categories for unreported sampling medium, wood/organic substrates and terrestrial seep water/ice, and fifteen microbial/environmental themes, including mercury and methylmercury
 - The original polar queue remains separate: 161 screened current candidates, with 12 retained for verification, 10 background/methods references, 12 deferred, and 127 excluded
 - Across the polar current-and-archived review ledger, 27 retained candidates have verification packets: 14 full-text checked and promoted, 1 publisher page checked, and 12 DOI/abstract checked
@@ -106,6 +114,12 @@ make update-global-cold-seeps
 python3 scripts/curate_global_cold_seep_reviews.py
 make global-cold-seep-report
 
+# Discover Arctic marine expedition/seep candidates (no claim promotion).
+python3 scripts/update_arctic_voyage_candidates.py --until 2026-11-09 --refresh
+
+# Regenerate the existing Arctic evidence reading set without network access.
+make arctic-voyage-report
+
 # Independently refresh DOI metadata and regenerate the APA 7 inventory.
 python3 scripts/export_cold_seep_references.py --verify
 
@@ -145,6 +159,8 @@ International comparisons use `config/global_cold_seep_reviewed.json` and `scrip
 International records that age out of the moving window are retained in `data/public/global_cold_seep_archive.json`. Their reviewed profiles and decisions remain available for historical or mechanistic citation, while the active discovery inventory continues to satisfy the ten-year window. Expanding the window can restore archived records without changing IDs.
 
 Use `--review-date YYYY-MM-DD` when materializing newly inspected international packets. Existing source verification dates persist; explicitly change a packet's `reviewed_at` only after another evidence check.
+
+For the Arctic workflow, see the [voyage guide](article/sanya-arctic-voyage-literature-guide.md). `--prepare-global` copies only explicit inspected seep packets into the existing international workflow; it does not review search hits. Use the international materializer's repeated `--doi DOI` option for incremental promotion. `scripts/curate_arctic_voyage_reviews.py --materialize` creates the remaining polar records and links documented expedition nodes. `--refresh-owned` deliberately regenerates only this module's non-seep source/claim IDs; it must never be used as an automatic metadata refresh. Existing review dates persist unless an inspected packet explicitly supplies a new `reviewed_at`.
 
 Before committing an updated release, regenerate and check the rights-conscious public snapshots:
 

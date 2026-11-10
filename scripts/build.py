@@ -86,7 +86,7 @@ def bib_escape(value: str) -> str:
 
 
 def bibtex(source: dict, metadata: dict) -> str:
-    authors = " and ".join(author_name(author, family_first=True) for author in metadata.get("author", []))
+    authors = " and ".join("{" + author["literal"] + "}" if author.get("literal") else author_name(author, family_first=True) for author in metadata.get("author", []))
     journal = one(metadata.get("container-title"))
     fields = [
         ("author", authors),
@@ -116,6 +116,8 @@ def source_concept_edges(source: dict) -> list[tuple[str, str, str]]:
             values.append((source["id"], pole_id, "covers_pole"))
     for region in source.get("regions", []):
         values.append((source["id"], region, "covers_region"))
+    for expedition in source.get("expedition_ids", []):
+        values.append((source["id"], expedition, "uses_samples_or_observations_from"))
     for domain in source["domains"]:
         values.append((source["id"], "domain:" + re.sub(r"[^a-z0-9]+", "-", domain.lower()).strip("-"), "covers_domain"))
     for field, predicate in (
@@ -148,6 +150,8 @@ def main() -> int:
     seep_reviews = {item["doi"]: item for item in load(DATA / "cold_seep_reviews.json", {"reviews": []})["reviews"]}
     global_inventory = load(public_fallback("global_cold_seep_candidates.json"), {"candidates": []})
     global_reviews = {item["doi"]: item for item in load(DATA / "global_cold_seep_reviews.json", {"reviews": []})["reviews"]}
+    arctic_inventory = load(DATA / "arctic_voyage_candidates.json", {"candidates": []})
+    arctic_reviews = load(DATA / "arctic_voyage_reviews.json", {"reviews": []})
     current_candidate_ids = {candidate.get("id") for candidate in candidates_payload.get("candidates", [])}
     current_reviews = [
         review for review in candidate_reviews.get("reviews", [])
@@ -289,6 +293,17 @@ def main() -> int:
         "edges": edges,
         "i18n": translations,
         "taxonomy": taxonomy,
+        "arctic_voyage_summary": {
+            "as_of": arctic_inventory.get("as_of", ""),
+            "since": arctic_inventory.get("since", ""),
+            "until": arctic_inventory.get("until", ""),
+            "inventory_records": len(arctic_inventory.get("candidates", [])),
+            "review_counts": dict(Counter(item["status"] for item in arctic_inventory.get("candidates", []))),
+            "inspected_packets": len(arctic_reviews.get("reviews", [])),
+            "guide": "article/sanya-arctic-voyage-literature-guide.md",
+            "profiles": "dist/arctic-voyage-evidence-profiles.md",
+            "references": "references/arctic-voyage-apa7.md",
+        },
         "cold_seep_libraries": {"scs-cold-seeps": library(seep_inventory, seep_reviews), "global-cold-seeps": library(global_inventory, global_reviews)},
         "cold_seep_library": {
             "since": seep_inventory.get("since", ""),
@@ -314,7 +329,7 @@ def main() -> int:
             "since": candidates_payload.get("since", ""),
         },
         "stats": {
-            "discovery_records": len({item.get("doi") or item.get("id") for inventory in (candidates_payload, seep_inventory, global_inventory) for item in inventory.get("candidates", [])}),
+            "discovery_records": len({item.get("doi") or item.get("id") for inventory in (candidates_payload, seep_inventory, global_inventory, arctic_inventory) for item in inventory.get("candidates", [])}),
             "sources": len(sources),
             "claims": len(claims),
             "concepts": len(concepts),

@@ -1,0 +1,1277 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-09",
+  "recent_since": "2021-11-09",
+  "baseline_sources": 406,
+  "policy": "Only explicit inspected packets enter the graph. Voyage provenance, publication date, sample date and access level are separate. No paper in this batch is attributed directly to the Sanya voyage.",
+  "reviews": [
+    {
+      "doi": "10.1016/j.marenvres.2026.107959",
+      "source_id": "src:gcs-av-araon-smtz-genomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1016/j.marenvres.2026.107959",
+      "locator": "Abstract: site/depth contrasts and MAG metabolic interpretation.",
+      "first_publication_date": "2026-03-03",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional comparator; named cruise unresolved.",
+      "provenance_zh": "区域比较；具体航次待核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "ce4a2352b485295fb8da952f550b00a4ca0ada57df1b3ac9fc22c026e7f640f4"
+    },
+    {
+      "doi": "10.1007/s00300-024-03316-y",
+      "source_id": "src:gcs-av-cape-dyer-water-baseline",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00300-024-03316-y",
+      "locator": "Abstract; Materials and methods: Sample collection.",
+      "first_publication_date": "2024-10-16",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:hudson-cape-dyer-2018"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition, not the Sanya voyage.",
+      "provenance_zh": "其他北极调查，并非三亚出发航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "13cf269e08045be115afc2c31c4e8ceaad61cb2eed8a0a5917401400b442dd11"
+    },
+    {
+      "doi": "10.1016/j.dsr.2023.104156",
+      "source_id": "src:gcs-av-storbanken-transient-seep",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "publisher_abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
+      "locator": "Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.",
+      "first_publication_date": "2023-11",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:cage17-2"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition.",
+      "provenance_zh": "其他北极科考航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "c966bec06bd7d1f8d437329d399b33c369e5163424fc5d06b9e061d3b6b8e9de"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2020.143961",
+      "source_id": "src:gcs-av-scott-inlet-methane-microbiome",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1016/j.scitotenv.2020.143961",
+      "locator": "Abstract: summer-2018 sampling, methane distribution and pmoA/16S evidence.",
+      "first_publication_date": "2020-12-07",
+      "recent_window": false,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic field survey; exact cruise identifier not extracted.",
+      "provenance_zh": "其他北极现场调查；未提取具体航次编号。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3414a468dfb92af19c0a6cddb629b509a873739df01871cc2bacae105f7f5a7d"
+    },
+    {
+      "doi": "10.3390/microorganisms9112362",
+      "source_id": "src:gcs-av-barents-methane-sulfur-nitrogen",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC8625253",
+      "locator": "Abstract; sections 2.1 and 3.1: station design and seep identification.",
+      "first_publication_date": "2021-11-15",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:amk80-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition.",
+      "provenance_zh": "其他北极科考航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "4827ef89ebb9ec1d1592afbd826540b649b7407bb23c6eef239fe4d8e991c2a8"
+    },
+    {
+      "doi": "10.1111/gbi.12618",
+      "source_id": "src:gcs-av-laptev-thermospore-dispersal",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1111/gbi.12618",
+      "locator": "Abstract: heated seep/reference sediments and thermospore interpretation.",
+      "first_publication_date": "2024-09-01",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional comparator; cruise unresolved.",
+      "provenance_zh": "区域比较；航次待核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "c08377683753ab93e389e3918b9519eb4dfba90c9892fdcc8b097940d0113146"
+    },
+    {
+      "doi": "10.1038/s43247-026-03222-7",
+      "source_id": "src:gcs-av-laptev-triple-isotope-sources",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "methane-geochemistry",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03222-7",
+      "locator": "Abstract; Results and discussion: elevated methane and radiocarbon signatures; Figure 2 sampling years.",
+      "first_publication_date": "2026-01-30",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Four other Arctic expeditions; specific cruise codes not extracted.",
+      "provenance_zh": "其他四次北极科考；未提取具体航次代码。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "f14fce6c1f998561022b2b8354327cf634627eaa3b6d011195b994d40db46df5"
+    },
+    {
+      "doi": "10.1002/lno.70299",
+      "source_id": "src:av-western-arctic-methane-balance",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "methane-geochemistry",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70299",
+      "locator": "Abstract; Materials and methods: Sample collection.",
+      "first_publication_date": "2025-12-16",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Western Arctic cruise in 2024; vessel/CHINARE number not established by inspected passages.",
+      "provenance_zh": "2024 年西北冰洋航次；所核查段落未确定船名或 CHINARE 序号。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "ee3156680c85ac49c6466b09a2b229b3f1d11fac47d3c837c6a7888086fc994f"
+    },
+    {
+      "doi": "10.1038/s41467-022-28129-7",
+      "source_id": "src:gcs-av-langseth-fossil-seep-sponges",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-legacy",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC8826442",
+      "locator": "Abstract; Methods: Sample collection; Discussion: sponges associated with fossil seep detritus.",
+      "first_publication_date": "2022-02-08",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps101"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Central Arctic expedition; extinct-seep context.",
+      "provenance_zh": "其他中央北极航次；古冷泉背景。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "e27442c847ba0962470676552747445b6cc0eeb52597e99676ed0b980da67607"
+    },
+    {
+      "doi": "10.1038/s41598-026-41798-4",
+      "source_id": "src:av-schulz-in-situ-sponge-fluxes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "benthic-functions",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12949020",
+      "locator": "Abstract; In-situ incubations: design and control limitations.",
+      "first_publication_date": "2026-02-26",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:go-sars-schulz-2017"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; non-seep benthic comparator.",
+      "provenance_zh": "其他北极航次；非冷泉底栖比较。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "fc3fb5ff3e2639526b67f2be60c55780560b0752e99be919bf6bd460987df960"
+    },
+    {
+      "doi": "10.1038/s41467-026-77384-5",
+      "source_id": "src:av-arctic-vent-biofilm-biosynthesis",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13635244",
+      "locator": "Abstract; Methods: Sampling sites and collection.",
+      "first_publication_date": "2026-09-03",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic hydrothermal campaigns on RV G.O. Sars, not the Sanya voyage.",
+      "provenance_zh": "G.O. Sars 号其他北极热液调查，并非三亚出发航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "2257e00a003ad8ae860334c4df11c3037bb0373fab95bf7e705e6edb50d7b2aa"
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1473822",
+      "source_id": "src:av-gakkel-plume-chemoautotrophy",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11484012",
+      "locator": "Abstract; Results: Identification of active vent fields and Hydrogen consumption in the plumes.",
+      "first_publication_date": "2024-10-03",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps86",
+        "expedition:polarstern-ps101"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expeditions; hydrothermal comparator with possible shared data across papers.",
+      "provenance_zh": "其他北极航次；热液比较，与相关论文可能共享数据。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "0778da2099e575bf2acf251a203b7ac888ee0d1d011f5a962d7d664d3e809314"
+    },
+    {
+      "doi": "10.3390/biology14081036",
+      "source_id": "src:av-gakkel-85e-heterotrophs",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12383903",
+      "locator": "Abstract; sections 2.1–2.2; Discussion 4.2.",
+      "first_publication_date": "2025-08-12",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:jasmine-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Chinese Arctic expedition; distinct vessel and year.",
+      "provenance_zh": "其他中国北极航次；船舶与年份不同。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "6990231775ebf5595b1be94cbc6e85763c403b48d13c2bf7169ada0902185cae"
+    },
+    {
+      "doi": "10.1128/mra.00121-24",
+      "source_id": "src:av-gakkel-sup05-genome-resource",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11008202",
+      "locator": "Abstract; Announcement; Data availability.",
+      "first_publication_date": "2024-03-08",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Linked Arctic plume resource; avoid double-counting related samples.",
+      "provenance_zh": "北极羽状体配套资源；避免重复计算相关样品。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "a7deeabc1a2133ae1292384bc5430a41b59fa91b2bb7b39e14310c58d8cf16a5"
+    },
+    {
+      "doi": "10.1038/s41467-022-34014-0",
+      "source_id": "src:av-aurora-geochemical-setting",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-setting",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC9622739",
+      "locator": "Abstract; Methods: Hydrothermal plume sampling and analyses.",
+      "first_publication_date": "2022-10-31",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps86"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; hydrothermal geological comparator.",
+      "provenance_zh": "其他北极航次；热液地质比较。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3d4ec215e2ffbfe38499dc817674d567c4f1ec173b5df26c4566e8241359666c"
+    },
+    {
+      "doi": "10.5670/oceanog.2023.103",
+      "source_id": "src:av-hacon21-under-ice-rov",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "expedition-methods",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
+      "locator": "Publisher-deposited abstract: 2021 ROV operations and Aurora field description.",
+      "first_publication_date": "2022-11-28",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic ROV expedition, not manned Sanya sampling.",
+      "provenance_zh": "其他北极 ROV 航次，非三亚载人采样。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "13441a4c79e636eaa706765666e2c3a89092e1703dbdbd220354f56570f4538b"
+    },
+    {
+      "doi": "10.1029/2024gc012016",
+      "source_id": "src:av-aurora-plume-dispersal",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-setting",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1029/2024gc012016",
+      "locator": "Abstract: plume dimensions and tracers.",
+      "first_publication_date": "2025-08",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic hydrothermal study; cruise unresolved.",
+      "provenance_zh": "其他北极热液研究；航次待核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "87be1a047bc2a7ef780e47e1d127df87db05a3dcb67c9c8989807fc667fce9f2"
+    },
+    {
+      "doi": "10.1080/17445647.2024.2404878",
+      "source_id": "src:av-aurora-nui-3d-mapping",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "expedition-methods",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1080/17445647.2024.2404878",
+      "locator": "Abstract; section 1.1 Aurora vent field: 2023 NUI/PS137 context.",
+      "first_publication_date": "2024-09-24",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps137"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; unmanned vehicle study.",
+      "provenance_zh": "其他北极航次；无人航行器研究。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "758baf9a2e9d4afe62892ba5d38052421e1a9ae13bb513c9b0b65fd2bce5fe51"
+    },
+    {
+      "doi": "10.1029/2025gc012799",
+      "source_id": "src:av-aurora-seismic-controls-2026",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-setting",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1029/2025gc012799",
+      "locator": "Abstract: PS137 design and interpretation.",
+      "first_publication_date": "2026-10",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps137"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition documented in the abstract.",
+      "provenance_zh": "摘要记录的其他北极航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "b51f9876b964a7aefc718dce9ece0519b073736d88344a923d58ddfd6fbf92b4"
+    },
+    {
+      "doi": "10.1038/s41467-026-78082-y",
+      "source_id": "src:av-canada-basin-acetone-carboxylation",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13714315",
+      "locator": "Abstract; Results: acetone growth and gene expression; Joint Ocean Ice Study sample collection paragraph.",
+      "first_publication_date": "2026-09-26",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:jois-2017-2023"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic multi-cruise program.",
+      "provenance_zh": "其他北极多航次计划。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "7016a787e40f95fcd81387bc9edc1ba9eefab5fa8b35fe6827dff9030cbd8b86"
+    },
+    {
+      "doi": "10.1128/spectrum.00517-25",
+      "source_id": "src:av-chinare9-japan-arctic-transect",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12211067",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "first_publication_date": "2025-05-30",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:chinare9-2018"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Chinese Arctic expedition; not Tansuo-3.",
+      "provenance_zh": "其他中国北极航次，非探索三号。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "6215d3c39875e3d1d2f3d2de76aab35fbf18d5be3a4b1d7a51ccbf0b7c6ea287"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1312419",
+      "source_id": "src:av-chinare7-bering-chukchi-sediments",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10803617",
+      "locator": "Abstract; Methods: Sample collection.",
+      "first_publication_date": "2024-01-09",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:chinare7-2016"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Chinese Arctic expedition; sediment background.",
+      "provenance_zh": "其他中国北极航次；沉积物背景。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "0572959df0cedfbc59a74a0db17f80d45c65b694ab1395202936fbb94c7b435b"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.881048",
+      "source_id": "src:av-chinare-ciliate-water-masses",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC9221986",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "first_publication_date": "2022-06-09",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:chinare7-2016",
+        "expedition:chinare10-2019"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Two other Chinese Arctic expeditions with distinct vessels.",
+      "provenance_zh": "两次其他中国北极航次，船舶不同。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "a3bc81adf2651df9c658288d270650a1f5041e839cc59d2c1c48c974bb5b7e63"
+    },
+    {
+      "doi": "10.1128/aem.01806-21",
+      "source_id": "src:av-kongsfjord-cultured-dmsp",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "microbial-functions",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC8788697",
+      "locator": "Abstract: growth and DMS/MT production.",
+      "first_publication_date": "2021-11-17",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional mechanism comparator; Sanya linkage unverified.",
+      "provenance_zh": "区域机制比较；三亚联系未核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "b77ec84cdba3281c4fc114ec320ae1bb0581da535c9d3050087a8f0def4318b2"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf007",
+      "source_id": "src:av-north-water-shotgun-flexibility",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11847657",
+      "locator": "Abstract; Methods: Field sampling; Results: Environmental setting.",
+      "first_publication_date": "2025-01-21",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:arcticnet-2017-2018"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition program.",
+      "provenance_zh": "其他北极航次计划。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "aaf9f9a32ed0c55494823570153b6e38836908d6d5d4dfb65495f1837bbcf580"
+    },
+    {
+      "doi": "10.1128/mbio.01555-25",
+      "source_id": "src:av-arctic-isolate-genomic-adaptation",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12421898",
+      "locator": "Abstract; Methods: Sample collection.",
+      "first_publication_date": "2025-08-18",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:kph-2023007008"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; linked to the 34-genome resource.",
+      "provenance_zh": "其他北极航次；与 34 基因组资源关联。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "e267ce056e4efd2fe482fc90bceb59cc8544efde25cdb25cc928cb9638f302ca"
+    },
+    {
+      "doi": "10.1128/mra.00158-25",
+      "source_id": "src:av-arctic-34-closed-genomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12509534",
+      "locator": "Abstract; Announcement; Acknowledgments: cruise 2023007008.",
+      "first_publication_date": "2025-08-25",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:kph-2023007008"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Companion resource from the same Arctic culture collection.",
+      "provenance_zh": "同一北极培养库的配套资源。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3098a0fb20a2a48ddbd97168f0e17e93d2395246267c95e6d11d9a7be66af78a"
+    },
+    {
+      "doi": "10.1128/spectrum.01291-25",
+      "source_id": "src:av-ao2022-ice-horizon-functions",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12584769",
+      "locator": "Abstract; Methods: ice cores and DNA/metagenome sequencing.",
+      "first_publication_date": "2025-10-08",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:ao2022"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; ice-layer comparator.",
+      "provenance_zh": "其他北极航次；海冰分层比较。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "cc5e3220bd22fb6983efabaaa5aae39af0d62f3f79bac9222a8dd2f5ec67417c"
+    },
+    {
+      "doi": "10.1111/1758-2229.70173",
+      "source_id": "src:av-sas-bathypelagic-nitrogen-potential",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12410090",
+      "locator": "Abstract; Methods: Study regions and sampling.",
+      "first_publication_date": "2025-10-01",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:sas-oden-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expedition; potential assay.",
+      "provenance_zh": "其他北极航次；潜力实验。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "35a71574dcfde00efc8a64da9c0571bb0194ed5833f35db1346f716194a4779e"
+    },
+    {
+      "doi": "10.1038/s41467-026-75354-5",
+      "source_id": "src:av-barents-particle-diazotroph-rates",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13478305",
+      "locator": "Abstract; Methods: Particle sampling.",
+      "first_publication_date": "2026-07-08",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:discovery-dy167-2023"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic GEOTRACES expedition.",
+      "provenance_zh": "其他北极 GEOTRACES 航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "c07af10a578adb717dca1b597b905905ace8b3cae17750fef6ab41d104136fa3"
+    },
+    {
+      "doi": "10.1111/1758-2229.70372",
+      "source_id": "src:av-pacific-arctic-sediment-ice-diazotrophs",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13238701",
+      "locator": "Abstract; Methods: sea ice and seawater around Pt. Barrow.",
+      "first_publication_date": "2026-06-01",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic coastal campaign, not an ocean-crossing cruise.",
+      "provenance_zh": "其他北极沿岸调查，非跨洋航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "533d71c06c0b1c5d1bb8b6efbdb43218a9895c98401505e5be549d7d7db4f324"
+    },
+    {
+      "doi": "10.1002/lno.70125",
+      "source_id": "src:av-mosaic-oxygen-community-prediction",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1002/lno.70125",
+      "locator": "Abstract: paired observations and predictive modeling.",
+      "first_publication_date": "2025-07-03",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic drift expedition.",
+      "provenance_zh": "其他北极漂流航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "8a335b93755ae54d3f9bf96f2ccbbfa514aafac47cb0e440759f18b871a797d8"
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1786397",
+      "source_id": "src:av-mosaic-functional-ecotypes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13224340",
+      "locator": "Abstract; Methods: Sample selection and collection.",
+      "first_publication_date": "2026-05-18",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic drift; related datasets are not independent replications.",
+      "provenance_zh": "其他北极漂流；关联数据集不是独立重复。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3c69beeb48cddc671fdcdf5b0d37ff6722d2876b32a9b6e252e500e5e6f13e3c"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf075",
+      "source_id": "src:av-green-edge-under-ice-eukaryotes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12121357",
+      "locator": "Abstract; Methods: Study area and sample collection.",
+      "first_publication_date": "2025-01-01",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:green-edge-2016"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic ice camp, not a ship transect.",
+      "provenance_zh": "其他北极冰站，非船舶断面。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "9061ad8f2ae9298b54fda2ff5c896886ce1b32fdfd54a672b96b2d36138c2455"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1213718",
+      "source_id": "src:av-nansen-legacy-seasonal-prokaryotes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10360405",
+      "locator": "Abstract; section 2.1: Sampling and environmental parameters.",
+      "first_publication_date": "2023-07-07",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:nansen-legacy-seasonal-2019-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic multi-season expeditions.",
+      "provenance_zh": "其他北极多季节航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "9a2a77eea9e6a057593c2c2e2721d775535b4c6080cb8e85062fc0433b068435"
+    },
+    {
+      "doi": "10.1128/spectrum.02115-22",
+      "source_id": "src:av-lena-laptev-salinity-networks",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10100684",
+      "locator": "Abstract; Methods: Sample collection.",
+      "first_publication_date": "2023-02-06",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic transect; cruise unresolved.",
+      "provenance_zh": "其他北极断面；航次待核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "824eb3e162eb31783b92d100a8a4175bee5694c85ccad5be323d4aab797c9b19"
+    },
+    {
+      "doi": "10.1093/ismeco/ycad004",
+      "source_id": "src:av-canada-basin-nine-year-microbiome",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10809757",
+      "locator": "Abstract; Acknowledgements: BGEP and Louis S. St-Laurent sampling.",
+      "first_publication_date": "2024-01-10",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:bgep-2004-2012"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other repeated Arctic cruises; historical observations.",
+      "provenance_zh": "其他北极重复航次；历史观测。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "0af563ab7467985cf09f0d621a1f9805e05628ab4b0104b290199e893d2f1f70"
+    },
+    {
+      "doi": "10.1038/s41467-024-51636-8",
+      "source_id": "src:av-mosaic-low-light-photosynthesis",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11375000",
+      "locator": "Abstract; Methods: study period, water-column and sea-ice sampling.",
+      "first_publication_date": "2024-09-04",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic drift expedition.",
+      "provenance_zh": "其他北极漂流航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3269e361dbaf8c46d1d840fa4c9ec939243ec0d1a774b70da26b0e2e7e284c6c"
+    },
+    {
+      "doi": "10.1038/s43247-025-02782-4",
+      "source_id": "src:av-sas-atwaice-nitrogen-fixation",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12537486",
+      "locator": "Abstract; Methods: Study regions; Results: separate cruise analyses.",
+      "first_publication_date": "2025-10-20",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:sas-oden-2021",
+        "expedition:polarstern-ps131-2022"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Two other Arctic expeditions, not repeated Sanya voyages.",
+      "provenance_zh": "其他两次北极航次，非三亚重复航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "66cf6bf55ce6187121570c5b2f9a31fae73cabe853a21eea901cc442cec34bf1"
+    },
+    {
+      "doi": "10.1038/s41467-025-65285-y",
+      "source_id": "src:av-arctic-biological-pump-regimes",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "oceanographic-context",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12644881",
+      "locator": "Abstract; Methods: Data sources and processing.",
+      "first_publication_date": "2025-11-24",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Multi-cruise synthesis; 193 cruise records are not 193 new curated papers or Sanya voyages.",
+      "provenance_zh": "多航次综合；193 份航次记录不是 193 篇新增精选论文，也非三亚航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "f485dd5751dda4b3df3c56e2710bd0269c483bd1c52d4acae651d4a3f4a6a7df"
+    },
+    {
+      "doi": "10.1038/s41467-023-41960-w",
+      "source_id": "src:av-sas-atlantic-pacific-biogeochemistry",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "oceanographic-context",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10622542",
+      "locator": "Abstract; Methods: Ship-based sampling campaign in 2020.",
+      "first_publication_date": "2023-11-02",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:sas-multiship-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other coordinated Arctic expeditions.",
+      "provenance_zh": "其他北极协同航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "0a44b51626ceebb1464a2b42237bcd4bec73d979edef7987abaf2e1325f52326"
+    },
+    {
+      "doi": "10.1038/s41467-024-54733-w",
+      "source_id": "src:av-pacific-arctic-wind-mixing",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "oceanographic-context",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11607310",
+      "locator": "Abstract; Data availability: multi-cruise sources, including CHINARE/Mirai/Araon.",
+      "first_publication_date": "2024-11-29",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Historical multi-cruise synthesis, not direct Sanya sampling.",
+      "provenance_zh": "历史多航次综合，非直接三亚采样。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "347281253951f3e26aeff9c48f6af98cd33df599de3e3e13dfe518651c07cbd7"
+    },
+    {
+      "doi": "10.3934/microbiol.2025041",
+      "source_id": "src:av-cassandra-greenland-cell-activity",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "microbial-functions",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12782940",
+      "locator": "Abstract; Methods: Sampling area and activities.",
+      "first_publication_date": "2025-12-11",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:cassandra-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic transect expedition.",
+      "provenance_zh": "其他北极断面航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "e0726ec5e7f416782ea8b5b265ec52055cd101f879bebe49f2eb4d183a307cdb"
+    },
+    {
+      "doi": "10.1038/s41467-024-55221-x",
+      "source_id": "src:av-hausgarten-pelagic-benthic-edna",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "carbon-export",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11747630",
+      "locator": "Abstract; Methods: Collection and treatment of pelagic and benthic samples.",
+      "first_publication_date": "2025-01-20",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:hausgarten-2000-2018"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic repeated expeditions/observatory.",
+      "provenance_zh": "其他北极重复航次及观测站。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "d41ffe4d5fad474822f6d992f923aa59b4d4e9190264714d05360bdaf9351d54"
+    },
+    {
+      "doi": "10.1128/mra.00638-26",
+      "source_id": "src:av-chinare12-allohahella-genome",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13689463",
+      "locator": "Abstract; Announcement: source, CHINARE-12 and culture conditions.",
+      "first_publication_date": "2026-09-21",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:jasmine-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Chinese Arctic expedition, not Tansuo-3.",
+      "provenance_zh": "其他中国北极航次，非探索三号。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "cc0b37643d6dff024aa9b1c9c3c18e5ba3269c3443c2b80c324859745b6d26f8"
+    },
+    {
+      "doi": "10.1038/s41564-023-01342-w",
+      "source_id": "src:av-gakkel-hydrogenotrophic-sulfurimonas",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10066037",
+      "locator": "Abstract; Methods: Sample collection.",
+      "first_publication_date": "2023-03-09",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps86",
+        "expedition:polarstern-ps101"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic expeditions plus an explicitly non-Arctic comparison.",
+      "provenance_zh": "其他北极航次，并包含明确的非北极比较。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "dd8596ef5f7baae76004253db5be36bb00d5cc9f8c1edeb7bf6d7e3294471245"
+    },
+    {
+      "doi": "10.5194/bg-19-2101-2022",
+      "source_id": "src:av-aurora-dom-water-column",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "hydrothermal-setting",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
+      "locator": "Abstract: six hydrocasts and plume/background DOM differences.",
+      "first_publication_date": "2022-04-20",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Other Arctic hydrothermal survey.",
+      "provenance_zh": "其他北极热液调查。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "5f118b61587a9db3dea8e4b05942c907ec1f7b809371d57156a0dd6ba58c0c82"
+    },
+    {
+      "doi": "10.5194/bg-19-3897-2022",
+      "source_id": "src:gcs-av-storfjord-foraminifer-feeding-test",
+      "status": "curated",
+      "reviewed_at": "2026-11-09",
+      "category": "seep-microbiology",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.5194/bg-19-3897-2022",
+      "locator": "Abstract: feeding assay, TEM findings and unconfirmed methanotroph identity.",
+      "first_publication_date": "2022-08-30",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional Arctic seep experiment; cruise unresolved.",
+      "provenance_zh": "区域北极冷泉实验；航次待核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-09",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "36205392c10a947012489b8daf4ce733cbf2b087ed83bbd00696e9f4288f6317"
+    }
+  ]
+}

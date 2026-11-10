@@ -2144,6 +2144,180 @@
       "schema:description": "Named comparison area; exact stations and sample scope follow each source."
     },
     {
+      "@id": "habitat:hydrothermal-plume",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Hydrothermal plume",
+      "schema:description": "Water influenced by hydrothermal discharge; not automatically a methane-driven cold seep."
+    },
+    {
+      "@id": "habitat:hydrothermal-biofilm",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Hydrothermal biofilm and vent substrate",
+      "schema:description": "Biofilms and associated substrates at hydrothermal vents, distinct from cold-seep sediments."
+    },
+    {
+      "@id": "method:microscopy",
+      "@type": "pkg:Method",
+      "rdfs:label": "Microscopy and cell imaging",
+      "schema:description": "Study-specific optical or electron microscopy; morphology alone does not establish a metabolic pathway."
+    },
+    {
+      "@id": "method:viability-staining",
+      "@type": "pkg:Method",
+      "rdfs:label": "Cell viability and respiratory staining",
+      "schema:description": "Operational membrane-integrity or dye-reduction measurements; assay limitations remain source-specific."
+    },
+    {
+      "@id": "expedition:chinare10-2019",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CHINARE-10, 2019",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xiangyanghong 01. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:polarstern-ps131-2022",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Polarstern PS131 / ATWAICE, 2022",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:hudson-cape-dyer-2018",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Hudson Cape Dyer survey, 2018",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Hudson. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:cage17-2",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CAGE17-2, 2017",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Helmer Hanssen. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:amk80-2020",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Akademik Mstislav Keldysh cruise 80, 2020",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Akademik Mstislav Keldysh. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:polarstern-ps101",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Polarstern PS101, 2016",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:go-sars-schulz-2017",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "G.O. Sars Schulz Bank cruise, 2017",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV G.O. Sars. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:jasmine-2021",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "JASMInE / CHINARE-12, 2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong 2. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:polarstern-ps86",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Polarstern PS86, 2014",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:polarstern-ps137",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Polarstern PS137, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:jois-2017-2023",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Joint Ocean Ice Study sampling, 2017–2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:chinare9-2018",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CHINARE-9, 2018",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:chinare7-2016",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CHINARE-7, 2016",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Xuelong. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:arcticnet-2017-2018",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ArcticNet Amundsen campaigns, 2017–2018",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Amundsen. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:kph-2023007008",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Kronprins Haakon cruise 2023007008, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ao2022",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Arctic Ocean AO2022 expedition",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:sas-oden-2021",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Synoptic Arctic Survey Oden, 2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IB Oden. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:discovery-dy167-2023",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Discovery DY167 / N-ARC GEOTRACES GApr19, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RRS Discovery. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:mosaic-2019-2020",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "MOSAiC drift expedition, 2019–2020",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:green-edge-2016",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Green Edge ice camp, 2016",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:nansen-legacy-seasonal-2019-2021",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Nansen Legacy seasonal cruises, 2019–2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:bgep-2004-2012",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Beaufort Gyre Exploration / JOIS, 2004–2012",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Louis S. St-Laurent. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:sas-multiship-2020",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Western Arctic coordinated surveys, 2020",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:cassandra-2021",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CASSANDRA cruise, 2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Laura Bassi. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:hausgarten-2000-2018",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "HAUSGARTEN observation/cruise series, 2000–2018",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
       "@id": "domain:antarctic-prokaryotes",
       "@type": "pkg:Domain",
       "rdfs:label": "Antarctic prokaryotes",
@@ -5468,6 +5642,390 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.1029/2025gb008735",
       "schema:sameAs": "https://doi.org/10.1029/2025gb008735"
+    },
+    {
+      "@id": "src:gcs-av-araon-smtz-genomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1016/j.marenvres.2026.107959",
+      "schema:sameAs": "https://doi.org/10.1016/j.marenvres.2026.107959"
+    },
+    {
+      "@id": "src:gcs-av-cape-dyer-water-baseline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1007/s00300-024-03316-y",
+      "schema:sameAs": "https://doi.org/10.1007/s00300-024-03316-y"
+    },
+    {
+      "@id": "src:gcs-av-storbanken-transient-seep",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Implications of transient methane flux on associated biological communities in high-arctic seep habitats, Storbanken, Norwegian Barents Sea",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1016/j.dsr.2023.104156",
+      "schema:sameAs": "https://doi.org/10.1016/j.dsr.2023.104156"
+    },
+    {
+      "@id": "src:gcs-av-scott-inlet-methane-microbiome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization of marine microbial communities around an Arctic seabed hydrocarbon seep at Scott Inlet, Baffin Bay",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1016/j.scitotenv.2020.143961",
+      "schema:sameAs": "https://doi.org/10.1016/j.scitotenv.2020.143961"
+    },
+    {
+      "@id": "src:gcs-av-barents-methane-sulfur-nitrogen",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.3390/microorganisms9112362",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms9112362"
+    },
+    {
+      "@id": "src:gcs-av-laptev-thermospore-dispersal",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A Spatially Restricted Distribution of Thermophilic Endospores in Laptev Sea Shelf Sediments Suggests a Limited Dispersal by Local Geofluids",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1111/gbi.12618",
+      "schema:sameAs": "https://doi.org/10.1111/gbi.12618"
+    },
+    {
+      "@id": "src:gcs-av-laptev-triple-isotope-sources",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s43247-026-03222-7",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-026-03222-7"
+    },
+    {
+      "@id": "src:gcs-av-langseth-fossil-seep-sponges",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-28129-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-28129-7"
+    },
+    {
+      "@id": "src:gcs-av-storfjord-foraminifer-feeding-test",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.5194/bg-19-3897-2022",
+      "schema:sameAs": "https://doi.org/10.5194/bg-19-3897-2022"
+    },
+    {
+      "@id": "src:av-western-arctic-methane-balance",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Stable carbon isotopes of methane reveal that the central Arctic Ocean is a potential sink of atmospheric methane",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1002/lno.70299",
+      "schema:sameAs": "https://doi.org/10.1002/lno.70299"
+    },
+    {
+      "@id": "src:av-schulz-in-situ-sponge-fluxes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Unveiling in situ oxygen, carbon and nutrient cycling of a sponge-driven biological hotspot in the arctic",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-41798-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-41798-4"
+    },
+    {
+      "@id": "src:av-arctic-vent-biofilm-biosynthesis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diverse biosynthetic pathways in Arctic hydrothermal biofilms",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-77384-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-77384-5"
+    },
+    {
+      "@id": "src:av-gakkel-plume-chemoautotrophy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Hydrothermal vents supporting persistent plumes and microbial chemoautotrophy at Gakkel Ridge (Arctic Ocean)",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fmicb.2024.1473822",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2024.1473822"
+    },
+    {
+      "@id": "src:av-gakkel-85e-heterotrophs",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High-Abundance Heterotrophic Bacteria Inhabit the 85° E Hydrothermal Plume of the Explosive Volcanic Zone at Gakkel Ridge, Arctic Ocean",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3390/biology14081036",
+      "schema:sameAs": "https://doi.org/10.3390/biology14081036"
+    },
+    {
+      "@id": "src:av-gakkel-sup05-genome-resource",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High-quality draft genome of Gammaproteobacterial SUP05 cluster from non-buoyant hydrothermal plumes of ultraslow spreading Gakkel Ridge (Central Arctic Ocean)",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1128/mra.00121-24",
+      "schema:sameAs": "https://doi.org/10.1128/mra.00121-24"
+    },
+    {
+      "@id": "src:av-aurora-geochemical-setting",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Volcanically hosted venting with indications of ultramafic influence at Aurora hydrothermal field on Gakkel Ridge",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-34014-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-34014-0"
+    },
+    {
+      "@id": "src:av-hacon21-under-ice-rov",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Hot Vents Beneath an Icy Ocean: The Aurora Vent Field, Gakkel Ridge, Revealed",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.5670/oceanog.2023.103",
+      "schema:sameAs": "https://doi.org/10.5670/oceanog.2023.103"
+    },
+    {
+      "@id": "src:av-aurora-plume-dispersal",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Properties and Dispersal of a Hydrothermal Plume in a Weakly Stratified Under‐Ice Environment",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1029/2024gc012016",
+      "schema:sameAs": "https://doi.org/10.1029/2024gc012016"
+    },
+    {
+      "@id": "src:av-aurora-nui-3d-mapping",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High-resolution bathymetry coupled with 3D models of hydrothermal vents from opportunistically-acquired imagery: Aurora vent field, Arctic Ocean",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1080/17445647.2024.2404878",
+      "schema:sameAs": "https://doi.org/10.1080/17445647.2024.2404878"
+    },
+    {
+      "@id": "src:av-aurora-seismic-controls-2026",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Aurora Vent Field at the Transition From Magmatic Accretion to Tectonic Extension on Gakkel Ridge: Constraints From Microseismicity and Aeromagnetic Observations",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1029/2025gc012799",
+      "schema:sameAs": "https://doi.org/10.1029/2025gc012799"
+    },
+    {
+      "@id": "src:av-canada-basin-acetone-carboxylation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Evidence of an acetone carboxylation pathway in photoheterotrophic bacteria from the Arctic Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-78082-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-78082-y"
+    },
+    {
+      "@id": "src:av-chinare9-japan-arctic-transect",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Underlying mechanisms of spatial distribution of prokaryotic community in surface seawater from Arctic Ocean to the Sea of Japan",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/spectrum.00517-25",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.00517-25"
+    },
+    {
+      "@id": "src:av-chinare7-bering-chukchi-sediments",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Community structure and association network of prokaryotic community in surface sediments from the Bering-Chukchi shelf and adjacent sea areas",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fmicb.2023.1312419",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2023.1312419"
+    },
+    {
+      "@id": "src:av-chinare-ciliate-water-masses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Hydrographic Feature Variation Caused Pronounced Differences in Planktonic Ciliate Community in the Pacific Arctic Region in the Summer of 2016 and 2019",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.881048",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.881048"
+    },
+    {
+      "@id": "src:av-kongsfjord-cultured-dmsp",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Novel Insights into Dimethylsulfoniopropionate Catabolism by Cultivable Bacteria in the Arctic Kongsfjorden",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/aem.01806-21",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01806-21"
+    },
+    {
+      "@id": "src:av-north-water-shotgun-flexibility",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shotgun metagenomics reveals the flexibility and diversity of Arctic marine microbiomes",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismeco/ycaf007",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycaf007"
+    },
+    {
+      "@id": "src:av-arctic-isolate-genomic-adaptation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic diversity and adaptation in Arctic marine bacteria",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/mbio.01555-25",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.01555-25"
+    },
+    {
+      "@id": "src:av-arctic-34-closed-genomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Complete genome sequences of 34 Arctic marine bacteria",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/mra.00158-25",
+      "schema:sameAs": "https://doi.org/10.1128/mra.00158-25"
+    },
+    {
+      "@id": "src:av-ao2022-ice-horizon-functions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distinct bacterial community structures with abundant carbon degradation and sulfur metabolisms found in different sea-ice types from the Central Arctic Ocean",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/spectrum.01291-25",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.01291-25"
+    },
+    {
+      "@id": "src:av-sas-bathypelagic-nitrogen-potential",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nitrogen Fixation Potential in Bathypelagic Sediment of the Ice‐Covered Arctic Ocean Revealed Through Long‐Term Stable Isotope Incubations",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1111/1758-2229.70173",
+      "schema:sameAs": "https://doi.org/10.1111/1758-2229.70173"
+    },
+    {
+      "@id": "src:av-barents-particle-diazotroph-rates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Particle-associated diazotrophs drive nitrogen fixation in Arctic subsurface waters of the Barents Sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-75354-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-75354-5"
+    },
+    {
+      "@id": "src:av-pacific-arctic-sediment-ice-diazotrophs",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sediments as Potential Sources of Non‐Cyanobacterial Diazotrophs in Arctic Sea Ice and Seawater",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/1758-2229.70372",
+      "schema:sameAs": "https://doi.org/10.1111/1758-2229.70372"
+    },
+    {
+      "@id": "src:av-mosaic-oxygen-community-prediction",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Predictive links between microbial communities and biological oxygen utilization in the Arctic Ocean",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1002/lno.70125",
+      "schema:sameAs": "https://doi.org/10.1002/lno.70125"
+    },
+    {
+      "@id": "src:av-mosaic-functional-ecotypes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "From microbial diversity to functional potential using dimensionality reduction",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1786397",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1786397"
+    },
+    {
+      "@id": "src:av-green-edge-under-ice-eukaryotes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Temporal dynamics and biogeography of sympagic and planktonic photosynthetic microbial eukaryotes during the under-ice Arctic bloom",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismeco/ycaf075",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycaf075"
+    },
+    {
+      "@id": "src:av-nansen-legacy-seasonal-prokaryotes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonality of the bacterial and archaeal community composition of the Northern Barents Sea",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmicb.2023.1213718",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2023.1213718"
+    },
+    {
+      "@id": "src:av-lena-laptev-salinity-networks",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Assembly and Network Stability of Planktonic Microorganisms under the Influence of Salinity Gradient: an Arctic Case Study from the Lena River Estuary to the Laptev Sea",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1128/spectrum.02115-22",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.02115-22"
+    },
+    {
+      "@id": "src:av-canada-basin-nine-year-microbiome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A multiyear time series (2004–2012) of bacterial and archaeal community dynamics in a changing Arctic Ocean",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismeco/ycad004",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycad004"
+    },
+    {
+      "@id": "src:av-mosaic-low-light-photosynthesis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-51636-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-51636-8"
+    },
+    {
+      "@id": "src:av-sas-atwaice-nitrogen-fixation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nitrogen fixation under declining Arctic sea ice",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s43247-025-02782-4",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-025-02782-4"
+    },
+    {
+      "@id": "src:av-arctic-biological-pump-regimes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sea Ice Loss leads to regime shifts in the arctic biological pump",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-65285-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-65285-y"
+    },
+    {
+      "@id": "src:av-sas-atlantic-pacific-biogeochemistry",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Atlantic-origin water extension into the Pacific Arctic induced an anomalous biogeochemical event",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-41960-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-41960-w"
+    },
+    {
+      "@id": "src:av-pacific-arctic-wind-mixing",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Enhanced wind mixing and deepened mixed layer in the Pacific Arctic shelf seas with low summer sea ice",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-54733-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-54733-w"
+    },
+    {
+      "@id": "src:av-cassandra-greenland-cell-activity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude)",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3934/microbiol.2025041",
+      "schema:sameAs": "https://doi.org/10.3934/microbiol.2025041"
+    },
+    {
+      "@id": "src:av-hausgarten-pelagic-benthic-edna",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Unveiling pelagic-benthic coupling associated with the biological carbon pump in the Fram Strait (Arctic Ocean)",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-024-55221-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-55221-x"
+    },
+    {
+      "@id": "src:av-chinare12-allohahella-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Complete genome sequence of Allohahella sp. A8 isolated from the east Gakkel Ridge sediment",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/mra.00638-26",
+      "schema:sameAs": "https://doi.org/10.1128/mra.00638-26"
+    },
+    {
+      "@id": "src:av-gakkel-hydrogenotrophic-sulfurimonas",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A hydrogenotrophic Sulfurimonas is globally abundant in deep-sea oxygen-saturated hydrothermal plumes",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41564-023-01342-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41564-023-01342-w"
+    },
+    {
+      "@id": "src:av-aurora-dom-water-column",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Compositions of dissolved organic matter in the ice-covered waters above the Aurora hydrothermal vent system, Gakkel Ridge, Arctic Ocean",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.5194/bg-19-2101-2022",
+      "schema:sameAs": "https://doi.org/10.5194/bg-19-2101-2022"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -12690,6 +13248,822 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:scs-haima-aom-iron-phosphorus-efflux"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-araon-smtz-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME distributions differed by site and sediment depth. ANME-1b and ANME-2c MAGs from AM6 encoded AOM-associated genes, while ETH-SRB1 encoded sulfate reduction; other MAGs suggested fermentative and hydrogen-associated roles.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-araon-smtz-genomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-araon-smtz-genomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-cape-dyer-water-baseline",
+      "@type": "pkg:Claim",
+      "schema:text": "Community differences tracked water-column depth, temperature, salinity and nutrients. Chemistry supported regional petrogenic methane occurrence but did not confirm active seepage at the targeted sampling areas.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-cape-dyer-water-baseline"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-cape-dyer-water-baseline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-storbanken-transient-seep",
+      "@type": "pkg:Claim",
+      "schema:text": "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-storbanken-transient-seep"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-storbanken-transient-seep"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-scott-inlet-methane-microbiome",
+      "@type": "pkg:Claim",
+      "schema:text": "Bottom-water methane and putative methanotrophs were enriched near and downstream of the seep; pmoA was detected in sediments and waters up to 5 km away.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-scott-inlet-methane-microbiome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-scott-inlet-methane-microbiome"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-barents-methane-sulfur-nitrogen",
+      "@type": "pkg:Claim",
+      "schema:text": "Measured methane oxidation decreased below the oxic surface; sulfate reduction and ANME/SRB distributions supported depth-dependent coupling of methane, sulfur and nitrogen transformations.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-barents-methane-sulfur-nitrogen"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-barents-methane-sulfur-nitrogen"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-laptev-thermospore-dispersal",
+      "@type": "pkg:Claim",
+      "schema:text": "One seep site showed more pronounced heating-induced thermophilic activity and enrichment of endospore-forming sulfate reducers, consistent with localized dispersal from deep environments.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-laptev-thermospore-dispersal"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-laptev-thermospore-dispersal"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-laptev-triple-isotope-sources",
+      "@type": "pkg:Claim",
+      "schema:text": "The isotope data favored release of old microbial methane from preformed pools in the subsea-permafrost system, contrasting with previously reported outer-shelf thermogenic sources.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-laptev-triple-isotope-sources"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-laptev-triple-isotope-sources"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-langseth-fossil-seep-sponges",
+      "@type": "pkg:Claim",
+      "schema:text": "Dense sponge grounds and their microbiomes were associated with refractory material including fossil seep-community remains; isotope and expression evidence supported use of additional food sources beyond contemporary surface export.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-langseth-fossil-seep-sponges"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-langseth-fossil-seep-sponges"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-storfjord-foraminifer-feeding-test",
+      "@type": "pkg:Claim",
+      "schema:text": "Sediment ingestion was evident; bacteria in some degradation vacuoles could not be confirmed as the offered methanotroph, and no bacterial endobionts were observed.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-storfjord-foraminifer-feeding-test"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-predation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-storfjord-foraminifer-feeding-test"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-western-arctic-methane-balance",
+      "@type": "pkg:Claim",
+      "schema:text": "Shelf waters were methane-enriched while offshore waters were near or below atmospheric equilibrium; mass balances indicated substantial production and removal within the sampled system.",
+      "pkg:subject": {
+        "@id": "src:av-western-arctic-methane-balance"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-western-arctic-methane-balance"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-schulz-in-situ-sponge-fluxes",
+      "@type": "pkg:Claim",
+      "schema:text": "Sponge-rich benthos had substantial respiration and released inorganic nitrogen and phosphate, with nutrient fluxes related to sponge biomass.",
+      "pkg:subject": {
+        "@id": "src:av-schulz-in-situ-sponge-fluxes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-schulz-in-situ-sponge-fluxes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-vent-biofilm-biosynthesis",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors recovered 1,140 medium/high-quality MAGs and found diverse BGCs, with RiPP and NRP pathways among expressed transcripts and candidate cyanogenesis pathways in archaeal genomes.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-vent-biofilm-biosynthesis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrothermal-biofilm"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-vent-biofilm-biosynthesis"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-gakkel-plume-chemoautotrophy",
+      "@type": "pkg:Claim",
+      "schema:text": "Plume carbon fixation exceeded background levels; hydrogen/sulfur-associated taxa and transcripts were enriched, and tested non-buoyant plume samples consumed hydrogen without detectable methane consumption.",
+      "pkg:subject": {
+        "@id": "src:av-gakkel-plume-chemoautotrophy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-gakkel-plume-chemoautotrophy"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-gakkel-85e-heterotrophs",
+      "@type": "pkg:Claim",
+      "schema:text": "Some plume samples had high Alcanivorax relative abundance and alkane-degradation gene potential, contrasting with Aurora/Polaris community patterns.",
+      "pkg:subject": {
+        "@id": "src:av-gakkel-85e-heterotrophs"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-gakkel-85e-heterotrophs"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-gakkel-sup05-genome-resource",
+      "@type": "pkg:Claim",
+      "schema:text": "Three high-completeness SUP05 MAGs were recovered, including two closely related bins and a more divergent genome.",
+      "pkg:subject": {
+        "@id": "src:av-gakkel-sup05-genome-resource"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrothermal-plume"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-gakkel-sup05-genome-resource"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-aurora-geochemical-setting",
+      "@type": "pkg:Claim",
+      "schema:text": "A large vent/deposit field on a volcanic mound and elevated plume methane-to-manganese ratios were consistent with ultramafic influence beneath a volcanically hosted site.",
+      "pkg:subject": {
+        "@id": "src:av-aurora-geochemical-setting"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrothermal-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-aurora-geochemical-setting"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-hacon21-under-ice-rov",
+      "@type": "pkg:Claim",
+      "schema:text": "ROV dives documented three active black smokers and diffuse flow and enabled direct sampling of biological communities dominated by small gastropods and amphipods.",
+      "pkg:subject": {
+        "@id": "src:av-hacon21-under-ice-rov"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrothermal-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-hacon21-under-ice-rov"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-aurora-plume-dispersal",
+      "@type": "pkg:Claim",
+      "schema:text": "Weak stratification allowed a plume extending vertically over 500 m, diluting methane and metals; particle chemistry was consistent with iron-oxyhydroxide scavenging.",
+      "pkg:subject": {
+        "@id": "src:av-aurora-plume-dispersal"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrothermal-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-aurora-plume-dispersal"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-aurora-nui-3d-mapping",
+      "@type": "pkg:Claim",
+      "schema:text": "Mapping expanded the known vent field with seven additional black smokers and resolved chimney dimensions and structural alignments.",
+      "pkg:subject": {
+        "@id": "src:av-aurora-nui-3d-mapping"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrothermal-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-aurora-nui-3d-mapping"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-aurora-seismic-controls-2026",
+      "@type": "pkg:Claim",
+      "schema:text": "Seismicity and magnetics supported a transition toward colder, thicker lithosphere and persistent tectonic influence; a localized heat source was proposed.",
+      "pkg:subject": {
+        "@id": "src:av-aurora-seismic-controls-2026"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:seafloor-spreading"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-aurora-seismic-controls-2026"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-canada-basin-acetone-carboxylation",
+      "@type": "pkg:Claim",
+      "schema:text": "Porticoccus arcticus encoded acetone carboxylation and proteorhodopsins with strong transcriptional representation in oligotrophic surface waters.",
+      "pkg:subject": {
+        "@id": "src:av-canada-basin-acetone-carboxylation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-canada-basin-acetone-carboxylation"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-chinare9-japan-arctic-transect",
+      "@type": "pkg:Claim",
+      "schema:text": "Communities varied with temperature and salinity; broad-scale assembly estimates differed from the stronger homogeneous-selection signal within Arctic stations.",
+      "pkg:subject": {
+        "@id": "src:av-chinare9-japan-arctic-transect"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-chinare9-japan-arctic-transect"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-chinare7-bering-chukchi-sediments",
+      "@type": "pkg:Claim",
+      "schema:text": "Shelf/deep-sea assemblages differed and tracked latitude, water depth and nutrients; intermediate-abundance OTUs occupied statistical network keystone positions.",
+      "pkg:subject": {
+        "@id": "src:av-chinare7-bering-chukchi-sediments"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-chinare7-bering-chukchi-sediments"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-chinare-ciliate-water-masses",
+      "@type": "pkg:Claim",
+      "schema:text": "Warmer/saltier 2019 waters had altered ciliate composition and northward range extensions of selected tintinnids.",
+      "pkg:subject": {
+        "@id": "src:av-chinare-ciliate-water-masses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-chinare-ciliate-water-masses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-kongsfjord-cultured-dmsp",
+      "@type": "pkg:Claim",
+      "schema:text": "Four gammaproteobacterial genera grew on DMSP; representative strains produced DMS and methanethiol, supporting multiple catabolic routes.",
+      "pkg:subject": {
+        "@id": "src:av-kongsfjord-cultured-dmsp"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:dmsp-cycling"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-kongsfjord-cultured-dmsp"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-north-water-shotgun-flexibility",
+      "@type": "pkg:Claim",
+      "schema:text": "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential.",
+      "pkg:subject": {
+        "@id": "src:av-north-water-shotgun-flexibility"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-north-water-shotgun-flexibility"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-isolate-genomic-adaptation",
+      "@type": "pkg:Claim",
+      "schema:text": "Abundant Arctic lineages were cultured; SAR11 genomes showed species/subspecies variation and islands potentially related to glycine-betaine use.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-isolate-genomic-adaptation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-isolate-genomic-adaptation"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-34-closed-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "The resource includes 16 Pelagibacter, four Pseudothioglobus, two SAR116 and four Njordibacter genomes among 34 isolates.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-34-closed-genomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-34-closed-genomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-ao2022-ice-horizon-functions",
+      "@type": "pkg:Claim",
+      "schema:text": "Communities differed among floes, ice types and horizons; pooled metagenomes encoded carbon-degradation and sulfur-metabolism potential.",
+      "pkg:subject": {
+        "@id": "src:av-ao2022-ice-horizon-functions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-reduction"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-ao2022-ice-horizon-functions"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-sas-bathypelagic-nitrogen-potential",
+      "@type": "pkg:Claim",
+      "schema:text": "Low but detectable nitrogen incorporation at selected deep stations demonstrated nitrogen-fixation potential beyond Arctic shelves.",
+      "pkg:subject": {
+        "@id": "src:av-sas-bathypelagic-nitrogen-potential"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-sas-bathypelagic-nitrogen-potential"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-barents-particle-diazotroph-rates",
+      "@type": "pkg:Claim",
+      "schema:text": "Particle-associated non-cyanobacterial diazotrophs were important nitrogen fixers in sampled subsurface waters.",
+      "pkg:subject": {
+        "@id": "src:av-barents-particle-diazotroph-rates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-barents-particle-diazotroph-rates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-pacific-arctic-sediment-ice-diazotrophs",
+      "@type": "pkg:Claim",
+      "schema:text": "Extensive sea-ice/sediment diazotroph overlap was consistent with a sediment reservoir and possible resuspension.",
+      "pkg:subject": {
+        "@id": "src:av-pacific-arctic-sediment-ice-diazotrophs"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-pacific-arctic-sediment-ice-diazotrophs"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mosaic-oxygen-community-prediction",
+      "@type": "pkg:Claim",
+      "schema:text": "Seasonal/depth community structure predicted biological oxygen concentrations; the sampled water column was predominantly net heterotrophic with intermittent surface supersaturation.",
+      "pkg:subject": {
+        "@id": "src:av-mosaic-oxygen-community-prediction"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mosaic-oxygen-community-prediction"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mosaic-functional-ecotypes",
+      "@type": "pkg:Claim",
+      "schema:text": "Four seasonal community ecotypes had distinct taxonomic and functional associations; self-organizing maps better represented selected seasonal transitions.",
+      "pkg:subject": {
+        "@id": "src:av-mosaic-functional-ecotypes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mosaic-functional-ecotypes"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-green-edge-under-ice-eukaryotes",
+      "@type": "pkg:Claim",
+      "schema:text": "Bloom development involved taxonomic succession and a shift toward polar-temperate taxa, particularly in the smallest fraction; ice/pelagic ecotypes were distinguished.",
+      "pkg:subject": {
+        "@id": "src:av-green-edge-under-ice-eukaryotes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:phytoplankton-community-shift"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-green-edge-under-ice-eukaryotes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-nansen-legacy-seasonal-prokaryotes",
+      "@type": "pkg:Claim",
+      "schema:text": "Winter assemblages included SAR11 and nitrifiers, while spring/summer communities contained phytoplankton-associated heterotrophs.",
+      "pkg:subject": {
+        "@id": "src:av-nansen-legacy-seasonal-prokaryotes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-nansen-legacy-seasonal-prokaryotes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-lena-laptev-salinity-networks",
+      "@type": "pkg:Claim",
+      "schema:text": "Diversity and community structure differed with salinity; less-abundant taxa had influential positions in inferred networks.",
+      "pkg:subject": {
+        "@id": "src:av-lena-laptev-salinity-networks"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-lena-laptev-salinity-networks"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-canada-basin-nine-year-microbiome",
+      "@type": "pkg:Claim",
+      "schema:text": "Richness declined and community composition shifted, with timing differing among water layers.",
+      "pkg:subject": {
+        "@id": "src:av-canada-basin-nine-year-microbiome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-canada-basin-nine-year-microbiome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mosaic-low-light-photosynthesis",
+      "@type": "pkg:Claim",
+      "schema:text": "Photosynthetic growth resumed at extremely low daily mean light, not more than 0.04 ± 0.02 µmol photons m−2 s−1.",
+      "pkg:subject": {
+        "@id": "src:av-mosaic-low-light-photosynthesis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:ice-algal-primary-production"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mosaic-low-light-photosynthesis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-sas-atwaice-nitrogen-fixation",
+      "@type": "pkg:Claim",
+      "schema:text": "Nitrogen fixation occurred beneath sea ice and varied across stations and ice-edge blooms; active non-cyanobacterial diazotrophs were detected.",
+      "pkg:subject": {
+        "@id": "src:av-sas-atwaice-nitrogen-fixation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-sas-atwaice-nitrogen-fixation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-biological-pump-regimes",
+      "@type": "pkg:Claim",
+      "schema:text": "The reconstructed biological pump increased during early sea-ice decline and later plateaued; models projected weaker performance under near-ice-free conditions.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-biological-pump-regimes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:biological-carbon-pump"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-biological-pump-regimes"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-sas-atlantic-pacific-biogeochemistry",
+      "@type": "pkg:Claim",
+      "schema:text": "Unusually low oxygen and acidified water in the Pacific-side Arctic coincided with a proposed northward pathway of Atlantic-origin water along a front.",
+      "pkg:subject": {
+        "@id": "src:av-sas-atlantic-pacific-biogeochemistry"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:atlantification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-sas-atlantic-pacific-biogeochemistry"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-pacific-arctic-wind-mixing",
+      "@type": "pkg:Claim",
+      "schema:text": "Earlier mixed-layer shoaling reversed after 2007 toward deepening, associated with longer open-water duration and stronger wind mixing.",
+      "pkg:subject": {
+        "@id": "src:av-pacific-arctic-wind-mixing"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:turbulent-nutrient-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-pacific-arctic-wind-mixing"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-cassandra-greenland-cell-activity",
+      "@type": "pkg:Claim",
+      "schema:text": "Membrane-intact and CTC-positive fractions varied vertically and differed from total cell abundance; associations involved water-mass nutrient conditions.",
+      "pkg:subject": {
+        "@id": "src:av-cassandra-greenland-cell-activity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-growth"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-cassandra-greenland-cell-activity"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-hausgarten-pelagic-benthic-edna",
+      "@type": "pkg:Claim",
+      "schema:text": "Many pelagic groups appeared in benthic records; selected diatoms and other taxa tracked export patterns, and parasites showed vertical connectivity.",
+      "pkg:subject": {
+        "@id": "src:av-hausgarten-pelagic-benthic-edna"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-hausgarten-pelagic-benthic-edna"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-chinare12-allohahella-genome",
+      "@type": "pkg:Claim",
+      "schema:text": "Allohahella sp. A8 had a closed 4,665,952 bp chromosome, 56.0% GC and 4103 reported coding genes.",
+      "pkg:subject": {
+        "@id": "src:av-chinare12-allohahella-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-chinare12-allohahella-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-gakkel-hydrogenotrophic-sulfurimonas",
+      "@type": "pkg:Claim",
+      "schema:text": "A streamlined Sulfurimonas pluma lineage was widespread and active in oxygenated plumes, with hydrogen-based chemolithotrophic signatures and loss of nitrate/nitrite reduction genes.",
+      "pkg:subject": {
+        "@id": "src:av-gakkel-hydrogenotrophic-sulfurimonas"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:trace-gas-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-gakkel-hydrogenotrophic-sulfurimonas"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-aurora-dom-water-column",
+      "@type": "pkg:Claim",
+      "schema:text": "Plume-influenced DOM was less molecularly diverse and contained fewer lipid/protein-like formulas than background waters.",
+      "pkg:subject": {
+        "@id": "src:av-aurora-dom-water-column"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-aurora-dom-water-column"
       },
       "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"

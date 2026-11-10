@@ -1,9 +1,10 @@
-.PHONY: all build validate metadata candidate-metadata update update-cold-seeps update-global-cold-seeps global-cold-seep-report cold-seep-inventory cold-seep-references cold-seep-review-report update-dry-run review-report translations translation-check public-snapshot public-check refresh serve clean
+.PHONY: all build validate metadata candidate-metadata update update-cold-seeps update-global-cold-seeps update-arctic-voyages global-cold-seep-report arctic-voyage-report cold-seep-inventory cold-seep-references cold-seep-review-report update-dry-run review-report translations translation-check public-snapshot public-check refresh serve clean
 
-all: validate build review-report cold-seep-inventory cold-seep-references cold-seep-review-report global-cold-seep-report
+all: validate build review-report cold-seep-inventory cold-seep-references cold-seep-review-report global-cold-seep-report arctic-voyage-report
 
 validate:
 	python3 scripts/validate.py
+	python3 scripts/verify_arctic_voyages.py
 
 build:
 	python3 scripts/build.py
@@ -31,6 +32,12 @@ cold-seep-review-report:
 
 global-cold-seep-report:
 	python3 scripts/report_global_cold_seep_reviews.py
+
+arctic-voyage-report:
+	python3 scripts/curate_arctic_voyage_reviews.py
+
+update-arctic-voyages:
+	python3 scripts/update_arctic_voyage_candidates.py
 
 update-global-cold-seeps:
 	python3 scripts/update_global_cold_seep_candidates.py

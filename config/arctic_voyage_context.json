@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-11-09",
+  "recent_since": "2021-11-09",
+  "baseline_sources": 406,
+  "categories": {
+    "seep-microbiology": ["Seep microbes and food-web tests", "冷泉微生物及食物网检验"],
+    "methane-geochemistry": ["Methane sources, sinks and water-column context", "甲烷源汇与水柱背景"],
+    "seep-legacy": ["Extinct-seep ecological legacies", "古冷泉生态遗存"],
+    "benthic-functions": ["Measured benthic ecological functions", "底栖生态功能实测"],
+    "hydrothermal-microbiology": ["Hydrothermal microbial comparisons", "热液微生物比较"],
+    "hydrothermal-setting": ["Hydrothermal geology and geochemistry", "热液地质与地球化学"],
+    "expedition-methods": ["Ice-covered seafloor expedition methods", "冰覆盖海底科考方法"],
+    "genomic-resources": ["Cultures and reference genomes", "培养与参考基因组"],
+    "route-microbiomes": ["Route, water-mass and multi-cruise microbiomes", "航线、水团及多航次微生物组"],
+    "microbial-functions": ["Independent microbial-function assays", "独立微生物功能测定"],
+    "ice-seasonality": ["Sea ice, under-ice and seasonal microbiomes", "海冰、冰下与季节微生物组"],
+    "nitrogen-cycling": ["Diazotrophs and nitrogen fixation", "固氮微生物与固氮"],
+    "oceanographic-context": ["Circulation and biological-pump context", "环流与生物泵背景"],
+    "carbon-export": ["Pelagic–benthic export and eDNA", "浮游–底栖输出与 eDNA"]
+  },
+  "expedition_definitions": [
+    {"id":"chinare10-2019","label":"CHINARE-10, 2019","zh":"中国第 10 次北极科考（2019）","vessel":"RV Xiangyanghong 01"},
+    {"id":"polarstern-ps131-2022","label":"Polarstern PS131 / ATWAICE, 2022","zh":"Polarstern 号 PS131／ATWAICE（2022）","vessel":"RV Polarstern"}
+  ],
+  "official_reports": [
+    {
+      "id":"tansuo3-arctic-2025",
+      "title":"“奋斗者”号完成北极科考，将我国载人深潜从“全海深”拓展至“全海域”",
+      "author":"中国科学院深海科学与工程研究所",
+      "published":"2025-10-30",
+      "url":"https://www.idsse.cas.cn/xwdt/ywdt/202510/t20251030_7999857.html",
+      "status":"official_cruise_provenance_not_peer_reviewed_paper",
+      "finding":["The institute documents departure from Sanya on 22 July 2025 and return on 27 October, 98 days and over 15,000 nautical miles, with 43 Fendouzhe dives.","研究所记录 2025 年 7 月 22 日从三亚出发、10 月 27 日返航，历时 98 天、航行逾 1.5 万海里，奋斗者完成 43 潜次。"],
+      "limit":["Confirms operations and sample collection, not published microbiome/metagenome results or precise station-level sample provenance.","确认作业与采样，不等于已发表微生物组、宏基因组结果，也不提供完整站位样品来源。"]
+    },
+    {
+      "id":"chinare16-announcement-2026",
+      "title":"我所科研人员出发参加中国第16次北极科学考察",
+      "author":"自然资源部第二海洋研究所",
+      "published":"2026-07-05",
+      "url":"https://www.sio.org.cn/a/snyw/23281.html",
+      "status":"official_mission_announcement_not_results",
+      "finding":["The institute documents the 16th Arctic expedition departing Dalian on 3 July 2026, with planned hydrographic, ecological, chemical and Gakkel geophysical work.","研究所记录第 16 次北极科考于 2026 年 7 月 3 日从大连启航，计划开展水文、生态、化学与加克地球物理工作。"],
+      "limit":["A separate 2026 mission and a planned-work announcement, not a Sanya departure or completed peer-reviewed microbial findings.","这是独立的 2026 年任务与计划公告，不是三亚启航证明或已完成的同行评议微生物结果。"]
+    }
+  ],
+  "version_watch": [
+    {"doi":"10.64898/2026.11.02.763590","title":"Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean","status":"version_check","reason":["Very recent bioRxiv preprint; inspect the primary version and check for a published successor before promotion. Not counted as curated evidence.","最新 bioRxiv 预印本；晋级前核查原版本与正式发表后续版本，不计精选证据。"]},
+    {"doi":"10.64898/2026.10.16.759533","title":"Water-mass origin and transformation shapes seawater microbiomes in the northeastern Barents Sea and the St. Anna Trough","status":"version_check","reason":["Preprint relevant to hydrographic microbial tracers; primary version and successor require checking. No graph claim added.","有关水文微生物示踪的预印本；原版本与后续版本待查，不新增图谱论断。"]},
+    {"doi":"10.64898/2026.02.17.706317","title":"Aurora vent field is a hotspot for microbial hydrogen oxidation in the Arctic Ocean","status":"version_check","reason":["Preprint lead, not verified here as a journal successor; retain separately from the peer-reviewed 2024 Gakkel plume study.","预印本线索，未在本批次确认为期刊正式版本；与 2024 年同行评议加克羽状体研究分开。"]}
+  ],
+  "reused_dois": [
+    "10.1038/s41467-025-67165-x",
+    "10.1016/j.dsr2.2026.105620",
+    "10.1038/s41467-024-55712-x",
+    "10.1038/s41467-021-26549-5",
+    "10.3390/microorganisms11020250",
+    "10.1186/s42523-023-00251-x",
+    "10.3389/feart.2024.1287226",
+    "10.1002/lno.11731",
+    "10.1093/ismeco/ycaf058",
+    "10.1093/ismejo/wrae170",
+    "10.5194/bg-23-3139-2026",
+    "10.1038/s41597-025-04525-8",
+    "10.1038/s41467-025-61568-6",
+    "10.1186/s40168-024-01902-0",
+    "10.1038/s41396-023-01461-6",
+    "10.1038/nature05227"
+  ]
+}

@@ -1,0 +1,2134 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-09",
+  "since": "2021-11-09",
+  "until": "2026-11-09",
+  "queries": [
+    {
+      "id": "arctic-microbial-voyages",
+      "query": "(Arctic OR Bering OR Chukchi OR Fram) AND (microb* OR metagenom* OR virom*) AND (expedition OR cruise OR transect)",
+      "provider": "Europe PMC core",
+      "hits": 1166,
+      "retrieved": 150,
+      "limit": 150
+    },
+    {
+      "id": "arctic-seep-microbiology",
+      "query": "(Arctic OR Svalbard OR Barents OR Laptev OR Beaufort) AND (seep* OR methane) AND (microb* OR methanotroph* OR genom*)",
+      "provider": "Europe PMC core",
+      "hits": 1053,
+      "retrieved": 150,
+      "limit": 150
+    },
+    {
+      "id": "mosaic-arctic-ecosystems",
+      "query": "MOSAiC AND (Arctic OR Polarstern) AND (microb* OR genom* OR plankton OR nutrient* OR carbon)",
+      "provider": "Europe PMC core",
+      "hits": 586,
+      "retrieved": 150,
+      "limit": 150
+    },
+    {
+      "id": "chinare-marine",
+      "query": "(CHINARE OR \"Chinese Arctic\" OR \"Chinese National Arctic\" OR \"Xue Long\") AND (microb* OR bacteria* OR virom* OR metagenom* OR plankton)",
+      "provider": "Europe PMC core",
+      "hits": 58,
+      "retrieved": 58,
+      "limit": 150
+    },
+    {
+      "id": "gakkel-hydrothermal-comparator",
+      "query": "(Gakkel OR Aurora OR Jotul) AND (Arctic OR Greenland) AND (vent OR hydrothermal OR microb*)",
+      "provider": "Europe PMC core",
+      "hits": 206,
+      "retrieved": 150,
+      "limit": 150
+    },
+    {
+      "id": "ocean-latitude-transects",
+      "query": "(Arctic OR \"Bering Sea\" OR \"Chukchi Sea\") AND (latitudinal OR transect OR \"water masses\") AND (bacteria* OR prokaryot* OR virus* OR protist*)",
+      "provider": "Europe PMC core",
+      "hits": 769,
+      "retrieved": 150,
+      "limit": 150
+    },
+    {
+      "query": "Arctic cold seep microbial methane oxidation cruise",
+      "provider": "Crossref",
+      "retrieved": 60,
+      "limit": 60
+    },
+    {
+      "query": "Arctic MOSAiC microbial metagenome expedition",
+      "provider": "Crossref",
+      "retrieved": 60,
+      "limit": 60
+    },
+    {
+      "query": "Chinese Arctic expedition microbial latitudinal transect",
+      "provider": "Crossref",
+      "retrieved": 60,
+      "limit": 60
+    },
+    {
+      "query": "Gakkel Aurora hydrothermal microbiome expedition",
+      "provider": "Crossref",
+      "retrieved": 60,
+      "limit": 60
+    }
+  ],
+  "raw_unique_doi_records": 873,
+  "policy": "Bounded discovery, not a completed systematic review. No abstract/full text is published. Candidates never become scientific edges automatically. Classics outside the window remain in curated profiles, not this active list.",
+  "candidates": [
+    {
+      "doi": "10.32942/x2zt43",
+      "title": "Marine Group II Archaea: A Review with a Focus on the Arctic Ocean",
+      "first_publication_date": "2026-11-06",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.11.02.763590",
+      "title": "Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean",
+      "first_publication_date": "2026-11-03",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.10.16.759533",
+      "title": "Water-mass origin and transformation shapes seawater microbiomes in the northeastern Barents Sea and the St. Anna Trough",
+      "first_publication_date": "2026-10-16",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1029/2025gc012799",
+      "title": "The Aurora Vent Field at the Transition From Magmatic Accretion to Tectonic Extension on Gakkel Ridge: Constraints From Microseismicity and Aeromagnetic Observations",
+      "first_publication_date": "2026-10",
+      "publication_stage": "journal_record",
+      "journal": "Geochemistry, Geophysics, Geosystems",
+      "matched_queries": [
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-aurora-seismic-controls-2026",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-026-78082-y",
+      "title": "Evidence of an acetone carboxylation pathway in photoheterotrophic bacteria from the Arctic Ocean.",
+      "first_publication_date": "2026-09-26",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-canada-basin-acetone-carboxylation",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/mra.00638-26",
+      "title": "Complete genome sequence of Allohahella sp. A8 isolated from the east Gakkel Ridge sediment.",
+      "first_publication_date": "2026-09-21",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology resource announcements",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "curated",
+      "source_id": "src:av-chinare12-allohahella-genome",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-026-77384-5",
+      "title": "Diverse biosynthetic pathways in Arctic hydrothermal biofilms.",
+      "first_publication_date": "2026-09-03",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:av-arctic-vent-biofilm-biosynthesis",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1371/journal.pone.0357159",
+      "title": "Effects of settled diatoms on autumn phytoplankton blooms in the Pacific Arctic: A process study of sediment resuspension in the Chukchi shelf.",
+      "first_publication_date": "2026-08-28",
+      "publication_stage": "journal_record",
+      "journal": "PloS one",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-10500519/v1",
+      "title": "Phytoplankton Diversity Shapes Microbial Enzymatic Processes and Organic Matter Turnover in the Greenland Sea",
+      "first_publication_date": "2026-08-26",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/plankt/fbag064",
+      "title": "Extensive culturing experiment on Turborotalita quinqueloba (spinose planktonic foraminifera).",
+      "first_publication_date": "2026-08-21",
+      "publication_stage": "journal_record",
+      "journal": "Journal of plankton research",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.08.16.745133",
+      "title": "Evidence of an acetone carboxylation pathway in photoheterotrophic bacteria from the Arctic Ocean",
+      "first_publication_date": "2026-08-17",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.07.07.736921",
+      "title": "Population dynamics of Arctic phytoplankton and mycoplankton reveal chytrid-mediated diatom bloom termination",
+      "first_publication_date": "2026-07-08",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-026-75354-5",
+      "title": "Particle-associated diazotrophs drive nitrogen fixation in Arctic subsurface waters of the Barents Sea.",
+      "first_publication_date": "2026-07-08",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-barents-particle-diazotroph-rates",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/femsec/fiag077",
+      "title": "Viral genetic diversity and functional potential in polar and subarctic sea ice.",
+      "first_publication_date": "2026-07-01",
+      "publication_stage": "journal_record",
+      "journal": "FEMS microbiology ecology",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "curated",
+      "source_id": "src:pettersson-2026-bipolar-sea-ice-viruses",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/v18070726",
+      "title": "Infection Dynamics and Coexistence of Two Novel Arctic Phytoplankton Viruses.",
+      "first_publication_date": "2026-06-30",
+      "publication_stage": "journal_record",
+      "journal": "Viruses",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "curated",
+      "source_id": "src:meyer-2026-arctic-micromonas-viruses",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.06.16.732551",
+      "title": "The ultrasmall ocean microbiome: a reservoir of microbial diversity and nitrogen fixation.",
+      "first_publication_date": "2026-06-16",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "ocean-latitude-transects"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003783",
+      "title": "Fungi enhance microbial carbon retention in high Arctic fjord sediment.",
+      "first_publication_date": "2026-06-16",
+      "publication_stage": "journal_record",
+      "journal": "PLoS biology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1111/1758-2229.70372",
+      "title": "Sediments as Potential Sources of Non-Cyanobacterial Diazotrophs in Arctic Sea Ice and Seawater.",
+      "first_publication_date": "2026-06-01",
+      "publication_stage": "journal_record",
+      "journal": "Environmental microbiology reports",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-pacific-arctic-sediment-ice-diazotrophs",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1786397",
+      "title": "From microbial diversity to functional potential using dimensionality reduction.",
+      "first_publication_date": "2026-05-18",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems",
+        "gakkel-hydrothermal-comparator",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-mosaic-functional-ecotypes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1111/1758-2229.70282",
+      "title": "Differences in Prokaryotic Community Composition Between Two Climatically Contrasting Years in an Arctic Fjord Ecosystem.",
+      "first_publication_date": "2026-04-01",
+      "publication_stage": "journal_record",
+      "journal": "Environmental microbiology reports",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41598-026-45090-3",
+      "title": "Benthic foraminiferal colonisation of phytodetritus during spring bloom within the marginal sea ice zone off Northern Svalbard continental margin.",
+      "first_publication_date": "2026-03-27",
+      "publication_stage": "journal_record",
+      "journal": "Scientific reports",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s43247-026-03364-8",
+      "title": "Arctic sea-ice ridges are biomass hotspots harboring diverse microbial communities.",
+      "first_publication_date": "2026-03-13",
+      "publication_stage": "journal_record",
+      "journal": "Communications earth & environment",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems",
+        "gakkel-hydrothermal-comparator",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:muller-2026-arctic-sea-ice-ridges",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1016/j.marenvres.2026.107959",
+      "title": "Methanotrophic community structure and metabolic potential in the sulfate-methane transition zone of the ARAON mounds, Arctic Chukchi Sea.",
+      "first_publication_date": "2026-03-03",
+      "publication_stage": "journal_record",
+      "journal": "Marine environmental research",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-araon-smtz-genomes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1186/s12866-026-04821-2",
+      "title": "Comparative analysis of prokaryotic communities, hydrography, and biogeochemistry in Atlantic vs non-Atlantic influenced Svalbard fjords.",
+      "first_publication_date": "2026-02-27",
+      "publication_stage": "journal_record",
+      "journal": "BMC microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41598-026-41798-4",
+      "title": "Unveiling in situ oxygen, carbon and nutrient cycling of a sponge-driven biological hotspot in the arctic.",
+      "first_publication_date": "2026-02-26",
+      "publication_stage": "journal_record",
+      "journal": "Scientific reports",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-schulz-in-situ-sponge-fluxes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2026.02.17.706317",
+      "title": "Aurora vent field is a hotspot for microbial hydrogen oxidation in the Arctic Ocean",
+      "first_publication_date": "2026-02-17",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/microorganisms14020482",
+      "title": "Microbial Ecology of Rotten Sea Ice: Implications for Arctic Carbon Cycling with Global Warming.",
+      "first_publication_date": "2026-02-16",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "curated",
+      "source_id": "src:frantz-2026-rotten-sea-ice",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1371/journal.pone.0340414",
+      "title": "Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer.",
+      "first_publication_date": "2026-01-22",
+      "publication_stage": "journal_record",
+      "journal": "PloS one",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1720187",
+      "title": "Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage.",
+      "first_publication_date": "2026-01-21",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/msystems.00801-25",
+      "title": "Picophytoplankton implicated in productivity and biogeochemistry in the North Pacific Transition Zone.",
+      "first_publication_date": "2026-01-16",
+      "publication_stage": "journal_record",
+      "journal": "mSystems",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag025",
+      "title": "DNA virus-host patterns in lake and marine environments over the last glacial cycle.",
+      "first_publication_date": "2026-01-01",
+      "publication_stage": "journal_record",
+      "journal": "The ISME journal",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1007/s00248-025-02673-3",
+      "title": "Contrasting Nitrogen Fixation Between Arctic and Atlantic Waters in the Fram Strait.",
+      "first_publication_date": "2025-12-16",
+      "publication_stage": "journal_record",
+      "journal": "Microbial ecology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.64898/2025.12.09.693195",
+      "title": "Terrestrial DNA viromes are systematically more divergent from reference databases than marine ones, with polar ecosystems amplifying the contrast",
+      "first_publication_date": "2025-12-11",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3934/microbiol.2025041",
+      "title": "Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude).",
+      "first_publication_date": "2025-12-11",
+      "publication_stage": "journal_record",
+      "journal": "AIMS microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "arctic-seep-microbiology",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-cassandra-greenland-cell-activity",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1186/s40168-025-02259-8",
+      "title": "Ecogenomics and functional biogeography of the Roseobacter group in the global oceans based on 653 MAGs and SAGs.",
+      "first_publication_date": "2025-11-27",
+      "publication_stage": "journal_record",
+      "journal": "Microbiome",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-025-65285-y",
+      "title": "Sea Ice Loss leads to regime shifts in the arctic biological pump.",
+      "first_publication_date": "2025-11-24",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "chinare-marine"
+      ],
+      "status": "curated",
+      "source_id": "src:av-arctic-biological-pump-regimes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s43247-025-02782-4",
+      "title": "Nitrogen fixation under declining Arctic sea ice.",
+      "first_publication_date": "2025-10-20",
+      "publication_stage": "journal_record",
+      "journal": "Communications earth & environment",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-sas-atwaice-nitrogen-fixation",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1021/acs.est.5c03650",
+      "title": "Atmospheric Biogenic Ice-Nucleating Particles Link to Microbial Communities in the Arctic Marine Environment in Western Greenland.",
+      "first_publication_date": "2025-10-16",
+      "publication_stage": "journal_record",
+      "journal": "Environmental science & technology",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/spectrum.01291-25",
+      "title": "Distinct bacterial community structures with abundant carbon degradation and sulfur metabolisms found in different sea-ice types from the Central Arctic Ocean.",
+      "first_publication_date": "2025-10-08",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology spectrum",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:av-ao2022-ice-horizon-functions",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1111/1758-2229.70173",
+      "title": "Nitrogen Fixation Potential in Bathypelagic Sediment of the Ice-Covered Arctic Ocean Revealed Through Long-Term Stable Isotope Incubations.",
+      "first_publication_date": "2025-10-01",
+      "publication_stage": "journal_record",
+      "journal": "Environmental microbiology reports",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:av-sas-bathypelagic-nitrogen-potential",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/plankt/fbaf049",
+      "title": "On the ecological duality between ciliates and dinoflagellates across marine ecosystems.",
+      "first_publication_date": "2025-09-21",
+      "publication_stage": "journal_record",
+      "journal": "Journal of plankton research",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.20944/preprints202509.1180.v1",
+      "title": "Transformation of Phytoplankton Communities in the High Arctic as They Move North. Ecological Properties of Species",
+      "first_publication_date": "2025-09-15",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/microorganisms13092143",
+      "title": "Dams Determine the Composition and Activity of Microbial Communities in Semiclosed Marine Basins of the White and Barents Seas, Russia.",
+      "first_publication_date": "2025-09-12",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/mra.00158-25",
+      "title": "Complete genome sequences of 34 Arctic marine bacteria.",
+      "first_publication_date": "2025-08-25",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology resource announcements",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "curated",
+      "source_id": "src:av-arctic-34-closed-genomes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/mbio.01555-25",
+      "title": "Genomic diversity and adaptation in Arctic marine bacteria.",
+      "first_publication_date": "2025-08-18",
+      "publication_stage": "journal_record",
+      "journal": "mBio",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-arctic-isolate-genomic-adaptation",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/biology14081036",
+      "title": "High-Abundance Heterotrophic Bacteria Inhabit the 85° E Hydrothermal Plume of the Explosive Volcanic Zone at Gakkel Ridge, Arctic Ocean.",
+      "first_publication_date": "2025-08-12",
+      "publication_stage": "journal_record",
+      "journal": "Biology",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator",
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-gakkel-85e-heterotrophs",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-025-61568-6",
+      "title": "Arctic Ocean virus communities and their seasonality, bipolarity, and prokaryotic associations.",
+      "first_publication_date": "2025-07-11",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:calayag-2025-arctic-virus-seasonality",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-025-61000-z",
+      "title": "Marine phytoplankton and sea-ice initiated convection drive spatiotemporal differences in Arctic summertime mercury rebound.",
+      "first_publication_date": "2025-07-02",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "chinare-marine"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1111/jeu.70018",
+      "title": "High Protistan Parasite Occurrence During Fall in a Warm, Low Sea Ice Year in the Eastern Bering Sea.",
+      "first_publication_date": "2025-07-01",
+      "publication_stage": "journal_record",
+      "journal": "The Journal of eukaryotic microbiology",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/spectrum.00517-25",
+      "title": "Underlying mechanisms of spatial distribution of prokaryotic community in surface seawater from Arctic Ocean to the Sea of Japan.",
+      "first_publication_date": "2025-05-30",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology spectrum",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-chinare9-japan-arctic-transect",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2025.179699",
+      "title": "Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments.",
+      "first_publication_date": "2025-05-26",
+      "publication_stage": "journal_record",
+      "journal": "The Science of the total environment",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1002/mlf2.70006",
+      "title": "Archaea show different geographical distribution patterns compared to bacteria and fungi in Arctic marine sediments.",
+      "first_publication_date": "2025-04-24",
+      "publication_stage": "journal_record",
+      "journal": "mLife",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1002/ece3.71080",
+      "title": "Dietary Flexibility of Calanoid Copepods in the Sub-Arctic Atlantic: The Role of Protistan Microzooplankton.",
+      "first_publication_date": "2025-03-16",
+      "publication_stage": "journal_record",
+      "journal": "Ecology and evolution",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41597-025-04525-8",
+      "title": "Metagenome-assembled-genomes recovered from the Arctic drift expedition MOSAiC.",
+      "first_publication_date": "2025-02-04",
+      "publication_stage": "journal_record",
+      "journal": "Scientific Data",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems",
+        "crossref:Arctic MOSAiC microbial metagenome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:boulton-2025-mosaic-mags",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-025-56203-3",
+      "title": "Seasonal recurrence and modular assembly of an Arctic pelagic marine microbiome.",
+      "first_publication_date": "2025-02-03",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "curated",
+      "source_id": "src:priest-2025-arctic-microbiome-recurrence",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf007",
+      "title": "Shotgun metagenomics reveals the flexibility and diversity of Arctic marine microbiomes.",
+      "first_publication_date": "2025-01-21",
+      "publication_stage": "journal_record",
+      "journal": "ISME communications",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-north-water-shotgun-flexibility",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-024-55221-x",
+      "title": "Unveiling pelagic-benthic coupling associated with the biological carbon pump in the Fram Strait (Arctic Ocean).",
+      "first_publication_date": "2025-01-20",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-hausgarten-pelagic-benthic-edna",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf131",
+      "title": "Quantitative metagenomics for marine prokaryotes and photosynthetic eukaryotes.",
+      "first_publication_date": "2025-01-01",
+      "publication_stage": "journal_record",
+      "journal": "ISME communications",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf075",
+      "title": "Temporal dynamics and biogeography of sympagic and planktonic photosynthetic microbial eukaryotes during the under-ice Arctic bloom.",
+      "first_publication_date": "2025-01-01",
+      "publication_stage": "journal_record",
+      "journal": "ISME communications",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "curated",
+      "source_id": "src:av-green-edge-under-ice-eukaryotes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf058",
+      "title": "Sediment eDNA metabarcoding reveals the endemism in benthic foraminifera from Arctic methane cold seepages.",
+      "first_publication_date": "2025-01-01",
+      "publication_stage": "journal_record",
+      "journal": "ISME communications",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-arctic-foraminifera-microhabitats",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1101/2024.11.29.625992",
+      "title": "Identification of clinical carbapenemases, 478 novel β-lactamases and putative seven new bacterial phyla from wastewater contaminated high arctic fjord sediments",
+      "first_publication_date": "2024-11-29",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-024-54733-w",
+      "title": "Enhanced wind mixing and deepened mixed layer in the Pacific Arctic shelf seas with low summer sea ice.",
+      "first_publication_date": "2024-11-29",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "chinare-marine"
+      ],
+      "status": "curated",
+      "source_id": "src:av-pacific-arctic-wind-mixing",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1473822",
+      "title": "Hydrothermal vents supporting persistent plumes and microbial chemoautotrophy at Gakkel Ridge (Arctic Ocean).",
+      "first_publication_date": "2024-10-03",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in Microbiology",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator",
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-gakkel-plume-chemoautotrophy",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1080/17445647.2024.2404878",
+      "title": "High-resolution bathymetry coupled with 3D models of hydrothermal vents from opportunistically-acquired imagery: Aurora vent field, Arctic Ocean",
+      "first_publication_date": "2024-09-24",
+      "publication_stage": "journal_record",
+      "journal": "Journal of Maps",
+      "matched_queries": [
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-aurora-nui-3d-mapping",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "publisher_full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-024-51636-8",
+      "title": "Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae.",
+      "first_publication_date": "2024-09-04",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "curated",
+      "source_id": "src:av-mosaic-low-light-photosynthesis",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1111/gbi.12618",
+      "title": "A Spatially Restricted Distribution of Thermophilic Endospores in Laptev Sea Shelf Sediments Suggests a Limited Dispersal by Local Geofluids.",
+      "first_publication_date": "2024-09-01",
+      "publication_stage": "journal_record",
+      "journal": "Geobiology",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-laptev-thermospore-dispersal",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1002/ece3.11546",
+      "title": "Bacterioplankton taxa compete for iron along the early spring-summer transition in the Arctic Ocean.",
+      "first_publication_date": "2024-06-18",
+      "publication_stage": "journal_record",
+      "journal": "Ecology and evolution",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1007/s10482-024-01953-1",
+      "title": "Targeting methanotrophs and isolation of a novel psychrophilic Methylobacter species from a terrestrial Arctic alkaline methane seep in Lagoon Pingo, Central Spitsbergen (78° N).",
+      "first_publication_date": "2024-03-22",
+      "publication_stage": "journal_record",
+      "journal": "Antonie van Leeuwenhoek",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "crossref:Arctic cold seep microbial methane oxidation cruise"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-svalbard-methylobacter-isolate",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/mra.00121-24",
+      "title": "High-quality draft genome of Gammaproteobacterial SUP05 cluster from non-buoyant hydrothermal plumes of ultraslow spreading Gakkel Ridge (Central Arctic Ocean).",
+      "first_publication_date": "2024-03-08",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology Resource Announcements",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator",
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-gakkel-sup05-genome-resource",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/microorganisms12020387",
+      "title": "Structure of Benthic Microbial Communities in the Northeastern Part of the Barents Sea.",
+      "first_publication_date": "2024-02-15",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismeco/ycad004",
+      "title": "A multiyear time series (2004-2012) of bacterial and archaeal community dynamics in a changing Arctic Ocean.",
+      "first_publication_date": "2024-01-10",
+      "publication_stage": "journal_record",
+      "journal": "ISME communications",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-canada-basin-nine-year-microbiome",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1312419",
+      "title": "Community structure and association network of prokaryotic community in surface sediments from the Bering-Chukchi shelf and adjacent sea areas.",
+      "first_publication_date": "2024-01-09",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "chinare-marine"
+      ],
+      "status": "curated",
+      "source_id": "src:av-chinare7-bering-chukchi-sediments",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1007/s42770-023-01217-6",
+      "title": "Exploring bacterial diversity in Arctic fjord sediments: a 16S rRNA-based metabarcoding portrait.",
+      "first_publication_date": "2024-01-04",
+      "publication_stage": "journal_record",
+      "journal": "Brazilian journal of microbiology : [publication of the Brazilian Society for Microbiology]",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/ismejo/wrae170",
+      "title": "Chemolithoautotrophic bacteria flourish at dark water-ice interfaces of an emerged Arctic cold seep.",
+      "first_publication_date": "2024-01-01",
+      "publication_stage": "journal_record",
+      "journal": "The ISME Journal",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "crossref:Arctic cold seep microbial methane oxidation cruise"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-svalbard-terrestrial-ice-interface",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-3705307/v1",
+      "title": "Hydrogen-based microbial life in Arctic hydrothermal vent plumes of the Gakkel Ridge",
+      "first_publication_date": "2023-12-11",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "version_check",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-023-41960-w",
+      "title": "Atlantic-origin water extension into the Pacific Arctic induced an anomalous biogeochemical event.",
+      "first_publication_date": "2023-11-02",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "curated",
+      "source_id": "src:av-sas-atlantic-pacific-biogeochemistry",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1093/femsec/fiad122",
+      "title": "Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities.",
+      "first_publication_date": "2023-11-01",
+      "publication_stage": "journal_record",
+      "journal": "FEMS microbiology ecology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/biology12101310",
+      "title": "Biogeographic Analysis Suggests Two Types of Planktonic Prokaryote Communities in the Barents Sea.",
+      "first_publication_date": "2023-10-05",
+      "publication_stage": "journal_record",
+      "journal": "Biology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1016/j.marenvres.2023.106195",
+      "title": "Impacts of Atlantic water intrusion on interannual variability of the phytoplankton community structure in the summer season of Kongsfjorden, Svalbard under rapid Arctic change.",
+      "first_publication_date": "2023-09-21",
+      "publication_stage": "journal_record",
+      "journal": "Marine environmental research",
+      "matched_queries": [
+        "chinare-marine"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1231839",
+      "title": "Influence of sedimentary deposition on the microbial assembly process in Arctic Holocene marine sediments.",
+      "first_publication_date": "2023-08-28",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41396-023-01461-6",
+      "title": "Atlantic water influx and sea-ice cover drive taxonomic and functional shifts in Arctic marine bacterial communities.",
+      "first_publication_date": "2023-07-08",
+      "publication_stage": "journal_record",
+      "journal": "The ISME journal",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "curated",
+      "source_id": "src:priest-2023-biological-atlantification",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "see_existing_verification",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1213718",
+      "title": "Seasonality of the bacterial and archaeal community composition of the Northern Barents Sea.",
+      "first_publication_date": "2023-07-07",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:av-nansen-legacy-seasonal-prokaryotes",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1186/s42523-023-00251-x",
+      "title": "Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids.",
+      "first_publication_date": "2023-06-01",
+      "publication_stage": "journal_record",
+      "journal": "Animal microbiome",
+      "matched_queries": [
+        "arctic-seep-microbiology",
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-arctic-tubeworm-symbionts",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41564-023-01342-w",
+      "title": "A hydrogenotrophic Sulfurimonas is globally abundant in deep-sea oxygen-saturated hydrothermal plumes.",
+      "first_publication_date": "2023-03-09",
+      "publication_stage": "journal_record",
+      "journal": "Nature microbiology",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "curated",
+      "source_id": "src:av-gakkel-hydrogenotrophic-sulfurimonas",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/spectrum.02115-22",
+      "title": "Assembly and Network Stability of Planktonic Microorganisms under the Influence of Salinity Gradient: an Arctic Case Study from the Lena River Estuary to the Laptev Sea.",
+      "first_publication_date": "2023-02-06",
+      "publication_stage": "journal_record",
+      "journal": "Microbiology spectrum",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:av-lena-laptev-salinity-networks",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/genes14020363",
+      "title": "Genetic and Structural Diversity of Prokaryotic Ice-Binding Proteins from the Central Arctic Ocean.",
+      "first_publication_date": "2023-01-30",
+      "publication_stage": "journal_record",
+      "journal": "Genes",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/microorganisms11020250",
+      "title": "Biogeochemical Activity of Methane-Related Microbial Communities in Bottom Sediments of Cold Seeps of the Laptev Sea.",
+      "first_publication_date": "2023-01-19",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-laptev-sediment-rate-profiles",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.1051202",
+      "title": "Genome-based taxonomic rearrangement of Oceanobacter-related bacteria including the description of Thalassolituus hydrocarbonoclasticus sp. nov. and Thalassolituus pacificus sp. nov. and emended description of the genus Thalassolituus.",
+      "first_publication_date": "2022-12-20",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "chinare-marine"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/ijms232415558",
+      "title": "A Novel Ag@AgCl Nanoparticle Synthesized by Arctic Marine Bacterium: Characterization, Activity and Mechanism.",
+      "first_publication_date": "2022-12-08",
+      "publication_stage": "journal_record",
+      "journal": "International journal of molecular sciences",
+      "matched_queries": [
+        "chinare-marine"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-022-34014-0",
+      "title": "Volcanically hosted venting with indications of ultramafic influence at Aurora hydrothermal field on Gakkel Ridge.",
+      "first_publication_date": "2022-10-31",
+      "publication_stage": "journal_record",
+      "journal": "Nature Communications",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems",
+        "gakkel-hydrothermal-comparator",
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-aurora-geochemical-setting",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.5194/bg-19-3897-2022",
+      "title": "Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph",
+      "first_publication_date": "2022-08-30",
+      "publication_stage": "journal_record",
+      "journal": "Biogeosciences",
+      "matched_queries": [
+        "crossref:Arctic cold seep microbial methane oxidation cruise"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-storfjord-foraminifer-feeding-test",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.892634",
+      "title": "Diversity and Selection of Surface Marine Microbiomes in the Atlantic-Influenced Arctic.",
+      "first_publication_date": "2022-07-14",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1371/journal.pone.0267586",
+      "title": "Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea.",
+      "first_publication_date": "2022-07-08",
+      "publication_stage": "journal_record",
+      "journal": "PloS one",
+      "matched_queries": [
+        "arctic-microbial-voyages"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.881048",
+      "title": "Hydrographic Feature Variation Caused Pronounced Differences in Planktonic Ciliate Community in the Pacific Arctic Region in the Summer of 2016 and 2019.",
+      "first_publication_date": "2022-06-09",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "chinare-marine"
+      ],
+      "status": "curated",
+      "source_id": "src:av-chinare-ciliate-water-masses",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.5194/bg-19-2101-2022",
+      "title": "Compositions of dissolved organic matter in the ice-covered waters above the Aurora hydrothermal vent system, Gakkel Ridge, Arctic Ocean",
+      "first_publication_date": "2022-04-20",
+      "publication_stage": "journal_record",
+      "journal": "Biogeosciences",
+      "matched_queries": [
+        "crossref:Gakkel Aurora hydrothermal microbiome expedition"
+      ],
+      "status": "curated",
+      "source_id": "src:av-aurora-dom-water-column",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.786764",
+      "title": "Diatoms and Their Microbiomes in Complex and Changing Polar Oceans.",
+      "first_publication_date": "2022-03-25",
+      "publication_stage": "journal_record",
+      "journal": "Frontiers in microbiology",
+      "matched_queries": [
+        "mosaic-arctic-ecosystems"
+      ],
+      "status": "awaiting_source_review",
+      "source_id": null,
+      "published_successor_doi": null,
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-1386537/v1",
+      "title": "Hydrogenotrophic bacteria of Arctic hydrothermal vent plumes belong to a novel cosmopolitan branch of aerobic deep-sea Sulfurimonas",
+      "first_publication_date": "2022-03-10",
+      "publication_stage": "preprint",
+      "journal": "",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "linked_preprint",
+      "source_id": null,
+      "published_successor_doi": "10.1038/s41564-023-01342-w",
+      "metadata_status": "discovery_provider_record_only",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "unreviewed",
+      "next_action": "Use the linked version of record; retain the preprint only as version provenance.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1038/s41467-022-28129-7",
+      "title": "Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life.",
+      "first_publication_date": "2022-02-08",
+      "publication_stage": "journal_record",
+      "journal": "Nature communications",
+      "matched_queries": [
+        "gakkel-hydrothermal-comparator"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-langseth-fossil-seep-sponges",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.1128/aem.01806-21",
+      "title": "Novel Insights into Dimethylsulfoniopropionate Catabolism by Cultivable Bacteria in the Arctic Kongsfjorden.",
+      "first_publication_date": "2021-11-17",
+      "publication_stage": "journal_record",
+      "journal": "Applied and environmental microbiology",
+      "matched_queries": [
+        "chinare-marine"
+      ],
+      "status": "curated",
+      "source_id": "src:av-kongsfjord-cultured-dmsp",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    },
+    {
+      "doi": "10.3390/microorganisms9112362",
+      "title": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea.",
+      "first_publication_date": "2021-11-15",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-barents-methane-sulfur-nitrogen",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09"
+    }
+  ]
+}

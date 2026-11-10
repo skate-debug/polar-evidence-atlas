@@ -364,7 +364,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 拉普捷夫海冷泉自生碳酸盐的钍铀年代与流体来源
 
-Ruban, A., Maksimov, F., Rudmin, M., Yakich, T., Nikolaeva, A., Dudarev, O., & Semiletov, I. (2026). Authigenic carbonates from cold seep sites in the Laptev sea: 230th/u chronology and insights into fluid sources. *Marine Geoscience and Energy Resources, 188*, Article 207714. https://doi.org/10.1016/j.marger.2026.207714
+Ruban, A., Maksimov, F., Rudmin, M., Yakich, T., Nikolaeva, A., Dudarev, O., & Semiletov, I. (2026). Authigenic carbonates from cold seep sites in the Laptev Sea: 230th/u chronology and insights into fluid sources. *Marine Geoscience and Energy Resources, 188*, Article 207714. https://doi.org/10.1016/j.marger.2026.207714
 
 **Study scope / 研究范围**: Cold-seep sites in the Laptev Sea.
 
@@ -434,7 +434,7 @@ Evidence locator / 证据位置：Abstract; Methods: Sediment collection and pro
 
 拉普捷夫海甲烷冷泉沉积物中黏土矿物的成岩转化与缓冲
 
-Rudmin, M., Ruban, A., Deeva, E., & Khitrin, I. (2026). Clay minerals in methane seep sediments of the Laptev sea (Arctic): Diagenetic transformations and buffering functions. *Applied Clay Science, 282*, Article 108092. https://doi.org/10.1016/j.clay.2025.108092
+Rudmin, M., Ruban, A., Deeva, E., & Khitrin, I. (2026). Clay minerals in methane seep sediments of the Laptev Sea (Arctic): Diagenetic transformations and buffering functions. *Applied Clay Science, 282*, Article 108092. https://doi.org/10.1016/j.clay.2025.108092
 
 **Study scope / 研究范围**: Methane-seep sediments of the Laptev Sea.
 
@@ -640,7 +640,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 拉普捷夫海藿烷碳同位素指示的有氧甲烷氧化
 
-Eriksson, A., Wild, B., Hong, W.-L., Holmstrand, H., Nascimento, F. J. A., Bonaglia, S., Kosmach, D., Semiletov, I., Shakhova, N., & Gustafsson, Ö. (2026). Enhanced methane cycling across the Laptev sea signaled by time-integrated biomarkers of aerobic methane oxidation. *Biogeosciences, 23*(4), 1459–1475. https://doi.org/10.5194/bg-23-1459-2026
+Eriksson, A., Wild, B., Hong, W.-L., Holmstrand, H., Nascimento, F. J. A., Bonaglia, S., Kosmach, D., Semiletov, I., Shakhova, N., & Gustafsson, Ö. (2026). Enhanced methane cycling across the Laptev Sea signaled by time-integrated biomarkers of aerobic methane oxidation. *Biogeosciences, 23*(4), 1459–1475. https://doi.org/10.5194/bg-23-1459-2026
 
 **Study scope / 研究范围**: Surface sediments across the Laptev Sea shelf, including the outer shelf, mid-shelf and Lena delta vicinity.
 
@@ -674,7 +674,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 加拿大北极 Saglek 浅滩滑坡冷泉与冷水珊瑚的空间关系
 
-Boulard, M., Edinger, E., de Moura Neves, B., Normandeau, A., Côté, D., Ostiguy, J., Sherwood, O., Adebayo, O., & Hubert, C. (2026). Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the northeast Saglek bank cold-water coral hotspot, eastern canadian Arctic. *Arctic Science*, Article as-2026-0033. https://doi.org/10.1139/as-2026-0033
+Boulard, M., Edinger, E., de Moura Neves, B., Normandeau, A., Côté, D., Ostiguy, J., Sherwood, O., Adebayo, O., & Hubert, C. (2026). Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the northeast Saglek bank cold-water coral hotspot, eastern Canadian Arctic. *Arctic Science*, Article as-2026-0033. https://doi.org/10.1139/as-2026-0033
 
 **Study scope / 研究范围**: Northeast Saglek Bank, northern Labrador Shelf edge, at 605–818 m.
 
@@ -952,7 +952,7 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 拉普捷夫海甲烷冷泉沉积物中铁与硝酸盐驱动的厌氧甲烷氧化
 
-Purgina, D., Moiseeva, Y., Wild, B., Guseva, N., Gershelis, E., Gustafsson, O., Khvashevskaya, A., Pakhomova, S., Kholodov, V., Dudarev, O., Kosmach, D., Chernykh, D., Polivanova, T., Gangnus, I., Kurilenko, A., Domaniuk, A., Yakushev, E., & Semiletov, I. (2026). Iron and nitrate-driven anaerobic methane oxidation in methane seep sediments of the Laptev sea. *Chemical Geology, 699*, Article 123170. https://doi.org/10.1016/j.chemgeo.2025.123170
+Purgina, D., Moiseeva, Y., Wild, B., Guseva, N., Gershelis, E., Gustafsson, O., Khvashevskaya, A., Pakhomova, S., Kholodov, V., Dudarev, O., Kosmach, D., Chernykh, D., Polivanova, T., Gangnus, I., Kurilenko, A., Domaniuk, A., Yakushev, E., & Semiletov, I. (2026). Iron and nitrate-driven anaerobic methane oxidation in methane seep sediments of the Laptev Sea. *Chemical Geology, 699*, Article 123170. https://doi.org/10.1016/j.chemgeo.2025.123170
 
 **Study scope / 研究范围**: Methane-seep sediments of the Laptev Sea, as named in the verified title.
 
@@ -1123,6 +1123,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://doi.org/10.1002/ece3.74597) · `src:gcs-svalbard-fjord-sgd-macrofauna` · Habitat context / 生境背景
+
+## Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea
+
+北极楚科奇海 ARAON 丘硫酸盐–甲烷过渡带的甲烷氧化群落及代谢潜力
+
+Jeon, J., Lee, D.-H., Kim, J.-H., Choi, Y., Jin, Y. K., Hong, J. K., & Lee, Y. M. (2026). Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea. *Marine Environmental Research, 217*, Article 107959. https://doi.org/10.1016/j.marenvres.2026.107959
+
+**Study scope / 研究范围**: ARAON Mounds and reference sediments, Chukchi Sea; sediment horizons and hydrate occurrence are distinct comparisons.
+
+楚科奇海 ARAON 丘及参考沉积物；分别比较沉积层位和水合物赋存状态。
+
+**Design / 研究设计**: Compare archaeal and bacterial assemblages across hydrate-bearing, non-hydrate and reference sediments; reconstruct ANME and partner MAGs at the sulfate–methane transition zone.
+
+比较含水合物、非水合物与参考沉积物中的古菌和细菌，并重建硫酸盐–甲烷过渡带的 ANME 及伙伴 MAG。
+
+**Finding / 发现**: ANME distributions differed by site and sediment depth. ANME-1b and ANME-2c MAGs from AM6 encoded AOM-associated genes, while ETH-SRB1 encoded sulfate reduction; other MAGs suggested fermentative and hydrogen-associated roles.
+
+ANME 分布随站位和沉积深度变化；AM6 的 ANME-1b、ANME-2c MAG 编码 AOM 相关基因，ETH-SRB1 编码硫酸盐还原，其他 MAG 提示发酵及氢代谢潜力。
+
+**Citation limits / 引用边界**: Co-occurrence and gene content indicate metabolic potential, not demonstrated partner-specific electron transfer or measured in situ AOM rates.
+
+共现及基因组成反映代谢潜力，不能证明特定伙伴间电子传递或现场 AOM 速率。
+
+**Discussion use / 讨论用途**: Use as a Pacific Arctic seep comparator, matching SMTZ depth and hydrate status before comparing with South China Sea sediments.
+
+作为太平洋侧北极冷泉比较文献；与南海沉积物比较前须匹配过渡带层位和水合物状态。
+
+Sampling time / 采样时间：Sampling year and cruise identifier were not extracted from the inspected abstract; the mound name does not establish a particular ARAON voyage. 所核查摘要未提取采样年份及航次编号；不能仅凭丘名归属某一 ARAON 航次。
+
+Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract: site/depth contrasts and MAG metabolic interpretation.
+
+摘要：站位与深度比较、MAG 代谢解释。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/41797015) · `src:gcs-av-araon-smtz-genomes` · Regional comparison / 区域比较
 
 ## Methanotrophy dominated symbiosis in novel species Gigantidas niobengalensis from the cold seeps of Krishna–Godavari basin
 
@@ -1300,6 +1336,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1002/lno.70312) · `src:gcs-svalbard-seep-substrate-imagery` · Regional comparison / 区域比较
 
+## Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea
+
+三重同位素约束拉普捷夫海内陆架海底多年冻土释放的微生物成因甲烷
+
+Brussee, M., Holmstrand, H., Wild, B., Kosmach, D., Chernykh, D., Shakhova, N., Kurilenko, A., Semiletov, I., & Gustafsson, Ö. (2026). Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea. *Communications Earth & Environment, 7*(1), Article 211. https://doi.org/10.1038/s43247-026-03222-7
+
+**Study scope / 研究范围**: Inner Laptev Sea methane hotspots, distinguished from outer-shelf thermogenic seep regions.
+
+拉普捷夫海内陆架甲烷热点，区别于外陆架热成因渗漏区。
+
+**Design / 研究设计**: Dissolved methane with carbon, hydrogen and radiocarbon isotopes; Bayesian source mixing and repeated hotspot observations.
+
+结合溶解甲烷、碳氢稳定同位素与放射性碳、贝叶斯混合模型及重复热点观测。
+
+**Finding / 发现**: The isotope data favored release of old microbial methane from preformed pools in the subsea-permafrost system, contrasting with previously reported outer-shelf thermogenic sources.
+
+同位素数据支持海底多年冻土系统中预存的古老微生物成因甲烷释放，与外陆架报道的热成因来源不同。
+
+**Citation limits / 引用边界**: Source apportionment is not a microbial taxonomic survey; ancient microbial methane does not demonstrate rapid present-day methanogenesis or a quantified future atmospheric pulse.
+
+源解析不是微生物分类调查；古老微生物成因甲烷不代表当今快速产甲烷，也不等于已量化的未来大气脉冲。
+
+**Discussion use / 讨论用途**: Use isotope provenance to distinguish substrate origin from present microbial diversity and methane oxidation activity.
+
+利用同位素来源区分底物成因、现存微生物多样性与甲烷氧化活性。
+
+Sampling time / 采样时间：Four ship expeditions in 2016, 2018, 2019 and 2020; published in 2026. 2016、2018、2019、2020 年四次航次采样，2026 年发表。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract; Results and discussion: elevated methane and radiocarbon signatures; Figure 2 sampling years.
+
+摘要；结果与讨论：甲烷浓度及放射性碳特征；图 2 采样年份。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s43247-026-03222-7) · `src:gcs-av-laptev-triple-isotope-sources` · Regional comparison / 区域比较
+
 ## A constellation of mud volcanoes originated from a buried Arctic mega-slide, Southwestern Barents Sea
 
 西南巴伦支海埋藏巨型滑坡形成的泥火山群
@@ -1374,7 +1446,7 @@ Evidence locator / 证据位置：Abstract: nifH diversity, transcripts and the 
 
 拉普捷夫海陆坡自生黄铁矿对甲烷渗漏的记录
 
-Ruban, A. S., Rudmin, M. A., Dudarev, O. V., & Semiletov, I. P. (2025). Authigenic pyrite from the Laptev sea continental slope: The impact of methane seepage activity. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 336*(5), 159–173. https://doi.org/10.18799/24131830/2025/5/5051
+Ruban, A. S., Rudmin, M. A., Dudarev, O. V., & Semiletov, I. P. (2025). Authigenic pyrite from the Laptev Sea continental slope: The impact of methane seepage activity. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 336*(5), 159–173. https://doi.org/10.18799/24131830/2025/5/5051
 
 **Study scope / 研究范围**: Laptev Sea continental-slope sediment and carbonate crusts at a methane-seepage site.
 
@@ -1408,7 +1480,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 拉普捷夫海冷泉区沉积有机质的碳同位素类型曲线
 
-Sevastyanov, V. S., Fedulova, V. Y., Kuznetsova, O. V., Dushenko, N. V., Fedulov, V. S., & Bazhanova, A. E. (2025). Carbon isotope type-curves of organic matter in sediments of the Laptev sea (seep area). *Geochemistry International, 63*(3), 242–250. https://doi.org/10.1134/s0016702924700903
+Sevastyanov, V. S., Fedulova, V. Y., Kuznetsova, O. V., Dushenko, N. V., Fedulov, V. S., & Bazhanova, A. E. (2025). Carbon isotope type-curves of organic matter in sediments of the Laptev Sea (seep area). *Geochemistry International, 63*(3), 242–250. https://doi.org/10.1134/s0016702924700903
 
 **Study scope / 研究范围**: Seep-area sediments of the Laptev Sea.
 
@@ -1582,7 +1654,7 @@ Evidence locator / 证据位置：Abstract: abundance, genome and isotope correl
 
 格陵兰海 Molloy 海脊 3640 米处的水合物丘与化能生物
 
-Panieri, G., Copley, J. T., Linse, K., Nye, V., Ramirez-Llodra, E., Argentino, C., Ferré, B., de Tejada, A. S., Rogers, A. D., Ruiz, A. R., Steinsland, A., Redaelli, C., Goar, C., Despujois, D., McEvoy, E., Hemmateenejad, F., Panieri, G., Søhol, I., Angeles, I. B., … Rogers, A. D. (2025). Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea. *Nature Communications, 16*(1), Article 11287. https://doi.org/10.1038/s41467-025-67165-x
+Panieri, G., Copley, J. T., Linse, K., Nye, V., Ramirez-Llodra, E., Argentino, C., Ferré, B., the Arctic Deep - Extreme24 consortium, & Rogers, A. D. (2025). Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea. *Nature Communications, 16*(1), Article 11287. https://doi.org/10.1038/s41467-025-67165-x
 
 **Study scope / 研究范围**: Molloy Ridge, Greenland Sea, at 3,640 m.
 
@@ -1686,7 +1758,7 @@ Evidence locator / 证据位置：Methods 2.1 Sample Collection and DNA Extracti
 
 北极深水甲烷冷泉的特化动物群及其与热液的联系
 
-Eilertsen, M. H., Klemetsdal, M. L., Kongsrud, J. A., Tandberg, A. H. S., Alvestad, T., Esteban Vazquez, B. L., Savini, A., Argentino, C., & Panieri, G. (2025). Faunal communities of Arctic deep-water methane seeps are specialised with links to hydrothermal vents. *Deep Sea Research Part I: Oceanographic Research Papers, 225*, Article 104594. https://doi.org/10.1016/j.dsr.2025.104594
+Eilertsen, M. H., Klemetsdal, M. L. B., Kongsrud, J. A., Tandberg, A. H. S., Alvestad, T., Esteban Vazquez, B. L., Savini, A., Argentino, C., & Panieri, G. (2025). Faunal communities of Arctic deep-water methane seeps are specialised with links to hydrothermal vents. *Deep Sea Research Part I: Oceanographic Research Papers, 225*, Article 104594. https://doi.org/10.1016/j.dsr.2025.104594
 
 **Study scope / 研究范围**: Vestnesa Ridge at about 1,300 m and Svyatogor Ridge at about 1,900 m.
 
@@ -2062,7 +2134,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 甲烷渗漏下拉普捷夫海自生黄铁矿的形态与地球化学
 
-Ruban, A., Nikolaeva, A., Abramova, V., Ignatiev, A., Dudarev, O., Semiletov, I., & Rudmin, M. (2025). The morphology and geochemistry of authigenic pyrite formed under methane seepage: Insights from the Laptev sea. *Marine Geology, 485*, Article 107558. https://doi.org/10.1016/j.margeo.2025.107558
+Ruban, A., Nikolaeva, A., Abramova, V., Ignatiev, A., Dudarev, O., Semiletov, I., & Rudmin, M. (2025). The morphology and geochemistry of authigenic pyrite formed under methane seepage: Insights from the Laptev Sea. *Marine Geology, 485*, Article 107558. https://doi.org/10.1016/j.margeo.2025.107558
 
 **Study scope / 研究范围**: Laptev Sea sediments affected by methane seepage.
 
@@ -2127,6 +2199,42 @@ Evidence locator / 证据位置：Abstract; Methods 2.2–2.5: sample collection
 摘要；方法 2.2–2.5：采样、培养、孔隙水及核酸。
 
 [Inspected source / 核查来源](https://bg.copernicus.org/articles/22/385/2025/) · `src:gcs-monterey-scarce-anme` · Regional comparison / 区域比较
+
+## A Spatially Restricted Distribution of Thermophilic Endospores in Laptev Sea Shelf Sediments Suggests a Limited Dispersal by Local Geofluids
+
+拉普捷夫海陆架嗜热内生孢子的局部分布与地质流体扩散
+
+Ståhl, E., Linderholm, A., & Brüchert, V. (2024). A spatially restricted distribution of thermophilic endospores in Laptev Sea shelf sediments suggests a limited dispersal by local geofluids. *Geobiology, 22*(5), Article e12618. https://doi.org/10.1111/gbi.12618
+
+**Study scope / 研究范围**: Three outer Laptev Sea shelf sites: two in a thermogenic-methane seep region and one reference site.
+
+拉普捷夫海外陆架三站：两站位于热成因甲烷冷泉区，一站为参考站。
+
+**Design / 研究设计**: High-temperature incubations, radiotracer growth and sulfate-reduction measurements, and 16S sequencing identify viable thermospore populations.
+
+通过高温培养、放射性示踪生长与硫酸盐还原测定及 16S 测序识别存活嗜热孢子群。
+
+**Finding / 发现**: One seep site showed more pronounced heating-induced thermophilic activity and enrichment of endospore-forming sulfate reducers, consistent with localized dispersal from deep environments.
+
+一冷泉站在加热后表现出更强嗜热活性及产内生孢子硫酸盐还原菌富集，与深部环境来源的局部扩散一致。
+
+**Citation limits / 引用边界**: Activity induced by heating demonstrates viable dormant populations, not thermophilic growth in the cold seabed; proposed dispersal sources remain inferred.
+
+加热诱导活性说明休眠群体可存活，不代表其在寒冷海底原位嗜热生长；扩散来源仍属推断。
+
+**Discussion use / 讨论用途**: Helps separate transported or dormant microbial signatures from locally active methane-cycling communities.
+
+用于区分输运或休眠微生物信号与当地活跃甲烷循环群落。
+
+Sampling time / 采样时间：Field sampling date and cruise ID were not extracted from the inspected abstract. 所核查摘要未提取现场采样日期及航次编号。
+
+Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract: heated seep/reference sediments and thermospore interpretation.
+
+摘要：冷泉与参考沉积物加热实验及孢子解释。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/39262196) · `src:gcs-av-laptev-thermospore-dispersal` · Regional comparison / 区域比较
 
 ## An Arctic natural oil seep investigated from space to the seafloor
 
@@ -2372,7 +2480,7 @@ OpenAlex 摘要：关于快速增温下北极甲烷储库的 CAGE 社论。
 
 拉普捷夫海陆架冷甲烷渗漏沉积物的元素赋存形态
 
-Oberemok, I. A., Guseva, N. V., Moiseeva, Y. A., Purgina, D. V., Poltavskaya, N. A., Gershelis, E. V., & Semiletov, I. P. (2024). Elemental speciation of the sediments from cold methane seeps on the Laptev sea shelf. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 335*(3), 108–123. https://doi.org/10.18799/24131830/2024/3/4511
+Oberemok, I. A., Guseva, N. V., Moiseeva, Y. A., Purgina, D. V., Poltavskaya, N. A., Gershelis, E. V., & Semiletov, I. P. (2024). Elemental speciation of the sediments from cold methane seeps on the Laptev Sea shelf. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 335*(3), 108–123. https://doi.org/10.18799/24131830/2024/3/4511
 
 **Study scope / 研究范围**: One cold-seep station and two background stations on the outer Laptev shelf and slope; nine samples from three horizons.
 
@@ -2442,7 +2550,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 挪威北部巴伦支海约 21700 个活跃甲烷冷泉的地质与冰川控制
 
-Serov, P., Andreassen, K., Winsborrow, M., Mattingsdal, R., & Patton, H. (2024). Geological and glaciological controls of 21,700 active methane seeps in the northern norwegian Barents Sea. *Frontiers in Earth Science, 12*, Article 1404027. https://doi.org/10.3389/feart.2024.1404027
+Serov, P., Andreassen, K., Winsborrow, M., Mattingsdal, R., & Patton, H. (2024). Geological and glaciological controls of 21,700 active methane seeps in the northern Norwegian Barents Sea. *Frontiers in Earth Science, 12*, Article 1404027. https://doi.org/10.3389/feart.2024.1404027
 
 **Study scope / 研究范围**: About 5,000 km2 of the northern Norwegian Barents Sea.
 
@@ -2782,6 +2890,42 @@ DOI／Crossref 记录中出版方提交的摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s43247-024-01483-8) · `src:gcs-north-sea-tides-seasonality` · Regional comparison / 区域比较
 
+## Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut
+
+努纳武特 Cape Dyer 潜在烃渗漏区附近北极水体微生物的垂向分层
+
+Ji, M., Ortmann, A. C., Wohlgeschaffen, G., Jauer, C., & Azetsu-Scott, K. (2024). Vertical stratification of Arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut. *Polar Biology, 47*(12), 1457–1473. https://doi.org/10.1007/s00300-024-03316-y
+
+**Study scope / 研究范围**: Six stations off Cape Dyer, western Baffin Bay; 8–12 sampled depths per station.
+
+巴芬湾西部 Cape Dyer 外海六站，每站采集 8–12 个水层。
+
+**Design / 研究设计**: CTD and hydrocarbon chemistry with 16S/18S amplicons; 500 mL seawater filtered at 0.22 µm for community DNA.
+
+结合 CTD、烃类化学与 16S/18S 扩增子；500 mL 海水经 0.22 µm 滤膜收集群落 DNA。
+
+**Finding / 发现**: Community differences tracked water-column depth, temperature, salinity and nutrients. Chemistry supported regional petrogenic methane occurrence but did not confirm active seepage at the targeted sampling areas.
+
+群落差异与深度、温盐和营养盐有关；化学结果支持区域内存在石油成因甲烷，但未证实所选采样区存在活跃渗漏。
+
+**Citation limits / 引用边界**: This is not a confirmed active-seep microbiome or a metagenomic functional assay; background stratification must not be attributed to seepage.
+
+这不是已确认活跃冷泉的微生物组，也不是宏基因组功能测定；不得把背景水体分层归因于冷泉。
+
+**Discussion use / 讨论用途**: Provides an essential negative/baseline comparison for interpreting water filters collected near acoustic or suspected seep targets.
+
+为声学异常或疑似冷泉附近采集的水体滤膜提供必要的阴性与背景比较。
+
+Sampling time / 采样时间：23 August–4 September 2018, CCGS Hudson. 2018 年 8 月 23 日至 9 月 4 日，Hudson 号。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract; Materials and methods: Sample collection.
+
+摘要；材料与方法：样品采集。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1007/s00300-024-03316-y) · `src:gcs-av-cape-dyer-water-baseline` · Habitat context / 生境背景
+
 ## A comprehensive genomic catalog from global cold seeps
 
 全球冷泉 165 份宏基因组的基因与 MAG 目录
@@ -2854,7 +2998,7 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 拉普捷夫海冷泉沉积物的甲烷过程与群落深度剖面
 
-Savvichev, A. S., Rusanov, I. I., Kadnikov, V. V., Beletsky, A. V., Zakcharova, E. E., Samylina, O. S., Sigalevich, P. A., Semiletov, I. P., Ravin, N. V., & Pimenov, N. V. (2023). Biogeochemical activity of methane-related microbial communities in bottom sediments of cold seeps of the Laptev sea. *Microorganisms, 11*(2), Article 250. https://doi.org/10.3390/microorganisms11020250
+Savvichev, A. S., Rusanov, I. I., Kadnikov, V. V., Beletsky, A. V., Zakcharova, E. E., Samylina, O. S., Sigalevich, P. A., Semiletov, I. P., Ravin, N. V., & Pimenov, N. V. (2023). Biogeochemical activity of methane-related microbial communities in bottom sediments of cold seeps of the Laptev Sea. *Microorganisms, 11*(2), Article 250. https://doi.org/10.3390/microorganisms11020250
 
 **Study scope / 研究范围**: Two seep stations and one reference station on the Laptev shelf, with six to seven horizons to 20–30 cm sediment depth.
 
@@ -2988,6 +3132,42 @@ Evidence locator / 证据位置：Methods: Data collection; Abstract and conclus
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36927099) · `src:gcs-global-anme-depth-niches` · Regional comparison / 区域比较
 
+## Implications of transient methane flux on associated biological communities in high-arctic seep habitats, Storbanken, Norwegian Barents Sea
+
+挪威巴伦支海 Storbanken 高北极冷泉瞬变甲烷通量与生物群落
+
+Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in high-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+
+**Study scope / 研究范围**: Storbanken Crater, Barents Sea, 120–300 m water depth; crater and non-crater habitats.
+
+巴伦支海 Storbanken 凹坑区，水深 120–300 m，比较坑内与坑外生境。
+
+**Design / 研究设计**: Fourteen camera surveys, seafloor imagery, multibeam observations and sediment cores linked habitat distributions with methane indicators.
+
+结合十四次摄像调查、海底影像、多波束及沉积物柱样，将生境分布与甲烷指标联系起来。
+
+**Finding / 发现**: Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.
+
+间歇性微生物席及相关滤泡虫类纤毛虫出现在较弱甲烷渗漏区；调查的浅水站未发现冷泉特有化能合成大型动物。
+
+**Citation limits / 引用边界**: Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps.
+
+影像不能鉴定微生物席代谢；未观察到专性动物仅限这些站位与时段，不能推广至全部北极冷泉。
+
+**Discussion use / 讨论用途**: Useful counterexample to assuming that every methane flare supports a persistent, conspicuous chemosynthetic community.
+
+用于说明甲烷羽状体不一定对应持续且显著的化能合成群落。
+
+Sampling time / 采样时间：CAGE17-2, 2017, compared with 2015 observations; RV Helmer Hanssen. Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
+
+Evidence access / 核查材料：publisher_abstract; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.
+
+出版方摘要与要点：CAGE17-2 设计、动物及微生物席观测。
+
+[Inspected source / 核查来源](https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954) · `src:gcs-av-storbanken-transient-seep` · Regional comparison / 区域比较
+
 ## Metabolic handoffs between multiple symbionts may benefit the deep-sea bathymodioline mussels
 
 地中海 Idas 贻贝多共生菌的候选代谢交接
@@ -3090,6 +3270,42 @@ Crossref 摘要：斯瓦尔巴–巴伦支海冷泉须腕动物与消费者的 �
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2022.910558) · `src:gcs-arctic-seep-trophic-isotopes` · Regional comparison / 区域比较
 
+## Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph
+
+北极冷泉有孔虫 Nonionellina labradorica 的沉积取食与甲烷氧化菌联系检验
+
+Schmidt, C., Geslin, E., Bernhard, J. M., LeKieffre, C., Svenning, M. M., Roberge, H., Schweizer, M., & Panieri, G. (2022). Deposit-feeding of *Nonionellina labradorica* (foraminifera) from an Arctic methane seep site and possible association with a methanotroph. *Biogeosciences, 19*(16), 3897–3909. https://doi.org/10.5194/bg-19-3897-2022
+
+**Study scope / 研究范围**: Nonionellina labradorica from active Storfjordrenna methane seep, Barents Sea.
+
+来自巴伦支海 Storfjordrenna 活跃甲烷冷泉的 Nonionellina labradorica。
+
+**Design / 研究设计**: Offer Methyloprofundus sedimenti and inspect degradation vacuoles/aperture by TEM.
+
+提供 Methyloprofundus sedimenti，以 TEM 检查消化泡及壳口。
+
+**Finding / 发现**: Sediment ingestion was evident; bacteria in some degradation vacuoles could not be confirmed as the offered methanotroph, and no bacterial endobionts were observed.
+
+沉积物摄食明显；部分消化泡内细菌不能确认为所投甲烷氧化菌，未观察到细菌内共生体。
+
+**Citation limits / 引用边界**: Possible untargeted grazing is not confirmed methanotroph-specific feeding or a demonstrated chemosynthetic endosymbiosis.
+
+可能的非定向摄食不等于已证实专门摄食甲烷氧化菌，也不是确证化能内共生。
+
+**Discussion use / 讨论用途**: Important negative/limited-evidence comparator for assigning microbial–protist interactions from co-occurrence.
+
+为从共现推断微生物、原生生物互作提供重要阴性或有限证据比较。
+
+Sampling time / 采样时间：20-hour laboratory feeding assay; field cruise/date not extracted from the inspected abstract. 20 小时实验室取食实验；所核查摘要未提取现场航次、日期。
+
+Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract: feeding assay, TEM findings and unconfirmed methanotroph identity.
+
+摘要：取食实验、TEM 结果及未确证的甲烷氧化菌身份。
+
+[Inspected source / 核查来源](https://doi.org/10.5194/bg-19-3897-2022) · `src:gcs-av-storfjord-foraminifer-feeding-test` · Regional comparison / 区域比较
+
 ## Diversity of Anaerobic Methane Oxidizers in the Cold Seep Sediments of the Okinawa Trough
 
 冲绳冷泉 ANME 的垂向分布与铁梯度关联
@@ -3123,6 +3339,44 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35495656) · `src:gcs-okinawa-anme-iron-gradients` · Regional comparison / 区域比较
+
+## Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life
+
+中央北冰洋海山巨型海绵场与已灭绝冷泉生物遗存的联系
+
+Morganti, T. M., Slaby, B. M., de Kluijver, A., Busch, K., Hentschel, U., Middelburg, J. J., Grotheer, H., Mollenhauer, G., Dannheim, J., Rapp, H. T., Purser, A., & Boetius, A. (2022). Giant sponge grounds of central Arctic seamounts are associated with extinct seep life. *Nature Communications, 13*(1), Article 638. https://doi.org/10.1038/s41467-022-28129-7
+
+**Study scope / 研究范围**: Langseth Ridge seamount summits near 87°N in the Central Arctic Ocean.
+
+中央北冰洋约 87°N 的 Langseth 海岭海山顶部。
+
+**Design / 研究设计**: Map sponge grounds and sample sponges, worm-tube detritus, sediments and water; combine isotopes, biomarkers, metagenomes and expressed genes.
+
+制图并采集海绵、虫管碎屑、沉积物和水体，结合同位素、生物标志物、宏基因组及表达基因。
+
+**Finding / 发现**: Dense sponge grounds and their microbiomes were associated with refractory material including fossil seep-community remains; isotope and expression evidence supported use of additional food sources beyond contemporary surface export.
+
+高密度海绵场及其微生物组与难降解物质及古冷泉群落遗存相关；同位素和表达证据支持利用当代表层输出之外的食物来源。
+
+**Citation limits / 引用边界**: No active venting or degassing was detected in this survey; a fossil seep legacy must not be presented as a newly active methane seep.
+
+此次调查未检出活跃喷流或排气；不得将古冷泉遗存表述为新发现的活跃甲烷冷泉。
+
+**Discussion use / 讨论用途**: Adds the post-seep/legacy habitat category and distinguishes living microbiome function from present seep activity.
+
+补充冷泉停止活动后的遗存生境，区分现存微生物功能与当前渗漏活动。
+
+Sampling time / 采样时间：September–October 2016, RV Polarstern PS101. 2016 年 9–10 月，Polarstern 号 PS101 航次。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract; Methods: Sample collection; Discussion: sponges associated with fossil seep detritus.
+
+摘要；方法：样品采集；讨论：海绵与古冷泉碎屑的联系。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/35136058) · `src:gcs-av-langseth-fossil-seep-sponges` · Habitat context / 生境背景
+
+Data accessions / 数据登录号：PRJNA454581, 10.1594/PANGAEA.871550
 
 ## Phylogenetically and catabolically diverse diazotrophs reside in deep-sea cold seep sediments
 
@@ -3191,6 +3445,42 @@ Evidence locator / 证据位置：Results: Rates of AOM; Methods: Sample Recover
 结果：AOM 速率；方法：样品回收与处理。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/34161255) · `src:gcs-continental-carbonate-aom` · Regional comparison / 区域比较
+
+## Characterization of marine microbial communities around an Arctic seabed hydrocarbon seep at Scott Inlet, Baffin Bay
+
+巴芬湾 Scott Inlet 北极海底烃冷泉周围的海洋微生物群落
+
+Cramm, M. A., de Moura Neves, B., Manning, C. C. M., Oldenburg, T. B. P., Archambault, P., Chakraborty, A., Cyr-Parent, A., Edinger, E. N., Jaggi, A., Mort, A., Tortell, P., & Hubert, C. R. J. (2021). Characterization of marine microbial communities around an Arctic seabed hydrocarbon seep at Scott Inlet, Baffin Bay. *Science of The Total Environment, 762*, Article 143961. https://doi.org/10.1016/j.scitotenv.2020.143961
+
+**Study scope / 研究范围**: Scott Inlet, Baffin Bay, approximately 260 m water depth; seep, downstream and off-axis waters.
+
+巴芬湾 Scott Inlet，水深约 260 m，涵盖冷泉、下游及偏离渗漏轴线的水体。
+
+**Design / 研究设计**: Visual observations and hydrocarbon chemistry combined with sediment/water 16S rRNA and pmoA amplicon surveys.
+
+结合现场影像、烃类化学及沉积物和海水中的 16S rRNA、pmoA 扩增子调查。
+
+**Finding / 发现**: Bottom-water methane and putative methanotrophs were enriched near and downstream of the seep; pmoA was detected in sediments and waters up to 5 km away.
+
+冷泉附近及下游底层水的甲烷与推定甲烷氧化菌较丰富；沉积物及最远 5 km 水体中检出 pmoA。
+
+**Citation limits / 引用边界**: Marker detection and relative abundance do not quantify methane oxidation flux or prove that every detected cell originated from the seep.
+
+标记基因检出和相对丰度不能量化甲烷氧化通量，也不能证明所有细胞均源自冷泉。
+
+**Discussion use / 讨论用途**: Foundational regional design for pairing seabed sampling with upstream/downstream water filters and off-axis controls.
+
+为海底样品配对上游、下游水体滤膜及偏轴对照提供区域性基础设计。
+
+Sampling time / 采样时间：Summer 2018 field sampling; first online in December 2020 and journal issue in 2021. Retained as an older baseline. 2018 年夏季采样，2020 年 12 月在线发表、2021 年编入期刊；作为较早基线保留。
+
+Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract: summer-2018 sampling, methane distribution and pmoA/16S evidence.
+
+摘要：2018 年夏季采样、甲烷分布及 pmoA/16S 证据。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/33373752) · `src:gcs-av-scott-inlet-methane-microbiome` · Regional comparison / 区域比较
 
 ## Contrasting influences on bacterial symbiont specificity by co‐occurring deep‐sea mussels and tubeworms
 
@@ -3395,6 +3685,42 @@ Evidence locator / 证据位置：Abstract; Methods: Sample origin and processin
 摘要；方法：样品来源与处理。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33060828) · `src:gcs-costa-rica-partner-diazotrophy` · Regional comparison / 区域比较
+
+## Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea
+
+巴伦支海沉积物中参与甲烷、硫和氮循环的微生物群落
+
+Begmatov, S., Savvichev, A. S., Kadnikov, V. V., Beletsky, A. V., Rusanov, I. I., Klyuvitkin, A. A., Novichkova, E. A., Mardanov, A. V., Pimenov, N. V., & Ravin, N. V. (2021). Microbial communities involved in methane, sulfur, and nitrogen cycling in the sediments of the Barents Sea. *Microorganisms, 9*(11), Article 2362. https://doi.org/10.3390/microorganisms9112362
+
+**Study scope / 研究范围**: Five northern Barents Sea stations, including a methane-seep station in Storfjord trough; 101–1514 m water depth.
+
+巴伦支海北部五站，包含 Storfjord 海槽甲烷冷泉站；水深 101–1514 m。
+
+**Design / 研究设计**: Measure sediment methane oxidation and sulfate reduction with radiotracers; profile geochemistry, 16S and pmoA, with a depth series at one station.
+
+放射性示踪测定沉积物甲烷氧化和硫酸盐还原，结合地球化学、16S、pmoA，并在一站进行分层研究。
+
+**Finding / 发现**: Measured methane oxidation decreased below the oxic surface; sulfate reduction and ANME/SRB distributions supported depth-dependent coupling of methane, sulfur and nitrogen transformations.
+
+实测甲烷氧化在含氧表层以下减弱；硫酸盐还原及 ANME/SRB 分布支持甲烷、硫和氮转化的层位差异。
+
+**Citation limits / 引用边界**: The measured process rates and taxonomically inferred metabolic assignments are different evidence layers; not every proposed coupling was experimentally isolated.
+
+实测速率与基于分类学推断的代谢归属属于不同证据层；并非每条耦合途径都经独立实验验证。
+
+**Discussion use / 讨论用途**: Prioritize porewater and depth-resolved rate assays alongside sequencing rather than assigning function from taxa alone.
+
+强调测序应配套孔隙水与分层速率测定，不能仅凭分类组成赋予功能。
+
+Sampling time / 采样时间：August 2020, 80th cruise of RV Akademik Mstislav Keldysh. 2020 年 8 月，Akademik Mstislav Keldysh 号第 80 航次。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-09.
+
+Evidence locator / 证据位置：Abstract; sections 2.1 and 3.1: station design and seep identification.
+
+摘要；2.1、3.1 节：站位设计及冷泉识别。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/34835487) · `src:gcs-av-barents-methane-sulfur-nitrogen` · Regional comparison / 区域比较
 
 ## Seasonal shifts of microbial methane oxidation in Arctic shelf waters above gas seeps
 

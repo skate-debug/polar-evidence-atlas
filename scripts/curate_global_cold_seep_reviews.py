@@ -31,6 +31,7 @@ METHODS = [
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--refresh", action="store_true", help="revise only generated global packet profiles and claims")
+    parser.add_argument("--doi", action="append", default=[], help="materialize only the named explicit packet(s); preserve other source reviews")
     parser.add_argument("--review-date", help="verification date for newly inspected packets; existing dates are preserved unless a packet explicitly changes reviewed_at")
     args = parser.parse_args()
     if args.review_date:
@@ -38,6 +39,11 @@ def main():
     packets = json.loads((ROOT / "config/global_cold_seep_reviewed.json").read_text())
     if len({packet['doi'] for packet in packets}) != len(packets):
         raise SystemExit("Duplicate DOI in global packets")
+    if args.doi:
+        requested = {value.lower() for value in args.doi}
+        if requested - {packet['doi'] for packet in packets}:
+            raise SystemExit("Requested DOI has no explicit review packet")
+        packets = [packet for packet in packets if packet['doi'] in requested]
     sources, claims, concepts = (load(name + ".json", []) for name in ("sources", "claims", "concepts"))
     translations, metadata = load("i18n.zh-CN.json", {}), load("metadata.json", {"records": {}})
     inventory = load("global_cold_seep_candidates.json", {"candidates": []})
@@ -83,7 +89,7 @@ def main():
         candidate, record = candidates[doi], checked[doi]
         cache_path = ROOT / ".research-cache" / (re.sub(r"[^a-z0-9]+", "-", doi) + ".json")
         cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
-        abstract = cache.get("record", {}).get("abstractText") or candidate.get("abstract") or record.get("abstract")
+        abstract = cache.get("record", {}).get("abstractText") or cache.get("csl", {}).get("abstract") or candidate.get("abstract") or record.get("abstract")
         access = packet.get("access", "abstract")
         # Public snapshots omit abstracts. Packets that already have a curated source
         # can be re-materialized; new packets still need an abstract or evidence URL.
@@ -141,7 +147,7 @@ def main():
             "metadata_status": "verified", "support_status": "supported_after_narrowing", "access_level": access, "evidence_url": source_url, "locator": locator[0],
             "reason": packet["discussion"][0], "reason_zh": packet["discussion"][1], "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons." if "full_text" not in access else "Add further figure-specific comparisons when relevant.",
             "compartments": packet["compartments"], "topics": packet["topics"], "sites": packet["sites"],
-            "comparison_role": packet.get("comparison_role", "regional_comparison"), "inspected_abstract_sha256": hashlib.sha256(str(abstract).encode()).hexdigest() if abstract else None}
+            "comparison_role": packet.get("comparison_role", "regional_comparison"), "inspected_abstract_sha256": hashlib.sha256(str(abstract).encode()).hexdigest() if abstract else old_reviews.get(doi, {}).get("inspected_abstract_sha256")}
     for item in inventory["candidates"]:
         review = old_reviews.get(item["doi"])
         if review and review["status"] == "curated":

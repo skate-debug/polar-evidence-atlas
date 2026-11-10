@@ -1,0 +1,77 @@
+{
+  "10.1038/s41467-025-67165-x": {
+    "author": [
+      {"given":"Giuliana","family":"Panieri"},
+      {"given":"Jonathan T.","family":"Copley"},
+      {"given":"Katrin","family":"Linse"},
+      {"given":"Verity","family":"Nye"},
+      {"given":"Eva","family":"Ramirez-Llodra"},
+      {"given":"Claudio","family":"Argentino"},
+      {"given":"Bénédicte","family":"Ferré"},
+      {"literal":"the Arctic Deep - Extreme24 consortium"},
+      {"given":"Alex D.","family":"Rogers"}
+    ],
+    "metadata_verification_url":"https://www.nature.com/articles/s41467-025-67165-x",
+    "metadata_verification_basis":"Publisher version-of-record byline and NORA author-manuscript first page checked 2026-11-09. Preserve the consortium as one byline author; its end-of-paper member list must not be expanded as duplicate byline authors."
+  },
+  "10.5670/oceanog.2023.103": {
+    "author":[
+      {"given":"Eva","family":"Ramirez-Llodra"},
+      {"given":"Claudio","family":"Argentino"},
+      {"given":"Maria","family":"Baker"},
+      {"given":"Antje","family":"Boetius"},
+      {"given":"Carolina","family":"Costa"},
+      {"given":"Håkon","family":"Dahle"},
+      {"given":"Emily M.","family":"Denny"},
+      {"given":"Pierre-Antoine","family":"Dessandier"},
+      {"given":"Mari H.","family":"Eilertsen"},
+      {"given":"Benedicte","family":"Ferre"},
+      {"given":"Christopher R.","family":"German"},
+      {"given":"Kevin","family":"Hand"},
+      {"given":"Ana","family":"Hilário"},
+      {"given":"Lawrence","family":"Hislop"},
+      {"given":"John W.","family":"Jamieson"},
+      {"given":"Dimitri","family":"Kalnitchenko"},
+      {"given":"Achim","family":"Mall"},
+      {"given":"Giuliana","family":"Panieri"},
+      {"given":"Autun","family":"Purser"},
+      {"given":"Sofia P.","family":"Ramalho"},
+      {"given":"Eoghan P.","family":"Reeves"},
+      {"given":"Leighton","family":"Rolley"},
+      {"given":"Samuel I.","family":"Pereira"},
+      {"given":"Pedro A.","family":"Ribeiro"},
+      {"given":"Muhammed Fatih","family":"Sert"},
+      {"given":"Ida H.","family":"Steen"},
+      {"given":"Marie","family":"Stetzler"},
+      {"given":"Runar","family":"Stokke"},
+      {"given":"Lissette","family":"Victorero"},
+      {"given":"Francesca","family":"Vulcano"},
+      {"given":"Stig","family":"Vågenes"},
+      {"given":"Kate Alyse","family":"Waghorn"},
+      {"given":"Stefan","family":"Buenz"}
+    ],
+    "page":"6-17",
+    "published-online":{"date-parts":[[2022,11,28]]},
+    "published-print":{"date-parts":[[2023,3,1]]},
+    "metadata_verification_url":"https://tos.org/oceanography/article/hot-vents-beneath-an-icy-ocean-the-aurora-vent-field-gakkel-ridge-revealed",
+    "metadata_verification_basis":"Publisher byline, pages 6–17, online date and issue citation checked 2026-11-09; removed an affiliation incorrectly deposited as an author and restored displayed middle initials."
+  },
+  "10.1016/j.scitotenv.2020.143961": {
+    "author":[
+      {"given":"Margaret A.","family":"Cramm"},
+      {"given":"Bárbara","family":"de Moura Neves"},
+      {"given":"Cara C. M.","family":"Manning"},
+      {"given":"Thomas B. P.","family":"Oldenburg"},
+      {"given":"Philippe","family":"Archambault"},
+      {"given":"Anirban","family":"Chakraborty"},
+      {"given":"Annie","family":"Cyr-Parent"},
+      {"given":"Evan N.","family":"Edinger"},
+      {"given":"Aprami","family":"Jaggi"},
+      {"given":"Andrew","family":"Mort"},
+      {"given":"Philippe","family":"Tortell"},
+      {"given":"Casey R. J.","family":"Hubert"}
+    ],
+    "metadata_verification_url":"https://plymsea.ac.uk/id/eprint/9131/1/1-s2.0-S0048969720374921-main.pdf",
+    "metadata_verification_basis":"Primary article byline and author laboratory bibliography checked 2026-11-09; preserve the compound family name de Moura Neves and multiple middle initials."
+  }
+}

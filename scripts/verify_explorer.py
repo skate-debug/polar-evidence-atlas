@@ -88,6 +88,19 @@ def main():
         assert page.locator("#libraryRows tr").count() == len(inventory["candidates"])
         page.click("#resetFilters")
         assert page.locator("#sourceList .source-card").count() == len(sources)
+        for doi, expected in [
+            ("10.1128/spectrum.00517-25", "CHINARE-9"),
+            ("10.1016/j.marenvres.2026.107959", "ARAON"),
+            ("10.1128/spectrum.01291-25", "AO2022"),
+        ]:
+            page.fill("#searchInput", doi)
+            assert page.locator("#sourceList .source-card").count() == 1
+            page.locator("#sourceList .source-card").first.click()
+            assert expected in page.locator("#detailBody").inner_text()
+            assert re.search(r"[\u4e00-\u9fff]", page.locator(".detail-title").inner_text())
+            if expected == "CHINARE-9":
+                assert page.locator("#graphSvg [aria-label*='第 9 次北极科考']").count() == 1
+        page.click("#resetFilters")
         page.click("#openCommand")
         page.fill("#commandInput", "aed8728")
         assert page.locator(".command-result").count() == 1
@@ -113,7 +126,7 @@ def main():
         assert page.input_value("#libraryCollection") == "global-cold-seeps"
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
         assert not errors, errors
-        print(json.dumps({"desktop_and_mobile": "passed", "bilingual": "passed", "collection_compartment_filters": "passed", "international_collection_and_shared_dois": "passed", "library_search": "passed", "command_search": "passed", "javascript_errors": errors}, ensure_ascii=False))
+        print(json.dumps({"desktop_and_mobile": "passed", "bilingual": "passed", "collection_compartment_filters": "passed", "international_collection_and_shared_dois": "passed", "arctic_voyage_profiles": "passed", "library_search": "passed", "command_search": "passed", "javascript_errors": errors}, ensure_ascii=False))
         browser.close()
 
 

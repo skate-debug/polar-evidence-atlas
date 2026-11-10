@@ -78,3 +78,22 @@ evidence check.
 南海冷泉证据包须同时填写准确的中英文提取内容，注明实际核查材料与证据位置。
 仅阅读摘要时应明确标注；核查相关全文段落不代表已检查全部图表或补充材料。
 未建档记录须保留处理原因和下一步工作，勘误及待核查的预印本版本也应可追溯。
+
+## Arctic voyage provenance / 北极航次来源
+
+The Arctic-voyage workflow prioritizes the last five years and retains selected
+older baselines separately. Edit `config/arctic_voyage_reviewed.json` only after
+inspecting original source material. Discovery in `data/arctic_voyage_candidates.json`
+does not establish inclusion or generate claims. `make arctic-voyage-report`
+regenerates the dated reading set without a network connection.
+
+An institute in Sanya, an Arctic study area, or a ship name alone does not prove
+that a paper used the 2025 Sanya–Arctic samples. Record the actual cruise code,
+ship, sampling year and supporting locator. Keep official mission reports,
+preprints, genomic potential, transcript signals and measured rates distinct.
+Multiple papers may reuse one voyage or culture collection.
+
+北极航次专题优先最近五年，较早基线单列。只有阅读原始材料后才修改明确证据包。
+作者单位位于三亚、研究区在北极或提到某船，均不能单独证明使用了 2025 年三亚航次
+样品。应记录实际航次、船舶、采样年份及证据位置，并区分官方公告、预印本、基因组
+潜力、转录信号和实测速率；多篇论文也可能共享同一航次或培养库。

@@ -169,6 +169,7 @@
   }
 
   const allProfileConcepts = source => uniq([
+    ...(source.expedition_ids || []),
     ...(source.study_profile.habitats || []),
     ...(source.study_profile.methods || []),
     ...(source.study_profile.focal_taxa || []),
@@ -482,6 +483,7 @@
     return [
       ["pole", sourceScopes(source).map(value => ({id: ({Arctic: "pole:arctic", Antarctic: "pole:antarctic", Bipolar: "pole:bipolar"}[value] || value), value, label: mappedLabel("poles", value), kind: "pole"}))],
       ["area", source.domains.map(value => ({id: `domain:${value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`, value, label: mappedLabel("domains", value), kind: "domain"}))],
+      ["expedition", (source.expedition_ids || []).map(id => ({...(byId.get(id) || {id}), label: labelFor(id), kind: "concept"}))],
       ["habitat", (source.study_profile.habitats || []).map(id => ({...(byId.get(id) || {id}), label: labelFor(id), kind: "concept"}))],
       ["method", (source.study_profile.methods || []).map(id => ({...(byId.get(id) || {id}), label: labelFor(id), kind: "concept"}))],
       ["taxon", (source.study_profile.focal_taxa || []).map(id => ({...(byId.get(id) || {id}), label: labelFor(id), kind: "concept"}))],

@@ -108,6 +108,12 @@ def main() -> int:
         for region in source.get("regions", []):
             if region not in concept_ids:
                 errors.append(f"{sid}: unknown region {region}")
+        for expedition in source.get("expedition_ids", []):
+            if expedition not in concept_ids or not expedition.startswith("expedition:"):
+                errors.append(f"{sid}: unknown expedition {expedition}")
+        provenance = source.get("expedition_provenance")
+        if provenance and (not provenance.get("locator") or not provenance.get("evidence_url") or not provenance.get("classification")):
+            errors.append(f"{sid}: incomplete expedition provenance")
         if source.get("collection") in {"scs-cold-seeps", "global-cold-seeps"}:
             for field in ("compartments", "topics", "sites"):
                 allowed = {item["id"] for item in taxonomy[field]}

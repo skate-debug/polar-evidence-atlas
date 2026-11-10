@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-05T17:26:03.169611+00:00",
+  "generated_at": "2026-11-09T14:37:15.541216+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {
@@ -529,6 +529,201 @@
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1038-srep35272",
+      "doi": "10.1038/srep35272",
+      "title": "Integrated analysis of bacterial and microeukaryotic communities from differentially active mud volcanoes in the Gulf of Cadiz.",
+      "publication_date": "2016-10-20",
+      "year": 2016,
+      "authors": [
+        "Coelho FJ",
+        "Louvado A",
+        "Domingues PM",
+        "Cleary DF",
+        "Ferreira M",
+        "Almeida A",
+        "Cunha MR",
+        "Cunha Â",
+        "Gomes NC"
+      ],
+      "journal": "Scientific reports",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/srep35272",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "microeukaryotes",
+        "methane"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "27762306",
+      "pmcid": "PMC5071872",
+      "volume": "6",
+      "issue": "",
+      "pages": "35272",
+      "author_records": [
+        {
+          "fullName": "Coelho FJ",
+          "lastName": "Coelho",
+          "firstName": "Francisco J R C",
+          "initials": "FJ",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-7638-8628"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Louvado A",
+          "lastName": "Louvado",
+          "firstName": "António",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-2579-1000"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Domingues PM",
+          "lastName": "Domingues",
+          "firstName": "Patrícia M",
+          "initials": "PM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              },
+              {
+                "affiliation": "Department of Chemistry &CICECO, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cleary DF",
+          "lastName": "Cleary",
+          "firstName": "Daniel F R",
+          "initials": "DF",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6143-3390"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ferreira M",
+          "lastName": "Ferreira",
+          "firstName": "Marina",
+          "initials": "M",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-0470-9677"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Almeida A",
+          "lastName": "Almeida",
+          "firstName": "Adelaide",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8422-8664"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cunha MR",
+          "lastName": "Cunha",
+          "firstName": "Marina R",
+          "initials": "MR",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cunha Â",
+          "lastName": "Cunha",
+          "firstName": "Ângela",
+          "initials": "Â",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gomes NC",
+          "lastName": "Gomes",
+          "firstName": "Newton C M",
+          "initials": "NC",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1934-0091"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
+              }
+            ]
+          }
+        }
+      ],
+      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
+      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
+      "matched_queries": [
+        "atlantic_polar"
+      ],
+      "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial",
+      "archived_at": "2026-11-09T14:37:15.540496+00:00",
+      "archive_reason": "Outside the current rolling discovery window; evidence and reviews remain available"
     },
     {
       "id": "global-seep-candidate:10-1073-pnas-072210299",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-05T17:26:03.169611+00:00",
-  "since": "2016-10-13",
-  "until": "2026-11-05",
+  "generated_at": "2026-11-09T14:37:15.541216+00:00",
+  "since": "2016-11-09",
+  "until": "2026-11-09",
   "collection": "global-cold-seeps",
   "queries": [
     {
@@ -5663,15 +5663,13 @@
       "topics": [
         "community",
         "genomes",
-        "methane",
-        "sulfur",
-        "geochemistry"
+        "methane"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "41797015",
       "pmcid": "",
       "volume": "217",
@@ -7109,6 +7107,49 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s43247-026-03222-7",
+      "doi": "10.1038/s43247-026-03222-7",
+      "title": "Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea",
+      "publication_date": "2026-01-30",
+      "year": 2026,
+      "authors": [
+        "Marenka Brussee",
+        "Henry Holmstrand",
+        "Birgit Wild",
+        "Denis Kosmach",
+        "Denis Chernykh",
+        "Natalia Shakhova",
+        "Arkadiy Kurilenko",
+        "Igor Semiletov",
+        "Örjan Gustafsson"
+      ],
+      "journal": "Communications Earth & Environment",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s43247-026-03222-7",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "water-column"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-11-09T14:37:15.541216+00:00",
+      "last_seen_at": "2026-11-09T14:37:15.541216+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -18546,6 +18587,45 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-1007-s00300-024-03316-y",
+      "doi": "10.1007/s00300-024-03316-y",
+      "title": "Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut",
+      "publication_date": "2024-10-16",
+      "year": 2024,
+      "authors": [
+        "Meng Ji",
+        "Alice C. Ortmann",
+        "Gary Wohlgeschaffen",
+        "Chris Jauer",
+        "Kumiko Azetsu-Scott"
+      ],
+      "journal": "Polar Biology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1007/s00300-024-03316-y",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "water-column"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-11-09T14:37:15.541216+00:00",
+      "last_seen_at": "2026-11-09T14:37:15.541216+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-3897-zookeys-1214-128594",
       "doi": "10.3897/zookeys.1214.128594",
       "title": "﻿New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin.",
@@ -19501,17 +19581,14 @@
         "sediment"
       ],
       "topics": [
-        "methane",
-        "sulfur",
-        "phosphorus",
-        "carbon",
-        "geochemistry"
+        "community",
+        "sulfur"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39262196",
       "pmcid": "",
       "volume": "22",
@@ -25436,6 +25513,50 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1016-j-dsr-2023-104156",
+      "doi": "10.1016/j.dsr.2023.104156",
+      "title": "Implications of transient methane flux on associated biological communities in high-arctic seep habitats, Storbanken, Norwegian Barents Sea",
+      "publication_date": "2023-11",
+      "year": 2023,
+      "authors": [
+        "Taylor P. Heyl",
+        "Giuliana Panieri",
+        "Daniel J. Fornari",
+        "Rune Mattingsdal",
+        "Simone Sauer",
+        "Haoyi Yao",
+        "Luke McCartin",
+        "Elisabeth McElwee",
+        "Timothy M. Shank"
+      ],
+      "journal": "Deep Sea Research Part I: Oceanographic Research Papers",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1016/j.dsr.2023.104156",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "context",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-11-09T14:37:15.541216+00:00",
+      "last_seen_at": "2026-11-09T14:37:15.541216+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -33580,17 +33701,18 @@
       "url": "https://doi.org/10.5194/bg-19-3897-2022",
       "publication_stage": "journal_record",
       "compartments": [
+        "symbiosis",
         "sediment"
       ],
       "topics": [
-        "methane",
-        "microeukaryotes"
+        "microeukaryotes",
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
       "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
       "matched_queries": [
@@ -37451,19 +37573,19 @@
       "url": "https://doi.org/10.1038/s41467-022-28129-7",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "symbiosis",
+        "organic-substrate"
       ],
       "topics": [
         "community",
         "carbon",
-        "symbioses",
-        "geochemistry"
+        "symbioses"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35136058",
       "pmcid": "PMC8826442",
       "volume": "13",
@@ -38488,6 +38610,51 @@
         "southwest_pacific"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-3390-microorganisms9112362",
+      "doi": "10.3390/microorganisms9112362",
+      "title": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea",
+      "publication_date": "2021-11-15",
+      "year": 2021,
+      "authors": [
+        "Shahjahon Begmatov",
+        "Alexander S. Savvichev",
+        "Vitaly V. Kadnikov",
+        "Alexey V. Beletsky",
+        "Igor I. Rusanov",
+        "Alexey A. Klyuvitkin",
+        "Ekaterina A. Novichkova",
+        "Andrey V. Mardanov",
+        "Nikolai V. Pimenov",
+        "Nikolai V. Ravin"
+      ],
+      "journal": "Microorganisms",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3390/microorganisms9112362",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "nitrogen"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "34835487",
+      "pmcid": "PMC8625253",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-11-09T14:37:15.541216+00:00",
+      "last_seen_at": "2026-11-09T14:37:15.541216+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -44992,23 +45159,17 @@
       "publication_stage": "journal_record",
       "compartments": [
         "water-column",
-        "bottom-water",
-        "sediment",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
         "community",
-        "methane",
-        "sulfur",
-        "carbon",
-        "geochemistry",
-        "methods"
+        "methane"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "33373752",
       "pmcid": "",
       "volume": "762",
@@ -63521,199 +63682,6 @@
       "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
       "matched_queries": [
         "seep_microbiology"
-      ],
-      "discovery_source": "Europe PMC core API",
-      "discovery_scope_screen": "lexical_or_editorial"
-    },
-    {
-      "id": "global-seep-candidate:10-1038-srep35272",
-      "doi": "10.1038/srep35272",
-      "title": "Integrated analysis of bacterial and microeukaryotic communities from differentially active mud volcanoes in the Gulf of Cadiz.",
-      "publication_date": "2016-10-20",
-      "year": 2016,
-      "authors": [
-        "Coelho FJ",
-        "Louvado A",
-        "Domingues PM",
-        "Cleary DF",
-        "Ferreira M",
-        "Almeida A",
-        "Cunha MR",
-        "Cunha Â",
-        "Gomes NC"
-      ],
-      "journal": "Scientific reports",
-      "collection": "global-cold-seeps",
-      "url": "https://doi.org/10.1038/srep35272",
-      "publication_stage": "journal_record",
-      "compartments": [
-        "sediment"
-      ],
-      "topics": [
-        "community",
-        "microeukaryotes",
-        "methane"
-      ],
-      "sites": [
-        "atlantic-seeps"
-      ],
-      "priority": "microbial",
-      "classification_basis": "Explicit inspected international comparison packet",
-      "pmid": "27762306",
-      "pmcid": "PMC5071872",
-      "volume": "6",
-      "issue": "",
-      "pages": "35272",
-      "author_records": [
-        {
-          "fullName": "Coelho FJ",
-          "lastName": "Coelho",
-          "firstName": "Francisco J R C",
-          "initials": "FJ",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0001-7638-8628"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Louvado A",
-          "lastName": "Louvado",
-          "firstName": "António",
-          "initials": "A",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-2579-1000"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Domingues PM",
-          "lastName": "Domingues",
-          "firstName": "Patrícia M",
-          "initials": "PM",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              },
-              {
-                "affiliation": "Department of Chemistry &CICECO, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Cleary DF",
-          "lastName": "Cleary",
-          "firstName": "Daniel F R",
-          "initials": "DF",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-6143-3390"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Ferreira M",
-          "lastName": "Ferreira",
-          "firstName": "Marina",
-          "initials": "M",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0003-0470-9677"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Almeida A",
-          "lastName": "Almeida",
-          "firstName": "Adelaide",
-          "initials": "A",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-8422-8664"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Cunha MR",
-          "lastName": "Cunha",
-          "firstName": "Marina R",
-          "initials": "MR",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Cunha Â",
-          "lastName": "Cunha",
-          "firstName": "Ângela",
-          "initials": "Â",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Gomes NC",
-          "lastName": "Gomes",
-          "firstName": "Newton C M",
-          "initials": "NC",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0003-1934-0091"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology &CESAM, University of Aveiro, Campus de Santiago, 3810-193 Aveiro, Portugal."
-              }
-            ]
-          }
-        }
-      ],
-      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
-      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
-      "matched_queries": [
-        "atlantic_polar"
       ],
       "discovery_source": "Europe PMC core API",
       "discovery_scope_screen": "lexical_or_editorial"
