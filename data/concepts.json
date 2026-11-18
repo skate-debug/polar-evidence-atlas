@@ -985,8 +985,8 @@
   {
     "id": "method:amplicon-sequencing",
     "type": "Method",
-    "label": "16S/18S amplicon sequencing",
-    "description": "Marker-gene sequencing for community composition."
+    "label": "Marker-gene amplicon sequencing",
+    "description": "Community profiling with amplified markers such as 16S rRNA, 18S rRNA or fungal ITS."
   },
   {
     "id": "method:single-cell-genomics",
@@ -2199,6 +2199,114 @@
     "id": "expedition:hausgarten-2000-2018",
     "type": "Expedition",
     "label": "HAUSGARTEN observation/cruise series, 2000–2018",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ara07c-2016",
+    "type": "Expedition",
+    "label": "ARAON ARA07C, 2016",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ara10c-2019",
+    "type": "Expedition",
+    "label": "ARAON ARA10C, 2019",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:go-sars-gs23-248",
+    "type": "Expedition",
+    "label": "G.O. Sars cruise 248 / GS23, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV G.O. Sars. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:teisten-kongsfjord-2023-2024",
+    "type": "Expedition",
+    "label": "Teisten Kongsfjorden campaigns, 2023–2024",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: MS Teisten. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:teisten-kb3-2019-2020",
+    "type": "Expedition",
+    "label": "Kongsfjorden KB3 seasonal sampling, 2019–2020",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: MS Teisten; additional RV Kronprins Haakon sampling. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:mosj-lance-2016-2017",
+    "type": "Expedition",
+    "label": "MOSJ Lance fjord surveys, 2016–2017",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Lance. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:fs2021-kronprins-haakon",
+    "type": "Expedition",
+    "label": "Fram Strait FS2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ice-camps-2014",
+    "type": "Expedition",
+    "label": "ICE-CAMPS Dease Strait, 2014",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Martin Bergmann for July sampling. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ttr19-2020",
+    "type": "Expedition",
+    "label": "Training-through-Research TTR-19, 2020",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Akademik Nikolaj Strakhov. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:arcticnet1502-gn02-2015",
+    "type": "Expedition",
+    "label": "ArcticNet1502 / GEOTRACES GN02, 2015",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Amundsen. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:arctic-floating-university-2019-2021",
+    "type": "Expedition",
+    "label": "Arctic Floating University cruises, 2019 and 2021",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Professor Molchanov; RV Mikhail Somov. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:ara06c-2015",
+    "type": "Expedition",
+    "label": "ARAON ARA06C, 2015",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:bioprospecting-2019",
+    "type": "Expedition",
+    "label": "Bioprospecting 2019 Arctic transect",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:oscar-dyson-2017-2019",
+    "type": "Expedition",
+    "label": "Oscar Dyson eastern Bering Sea cruises, 2017 and 2019",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: NOAA ship Oscar Dyson. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:mirai-mr23-05c",
+    "type": "Expedition",
+    "label": "Mirai MR23-05C, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Mirai. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:chinare13-2023",
+    "type": "Expedition",
+    "label": "CHINARE-13, 2023",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:polarstern-ps92-transsiz",
+    "type": "Expedition",
+    "label": "Polarstern PS92 / TRANSSIZ, 2015",
+    "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "expedition:nunataryuk-2022",
+    "type": "Expedition",
+    "label": "Nunataryuk Qikiqtaruk field campaign, 2022",
     "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
   }
 ]

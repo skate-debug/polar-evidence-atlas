@@ -7,12 +7,13 @@ from export_cold_seep_references import author_text, reference, sentence_case
 from prepare_public_data import restricted_paths
 from update_global_cold_seep_candidates import load, in_window
 from build import bibtex
+from curate_arctic_voyage_reviews import load_packets
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    packets = json.loads((ROOT / 'config/arctic_voyage_reviewed.json').read_text())
+    packets = load_packets()
     context = json.loads((ROOT / 'config/arctic_voyage_context.json').read_text())
     reviews = load('arctic_voyage_reviews.json', {})
     sources = {item['doi']: item for item in load('sources.json', [])}
@@ -21,6 +22,7 @@ def main():
     archive = load('arctic_voyage_archive.json', {})
     assert len({item['doi'] for item in packets}) == len(packets)
     assert {item['doi'] for item in reviews['reviews']} == {item['doi'] for item in packets}
+    assert len(reviews['reviews']) + context['baseline_sources'] == len(sources)
     assert reviews['as_of'] == context['as_of']
     for item in reviews['reviews']:
         assert sources[item['doi']]['id'] == item['source_id']
@@ -44,12 +46,29 @@ def main():
         assert not ('Antarctic' in item['title'] and 'Arctic' not in item['title'])
     assert author_text({'given': 'Cara C.M.', 'family': 'Manning'}) == 'Manning, C. C. M.'
     assert author_text({'given': 'Dong-Hun', 'family': 'Lee'}) == 'Lee, D.-H.'
+    assert author_text({'name': 'the PROSPECTOMICS Consortium'}) == 'the PROSPECTOMICS Consortium'
+    assert author_text({'collectiveName': 'Research Consortium'}) == 'Research Consortium'
+    assert 'White and Barents Seas' in sentence_case('THE WHITE AND BARENTS SEAS')
     assert 'Laptev Sea' in sentence_case('MICROBES IN THE LAPTEV SEA')
     freya = metadata['10.1038/s41467-025-67165-x']
     assert len(freya['author']) == 9 and freya['author'][7]['literal']
     assert 'and {the Arctic Deep - Extreme24 consortium} and' in bibtex(sources['10.1038/s41467-025-67165-x'], freya)
+    minor_seep = metadata['10.3389/fmicb.2025.1720187']
+    assert len(minor_seep['author']) == 10
+    assert ', & the PROSPECTOMICS Consortium.' in reference(sources['10.3389/fmicb.2025.1720187'], minor_seep)[0]
+    assert 'and {the PROSPECTOMICS Consortium}' in bibtex(sources['10.3389/fmicb.2025.1720187'], minor_seep)
     oceanog = metadata['10.5670/oceanog.2023.103']
     assert '6–17' in reference(sources['10.5670/oceanog.2023.103'], oceanog)[0]
+    for packet in packets:
+        source = sources[packet['doi']]
+        if packet.get('domains'):
+            assert source['domains'] == packet['domains']
+        if packet.get('poles'):
+            assert source['poles'] == packet['poles']
+        if packet.get('first_publication_date'):
+            review = next(item for item in reviews['reviews'] if item['doi'] == packet['doi'])
+            assert review['first_publication_date'] == packet['first_publication_date']
+            assert review['publication_date_evidence_url'] == packet['date_evidence_url']
     print('Arctic evidence/candidate joins, date windows, privacy and APA/BibTeX checks passed.')
     print('Curated access:', dict(Counter(item['access_level'] for item in reviews['reviews'])))
     print('Candidate status:', dict(Counter(item['status'] for item in candidates['candidates'])))

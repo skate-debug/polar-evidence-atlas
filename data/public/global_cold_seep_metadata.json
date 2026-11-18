@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09",
+  "generated_at": "2026-11-16",
   "provider": "Crossref REST API and independently inspected publisher/Europe PMC records",
   "public_snapshot_policy": "Bibliographic fields required by the atlas build; abstracts, reference lists, links to content files, and unused provider fields are omitted.",
   "records": {
@@ -83238,6 +83238,261 @@
       "URL": "https://doi.org/10.3389/fmicb.2025.1636046",
       "relation": {},
       "article-number": "1636046"
+    },
+    "10.3389/fmicb.2025.1720187": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                21
+              ]
+            ],
+            "date-time": "2026-01-21T00:00:00Z",
+            "timestamp": 1768953600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2025.1720187",
+      "type": "journal-article",
+      "title": "Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage",
+      "volume": "16",
+      "author": [
+        {
+          "given": "Ellen",
+          "family": "Schnabel",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "GFZ Helmholtz Centre for Geosciences, Section Geomicrobiology , Telegrafenberg",
+              "place": [
+                "Potsdam, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aurèle",
+          "family": "Vuillemin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "GFZ Helmholtz Centre for Geosciences, Section Geomicrobiology , Telegrafenberg",
+              "place": [
+                "Potsdam, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sarah",
+          "family": "Esser",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Chemistry, Environmental Metagenomics, Research Center One Health Ruhr of the University Alliance Ruhr, University Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lea",
+          "family": "Griesdorn",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Chemistry, Environmental Metagenomics, Research Center One Health Ruhr of the University Alliance Ruhr, University Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            },
+            {
+              "name": "Centre for Water and Environmental Research (ZWU), University of Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "André R.",
+          "family": "Soares",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Chemistry, Environmental Metagenomics, Research Center One Health Ruhr of the University Alliance Ruhr, University Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            },
+            {
+              "name": "Centre for Water and Environmental Research (ZWU), University of Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pål Tore",
+          "family": "Mørkved",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Science, Centre for Deep Sea Research, University of Bergen , Allégaten",
+              "place": [
+                "Bergen, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Steffen L.",
+          "family": "Jørgensen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Science, Centre for Deep Sea Research, University of Bergen , Allégaten",
+              "place": [
+                "Bergen, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexander J.",
+          "family": "Probst",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Chemistry, Environmental Metagenomics, Research Center One Health Ruhr of the University Alliance Ruhr, University Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            },
+            {
+              "name": "Centre for Water and Environmental Research (ZWU), University of Duisburg-Essen, Universitätsstraße",
+              "place": [
+                "Essen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jens",
+          "family": "Kallmeyer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "GFZ Helmholtz Centre for Geosciences, Section Geomicrobiology , Telegrafenberg",
+              "place": [
+                "Potsdam, Germany"
+              ]
+            },
+            {
+              "name": "Faculty of Biology, University Duisburg-Essen",
+              "place": [
+                "Essen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "name": "the PROSPECTOMICS Consortium",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            21
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            21
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2025.1720187",
+      "relation": {},
+      "article-number": "1720187"
     },
     "10.3389/fmicb.2026.1709097": {
       "publisher": "Frontiers Media SA",

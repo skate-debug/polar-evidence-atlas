@@ -13106,6 +13106,683 @@
       ],
       "curation_basis": "北极航次专题明确证据核查；发现限定于所核查摘要。",
       "_source_hash": "adb0f50c17a0ebe6"
+    },
+    "src:gcs-av-barents-minor-seepage-functions": {
+      "title": "弱渗漏影响下贫营养沉积物的地球化学变化与微生物代谢潜力",
+      "study_type": "孔隙水与宏基因组比较",
+      "study_profile": {
+        "spatial_scope": "巴伦支海南部 Håkjerringsdjupet；两个潜在烃渗漏站与一个参考站。",
+        "temporal_scope": "G.O. Sars 号第 248 航次／GS23，2023 年 6 月 6–18 日。",
+        "sample_design": "七根重力柱，孔隙水、气体、细胞计数及宏基因组分析，获得 48 个 MAG。",
+        "measured_or_derived": [
+          "七根重力柱，孔隙水、气体、细胞计数及宏基因组分析，获得 48 个 MAG。"
+        ]
+      },
+      "key_findings": [
+        "弱渗漏对应更还原的孔隙水特征，但群落多样性变化有限；MAG 提示 Lokiarchaeia、Bathyarchaeia、Dehalococcoidia 等具有多样的发酵和产乙酸潜力。"
+      ],
+      "limitations": [
+        "地球化学梯度和预测基因不直接测定交叉营养、类群特异活性或甲烷氧化速率；此处为弱渗漏，不是强渗漏微生物席。"
+      ],
+      "cite_for": [
+        "比较低通量渗漏沉积物与南海高生产力冷泉，避免将渗漏强度视为相同。",
+        "弱渗漏对应更还原的孔隙水特征，但群落多样性变化有限；MAG 提示 Lokiarchaeia、Bathyarchaeia、Dehalococcoidia 等具有多样的发酵和产乙酸潜力。"
+      ],
+      "do_not_overcite": [
+        "地球化学梯度和预测基因不直接测定交叉营养、类群特异活性或甲烷氧化速率；此处为弱渗漏，不是强渗漏微生物席。"
+      ],
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "341009b02fb9edea"
+    },
+    "src:av-kongsfjord-fungal-carbon-retention": {
+      "title": "高北极峡湾沉积物中真菌促进微生物碳保留",
+      "study_type": "定量稳定同位素探针实验",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴 Kongsfjorden 沉积物及流域比较。",
+        "temporal_scope": "峡湾采样于 2023 年 8 月、2024 年 7 月；比较土壤实验来自 2021 年。",
+        "sample_design": "七天、4°C 同位素标记氨基酸培养，结合 qPCR、ITS 测序及再矿化碳测量。",
+        "measured_or_derived": [
+          "七天、4°C 同位素标记氨基酸培养，结合 qPCR、ITS 测序及再矿化碳测量。"
+        ]
+      },
+      "key_findings": [
+        "qSIP 在内峡湾沉积物识别出 87 个同化氨基酸的真菌 OTU；真菌相对原核生物的同位素同化比越高，标记 CO2 产量越低。"
+      ],
+      "limitations": [
+        "添加底物培养支持短期生物量碳保留，不是实测长期埋藏速率；类群特异 qSIP 来自一个内峡湾站。"
+      ],
+      "cite_for": [
+        "解释沉积物碳处理时，在细菌、古菌档案之外纳入真菌贡献。"
+      ],
+      "do_not_overcite": [
+        "添加底物培养支持短期生物量碳保留，不是实测长期埋藏速率；类群特异 qSIP 来自一个内峡湾站。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "dabbb7d3a21d2451"
+    },
+    "src:av-kongsfjord-contrasting-years": {
+      "title": "北极峡湾两个气候差异年份的原核群落比较",
+      "study_type": "两年分层季节调查",
+      "study_profile": {
+        "spatial_scope": "Kongsfjorden KB3 站表层与深层水。",
+        "temporal_scope": "2019、2020 年春夏季。",
+        "sample_design": "40 份水样，16S 扩增子及环境测量；每份 1.2–5 L 经 0.22 µm Sterivex 过滤。",
+        "measured_or_derived": [
+          "40 份水样，16S 扩增子及环境测量；每份 1.2–5 L 经 0.22 µm Sterivex 过滤。"
+        ]
+      },
+      "key_findings": [
+        "较暖、受大西洋水影响的年份多样性更高、垂向群落更均一；较冷年份具有更强分层差异及不同水华演替。"
+      ],
+      "limitations": [
+        "两次春夏季调查不能确立长期趋势；过滤体积和深度覆盖不均限制比较，网络边不等于确证互作。"
+      ],
+      "cite_for": [
+        "作为航次滤膜样品解释中的季节与水团对照。"
+      ],
+      "do_not_overcite": [
+        "两次春夏季调查不能确立长期趋势；过滤体积和深度覆盖不均限制比较，网络边不等于确证互作。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "a168ad5d5875591a"
+    },
+    "src:av-mosj-fjord-nitrogen-metagenomes": {
+      "title": "大西洋水影响不同的斯瓦尔巴峡湾原核群落及氮循环潜力",
+      "study_type": "峡湾至陆架水文与宏基因组比较",
+      "study_profile": {
+        "spatial_scope": "Kongsfjorden、Rijpfjorden 向陆架及深海延伸的断面。",
+        "temporal_scope": "Lance 号／MOSJ，2016、2017 年 7–8 月。",
+        "sample_design": "表层、叶绿素最大层及深层水的 16S、宏基因组测序；2–4 L 经 0.22 µm Sterivex 过滤并于 −80°C 保存。",
+        "measured_or_derived": [
+          "表层、叶绿素最大层及深层水的 16S、宏基因组测序；2–4 L 经 0.22 µm Sterivex 过滤并于 −80°C 保存。"
+        ]
+      },
+      "key_findings": [
+        "水团对应不同原核群落；Kongsfjorden 固氮相关基因覆盖较高，两峡湾深层水的硝化相关类群更丰富。"
+      ],
+      "limitations": [
+        "功能基因不等于氮转化速率；Rijpfjorden 无 2017 年宏基因组，扩增子仅一个站两年重复，限制年际比较。"
+      ],
+      "cite_for": [
+        "比较宏基因组氮功能前匹配深度、水团及采样覆盖。"
+      ],
+      "do_not_overcite": [
+        "功能基因不等于氮转化速率；Rijpfjorden 无 2017 年宏基因组，扩增子仅一个站两年重复，限制年际比较。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "6f1e0b1adc5e5a30"
+    },
+    "src:av-fram-fs2021-nitrogen-rates": {
+      "title": "弗拉姆海峡北极水与大西洋水的固氮差异",
+      "study_type": "同位素速率与固氮群落调查",
+      "study_profile": {
+        "spatial_scope": "弗拉姆海峡东格陵兰流、西斯匹次卑尔根流及锋面。",
+        "temporal_scope": "FS2021，2021 年 7 月 31 日至 8 月 20 日；2025 年 12 月发表。",
+        "sample_design": "五站进行 24 小时 15N2／13C 培养，结合 nifH 扩增子及靶向 qPCR。",
+        "measured_or_derived": [
+          "五站进行 24 小时 15N2／13C 培养，结合 nifH 扩增子及靶向 qPCR。"
+        ]
+      },
+      "key_findings": [
+        "可检出固氮限于上层水体；所采大西洋水站最高达 10.15 nmol N L−1 d−1，nifH 读段以非蓝藻固氮类群为主。"
+      ],
+      "limitations": [
+        "一个大西洋水区速率站及瓶培养不能确立泛北极通量；nifH 丰度不能将实测速率分配到特定类群。"
+      ],
+      "cite_for": [
+        "为仅检测固氮基因的调查提供直接功能比较。"
+      ],
+      "do_not_overcite": [
+        "一个大西洋水区速率站及瓶培养不能确立泛北极通量；nifH 丰度不能将实测速率分配到特定类群。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "b61189458d0acf59"
+    },
+    "src:av-greenland-marine-ice-nucleation": {
+      "title": "西格陵兰海洋微生物与大气生物冰核颗粒的联系",
+      "study_type": "气水断面与海盐雾实验",
+      "study_profile": {
+        "spatial_scope": "戴维斯海峡至巴芬湾；空气、主体海水及表面微层。",
+        "temporal_scope": "摘要未提取采样日期及航次代码。",
+        "sample_design": "比较冰核颗粒与微生物群落，并结合实验室海盐雾实验。",
+        "measured_or_derived": [
+          "比较冰核颗粒与微生物群落，并结合实验室海盐雾实验。"
+        ]
+      },
+      "key_findings": [
+        "海水冰核颗粒随纬度增加，部分微生物类群与颗粒量相关；空气群落不同于海水，较强观测风速下海源贡献增加。"
+      ],
+      "limitations": [
+        "类群相关性不证明菌株特异成冰能力；大气颗粒也不是北极海冰柱微生物组。"
+      ],
+      "cite_for": [
+        "为长距离微生物断面增加海气界面比较。"
+      ],
+      "do_not_overcite": [
+        "类群相关性不证明菌株特异成冰能力；大气颗粒也不是北极海冰柱微生物组。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；发现限定于所核查摘要。",
+      "_source_hash": "6d81540b3c174f2d"
+    },
+    "src:av-adventfjord-resistome-genomes": {
+      "title": "受废水影响的高北极峡湾沉积物抗性基因与新微生物基因组",
+      "study_type": "沉积物抗性组与 MAG 调查",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴受废水影响的 Adventfjorden 沉积物。",
+        "temporal_scope": "摘要未提取采样日期及航次。",
+        "sample_design": "宏基因组重建及计算抗性基因分类。",
+        "measured_or_derived": [
+          "宏基因组重建及计算抗性基因分类。"
+        ]
+      },
+      "key_findings": [
+        "研究报告 644 个 MAG、217 个候选新家族中的 478 个预测新型 β-内酰胺酶，以及已知抗性决定因子。"
+      ],
+      "limitations": [
+        "预测酶及候选新门需验证；受废水影响沉积物不能代表原始北极基线或实测临床传播风险。"
+      ],
+      "cite_for": [
+        "讨论海洋抗性组变化时，将人为输入与纬度效应分开。"
+      ],
+      "do_not_overcite": [
+        "预测酶及候选新门需验证；受废水影响沉积物不能代表原始北极基线或实测临床传播风险。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；发现限定于所核查摘要。",
+      "_source_hash": "afe7907a3101d0e2"
+    },
+    "src:av-bering-arctic-three-domain-biogeography": {
+      "title": "白令海至北极沉积物中古菌、细菌与真菌的不同生物地理格局",
+      "study_type": "跨微生物类群沉积物断面",
+      "study_profile": {
+        "spatial_scope": "60–80°N 白令海至北极洋约 2500 km 断面的 72 个站。",
+        "temporal_scope": "所核查方法未确立采样年份、航次代码；2025 年发表。",
+        "sample_design": "箱式柱顶部 5 cm 沉积物，细菌、古菌、真菌扩增子及地球化学、距离衰减分析。",
+        "measured_or_derived": [
+          "箱式柱顶部 5 cm 沉积物，细菌、古菌、真菌扩增子及地球化学、距离衰减分析。"
+        ]
+      },
+      "key_findings": [
+        "古菌群落相似性随距离衰减快于细菌和真菌，高纬站群落组成有所区别。"
+      ],
+      "limitations": [
+        "空间关联不是实测扩散或代谢功能；以底层海水温盐代理沉积环境，站位未被认定为冷泉。"
+      ],
+      "cite_for": [
+        "为航次尺度细菌、古菌、真菌比较提供同介质沉积物基线。"
+      ],
+      "do_not_overcite": [
+        "空间关联不是实测扩散或代谢功能；以底层海水温盐代理沉积环境，站位未被认定为冷泉。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "61398c17277a08bb"
+    },
+    "src:av-ice-camps-iron-acquisition": {
+      "title": "北极春夏过渡期间浮游细菌的铁获取潜力",
+      "study_type": "季节宏基因组与转录调查",
+      "study_profile": {
+        "spatial_scope": "加拿大北极 Dease 海峡，0.2–3 µm 浮游细菌粒级。",
+        "temporal_scope": "ICE-CAMPS，2014 年 3–6 月，另有 7 月无冰水样。",
+        "sample_design": "冰下 2.5 m 水体，宏基因组铁获取基因及有限宏转录支持。",
+        "measured_or_derived": [
+          "冰下 2.5 m 水体，宏基因组铁获取基因及有限宏转录支持。"
+        ]
+      },
+      "key_findings": [
+        "铁载体摄取基因远多于合成基因；拟杆菌类群夏季增加，编码摄取功能但合成贡献很少。"
+      ],
+      "limitations": [
+        "基因格局提示公共资源竞争，不是实验确证的搭便车或铁限制；大量转录读段未匹配或未分类。"
+      ],
+      "cite_for": [
+        "在滤膜宏基因组中区分铁获取潜力与实测营养限制。"
+      ],
+      "do_not_overcite": [
+        "基因格局提示公共资源竞争，不是实验确证的搭便车或铁限制；大量转录读段未匹配或未分类。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "f4b2851a7f0a5545"
+    },
+    "src:av-barents-ttr19-benthic-baseline": {
+      "title": "巴伦支海东北部沉积物与底层水微生物群落结构",
+      "study_type": "分层底栖微生物基线",
+      "study_profile": {
+        "spatial_scope": "法兰士约瑟夫地群岛与新地岛之间的巴伦支海东北部。",
+        "temporal_scope": "TTR-19 航次，2020 年夏季。",
+        "sample_design": "177 份沉积物及底层水样品，16S、qPCR，结合沉积地质与氧化还原测量。",
+        "measured_or_derived": [
+          "177 份沉积物及底层水样品，16S、qPCR，结合沉积地质与氧化还原测量。"
+        ]
+      },
+      "key_findings": [
+        "底层水粒级与沉积层位间群落不同，类群分布与沉积厚度、海底地形、pH 和氧化还原条件相关。"
+      ],
+      "limitations": [
+        "分类学关联不测定硫酸盐、铁还原速率；低甲烷陆架调查属于背景比较，并非确证的活跃冷泉采样。"
+      ],
+      "cite_for": [
+        "将群落差异归因于渗漏前，先区分沉积层位与底层水效应。"
+      ],
+      "do_not_overcite": [
+        "分类学关联不测定硫酸盐、铁还原速率；低甲烷陆架调查属于背景比较，并非确证的活跃冷泉采样。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "d14fb74698422122"
+    },
+    "src:av-arctic-fjord-bacterial-metabarcoding": {
+      "title": "北极峡湾沉积物细菌多样性的 16S 扩增子研究",
+      "study_type": "细菌扩增子比较",
+      "study_profile": {
+        "spatial_scope": "两份北极峡湾沉积物样品及既有北极数据集。",
+        "temporal_scope": "可用摘要未提取采样日期及航次代码。",
+        "sample_design": "16S rRNA 基因扩增子测序及既有北极序列数据比较。",
+        "measured_or_derived": [
+          "16S rRNA 基因扩增子测序及既有北极序列数据比较。"
+        ]
+      },
+      "key_findings": [
+        "两份样品均以变形菌为主，并包含多个其他细菌门及较多未分类序列。"
+      ],
+      "limitations": [
+        "两份样品及异质二次数据不能确立泛北极普遍性；这是标记基因测序，不是宏基因组或直接代谢测量。"
+      ],
+      "cite_for": [
+        "有限分类学基线，使用时需匹配扩增区域与沉积环境。"
+      ],
+      "do_not_overcite": [
+        "两份样品及异质二次数据不能确立泛北极普遍性；这是标记基因测序，不是宏基因组或直接代谢测量。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；发现限定于所核查摘要。",
+      "_source_hash": "e40ea3a95b6d7844"
+    },
+    "src:av-geotraces-gn02-diazotrophs": {
+      "title": "加拿大北极门户固氮微生物的生物地理分异",
+      "study_type": "分粒级 nifH 断面调查",
+      "study_profile": {
+        "spatial_scope": "拉布拉多海、巴芬湾及加拿大北极群岛。",
+        "temporal_scope": "ArcticNet1502／GEOTRACES GN02，2015 年 7 月 10 日至 8 月 20 日。",
+        "sample_design": "11 站 125 份水样，深至约 2300 m；nifH 扩增子、UCYN-A qPCR，区分 ≥3 与 0.2–3 µm 粒级。",
+        "measured_or_derived": [
+          "11 站 125 份水样，深至约 2300 m；nifH 扩增子、UCYN-A qPCR，区分 ≥3 与 0.2–3 µm 粒级。"
+        ]
+      },
+      "key_findings": [
+        "非蓝藻固氮群落在拉布拉多海与巴芬湾、群岛水域间不同；检测到低丰度 UCYN-A。"
+      ],
+      "limitations": [
+        "未直接测定固氮速率；部分化学与 DNA 样品来自不同投放，以邻近时间、深度匹配。"
+      ],
+      "cite_for": [
+        "比较水团与粒级对固氮微生物出现的影响，与功能速率研究分开。"
+      ],
+      "do_not_overcite": [
+        "未直接测定固氮速率；部分化学与 DNA 样品来自不同投放，以邻近时间、深度匹配。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "84098314870007b9"
+    },
+    "src:av-barents-plankton-community-types": {
+      "title": "巴伦支海浮游原核生物的两类群落格局",
+      "study_type": "两区域扩增子调查",
+      "study_profile": {
+        "spatial_scope": "巴伦支海西部与东北部断面。",
+        "temporal_scope": "北极浮动大学 2019 年 6 月和 2021 年 6 月航次。",
+        "sample_design": "16S V4 群落、水文及不预设分组的群落聚类。",
+        "measured_or_derived": [
+          "16S V4 群落、水文及不预设分组的群落聚类。"
+        ]
+      },
+      "key_findings": [
+        "两类群落共享常见类群但相对丰度不同；地理位置解释部分变化，实测环境相关性不显著。"
+      ],
+      "limitations": [
+        "不同区域采于不同年份，空间与时间混杂；水团来源是解释，不是检验确证的原因。"
+      ],
+      "cite_for": [
+        "提醒勿将所有纬向群落分界直接解释为环境机制。"
+      ],
+      "do_not_overcite": [
+        "不同区域采于不同年份，空间与时间混杂；水团来源是解释，不是检验确证的原因。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "8b9d5d244cc9942a"
+    },
+    "src:av-ara06c-holocene-assembly": {
+      "title": "北极全新世海洋沉积过程与微生物群落组装",
+      "study_type": "沉积柱群落与零模型分析",
+      "study_profile": {
+        "spatial_scope": "楚科奇海内陆架水深 100 m 的 ARA06C-JPC01 柱。",
+        "temporal_scope": "2015 年 ARAON 航次；沉积记录跨全新世阶段。",
+        "sample_design": "10.7 m 沉积柱、地球化学、扩增子、qPCR 及系统发育组装模型；年代与邻近已定年柱相关对比。",
+        "measured_or_derived": [
+          "10.7 m 沉积柱、地球化学、扩增子、qPCR 及系统发育组装模型；年代与邻近已定年柱相关对比。"
+        ]
+      },
+      "key_findings": [
+        "应用的零模型主要将古菌归为同质选择，将细菌比较归为扩散限制或未主导过程。"
+      ],
+      "limitations": [
+        "零模型分类不直接观察扩散或互作；埋深与沉积历史不能视为现代时间实验。"
+      ],
+      "cite_for": [
+        "为沉积物宏基因组采样提供考虑深度、历史的基线。"
+      ],
+      "do_not_overcite": [
+        "零模型分类不直接观察扩散或互作；埋深与沉积历史不能视为现代时间实验。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "5b57c5bd406d1884"
+    },
+    "src:av-mosaic-ice-binding-proteins": {
+      "title": "中北冰洋原核冰结合蛋白的基因与结构多样性",
+      "study_type": "冬季海冰与水体宏基因组比较",
+      "study_profile": {
+        "spatial_scope": "MOSAiC 第 2 航段，冰内部、冰水界面及不同水深。",
+        "temporal_scope": "MOSAiC 2019–2020 冬季；方法中出现不一致的 2019 年 1 月起始日期，精确日期需核对样品元数据。",
+        "sample_design": "15 个文库，含两个混合水样文库；750 个 MAG 及 DUF3494 结构域、蛋白结构分析。",
+        "measured_or_derived": [
+          "15 个文库，含两个混合水样文库；750 个 MAG 及 DUF3494 结构域、蛋白结构分析。"
+        ]
+      },
+      "key_findings": [
+        "预测冰结合蛋白主要集中于冰生境；79 个 MAG 编码 199 个此类蛋白，具有多样结构域组合。"
+      ],
+      "limitations": [
+        "预测结构域、结构不是已证实冰结合活性；混合文库及同点冰层不是独立站位重复。"
+      ],
+      "cite_for": [
+        "直接适用于海冰滤膜宏基因组比较，但须明确注释证据与样品混合。"
+      ],
+      "do_not_overcite": [
+        "预测结构域、结构不是已证实冰结合活性；混合文库及同点冰层不是独立站位重复。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "73a0ad4c744c93ff"
+    },
+    "src:av-bioprospecting2019-surface-microbiomes": {
+      "title": "大西洋水影响下北极表层海洋微生物组的多样性与选择",
+      "study_type": "开放水体至冰下的扩增子断面",
+      "study_profile": {
+        "spatial_scope": "71.7–84.7°N，巴伦支海南部至南森海盆六站。",
+        "temporal_scope": "Bioprospecting 2019，7 月 4–18 日，Kronprins Haakon 号。",
+        "sample_design": "原核和微型真核扩增子、水化学及零模型；每张 0.22 µm 膜过滤 600 mL。",
+        "measured_or_derived": [
+          "原核和微型真核扩增子、水化学及零模型；每张 0.22 µm 膜过滤 600 mL。"
+        ]
+      },
+      "key_findings": [
+        "开放水体与冰缘偏向富营养型类群及硅藻，覆冰水体有更多寡营养型类群及小型浮游植物；模型指向同质选择。"
+      ],
+      "limitations": [
+        "六站单季调查不能确立长期大西洋化效应；生态选择为推断，非操控实验。"
+      ],
+      "cite_for": [
+        "在匹配水体、覆冰背景下同时比较原核与真核群落。"
+      ],
+      "do_not_overcite": [
+        "六站单季调查不能确立长期大西洋化效应；生态选择为推断，非操控实验。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "7d2932bd6642e331"
+    },
+    "src:av-roseobacter-polar-biogeography": {
+      "title": "653 个 MAG 与 SAG 揭示全球海洋 Roseobacter 类群功能生物地理",
+      "study_type": "全球比较生态基因组学",
+      "study_profile": {
+        "spatial_scope": "含北极、南极来源区域的全球浮游基因组。",
+        "temporal_scope": "多个来源数据集，不是同一时期的单航次。",
+        "sample_design": "质量筛选后的 610 个 MAG、43 个 SAG，基因组系统发育、功能基因及地理分布分析。",
+        "measured_or_derived": [
+          "质量筛选后的 610 个 MAG、43 个 SAG，基因组系统发育、功能基因及地理分布分析。"
+        ]
+      },
+      "key_findings": [
+        "浮游分支在地理分布、基因组精简及光能基因上不同，包括新划分的北极相关 AAPR、AAR 分支。"
+      ],
+      "limitations": [
+        "基因组通路不确立实测能量通量或活性；全球重分析不是对每个来源航次的独立重复。"
+      ],
+      "cite_for": [
+        "为航次宏基因组中仅属级 Roseobacter 注释补充谱系解析参考。"
+      ],
+      "do_not_overcite": [
+        "基因组通路不确立实测能量通量或活性；全球重分析不是对每个来源航次的独立重复。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "a7fd207ac1009702"
+    },
+    "src:av-bering-low-ice-protistan-parasites": {
+      "title": "低海冰暖年份白令海东部秋季原生寄生生物增多",
+      "study_type": "两航次原生生物比较",
+      "study_profile": {
+        "spatial_scope": "白令海东部长时系泊站附近表层水。",
+        "temporal_scope": "Oscar Dyson 号，2017 年 9–10 月及 2019 年 9 月航次。",
+        "sample_design": "18S 群落，结合海冰历史、水文、叶绿素及颗粒碳测量。",
+        "measured_or_derived": [
+          "18S 群落，结合海冰历史、水文、叶绿素及颗粒碳测量。"
+        ]
+      },
+      "key_findings": [
+        "较暖、低海冰的 2019 年调查中，候选顶复门寄生生物相对占比远高于 2017 年。"
+      ],
+      "limitations": [
+        "扩增子比例不量化宿主感染或疾病；两年不能确立气候趋势或温度因果。"
+      ],
+      "cite_for": [
+        "解释北极门户航次的食物网差异时保留寄生原生生物维度。"
+      ],
+      "do_not_overcite": [
+        "扩增子比例不量化宿主感染或疾病；两年不能确立气候趋势或温度因果。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "43f37bbb80a29208"
+    },
+    "src:av-mirai-chukchi-resuspension-diatoms": {
+      "title": "楚科奇陆架沉积硅藻再悬浮对秋季水华的影响",
+      "study_type": "船上沉积物接种实验",
+      "study_profile": {
+        "spatial_scope": "楚科奇陆架 70.5°N、168.75°W，水深 39 m。",
+        "temporal_scope": "Mirai 号 MR23-05C，2023 年 9 月 9 日采样。",
+        "sample_design": "八天、三重复营养盐处理与沉积物加营养盐处理；色素、显微及 18S 测序。",
+        "measured_or_derived": [
+          "八天、三重复营养盐处理与沉积物加营养盐处理；色素、显微及 18S 测序。"
+        ]
+      },
+      "key_findings": [
+        "加入沉积物提高初始生物量、改变优势硅藻并加快水华形成，但未提高最大比生长率或光合效率。"
+      ],
+      "limitations": [
+        "单站瓶实验检验再悬浮潜力，不量化风暴水华的频率或区域规模。"
+      ],
+      "cite_for": [
+        "联系底栖与水柱微生物组时，区分沉积物种源输入和营养盐补给。"
+      ],
+      "do_not_overcite": [
+        "单站瓶实验检验再悬浮潜力，不量化风暴水华的频率或区域规模。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "c48d72b2a5fc7a71"
+    },
+    "src:av-chinare13-mercury-rebound": {
+      "title": "浮游植物相关有机质与海冰融化对流共同关联北极夏季汞回升",
+      "study_type": "航次汞观测与统计模型",
+      "study_profile": {
+        "spatial_scope": "白令海峡至北极点，跨开放水体、边缘冰区及覆冰水体。",
+        "temporal_scope": "CHINARE-13，2023 年 7 月 24 日至 9 月 15 日。",
+        "sample_design": "大气及溶解气态汞、叶绿素／CDOM、气象观测及广义加性模型。",
+        "measured_or_derived": [
+          "大气及溶解气态汞、叶绿素／CDOM、气象观测及广义加性模型。"
+        ]
+      },
+      "key_findings": [
+        "夏季大气汞回升与边缘冰区溶解汞增加同步；生产力相关有机质和对流有助于解释变化。"
+      ],
+      "limitations": [
+        "这是汞与生态系统背景，不是微生物组测序或微生物汞转化通路的直接检验。"
+      ],
+      "cite_for": [
+        "联系航次水化学与生物协变量，避免从环境相关性推断基因。"
+      ],
+      "do_not_overcite": [
+        "这是汞与生态系统背景，不是微生物组测序或微生物汞转化通路的直接检验。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "fd903803508e3ecb"
+    },
+    "src:av-transsiz-foraminiferal-phytodetritus": {
+      "title": "斯瓦尔巴北部冰缘区春季植物碎屑中的底栖有孔虫定殖",
+      "study_type": "植物碎屑与沉积物微生境比较",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴以北巴伦支海坡、耶尔马克高原及 Sophia 海盆。",
+        "temporal_scope": "Polarstern 号 PS92／TRANSSIZ，2015 年 5–6 月。",
+        "sample_design": "视频辅助取柱、玫瑰红染色有孔虫及配对植物碎屑、顶部 1 cm 沉积群落。",
+        "measured_or_derived": [
+          "视频辅助取柱、玫瑰红染色有孔虫及配对植物碎屑、顶部 1 cm 沉积群落。"
+        ]
+      },
+      "key_findings": [
+        "新鲜植物碎屑中的有孔虫群落不同于下伏沉积物，物种及微生境偏好因站位而异。"
+      ],
+      "limitations": [
+        "染色是操作性存活代理，不是代谢速率测量；三管对应沉积层被混合，而非保留独立重复。"
+      ],
+      "cite_for": [
+        "不应将沉降藻类物质与下伏沉积物并为同一底栖微生物组类别。"
+      ],
+      "do_not_overcite": [
+        "染色是操作性存活代理，不是代谢速率测量；三管对应沉积层被混合，而非保留独立重复。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "9769d343219ee5e0"
+    },
+    "src:av-kongsfjord-pigment-time-series": {
+      "title": "大西洋水入侵与 Kongsfjorden 夏季浮游植物年际变化",
+      "study_type": "多年色素断面调查",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴 Kongsfjorden 固定断面。",
+        "temporal_scope": "2007–2018 年夏季观测；2023 年发表。",
+        "sample_design": "水柱叶绿素、光合色素、营养盐及水团比较。",
+        "measured_or_derived": [
+          "水柱叶绿素、光合色素、营养盐及水团比较。"
+        ]
+      },
+      "key_findings": [
+        "色素界定的群落组成及生物量年际变化，大西洋水入侵与营养盐、分层变化相关。"
+      ],
+      "limitations": [
+        "色素类群不是物种解析序列；营养限制由浓度、比值推断，非营养盐添加实验。"
+      ],
+      "cite_for": [
+        "为单航次微生物组观测补充多年水华背景。"
+      ],
+      "do_not_overcite": [
+        "色素类群不是物种解析序列；营养限制由浓度、比值推断，非营养盐添加实验。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；发现限定于所核查摘要。",
+      "_source_hash": "ad2d4da3e96aba87"
+    },
+    "src:av-polar-ancient-virus-host-patterns": {
+      "title": "末次冰期以来湖泊与海洋沉积物的古病毒宿主格局",
+      "study_type": "沉积古 DNA 综合分析",
+      "study_profile": {
+        "spatial_scope": "五个西伯利亚湖泊柱及三个亚北极、南极海洋柱。",
+        "temporal_scope": "复用柱跨晚更新世至全新世；采样年代不同于沉积年代。",
+        "sample_design": "沉积古 DNA 宏基因组、参考比对、损伤认证及文献界定的病毒宿主共现分析。",
+        "measured_or_derived": [
+          "沉积古 DNA 宏基因组、参考比对、损伤认证及文献界定的病毒宿主共现分析。"
+        ]
+      },
+      "key_findings": [
+        "湖泊与海洋病毒群落不同，对 83 对有文献依据的病毒宿主进行了长期协变分析；白令海格局受优势宿主菌株影响。"
+      ],
+      "limitations": [
+        "古序列与共现不证明感染、存活或历史裂解溶原转换；保存与参考库偏差限制解释。"
+      ],
+      "cite_for": [
+        "航次比较时区分沉积历史信号与活水柱病毒组。"
+      ],
+      "do_not_overcite": [
+        "古序列与共现不证明感染、存活或历史裂解溶原转换；保存与参考库偏差限制解释。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "300b87d4c71468d9"
+    },
+    "src:av-arctic-dammed-basin-redox": {
+      "title": "白海与巴伦支海半封闭海湾水交换受限后的微生物及氧化还原过程",
+      "study_type": "水文对比的速率与群落调查",
+      "study_profile": {
+        "spatial_scope": "Kislaya Guba 潮汐电站海湾及 Kanda 湾，海水交换受限。",
+        "temporal_scope": "2023–2024 冬春季，经冰孔采样。",
+        "sample_design": "16S、沉积化学及双重复 24 小时 14C／35S 示踪，测定甲烷、硫酸盐过程。",
+        "measured_or_derived": [
+          "16S、沉积化学及双重复 24 小时 14C／35S 示踪，测定甲烷、硫酸盐过程。"
+        ]
+      },
+      "key_findings": [
+        "交换受限沉积物甲烷、硫化物较多，硫酸盐还原、产甲烷及甲烷氧化速率较高，群落近似缺氧水盆。"
+      ],
+      "limitations": [
+        "受水坝影响海湾不是天然烃冷泉；观测比较与培养不重建筑坝前生态，也不分离所有水坝效应。"
+      ],
+      "cite_for": [
+        "非冷泉氧化还原对照，说明仅凭甲烷相关类群不能认定冷泉。"
+      ],
+      "do_not_overcite": [
+        "受水坝影响海湾不是天然烃冷泉；观测比较与培养不重建筑坝前生态，也不分离所有水坝效应。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "8f951c0bbe0a1a63"
+    },
+    "src:av-araon-east-siberian-genome-resource": {
+      "title": "东西伯利亚海沉积物 16S 与宏基因组数据及 211 个 MAG",
+      "study_type": "沉积物扩增子与 MAG 数据资源",
+      "study_profile": {
+        "spatial_scope": "东西伯利亚海 73–77°N 表层沉积物。",
+        "temporal_scope": "ARAON 号 ARA07C（2016 年 9 月）与 ARA10C（2019 年 9 月）。",
+        "sample_design": "13 站扩增子、七站顶部 1 cm 宏基因组，重建 211 个 MAG。",
+        "measured_or_derived": [
+          "13 站扩增子、七站顶部 1 cm 宏基因组，重建 211 个 MAG。"
+        ]
+      },
+      "key_findings": [
+        "资源含 209 个细菌、两个古菌 MAG；按研究参考分类，183 个未归入已知物种。"
+      ],
+      "limitations": [
+        "MAG 数不等于独立物种数，近缘基因组可跨站重复；分类新颖性及通路注释不确立生态实测速率。"
+      ],
+      "cite_for": [
+        "可复用的太平洋侧北极沉积物参考，具备明确航次、层位与登录号。"
+      ],
+      "do_not_overcite": [
+        "MAG 数不等于独立物种数，近缘基因组可跨站重复；分类新颖性及通路注释不确立生态实测速率。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "a020bf4bf79aabb0"
+    },
+    "src:av-qikiqtaruk-permafrost-carbon-fate": {
+      "title": "北极近岸海洋沉积物中冻土来源有机碳的有限再矿化",
+      "study_type": "碳同位素与微生物脂质来源评估",
+      "study_profile": {
+        "spatial_scope": "加拿大 Qikiqtaruk／Herschel 岛近岸两个沉积站。",
+        "temporal_scope": "Nunataryuk 2022 年野外调查；2026 年 7 月发表。",
+        "sample_design": "孔隙水 DIC、微生物脂质双碳同位素、沉积地球化学及扩增子群落。",
+        "measured_or_derived": [
+          "孔隙水 DIC、微生物脂质双碳同位素、沉积地球化学及扩增子群落。"
+        ]
+      },
+      "key_findings": [
+        "总体沉积碳主要为古老陆源物质，但再矿化碳及细菌脂质更年轻；研究估计重新沉积的更新世碳中不足 10% 被呼吸消耗。"
+      ],
+      "limitations": [
+        "估计依赖站位与模型，不包含沉积前可能发生的降解；不是泛北极埋藏比例，也不否定微生物降解潜力。"
+      ],
+      "cite_for": [
+        "将实际碳利用与 CAZyme 潜力比较，不同底物、站位不必具有相同碳命运。"
+      ],
+      "do_not_overcite": [
+        "估计依赖站位与模型，不包含沉积前可能发生的降解；不是泛北极埋藏比例，也不否定微生物降解潜力。"
+      ],
+      "curation_basis": "北极航次专题明确证据核查；仅核查所列全文段落。",
+      "_source_hash": "90e8070805128a7a"
     }
   },
   "claims": {
@@ -16892,6 +17569,214 @@
       "locator": "摘要：六个水文站及羽状体与背景 DOM 差异。",
       "confidence_note": "分子式类别是化学代理，不是已确证结构或实测微生物生产途径。",
       "_source_hash": "8fe97926eda02f4d"
+    },
+    "claim:gcs-av-barents-minor-seepage-functions": {
+      "statement": "弱渗漏对应更还原的孔隙水特征，但群落多样性变化有限；MAG 提示 Lokiarchaeia、Bathyarchaeia、Dehalococcoidia 等具有多样的发酵和产乙酸潜力。",
+      "scope": "巴伦支海南部 Håkjerringsdjupet；两个潜在烃渗漏站与一个参考站。",
+      "evidence_basis": "七根重力柱，孔隙水、气体、细胞计数及宏基因组分析，获得 48 个 MAG。",
+      "locator": "研究区与采样；孔隙水地球化学；MAG 基因组成。",
+      "confidence_note": "地球化学梯度和预测基因不直接测定交叉营养、类群特异活性或甲烷氧化速率；此处为弱渗漏，不是强渗漏微生物席。",
+      "_source_hash": "03125d98058f829e"
+    },
+    "claim:av-kongsfjord-fungal-carbon-retention": {
+      "statement": "qSIP 在内峡湾沉积物识别出 87 个同化氨基酸的真菌 OTU；真菌相对原核生物的同位素同化比越高，标记 CO2 产量越低。",
+      "scope": "斯瓦尔巴 Kongsfjorden 沉积物及流域比较。",
+      "evidence_basis": "七天、4°C 同位素标记氨基酸培养，结合 qPCR、ITS 测序及再矿化碳测量。",
+      "locator": "研究区与采样；SIP 培养；峡湾真菌；真菌类群氨基酸同化定量。",
+      "confidence_note": "添加底物培养支持短期生物量碳保留，不是实测长期埋藏速率；类群特异 qSIP 来自一个内峡湾站。",
+      "_source_hash": "28c7fd8410de7b06"
+    },
+    "claim:av-kongsfjord-contrasting-years": {
+      "statement": "较暖、受大西洋水影响的年份多样性更高、垂向群落更均一；较冷年份具有更强分层差异及不同水华演替。",
+      "scope": "Kongsfjorden KB3 站表层与深层水。",
+      "evidence_basis": "40 份水样，16S 扩增子及环境测量；每份 1.2–5 L 经 0.22 µm Sterivex 过滤。",
+      "locator": "样品采集；摘要；结论。",
+      "confidence_note": "两次春夏季调查不能确立长期趋势；过滤体积和深度覆盖不均限制比较，网络边不等于确证互作。",
+      "_source_hash": "ab43cd53f5e51d49"
+    },
+    "claim:av-mosj-fjord-nitrogen-metagenomes": {
+      "statement": "水团对应不同原核群落；Kongsfjorden 固氮相关基因覆盖较高，两峡湾深层水的硝化相关类群更丰富。",
+      "scope": "Kongsfjorden、Rijpfjorden 向陆架及深海延伸的断面。",
+      "evidence_basis": "表层、叶绿素最大层及深层水的 16S、宏基因组测序；2–4 L 经 0.22 µm Sterivex 过滤并于 −80°C 保存。",
+      "locator": "采样；样品处理；生物信息学；结论。",
+      "confidence_note": "功能基因不等于氮转化速率；Rijpfjorden 无 2017 年宏基因组，扩增子仅一个站两年重复，限制年际比较。",
+      "_source_hash": "a545d4b0caeb80a2"
+    },
+    "claim:av-fram-fs2021-nitrogen-rates": {
+      "statement": "可检出固氮限于上层水体；所采大西洋水站最高达 10.15 nmol N L−1 d−1，nifH 读段以非蓝藻固氮类群为主。",
+      "scope": "弗拉姆海峡东格陵兰流、西斯匹次卑尔根流及锋面。",
+      "evidence_basis": "五站进行 24 小时 15N2／13C 培养，结合 nifH 扩增子及靶向 qPCR。",
+      "locator": "研究水区；固氮及初级生产速率测量；结语。",
+      "confidence_note": "一个大西洋水区速率站及瓶培养不能确立泛北极通量；nifH 丰度不能将实测速率分配到特定类群。",
+      "_source_hash": "0284df188cb76ba9"
+    },
+    "claim:av-greenland-marine-ice-nucleation": {
+      "statement": "海水冰核颗粒随纬度增加，部分微生物类群与颗粒量相关；空气群落不同于海水，较强观测风速下海源贡献增加。",
+      "scope": "戴维斯海峡至巴芬湾；空气、主体海水及表面微层。",
+      "evidence_basis": "比较冰核颗粒与微生物群落，并结合实验室海盐雾实验。",
+      "locator": "摘要：断面、颗粒与类群关联、海盐雾实验。",
+      "confidence_note": "类群相关性不证明菌株特异成冰能力；大气颗粒也不是北极海冰柱微生物组。",
+      "_source_hash": "e49fb0650b06a940"
+    },
+    "claim:av-adventfjord-resistome-genomes": {
+      "statement": "研究报告 644 个 MAG、217 个候选新家族中的 478 个预测新型 β-内酰胺酶，以及已知抗性决定因子。",
+      "scope": "斯瓦尔巴受废水影响的 Adventfjorden 沉积物。",
+      "evidence_basis": "宏基因组重建及计算抗性基因分类。",
+      "locator": "摘要：MAG、抗性基因及计算预测新颖性。",
+      "confidence_note": "预测酶及候选新门需验证；受废水影响沉积物不能代表原始北极基线或实测临床传播风险。",
+      "_source_hash": "84329aebc4595f9c"
+    },
+    "claim:av-bering-arctic-three-domain-biogeography": {
+      "statement": "古菌群落相似性随距离衰减快于细菌和真菌，高纬站群落组成有所区别。",
+      "scope": "60–80°N 白令海至北极洋约 2500 km 断面的 72 个站。",
+      "evidence_basis": "箱式柱顶部 5 cm 沉积物，细菌、古菌、真菌扩增子及地球化学、距离衰减分析。",
+      "locator": "沉积物采样；距离衰减关系；数据可用性。",
+      "confidence_note": "空间关联不是实测扩散或代谢功能；以底层海水温盐代理沉积环境，站位未被认定为冷泉。",
+      "_source_hash": "82a2244fce827c6a"
+    },
+    "claim:av-ice-camps-iron-acquisition": {
+      "statement": "铁载体摄取基因远多于合成基因；拟杆菌类群夏季增加，编码摄取功能但合成贡献很少。",
+      "scope": "加拿大北极 Dease 海峡，0.2–3 µm 浮游细菌粒级。",
+      "evidence_basis": "冰下 2.5 m 水体，宏基因组铁获取基因及有限宏转录支持。",
+      "locator": "采样；铁载体合成基因；基因表达；结论。",
+      "confidence_note": "基因格局提示公共资源竞争，不是实验确证的搭便车或铁限制；大量转录读段未匹配或未分类。",
+      "_source_hash": "52f11efc8cf9b576"
+    },
+    "claim:av-barents-ttr19-benthic-baseline": {
+      "statement": "底层水粒级与沉积层位间群落不同，类群分布与沉积厚度、海底地形、pH 和氧化还原条件相关。",
+      "scope": "法兰士约瑟夫地群岛与新地岛之间的巴伦支海东北部。",
+      "evidence_basis": "177 份沉积物及底层水样品，16S、qPCR，结合沉积地质与氧化还原测量。",
+      "locator": "摘要；2.1–2.2 研究区与采样；3.1 站位特征。",
+      "confidence_note": "分类学关联不测定硫酸盐、铁还原速率；低甲烷陆架调查属于背景比较，并非确证的活跃冷泉采样。",
+      "_source_hash": "eef428b3551e42d6"
+    },
+    "claim:av-arctic-fjord-bacterial-metabarcoding": {
+      "statement": "两份样品均以变形菌为主，并包含多个其他细菌门及较多未分类序列。",
+      "scope": "两份北极峡湾沉积物样品及既有北极数据集。",
+      "evidence_basis": "16S rRNA 基因扩增子测序及既有北极序列数据比较。",
+      "locator": "摘要：两样品设计及细菌组成。",
+      "confidence_note": "两份样品及异质二次数据不能确立泛北极普遍性；这是标记基因测序，不是宏基因组或直接代谢测量。",
+      "_source_hash": "e905c8756b732f72"
+    },
+    "claim:av-geotraces-gn02-diazotrophs": {
+      "statement": "非蓝藻固氮群落在拉布拉多海与巴芬湾、群岛水域间不同；检测到低丰度 UCYN-A。",
+      "scope": "拉布拉多海、巴芬湾及加拿大北极群岛。",
+      "evidence_basis": "11 站 125 份水样，深至约 2300 m；nifH 扩增子、UCYN-A qPCR，区分 ≥3 与 0.2–3 µm 粒级。",
+      "locator": "航次样品与环境数据；摘要；结论。首次在线日期采用出版社历史。",
+      "confidence_note": "未直接测定固氮速率；部分化学与 DNA 样品来自不同投放，以邻近时间、深度匹配。",
+      "_source_hash": "f1031e5ee491cf23"
+    },
+    "claim:av-barents-plankton-community-types": {
+      "statement": "两类群落共享常见类群但相对丰度不同；地理位置解释部分变化，实测环境相关性不显著。",
+      "scope": "巴伦支海西部与东北部断面。",
+      "evidence_basis": "16S V4 群落、水文及不预设分组的群落聚类。",
+      "locator": "摘要；2 材料与方法；5 结论。",
+      "confidence_note": "不同区域采于不同年份，空间与时间混杂；水团来源是解释，不是检验确证的原因。",
+      "_source_hash": "c40b2336848ee276"
+    },
+    "claim:av-ara06c-holocene-assembly": {
+      "statement": "应用的零模型主要将古菌归为同质选择，将细菌比较归为扩散限制或未主导过程。",
+      "scope": "楚科奇海内陆架水深 100 m 的 ARA06C-JPC01 柱。",
+      "evidence_basis": "10.7 m 沉积柱、地球化学、扩增子、qPCR 及系统发育组装模型；年代与邻近已定年柱相关对比。",
+      "locator": "沉积柱及地球化学；与古气候阶段相关的微生物组装过程。",
+      "confidence_note": "零模型分类不直接观察扩散或互作；埋深与沉积历史不能视为现代时间实验。",
+      "_source_hash": "970cf24c30862e12"
+    },
+    "claim:av-mosaic-ice-binding-proteins": {
+      "statement": "预测冰结合蛋白主要集中于冰生境；79 个 MAG 编码 199 个此类蛋白，具有多样结构域组合。",
+      "scope": "MOSAiC 第 2 航段，冰内部、冰水界面及不同水深。",
+      "evidence_basis": "15 个文库，含两个混合水样文库；750 个 MAG 及 DUF3494 结构域、蛋白结构分析。",
+      "locator": "2.1 采样；3.1 编码冰结合蛋白的群落；3.3 基因组背景。",
+      "confidence_note": "预测结构域、结构不是已证实冰结合活性；混合文库及同点冰层不是独立站位重复。",
+      "_source_hash": "4aea8aed7fa64d45"
+    },
+    "claim:av-bioprospecting2019-surface-microbiomes": {
+      "statement": "开放水体与冰缘偏向富营养型类群及硅藻，覆冰水体有更多寡营养型类群及小型浮游植物；模型指向同质选择。",
+      "scope": "71.7–84.7°N，巴伦支海南部至南森海盆六站。",
+      "evidence_basis": "原核和微型真核扩增子、水化学及零模型；每张 0.22 µm 膜过滤 600 mL。",
+      "locator": "研究区；水样采集；结论。",
+      "confidence_note": "六站单季调查不能确立长期大西洋化效应；生态选择为推断，非操控实验。",
+      "_source_hash": "ae06c586b428e2b5"
+    },
+    "claim:av-roseobacter-polar-biogeography": {
+      "statement": "浮游分支在地理分布、基因组精简及光能基因上不同，包括新划分的北极相关 AAPR、AAR 分支。",
+      "scope": "含北极、南极来源区域的全球浮游基因组。",
+      "evidence_basis": "质量筛选后的 610 个 MAG、43 个 SAG，基因组系统发育、功能基因及地理分布分析。",
+      "locator": "摘要；样品来源、宏基因组质控、组装与分箱。",
+      "confidence_note": "基因组通路不确立实测能量通量或活性；全球重分析不是对每个来源航次的独立重复。",
+      "_source_hash": "3ef320021a6c7412"
+    },
+    "claim:av-bering-low-ice-protistan-parasites": {
+      "statement": "较暖、低海冰的 2019 年调查中，候选顶复门寄生生物相对占比远高于 2017 年。",
+      "scope": "白令海东部长时系泊站附近表层水。",
+      "evidence_basis": "18S 群落，结合海冰历史、水文、叶绿素及颗粒碳测量。",
+      "locator": "航次详情；摘要；研究局限；结论。",
+      "confidence_note": "扩增子比例不量化宿主感染或疾病；两年不能确立气候趋势或温度因果。",
+      "_source_hash": "55765770f3e72e72"
+    },
+    "claim:av-mirai-chukchi-resuspension-diatoms": {
+      "statement": "加入沉积物提高初始生物量、改变优势硅藻并加快水华形成，但未提高最大比生长率或光合效率。",
+      "scope": "楚科奇陆架 70.5°N、168.75°W，水深 39 m。",
+      "evidence_basis": "八天、三重复营养盐处理与沉积物加营养盐处理；色素、显微及 18S 测序。",
+      "locator": "材料与方法；结果。",
+      "confidence_note": "单站瓶实验检验再悬浮潜力，不量化风暴水华的频率或区域规模。",
+      "_source_hash": "af3b159ca1dc21dd"
+    },
+    "claim:av-chinare13-mercury-rebound": {
+      "statement": "夏季大气汞回升与边缘冰区溶解汞增加同步；生产力相关有机质和对流有助于解释变化。",
+      "scope": "白令海峡至北极点，跨开放水体、边缘冰区及覆冰水体。",
+      "evidence_basis": "大气及溶解气态汞、叶绿素／CDOM、气象观测及广义加性模型。",
+      "locator": "摘要；研究区；边缘冰区初级生产相关溶解有机组分。",
+      "confidence_note": "这是汞与生态系统背景，不是微生物组测序或微生物汞转化通路的直接检验。",
+      "_source_hash": "e22c63c774695b30"
+    },
+    "claim:av-transsiz-foraminiferal-phytodetritus": {
+      "statement": "新鲜植物碎屑中的有孔虫群落不同于下伏沉积物，物种及微生境偏好因站位而异。",
+      "scope": "斯瓦尔巴以北巴伦支海坡、耶尔马克高原及 Sophia 海盆。",
+      "evidence_basis": "视频辅助取柱、玫瑰红染色有孔虫及配对植物碎屑、顶部 1 cm 沉积群落。",
+      "locator": "摘要；研究区；样品采集与处理。",
+      "confidence_note": "染色是操作性存活代理，不是代谢速率测量；三管对应沉积层被混合，而非保留独立重复。",
+      "_source_hash": "0b99c8335e7745d9"
+    },
+    "claim:av-kongsfjord-pigment-time-series": {
+      "statement": "色素界定的群落组成及生物量年际变化，大西洋水入侵与营养盐、分层变化相关。",
+      "scope": "斯瓦尔巴 Kongsfjorden 固定断面。",
+      "evidence_basis": "水柱叶绿素、光合色素、营养盐及水团比较。",
+      "locator": "摘要：2007–2018 年设计及色素、水团关系。",
+      "confidence_note": "色素类群不是物种解析序列；营养限制由浓度、比值推断，非营养盐添加实验。",
+      "_source_hash": "8f90bee5acab7fdc"
+    },
+    "claim:av-polar-ancient-virus-host-patterns": {
+      "statement": "湖泊与海洋病毒群落不同，对 83 对有文献依据的病毒宿主进行了长期协变分析；白令海格局受优势宿主菌株影响。",
+      "scope": "五个西伯利亚湖泊柱及三个亚北极、南极海洋柱。",
+      "evidence_basis": "沉积古 DNA 宏基因组、参考比对、损伤认证及文献界定的病毒宿主共现分析。",
+      "locator": "沉积柱与 DNA 提取；古病毒；白令海峡讨论；结论。首次在线日期采用出版社历史。",
+      "confidence_note": "古序列与共现不证明感染、存活或历史裂解溶原转换；保存与参考库偏差限制解释。",
+      "_source_hash": "aa0644493c197a54"
+    },
+    "claim:av-arctic-dammed-basin-redox": {
+      "statement": "交换受限沉积物甲烷、硫化物较多，硫酸盐还原、产甲烷及甲烷氧化速率较高，群落近似缺氧水盆。",
+      "scope": "Kislaya Guba 潮汐电站海湾及 Kanda 湾，海水交换受限。",
+      "evidence_basis": "16S、沉积化学及双重复 24 小时 14C／35S 示踪，测定甲烷、硫酸盐过程。",
+      "locator": "摘要；2.1 研究对象；2.3 采样；2.4 微生物过程速率。",
+      "confidence_note": "受水坝影响海湾不是天然烃冷泉；观测比较与培养不重建筑坝前生态，也不分离所有水坝效应。",
+      "_source_hash": "bdceaba6b0a5777e"
+    },
+    "claim:av-araon-east-siberian-genome-resource": {
+      "statement": "资源含 209 个细菌、两个古菌 MAG；按研究参考分类，183 个未归入已知物种。",
+      "scope": "东西伯利亚海 73–77°N 表层沉积物。",
+      "evidence_basis": "13 站扩增子、七站顶部 1 cm 宏基因组，重建 211 个 MAG。",
+      "locator": "背景与概要；样品制备；表 1–3；数据记录。",
+      "confidence_note": "MAG 数不等于独立物种数，近缘基因组可跨站重复；分类新颖性及通路注释不确立生态实测速率。",
+      "_source_hash": "e64792bd4a7c1461"
+    },
+    "claim:av-qikiqtaruk-permafrost-carbon-fate": {
+      "statement": "总体沉积碳主要为古老陆源物质，但再矿化碳及细菌脂质更年轻；研究估计重新沉积的更新世碳中不足 10% 被呼吸消耗。",
+      "scope": "加拿大 Qikiqtaruk／Herschel 岛近岸两个沉积站。",
+      "evidence_basis": "孔隙水 DIC、微生物脂质双碳同位素、沉积地球化学及扩增子群落。",
+      "locator": "摘要；位置与研究方案；微生物脂质结果；数据可用性；致谢。",
+      "confidence_note": "估计依赖站位与模型，不包含沉积前可能发生的降解；不是泛北极埋藏比例，也不否定微生物降解潜力。",
+      "_source_hash": "c6c7fee001a2ed9b"
     }
   },
   "concepts": {
@@ -17686,9 +18571,9 @@
       "_source_hash": "4ac4041d08c1a186"
     },
     "method:amplicon-sequencing": {
-      "label": "16S/18S 扩增子测序",
-      "description": "群落组成的标记基因测序。",
-      "_source_hash": "f98a8bca650eb88b"
+      "label": "标记基因扩增子测序",
+      "description": "扩增 16S rRNA、18S rRNA、真菌 ITS 等标记序列以分析群落组成。",
+      "_source_hash": "dba220f9c9b1e562"
     },
     "method:single-cell-genomics": {
       "label": "单细胞基因组学",
@@ -18684,6 +19569,96 @@
       "label": "HAUSGARTEN 观测与航次序列（2000–2018）",
       "description": "有文献依据的采样调查或明确具名的多航次计划。不代表从三亚出发。",
       "_source_hash": "83e5366e9887c090"
+    },
+    "expedition:ara07c-2016": {
+      "label": "ARAON 号 ARA07C（2016）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：IBRV ARAON。不代表从三亚出发。",
+      "_source_hash": "1ce8bb90b032ff57"
+    },
+    "expedition:ara10c-2019": {
+      "label": "ARAON 号 ARA10C（2019）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：IBRV ARAON。不代表从三亚出发。",
+      "_source_hash": "0f6890e6a2c47167"
+    },
+    "expedition:go-sars-gs23-248": {
+      "label": "G.O. Sars 号第 248 航次／GS23（2023）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV G.O. Sars。不代表从三亚出发。",
+      "_source_hash": "14c17d5fd2fab08d"
+    },
+    "expedition:teisten-kongsfjord-2023-2024": {
+      "label": "Teisten 号 Kongsfjorden 调查（2023–2024）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：MS Teisten。不代表从三亚出发。",
+      "_source_hash": "226a8be5d4d933d4"
+    },
+    "expedition:teisten-kb3-2019-2020": {
+      "label": "Kongsfjorden KB3 季节采样（2019–2020）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：MS Teisten; additional RV Kronprins Haakon sampling。不代表从三亚出发。",
+      "_source_hash": "8c469c55b0a2b42f"
+    },
+    "expedition:mosj-lance-2016-2017": {
+      "label": "MOSJ Lance 号峡湾调查（2016–2017）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Lance。不代表从三亚出发。",
+      "_source_hash": "8fc8a01f2d70c39d"
+    },
+    "expedition:fs2021-kronprins-haakon": {
+      "label": "弗拉姆海峡 FS2021",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Kronprins Haakon。不代表从三亚出发。",
+      "_source_hash": "17eba19a221bd8c9"
+    },
+    "expedition:ice-camps-2014": {
+      "label": "ICE-CAMPS Dease 海峡调查（2014）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Martin Bergmann for July sampling。不代表从三亚出发。",
+      "_source_hash": "9ce71c79a36681e5"
+    },
+    "expedition:ttr19-2020": {
+      "label": "Training-through-Research TTR-19（2020）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Akademik Nikolaj Strakhov。不代表从三亚出发。",
+      "_source_hash": "cce4a9e8d87071c1"
+    },
+    "expedition:arcticnet1502-gn02-2015": {
+      "label": "ArcticNet1502／GEOTRACES GN02（2015）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：CCGS Amundsen。不代表从三亚出发。",
+      "_source_hash": "f339ae42169ec993"
+    },
+    "expedition:arctic-floating-university-2019-2021": {
+      "label": "北极浮动大学航次（2019、2021）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Professor Molchanov; RV Mikhail Somov。不代表从三亚出发。",
+      "_source_hash": "26e9006e9a278c10"
+    },
+    "expedition:ara06c-2015": {
+      "label": "ARAON 号 ARA06C（2015）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：IBRV ARAON。不代表从三亚出发。",
+      "_source_hash": "fc2d1ccf09057e39"
+    },
+    "expedition:bioprospecting-2019": {
+      "label": "Bioprospecting 2019 北极断面",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Kronprins Haakon。不代表从三亚出发。",
+      "_source_hash": "1d3d5f945ee65175"
+    },
+    "expedition:oscar-dyson-2017-2019": {
+      "label": "Oscar Dyson 号白令海东部航次（2017、2019）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：NOAA ship Oscar Dyson。不代表从三亚出发。",
+      "_source_hash": "3bcd57bb683bd4c0"
+    },
+    "expedition:mirai-mr23-05c": {
+      "label": "Mirai 号 MR23-05C（2023）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Mirai。不代表从三亚出发。",
+      "_source_hash": "2b8c22269a3be60e"
+    },
+    "expedition:chinare13-2023": {
+      "label": "中国第 13 次北极科考（2023）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划。不代表从三亚出发。",
+      "_source_hash": "9de67ec6c5048a24"
+    },
+    "expedition:polarstern-ps92-transsiz": {
+      "label": "Polarstern 号 PS92／TRANSSIZ（2015）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划；船舶：RV Polarstern。不代表从三亚出发。",
+      "_source_hash": "2f19d685aa81b842"
+    },
+    "expedition:nunataryuk-2022": {
+      "label": "Nunataryuk Qikiqtaruk 野外调查（2022）",
+      "description": "有文献依据的采样调查或明确具名的多航次计划。不代表从三亚出发。",
+      "_source_hash": "a856813579d17115"
     }
   },
   "schema_version": "1.0",

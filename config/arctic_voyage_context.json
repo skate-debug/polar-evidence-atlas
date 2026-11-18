@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-09",
-  "recent_since": "2021-11-09",
+  "as_of": "2026-11-16",
+  "recent_since": "2021-11-16",
   "baseline_sources": 406,
   "categories": {
     "seep-microbiology": ["Seep microbes and food-web tests", "冷泉微生物及食物网检验"],
@@ -20,7 +20,9 @@
   },
   "expedition_definitions": [
     {"id":"chinare10-2019","label":"CHINARE-10, 2019","zh":"中国第 10 次北极科考（2019）","vessel":"RV Xiangyanghong 01"},
-    {"id":"polarstern-ps131-2022","label":"Polarstern PS131 / ATWAICE, 2022","zh":"Polarstern 号 PS131／ATWAICE（2022）","vessel":"RV Polarstern"}
+    {"id":"polarstern-ps131-2022","label":"Polarstern PS131 / ATWAICE, 2022","zh":"Polarstern 号 PS131／ATWAICE（2022）","vessel":"RV Polarstern"},
+    {"id":"ara07c-2016","label":"ARAON ARA07C, 2016","zh":"ARAON 号 ARA07C（2016）","vessel":"IBRV ARAON"},
+    {"id":"ara10c-2019","label":"ARAON ARA10C, 2019","zh":"ARAON 号 ARA10C（2019）","vessel":"IBRV ARAON"}
   ],
   "official_reports": [
     {
@@ -45,6 +47,7 @@
     }
   ],
   "version_watch": [
+    {"doi":"10.1016/j.marger.2026.207942","title":"Can submarine groundwater discharge from the previously glaciated Norwegian continental margin induce changes in microbial biomass?","status":"publication_date_check","reason":["Publisher abstract and Crossref title/authors match, but the registered journal issue is January 2027 without a deposited online date. A repository copy gives the nonresolving DOI 10.1016/j.margeo.2026.207942. Keep outside curated counts until version/date provenance is resolved; DOI creation date is not publication date.","出版社摘要与 Crossref 题名、作者相符，但登记刊期为 2027 年 1 月、未提供在线日期；机构副本给出的 10.1016/j.margeo.2026.207942 无法解析。版本、日期核实前不计精选论文；DOI 创建日期不等于发表日期。"]},
     {"doi":"10.64898/2026.11.02.763590","title":"Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean","status":"version_check","reason":["Very recent bioRxiv preprint; inspect the primary version and check for a published successor before promotion. Not counted as curated evidence.","最新 bioRxiv 预印本；晋级前核查原版本与正式发表后续版本，不计精选证据。"]},
     {"doi":"10.64898/2026.10.16.759533","title":"Water-mass origin and transformation shapes seawater microbiomes in the northeastern Barents Sea and the St. Anna Trough","status":"version_check","reason":["Preprint relevant to hydrographic microbial tracers; primary version and successor require checking. No graph claim added.","有关水文微生物示踪的预印本；原版本与后续版本待查，不新增图谱论断。"]},
     {"doi":"10.64898/2026.02.17.706317","title":"Aurora vent field is a hotspot for microbial hydrogen oxidation in the Arctic Ocean","status":"version_check","reason":["Preprint lead, not verified here as a journal successor; retain separately from the peer-reviewed 2024 Gakkel plume study.","预印本线索，未在本批次确认为期刊正式版本；与 2024 年同行评议加克羽状体研究分开。"]}

@@ -296,7 +296,7 @@ Ling, Y., Chen, X., Wu, D., Zhang, Q., Mao, S., Jin, G., Liu, J., Zhai, H., Yang
 
 Liu, B., Chen, J., Yang, L., Duan, M., Liu, S., Guan, Y., & Shu, P. (2021). Multi-beam and seismic investigations of the active Haima cold seeps, northwestern South China Sea. *Acta Oceanologica Sinica, 40*(7), 183–197. https://doi.org/10.1007/s13131-021-1721-6
 
-Liu, B., Huang, J., Jiang, W., Wang, W., & Yang, L. (2023). Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an ocean bottom seismometer (OBS). *Earth and Planetary Physics, 7*(5), 582–602. https://doi.org/10.26464/epp2023073
+Liu, B., Guangzhou Marine Geological Survey, Guangzhou 511458, China, Huang, J., Jiang, W., Wang, W., Yang, L., Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangzhou 511458, China, & National Engineering Research Center for Gas Hydrate Exploration and Development, Guangzhou 511458, China. (2023). Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an ocean bottom seismometer (OBS). *Earth and Planetary Physics, 7*(5), 582–602. https://doi.org/10.26464/epp2023073
 
 Liu, B., Yang, L., Chen, J., Azevedo, L., & Han, T. (2021). Seismic diffraction analysis of a fluid escape pipe beneath the submarine gas bubble plume in the Haima cold seep area. *Geofluids, 2021*, 1–15. https://doi.org/10.1155/2021/9945548
 

@@ -1,7 +1,11 @@
 {
-  "as_of": "2026-11-09",
-  "recent_since": "2021-11-09",
+  "as_of": "2026-11-16",
+  "recent_since": "2021-11-16",
   "policy": "Prioritize Arctic seep microbiology and documented marine expedition/transect results. Sanya affiliation or geographic similarity does not establish Tansuo-3 cruise provenance. Older mechanistic baselines may be retained separately.",
+  "supplement_dois": [
+    "10.1038/s41597-024-04177-0",
+    "10.1038/s41561-026-02060-8"
+  ],
   "europe_pmc": [
     {"id": "arctic-microbial-voyages", "query": "(Arctic OR Bering OR Chukchi OR Fram) AND (microb* OR metagenom* OR virom*) AND (expedition OR cruise OR transect)"},
     {"id": "arctic-seep-microbiology", "query": "(Arctic OR Svalbard OR Barents OR Laptev OR Beaufort) AND (seep* OR methane) AND (microb* OR methanotroph* OR genom*)"},

@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-09–2026-11-09; 514 DOI records.
+Discovery window: 2016-11-16–2026-11-16; 514 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -702,6 +702,8 @@ Savvichev, A. S., Rusanov, I. I., Kadnikov, V. V., Beletsky, A. V., Zakcharova, 
 
 Schmidt, C., Geslin, E., Bernhard, J. M., LeKieffre, C., Svenning, M. M., Roberge, H., Schweizer, M., & Panieri, G. (2022). Deposit-feeding of *Nonionellina labradorica* (foraminifera) from an Arctic methane seep site and possible association with a methanotroph. *Biogeosciences, 19*(16), 3897–3909. https://doi.org/10.5194/bg-19-3897-2022
 
+Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, P. T., Jørgensen, S. L., Probst, A. J., Kallmeyer, J., & the PROSPECTOMICS Consortium. (2026). Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage. *Frontiers in Microbiology, 16*, Article 1720187. https://doi.org/10.3389/fmicb.2025.1720187
+
 Schneider, A., Crémière, A., Panieri, G., Lepland, A., & Knies, J. (2017). Diagenetic alteration of benthic foraminifera from a methane seep site on Vestnesa Ridge (NW Svalbard). *Deep Sea Research Part I: Oceanographic Research Papers, 123*, 22–34. https://doi.org/10.1016/j.dsr.2017.03.001
 
 Schramm, J., Hong, W., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
@@ -969,8 +971,6 @@ Zhang, T., Cai, R., & Sun, C. (2025). Light and polyphosphate kinase 2 cooperati
 Zhang, T., Han, Y., Peng, Y., Deng, Z., Shi, W., Xu, X., Wu, Y., & Dong, X. (2024). *Microbial virulome and resistome in deep-sea cold seeps pose minimal public health risks*. [Preprint]. Preprint server. https://doi.org/10.1101/2024.11.25.625267
 
 Zhang, T., Han, Y., Peng, Y., Deng, Z., Shi, W., Xu, X., Wu, Y., & Dong, X. (2025). The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms. *mSystems, 10*(6), Article e01571-24. https://doi.org/10.1128/msystems.01571-24
-
-Zhang, W., Ding, W., Yang, B., Tian, R., Gu, S., Luo, H., & Qian, P.-Y. (2016). Genomic and transcriptomic evidence for carbohydrate consumption among microorganisms in a cold seep brine pool. *Frontiers in Microbiology, 7*, 1825. https://doi.org/10.3389/fmicb.2016.01825
 
 Zhang, W., Li, Y., Chu, Y., Liu, H., Jing, H., & Xia, Q. (2024). Deep-sea ecosystems as an unexpected source of antibiotic resistance genes. *Marine Drugs, 23*(1), Article 17. https://doi.org/10.3390/md23010017
 

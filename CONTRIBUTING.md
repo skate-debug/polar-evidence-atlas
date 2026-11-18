@@ -82,10 +82,20 @@ evidence check.
 ## Arctic voyage provenance / 北极航次来源
 
 The Arctic-voyage workflow prioritizes the last five years and retains selected
-older baselines separately. Edit `config/arctic_voyage_reviewed.json` only after
-inspecting original source material. Discovery in `data/arctic_voyage_candidates.json`
+older baselines separately. After inspecting original source material, add new
+packets to `config/arctic_voyage_reviewed_YYYY-MM-DD.json`; the original
+`config/arctic_voyage_reviewed.json` retains the first release. The loader rejects
+duplicate DOIs across batches. Discovery in `data/arctic_voyage_candidates.json`
 does not establish inclusion or generate claims. `make arctic-voyage-report`
 regenerates the dated reading set without a network connection.
+
+Set `reviewed_at` to the actual inspection date. An explicit
+`first_publication_date` correction requires a primary `date_evidence_url`;
+do not use a DOI registration date or an inferred January 1 date. Reviewed
+supplements missed by bounded queries may be listed under `supplement_dois`
+in the query manifest, with their discovery provenance kept separate.
+`config/arctic_voyage_shortlist.json` is the historical first-release shortlist,
+not the cumulative packet inventory.
 
 An institute in Sanya, an Arctic study area, or a ship name alone does not prove
 that a paper used the 2025 Sanya–Arctic samples. Record the actual cruise code,
@@ -94,6 +104,8 @@ preprints, genomic potential, transcript signals and measured rates distinct.
 Multiple papers may reuse one voyage or culture collection.
 
 北极航次专题优先最近五年，较早基线单列。只有阅读原始材料后才修改明确证据包。
+新增核查按日期单独保存，跨批次 DOI 不得重复；首次发表日期修订须附原始来源，不能
+用 DOI 注册日或不明来源的 1 月 1 日替代。历史候选短名单不代表累计证据包总数。
 作者单位位于三亚、研究区在北极或提到某船，均不能单独证明使用了 2025 年三亚航次
 样品。应记录实际航次、船舶、采样年份及证据位置，并区分官方公告、预印本、基因组
 潜力、转录信号和实测速率；多篇论文也可能共享同一航次或培养库。

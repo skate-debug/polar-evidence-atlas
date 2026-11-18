@@ -774,6 +774,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.marchem.2026.104657) · `src:gcs-arctic-groundwater-seep-geochemistry` · Regional comparison / 区域比较
 
+## Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage
+
+弱渗漏影响下贫营养沉积物的地球化学变化与微生物代谢潜力
+
+Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, P. T., Jørgensen, S. L., Probst, A. J., Kallmeyer, J., & the PROSPECTOMICS Consortium. (2026). Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage. *Frontiers in Microbiology, 16*, Article 1720187. https://doi.org/10.3389/fmicb.2025.1720187
+
+**Study scope / 研究范围**: Håkjerringsdjupet, southern Barents Sea; two potential hydrocarbon-seepage sites and a reference site.
+
+巴伦支海南部 Håkjerringsdjupet；两个潜在烃渗漏站与一个参考站。
+
+**Design / 研究设计**: Seven gravity cores, porewater/gas measurements, cell counts and metagenomes yielding 48 MAGs.
+
+七根重力柱，孔隙水、气体、细胞计数及宏基因组分析，获得 48 个 MAG。
+
+**Finding / 发现**: Minor seepage coincided with more reducing porewater profiles but limited community-diversity change. MAGs indicated versatile fermentative and acetogenic capacities, including in Lokiarchaeia, Bathyarchaeia and Dehalococcoidia.
+
+弱渗漏对应更还原的孔隙水特征，但群落多样性变化有限；MAG 提示 Lokiarchaeia、Bathyarchaeia、Dehalococcoidia 等具有多样的发酵和产乙酸潜力。
+
+**Citation limits / 引用边界**: Geochemical gradients and predicted genes do not directly measure cross-feeding, taxon-specific activity or methane-oxidation rates. This is weak seepage, not a vigorous seep mat.
+
+地球化学梯度和预测基因不直接测定交叉营养、类群特异活性或甲烷氧化速率；此处为弱渗漏，不是强渗漏微生物席。
+
+**Discussion use / 讨论用途**: Compare low-flux seep sediments with productive South China Sea seeps without equating habitat intensity.
+
+比较低通量渗漏沉积物与南海高生产力冷泉，避免将渗漏强度视为相同。
+
+Sampling time / 采样时间：G.O. Sars cruise 248 / GS23, 6–18 June 2023. G.O. Sars 号第 248 航次／GS23，2023 年 6 月 6–18 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-16.
+
+Evidence locator / 证据位置：Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes.
+
+研究区与采样；孔隙水地球化学；MAG 基因组成。
+
+[Inspected source / 核查来源](https://europepmc.org/article/MED/41648007) · `src:gcs-av-barents-minor-seepage-functions` · Regional comparison / 区域比较
+
 ## Geological drivers and biological responses at methane seeps: Habitat complexity at the Nyegga seep site (NE Atlantic)
 
 Nyegga 甲烷冷泉的地质驱动与生境复杂性

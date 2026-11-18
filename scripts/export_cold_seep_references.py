@@ -71,6 +71,7 @@ def sentence_case(title):
     protected += ["Nyegga", "Storegga", "Molloy Ridge", "Molloy", "Borealis", "Saglek", "Beaufort", "Mackenzie", "Frigidoalvania", "Primnoa", "Svyatogor", "Hornsund", "Polaris", "Hœnir", "Hoenir", "Prins Karls Forland", "OA-ICOS", "GDGT", "GDGTs", "Astoria Canyon", "Greenland Sea", "Labrador", "Weichselian", "Holocene", "Pleistocene", "Miocene", "ANME-1b", "ANME-2", "U-Th", "UAV"]
     protected += ["Gakkel Ridge", "Gakkel", "Aurora", "Langseth Ridge", "Lena Trough", "Lena River", "Canada Basin", "Canadian Arctic", "Baffin Bay", "Cape Dyer", "Nunavut", "Scott Inlet", "Storbanken", "Storfjordrenna", "Kongsfjorden", "Pikialasorsuaq", "North Water", "North Pole", "Sea of Japan", "Bering-Chukchi", "Bering", "Chukchi Sea", "Greenland", "Nonionellina", "Methyloprofundus", "Porticoccus", "Allohahella", "Pelagibacter", "Pseudothioglobus", "Njordibacter", "MOSAiC", "SUP05", "SAR11", "SAR116", "ANME", "PCoA", "WGCNA", "RiPP", "RiPPs"]
     protected += ["Laptev Sea", "Norwegian", "3D", "75°N", "Aurora Vent Field"]
+    protected += ["White Sea", "White and Barents Seas", "Bering Sea", "Russia", "Roseobacter", "SAGs", "Canadian Arctic Gateway"]
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = re.compile(r"(?<![A-Za-z])" + re.escape(term) + r"(?![A-Za-z])", 0 if len(term) == 1 else re.I)
@@ -95,7 +96,7 @@ def author_text(author):
     family = author.get("family") or author.get("lastName")
     given = author.get("given") or author.get("firstName") or ""
     if not family:
-        return author.get("literal") or author.get("fullName", "")
+        return author.get("literal") or author.get("name") or author.get("collectiveName") or author.get("fullName", "")
     if family.isupper():
         family = family.title()
     def initial(piece):
@@ -117,6 +118,7 @@ def reference(item, metadata):
         author_line = ", ".join(names[:-1]) + ", & " + names[-1]
     else:
         author_line = names[0] if names else item["title"]
+    author_line = author_line.rstrip(".") + "."
     parts = bibliographic_date_parts(metadata)
     year = parts[0] if parts else item["year"]
     title = sentence_case(metadata.get("title") or item["title"])

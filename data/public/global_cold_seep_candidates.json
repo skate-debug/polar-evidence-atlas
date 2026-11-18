@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-09T14:37:15.541216+00:00",
-  "since": "2016-11-09",
-  "until": "2026-11-09",
+  "generated_at": "2026-11-17T07:31:22.927597+00:00",
+  "since": "2016-11-16",
+  "until": "2026-11-16",
   "collection": "global-cold-seeps",
   "queries": [
     {
@@ -7332,6 +7332,51 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-3389-fmicb-2025-1720187",
+      "doi": "10.3389/fmicb.2025.1720187",
+      "title": "Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage",
+      "publication_date": "2026-01-21",
+      "year": 2026,
+      "authors": [
+        "Ellen Schnabel",
+        "Aurèle Vuillemin",
+        "Sarah Esser",
+        "Lea Griesdorn",
+        "André R. Soares",
+        "Pål Tore Mørkved",
+        "Steffen L. Jørgensen",
+        "Alexander J. Probst",
+        "Jens Kallmeyer",
+        ""
+      ],
+      "journal": "Frontiers in Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmicb.2025.1720187",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "41648007",
+      "pmcid": "PMC12869995",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-11-17T07:31:22.927597+00:00",
+      "last_seen_at": "2026-11-17T07:31:22.927597+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -63528,160 +63573,6 @@
       "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
       "matched_queries": [
         "gulf_mexico"
-      ],
-      "discovery_source": "Europe PMC core API",
-      "discovery_scope_screen": "lexical_or_editorial"
-    },
-    {
-      "id": "global-seep-candidate:10-3389-fmicb-2016-01825",
-      "doi": "10.3389/fmicb.2016.01825",
-      "title": "Genomic and Transcriptomic Evidence for Carbohydrate Consumption among Microorganisms in a Cold Seep Brine Pool.",
-      "publication_date": "2016-11-15",
-      "year": 2016,
-      "authors": [
-        "Zhang W",
-        "Ding W",
-        "Yang B",
-        "Tian R",
-        "Gu S",
-        "Luo H",
-        "Qian PY"
-      ],
-      "journal": "Frontiers in microbiology",
-      "collection": "global-cold-seeps",
-      "url": "https://doi.org/10.3389/fmicb.2016.01825",
-      "publication_stage": "journal_record",
-      "compartments": [
-        "carbonate"
-      ],
-      "topics": [
-        "genomes",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
-        "carbon",
-        "cultivation",
-        "geochemistry"
-      ],
-      "sites": [
-        "global-unspecified"
-      ],
-      "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
-      "pmid": "27895636",
-      "pmcid": "PMC5108811",
-      "volume": "7",
-      "issue": "",
-      "pages": "1825",
-      "author_records": [
-        {
-          "fullName": "Zhang W",
-          "lastName": "Zhang",
-          "firstName": "Weipeng",
-          "initials": "W",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Ding W",
-          "lastName": "Ding",
-          "firstName": "Wei",
-          "initials": "W",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-1847-244X"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Yang B",
-          "lastName": "Yang",
-          "firstName": "Bo",
-          "initials": "B",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Tian R",
-          "lastName": "Tian",
-          "firstName": "Renmao",
-          "initials": "R",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Gu S",
-          "lastName": "Gu",
-          "firstName": "Shuo",
-          "initials": "S",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Luo H",
-          "lastName": "Luo",
-          "firstName": "Haiwei",
-          "initials": "H",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0001-8452-6066"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Simon F. S. Li Marine Science Laboratory, School of Life Sciences, Chinese University of Hong Kong Shatin, Hong Kong."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Qian PY",
-          "lastName": "Qian",
-          "firstName": "Pei-Yuan",
-          "initials": "PY",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0003-4074-9078"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Life Science, Hong Kong University of Science and Technology Hong Kong, Hong Kong."
-              }
-            ]
-          }
-        }
-      ],
-      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
-      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
-      "matched_queries": [
-        "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
       "discovery_scope_screen": "lexical_or_editorial"

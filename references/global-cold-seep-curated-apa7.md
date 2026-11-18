@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-150 inspected comparison profiles; 5 reuse existing atlas sources by DOI. / 共 150 篇已核查比较档案，5 篇按 DOI 复用已有来源。
+151 inspected comparison profiles; 5 reuse existing atlas sources by DOI. / 共 151 篇已核查比较档案，5 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -213,6 +213,8 @@ Sangodkar, N., Gonsalves, M. J., & Nazareth, D. R. (2026). Methanotrophy dominat
 Savvichev, A. S., Rusanov, I. I., Kadnikov, V. V., Beletsky, A. V., Zakcharova, E. E., Samylina, O. S., Sigalevich, P. A., Semiletov, I. P., Ravin, N. V., & Pimenov, N. V. (2023). Biogeochemical activity of methane-related microbial communities in bottom sediments of cold seeps of the Laptev Sea. *Microorganisms, 11*(2), Article 250. https://doi.org/10.3390/microorganisms11020250
 
 Schmidt, C., Geslin, E., Bernhard, J. M., LeKieffre, C., Svenning, M. M., Roberge, H., Schweizer, M., & Panieri, G. (2022). Deposit-feeding of *Nonionellina labradorica* (foraminifera) from an Arctic methane seep site and possible association with a methanotroph. *Biogeosciences, 19*(16), 3897–3909. https://doi.org/10.5194/bg-19-3897-2022
+
+Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, P. T., Jørgensen, S. L., Probst, A. J., Kallmeyer, J., & the PROSPECTOMICS Consortium. (2026). Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage. *Frontiers in Microbiology, 16*, Article 1720187. https://doi.org/10.3389/fmicb.2025.1720187
 
 Schramm, J., Hong, W., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
 

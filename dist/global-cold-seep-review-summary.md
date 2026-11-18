@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-09–2026-11-09. 514 active DOI records; 150 persistent curated comparisons; 20 archived records.
+Window: 2016-11-16–2026-11-16. 514 active DOI records; 151 persistent curated comparisons; 21 archived records.
 
-Access: 103 abstract-scoped, 14 bibliographic-record only, 33 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，33 篇已核查相关全文段落。
+Access: 103 abstract-scoped, 14 bibliographic-record only, 34 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，34 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 328 |
-| curated | 130 |
+| awaiting_source_review | 327 |
+| curated | 131 |
 | excluded | 1 |
 | version_check | 55 |
 
@@ -781,8 +781,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).](https://doi.org/10.11646/zootaxa.4196.3.1) (2016; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Genomic and Transcriptomic Evidence for Carbohydrate Consumption among Microorganisms in a Cold Seep Brine Pool.](https://doi.org/10.3389/fmicb.2016.01825) (2016; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 
 ## Discovery filtering / 发现阶段过滤
 
@@ -916,3 +914,4 @@ Older source profiles and decisions remain available after their discovery recor
 - [Diversity and Distribution of Methanotrophic Archaea at Cold Seeps](https://doi.org/10.1128/aem.71.1.467-479.2005): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Anaerobic Oxidation of Methane: Progress with an Unknown Process](https://doi.org/10.1146/annurev.micro.61.080706.093130): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Ecology of Cold Seep Sediments](https://doi.org/10.1201/9781420037449.ch1): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Genomic and Transcriptomic Evidence for Carbohydrate Consumption among Microorganisms in a Cold Seep Brine Pool.](https://doi.org/10.3389/fmicb.2016.01825): Outside the current rolling discovery window; evidence and reviews remain available.

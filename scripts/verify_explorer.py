@@ -88,18 +88,22 @@ def main():
         assert page.locator("#libraryRows tr").count() == len(inventory["candidates"])
         page.click("#resetFilters")
         assert page.locator("#sourceList .source-card").count() == len(sources)
-        for doi, expected in [
-            ("10.1128/spectrum.00517-25", "CHINARE-9"),
-            ("10.1016/j.marenvres.2026.107959", "ARAON"),
-            ("10.1128/spectrum.01291-25", "AO2022"),
+        for doi, expected, expeditions in [
+            ("10.1128/spectrum.00517-25", "CHINARE-9", ["第 9 次北极科考"]),
+            ("10.1016/j.marenvres.2026.107959", "ARAON", []),
+            ("10.1128/spectrum.01291-25", "AO2022", ["AO2022"]),
+            ("10.1038/s41467-025-61000-z", "CHINARE-13", ["第 13 次北极科考"]),
+            ("10.1038/s41597-024-04177-0", "ARA07C", ["ARA07C", "ARA10C"]),
+            ("10.1371/journal.pbio.3003783", "87 个", ["Teisten"]),
+            ("10.3389/fmicb.2025.1720187", "GS23", ["第 248 航次"]),
         ]:
             page.fill("#searchInput", doi)
             assert page.locator("#sourceList .source-card").count() == 1
             page.locator("#sourceList .source-card").first.click()
-            assert expected in page.locator("#detailBody").inner_text()
+            assert expected in page.locator("#detailBody").inner_text(), (doi, expected)
             assert re.search(r"[\u4e00-\u9fff]", page.locator(".detail-title").inner_text())
-            if expected == "CHINARE-9":
-                assert page.locator("#graphSvg [aria-label*='第 9 次北极科考']").count() == 1
+            for expedition in expeditions:
+                assert page.locator(f"#graphSvg [aria-label*='{expedition}']").count() == 1, (doi, expedition)
         page.click("#resetFilters")
         page.click("#openCommand")
         page.fill("#commandInput", "aed8728")

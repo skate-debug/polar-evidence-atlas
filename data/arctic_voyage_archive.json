@@ -1,6 +1,29 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "policy": "Persistent abstract-free archive of records outside the active window. No source or scientific claim is deleted by discovery.",
-  "candidates": []
+  "candidates": [
+    {
+      "doi": "10.3390/microorganisms9112362",
+      "title": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea.",
+      "first_publication_date": "2021-11-15",
+      "publication_stage": "journal_record",
+      "journal": "Microorganisms",
+      "matched_queries": [
+        "arctic-seep-microbiology"
+      ],
+      "status": "curated",
+      "source_id": "src:gcs-av-barents-methane-sulfur-nitrogen",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-09",
+      "archived_at": "2026-11-16",
+      "archive_reason": "Outside active five-year discovery window; curated profiles and claims remain intact."
+    }
+  ]
 }

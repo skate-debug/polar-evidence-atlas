@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-11-16",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -7500,6 +7500,34 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1720187",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2025-1720187",
+      "source_id": "src:gcs-av-barents-minor-seepage-functions",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/article/MED/41648007",
+      "locator": "Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes.",
+      "reason": "Compare low-flux seep sediments with productive South China Sea seeps without equating habitat intensity.",
+      "reason_zh": "比较低通量渗漏沉积物与南海高生产力冷泉，避免将渗漏强度视为相同。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "comparison_role": "regional_comparison",
+      "inspected_abstract_sha256": "31059c92a412c6ee863a8222def6a11192ad55c60412c78a0131343b795706de"
     },
     {
       "doi": "10.3389/fmicb.2026.1709097",

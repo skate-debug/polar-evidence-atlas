@@ -1,10 +1,94 @@
 # Arctic voyage evidence profiles / 北极航次证据档案
 
-Review date: 2026-11-09. 48 new source profiles; 47 first published within 2021-11-09–2026-11-09, 1 older baseline. / 新增 48 篇，其中 47 篇首次发表位于近五年窗口，1 篇为较早基线。
+Evidence snapshot: 2026-11-16. 74 cumulative profiles, including 26 added this release; 72 first published within 2021-11-16–2026-11-16, 2 older baselines. Individual inspection dates are retained below. / 累计 74 篇，本轮新增 26 篇；72 篇首次发表位于近五年窗口、2 篇为较早基线；各篇保留实际核查日期。
 
-Evidence access: 11 abstract-scoped; 37 inspected full-text passages. Neither category implies complete supplement review. / 核查材料：11 篇限摘要，37 篇核查相关全文段落，均不代表完整核查全部补充材料。
+Evidence access: 15 abstract-scoped; 59 inspected full-text passages. Neither category implies complete supplement review. / 核查材料：15 篇限摘要，59 篇核查相关全文段落，均不代表完整核查全部补充材料。
 
 No newly curated paper is assigned directly to the 2025 Sanya voyage. Other Chinese Arctic cruises, international cruises, ice camps and regional comparators are labeled individually. / 无新增论文直接归属 2025 年三亚航次；其他中国北极航次、国际航次、冰站及区域比较均分别标注。
+
+## Fungi enhance microbial carbon retention in high Arctic fjord sediment
+
+高北极峡湾沉积物中真菌促进微生物碳保留
+
+Trejos-Espeleta, J. C., Bradley, J. A., Coskun, Ö. K., Wehrmann, L. M., Gomez-Saez, G. V., & Orsi, W. D. (2026). Fungi enhance microbial carbon retention in high Arctic fjord sediment. *PLOS Biology, 24*(6), Article e3003783. https://doi.org/10.1371/journal.pbio.3003783
+
+**Category / 类别**: Measured benthic ecological functions / 底栖生态功能实测
+
+**Scope / 范围**: Kongsfjorden sediment and catchment comparisons, Svalbard.
+
+斯瓦尔巴 Kongsfjorden 沉积物及流域比较。
+
+**Sampling / 采样时间**: Fjord sampling in August 2023 and July 2024; comparison soil experiment from 2021.
+
+峡湾采样于 2023 年 8 月、2024 年 7 月；比较土壤实验来自 2021 年。
+
+**Design / 设计**: Seven-day, 4°C isotope-labeled amino-acid incubations, qPCR, ITS sequencing and remineralized-carbon measurements.
+
+七天、4°C 同位素标记氨基酸培养，结合 qPCR、ITS 测序及再矿化碳测量。
+
+**Finding / 发现**: qSIP identified 87 amino-acid-assimilating fungal OTUs in inner-fjord sediment. Higher fungal-to-prokaryotic isotope assimilation ratios correlated with lower labeled CO2 production.
+
+qSIP 在内峡湾沉积物识别出 87 个同化氨基酸的真菌 OTU；真菌相对原核生物的同位素同化比越高，标记 CO2 产量越低。
+
+**Citation limits / 引用边界**: Substrate-amended incubations support short-term biomass retention, not a measured long-term burial rate. Taxon-specific qSIP came from one inner-fjord site.
+
+添加底物培养支持短期生物量碳保留，不是实测长期埋藏速率；类群特异 qSIP 来自一个内峡湾站。
+
+**Use / 用途**: Include fungal contributions when interpreting sediment carbon processing beyond bacterial/archaeal profiles.
+
+解释沉积物碳处理时，在细菌、古菌档案之外纳入真菌贡献。
+
+**Voyage provenance / 航次来源**: Local fjord campaigns aboard Teisten; no Sanya link.
+
+Teisten 号本地峡湾调查；未建立三亚关联。
+
+Evidence / 证据：full_text_extracts; Study sites and sampling; SIP incubation setup; Fungi in fjord sediment; Quantifying fungal taxon-specific FAA assimilation. 研究区与采样；SIP 培养；峡湾真菌；真菌类群氨基酸同化定量。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13271452) · `src:av-kongsfjord-fungal-carbon-retention` · 2026-11-16
+
+Data / 数据：PRJNA1074128, 10.5281/zenodo.19493690
+
+## Limited remineralization of Arctic permafrost-derived organic carbon in nearshore marine sediments
+
+北极近岸海洋沉积物中冻土来源有机碳的有限再矿化
+
+Ruben, M., Wei, B., von Jackowski, A., Hefter, J., Gentz, T., Schubotz, F., Taubner, H., Liu, B., Fritz, M., Irrgang, A., Geibert, W., Boersma, M., Juma, G. A., Thomsen, S., & Mollenhauer, G. (2026). Limited remineralization of Arctic permafrost-derived organic carbon in nearshore marine sediments. *Nature Geoscience, 19*(10), 1167–1173. https://doi.org/10.1038/s41561-026-02060-8
+
+**Category / 类别**: Measured benthic ecological functions / 底栖生态功能实测
+
+**Scope / 范围**: Two nearshore sediment sites at Qikiqtaruk/Herschel Island, Canada.
+
+加拿大 Qikiqtaruk／Herschel 岛近岸两个沉积站。
+
+**Sampling / 采样时间**: Nunataryuk field campaign, 2022; published July 2026.
+
+Nunataryuk 2022 年野外调查；2026 年 7 月发表。
+
+**Design / 设计**: Porewater DIC and microbial-lipid dual carbon isotopes, sediment geochemistry and amplicon profiles.
+
+孔隙水 DIC、微生物脂质双碳同位素、沉积地球化学及扩增子群落。
+
+**Finding / 发现**: Although bulk sediment carbon was mainly ancient terrestrial material, remineralized carbon and bacterial lipids were younger; the study estimated less than 10% of redeposited Pleistocene carbon was respired.
+
+总体沉积碳主要为古老陆源物质，但再矿化碳及细菌脂质更年轻；研究估计重新沉积的更新世碳中不足 10% 被呼吸消耗。
+
+**Citation limits / 引用边界**: The estimate is site- and model-dependent and excludes possible degradation before deposition. It is not a pan-Arctic burial fraction or a denial of microbial degradation potential.
+
+估计依赖站位与模型，不包含沉积前可能发生的降解；不是泛北极埋藏比例，也不否定微生物降解潜力。
+
+**Use / 用途**: Contrast realized carbon use with CAZyme potential; different substrates and sites need not yield the same carbon fate.
+
+将实际碳利用与 CAZyme 潜力比较，不同底物、站位不必具有相同碳命运。
+
+**Voyage provenance / 航次来源**: Coastal Nunataryuk fieldwork, not a Sanya–Arctic vessel transect.
+
+Nunataryuk 近岸野外调查，非三亚至北极船舶断面。
+
+Evidence / 证据：publisher_full_text_extracts; Abstract; Location and approach; microbial lipid results; Data availability; Acknowledgements. 摘要；位置与研究方案；微生物脂质结果；数据可用性；致谢。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41561-026-02060-8) · `src:av-qikiqtaruk-permafrost-carbon-fate` · 2026-11-16
+
+Data / 数据：PRJEB74342, 10.1594/PANGAEA.965379
 
 ## Unveiling in situ oxygen, carbon and nutrient cycling of a sponge-driven biological hotspot in the arctic
 
@@ -45,6 +129,168 @@ G.O. Sars 号 2017 年 7 月 20 日至 8 月 6 日航次，2026 年发表。
 Evidence / 证据：full_text_extracts; Abstract; In-situ incubations: design and control limitations. 摘要；原位培养：设计与对照局限。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12949020) · `src:av-schulz-in-situ-sponge-fluxes` · 2026-11-09
+
+## Dams Determine the Composition and Activity of Microbial Communities in Semiclosed Marine Basins of the White and Barents Seas, Russia
+
+白海与巴伦支海半封闭海湾水交换受限后的微生物及氧化还原过程
+
+Savvichev, A. S., Demidenko, N. A., Kadnikov, V. V., Beletsky, A. V., Belenkova, V. V., Rusanov, I. I., Sigalevich, P. A., & Ivanova, D. A. (2025). Dams determine the composition and activity of microbial communities in semiclosed marine basins of the White and Barents Seas, Russia. *Microorganisms, 13*(9), Article 2143. https://doi.org/10.3390/microorganisms13092143
+
+**Category / 类别**: Measured benthic ecological functions / 底栖生态功能实测
+
+**Scope / 范围**: Kislaya Guba tidal-power basin and Kanda Bay; restricted marine exchange.
+
+Kislaya Guba 潮汐电站海湾及 Kanda 湾，海水交换受限。
+
+**Sampling / 采样时间**: Winter–spring 2023–2024, sampling through ice holes.
+
+2023–2024 冬春季，经冰孔采样。
+
+**Design / 设计**: 16S profiling, sediment chemistry and duplicate 24-hour 14C/35S tracer incubations for methane and sulfate processes.
+
+16S、沉积化学及双重复 24 小时 14C／35S 示踪，测定甲烷、硫酸盐过程。
+
+**Finding / 发现**: Restricted-exchange sediments contained more methane/sulfide and elevated sulfate reduction, methanogenesis and methane-oxidation rates, with communities resembling anoxic basins.
+
+交换受限沉积物甲烷、硫化物较多，硫酸盐还原、产甲烷及甲烷氧化速率较高，群落近似缺氧水盆。
+
+**Citation limits / 引用边界**: Dam-affected basins are not natural hydrocarbon seeps. Observational contrasts plus incubations do not reconstruct the pre-dam ecosystem or isolate every dam effect.
+
+受水坝影响海湾不是天然烃冷泉；观测比较与培养不重建筑坝前生态，也不分离所有水坝效应。
+
+**Use / 用途**: A non-seep redox comparator showing why methane-associated taxa alone cannot identify a cold seep.
+
+非冷泉氧化还原对照，说明仅凭甲烷相关类群不能认定冷泉。
+
+**Voyage provenance / 航次来源**: Local ice-hole sampling, not research-vessel cruise provenance.
+
+本地冰孔采样，不是科考船航次来源。
+
+Evidence / 证据：full_text_extracts; Abstract; 2.1 Study objects; 2.3 Sampling; 2.4 Rates of Microbial Processes. 摘要；2.1 研究对象；2.3 采样；2.4 微生物过程速率。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12472253) · `src:av-arctic-dammed-basin-redox` · 2026-11-16
+
+## Influence of sedimentary deposition on the microbial assembly process in Arctic Holocene marine sediments
+
+北极全新世海洋沉积过程与微生物群落组装
+
+Han, D., Richter-Heitmann, T., Kim, J.-H., Friedrich, M. W., Yin, X., Elvert, M., Ryu, J.-S., Jang, K., & Nam, S.-I. (2023). Influence of sedimentary deposition on the microbial assembly process in Arctic Holocene marine sediments. *Frontiers in Microbiology, 14*, Article 1231839. https://doi.org/10.3389/fmicb.2023.1231839
+
+**Category / 类别**: Measured benthic ecological functions / 底栖生态功能实测
+
+**Scope / 范围**: Chukchi inner shelf core ARA06C-JPC01 at 100 m water depth.
+
+楚科奇海内陆架水深 100 m 的 ARA06C-JPC01 柱。
+
+**Sampling / 采样时间**: ARAON expedition 2015; sediment record spans Holocene phases.
+
+2015 年 ARAON 航次；沉积记录跨全新世阶段。
+
+**Design / 设计**: A 10.7-m core, geochemical profiles, metabarcoding, qPCR and phylogenetic assembly models; chronology correlated to a nearby dated core.
+
+10.7 m 沉积柱、地球化学、扩增子、qPCR 及系统发育组装模型；年代与邻近已定年柱相关对比。
+
+**Finding / 发现**: Archaeal communities were assigned mainly to homogeneous selection; bacterial comparisons were mostly dispersal-limited or undominated under the applied null models.
+
+应用的零模型主要将古菌归为同质选择，将细菌比较归为扩散限制或未主导过程。
+
+**Citation limits / 引用边界**: Null-model assignments do not directly observe dispersal or interactions. Burial depth and depositional history cannot be interpreted as a modern temporal experiment.
+
+零模型分类不直接观察扩散或互作；埋深与沉积历史不能视为现代时间实验。
+
+**Use / 用途**: Provides a depth/history-aware baseline for sediment metagenome sampling designs.
+
+为沉积物宏基因组采样提供考虑深度、历史的基线。
+
+**Voyage provenance / 航次来源**: Named Korean Arctic core collection, not Sanya.
+
+具名韩国北极取柱航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Core description and geochemical properties; Assembly process of microbial community related to paleoclimate phases. 沉积柱及地球化学；与古气候阶段相关的微生物组装过程。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC10493304) · `src:av-ara06c-holocene-assembly` · 2026-11-16
+
+## Benthic foraminiferal colonisation of phytodetritus during spring bloom within the marginal sea ice zone off Northern Svalbard continental margin
+
+斯瓦尔巴北部冰缘区春季植物碎屑中的底栖有孔虫定殖
+
+Faizieva, K., Wollenburg, J. E., Nagy, M., Berndt, C., & Heinz, P. (2026). Benthic foraminiferal colonisation of phytodetritus during spring bloom within the marginal sea ice zone off northern Svalbard continental margin. *Scientific Reports, 16*(1), Article 10889. https://doi.org/10.1038/s41598-026-45090-3
+
+**Category / 类别**: Pelagic–benthic export and eDNA / 浮游–底栖输出与 eDNA
+
+**Scope / 范围**: Barents slope, Yermak Plateau and Sophia Basin, north of Svalbard.
+
+斯瓦尔巴以北巴伦支海坡、耶尔马克高原及 Sophia 海盆。
+
+**Sampling / 采样时间**: Polarstern PS92 / TRANSSIZ, May–June 2015.
+
+Polarstern 号 PS92／TRANSSIZ，2015 年 5–6 月。
+
+**Design / 设计**: Video-supported coring, Rose Bengal-stained foraminifera and paired phytodetritus/top-1-cm sediment assemblages.
+
+视频辅助取柱、玫瑰红染色有孔虫及配对植物碎屑、顶部 1 cm 沉积群落。
+
+**Finding / 发现**: Foraminiferal assemblages in fresh phytodetritus differed from underlying sediments, with site-specific species and microhabitat preferences.
+
+新鲜植物碎屑中的有孔虫群落不同于下伏沉积物，物种及微生境偏好因站位而异。
+
+**Citation limits / 引用边界**: Staining is an operational living-cell proxy, not a metabolic-rate assay. Corresponding sediment layers from three tubes were pooled rather than retained as independent replicates.
+
+染色是操作性存活代理，不是代谢速率测量；三管对应沉积层被混合，而非保留独立重复。
+
+**Use / 用途**: Do not combine deposited algal material and underlying sediment into one benthic microbiome category.
+
+不应将沉降藻类物质与下伏沉积物并为同一底栖微生物组类别。
+
+**Voyage provenance / 航次来源**: Documented European Arctic expedition; not Sanya.
+
+有记录的欧洲侧北极科考，非三亚。
+
+Evidence / 证据：full_text_extracts; Abstract; Study area; Sample collection and processing. 摘要；研究区；样品采集与处理。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13039784) · `src:av-transsiz-foraminiferal-phytodetritus` · 2026-11-16
+
+## Effects of settled diatoms on autumn phytoplankton blooms in the Pacific Arctic: A process study of sediment resuspension in the Chukchi shelf
+
+楚科奇陆架沉积硅藻再悬浮对秋季水华的影响
+
+Fukai, Y., Fujiwara, A., & Matsuno, K. (2026). Effects of settled diatoms on autumn phytoplankton blooms in the Pacific Arctic: A process study of sediment resuspension in the Chukchi shelf. *PLOS One, 21*(8), Article e0357159. https://doi.org/10.1371/journal.pone.0357159
+
+**Category / 类别**: Pelagic–benthic export and eDNA / 浮游–底栖输出与 eDNA
+
+**Scope / 范围**: Chukchi shelf at 70.5°N, 168.75°W; 39 m water depth.
+
+楚科奇陆架 70.5°N、168.75°W，水深 39 m。
+
+**Sampling / 采样时间**: Mirai MR23-05C, samples collected 9 September 2023.
+
+Mirai 号 MR23-05C，2023 年 9 月 9 日采样。
+
+**Design / 设计**: Eight-day triplicate nutrient-only versus sediment-plus-nutrient incubations; pigments, microscopy and 18S sequencing.
+
+八天、三重复营养盐处理与沉积物加营养盐处理；色素、显微及 18S 测序。
+
+**Finding / 发现**: Sediment addition raised initial biomass and changed dominant diatoms, accelerating bloom development without increasing maximum specific growth rate or photosynthetic efficiency.
+
+加入沉积物提高初始生物量、改变优势硅藻并加快水华形成，但未提高最大比生长率或光合效率。
+
+**Citation limits / 引用边界**: A single-site bottle experiment tests resuspension potential, not the frequency or regional magnitude of storm-driven blooms.
+
+单站瓶实验检验再悬浮潜力，不量化风暴水华的频率或区域规模。
+
+**Use / 用途**: Distinguish sediment-derived inoculation from nutrient supply when linking benthos and water-column microbiomes.
+
+联系底栖与水柱微生物组时，区分沉积物种源输入和营养盐补给。
+
+**Voyage provenance / 航次来源**: Named Japanese Arctic cruise, not Sanya.
+
+具名日本北极航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Materials and methods; Results. 材料与方法；结果。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13524300) · `src:av-mirai-chukchi-resuspension-diatoms` · 2026-11-16
+
+Data / 数据：PRJDB40077
 
 ## Unveiling pelagic-benthic coupling associated with the biological carbon pump in the Fram Strait (Arctic Ocean)
 
@@ -208,6 +454,86 @@ Evidence / 证据：full_text_extracts; Abstract; Announcement: source, CHINARE-
 
 Data / 数据：MCCC 1K10341
 
+## DNA virus–host patterns in lake and marine environments over the last glacial cycle
+
+末次冰期以来湖泊与海洋沉积物的古病毒宿主格局
+
+Boeckel, C., Lisovski, S., Stoof-Leichsenring, K. R., Weiß, J. F., Liu, S., Harms, L., & Herzschuh, U. (2026). DNA virus–host patterns in lake and marine environments over the last glacial cycle. *The ISME Journal, 20*(1), Article wrag025. https://doi.org/10.1093/ismejo/wrag025
+
+**Category / 类别**: Cultures and reference genomes / 培养与参考基因组
+
+**Scope / 范围**: Five Siberian lake cores and three subarctic/Antarctic marine cores.
+
+五个西伯利亚湖泊柱及三个亚北极、南极海洋柱。
+
+**Sampling / 采样时间**: Reused cores span late Pleistocene–Holocene; sampling and depositional ages differ.
+
+复用柱跨晚更新世至全新世；采样年代不同于沉积年代。
+
+**Design / 设计**: Shotgun sedaDNA, reference mapping, damage authentication and literature-defined virus–host co-occurrence analysis.
+
+沉积古 DNA 宏基因组、参考比对、损伤认证及文献界定的病毒宿主共现分析。
+
+**Finding / 发现**: Lake and marine viral assemblages differed, with 83 literature-supported virus–host pairs examined for long-term covariation; Bering Sea patterns were sensitive to dominant host strains.
+
+湖泊与海洋病毒群落不同，对 83 对有文献依据的病毒宿主进行了长期协变分析；白令海格局受优势宿主菌株影响。
+
+**Citation limits / 引用边界**: Ancient reads and co-occurrence do not prove infection, viability, or past lytic/lysogenic switching. Preservation and reference-database biases constrain interpretation.
+
+古序列与共现不证明感染、存活或历史裂解溶原转换；保存与参考库偏差限制解释。
+
+**Use / 用途**: Separate sedimentary archive signals from living water-column viromes in expedition comparisons.
+
+航次比较时区分沉积历史信号与活水柱病毒组。
+
+**Voyage provenance / 航次来源**: Reanalysis of multiple prior polar collections, not a new Sanya sample set.
+
+重分析多个既有极地采样集，不是新的三亚样品集。
+
+Evidence / 证据：full_text_extracts; Sediment cores and DNA extraction; Ancient viruses; Bering Strait discussion; Conclusions. First-online date from publisher history. 沉积柱与 DNA 提取；古病毒；白令海峡讨论；结论。首次在线日期采用出版社历史。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13037465) · `src:av-polar-ancient-virus-host-patterns` · 2026-11-16
+
+## Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments
+
+受废水影响的高北极峡湾沉积物抗性基因与新微生物基因组
+
+Victor, M. P., Øvreås, L., & Marathe, N. P. (2025). Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments. *Science of The Total Environment, 985*, Article 179699. https://doi.org/10.1016/j.scitotenv.2025.179699
+
+**Category / 类别**: Cultures and reference genomes / 培养与参考基因组
+
+**Scope / 范围**: Wastewater-impacted Adventfjorden sediments, Svalbard.
+
+斯瓦尔巴受废水影响的 Adventfjorden 沉积物。
+
+**Sampling / 采样时间**: Sampling date and expedition were not extracted from the abstract.
+
+摘要未提取采样日期及航次。
+
+**Design / 设计**: Metagenomic reconstruction and computational resistance-gene classification.
+
+宏基因组重建及计算抗性基因分类。
+
+**Finding / 发现**: The study reported 644 MAGs and 478 predicted novel beta-lactamases in 217 proposed families, alongside known resistance determinants.
+
+研究报告 644 个 MAG、217 个候选新家族中的 478 个预测新型 β-内酰胺酶，以及已知抗性决定因子。
+
+**Citation limits / 引用边界**: Predicted enzymes and putative novel phyla require validation. Wastewater-impacted sediment cannot represent a pristine Arctic baseline or measured clinical transmission risk.
+
+预测酶及候选新门需验证；受废水影响沉积物不能代表原始北极基线或实测临床传播风险。
+
+**Use / 用途**: Separate anthropogenic input from latitude when discussing marine resistome variation.
+
+讨论海洋抗性组变化时，将人为输入与纬度效应分开。
+
+**Voyage provenance / 航次来源**: Regional impacted-fjord study; no documented Sanya connection.
+
+区域受扰峡湾研究，无文献支持的三亚关联。
+
+Evidence / 证据：abstract; Abstract: MAGs, resistance genes and computational novelty. 摘要：MAG、抗性基因及计算预测新颖性。
+
+[Inspected source / 核查来源](https://doi.org/10.1016/j.scitotenv.2025.179699) · `src:av-adventfjord-resistome-genomes` · 2026-11-16
+
 ## Complete genome sequences of 34 Arctic marine bacteria
 
 34 株北极海洋细菌的完整基因组序列
@@ -247,6 +573,46 @@ Sadler, M. C., Mino, S., & Morris, R. M. (2025). Complete genome sequences of 34
 Evidence / 证据：full_text_extracts; Abstract; Announcement; Acknowledgments: cruise 2023007008. 摘要；研究简报；致谢：2023007008 航次。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12509534) · `src:av-arctic-34-closed-genomes` · 2026-11-09
+
+## Ecogenomics and functional biogeography of the Roseobacter group in the global oceans based on 653 MAGs and SAGs
+
+653 个 MAG 与 SAG 揭示全球海洋 Roseobacter 类群功能生物地理
+
+Liu, Y., Brinkhoff, T., & Simon, M. (2025). Ecogenomics and functional biogeography of the Roseobacter group in the global oceans based on 653 MAGs and SAGs. *Microbiome, 13*(1), Article 247. https://doi.org/10.1186/s40168-025-02259-8
+
+**Category / 类别**: Cultures and reference genomes / 培养与参考基因组
+
+**Scope / 范围**: Global pelagic genomes including Arctic and Antarctic recruitment regions.
+
+含北极、南极来源区域的全球浮游基因组。
+
+**Sampling / 采样时间**: Multiple source datasets; not one contemporaneous cruise.
+
+多个来源数据集，不是同一时期的单航次。
+
+**Design / 设计**: Quality-filtered 610 MAGs and 43 SAGs, genome phylogeny, functional genes and geographic recruitment.
+
+质量筛选后的 610 个 MAG、43 个 SAG，基因组系统发育、功能基因及地理分布分析。
+
+**Finding / 发现**: Distinct pelagic clusters differed in geographic distribution, genome streamlining and light-energy genes, including newly delineated Arctic-associated AAPR and AAR clusters.
+
+浮游分支在地理分布、基因组精简及光能基因上不同，包括新划分的北极相关 AAPR、AAR 分支。
+
+**Citation limits / 引用边界**: Genomic pathways do not establish measured energy flux or activity. A global reanalysis is not independent replication of every contributing cruise.
+
+基因组通路不确立实测能量通量或活性；全球重分析不是对每个来源航次的独立重复。
+
+**Use / 用途**: Adds lineage-resolved reference context beyond genus-level Roseobacter annotations in voyage metagenomes.
+
+为航次宏基因组中仅属级 Roseobacter 注释补充谱系解析参考。
+
+**Voyage provenance / 航次来源**: Explicit global synthesis with polar components; no Sanya sample attribution.
+
+含两极组分的全球综合研究，无三亚样品归属。
+
+Evidence / 证据：full_text_extracts; Abstract; Sample source, metagenomic quality control, assembly, and binning. 摘要；样品来源、宏基因组质控、组装与分箱。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12661815) · `src:av-roseobacter-polar-biogeography` · 2026-11-16
 
 ## Genomic diversity and adaptation in Arctic marine bacteria
 
@@ -329,6 +695,48 @@ Evidence / 证据：full_text_extracts; Abstract; Announcement; Data availabilit
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11008202) · `src:av-gakkel-sup05-genome-resource` · 2026-11-09
 
 Data / 数据：PRJEB36324
+
+## Microbial profiling of the East Siberian Sea sediments using 16S rRNA gene and metagenome sequencing
+
+东西伯利亚海沉积物 16S 与宏基因组数据及 211 个 MAG
+
+Jeon, J., Park, Y., Lee, D.-H., Kim, J.-H., Jin, Y. K., Hong, J. K., & Lee, Y. M. (2024). Microbial profiling of the East Siberian Sea sediments using 16S rRNA gene and metagenome sequencing. *Scientific Data, 11*(1), Article 1350. https://doi.org/10.1038/s41597-024-04177-0
+
+**Category / 类别**: Cultures and reference genomes / 培养与参考基因组
+
+**Scope / 范围**: East Siberian Sea surface sediments, 73–77°N.
+
+东西伯利亚海 73–77°N 表层沉积物。
+
+**Sampling / 采样时间**: ARAON ARA07C, September 2016, and ARA10C, September 2019.
+
+ARAON 号 ARA07C（2016 年 9 月）与 ARA10C（2019 年 9 月）。
+
+**Design / 设计**: Thirteen stations for amplicons and seven for top-1-cm shotgun metagenomes; 211 reconstructed MAGs.
+
+13 站扩增子、七站顶部 1 cm 宏基因组，重建 211 个 MAG。
+
+**Finding / 发现**: The resource contains 209 bacterial and two archaeal MAGs; 183 lacked assignment to known species in the study's reference taxonomy.
+
+资源含 209 个细菌、两个古菌 MAG；按研究参考分类，183 个未归入已知物种。
+
+**Citation limits / 引用边界**: MAG counts are not unique species counts: related genomes recur across sites. Taxonomic novelty and pathway annotations do not establish realized ecosystem rates.
+
+MAG 数不等于独立物种数，近缘基因组可跨站重复；分类新颖性及通路注释不确立生态实测速率。
+
+**Use / 用途**: A reusable Pacific Arctic sediment reference with explicit cruise, horizon and accession metadata.
+
+可复用的太平洋侧北极沉积物参考，具备明确航次、层位与登录号。
+
+**Voyage provenance / 航次来源**: Two explicitly identified Korean ARAON expeditions, not Sanya.
+
+两个明确的韩国 ARAON 航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Background & Summary; Sample preparation; Tables 1–3; Data Records. 背景与概要；样品制备；表 1–3；数据记录。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC11655862) · `src:av-araon-east-siberian-genome-resource` · 2026-11-16
+
+Data / 数据：PRJEB76672
 
 ## Diverse biosynthetic pathways in Arctic hydrothermal biofilms
 
@@ -652,6 +1060,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: Hydrothermal plume sa
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC9622739) · `src:av-aurora-geochemical-setting` · 2026-11-09
 
+## Differences in Prokaryotic Community Composition Between Two Climatically Contrasting Years in an Arctic Fjord Ecosystem
+
+北极峡湾两个气候差异年份的原核群落比较
+
+Lopes, E., Semedo, M., Bailey, A., Assmy, P., & Magalhães, C. (2026). Differences in prokaryotic community composition between two climatically contrasting years in an Arctic fjord ecosystem. *Environmental Microbiology Reports, 18*(2), Article e70282. https://doi.org/10.1111/1758-2229.70282
+
+**Category / 类别**: Sea ice, under-ice and seasonal microbiomes / 海冰、冰下与季节微生物组
+
+**Scope / 范围**: Kongsfjorden station KB3, surface and deep water.
+
+Kongsfjorden KB3 站表层与深层水。
+
+**Sampling / 采样时间**: Spring–summer 2019 and 2020.
+
+2019、2020 年春夏季。
+
+**Design / 设计**: Forty water samples, 16S amplicons and environmental measurements; 1.2–5 L filtered through 0.22 µm Sterivex filters.
+
+40 份水样，16S 扩增子及环境测量；每份 1.2–5 L 经 0.22 µm Sterivex 过滤。
+
+**Finding / 发现**: The warmer Atlantic-influenced year had higher diversity and more vertically homogeneous communities; the colder year showed stronger depth differentiation and different bloom succession.
+
+较暖、受大西洋水影响的年份多样性更高、垂向群落更均一；较冷年份具有更强分层差异及不同水华演替。
+
+**Citation limits / 引用边界**: Two spring–summer seasons cannot establish a long-term trend. Unequal filtration volumes and depth representation constrain comparisons; network edges are not demonstrated interactions.
+
+两次春夏季调查不能确立长期趋势；过滤体积和深度覆盖不均限制比较，网络边不等于确证互作。
+
+**Use / 用途**: Use as a seasonal and water-mass control for interpreting voyage filter samples.
+
+作为航次滤膜样品解释中的季节与水团对照。
+
+**Voyage provenance / 航次来源**: Teisten time series with additional Kronprins Haakon sampling; distinct from Sanya.
+
+Teisten 时间序列及 Kronprins Haakon 补充采样，与三亚任务不同。
+
+Evidence / 证据：full_text_extracts; Sample Collection; Abstract; Conclusion. 样品采集；摘要；结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13045347) · `src:av-kongsfjord-contrasting-years` · 2026-11-16
+
 ## From microbial diversity to functional potential using dimensionality reduction
 
 通过降维从微生物多样性解析功能潜力
@@ -734,6 +1182,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: ice cores and DNA/met
 
 Data / 数据：PRJNA1172671
 
+## High Protistan Parasite Occurrence During Fall in a Warm, Low Sea Ice Year in the Eastern Bering Sea
+
+低海冰暖年份白令海东部秋季原生寄生生物增多
+
+Ladd, T. M., Kim, S. M., Park, E., Leander, B. S., & Iglesias‐Rodríguez, M. D. (2025). High protistan parasite occurrence during fall in a warm, low sea ice year in the eastern Bering Sea. *Journal of Eukaryotic Microbiology, 72*(4), Article e70018. https://doi.org/10.1111/jeu.70018
+
+**Category / 类别**: Sea ice, under-ice and seasonal microbiomes / 海冰、冰下与季节微生物组
+
+**Scope / 范围**: Eastern Bering Sea surface waters near long-term moorings.
+
+白令海东部长时系泊站附近表层水。
+
+**Sampling / 采样时间**: Oscar Dyson cruises in September–October 2017 and September 2019.
+
+Oscar Dyson 号，2017 年 9–10 月及 2019 年 9 月航次。
+
+**Design / 设计**: 18S profiles with sea-ice history, hydrography, chlorophyll and particulate-carbon measurements.
+
+18S 群落，结合海冰历史、水文、叶绿素及颗粒碳测量。
+
+**Finding / 发现**: The warmer, low-ice 2019 survey contained much higher relative representation of putative apicomplexan parasites than 2017.
+
+较暖、低海冰的 2019 年调查中，候选顶复门寄生生物相对占比远高于 2017 年。
+
+**Citation limits / 引用边界**: Amplicon proportions do not quantify host infection or disease. Two years cannot establish a climate trend or temperature causation.
+
+扩增子比例不量化宿主感染或疾病；两年不能确立气候趋势或温度因果。
+
+**Use / 用途**: Retain parasitic protists when interpreting food-web differences across Arctic gateway cruises.
+
+解释北极门户航次的食物网差异时保留寄生原生生物维度。
+
+**Voyage provenance / 航次来源**: Two documented Bering Sea cruises; not Sanya.
+
+两个有记录的白令海航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Cruise Details; Abstract; Considerations and Limitations; Conclusions. 航次详情；摘要；研究局限；结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12141779) · `src:av-bering-low-ice-protistan-parasites` · 2026-11-16
+
 ## Predictive links between microbial communities and biological oxygen utilization in the Arctic Ocean
 
 北冰洋微生物群落与生物耗氧的预测联系
@@ -814,6 +1302,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: Study area and sample
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12121357) · `src:av-green-edge-under-ice-eukaryotes` · 2026-11-09
 
+## Bacterioplankton taxa compete for iron along the early spring–summer transition in the Arctic Ocean
+
+北极春夏过渡期间浮游细菌的铁获取潜力
+
+Puente‐Sánchez, F., Macías‐Pérez, L. A., Campbell, K. L., Royo‐Llonch, M., Balagué, V., Sánchez, P., Tamames, J., Mundy, C. J., & Pedrós‐Alió, C. (2024). Bacterioplankton taxa compete for iron along the early spring–summer transition in the Arctic Ocean. *Ecology and Evolution, 14*(6), Article e11546. https://doi.org/10.1002/ece3.11546
+
+**Category / 类别**: Sea ice, under-ice and seasonal microbiomes / 海冰、冰下与季节微生物组
+
+**Scope / 范围**: Dease Strait, Canadian Arctic; 0.2–3 µm bacterioplankton fraction.
+
+加拿大北极 Dease 海峡，0.2–3 µm 浮游细菌粒级。
+
+**Sampling / 采样时间**: ICE-CAMPS, March–June 2014, with a July ice-free sample.
+
+ICE-CAMPS，2014 年 3–6 月，另有 7 月无冰水样。
+
+**Design / 设计**: Under-ice water at 2.5 m; metagenomic iron-acquisition genes and limited metatranscriptomic support.
+
+冰下 2.5 m 水体，宏基因组铁获取基因及有限宏转录支持。
+
+**Finding / 发现**: Siderophore uptake genes were much more common than synthesis genes. Bacteroidetes increased toward summer and encoded uptake with little synthesis contribution.
+
+铁载体摄取基因远多于合成基因；拟杆菌类群夏季增加，编码摄取功能但合成贡献很少。
+
+**Citation limits / 引用边界**: Genetic patterns suggest shared-resource competition, not experimentally demonstrated cheating or iron limitation. Many transcript reads were unmapped or unclassified.
+
+基因格局提示公共资源竞争，不是实验确证的搭便车或铁限制；大量转录读段未匹配或未分类。
+
+**Use / 用途**: Distinguish iron-acquisition potential from measured nutrient limitation in filter metagenomes.
+
+在滤膜宏基因组中区分铁获取潜力与实测营养限制。
+
+**Voyage provenance / 航次来源**: Ice camp plus one later ship sample; not a single long-distance ship transect.
+
+冰站及随后一次船舶采样，不是单次长距离船舶断面。
+
+Evidence / 证据：full_text_extracts; Sampling; Siderophore synthesis genes; Gene expression; Conclusions. 采样；铁载体合成基因；基因表达；结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC11183961) · `src:av-ice-camps-iron-acquisition` · 2026-11-16
+
 ## Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae
 
 北极微藻在接近理论最低光照下恢复光合生长
@@ -853,6 +1381,86 @@ Hoppe, C. J. M., Fuchs, N., Notz, D., Anderson, P., Assmy, P., Berge, J., Bratba
 Evidence / 证据：full_text_extracts; Abstract; Methods: study period, water-column and sea-ice sampling. 摘要；方法：研究时段、水柱及海冰采样。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11375000) · `src:av-mosaic-low-light-photosynthesis` · 2026-11-09
+
+## Genetic and Structural Diversity of Prokaryotic Ice-Binding Proteins from the Central Arctic Ocean
+
+中北冰洋原核冰结合蛋白的基因与结构多样性
+
+Winder, J. C., Boulton, W., Salamov, A., Eggers, S. L., Metfies, K., Moulton, V., & Mock, T. (2023). Genetic and structural diversity of prokaryotic ice-binding proteins from the central Arctic Ocean. *Genes, 14*(2), Article 363. https://doi.org/10.3390/genes14020363
+
+**Category / 类别**: Sea ice, under-ice and seasonal microbiomes / 海冰、冰下与季节微生物组
+
+**Scope / 范围**: MOSAiC leg 2; ice interiors, ice–water interface and pelagic depths.
+
+MOSAiC 第 2 航段，冰内部、冰水界面及不同水深。
+
+**Sampling / 采样时间**: MOSAiC winter 2019–2020. Methods gives an inconsistent January-2019 start date; exact dates require checking against sample metadata.
+
+MOSAiC 2019–2020 冬季；方法中出现不一致的 2019 年 1 月起始日期，精确日期需核对样品元数据。
+
+**Design / 设计**: Fifteen libraries, including two pooled water libraries; 750 MAGs and DUF3494-domain/protein-structure analyses.
+
+15 个文库，含两个混合水样文库；750 个 MAG 及 DUF3494 结构域、蛋白结构分析。
+
+**Finding / 发现**: Predicted ice-binding proteins were concentrated in ice habitats, and 79 MAGs encoded 199 such proteins with varied domain architectures.
+
+预测冰结合蛋白主要集中于冰生境；79 个 MAG 编码 199 个此类蛋白，具有多样结构域组合。
+
+**Citation limits / 引用边界**: Predicted domains/structures are not demonstrated ice-binding activity. Pooled libraries and co-located ice layers are not independent site replicates.
+
+预测结构域、结构不是已证实冰结合活性；混合文库及同点冰层不是独立站位重复。
+
+**Use / 用途**: Directly relevant to ice-filter metagenomes, provided functional annotations and sample pooling are explicit.
+
+直接适用于海冰滤膜宏基因组比较，但须明确注释证据与样品混合。
+
+**Voyage provenance / 航次来源**: MOSAiC leg 2, not the Sanya mission; sampling-date inconsistency retained for audit.
+
+MOSAiC 第 2 航段，非三亚任务；保留采样日期不一致说明。
+
+Evidence / 证据：full_text_extracts; 2.1 Sample Collection; 3.1 IBP-encoding communities; 3.3 Genomic context. 2.1 采样；3.1 编码冰结合蛋白的群落；3.3 基因组背景。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC9957290) · `src:av-mosaic-ice-binding-proteins` · 2026-11-16
+
+## Impacts of Atlantic water intrusion on interannual variability of the phytoplankton community structure in the summer season of Kongsfjorden, Svalbard under rapid Arctic change
+
+大西洋水入侵与 Kongsfjorden 夏季浮游植物年际变化
+
+Zhang, Y., Zhuang, Y., Ji, Z., Chen, J., Bai, Y., Wang, B., & Jin, H. (2023). Impacts of Atlantic water intrusion on interannual variability of the phytoplankton community structure in the summer season of Kongsfjorden, Svalbard under rapid Arctic change. *Marine Environmental Research, 192*, Article 106195. https://doi.org/10.1016/j.marenvres.2023.106195
+
+**Category / 类别**: Sea ice, under-ice and seasonal microbiomes / 海冰、冰下与季节微生物组
+
+**Scope / 范围**: A fixed section along Kongsfjorden, Svalbard.
+
+斯瓦尔巴 Kongsfjorden 固定断面。
+
+**Sampling / 采样时间**: Summer observations, 2007–2018; published 2023.
+
+2007–2018 年夏季观测；2023 年发表。
+
+**Design / 设计**: Water-column chlorophyll, photosynthetic pigments, nutrients and water-mass comparisons.
+
+水柱叶绿素、光合色素、营养盐及水团比较。
+
+**Finding / 发现**: Pigment-defined community composition and biomass varied among years; Atlantic-water intrusion was associated with nutrient and stratification changes.
+
+色素界定的群落组成及生物量年际变化，大西洋水入侵与营养盐、分层变化相关。
+
+**Citation limits / 引用边界**: Pigment classes are not species-resolved sequences. Nutrient limitation was inferred from concentrations/ratios, not an enrichment assay.
+
+色素类群不是物种解析序列；营养限制由浓度、比值推断，非营养盐添加实验。
+
+**Use / 用途**: Adds multi-year bloom context to single-voyage microbiome observations.
+
+为单航次微生物组观测补充多年水华背景。
+
+**Voyage provenance / 航次来源**: Regional repeated transect; individual cruise identities not extracted.
+
+区域重复断面，未提取各航次身份。
+
+Evidence / 证据：abstract; Abstract: 2007–2018 design and pigment/water-mass relationships. 摘要：2007–2018 年设计及色素、水团关系。
+
+[Inspected source / 核查来源](https://doi.org/10.1016/j.marenvres.2023.106195) · `src:av-kongsfjord-pigment-time-series` · 2026-11-16
 
 ## Seasonality of the bacterial and archaeal community composition of the Northern Barents Sea
 
@@ -974,11 +1582,51 @@ Evidence / 证据：publisher_full_text_extracts; Abstract; Results and discussi
 
 [Inspected source / 核查来源](https://www.nature.com/articles/s43247-026-03222-7) · `src:gcs-av-laptev-triple-isotope-sources` · 2026-11-09
 
+## Atmospheric Biogenic Ice-Nucleating Particles Link to Microbial Communities in the Arctic Marine Environment in Western Greenland
+
+西格陵兰海洋微生物与大气生物冰核颗粒的联系
+
+Castenschiold, C. D. F., Mignani, C., Christiansen, S., Alsved, M., Ickes, L., Tesson, S. V. M., Löndahl, J., Bilde, M., Bataillon, T., Finster, K., & Šantl-Temkiv, T. (2025). Atmospheric biogenic ice-nucleating particles link to microbial communities in the Arctic marine environment in western Greenland. *Environmental Science & Technology, 59*(42), 22518–22532. https://doi.org/10.1021/acs.est.5c03650
+
+**Category / 类别**: Independent microbial-function assays / 独立微生物功能测定
+
+**Scope / 范围**: Davis Strait to Baffin Bay; air, bulk seawater and surface microlayer.
+
+戴维斯海峡至巴芬湾；空气、主体海水及表面微层。
+
+**Sampling / 采样时间**: Sampling dates and cruise code were not extracted from the abstract.
+
+摘要未提取采样日期及航次代码。
+
+**Design / 设计**: Compare ice-nucleating particles and microbial communities, supported by laboratory sea-spray experiments.
+
+比较冰核颗粒与微生物群落，并结合实验室海盐雾实验。
+
+**Finding / 发现**: Seawater ice-nucleating particles increased with latitude; microbial taxa correlated with particle levels. Air differed from seawater, with stronger marine contributions at higher observed winds.
+
+海水冰核颗粒随纬度增加，部分微生物类群与颗粒量相关；空气群落不同于海水，较强观测风速下海源贡献增加。
+
+**Citation limits / 引用边界**: Taxon correlations do not demonstrate isolate-specific ice nucleation. Atmospheric particles are not an Arctic sea-ice-core microbiome.
+
+类群相关性不证明菌株特异成冰能力；大气颗粒也不是北极海冰柱微生物组。
+
+**Use / 用途**: Adds an air–sea interface comparison for long-distance microbial transects.
+
+为长距离微生物断面增加海气界面比较。
+
+**Voyage provenance / 航次来源**: Regional transect; named voyage unresolved.
+
+区域断面；具体航次未核实。
+
+Evidence / 证据：abstract; Abstract: transect, particle–taxon associations and spray experiments. 摘要：断面、颗粒与类群关联、海盐雾实验。
+
+[Inspected source / 核查来源](https://doi.org/10.1021/acs.est.5c03650) · `src:av-greenland-marine-ice-nucleation` · 2026-11-16
+
 ## Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude)
 
 格陵兰海 75°N 断面的原核生物存活与代谢活性
 
-Rappazzo, A. C., Caruso, G., Cosenza, A., Giudice, A. L., Maimone, G., Papale, M., Bensi, M., Kovacevic, V., & Azzaro, M. (2025). Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude). *AIMS Microbiology, 11*(4), 921–945. https://doi.org/10.3934/microbiol.2025041
+Rappazzo, A. C., Institute of Polar Sciences, National Research Council, Spianata S. Raineri 86, Messina, 98122, Italy, Caruso, G., Cosenza, A., Giudice, A. L., Maimone, G., Papale, M., Bensi, M., Kovacevic, V., Azzaro, M., & National Institute of Oceanography and Applied Geophysics, OGS, Borgo Grotta Gigante, Sgonico (Trieste), 34010, Italy. (2025). Prokaryotic viability and active metabolism across a Greenland Sea transect (75°N latitude). *AIMS Microbiology, 11*(4), 921–945. https://doi.org/10.3934/microbiol.2025041
 
 **Category / 类别**: Independent microbial-function assays / 独立微生物功能测定
 
@@ -1134,6 +1782,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: sea ice and seawater 
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13238701) · `src:av-pacific-arctic-sediment-ice-diazotrophs` · 2026-11-09
 
+## Contrasting Nitrogen Fixation Between Arctic and Atlantic Waters in the Fram Strait
+
+弗拉姆海峡北极水与大西洋水的固氮差异
+
+Zander, S., von Friesen, L. W., Gonçalves-Araujo, R., Grosso, O., Benavides, M., Granskog, M. A., & Riemann, L. (2025). Contrasting nitrogen fixation between Arctic and Atlantic waters in the Fram Strait. *Microbial Ecology, 89*(1), Article 26. https://doi.org/10.1007/s00248-025-02673-3
+
+**Category / 类别**: Diazotrophs and nitrogen fixation / 固氮微生物与固氮
+
+**Scope / 范围**: Fram Strait East Greenland Current, West Spitsbergen Current and frontal zone.
+
+弗拉姆海峡东格陵兰流、西斯匹次卑尔根流及锋面。
+
+**Sampling / 采样时间**: FS2021, 31 July–20 August 2021; published December 2025.
+
+FS2021，2021 年 7 月 31 日至 8 月 20 日；2025 年 12 月发表。
+
+**Design / 设计**: Five stations for 24-hour 15N2/13C incubations, combined with nifH amplicons and targeted qPCR.
+
+五站进行 24 小时 15N2／13C 培养，结合 nifH 扩增子及靶向 qPCR。
+
+**Finding / 发现**: Detectable fixation was confined to epipelagic waters; the sampled Atlantic-water station reached 10.15 nmol N L−1 d−1. Noncyanobacterial diazotrophs dominated nifH reads.
+
+可检出固氮限于上层水体；所采大西洋水站最高达 10.15 nmol N L−1 d−1，nifH 读段以非蓝藻固氮类群为主。
+
+**Citation limits / 引用边界**: One Atlantic-sector rate station and bottle incubations do not establish a pan-Arctic flux. nifH abundance does not assign measured fixation to a particular taxon.
+
+一个大西洋水区速率站及瓶培养不能确立泛北极通量；nifH 丰度不能将实测速率分配到特定类群。
+
+**Use / 用途**: A direct functional comparator for gene-only nitrogen-fixation surveys.
+
+为仅检测固氮基因的调查提供直接功能比较。
+
+**Voyage provenance / 航次来源**: Documented FS2021 cruise; not a Sanya voyage.
+
+有记录的 FS2021 航次，非三亚航次。
+
+Evidence / 证据：full_text_extracts; Study Regimes; Nitrogen Fixation and Primary Production Rate Measurements; Concluding Remarks. 研究水区；固氮及初级生产速率测量；结语。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12804294) · `src:av-fram-fs2021-nitrogen-rates` · 2026-11-16
+
 ## Nitrogen Fixation Potential in Bathypelagic Sediment of the Ice‐Covered Arctic Ocean Revealed Through Long‐Term Stable Isotope Incubations
 
 长期同位素培养揭示冰封北冰洋深海沉积物的固氮潜力
@@ -1213,6 +1901,86 @@ von Friesen, L. W., Farnelid, H., von Appen, W.-J., Benavides, M., Grosso, O., L
 Evidence / 证据：full_text_extracts; Abstract; Methods: Study regions; Results: separate cruise analyses. 摘要；方法：研究区；结果：两航次分别分析。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12537486) · `src:av-sas-atwaice-nitrogen-fixation` · 2026-11-09
+
+## Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities
+
+加拿大北极门户固氮微生物的生物地理分异
+
+Robicheau, B. M., Tolman, J., Rose, S., Desai, D., & LaRoche, J. (2023). Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities. *FEMS Microbiology Ecology, 99*(12), Article fiad122. https://doi.org/10.1093/femsec/fiad122
+
+**Category / 类别**: Diazotrophs and nitrogen fixation / 固氮微生物与固氮
+
+**Scope / 范围**: Labrador Sea, Baffin Bay and Canadian Arctic Archipelago.
+
+拉布拉多海、巴芬湾及加拿大北极群岛。
+
+**Sampling / 采样时间**: ArcticNet1502 / GEOTRACES GN02, 10 July–20 August 2015.
+
+ArcticNet1502／GEOTRACES GN02，2015 年 7 月 10 日至 8 月 20 日。
+
+**Design / 设计**: 125 water samples across eleven stations and depths to about 2300 m; nifH metabarcoding, UCYN-A qPCR, ≥3 and 0.2–3 µm fractions.
+
+11 站 125 份水样，深至约 2300 m；nifH 扩增子、UCYN-A qPCR，区分 ≥3 与 0.2–3 µm 粒级。
+
+**Finding / 发现**: Noncyanobacterial diazotroph assemblages differed between Labrador Sea and Baffin Bay/archipelago waters; UCYN-A was detected at low abundance.
+
+非蓝藻固氮群落在拉布拉多海与巴芬湾、群岛水域间不同；检测到低丰度 UCYN-A。
+
+**Citation limits / 引用边界**: No direct nitrogen-fixation rates were measured. Some chemistry and DNA samples came from different casts and were matched by nearest time/depth.
+
+未直接测定固氮速率；部分化学与 DNA 样品来自不同投放，以邻近时间、深度匹配。
+
+**Use / 用途**: Compare water-mass and particle-size controls on diazotroph occurrence, separately from functional rate studies.
+
+比较水团与粒级对固氮微生物出现的影响，与功能速率研究分开。
+
+**Voyage provenance / 航次来源**: Documented Canadian GEOTRACES cruise, not Sanya.
+
+有记录的加拿大 GEOTRACES 航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Cruise samples and environmental data; Abstract; Conclusions. Publisher history supplies first-online date. 航次样品与环境数据；摘要；结论。首次在线日期采用出版社历史。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC10656255) · `src:av-geotraces-gn02-diazotrophs` · 2026-11-16
+
+## Marine phytoplankton and sea-ice initiated convection drive spatiotemporal differences in Arctic summertime mercury rebound
+
+浮游植物相关有机质与海冰融化对流共同关联北极夏季汞回升
+
+Yue, F., Angot, H., Liu, H., & Xie, Z. (2025). Marine phytoplankton and sea-ice initiated convection drive spatiotemporal differences in Arctic summertime mercury rebound. *Nature Communications, 16*(1), Article 6075. https://doi.org/10.1038/s41467-025-61000-z
+
+**Category / 类别**: Circulation and biological-pump context / 环流与生物泵背景
+
+**Scope / 范围**: Bering Strait–North Pole route across open water, marginal ice and ice-covered waters.
+
+白令海峡至北极点，跨开放水体、边缘冰区及覆冰水体。
+
+**Sampling / 采样时间**: CHINARE-13, 24 July–15 September 2023.
+
+CHINARE-13，2023 年 7 月 24 日至 9 月 15 日。
+
+**Design / 设计**: Atmospheric and dissolved gaseous mercury, chlorophyll/CDOM and meteorological observations with generalized additive models.
+
+大气及溶解气态汞、叶绿素／CDOM、气象观测及广义加性模型。
+
+**Finding / 发现**: Summertime atmospheric mercury rebounds coincided with dissolved mercury increases in the marginal ice zone; productivity-associated organic matter and convection helped explain variation.
+
+夏季大气汞回升与边缘冰区溶解汞增加同步；生产力相关有机质和对流有助于解释变化。
+
+**Citation limits / 引用边界**: This is mercury–ecosystem context, not a sequenced microbiome or direct test of a microbial mercury-transformation pathway.
+
+这是汞与生态系统背景，不是微生物组测序或微生物汞转化通路的直接检验。
+
+**Use / 用途**: Connect expedition hydrochemistry to biological covariates without inferring genes from environmental correlations.
+
+联系航次水化学与生物协变量，避免从环境相关性推断基因。
+
+**Voyage provenance / 航次来源**: Explicit CHINARE-13 route; not the 2025 Sanya voyage.
+
+明确的 CHINARE-13 航线，非 2025 年三亚航次。
+
+Evidence / 证据：full_text_extracts; Abstract; Study site; Dissolved organic components associated with primary productivity in the MIZ. 摘要；研究区；边缘冰区初级生产相关溶解有机组分。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12222476) · `src:av-chinare13-mercury-rebound` · 2026-11-16
 
 ## Sea Ice Loss leads to regime shifts in the arctic biological pump
 
@@ -1334,6 +2102,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: Ship-based sampling c
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10622542) · `src:av-sas-atlantic-pacific-biogeochemistry` · 2026-11-09
 
+## Comparative analysis of prokaryotic communities, hydrography, and biogeochemistry in Atlantic vs non-Atlantic influenced Svalbard fjords
+
+大西洋水影响不同的斯瓦尔巴峡湾原核群落及氮循环潜力
+
+Costa, J., Pascoal, F., Baptista, M. S., Hop, H., Assmy, P., Wold, A., Magalhães, C., & Duarte, P. (2026). Comparative analysis of prokaryotic communities, hydrography, and biogeochemistry in Atlantic vs non-Atlantic influenced Svalbard fjords. *BMC Microbiology, 26*(1), Article 301. https://doi.org/10.1186/s12866-026-04821-2
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: Kongsfjorden and Rijpfjorden transects extending to shelf and deep ocean.
+
+Kongsfjorden、Rijpfjorden 向陆架及深海延伸的断面。
+
+**Sampling / 采样时间**: RV Lance / MOSJ, July–August 2016 and 2017.
+
+Lance 号／MOSJ，2016、2017 年 7–8 月。
+
+**Design / 设计**: 16S and shotgun sequencing of surface, chlorophyll-maximum and deeper waters; 2–4 L on 0.22 µm Sterivex filters, frozen at −80°C.
+
+表层、叶绿素最大层及深层水的 16S、宏基因组测序；2–4 L 经 0.22 µm Sterivex 过滤并于 −80°C 保存。
+
+**Finding / 发现**: Water masses separated prokaryotic assemblages. Kongsfjorden had higher diazotroph-gene coverage, while deeper waters in both fjords contained more nitrifier-associated taxa.
+
+水团对应不同原核群落；Kongsfjorden 固氮相关基因覆盖较高，两峡湾深层水的硝化相关类群更丰富。
+
+**Citation limits / 引用边界**: Functional genes are not nitrogen-transformation rates. Rijpfjorden had no 2017 metagenomes and only one repeated amplicon station, limiting interannual comparison.
+
+功能基因不等于氮转化速率；Rijpfjorden 无 2017 年宏基因组，扩增子仅一个站两年重复，限制年际比较。
+
+**Use / 用途**: Match depth, water mass and sampling coverage before comparing metagenomic nitrogen functions.
+
+比较宏基因组氮功能前匹配深度、水团及采样覆盖。
+
+**Voyage provenance / 航次来源**: Explicit MOSJ monitoring cruises, not a Sanya departure.
+
+明确记录的 MOSJ 监测航次，非三亚出发。
+
+Evidence / 证据：full_text_extracts; Sample collection; Sample processing; Bioinformatic processing; Conclusions. 采样；样品处理；生物信息学；结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13041043) · `src:av-mosj-fjord-nitrogen-metagenomes` · 2026-11-16
+
 ## Evidence of an acetone carboxylation pathway in photoheterotrophic bacteria from the Arctic Ocean
 
 北冰洋光异养细菌丙酮羧化途径的证据
@@ -1373,6 +2181,48 @@ Porticoccus arcticus 编码丙酮羧化与蛋白视紫红质，在贫营养表�
 Evidence / 证据：full_text_extracts; Abstract; Results: acetone growth and gene expression; Joint Ocean Ice Study sample collection paragraph. 摘要；结果：丙酮支持生长及基因表达；Joint Ocean Ice Study 采样段落。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13714315) · `src:av-canada-basin-acetone-carboxylation` · 2026-11-09
+
+## Archaea show different geographical distribution patterns compared to bacteria and fungi in Arctic marine sediments
+
+白令海至北极沉积物中古菌、细菌与真菌的不同生物地理格局
+
+Sun, J., Zhou, H., Cheng, H., Chen, Z., & Wang, Y. (2025). Archaea show different geographical distribution patterns compared to bacteria and fungi in Arctic marine sediments. *mLife, 4*(2), 205–218. https://doi.org/10.1002/mlf2.70006
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: 72 stations along a 2500-km Bering Sea–Arctic Ocean transect, 60–80°N.
+
+60–80°N 白令海至北极洋约 2500 km 断面的 72 个站。
+
+**Sampling / 采样时间**: Sampling year/cruise code not established in the inspected Methods; publication 2025.
+
+所核查方法未确立采样年份、航次代码；2025 年发表。
+
+**Design / 设计**: Top 5 cm box-core sediments, bacterial/archaeal/fungal amplicons, geochemistry and distance–decay analyses.
+
+箱式柱顶部 5 cm 沉积物，细菌、古菌、真菌扩增子及地球化学、距离衰减分析。
+
+**Finding / 发现**: Archaeal community similarity declined faster with distance than bacterial or fungal similarity, and high-latitude stations differed in composition.
+
+古菌群落相似性随距离衰减快于细菌和真菌，高纬站群落组成有所区别。
+
+**Citation limits / 引用边界**: Spatial associations are not measured dispersal or metabolic function. Bottom-water temperature and salinity served as sediment proxies; sites were not designated cold seeps.
+
+空间关联不是实测扩散或代谢功能；以底层海水温盐代理沉积环境，站位未被认定为冷泉。
+
+**Use / 用途**: A matched-sediment baseline for voyage-wide bacterial, archaeal and fungal comparisons.
+
+为航次尺度细菌、古菌、真菌比较提供同介质沉积物基线。
+
+**Voyage provenance / 航次来源**: Long-distance transect; cruise identity unresolved, not inferred from author affiliations.
+
+长距离断面，航次身份未确定，不从作者单位推断。
+
+Evidence / 证据：full_text_extracts; Sediment sampling; Microbial distance–decay relationship; Data availability. 沉积物采样；距离衰减关系；数据可用性。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12042116) · `src:av-bering-arctic-three-domain-biogeography` · 2026-11-16
+
+Data / 数据：PRJNA1164985
 
 ## Shotgun metagenomics reveals the flexibility and diversity of Arctic marine microbiomes
 
@@ -1536,6 +2386,86 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. �
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10803617) · `src:av-chinare7-bering-chukchi-sediments` · 2026-11-09
 
+## Exploring bacterial diversity in Arctic fjord sediments: a 16S rRNA–based metabarcoding portrait
+
+北极峡湾沉积物细菌多样性的 16S 扩增子研究
+
+Kachiprath, B., Solomon, S., Gopi, J., Jayachandran, P. R., Thajudeen, J., Sarasan, M., Mohan, A. S., Puthumana, J., Chaithanya, E. R., & Philip, R. (2024). Exploring bacterial diversity in Arctic fjord sediments: A 16S rRNA–based metabarcoding portrait. *Brazilian Journal of Microbiology, 55*(1), 499–513. https://doi.org/10.1007/s42770-023-01217-6
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: Two Arctic fjord sediment samples and previously reported Arctic datasets.
+
+两份北极峡湾沉积物样品及既有北极数据集。
+
+**Sampling / 采样时间**: Sampling dates and cruise code not extracted from the accessible abstract.
+
+可用摘要未提取采样日期及航次代码。
+
+**Design / 设计**: 16S rRNA gene metabarcoding and comparison with secondary Arctic sequence datasets.
+
+16S rRNA 基因扩增子测序及既有北极序列数据比较。
+
+**Finding / 发现**: Proteobacteria dominated both samples, with multiple additional bacterial phyla and substantial unclassified sequences.
+
+两份样品均以变形菌为主，并包含多个其他细菌门及较多未分类序列。
+
+**Citation limits / 引用边界**: Two samples and heterogeneous secondary datasets cannot establish pan-Arctic prevalence. This is marker-gene sequencing, not shotgun metagenomics or direct metabolic measurement.
+
+两份样品及异质二次数据不能确立泛北极普遍性；这是标记基因测序，不是宏基因组或直接代谢测量。
+
+**Use / 用途**: A limited taxonomic baseline, useful only with matching amplicon region and sediment context.
+
+有限分类学基线，使用时需匹配扩增区域与沉积环境。
+
+**Voyage provenance / 航次来源**: Regional fjord comparison; voyage not established.
+
+区域峡湾比较，未确立航次。
+
+Evidence / 证据：abstract; Abstract: two-sample design and bacterial composition. 摘要：两样品设计及细菌组成。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC10920534) · `src:av-arctic-fjord-bacterial-metabarcoding` · 2026-11-16
+
+## Structure of Benthic Microbial Communities in the Northeastern Part of the Barents Sea
+
+巴伦支海东北部沉积物与底层水微生物群落结构
+
+Stroeva, A. R., Klyukina, A. A., Vidishcheva, O. N., Poludetkina, E. N., Solovyeva, M. A., Pyrkin, V. O., Gavirova, L. A., Birkeland, N.-K., Akhmanov, G. G., Bonch-Osmolovskaya, E. A., & Merkel, A. Y. (2024). Structure of benthic microbial communities in the northeastern part of the Barents Sea. *Microorganisms, 12*(2), Article 387. https://doi.org/10.3390/microorganisms12020387
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: Northeastern Barents Sea between Franz Josef Land and Novaya Zemlya.
+
+法兰士约瑟夫地群岛与新地岛之间的巴伦支海东北部。
+
+**Sampling / 采样时间**: TTR-19 cruise, summer 2020.
+
+TTR-19 航次，2020 年夏季。
+
+**Design / 设计**: 177 sediment/bottom-water samples, 16S profiling and qPCR, with sediment geology and redox measurements.
+
+177 份沉积物及底层水样品，16S、qPCR，结合沉积地质与氧化还原测量。
+
+**Finding / 发现**: Community structure differed between bottom-water fractions and sediment layers, with taxon distributions associated with sediment thickness, bottom relief, pH and redox conditions.
+
+底层水粒级与沉积层位间群落不同，类群分布与沉积厚度、海底地形、pH 和氧化还原条件相关。
+
+**Citation limits / 引用边界**: Taxonomic associations do not measure sulfate/iron-reduction rates. This low-methane shelf survey is a background comparison, not confirmed active seep sampling.
+
+分类学关联不测定硫酸盐、铁还原速率；低甲烷陆架调查属于背景比较，并非确证的活跃冷泉采样。
+
+**Use / 用途**: Separate sediment-layer and bottom-water effects before attributing community contrasts to seepage.
+
+将群落差异归因于渗漏前，先区分沉积层位与底层水效应。
+
+**Voyage provenance / 航次来源**: Named Russian research cruise; no Sanya attribution.
+
+具名俄罗斯科考航次，不归属三亚。
+
+Evidence / 证据：full_text_extracts; Abstract; 2.1–2.2 Study area and sample collection; 3.1 Sampling-site characteristics. 摘要；2.1–2.2 研究区与采样；3.1 站位特征。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC10892650) · `src:av-barents-ttr19-benthic-baseline` · 2026-11-16
+
 ## Assembly and Network Stability of Planktonic Microorganisms under the Influence of Salinity Gradient: an Arctic Case Study from the Lena River Estuary to the Laptev Sea
 
 勒拿河口至拉普捷夫海盐度梯度下浮游微生物组装与网络
@@ -1575,6 +2505,86 @@ Liu, Q., Li, Y., Wang, H., Yang, G., Kan, J., Yang, M., Yu, X., Guo, C., Wang, M
 Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. 摘要；方法：样品采集。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10100684) · `src:av-lena-laptev-salinity-networks` · 2026-11-09
+
+## Biogeographic Analysis Suggests Two Types of Planktonic Prokaryote Communities in the Barents Sea
+
+巴伦支海浮游原核生物的两类群落格局
+
+Namsaraev, Z., Kozlova, A., Tuzov, F., Krylova, A., Izotova, A., Makarov, I., Bezgreshnov, A., Melnikova, A., Trofimova, A., Kuzmin, D., Patrushev, M., & Toshchakov, S. (2023). Biogeographic analysis suggests two types of planktonic prokaryote communities in the Barents Sea. *Biology, 12*(10), Article 1310. https://doi.org/10.3390/biology12101310
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: Western and northeastern Barents Sea sections.
+
+巴伦支海西部与东北部断面。
+
+**Sampling / 采样时间**: Arctic Floating University cruises in June 2019 and June 2021.
+
+北极浮动大学 2019 年 6 月和 2021 年 6 月航次。
+
+**Design / 设计**: 16S V4 profiles, hydrography and hypothesis-independent community clustering.
+
+16S V4 群落、水文及不预设分组的群落聚类。
+
+**Finding / 发现**: Two community types shared common taxa but differed in relative abundances; geography explained substantial variation, while measured environmental correlations were not significant.
+
+两类群落共享常见类群但相对丰度不同；地理位置解释部分变化，实测环境相关性不显著。
+
+**Citation limits / 引用边界**: Regions were sampled in different years, so space and time are confounded. Water-mass origin remains an explanation, not a tested cause.
+
+不同区域采于不同年份，空间与时间混杂；水团来源是解释，不是检验确证的原因。
+
+**Use / 用途**: Use as a caution against interpreting every latitudinal community break as an environmental mechanism.
+
+提醒勿将所有纬向群落分界直接解释为环境机制。
+
+**Voyage provenance / 航次来源**: Two documented Russian cruises; not one synoptic Sanya transect.
+
+两个有记录的俄罗斯航次，不是单次同步三亚断面。
+
+Evidence / 证据：full_text_extracts; Abstract; 2 Materials and Methods; 5 Conclusions. 摘要；2 材料与方法；5 结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC10604488) · `src:av-barents-plankton-community-types` · 2026-11-16
+
+## Diversity and Selection of Surface Marine Microbiomes in the Atlantic-Influenced Arctic
+
+大西洋水影响下北极表层海洋微生物组的多样性与选择
+
+Aalto, N. J., Schweitzer, H. D., Krsmanovic, S., Campbell, K., & Bernstein, H. C. (2022). Diversity and selection of surface marine microbiomes in the Atlantic-influenced Arctic. *Frontiers in Microbiology, 13*, Article 892634. https://doi.org/10.3389/fmicb.2022.892634
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: Six stations from southern Barents Sea to Nansen Basin, 71.7–84.7°N.
+
+71.7–84.7°N，巴伦支海南部至南森海盆六站。
+
+**Sampling / 采样时间**: Bioprospecting 2019, 4–18 July, aboard Kronprins Haakon.
+
+Bioprospecting 2019，7 月 4–18 日，Kronprins Haakon 号。
+
+**Design / 设计**: Prokaryotic and microeukaryotic amplicons, water chemistry and null models; 600 mL per 0.22 µm filter.
+
+原核和微型真核扩增子、水化学及零模型；每张 0.22 µm 膜过滤 600 mL。
+
+**Finding / 发现**: Open-water/ice-edge samples favored copiotrophic taxa and diatoms, while ice-covered waters had more oligotrophic taxa and small phytoplankton. Models indicated homogeneous selection.
+
+开放水体与冰缘偏向富营养型类群及硅藻，覆冰水体有更多寡营养型类群及小型浮游植物；模型指向同质选择。
+
+**Citation limits / 引用边界**: Six stations and a single season cannot establish long-term Atlantification effects. Ecological selection is inferred, not experimentally manipulated.
+
+六站单季调查不能确立长期大西洋化效应；生态选择为推断，非操控实验。
+
+**Use / 用途**: Compare both prokaryotic and eukaryotic communities across matched water/ice settings.
+
+在匹配水体、覆冰背景下同时比较原核与真核群落。
+
+**Voyage provenance / 航次来源**: Explicit Barents–Nansen expedition, not Sanya.
+
+明确的巴伦支海至南森海盆航次，非三亚。
+
+Evidence / 证据：full_text_extracts; Study Area; Water Sampling and Data Collection; Conclusion. 研究区；水样采集；结论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC9329088) · `src:av-bioprospecting2019-surface-microbiomes` · 2026-11-16
 
 ## Hydrographic Feature Variation Caused Pronounced Differences in Planktonic Ciliate Community in the Pacific Arctic Region in the Summer of 2016 and 2019
 
@@ -1657,6 +2667,46 @@ Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection; Di
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC8826442) · `src:gcs-av-langseth-fossil-seep-sponges` · 2026-11-09
 
 Data / 数据：PRJNA454581, 10.1594/PANGAEA.871550
+
+## Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage
+
+弱渗漏影响下贫营养沉积物的地球化学变化与微生物代谢潜力
+
+Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, P. T., Jørgensen, S. L., Probst, A. J., Kallmeyer, J., & the PROSPECTOMICS Consortium. (2026). Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage. *Frontiers in Microbiology, 16*, Article 1720187. https://doi.org/10.3389/fmicb.2025.1720187
+
+**Category / 类别**: Seep microbes and food-web tests / 冷泉微生物及食物网检验
+
+**Scope / 范围**: Håkjerringsdjupet, southern Barents Sea; two potential hydrocarbon-seepage sites and a reference site.
+
+巴伦支海南部 Håkjerringsdjupet；两个潜在烃渗漏站与一个参考站。
+
+**Sampling / 采样时间**: G.O. Sars cruise 248 / GS23, 6–18 June 2023.
+
+G.O. Sars 号第 248 航次／GS23，2023 年 6 月 6–18 日。
+
+**Design / 设计**: Seven gravity cores, porewater/gas measurements, cell counts and metagenomes yielding 48 MAGs.
+
+七根重力柱，孔隙水、气体、细胞计数及宏基因组分析，获得 48 个 MAG。
+
+**Finding / 发现**: Minor seepage coincided with more reducing porewater profiles but limited community-diversity change. MAGs indicated versatile fermentative and acetogenic capacities, including in Lokiarchaeia, Bathyarchaeia and Dehalococcoidia.
+
+弱渗漏对应更还原的孔隙水特征，但群落多样性变化有限；MAG 提示 Lokiarchaeia、Bathyarchaeia、Dehalococcoidia 等具有多样的发酵和产乙酸潜力。
+
+**Citation limits / 引用边界**: Geochemical gradients and predicted genes do not directly measure cross-feeding, taxon-specific activity or methane-oxidation rates. This is weak seepage, not a vigorous seep mat.
+
+地球化学梯度和预测基因不直接测定交叉营养、类群特异活性或甲烷氧化速率；此处为弱渗漏，不是强渗漏微生物席。
+
+**Use / 用途**: Compare low-flux seep sediments with productive South China Sea seeps without equating habitat intensity.
+
+比较低通量渗漏沉积物与南海高生产力冷泉，避免将渗漏强度视为相同。
+
+**Voyage provenance / 航次来源**: Documented Tromsø–Svalbard cruise, not the Sanya voyage.
+
+有文献记录的特罗姆瑟至斯瓦尔巴航次，非三亚航次。
+
+Evidence / 证据：full_text_extracts; Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes. 研究区与采样；孔隙水地球化学；MAG 基因组成。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC12869995) · `src:gcs-av-barents-minor-seepage-functions` · 2026-11-16
 
 ## Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea
 

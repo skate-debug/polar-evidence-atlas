@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-11-09",
-  "recent_since": "2021-11-09",
+  "as_of": "2026-11-16",
+  "recent_since": "2021-11-16",
   "baseline_sources": 406,
   "policy": "Only explicit inspected packets enter the graph. Voyage provenance, publication date, sample date and access level are separate. No paper in this batch is attributed directly to the Sanya voyage.",
   "reviews": [
@@ -121,7 +121,7 @@
       "evidence_url": "https://europepmc.org/articles/PMC8625253",
       "locator": "Abstract; sections 2.1 and 3.1: station design and seep identification.",
       "first_publication_date": "2021-11-15",
-      "recent_window": true,
+      "recent_window": false,
       "expedition_ids": [
         "expedition:amk80-2020"
       ],
@@ -1272,6 +1272,696 @@
         "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
       },
       "evidence_fingerprint": "36205392c10a947012489b8daf4ce733cbf2b087ed83bbd00696e9f4288f6317"
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1720187",
+      "source_id": "src:gcs-av-barents-minor-seepage-functions",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "seep-microbiology",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12869995",
+      "locator": "Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes.",
+      "first_publication_date": "2026-01-21",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:go-sars-gs23-248"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Documented Tromsø–Svalbard cruise, not the Sanya voyage.",
+      "provenance_zh": "有文献记录的特罗姆瑟至斯瓦尔巴航次，非三亚航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "c7e790808558490445e2562ee3665e018280511bbf73fdafdfcb7736345281f3"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003783",
+      "source_id": "src:av-kongsfjord-fungal-carbon-retention",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "benthic-functions",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13271452",
+      "locator": "Study sites and sampling; SIP incubation setup; Fungi in fjord sediment; Quantifying fungal taxon-specific FAA assimilation.",
+      "first_publication_date": "2026-06-16",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:teisten-kongsfjord-2023-2024"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Local fjord campaigns aboard Teisten; no Sanya link.",
+      "provenance_zh": "Teisten 号本地峡湾调查；未建立三亚关联。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "e1f76ef8f1acfb52f2a28587c433676d6fce85294a3746cf281ce327b7f86ed9"
+    },
+    {
+      "doi": "10.1111/1758-2229.70282",
+      "source_id": "src:av-kongsfjord-contrasting-years",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13045347",
+      "locator": "Sample Collection; Abstract; Conclusion.",
+      "first_publication_date": "2026-04-01",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:teisten-kb3-2019-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Teisten time series with additional Kronprins Haakon sampling; distinct from Sanya.",
+      "provenance_zh": "Teisten 时间序列及 Kronprins Haakon 补充采样，与三亚任务不同。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "f703e0894fbab04d71c9a21d1296e88c280cdf2dd287458639b461c085efecf6"
+    },
+    {
+      "doi": "10.1186/s12866-026-04821-2",
+      "source_id": "src:av-mosj-fjord-nitrogen-metagenomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13041043",
+      "locator": "Sample collection; Sample processing; Bioinformatic processing; Conclusions.",
+      "first_publication_date": "2026-02-27",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mosj-lance-2016-2017"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Explicit MOSJ monitoring cruises, not a Sanya departure.",
+      "provenance_zh": "明确记录的 MOSJ 监测航次，非三亚出发。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "385bbc2ea0156a80b3dcbfed1c3e4b1faf36252ac84e8573d103bab8fc3a1037"
+    },
+    {
+      "doi": "10.1007/s00248-025-02673-3",
+      "source_id": "src:av-fram-fs2021-nitrogen-rates",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12804294",
+      "locator": "Study Regimes; Nitrogen Fixation and Primary Production Rate Measurements; Concluding Remarks.",
+      "first_publication_date": "2025-12-16",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:fs2021-kronprins-haakon"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Documented FS2021 cruise; not a Sanya voyage.",
+      "provenance_zh": "有记录的 FS2021 航次，非三亚航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "10f07981b58e13d28d6d270c38afef249edacb209b62bebe185538d77f03f57b"
+    },
+    {
+      "doi": "10.1021/acs.est.5c03650",
+      "source_id": "src:av-greenland-marine-ice-nucleation",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "microbial-functions",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1021/acs.est.5c03650",
+      "locator": "Abstract: transect, particle–taxon associations and spray experiments.",
+      "first_publication_date": "2025-10-16",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional transect; named voyage unresolved.",
+      "provenance_zh": "区域断面；具体航次未核实。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "cc6f266f615bf5c3471529ab7a68a0f5d7d142d43d7511710570576cc04dbce9"
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2025.179699",
+      "source_id": "src:av-adventfjord-resistome-genomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "genomic-resources",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1016/j.scitotenv.2025.179699",
+      "locator": "Abstract: MAGs, resistance genes and computational novelty.",
+      "first_publication_date": "2025-05-26",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional impacted-fjord study; no documented Sanya connection.",
+      "provenance_zh": "区域受扰峡湾研究，无文献支持的三亚关联。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "2ddf6dba2ef24c572d6dac55d12b8dd0fe31a716558b32f57cb6fe16d069d801"
+    },
+    {
+      "doi": "10.1002/mlf2.70006",
+      "source_id": "src:av-bering-arctic-three-domain-biogeography",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12042116",
+      "locator": "Sediment sampling; Microbial distance–decay relationship; Data availability.",
+      "first_publication_date": "2025-04-24",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Long-distance transect; cruise identity unresolved, not inferred from author affiliations.",
+      "provenance_zh": "长距离断面，航次身份未确定，不从作者单位推断。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "fbfa5714b486299c785d974420d55d50582b3580969ab14fd85d35d5007075a2"
+    },
+    {
+      "doi": "10.1002/ece3.11546",
+      "source_id": "src:av-ice-camps-iron-acquisition",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11183961",
+      "locator": "Sampling; Siderophore synthesis genes; Gene expression; Conclusions.",
+      "first_publication_date": "2024-06-18",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:ice-camps-2014"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Ice camp plus one later ship sample; not a single long-distance ship transect.",
+      "provenance_zh": "冰站及随后一次船舶采样，不是单次长距离船舶断面。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "64174dc0c4634b6a728db835f6432510c88290744cb7512a5dfbd0079bf2aa11"
+    },
+    {
+      "doi": "10.3390/microorganisms12020387",
+      "source_id": "src:av-barents-ttr19-benthic-baseline",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10892650",
+      "locator": "Abstract; 2.1–2.2 Study area and sample collection; 3.1 Sampling-site characteristics.",
+      "first_publication_date": "2024-02-15",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:ttr19-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Named Russian research cruise; no Sanya attribution.",
+      "provenance_zh": "具名俄罗斯科考航次，不归属三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "749f2ae4fafa86816c63b9e6939a74be35b5c98007800bd701e49807ccd4e431"
+    },
+    {
+      "doi": "10.1007/s42770-023-01217-6",
+      "source_id": "src:av-arctic-fjord-bacterial-metabarcoding",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10920534",
+      "locator": "Abstract: two-sample design and bacterial composition.",
+      "first_publication_date": "2024-01-04",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional fjord comparison; voyage not established.",
+      "provenance_zh": "区域峡湾比较，未确立航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "ead23629564eb65eda70df587bfcfe593f5ba02896d9a14acb1cc4bfd738d3cf"
+    },
+    {
+      "doi": "10.1093/femsec/fiad122",
+      "source_id": "src:av-geotraces-gn02-diazotrophs",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "nitrogen-cycling",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10656255",
+      "locator": "Cruise samples and environmental data; Abstract; Conclusions. Publisher history supplies first-online date.",
+      "first_publication_date": "2023-11-10",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:arcticnet1502-gn02-2015"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Documented Canadian GEOTRACES cruise, not Sanya.",
+      "provenance_zh": "有记录的加拿大 GEOTRACES 航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "1c778b0ebacfb149d0eac22d9f29ae25754c3cd738fd7ef21bc21ec3f807257c",
+      "publication_date_evidence_url": "https://doi.org/10.1093/femsec/fiad122"
+    },
+    {
+      "doi": "10.3390/biology12101310",
+      "source_id": "src:av-barents-plankton-community-types",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10604488",
+      "locator": "Abstract; 2 Materials and Methods; 5 Conclusions.",
+      "first_publication_date": "2023-10-05",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:arctic-floating-university-2019-2021"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Two documented Russian cruises; not one synoptic Sanya transect.",
+      "provenance_zh": "两个有记录的俄罗斯航次，不是单次同步三亚断面。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "7d86a4207e120275b73cd2a1fdf83eb41fa58e0483874828816bbe3cf2ac199a"
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1231839",
+      "source_id": "src:av-ara06c-holocene-assembly",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "benthic-functions",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC10493304",
+      "locator": "Core description and geochemical properties; Assembly process of microbial community related to paleoclimate phases.",
+      "first_publication_date": "2023-08-28",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:ara06c-2015"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Named Korean Arctic core collection, not Sanya.",
+      "provenance_zh": "具名韩国北极取柱航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "482e65af6cf0c1e5584bd46df532bd5b068e574c6096545f6b168b352437a3d7"
+    },
+    {
+      "doi": "10.3390/genes14020363",
+      "source_id": "src:av-mosaic-ice-binding-proteins",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC9957290",
+      "locator": "2.1 Sample Collection; 3.1 IBP-encoding communities; 3.3 Genomic context.",
+      "first_publication_date": "2023-01-30",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "MOSAiC leg 2, not the Sanya mission; sampling-date inconsistency retained for audit.",
+      "provenance_zh": "MOSAiC 第 2 航段，非三亚任务；保留采样日期不一致说明。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "e19488ce8095351d7406af4511c17ad522d32277ca8407bf486ce41f7e12f676"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.892634",
+      "source_id": "src:av-bioprospecting2019-surface-microbiomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "route-microbiomes",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC9329088",
+      "locator": "Study Area; Water Sampling and Data Collection; Conclusion.",
+      "first_publication_date": "2022-07-14",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:bioprospecting-2019"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Explicit Barents–Nansen expedition, not Sanya.",
+      "provenance_zh": "明确的巴伦支海至南森海盆航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "0fc87e456bbc77b6ef2bf4a20948f4802381bbc76706246bbac5622cb5a754d9"
+    },
+    {
+      "doi": "10.1186/s40168-025-02259-8",
+      "source_id": "src:av-roseobacter-polar-biogeography",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12661815",
+      "locator": "Abstract; Sample source, metagenomic quality control, assembly, and binning.",
+      "first_publication_date": "2025-11-27",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Explicit global synthesis with polar components; no Sanya sample attribution.",
+      "provenance_zh": "含两极组分的全球综合研究，无三亚样品归属。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "2b79bb6586f7e38cd138cd761c324a5e8c08ba0ceb90c040cb7062660608cef5"
+    },
+    {
+      "doi": "10.1111/jeu.70018",
+      "source_id": "src:av-bering-low-ice-protistan-parasites",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "ice-seasonality",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12141779",
+      "locator": "Cruise Details; Abstract; Considerations and Limitations; Conclusions.",
+      "first_publication_date": "2025-06-05",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:oscar-dyson-2017-2019"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Two documented Bering Sea cruises; not Sanya.",
+      "provenance_zh": "两个有记录的白令海航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "db273c67b6cd8cd929c11abea4a346b58827d4ce77e626c9d78a04023fcb4535",
+      "publication_date_evidence_url": "https://doi.org/10.1111/jeu.70018"
+    },
+    {
+      "doi": "10.1371/journal.pone.0357159",
+      "source_id": "src:av-mirai-chukchi-resuspension-diatoms",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "carbon-export",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13524300",
+      "locator": "Materials and methods; Results.",
+      "first_publication_date": "2026-08-28",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:mirai-mr23-05c"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Named Japanese Arctic cruise, not Sanya.",
+      "provenance_zh": "具名日本北极航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "56778d933f9c189b45c613a3d2fd3c20e578825efda4a0e68cc9ae27fec4fd9c"
+    },
+    {
+      "doi": "10.1038/s41467-025-61000-z",
+      "source_id": "src:av-chinare13-mercury-rebound",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "oceanographic-context",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12222476",
+      "locator": "Abstract; Study site; Dissolved organic components associated with primary productivity in the MIZ.",
+      "first_publication_date": "2025-07-02",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:chinare13-2023"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Explicit CHINARE-13 route; not the 2025 Sanya voyage.",
+      "provenance_zh": "明确的 CHINARE-13 航线，非 2025 年三亚航次。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "42548113d4384eca07ed11758ded0cc9fa66b30fdc8345e631b3d42a23bd19cf"
+    },
+    {
+      "doi": "10.1038/s41598-026-45090-3",
+      "source_id": "src:av-transsiz-foraminiferal-phytodetritus",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "carbon-export",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13039784",
+      "locator": "Abstract; Study area; Sample collection and processing.",
+      "first_publication_date": "2026-03-27",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:polarstern-ps92-transsiz"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Documented European Arctic expedition; not Sanya.",
+      "provenance_zh": "有记录的欧洲侧北极科考，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "7b29fd24f86432c71ba728a328d0816a66c34f8bdc8baef379199d9a40ce4b38"
+    },
+    {
+      "doi": "10.1016/j.marenvres.2023.106195",
+      "source_id": "src:av-kongsfjord-pigment-time-series",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "ice-seasonality",
+      "access_level": "abstract",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://doi.org/10.1016/j.marenvres.2023.106195",
+      "locator": "Abstract: 2007–2018 design and pigment/water-mass relationships.",
+      "first_publication_date": "2023-09-21",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Regional repeated transect; individual cruise identities not extracted.",
+      "provenance_zh": "区域重复断面，未提取各航次身份。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "b70a2636f6478bff22c8aa22181ad9c617bdb1077109652b55c6c25b162df51e"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag025",
+      "source_id": "src:av-polar-ancient-virus-host-patterns",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC13037465",
+      "locator": "Sediment cores and DNA extraction; Ancient viruses; Bering Strait discussion; Conclusions. First-online date from publisher history.",
+      "first_publication_date": "2026-02-19",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Reanalysis of multiple prior polar collections, not a new Sanya sample set.",
+      "provenance_zh": "重分析多个既有极地采样集，不是新的三亚样品集。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "ecdb8a48fd8deb7ca5ba3153208e92540215887780bb0424a25e870bdb5cb629",
+      "publication_date_evidence_url": "https://doi.org/10.1093/ismejo/wrag025"
+    },
+    {
+      "doi": "10.3390/microorganisms13092143",
+      "source_id": "src:av-arctic-dammed-basin-redox",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "benthic-functions",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC12472253",
+      "locator": "Abstract; 2.1 Study objects; 2.3 Sampling; 2.4 Rates of Microbial Processes.",
+      "first_publication_date": "2025-09-12",
+      "recent_window": true,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Local ice-hole sampling, not research-vessel cruise provenance.",
+      "provenance_zh": "本地冰孔采样，不是科考船航次来源。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "737acb6b176d4256f7efed131ea2cdc9d275899e61af082b8292a1fbb5e1414e"
+    },
+    {
+      "doi": "10.1038/s41597-024-04177-0",
+      "source_id": "src:av-araon-east-siberian-genome-resource",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "genomic-resources",
+      "access_level": "full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://europepmc.org/articles/PMC11655862",
+      "locator": "Background & Summary; Sample preparation; Tables 1–3; Data Records.",
+      "first_publication_date": "2024-12-18",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:ara07c-2016",
+        "expedition:ara10c-2019"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Two explicitly identified Korean ARAON expeditions, not Sanya.",
+      "provenance_zh": "两个明确的韩国 ARAON 航次，非三亚。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "45a8fbbad962b8b7e873f44c16be4d35fc4057510badc797ccbf909f80c91e44"
+    },
+    {
+      "doi": "10.1038/s41561-026-02060-8",
+      "source_id": "src:av-qikiqtaruk-permafrost-carbon-fate",
+      "status": "curated",
+      "reviewed_at": "2026-11-16",
+      "category": "benthic-functions",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://www.nature.com/articles/s41561-026-02060-8",
+      "locator": "Abstract; Location and approach; microbial lipid results; Data availability; Acknowledgements.",
+      "first_publication_date": "2026-07-31",
+      "recent_window": true,
+      "expedition_ids": [
+        "expedition:nunataryuk-2022"
+      ],
+      "sanya_link": "not_established",
+      "provenance": "Coastal Nunataryuk fieldwork, not a Sanya–Arctic vessel transect.",
+      "provenance_zh": "Nunataryuk 近岸野外调查，非三亚至北极船舶断面。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-16",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
+      },
+      "evidence_fingerprint": "3ae126db1ccc28b9d4e97b0589f1c7ac869e7120c222249f22f414feb64714a2"
     }
   ]
 }

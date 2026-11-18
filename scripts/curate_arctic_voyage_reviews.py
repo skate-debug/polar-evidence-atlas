@@ -32,6 +32,18 @@ NEW_CONCEPTS = [
 ]
 
 
+def load_packets():
+    """Keep dated editorial batches separate while reporting one DOI-unique set."""
+    paths = [PACKET_PATH] + sorted((ROOT / 'config').glob('arctic_voyage_reviewed_*.json'))
+    packets = []
+    for path in paths:
+        for packet in json.loads(path.read_text()):
+            packets.append({**packet, '_packet_path': str(path.relative_to(ROOT))})
+    if len({packet['doi'] for packet in packets}) != len(packets):
+        raise SystemExit('Duplicate Arctic packet DOI across dated batches')
+    return packets
+
+
 def write(path, value):
     if path.name == 'global_cold_seep_reviewed.json':
         path.write_text('[\n' + ',\n'.join(json.dumps(item, ensure_ascii=False, separators=(',', ':')) for item in value) + '\n]\n', encoding='utf-8')
@@ -43,7 +55,7 @@ def expedition_ids(packet):
     return list(dict.fromkeys(packet.get("expedition_ids", []) + ([packet["expedition_id"]] if packet.get("expedition_id") else [])))
 
 
-def prepare_global(packets):
+def prepare_global(packets, context):
     path = ROOT / "config/global_cold_seep_reviewed.json"
     original = json.loads(path.read_text())
     existing = {packet['doi'] for packet in original}
@@ -51,7 +63,7 @@ def prepare_global(packets):
     for packet in packets:
         if not packet.get("global_seep") or packet['doi'] in existing:
             continue
-        entry = {**packet, "slug": "av-" + packet['slug'], "reviewed_at": "2026-11-09", "sites": ["arctic-seeps"],
+        entry = {**{key: value for key, value in packet.items() if not key.startswith('_')}, "slug": "av-" + packet['slug'], "reviewed_at": packet.get('reviewed_at') or context['as_of'], "sites": ["arctic-seeps"],
             "variables": [[packet['design'][0], packet['design'][1]]], "processes": [packet['object'].split(':', 1)[1]] if packet['object'].startswith('process:') else []}
         entry['compartments'] = ['symbiosis' if item == 'host-associated' else item for item in packet['compartments']]
         entry['topics'] = ['symbioses' if item == 'symbiosis' else item for item in packet['topics']]
@@ -134,13 +146,14 @@ def materialize(packets, context, refresh_owned=False):
                 domains = ['Polar Earth system']
             if packet['slug'] in {'green-edge-under-ice-eukaryotes', 'mosaic-low-light-photosynthesis', 'hausgarten-pelagic-benthic-edna', 'chinare-ciliate-water-masses'}:
                 domains = ['Polar eukaryotes']
+            domains = packet.get('domains', domains)
             source = {'id': sid, 'citation_key': 'AV' + ''.join(part.title() for part in packet['slug'].split('-')), 'doi': doi,
-                'title': one(record.get('title')), 'year': int(bibliographic_date_parts(record)[0]), 'collection': 'polar', 'poles': ['Arctic'], 'domains': domains,
+                'title': one(record.get('title')), 'year': int(bibliographic_date_parts(record)[0]), 'collection': 'polar', 'poles': packet.get('poles', ['Arctic']), 'domains': domains,
                 'study_type': packet['type'][0], 'study_profile': {'spatial_scope': packet['scope'][0], 'temporal_scope': packet['time'][0], 'sample_design': packet['design'][0],
                     'habitats': ['habitat:' + item for item in packet['habitats']], 'methods': ['method:' + item for item in packet['methods']],
                     'measured_or_derived': [packet['design'][0]], 'focal_taxa': [], 'focal_processes': [packet['object']] if packet['object'].startswith('process:') else [], 'environmental_drivers': []},
                 'key_findings': [packet['finding'][0]], 'limitations': [packet['limit'][0]], 'cite_for': [packet['discussion'][0]], 'do_not_overcite': [packet['limit'][0]],
-                'data_accessions': packet.get('accessions', []), 'curation': {'status': 'curated', 'basis': basis, 'access_level': packet['access'], 'last_verified': review_date, 'evidence_url': url, 'review_packet': 'config/arctic_voyage_reviewed.json'}}
+                'data_accessions': packet.get('accessions', []), 'curation': {'status': 'curated', 'basis': basis, 'access_level': packet['access'], 'last_verified': review_date, 'evidence_url': url, 'review_packet': packet.get('_packet_path', 'config/arctic_voyage_reviewed.json')}}
             sources.append(source)
             by_doi[doi] = source
             translations['sources'][sid] = {'title': packet['title_zh'], 'study_type': packet['type'][1],
@@ -161,13 +174,17 @@ def materialize(packets, context, refresh_owned=False):
         source['expedition_provenance'] = {'classification': 'comparison_not_direct_sanya', 'description': packet['provenance'][0], 'description_zh': packet['provenance'][1],
             'locator': packet['locator'][0], 'evidence_url': url, 'checked_at': review_date}
         metadata['records'][doi] = record
-        first = cache.get('record', {}).get('firstPublicationDate') or publication(record)
+        first = packet.get('first_publication_date') or prior_reviews.get(doi, {}).get('first_publication_date') or cache.get('record', {}).get('firstPublicationDate') or publication(record)
+        if packet.get('first_publication_date') and not packet.get('date_evidence_url'):
+            raise SystemExit('Explicit publication date needs a source URL: ' + doi)
         reviews.append({'doi': doi, 'source_id': sid, 'status': 'curated', 'reviewed_at': review_date, 'category': packet['category'], 'access_level': packet['access'],
             'metadata_status': 'verified', 'support_status': 'supported_after_narrowing', 'evidence_url': url, 'locator': packet['locator'][0],
             'first_publication_date': first, 'recent_window': in_window(first, context['recent_since'], context['as_of']), 'expedition_ids': source['expedition_ids'],
             'sanya_link': 'not_established', 'provenance': packet['provenance'][0], 'provenance_zh': packet['provenance'][1],
             'publication_status_check': {'crossref_update_to': record.get('update-to', []), 'europepmc_is_retracted': cache.get('record', {}).get('isRetracted'), 'checked_at': review_date, 'limit': 'Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit.'},
             'evidence_fingerprint': (prior_reviews.get(doi, {}).get('evidence_fingerprint') if not (cache.get('record', {}).get('abstractText') or record.get('abstract')) else None) or hashlib.sha256(json.dumps({'abstract': cache.get('record', {}).get('abstractText') or record.get('abstract'), 'locator': packet['locator'][0], 'url': url}, sort_keys=True).encode()).hexdigest()})
+        if packet.get('date_evidence_url'):
+            reviews[-1]['publication_date_evidence_url'] = packet['date_evidence_url']
     metadata['generated_at'] = context['as_of']
     global_metadata['generated_at'] = context['as_of']
     for name, value in [('sources', sources), ('claims', claims), ('concepts', concepts), ('metadata', metadata), ('i18n.zh-CN', translations)]:
@@ -187,16 +204,18 @@ def report(packets, context):
         raise SystemExit('Arctic review packets/ledger differ; materialize the explicitly inspected changes first.')
     recent = sum(item['recent_window'] for item in reviews.values())
     access = Counter('full_text_passages' if 'full_text' in item['access_level'] else 'abstract' for item in reviews.values())
+    releases = Counter(item['reviewed_at'] for item in reviews.values())
+    latest_count = releases[context['as_of']]
     reused = [doi for doi in context['reused_dois'] if doi in sources]
     if len(reused) != len(context['reused_dois']):
         raise SystemExit('Missing previously curated comparison DOI')
     entries = [reference(sources[doi], metadata[doi]) for doi in list(reviews) + reused]
     entries.sort(key=lambda item: (item[1], str(item[2]), item[0]))
-    refs = ['# Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献', '', f"As of {context['as_of']}: {len(packets)} newly inspected papers and {len(reused)} reused curated sources; {len(entries)} unique references. / 截至 {context['as_of']}，新增核查 {len(packets)} 篇，复用已有精选 {len(reused)} 篇，合计 {len(entries)} 个唯一参考来源。", '',
+    refs = ['# Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献', '', f"As of {context['as_of']}: {len(packets)} cumulatively added papers ({latest_count} added in the latest release) and {len(reused)} reused sources; {len(entries)} unique references. / 截至 {context['as_of']}，专题累计新增 {len(packets)} 篇（本轮 {latest_count} 篇），复用已有 {len(reused)} 篇，合计 {len(entries)} 个唯一参考来源。", '',
         'This is a thematic bibliography, not a claim that these papers used the Sanya–Arctic voyage. Publication and sampling dates differ. Official reports and unresolved preprints are excluded from this peer-reviewed-paper list. / 这是专题参考文献表，不代表这些论文采用三亚至北极航次样品。发表和采样日期不同。官方报道和待查预印本不计入此同行评议论文表。', '']
     refs += [entry[0] + '\n' for entry in entries]
     (ROOT / 'references/arctic-voyage-apa7.md').write_text('\n'.join(refs), encoding='utf-8')
-    profiles = ['# Arctic voyage evidence profiles / 北极航次证据档案', '', f"Review date: {context['as_of']}. {len(packets)} new source profiles; {recent} first published within {context['recent_since']}–{context['as_of']}, {len(packets)-recent} older baseline. / 新增 {len(packets)} 篇，其中 {recent} 篇首次发表位于近五年窗口，{len(packets)-recent} 篇为较早基线。", '',
+    profiles = ['# Arctic voyage evidence profiles / 北极航次证据档案', '', f"Evidence snapshot: {context['as_of']}. {len(packets)} cumulative profiles, including {latest_count} added this release; {recent} first published within {context['recent_since']}–{context['as_of']}, {len(packets)-recent} older baselines. Individual inspection dates are retained below. / 累计 {len(packets)} 篇，本轮新增 {latest_count} 篇；{recent} 篇首次发表位于近五年窗口、{len(packets)-recent} 篇为较早基线；各篇保留实际核查日期。", '',
         f"Evidence access: {access['abstract']} abstract-scoped; {access['full_text_passages']} inspected full-text passages. Neither category implies complete supplement review. / 核查材料：{access['abstract']} 篇限摘要，{access['full_text_passages']} 篇核查相关全文段落，均不代表完整核查全部补充材料。", '',
         'No newly curated paper is assigned directly to the 2025 Sanya voyage. Other Chinese Arctic cruises, international cruises, ice camps and regional comparators are labeled individually. / 无新增论文直接归属 2025 年三亚航次；其他中国北极航次、国际航次、冰站及区域比较均分别标注。', '']
     for packet in sorted(packets, key=lambda item: (item['category'], -sources[item['doi']]['year'], sources[item['doi']]['title'])):
@@ -216,11 +235,13 @@ def report(packets, context):
         profiles.append(f"| [{source['title']}](https://doi.org/{doi}) | {source['curation']['last_verified']} | {source['study_profile']['spatial_scope'].replace('|', '/')} |")
     (ROOT / 'dist/arctic-voyage-evidence-profiles.md').write_text('\n'.join(profiles) + '\n', encoding='utf-8')
     counts = Counter(item['category'] for item in reviews.values())
-    summary = ['# Arctic voyage review ledger / 北极航次核查记录', '', f"As of {context['as_of']}. Baseline {context['baseline_sources']} unique papers; {len(packets)} additions; atlas now {len(sources)} unique sources. / 基线 {context['baseline_sources']} 篇，本轮新增 {len(packets)} 篇，图谱现共 {len(sources)} 个唯一来源。", '',
+    summary = ['# Arctic voyage review ledger / 北极航次核查记录', '', f"As of {context['as_of']}. Original baseline {context['baseline_sources']} unique papers; {len(packets)} cumulative additions ({latest_count} this release); atlas now {len(sources)} unique sources. / 原基线 {context['baseline_sources']} 篇，累计新增 {len(packets)} 篇（本轮 {latest_count} 篇），图谱现共 {len(sources)} 个唯一来源。", '',
         f"{recent}/{len(packets)} additions are within the recent first-publication window. {len(reused)} previously curated sources are reused only in this reading set. / 新增中 {recent}/{len(packets)} 篇位于近五年首次发表窗口，阅读专题另复用 {len(reused)} 篇已有来源。", '',
         f"Access: {dict(access)}. No direct Sanya-voyage peer-reviewed attribution was established in this batch; this is not an exhaustive absence claim. / 本批未确立任何论文与三亚航次的直接同行评议归属，不代表穷尽性文献缺失结论。", '',
-        '| Category / 类别 | New papers / 新增 |', '|---|---:|']
+        '| Category / 类别 | Cumulative additions / 累计新增 |', '|---|---:|']
     summary += ['| ' + ' / '.join(context['categories'][key]) + ' | ' + str(value) + ' |' for key, value in sorted(counts.items())]
+    summary += ['', '## Release history / 版本记录', '', '| Inspection date / 核查日期 | Added papers / 新增论文 |', '|---|---:|']
+    summary += [f'| {day} | {count} |' for day, count in sorted(releases.items())]
     summary += ['', '## Official context, not paper counts / 官方背景不计论文', '']
     for item in context['official_reports']:
         summary += [f"- [{item['title']}]({item['url']}) ({item['published']}; `{item['status']}`). {item['finding'][0]} {item['finding'][1]} {item['limit'][0]} {item['limit'][1]}"]
@@ -236,13 +257,13 @@ def report(packets, context):
     if discovery['candidates']:
         status_counts = Counter(item['status'] for item in discovery['candidates'])
         summary += ['## Focused discovery queue / 专题发现队列', '',
-            f"{len(discovery['candidates'])} provisional DOI records; {dict(status_counts)}. These overlap the curated atlas and are not additional papers. / 共 {len(discovery['candidates'])} 个暂定 DOI 记录，与图谱有重叠，不是新增论文数。", '']
+            f"{len(discovery['candidates'])} active DOI records; {dict(status_counts)}. These overlap the curated atlas and are not additional papers. / 共 {len(discovery['candidates'])} 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。", '']
         for item in discovery['candidates']:
             if item['status'] != 'curated':
                 successor = ' Published successor: https://doi.org/' + item['published_successor_doi'] if item.get('published_successor_doi') else ''
                 summary.append(f"- [{item['title']}](https://doi.org/{item['doi']}) (`{item['status']}`). {item['next_action']}{successor}")
     (ROOT / 'dist/arctic-voyage-review-summary.md').write_text('\n'.join(summary), encoding='utf-8')
-    print(f"Arctic voyage reading set: {len(packets)} new + {len(reused)} reused = {len(entries)} references; {recent} recent additions; {dict(access)}")
+    print(f"Arctic voyage reading set: {len(packets)} cumulative + {len(reused)} reused = {len(entries)} references; latest={latest_count}; {recent} recent; {dict(access)}")
 
 
 def main():
@@ -251,12 +272,10 @@ def main():
     parser.add_argument('--materialize', action='store_true', help='materialize inspected packets; default is report-only')
     parser.add_argument('--refresh-owned', action='store_true', help='intentionally regenerate only this module’s non-seep source/claim IDs; never pre-existing or global sources')
     args = parser.parse_args()
-    packets = json.loads(PACKET_PATH.read_text())
+    packets = load_packets()
     context = json.loads(CONTEXT_PATH.read_text())
-    if len({packet['doi'] for packet in packets}) != len(packets):
-        raise SystemExit('Duplicate Arctic packet DOI')
     if args.prepare_global:
-        prepare_global(packets)
+        prepare_global(packets, context)
         return
     if args.materialize:
         materialize(packets, context, args.refresh_owned)

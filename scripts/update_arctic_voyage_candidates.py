@@ -88,13 +88,21 @@ def main():
             item['csl'] = record
             item['queries'].append('crossref:' + query)
     write(cache / 'records.json', records)
+    raw_count = len(records)
     sources = {source['doi']: source for source in load('sources.json', [])}
+    verified_metadata = load('metadata.json', {'records': {}})['records']
     successors = {}
     for doi, meta in load('metadata.json', {'records': {}})['records'].items():
         for relation in meta.get('relation', {}).get('has-preprint', []):
             if relation.get('id-type') == 'doi' and doi in sources:
                 successors[relation['id'].lower()] = doi
-    inspected = {item['doi'] for item in load('arctic_voyage_reviews.json', {'reviews': []})['reviews']}
+    inspected = {item['doi']: item for item in load('arctic_voyage_reviews.json', {'reviews': []})['reviews']}
+    for doi in config.get('supplement_dois', []):
+        if doi not in inspected or doi not in verified_metadata:
+            raise SystemExit('Explicit supplement requires a verified source-review record: ' + doi)
+        item = records.setdefault(doi, {'record': {}, 'queries': []})
+        item.setdefault('csl', verified_metadata[doi])
+        item['queries'].append('explicit-inspected-supplement')
     selected = []
     for doi, item in records.items():
         record, csl = item.get('record', {}), item.get('csl', {})
@@ -106,7 +114,7 @@ def main():
         # These are reproducible lexical gates, not manual source inclusion.
         if doi not in inspected and not (re.search(GEOGRAPHY, text, re.I) and re.search(ENVIRONMENT, title, re.I) and re.search(BIOLOGY, title, re.I)):
             continue
-        first = record.get('firstPublicationDate') or publication(csl)
+        first = inspected.get(doi, {}).get('first_publication_date') or record.get('firstPublicationDate') or publication(csl)
         if not in_window(first, since, until):
             continue
         preprint = csl.get('type') == 'posted-content' or doi.startswith(('10.1101/', '10.64898/', '10.21203/', '10.22541/', '10.32942/', '10.20944/', '10.2139/'))
@@ -127,6 +135,8 @@ def main():
     previous_by_doi = {item['doi']: item for item in previous['candidates']}
     for item in list(archive.values()) + previous['candidates']:
         doi = item['doi']
+        if doi in inspected:
+            item = {**item, 'first_publication_date': inspected[doi]['first_publication_date']}
         if not in_window(item['first_publication_date'], since, until):
             archive[doi] = {**item, 'archived_at': until, 'archive_reason': 'Outside active five-year discovery window; curated profiles and claims remain intact.'}
         elif doi not in current and item.get('scope_screen') == 'provisional_arctic_marine_biology':
@@ -138,17 +148,20 @@ def main():
         item['first_discovered_at'] = prior.get('first_discovered_at', until)
         item['last_seen_at'] = until if doi in {entry['doi'] for entry in selected} else prior.get('last_seen_at', until)
         if doi in sources:
-            item.update(status='curated', source_id=sources[doi]['id'], metadata_status='independently_verified_for_curated_source')
+            item.update(status='curated', source_id=sources[doi]['id'], metadata_status='independently_verified_for_curated_source',
+                access_level=sources[doi]['curation'].get('access_level', 'see_existing_verification'),
+                next_action='Use the source-specific verification record.')
         if doi in successors and doi not in sources:
             item.update(status='linked_preprint', published_successor_doi=successors[doi], next_action='Use the linked version of record; retain the preprint only as version provenance.')
     selected = list(current.values())
     archive = {doi: item for doi, item in archive.items() if doi not in current}
-    payload = {'schema_version': '1.0', 'as_of': until, 'since': since, 'until': until, 'queries': logs, 'raw_unique_doi_records': len(records),
+    payload = {'schema_version': '1.0', 'as_of': until, 'since': since, 'until': until, 'queries': logs, 'raw_unique_doi_records': raw_count,
+        'explicit_inspected_supplement_dois': config.get('supplement_dois', []),
         'policy': 'Bounded discovery, not a completed systematic review. No abstract/full text is published. Candidates never become scientific edges automatically. Classics outside the window remain in curated profiles, not this active list.',
         'candidates': sorted(selected, key=lambda item: (item['first_publication_date'], item['doi']), reverse=True)}
     write(ROOT / 'data/arctic_voyage_candidates.json', payload)
     write(ROOT / 'data/arctic_voyage_archive.json', {'schema_version': '1.0', 'as_of': until, 'policy': 'Persistent abstract-free archive of records outside the active window. No source or scientific claim is deleted by discovery.', 'candidates': sorted(archive.values(), key=lambda item: item['doi'])})
-    print('Arctic marine-voyage discovery:', len(records), 'raw DOI records;', len(selected), 'provisional marine-biology matches;', {status: sum(item['status'] == status for item in selected) for status in ['curated', 'awaiting_source_review', 'version_check', 'linked_preprint']})
+    print('Arctic marine-voyage discovery:', raw_count, 'raw search DOI records;', len(selected), 'active screened/supplement records;', {status: sum(item['status'] == status for item in selected) for status in ['curated', 'awaiting_source_review', 'version_check', 'linked_preprint']})
 
 
 if __name__ == '__main__':

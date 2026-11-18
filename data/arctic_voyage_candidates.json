@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-11-09",
-  "since": "2021-11-09",
-  "until": "2026-11-09",
+  "as_of": "2026-11-16",
+  "since": "2021-11-16",
+  "until": "2026-11-16",
   "queries": [
     {
       "id": "arctic-microbial-voyages",
       "query": "(Arctic OR Bering OR Chukchi OR Fram) AND (microb* OR metagenom* OR virom*) AND (expedition OR cruise OR transect)",
       "provider": "Europe PMC core",
-      "hits": 1166,
+      "hits": 1162,
       "retrieved": 150,
       "limit": 150
     },
@@ -16,7 +16,7 @@
       "id": "arctic-seep-microbiology",
       "query": "(Arctic OR Svalbard OR Barents OR Laptev OR Beaufort) AND (seep* OR methane) AND (microb* OR methanotroph* OR genom*)",
       "provider": "Europe PMC core",
-      "hits": 1053,
+      "hits": 1049,
       "retrieved": 150,
       "limit": 150
     },
@@ -24,7 +24,7 @@
       "id": "mosaic-arctic-ecosystems",
       "query": "MOSAiC AND (Arctic OR Polarstern) AND (microb* OR genom* OR plankton OR nutrient* OR carbon)",
       "provider": "Europe PMC core",
-      "hits": 586,
+      "hits": 589,
       "retrieved": 150,
       "limit": 150
     },
@@ -48,7 +48,7 @@
       "id": "ocean-latitude-transects",
       "query": "(Arctic OR \"Bering Sea\" OR \"Chukchi Sea\") AND (latitudinal OR transect OR \"water masses\") AND (bacteria* OR prokaryot* OR virus* OR protist*)",
       "provider": "Europe PMC core",
-      "hits": 769,
+      "hits": 766,
       "retrieved": 150,
       "limit": 150
     },
@@ -77,7 +77,11 @@
       "limit": 60
     }
   ],
-  "raw_unique_doi_records": 873,
+  "raw_unique_doi_records": 876,
+  "explicit_inspected_supplement_dois": [
+    "10.1038/s41597-024-04177-0",
+    "10.1038/s41561-026-02060-8"
+  ],
   "policy": "Bounded discovery, not a completed systematic review. No abstract/full text is published. Candidates never become scientific edges automatically. Classics outside the window remain in curated profiles, not this active list.",
   "candidates": [
     {
@@ -98,7 +102,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.11.02.763590",
@@ -118,7 +122,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.10.16.759533",
@@ -138,7 +142,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1029/2025gc012799",
@@ -158,7 +162,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-026-78082-y",
@@ -179,7 +183,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/mra.00638-26",
@@ -200,7 +204,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-026-77384-5",
@@ -220,7 +224,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1371/journal.pone.0357159",
@@ -231,16 +235,16 @@
       "matched_queries": [
         "arctic-microbial-voyages"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-mirai-chukchi-resuspension-diatoms",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.21203/rs.3.rs-10500519/v1",
@@ -260,7 +264,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/plankt/fbag064",
@@ -281,7 +285,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.08.16.745133",
@@ -302,7 +306,27 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
+    },
+    {
+      "doi": "10.1038/s41561-026-02060-8",
+      "title": "Limited remineralization of Arctic permafrost-derived organic carbon in nearshore marine sediments",
+      "first_publication_date": "2026-07-31",
+      "publication_stage": "journal_record",
+      "journal": "Nature Geoscience",
+      "matched_queries": [
+        "explicit-inspected-supplement"
+      ],
+      "status": "curated",
+      "source_id": "src:av-qikiqtaruk-permafrost-carbon-fate",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "publisher_full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-16",
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.07.07.736921",
@@ -323,7 +347,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-026-75354-5",
@@ -344,7 +368,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/femsec/fiag077",
@@ -364,7 +388,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/v18070726",
@@ -384,7 +408,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.06.16.732551",
@@ -405,7 +429,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1371/journal.pbio.3003783",
@@ -417,16 +441,16 @@
         "arctic-microbial-voyages",
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-kongsfjord-fungal-carbon-retention",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1111/1758-2229.70372",
@@ -447,7 +471,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2026.1786397",
@@ -470,7 +494,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1111/1758-2229.70282",
@@ -481,16 +505,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-kongsfjord-contrasting-years",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41598-026-45090-3",
@@ -501,16 +525,16 @@
       "matched_queries": [
         "arctic-microbial-voyages"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-transsiz-foraminiferal-phytodetritus",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s43247-026-03364-8",
@@ -533,7 +557,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1016/j.marenvres.2026.107959",
@@ -553,7 +577,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1186/s12866-026-04821-2",
@@ -565,16 +589,16 @@
         "arctic-microbial-voyages",
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-mosj-fjord-nitrogen-metagenomes",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41598-026-41798-4",
@@ -594,7 +618,27 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag025",
+      "title": "DNA virus-host patterns in lake and marine environments over the last glacial cycle.",
+      "first_publication_date": "2026-02-19",
+      "publication_stage": "journal_record",
+      "journal": "The ISME journal",
+      "matched_queries": [
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-polar-ancient-virus-host-patterns",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2026.02.17.706317",
@@ -614,7 +658,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/microorganisms14020482",
@@ -635,7 +679,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1371/journal.pone.0340414",
@@ -655,7 +699,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2025.1720187",
@@ -666,16 +710,16 @@
       "matched_queries": [
         "arctic-seep-microbiology"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:gcs-av-barents-minor-seepage-functions",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/msystems.00801-25",
@@ -696,27 +740,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
-    },
-    {
-      "doi": "10.1093/ismejo/wrag025",
-      "title": "DNA virus-host patterns in lake and marine environments over the last glacial cycle.",
-      "first_publication_date": "2026-01-01",
-      "publication_stage": "journal_record",
-      "journal": "The ISME journal",
-      "matched_queries": [
-        "ocean-latitude-transects"
-      ],
-      "status": "awaiting_source_review",
-      "source_id": null,
-      "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
-      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
-      "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
-      "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1007/s00248-025-02673-3",
@@ -728,16 +752,16 @@
         "arctic-microbial-voyages",
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-fram-fs2021-nitrogen-rates",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.64898/2025.12.09.693195",
@@ -757,7 +781,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3934/microbiol.2025041",
@@ -779,7 +803,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1186/s40168-025-02259-8",
@@ -790,16 +814,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-roseobacter-polar-biogeography",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-025-65285-y",
@@ -819,7 +843,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s43247-025-02782-4",
@@ -841,7 +865,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1021/acs.est.5c03650",
@@ -852,16 +876,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-greenland-marine-ice-nucleation",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/spectrum.01291-25",
@@ -882,7 +906,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1111/1758-2229.70173",
@@ -903,7 +927,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/plankt/fbaf049",
@@ -924,7 +948,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.20944/preprints202509.1180.v1",
@@ -944,7 +968,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/microorganisms13092143",
@@ -955,16 +979,16 @@
       "matched_queries": [
         "arctic-seep-microbiology"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-arctic-dammed-basin-redox",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/mra.00158-25",
@@ -984,7 +1008,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/mbio.01555-25",
@@ -1005,7 +1029,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/biology14081036",
@@ -1026,7 +1050,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-025-61568-6",
@@ -1046,7 +1070,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-025-61000-z",
@@ -1058,36 +1082,36 @@
         "arctic-microbial-voyages",
         "chinare-marine"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-chinare13-mercury-rebound",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1111/jeu.70018",
       "title": "High Protistan Parasite Occurrence During Fall in a Warm, Low Sea Ice Year in the Eastern Bering Sea.",
-      "first_publication_date": "2025-07-01",
+      "first_publication_date": "2025-06-05",
       "publication_stage": "journal_record",
       "journal": "The Journal of eukaryotic microbiology",
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-bering-low-ice-protistan-parasites",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/spectrum.00517-25",
@@ -1108,7 +1132,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1016/j.scitotenv.2025.179699",
@@ -1119,16 +1143,16 @@
       "matched_queries": [
         "arctic-seep-microbiology"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-adventfjord-resistome-genomes",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1002/mlf2.70006",
@@ -1140,16 +1164,16 @@
         "arctic-microbial-voyages",
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-bering-arctic-three-domain-biogeography",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1002/ece3.71080",
@@ -1170,7 +1194,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41597-025-04525-8",
@@ -1192,7 +1216,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-025-56203-3",
@@ -1212,7 +1236,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismeco/ycaf007",
@@ -1233,7 +1257,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-024-55221-x",
@@ -1254,7 +1278,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismeco/ycaf131",
@@ -1274,7 +1298,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismeco/ycaf075",
@@ -1294,7 +1318,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismeco/ycaf058",
@@ -1315,7 +1339,27 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
+    },
+    {
+      "doi": "10.1038/s41597-024-04177-0",
+      "title": "Microbial profiling of the East Siberian Sea sediments using 16S rRNA gene and metagenome sequencing",
+      "first_publication_date": "2024-12-18",
+      "publication_stage": "journal_record",
+      "journal": "Scientific Data",
+      "matched_queries": [
+        "explicit-inspected-supplement"
+      ],
+      "status": "curated",
+      "source_id": "src:av-araon-east-siberian-genome-resource",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-16",
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1101/2024.11.29.625992",
@@ -1335,7 +1379,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-024-54733-w",
@@ -1356,7 +1400,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2024.1473822",
@@ -1377,7 +1421,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1080/17445647.2024.2404878",
@@ -1397,7 +1441,7 @@
       "access_level": "publisher_full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-024-51636-8",
@@ -1418,7 +1462,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1111/gbi.12618",
@@ -1438,7 +1482,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1002/ece3.11546",
@@ -1449,16 +1493,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-ice-camps-iron-acquisition",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1007/s10482-024-01953-1",
@@ -1479,7 +1523,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/mra.00121-24",
@@ -1500,7 +1544,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/microorganisms12020387",
@@ -1511,16 +1555,16 @@
       "matched_queries": [
         "arctic-seep-microbiology"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-barents-ttr19-benthic-baseline",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismeco/ycad004",
@@ -1540,7 +1584,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2023.1312419",
@@ -1561,7 +1605,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1007/s42770-023-01217-6",
@@ -1572,16 +1616,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-arctic-fjord-bacterial-metabarcoding",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1093/ismejo/wrae170",
@@ -1602,7 +1646,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.21203/rs.3.rs-3705307/v1",
@@ -1622,7 +1666,28 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
+    },
+    {
+      "doi": "10.1093/femsec/fiad122",
+      "title": "Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities.",
+      "first_publication_date": "2023-11-10",
+      "publication_stage": "journal_record",
+      "journal": "FEMS microbiology ecology",
+      "matched_queries": [
+        "arctic-microbial-voyages",
+        "ocean-latitude-transects"
+      ],
+      "status": "curated",
+      "source_id": "src:av-geotraces-gn02-diazotrophs",
+      "published_successor_doi": null,
+      "metadata_status": "independently_verified_for_curated_source",
+      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
+      "scope_screen": "provisional_arctic_marine_biology",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
+      "first_discovered_at": "2026-11-09",
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-023-41960-w",
@@ -1642,28 +1707,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
-    },
-    {
-      "doi": "10.1093/femsec/fiad122",
-      "title": "Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities.",
-      "first_publication_date": "2023-11-01",
-      "publication_stage": "journal_record",
-      "journal": "FEMS microbiology ecology",
-      "matched_queries": [
-        "arctic-microbial-voyages",
-        "ocean-latitude-transects"
-      ],
-      "status": "awaiting_source_review",
-      "source_id": null,
-      "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
-      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
-      "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
-      "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/biology12101310",
@@ -1675,16 +1719,16 @@
         "arctic-microbial-voyages",
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-barents-plankton-community-types",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1016/j.marenvres.2023.106195",
@@ -1695,16 +1739,16 @@
       "matched_queries": [
         "chinare-marine"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-kongsfjord-pigment-time-series",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "abstract",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2023.1231839",
@@ -1715,16 +1759,16 @@
       "matched_queries": [
         "arctic-microbial-voyages"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-ara06c-holocene-assembly",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41396-023-01461-6",
@@ -1744,7 +1788,7 @@
       "access_level": "see_existing_verification",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2023.1213718",
@@ -1764,7 +1808,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1186/s42523-023-00251-x",
@@ -1785,7 +1829,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41564-023-01342-w",
@@ -1805,7 +1849,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/spectrum.02115-22",
@@ -1825,7 +1869,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/genes14020363",
@@ -1836,16 +1880,16 @@
       "matched_queries": [
         "mosaic-arctic-ecosystems"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-mosaic-ice-binding-proteins",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/microorganisms11020250",
@@ -1865,7 +1909,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2022.1051202",
@@ -1885,7 +1929,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3390/ijms232415558",
@@ -1905,7 +1949,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-022-34014-0",
@@ -1927,7 +1971,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.5194/bg-19-3897-2022",
@@ -1947,7 +1991,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2022.892634",
@@ -1958,16 +2002,16 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:av-bioprospecting2019-surface-microbiomes",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1371/journal.pone.0267586",
@@ -1987,7 +2031,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2022.881048",
@@ -2008,7 +2052,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.5194/bg-19-2101-2022",
@@ -2028,7 +2072,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.3389/fmicb.2022.786764",
@@ -2048,7 +2092,7 @@
       "access_level": "unreviewed",
       "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.21203/rs.3.rs-1386537/v1",
@@ -2068,7 +2112,7 @@
       "access_level": "unreviewed",
       "next_action": "Use the linked version of record; retain the preprint only as version provenance.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1038/s41467-022-28129-7",
@@ -2088,7 +2132,7 @@
       "access_level": "full_text_extracts",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     },
     {
       "doi": "10.1128/aem.01806-21",
@@ -2108,27 +2152,7 @@
       "access_level": "abstract",
       "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
-    },
-    {
-      "doi": "10.3390/microorganisms9112362",
-      "title": "Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea.",
-      "first_publication_date": "2021-11-15",
-      "publication_stage": "journal_record",
-      "journal": "Microorganisms",
-      "matched_queries": [
-        "arctic-seep-microbiology"
-      ],
-      "status": "curated",
-      "source_id": "src:gcs-av-barents-methane-sulfur-nitrogen",
-      "published_successor_doi": null,
-      "metadata_status": "independently_verified_for_curated_source",
-      "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
-      "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "full_text_extracts",
-      "next_action": "Use the source-specific verification record.",
-      "first_discovered_at": "2026-11-09",
-      "last_seen_at": "2026-11-09"
+      "last_seen_at": "2026-11-16"
     }
   ]
 }

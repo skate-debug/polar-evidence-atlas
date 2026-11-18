@@ -39,8 +39,9 @@ def one(value):
 
 
 def author_name(author: dict, family_first: bool = False) -> str:
-    if author.get("literal"):
-        return author["literal"]
+    collective = author.get("literal") or author.get("name") or author.get("collectiveName")
+    if collective:
+        return collective
     given = author.get("given", "").strip()
     family = author.get("family", "").strip()
     if family_first and family:
@@ -86,7 +87,7 @@ def bib_escape(value: str) -> str:
 
 
 def bibtex(source: dict, metadata: dict) -> str:
-    authors = " and ".join("{" + author["literal"] + "}" if author.get("literal") else author_name(author, family_first=True) for author in metadata.get("author", []))
+    authors = " and ".join("{" + author_name(author) + "}" if any(author.get(key) for key in ("literal", "name", "collectiveName")) else author_name(author, family_first=True) for author in metadata.get("author", []))
     journal = one(metadata.get("container-title"))
     fields = [
         ("author", authors),

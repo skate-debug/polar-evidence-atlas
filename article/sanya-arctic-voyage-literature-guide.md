@@ -1,10 +1,10 @@
 # Sanya–Arctic research context / 三亚至北极科考文献指南
 
-Updated 9 November 2026. Recent-literature window: **9 November 2021–9 November 2026**, based on first publication, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
+Updated 16 November 2026. Recent-literature window: **16 November 2021–16 November 2026**, based on first publication, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
 
-更新于 2026 年 11 月 9 日。近期文献窗口为 **2021 年 11 月 9 日至 2026 年 11 月 9 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
+更新于 2026 年 11 月 16 日。近期文献窗口为 **2021 年 11 月 16 日至 2026 年 11 月 16 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
 
-[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [64 APA 7 references / 64 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
+[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [90 APA 7 references / 90 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
 
 ## Verified voyage scope / 已核实的航次范围
 
@@ -22,13 +22,33 @@ No paper added in this batch was assigned directly to the 2025 Sanya voyage. Thi
 
 ## What was added / 本轮新增
 
-- **48 new reviewed papers**, increasing the atlas from **406 to 454 unique sources** and from **425 to 473 claims**. All pre-existing source and claim records were preserved.
-- **47 recent papers and one older baseline**. Bibliographic issue years are retained even when first-online dates differ.
-- **37 profiles based on inspected full-text passages; 11 limited to abstracts**. This does not mean complete-paper or supplement review.
-- **16 existing sources reused**, giving a 64-reference thematic reading set, not 64 new papers.
-- Nine additions enter the international seep collection; 39 enter the polar collection. Hydrothermal papers are not mislabeled as cold seeps.
+- **26 new reviewed papers**, increasing the atlas from **454 to 480 unique sources** and from **473 to 499 claims**. All pre-existing source and claim records were preserved.
+- All 26 first appeared within the current five-year window: eight have 2026 citation years, eight 2025, four 2024, five 2023 and one 2022. Publication year does not imply recent sampling.
+- **22 profiles based on inspected full-text passages; four limited to abstracts**. This does not mean complete-paper or supplement review.
+- This release adds one international seep profile and 25 polar profiles. The 72-station Bering–Arctic transect is not assigned to a named Chinese voyage because the inspected source did not establish that link.
+- The Arctic module now contains **74 cumulative additions plus 16 reused sources = 90 references**, not 90 new papers. Access across its 74 reviewed packets: 59 full-text-passage and 15 abstract-scoped profiles.
 
-本轮新增 **48 篇**，图谱由 **406 增至 454 个唯一来源**，论断由 **425 增至 473 条**，保留全部原有来源与论断。新增中 **47 篇**位于近五年窗口、**1 篇**为较早基线；**37 篇**核查相关全文段落、**11 篇**限摘要。另复用 **16 篇**，形成 **64 篇**专题阅读集，不能计为 64 篇新增。九篇加入国际冷泉专题，39 篇加入极地专题；热液研究不标成冷泉。
+本轮新增 **26 篇**，图谱由 **454 增至 480 个唯一来源**，论断由 **473 增至 499 条**，保留全部原有记录。26 篇均位于近五年首次发表窗口，其中 **22 篇**核查相关全文段落、**4 篇**限摘要；一篇加入国际冷泉专题，25 篇加入极地专题。72 站位白令海—北极断面未被擅自归属具名中国航次。专题累计新增 **74 篇**、复用 **16 篇**，共 **90 篇**参考文献；累计 59 篇全文段落级、15 篇摘要级。
+
+| Review release / 核查批次 | Added papers / 新增 | Atlas sources / 图谱来源 |
+|---|---:|---:|
+| 9 November 2026 / 2026 年 11 月 9 日 | 48 | 454 |
+| 16 November 2026 / 2026 年 11 月 16 日 | 26 | 480 |
+
+Of the 74 cumulative additions, 72 remain inside the moving window. The Scott Inlet paper first appeared in 2020; the Barents baseline first appeared on 15 November 2021 and has now aged out by one day. Both profiles remain available. / 累计 74 篇中，72 篇仍位于移动窗口。Scott Inlet 论文首次发表于 2020 年；巴伦支海基线发表于 2021 年 11 月 15 日，现已超出窗口一天。两者均保留档案，不因窗口移动而删除。
+
+## Highlights of this release / 本轮重点
+
+| Evidence added / 新增证据 | Why read it / 阅读用途 | Important limit / 关键边界 |
+|---|---|---|
+| [Schnabel et al., 2026: weak Barents seepage](https://doi.org/10.3389/fmicb.2025.1720187) | Seven GS23 cruise cores and 48 MAGs connect porewater conditions with microbial functional potential. / GS23 航次七根岩芯、48 个 MAG，连接孔隙水条件与微生物功能潜力。 | Weak seepage and gene inventories do not establish process rates or a vigorous methane-driven community. / 弱渗漏与基因清单不等于实测过程速率或强甲烷驱动群落。 |
+| [Kongsfjorden fungi, 2026](https://doi.org/10.1371/journal.pbio.3003783) | Stable-isotope probing tests fungal assimilation of algal carbon. / 稳定同位素探针检验真菌对藻源碳的同化。 | Short incubations show assimilation, not long-term carbon burial. / 短期培养证明同化，不证明长期碳埋藏。 |
+| [GEOTRACES diazotrophs, 2023](https://doi.org/10.1093/femsec/fiad122) and [Fram Strait fixation, 2025](https://doi.org/10.1007/s00248-025-02673-3) | Compare size-fractionated nifH surveys with isotope-measured fixation. / 对比粒级分离 nifH 调查与同位素实测固氮。 | Gene detection, activity and taxon-specific contribution are distinct. / 基因检出、活性及特定类群贡献不可互换。 |
+| [MOSAiC ice-binding proteins, 2023](https://doi.org/10.3390/genes14020363) | Links winter ice microbial genomes with putative ice-binding proteins. / 连接冬季海冰微生物基因组与推定冰结合蛋白。 | Protein predictions are not functional validation; the source's inconsistent sampling dates are flagged. / 蛋白预测并非功能验证；原文采样日期矛盾已注明。 |
+| [East Siberian Sea genome resource, 2024](https://doi.org/10.1038/s41597-024-04177-0) | ARA07C/ARA10C sediment data provide 211 MAGs and a reusable sequence deposit. / ARA07C、ARA10C 沉积物提供 211 个 MAG 及可复用测序数据。 | MAG counts are not counts of unique species or measured metabolic rates. / MAG 数不是独立物种数，也不是实测代谢速率。 |
+| [CHINARE-13 mercury, 2025](https://doi.org/10.1038/s41467-025-61000-z) | Adds documented Bering–North Pole expedition geochemical context. / 补充有航次依据的白令海至北极点地球化学背景。 | Environmental observations and statistical models do not constitute microbiome sequencing. / 环境观测与统计模型不是微生物组测序。 |
+| [Ancient polar viruses, 2026](https://doi.org/10.1093/ismejo/wrag025) | Broadens viral sediment-DNA comparisons across Arctic lakes and Antarctic marine cores. / 扩展北极湖泊与南极海洋岩芯病毒沉积 DNA 比较。 | Sequence preservation and inferred hosts do not demonstrate infectious or viable viruses. / 序列保存和宿主推断不能证明感染性或存活性。 |
+| [Permafrost-carbon remineralization, 2026](https://doi.org/10.1038/s41561-026-02060-8) | Isotope-based carbon accounting complements genome-based degradation potential. / 同位素碳核算补充基因组推断的降解潜力。 | Two-site, post-deposition estimates cannot be extrapolated to all Arctic carbon loss. / 两站位沉积后的估算不能外推为整个北极碳损失。 |
 
 ## Reading priorities / 优先阅读方向
 
@@ -59,11 +79,13 @@ For ice-filter samples, document the ice type and horizon, melt protocol, filter
 
 ## Remaining work / 待完成工作
 
-The focused discovery queue contains **100 DOI records: 53 already represented in the atlas, 34 awaiting source review, 12 requiring version checks and one linked preprint**. These are overlapping inventory records, not 100 additional or independently verified studies. The search used six Europe PMC and four Crossref queries with bounded retrieval. Broad retrieval yielded 873 unique DOI records before provisional geographic/topic filtering; irrelevant matches were not promoted.
+The focused discovery queue contains **101 active DOI records: 78 already represented in the atlas, 10 awaiting source review, 12 requiring version checks and one linked preprint**, plus one archived older record. These are overlapping inventory records, not 101 additional or independently verified studies. Six Europe PMC and four Crossref queries yielded 876 unique DOI records before provisional scope filtering. Two separately inspected supplements are tracked explicitly. The pending source-review count decreased from 34 to 10; 24 additions came from that queue and two from the supplements.
 
-专题发现队列有 **100 个 DOI 记录：53 个已在图谱中、34 个待原文核查、12 个待版本检查、1 个为已关联预印本**。这些记录与现有图谱重叠，不是 100 篇新增或全部独立核实的研究。检索采用六条 Europe PMC、四条 Crossref 查询并限制提取数量；宽检索去重得到 873 个 DOI，再进行暂定地域、主题筛选，未把无关匹配晋级。
+专题发现队列有 **101 个活跃 DOI 记录：78 个已在图谱中、10 个待原文核查、12 个待版本检查、1 个为已关联预印本**，另有一个较早记录归档。它们不是 101 篇新增或全部独立核实的研究。六条 Europe PMC、四条 Crossref 查询共发现 876 个去重 DOI，再进行范围筛选；另明确记录两个经核查补充条目。待原文核查由 34 个降至 10 个；本轮新增中 24 篇来自该队列、两篇来自补充检索。
 
 The immediate priority is to obtain the actual Sanya voyage code, station/dive/event table and sample accessions. Only then should matching papers receive direct cruise links. Next, inspect Methods and supplements for abstract-scoped papers and resolve the three highlighted recent preprints in the [review ledger](../dist/arctic-voyage-review-summary.md). Preprints and mission announcements do not create graph claims automatically.
+
+A Norwegian submarine-groundwater-discharge candidate is retained under `publication_date_check`: its verified DOI is [10.1016/j.marger.2026.207942](https://doi.org/10.1016/j.marger.2026.207942), but the issue is dated January 2027 and an earlier first-publication date was not established. DOI registration in 2026 does not justify counting it as a 2026 paper. / 一篇挪威海底地下水排放候选保留为发表日期待核查：DOI 已核实，但期次为 2027 年 1 月，尚未确立更早首次发表日。DOI 于 2026 年注册不能作为计入 2026 年论文的依据。
 
 首要任务是取得三亚航次代码、站位、潜次、事件表及样品登录号，然后才给匹配论文建立直接航次连接。其次补查摘要级论文的方法与补充材料，并处理核查记录中列出的最新预印本。预印本和任务公告不自动产生图谱论断。
 
@@ -73,7 +95,8 @@ The immediate priority is to obtain the actual Sanya voyage code, station/dive/e
 # Discovery only: does not create evidence claims.
 python3 scripts/update_arctic_voyage_candidates.py --until YYYY-MM-DD --refresh
 
-# After inspecting original sources, edit the explicit bilingual packets.
+# After inspecting original sources, add a dated bilingual packet file:
+# config/arctic_voyage_reviewed_YYYY-MM-DD.json
 # Retrieve source material with the existing inspect_cold_seep_sources.py tool.
 python3 scripts/curate_arctic_voyage_reviews.py --prepare-global
 python3 scripts/update_global_cold_seep_candidates.py --supplement-only --until YYYY-MM-DD

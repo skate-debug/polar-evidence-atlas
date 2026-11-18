@@ -738,9 +738,9 @@ Wu, Q., Feng, J., Huang, Y., & Zhang, S. (2026). Enrichment of potential polyvin
 
 一年原位培养及 189 天室内富集。
 
-**Methods / 方法**: In situ incubation; Laboratory incubation; 16S/18S amplicon sequencing
+**Methods / 方法**: In situ incubation; Laboratory incubation; Marker-gene amplicon sequencing
 
-原位培养；室内培养实验；16S/18S 扩增子测序
+原位培养；室内培养实验；标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: film alteration and enrichment growth; candidate ASV distributions
 
@@ -1620,9 +1620,9 @@ Yao, G., Wu, Y., Ren, M., Guo, X., Zhang, H., Tian, H., Xu, H., & He, M. (2026).
 
 采集后 0、3 和 9 小时取鳃样品。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Host transcriptomics; Laboratory incubation
+**Methods / 方法**: Marker-gene amplicon sequencing; Host transcriptomics; Laboratory incubation
 
-16S/18S 扩增子测序；宿主转录组学；室内培养实验
+标记基因扩增子测序；宿主转录组学；室内培养实验
 
 **Measured or derived / 测量或推导指标**: gill bacterial composition; host transcript changes
 
@@ -1832,9 +1832,9 @@ F 站位近渗漏口区域及约 1 km 外站位。
 
 2022 年 5–6 月 Dongfanghong3 航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Shotgun metagenomics; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics; Porewater and water geochemistry
 
-16S/18S 扩增子测序；鸟枪法宏基因组测序；孔隙水与水体地球化学
+标记基因扩增子测序；鸟枪法宏基因组测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: vertical/horizontal community abundance; pmoA distribution; sulfur-oxidation genes
 
@@ -2000,9 +2000,9 @@ Zhu, C., Wei, T., Lin, Y., Yan, G., & Qian, P.-Y. (2026). The patterns of microb
 
 2023 年 5 月 HYDZ6-202302 航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
 
-16S/18S 扩增子测序；生态网络分析；孔隙水与水体地球化学
+标记基因扩增子测序；生态网络分析；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: prokaryotic/microeukaryotic diversity; habitat-specific networks; assembly estimates
 
@@ -2632,9 +2632,9 @@ Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & L
 
 2021 年 5 月 HYDZ6–202102 航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
 
-16S/18S 扩增子测序；生态网络分析；孔隙水与水体地球化学
+标记基因扩增子测序；生态网络分析；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: DNA/RNA diversity across microbial domains; environmental parameters; assembly estimates
 
@@ -2886,9 +2886,9 @@ Hu, G.-A., Sun, H.-Y., Yin, Q.-J., Wang, H., Liu, S.-Y., Wang, B.-G., Wang, H., 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Microbial cultivation; Shotgun metagenomics
+**Methods / 方法**: Marker-gene amplicon sequencing; Microbial cultivation; Shotgun metagenomics
 
-16S/18S 扩增子测序；微生物培养；鸟枪法宏基因组测序
+标记基因扩增子测序；微生物培养；鸟枪法宏基因组测序
 
 **Measured or derived / 测量或推导指标**: community composition and biosynthetic-cluster inventories
 
@@ -3012,9 +3012,9 @@ Liang, X., Du, M., Qin, Y., Cai, W., Huang, J., Lin, G., & Lu, J. (2025). Functi
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: Host transcriptomics; 16S/18S amplicon sequencing; Biochemical and bioactivity assays; Trace-metal analysis
+**Methods / 方法**: Host transcriptomics; Marker-gene amplicon sequencing; Biochemical and bioactivity assays; Trace-metal analysis
 
-宿主转录组学；16S/18S 扩增子测序；生化与生物活性实验；痕量金属分析
+宿主转录组学；标记基因扩增子测序；生化与生物活性实验；痕量金属分析
 
 **Measured or derived / 测量或推导指标**: tissue transcripts, bacteria and metal concentrations
 
@@ -3098,9 +3098,9 @@ Wu, Q., Feng, J., Huang, Y., Zhong, S., Li, C., & Zhang, S. (2025). Heterogeneit
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
 
-16S/18S 扩增子测序；孔隙水与水体地球化学；生态网络分析
+标记基因扩增子测序；孔隙水与水体地球化学；生态网络分析
 
 **Measured or derived / 测量或推导指标**: 16S diversity and assembly estimates; methane and sediment chemistry
 
@@ -3646,9 +3646,9 @@ Zhong, S., Feng, J.-C., Chen, X., Huang, Y.-J., Zhang, H., Zhang, Y., Li, C.-R.,
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: depth-resolved diversity and methane/sulfate profiles
 
@@ -3688,9 +3688,9 @@ Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & R
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Ecological network analysis
 
-16S/18S 扩增子测序；定量 PCR；生态网络分析
+标记基因扩增子测序；定量 PCR；生态网络分析
 
 **Measured or derived / 测量或推导指标**: marker-gene copies and depth distributions; assembly estimates
 
@@ -3772,9 +3772,9 @@ Li, Q., Chen, Y., Zhang, J., Zhang, S., & Li, J. (2025). Specificity of benthic 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing
+**Methods / 方法**: Marker-gene amplicon sequencing
 
-16S/18S 扩增子测序
+标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: gill community composition and cellular location; predicted functional profiles
 
@@ -4024,9 +4024,9 @@ Quan, Q., Liu, J., Xia, X., Zhang, S., Ke, Z., Wang, M., & Tan, Y. (2024). Cold 
 
 野外观测及原位培养；已查阅摘要未说明详细采样时间。
 
-**Methods / 方法**: In situ incubation; Shotgun metagenomics; Genome-resolved metagenomic analysis; 16S/18S amplicon sequencing
+**Methods / 方法**: In situ incubation; Shotgun metagenomics; Genome-resolved metagenomic analysis; Marker-gene amplicon sequencing
 
-原位培养；鸟枪法宏基因组测序；基因组解析宏基因组分析；16S/18S 扩增子测序
+原位培养；鸟枪法宏基因组测序；基因组解析宏基因组分析；标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: nitrogen-fixation rates; nifH community profiles; sulfur-oxidation and diazotrophy genes
 
@@ -4236,9 +4236,9 @@ Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing
+**Methods / 方法**: Marker-gene amplicon sequencing
 
-16S/18S 扩增子测序
+标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: taxonomic assignment and diversity metrics
 
@@ -4362,9 +4362,9 @@ Quan, Q., Liu, J., Li, C., Ke, Z., & Tan, Y. (2024). Insights into prokaryotic c
 
 2021 年 5 月采样；48 小时瓶培养。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Shotgun metagenomics; Laboratory incubation; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics; Laboratory incubation; Porewater and water geochemistry
 
-16S/18S 扩增子测序；鸟枪法宏基因组测序；室内培养实验；孔隙水与水体地球化学
+标记基因扩增子测序；鸟枪法宏基因组测序；室内培养实验；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: depth-dependent community similarity; DOM-addition responses
 
@@ -4488,9 +4488,9 @@ Li, Y., Ye, Z., Lai, M.-C., Liu, C.-S., Paull, C. K., Lin, S., Lai, S.-J., You, 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Phylogenetic analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Phylogenetic analysis
 
-16S/18S 扩增子测序；系统发育分析
+标记基因扩增子测序；系统发育分析
 
 **Measured or derived / 测量或推导指标**: host and habitat 16S phylotypes
 
@@ -4782,9 +4782,9 @@ F 站位及陵水冷泉的七个界面水样。
 
 2020 年和 2021 年 5–6 月 KEXUE 航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: 16S community composition; predicted methane-cycle functions; interface-water geochemistry
 
@@ -4952,9 +4952,9 @@ Jiang, Q., Jing, H., Li, X., Wan, Y., Chou, I.-M., Hou, L., Dong, H., Niu, Y., &
 
 2018 年 6 月及 2021 年 6 月航次。
 
-**Methods / 方法**: Isotope-based process-rate assay; 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Isotope-based process-rate assay; Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-同位素过程速率测量；16S/18S 扩增子测序；孔隙水与水体地球化学
+同位素过程速率测量；标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: 13CH4-based potential methane oxidation rates; electron-acceptor consumption; functional gene transcripts
 
@@ -5038,9 +5038,9 @@ Huang, Y., Feng, J.-C., Kong, J., Sun, L., Zhang, M., Huang, Y., Tang, L., Zhang
 
 水体横断面调查；已查阅摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
 
-16S/18S 扩增子测序；生态网络分析；孔隙水与水体地球化学
+标记基因扩增子测序；生态网络分析；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: depth-dependent community diversity; hydrochemistry; modeled assembly processes
 
@@ -5080,9 +5080,9 @@ Zhong, S., Feng, J., Kong, J., Huang, Y., Chen, X., & Zhang, S. (2023). Differen
 
 2021 年 5 月航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis; Porewater and water geochemistry
 
-16S/18S 扩增子测序；生态网络分析；孔隙水与水体地球化学
+标记基因扩增子测序；生态网络分析；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: bacterial community composition; network metrics; elemental distributions
 
@@ -5124,9 +5124,9 @@ Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional 
 
 整合群落和组学数据，并非重复速率测量实验。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis; Shotgun metagenomics; Metatranscriptomics
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis; Shotgun metagenomics; Metatranscriptomics
 
-16S/18S 扩增子测序；生态网络分析；鸟枪法宏基因组测序；宏转录组学
+标记基因扩增子测序；生态网络分析；鸟枪法宏基因组测序；宏转录组学
 
 **Measured or derived / 测量或推导指标**: fungal/prokaryotic network metrics; fungal functional genes; fungal transcript signals
 
@@ -5336,9 +5336,9 @@ Xu, Z., Chen, J., Li, Y., Shekarriz, E., Wu, W., Chen, B., & Liu, H. (2023). Hig
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Phylogenetic analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Phylogenetic analysis
 
-16S/18S 扩增子测序；系统发育分析
+标记基因扩增子测序；系统发育分析
 
 **Measured or derived / 测量或推导指标**: 18S diversity and parasitic-lineage indicators
 
@@ -5378,9 +5378,9 @@ Wang, Y., Gong, L., Gao, Z., Wang, Y., Zhao, F., Fu, L., & Li, X. (2023). Host-s
 
 2021 年 6 月，KEXUE 航次三个采样站位。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Phylogenetic analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Phylogenetic analysis
 
-16S/18S 扩增子测序；系统发育分析
+标记基因扩增子测序；系统发育分析
 
 **Measured or derived / 测量或推导指标**: 16S community composition; taxonomic diversity; host-associated bacterial phylogeny
 
@@ -5462,9 +5462,9 @@ Zhang, T., He, W., Liang, Q., Zheng, F., Xiao, X., Zeng, Z., Zhou, J., Yao, W., 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: archaeal lipids and methane indices
 
@@ -5590,9 +5590,9 @@ Niu, M., Deng, L., Su, L., Ruff, S. E., Yang, N., Luo, M., Qi, Q., Li, J., & Wan
 
 高、低甲烷供给及非冷泉对照的横断面比较。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
 
-16S/18S 扩增子测序；孔隙水与水体地球化学；生态网络分析
+标记基因扩增子测序；孔隙水与水体地球化学；生态网络分析
 
 **Measured or derived / 测量或推导指标**: methane-supply classes; ANME relative abundance; assembly and network metrics
 
@@ -5632,9 +5632,9 @@ Liang, J., Feng, J.-C., Kong, J., Huang, Y., Zhang, H., Zhong, S., Tang, L., & Z
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: mineral assemblages and microbial composition
 
@@ -5802,9 +5802,9 @@ Chen, Y., Lyu, Y., Zhang, J., Li, Q., Lyu, L., Zhou, Y., Kong, J., Zeng, X., Zha
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Shotgun metagenomics; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics; Ecological network analysis
 
-16S/18S 扩增子测序；鸟枪法宏基因组测序；生态网络分析
+标记基因扩增子测序；鸟枪法宏基因组测序；生态网络分析
 
 **Measured or derived / 测量或推导指标**: prokaryotic diversity and metabolic inventories
 
@@ -6016,9 +6016,9 @@ Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zha
 
 三天室内硫化物处理。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Metatranscriptomics; Host transcriptomics; Laboratory incubation
+**Methods / 方法**: Marker-gene amplicon sequencing; Metatranscriptomics; Host transcriptomics; Laboratory incubation
 
-16S/18S 扩增子测序；宏转录组学；宿主转录组学；室内培养实验
+标记基因扩增子测序；宏转录组学；宿主转录组学；室内培养实验
 
 **Measured or derived / 测量或推导指标**: sulfur-oxidation and host stress transcripts
 
@@ -6142,9 +6142,9 @@ F 站位、海马与西沙海槽 0–4 cm 表层沉积物。
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Phylogenetic analysis; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Phylogenetic analysis; Porewater and water geochemistry
 
-16S/18S 扩增子测序；定量 PCR；系统发育分析；孔隙水与水体地球化学
+标记基因扩增子测序；定量 PCR；系统发育分析；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: functional-marker copies and genotypes
 
@@ -6268,9 +6268,9 @@ F 站位南部／北部还原沉积物与两个对照的 0–24 cm 岩芯。
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: depth-specific taxa and sediment chemistry
 
@@ -6480,9 +6480,9 @@ Liu, S., Yu, S., Lu, X., Yang, H., Li, Y., Xu, X., Lu, H., & Fang, Y. (2022). Mi
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-16S/18S 扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: microbial abundance and hydrate zonation
 
@@ -6606,9 +6606,9 @@ Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting mi
 
 最长 199 天培养。
 
-**Methods / 方法**: Laboratory incubation; 16S/18S amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Laboratory incubation; Marker-gene amplicon sequencing; Porewater and water geochemistry
 
-室内培养实验；16S/18S 扩增子测序；孔隙水与水体地球化学
+室内培养实验；标记基因扩增子测序；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: incubated methane processes and community shifts
 
@@ -6984,9 +6984,9 @@ Kong, Y., Lei, H., Zhang, Z., Cheng, W., Wang, B., Pan, F., Huang, F., Huang, F.
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: Porewater and water geochemistry; 16S/18S amplicon sequencing; Laboratory incubation
+**Methods / 方法**: Porewater and water geochemistry; Marker-gene amplicon sequencing; Laboratory incubation
 
-孔隙水与水体地球化学；16S/18S 扩增子测序；室内培养实验
+孔隙水与水体地球化学；标记基因扩增子测序；室内培养实验
 
 **Measured or derived / 测量或推导指标**: potential methane transformations and community profiles
 
@@ -7026,9 +7026,9 @@ Li, X., Dai, Z., Di, P., Feng, J., Tao, J., Chen, D., Li, N., & Li, Y. (2021). D
 
 2019 年 5 月；水深 1360–1398 m。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
 
-16S/18S 扩增子测序；孔隙水与水体地球化学；生态网络分析
+标记基因扩增子测序；孔隙水与水体地球化学；生态网络分析
 
 **Measured or derived / 测量或推导指标**: 16S diversity; methane and nutrient concentrations; community associations
 
@@ -7194,9 +7194,9 @@ Zhang, Y., Huang, N., Wang, M., Liu, H., & Jing, H. (2021). Microbial eukaryotes
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis
 
-16S/18S 扩增子测序；生态网络分析
+标记基因扩增子测序；生态网络分析
 
 **Measured or derived / 测量或推导指标**: 18S diversity and network associations
 
@@ -7362,9 +7362,9 @@ Li, J., Zheng, X., Li, L., Zhang, S., Ren, M., Huang, L., & Dong, X. (2021). The
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: Phylogenetic analysis; 16S/18S amplicon sequencing
+**Methods / 方法**: Phylogenetic analysis; Marker-gene amplicon sequencing
 
-系统发育分析；16S/18S 扩增子测序
+系统发育分析；标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: marker phylogeny and taxonomic resolution
 
@@ -7446,9 +7446,9 @@ Zhang, T., Xiao, X., Chen, S., Zhao, J., Chen, Z., Feng, J., Liang, Q., Phelps, 
 
 HYLH2018-01 航次。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Porewater and water geochemistry; Ecological network analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Porewater and water geochemistry; Ecological network analysis
 
-16S/18S 扩增子测序；定量 PCR；孔隙水与水体地球化学；生态网络分析
+标记基因扩增子测序；定量 PCR；孔隙水与水体地球化学；生态网络分析
 
 **Measured or derived / 测量或推导指标**: paired DNA/RNA community composition; ANME marker abundance; geochemical gradients
 
@@ -7574,9 +7574,9 @@ Sun, Q.-L., Zhang, J., Wang, M.-X., Cao, L., Du, Z.-F., Sun, Y.-Y., Liu, S.-Q., 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Genome-resolved metagenomic analysis
+**Methods / 方法**: Marker-gene amplicon sequencing; Genome-resolved metagenomic analysis
 
-16S/18S 扩增子测序；基因组解析宏基因组分析
+标记基因扩增子测序；基因组解析宏基因组分析
 
 **Measured or derived / 测量或推导指标**: Sulfurovum marker abundance and MAG pathways
 
@@ -7826,9 +7826,9 @@ Ling, J., Guan, H., Liu, L., Tao, J., Li, J., Dong, J., & Zhang, S. (2020). The 
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing
+**Methods / 方法**: Marker-gene amplicon sequencing
 
-16S/18S 扩增子测序
+标记基因扩增子测序
 
 **Measured or derived / 测量或推导指标**: gill 16S composition and predicted functions
 
@@ -7910,9 +7910,9 @@ Zhang, Y., Jing, H., & Peng, X. (2020). Vertical shifts of particle-attached and
 
 水体垂直剖面的横断面调查；已查阅摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Particle-attached/free-living fractionation
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Particle-attached/free-living fractionation
 
-16S/18S 扩增子测序；定量 PCR；颗粒附着型／游离型分级
+标记基因扩增子测序；定量 PCR；颗粒附着型／游离型分级
 
 **Measured or derived / 测量或推导指标**: particle-attached/free-living marker-gene abundance; community diversity; water chemistry
 
@@ -8036,9 +8036,9 @@ Cui, H., Su, X., Chen, F., Holland, M., Yang, S., Liang, J., Su, P., Dong, H., &
 
 GMGS2 航次岩芯；已查阅摘要未说明具体采样时间。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Porewater and water geochemistry
 
-16S/18S 扩增子测序；定量 PCR；孔隙水与水体地球化学
+标记基因扩增子测序；定量 PCR；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: qPCR marker-gene abundance; 16S community diversity; hydrate/carbonate zonation
 
@@ -8246,9 +8246,9 @@ Wu, Y., Qiu, J.-W., Qian, P.-Y., & Wang, Y. (2018). The vertical distribution of
 
 所核查摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Shotgun metagenomics
+**Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics
 
-16S/18S 扩增子测序；鸟枪法宏基因组测序
+标记基因扩增子测序；鸟枪法宏基因组测序
 
 **Measured or derived / 测量或推导指标**: vertical community and functional-gene distributions
 
@@ -8288,9 +8288,9 @@ Niu, M., Fan, X., Zhuang, G., Liang, Q., & Wang, F. (2017). Methane-metabolizing
 
 活塞岩芯的横断面比较；已查阅摘要未说明采样日期。
 
-**Methods / 方法**: 16S/18S amplicon sequencing; Quantitative PCR; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Porewater and water geochemistry
 
-16S/18S 扩增子测序；定量 PCR；孔隙水与水体地球化学
+标记基因扩增子测序；定量 PCR；孔隙水与水体地球化学
 
 **Measured or derived / 测量或推导指标**: archaeal marker-gene diversity and abundance; mcrA phylogeny; sulfate and dissolved inorganic carbon profiles
 

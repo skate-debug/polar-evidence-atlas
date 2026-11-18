@@ -1063,8 +1063,8 @@
     {
       "@id": "method:amplicon-sequencing",
       "@type": "pkg:Method",
-      "rdfs:label": "16S/18S amplicon sequencing",
-      "schema:description": "Marker-gene sequencing for community composition."
+      "rdfs:label": "Marker-gene amplicon sequencing",
+      "schema:description": "Community profiling with amplified markers such as 16S rRNA, 18S rRNA or fungal ITS."
     },
     {
       "@id": "method:single-cell-genomics",
@@ -2315,6 +2315,114 @@
       "@id": "expedition:hausgarten-2000-2018",
       "@type": "pkg:Expedition",
       "rdfs:label": "HAUSGARTEN observation/cruise series, 2000–2018",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ara07c-2016",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ARAON ARA07C, 2016",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ara10c-2019",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ARAON ARA10C, 2019",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:go-sars-gs23-248",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "G.O. Sars cruise 248 / GS23, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV G.O. Sars. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:teisten-kongsfjord-2023-2024",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Teisten Kongsfjorden campaigns, 2023–2024",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: MS Teisten. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:teisten-kb3-2019-2020",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Kongsfjorden KB3 seasonal sampling, 2019–2020",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: MS Teisten; additional RV Kronprins Haakon sampling. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:mosj-lance-2016-2017",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "MOSJ Lance fjord surveys, 2016–2017",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Lance. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:fs2021-kronprins-haakon",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Fram Strait FS2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ice-camps-2014",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ICE-CAMPS Dease Strait, 2014",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Martin Bergmann for July sampling. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ttr19-2020",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Training-through-Research TTR-19, 2020",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Akademik Nikolaj Strakhov. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:arcticnet1502-gn02-2015",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ArcticNet1502 / GEOTRACES GN02, 2015",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: CCGS Amundsen. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:arctic-floating-university-2019-2021",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Arctic Floating University cruises, 2019 and 2021",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Professor Molchanov; RV Mikhail Somov. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:ara06c-2015",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "ARAON ARA06C, 2015",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: IBRV ARAON. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:bioprospecting-2019",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Bioprospecting 2019 Arctic transect",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Kronprins Haakon. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:oscar-dyson-2017-2019",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Oscar Dyson eastern Bering Sea cruises, 2017 and 2019",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: NOAA ship Oscar Dyson. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:mirai-mr23-05c",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Mirai MR23-05C, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Mirai. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:chinare13-2023",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "CHINARE-13, 2023",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:polarstern-ps92-transsiz",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Polarstern PS92 / TRANSSIZ, 2015",
+      "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
+    },
+    {
+      "@id": "expedition:nunataryuk-2022",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "Nunataryuk Qikiqtaruk field campaign, 2022",
       "schema:description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
     },
     {
@@ -6026,6 +6134,214 @@
       "schema:datePublished": 2022,
       "schema:identifier": "10.5194/bg-19-2101-2022",
       "schema:sameAs": "https://doi.org/10.5194/bg-19-2101-2022"
+    },
+    {
+      "@id": "src:gcs-av-barents-minor-seepage-functions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2025.1720187",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2025.1720187"
+    },
+    {
+      "@id": "src:av-kongsfjord-fungal-carbon-retention",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Fungi enhance microbial carbon retention in high Arctic fjord sediment",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1371/journal.pbio.3003783",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pbio.3003783"
+    },
+    {
+      "@id": "src:av-kongsfjord-contrasting-years",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Differences in Prokaryotic Community Composition Between Two Climatically Contrasting Years in an Arctic Fjord Ecosystem",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/1758-2229.70282",
+      "schema:sameAs": "https://doi.org/10.1111/1758-2229.70282"
+    },
+    {
+      "@id": "src:av-mosj-fjord-nitrogen-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Comparative analysis of prokaryotic communities, hydrography, and biogeochemistry in Atlantic vs non-Atlantic influenced Svalbard fjords",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s12866-026-04821-2",
+      "schema:sameAs": "https://doi.org/10.1186/s12866-026-04821-2"
+    },
+    {
+      "@id": "src:av-fram-fs2021-nitrogen-rates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Contrasting Nitrogen Fixation Between Arctic and Atlantic Waters in the Fram Strait",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1007/s00248-025-02673-3",
+      "schema:sameAs": "https://doi.org/10.1007/s00248-025-02673-3"
+    },
+    {
+      "@id": "src:av-greenland-marine-ice-nucleation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Atmospheric Biogenic Ice-Nucleating Particles Link to Microbial Communities in the Arctic Marine Environment in Western Greenland",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1021/acs.est.5c03650",
+      "schema:sameAs": "https://doi.org/10.1021/acs.est.5c03650"
+    },
+    {
+      "@id": "src:av-adventfjord-resistome-genomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1016/j.scitotenv.2025.179699",
+      "schema:sameAs": "https://doi.org/10.1016/j.scitotenv.2025.179699"
+    },
+    {
+      "@id": "src:av-bering-arctic-three-domain-biogeography",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Archaea show different geographical distribution patterns compared to bacteria and fungi in Arctic marine sediments",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1002/mlf2.70006",
+      "schema:sameAs": "https://doi.org/10.1002/mlf2.70006"
+    },
+    {
+      "@id": "src:av-ice-camps-iron-acquisition",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterioplankton taxa compete for iron along the early spring–summer transition in the Arctic Ocean",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1002/ece3.11546",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.11546"
+    },
+    {
+      "@id": "src:av-barents-ttr19-benthic-baseline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Structure of Benthic Microbial Communities in the Northeastern Part of the Barents Sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3390/microorganisms12020387",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms12020387"
+    },
+    {
+      "@id": "src:av-arctic-fjord-bacterial-metabarcoding",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Exploring bacterial diversity in Arctic fjord sediments: a 16S rRNA–based metabarcoding portrait",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1007/s42770-023-01217-6",
+      "schema:sameAs": "https://doi.org/10.1007/s42770-023-01217-6"
+    },
+    {
+      "@id": "src:av-geotraces-gn02-diazotrophs",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Marine nitrogen-fixers in the Canadian Arctic Gateway are dominated by biogeographically distinct noncyanobacterial communities",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1093/femsec/fiad122",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiad122"
+    },
+    {
+      "@id": "src:av-barents-plankton-community-types",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biogeographic Analysis Suggests Two Types of Planktonic Prokaryote Communities in the Barents Sea",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/biology12101310",
+      "schema:sameAs": "https://doi.org/10.3390/biology12101310"
+    },
+    {
+      "@id": "src:av-ara06c-holocene-assembly",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Influence of sedimentary deposition on the microbial assembly process in Arctic Holocene marine sediments",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmicb.2023.1231839",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2023.1231839"
+    },
+    {
+      "@id": "src:av-mosaic-ice-binding-proteins",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genetic and Structural Diversity of Prokaryotic Ice-Binding Proteins from the Central Arctic Ocean",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/genes14020363",
+      "schema:sameAs": "https://doi.org/10.3390/genes14020363"
+    },
+    {
+      "@id": "src:av-bioprospecting2019-surface-microbiomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity and Selection of Surface Marine Microbiomes in the Atlantic-Influenced Arctic",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.892634",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.892634"
+    },
+    {
+      "@id": "src:av-roseobacter-polar-biogeography",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ecogenomics and functional biogeography of the Roseobacter group in the global oceans based on 653 MAGs and SAGs",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1186/s40168-025-02259-8",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-025-02259-8"
+    },
+    {
+      "@id": "src:av-bering-low-ice-protistan-parasites",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High Protistan Parasite Occurrence During Fall in a Warm, Low Sea Ice Year in the Eastern Bering Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1111/jeu.70018",
+      "schema:sameAs": "https://doi.org/10.1111/jeu.70018"
+    },
+    {
+      "@id": "src:av-mirai-chukchi-resuspension-diatoms",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of settled diatoms on autumn phytoplankton blooms in the Pacific Arctic: A process study of sediment resuspension in the Chukchi shelf",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1371/journal.pone.0357159",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0357159"
+    },
+    {
+      "@id": "src:av-chinare13-mercury-rebound",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Marine phytoplankton and sea-ice initiated convection drive spatiotemporal differences in Arctic summertime mercury rebound",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-61000-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-61000-z"
+    },
+    {
+      "@id": "src:av-transsiz-foraminiferal-phytodetritus",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Benthic foraminiferal colonisation of phytodetritus during spring bloom within the marginal sea ice zone off Northern Svalbard continental margin",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-45090-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-45090-3"
+    },
+    {
+      "@id": "src:av-kongsfjord-pigment-time-series",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Impacts of Atlantic water intrusion on interannual variability of the phytoplankton community structure in the summer season of Kongsfjorden, Svalbard under rapid Arctic change",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1016/j.marenvres.2023.106195",
+      "schema:sameAs": "https://doi.org/10.1016/j.marenvres.2023.106195"
+    },
+    {
+      "@id": "src:av-polar-ancient-virus-host-patterns",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "DNA virus–host patterns in lake and marine environments over the last glacial cycle",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/ismejo/wrag025",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrag025"
+    },
+    {
+      "@id": "src:av-arctic-dammed-basin-redox",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Dams Determine the Composition and Activity of Microbial Communities in Semiclosed Marine Basins of the White and Barents Seas, Russia",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3390/microorganisms13092143",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms13092143"
+    },
+    {
+      "@id": "src:av-araon-east-siberian-genome-resource",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial profiling of the East Siberian Sea sediments using 16S rRNA gene and metagenome sequencing",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41597-024-04177-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-024-04177-0"
+    },
+    {
+      "@id": "src:av-qikiqtaruk-permafrost-carbon-fate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Limited remineralization of Arctic permafrost-derived organic carbon in nearshore marine sediments",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41561-026-02060-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41561-026-02060-8"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -14064,6 +14380,448 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:av-aurora-dom-water-column"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-av-barents-minor-seepage-functions",
+      "@type": "pkg:Claim",
+      "schema:text": "Minor seepage coincided with more reducing porewater profiles but limited community-diversity change. MAGs indicated versatile fermentative and acetogenic capacities, including in Lokiarchaeia, Bathyarchaeia and Dehalococcoidia.",
+      "pkg:subject": {
+        "@id": "src:gcs-av-barents-minor-seepage-functions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:fermentation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-av-barents-minor-seepage-functions"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-kongsfjord-fungal-carbon-retention",
+      "@type": "pkg:Claim",
+      "schema:text": "qSIP identified 87 amino-acid-assimilating fungal OTUs in inner-fjord sediment. Higher fungal-to-prokaryotic isotope assimilation ratios correlated with lower labeled CO2 production.",
+      "pkg:subject": {
+        "@id": "src:av-kongsfjord-fungal-carbon-retention"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-kongsfjord-fungal-carbon-retention"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-kongsfjord-contrasting-years",
+      "@type": "pkg:Claim",
+      "schema:text": "The warmer Atlantic-influenced year had higher diversity and more vertically homogeneous communities; the colder year showed stronger depth differentiation and different bloom succession.",
+      "pkg:subject": {
+        "@id": "src:av-kongsfjord-contrasting-years"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:atlantification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-kongsfjord-contrasting-years"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mosj-fjord-nitrogen-metagenomes",
+      "@type": "pkg:Claim",
+      "schema:text": "Water masses separated prokaryotic assemblages. Kongsfjorden had higher diazotroph-gene coverage, while deeper waters in both fjords contained more nitrifier-associated taxa.",
+      "pkg:subject": {
+        "@id": "src:av-mosj-fjord-nitrogen-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mosj-fjord-nitrogen-metagenomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-fram-fs2021-nitrogen-rates",
+      "@type": "pkg:Claim",
+      "schema:text": "Detectable fixation was confined to epipelagic waters; the sampled Atlantic-water station reached 10.15 nmol N L−1 d−1. Noncyanobacterial diazotrophs dominated nifH reads.",
+      "pkg:subject": {
+        "@id": "src:av-fram-fs2021-nitrogen-rates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-fram-fs2021-nitrogen-rates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-greenland-marine-ice-nucleation",
+      "@type": "pkg:Claim",
+      "schema:text": "Seawater ice-nucleating particles increased with latitude; microbial taxa correlated with particle levels. Air differed from seawater, with stronger marine contributions at higher observed winds.",
+      "pkg:subject": {
+        "@id": "src:av-greenland-marine-ice-nucleation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-greenland-marine-ice-nucleation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-adventfjord-resistome-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "The study reported 644 MAGs and 478 predicted novel beta-lactamases in 217 proposed families, alongside known resistance determinants.",
+      "pkg:subject": {
+        "@id": "src:av-adventfjord-resistome-genomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-adventfjord-resistome-genomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-bering-arctic-three-domain-biogeography",
+      "@type": "pkg:Claim",
+      "schema:text": "Archaeal community similarity declined faster with distance than bacterial or fungal similarity, and high-latitude stations differed in composition.",
+      "pkg:subject": {
+        "@id": "src:av-bering-arctic-three-domain-biogeography"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-bering-arctic-three-domain-biogeography"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-ice-camps-iron-acquisition",
+      "@type": "pkg:Claim",
+      "schema:text": "Siderophore uptake genes were much more common than synthesis genes. Bacteroidetes increased toward summer and encoded uptake with little synthesis contribution.",
+      "pkg:subject": {
+        "@id": "src:av-ice-camps-iron-acquisition"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:trace-metal-cycling"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-ice-camps-iron-acquisition"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-barents-ttr19-benthic-baseline",
+      "@type": "pkg:Claim",
+      "schema:text": "Community structure differed between bottom-water fractions and sediment layers, with taxon distributions associated with sediment thickness, bottom relief, pH and redox conditions.",
+      "pkg:subject": {
+        "@id": "src:av-barents-ttr19-benthic-baseline"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-barents-ttr19-benthic-baseline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-fjord-bacterial-metabarcoding",
+      "@type": "pkg:Claim",
+      "schema:text": "Proteobacteria dominated both samples, with multiple additional bacterial phyla and substantial unclassified sequences.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-fjord-bacterial-metabarcoding"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-fjord-bacterial-metabarcoding"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-geotraces-gn02-diazotrophs",
+      "@type": "pkg:Claim",
+      "schema:text": "Noncyanobacterial diazotroph assemblages differed between Labrador Sea and Baffin Bay/archipelago waters; UCYN-A was detected at low abundance.",
+      "pkg:subject": {
+        "@id": "src:av-geotraces-gn02-diazotrophs"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-geotraces-gn02-diazotrophs"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-barents-plankton-community-types",
+      "@type": "pkg:Claim",
+      "schema:text": "Two community types shared common taxa but differed in relative abundances; geography explained substantial variation, while measured environmental correlations were not significant.",
+      "pkg:subject": {
+        "@id": "src:av-barents-plankton-community-types"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-barents-plankton-community-types"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-ara06c-holocene-assembly",
+      "@type": "pkg:Claim",
+      "schema:text": "Archaeal communities were assigned mainly to homogeneous selection; bacterial comparisons were mostly dispersal-limited or undominated under the applied null models.",
+      "pkg:subject": {
+        "@id": "src:av-ara06c-holocene-assembly"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-ara06c-holocene-assembly"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mosaic-ice-binding-proteins",
+      "@type": "pkg:Claim",
+      "schema:text": "Predicted ice-binding proteins were concentrated in ice habitats, and 79 MAGs encoded 199 such proteins with varied domain architectures.",
+      "pkg:subject": {
+        "@id": "src:av-mosaic-ice-binding-proteins"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mosaic-ice-binding-proteins"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-bioprospecting2019-surface-microbiomes",
+      "@type": "pkg:Claim",
+      "schema:text": "Open-water/ice-edge samples favored copiotrophic taxa and diatoms, while ice-covered waters had more oligotrophic taxa and small phytoplankton. Models indicated homogeneous selection.",
+      "pkg:subject": {
+        "@id": "src:av-bioprospecting2019-surface-microbiomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:atlantification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-bioprospecting2019-surface-microbiomes"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-roseobacter-polar-biogeography",
+      "@type": "pkg:Claim",
+      "schema:text": "Distinct pelagic clusters differed in geographic distribution, genome streamlining and light-energy genes, including newly delineated Arctic-associated AAPR and AAR clusters.",
+      "pkg:subject": {
+        "@id": "src:av-roseobacter-polar-biogeography"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-evolution"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-roseobacter-polar-biogeography"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-bering-low-ice-protistan-parasites",
+      "@type": "pkg:Claim",
+      "schema:text": "The warmer, low-ice 2019 survey contained much higher relative representation of putative apicomplexan parasites than 2017.",
+      "pkg:subject": {
+        "@id": "src:av-bering-low-ice-protistan-parasites"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:phytoplankton-community-shift"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-bering-low-ice-protistan-parasites"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-mirai-chukchi-resuspension-diatoms",
+      "@type": "pkg:Claim",
+      "schema:text": "Sediment addition raised initial biomass and changed dominant diatoms, accelerating bloom development without increasing maximum specific growth rate or photosynthetic efficiency.",
+      "pkg:subject": {
+        "@id": "src:av-mirai-chukchi-resuspension-diatoms"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:phytoplankton-community-shift"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-mirai-chukchi-resuspension-diatoms"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-chinare13-mercury-rebound",
+      "@type": "pkg:Claim",
+      "schema:text": "Summertime atmospheric mercury rebounds coincided with dissolved mercury increases in the marginal ice zone; productivity-associated organic matter and convection helped explain variation.",
+      "pkg:subject": {
+        "@id": "src:av-chinare13-mercury-rebound"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:mercury-transformation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-chinare13-mercury-rebound"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-transsiz-foraminiferal-phytodetritus",
+      "@type": "pkg:Claim",
+      "schema:text": "Foraminiferal assemblages in fresh phytodetritus differed from underlying sediments, with site-specific species and microhabitat preferences.",
+      "pkg:subject": {
+        "@id": "src:av-transsiz-foraminiferal-phytodetritus"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-transsiz-foraminiferal-phytodetritus"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-kongsfjord-pigment-time-series",
+      "@type": "pkg:Claim",
+      "schema:text": "Pigment-defined community composition and biomass varied among years; Atlantic-water intrusion was associated with nutrient and stratification changes.",
+      "pkg:subject": {
+        "@id": "src:av-kongsfjord-pigment-time-series"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:atlantification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-kongsfjord-pigment-time-series"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-polar-ancient-virus-host-patterns",
+      "@type": "pkg:Claim",
+      "schema:text": "Lake and marine viral assemblages differed, with 83 literature-supported virus–host pairs examined for long-term covariation; Bering Sea patterns were sensitive to dominant host strains.",
+      "pkg:subject": {
+        "@id": "src:av-polar-ancient-virus-host-patterns"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-evolution"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-polar-ancient-virus-host-patterns"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-arctic-dammed-basin-redox",
+      "@type": "pkg:Claim",
+      "schema:text": "Restricted-exchange sediments contained more methane/sulfide and elevated sulfate reduction, methanogenesis and methane-oxidation rates, with communities resembling anoxic basins.",
+      "pkg:subject": {
+        "@id": "src:av-arctic-dammed-basin-redox"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-arctic-dammed-basin-redox"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-araon-east-siberian-genome-resource",
+      "@type": "pkg:Claim",
+      "schema:text": "The resource contains 209 bacterial and two archaeal MAGs; 183 lacked assignment to known species in the study's reference taxonomy.",
+      "pkg:subject": {
+        "@id": "src:av-araon-east-siberian-genome-resource"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-araon-east-siberian-genome-resource"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-qikiqtaruk-permafrost-carbon-fate",
+      "@type": "pkg:Claim",
+      "schema:text": "Although bulk sediment carbon was mainly ancient terrestrial material, remineralized carbon and bacterial lipids were younger; the study estimated less than 10% of redeposited Pleistocene carbon was respired.",
+      "pkg:subject": {
+        "@id": "src:av-qikiqtaruk-permafrost-carbon-fate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-qikiqtaruk-permafrost-carbon-fate"
       },
       "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
