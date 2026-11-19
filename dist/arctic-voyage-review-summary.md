@@ -1,10 +1,10 @@
 # Arctic voyage review ledger / 北极航次核查记录
 
-As of 2026-11-16. Original baseline 406 unique papers; 74 cumulative additions (26 this release); atlas now 480 unique sources. / 原基线 406 篇，累计新增 74 篇（本轮 26 篇），图谱现共 480 个唯一来源。
+As of 2026-11-18. Original baseline 406 unique papers; 75 cumulative additions (1 this release); atlas now 481 unique sources. / 原基线 406 篇，累计新增 75 篇（本轮 1 篇），图谱现共 481 个唯一来源。
 
-72/74 additions are within the recent first-publication window. 16 previously curated sources are reused only in this reading set. / 新增中 72/74 篇位于近五年首次发表窗口，阅读专题另复用 16 篇已有来源。
+71/75 additions are within the recent first-publication window. 16 previously curated sources are reused only in this reading set. / 新增中 71/75 篇位于近五年首次发表窗口，阅读专题另复用 16 篇已有来源。
 
-Access: {'abstract': 15, 'full_text_passages': 59}. No direct Sanya-voyage peer-reviewed attribution was established in this batch; this is not an exhaustive absence claim. / 本批未确立任何论文与三亚航次的直接同行评议归属，不代表穷尽性文献缺失结论。
+Access: {'abstract': 15, 'full_text_passages': 60}. No direct Sanya-voyage peer-reviewed attribution was established in this batch; this is not an exhaustive absence claim. / 本批未确立任何论文与三亚航次的直接同行评议归属，不代表穷尽性文献缺失结论。
 
 | Category / 类别 | Cumulative additions / 累计新增 |
 |---|---:|
@@ -19,7 +19,7 @@ Access: {'abstract': 15, 'full_text_passages': 59}. No direct Sanya-voyage peer-
 | Independent microbial-function assays / 独立微生物功能测定 | 3 |
 | Diazotrophs and nitrogen fixation / 固氮微生物与固氮 | 6 |
 | Circulation and biological-pump context / 环流与生物泵背景 | 4 |
-| Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组 | 13 |
+| Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组 | 14 |
 | Extinct-seep ecological legacies / 古冷泉生态遗存 | 1 |
 | Seep microbes and food-web tests / 冷泉微生物及食物网检验 | 8 |
 
@@ -29,6 +29,7 @@ Access: {'abstract': 15, 'full_text_passages': 59}. No direct Sanya-voyage peer-
 |---|---:|
 | 2026-11-09 | 48 |
 | 2026-11-16 | 26 |
+| 2026-11-18 | 1 |
 
 ## Official context, not paper counts / 官方背景不计论文
 
@@ -51,7 +52,7 @@ Access: {'abstract': 15, 'full_text_passages': 59}. No direct Sanya-voyage peer-
 
 ## Focused discovery queue / 专题发现队列
 
-101 active DOI records; {'version_check': 12, 'curated': 78, 'awaiting_source_review': 10, 'linked_preprint': 1}. These overlap the curated atlas and are not additional papers. / 共 101 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。
+Discovery snapshot 2026-11-16: 101 active DOI records; {'version_check': 12, 'curated': 78, 'awaiting_source_review': 10, 'linked_preprint': 1}. These overlap the curated atlas and are not additional papers. / 候选队列截至 2026-11-16，共 101 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。
 
 - [Marine Group II Archaea: A Review with a Focus on the Arctic Ocean](https://doi.org/10.32942/x2zt43) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean](https://doi.org/10.64898/2026.11.02.763590) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.

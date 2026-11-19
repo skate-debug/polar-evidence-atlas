@@ -1,8 +1,8 @@
 # Arctic voyage evidence profiles / 北极航次证据档案
 
-Evidence snapshot: 2026-11-16. 74 cumulative profiles, including 26 added this release; 72 first published within 2021-11-16–2026-11-16, 2 older baselines. Individual inspection dates are retained below. / 累计 74 篇，本轮新增 26 篇；72 篇首次发表位于近五年窗口、2 篇为较早基线；各篇保留实际核查日期。
+Evidence snapshot: 2026-11-18. 75 cumulative profiles, including 1 added this release; 71 first published within 2021-11-18–2026-11-18, 4 older baselines. Individual inspection dates are retained below. / 累计 75 篇，本轮新增 1 篇；71 篇首次发表位于近五年窗口、4 篇为较早基线；各篇保留实际核查日期。
 
-Evidence access: 15 abstract-scoped; 59 inspected full-text passages. Neither category implies complete supplement review. / 核查材料：15 篇限摘要，59 篇核查相关全文段落，均不代表完整核查全部补充材料。
+Evidence access: 15 abstract-scoped; 60 inspected full-text passages. Neither category implies complete supplement review. / 核查材料：15 篇限摘要，60 篇核查相关全文段落，均不代表完整核查全部补充材料。
 
 No newly curated paper is assigned directly to the 2025 Sanya voyage. Other Chinese Arctic cruises, international cruises, ice camps and regional comparators are labeled individually. / 无新增论文直接归属 2025 年三亚航次；其他中国北极航次、国际航次、冰站及区域比较均分别标注。
 
@@ -2625,6 +2625,56 @@ Wang, C., Yang, M., He, Y., Xu, Z., Zhao, Y., Zhang, W., & Xiao, T. (2022). Hydr
 Evidence / 证据：full_text_extracts; Abstract; Methods: Study area and sample collection. 摘要；方法：研究区与样品采集。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC9221986) · `src:av-chinare-ciliate-water-masses` · 2026-11-09
+
+## Structure and function of the Arctic and Antarctic marine microbiota as revealed by metagenomics
+
+宏基因组学揭示北极与南极海洋微生物群的结构与功能
+
+Cao, S., Zhang, W., Ding, W., Wang, M., Fan, S., Yang, B., Mcminn, A., Wang, M., Xie, B.-B., Qin, Q.-L., Chen, X.-L., He, J., & Zhang, Y.-Z. (2020). Structure and function of the Arctic and Antarctic marine microbiota as revealed by metagenomics. *Microbiome, 8*(1), Article 47. https://doi.org/10.1186/s40168-020-00826-9
+
+**Category / 类别**: Route, water-mass and multi-cruise microbiomes / 航线、水团及多航次微生物组
+
+**Scope / 范围**: 60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.
+
+28 个站位共采集 60 份海水样品：北极 39 份（表层 16、深层 23），南极 21 份（表层 12、深层 9）。表 S1 所列实际采样深度为 0–3,800 米；论文按 0–100 米和 200–4,000 米两个深度区间分组。
+
+**Sampling / 采样时间**: Published on 2 April 2020. Table S1 gives station identifiers and depths but not collection dates; the publication date is not a sampling date.
+
+论文发表于 2020 年 4 月 2 日。表 S1 列出站位样品编号和深度，未列采样日期；不能把发表日期当作采样日期。
+
+**Design / 设计**: The researchers filtered seawater through 0.22 µm polycarbonate membranes and shotgun-sequenced DNA from the retained material on an Illumina platform. The authors extracted 16S rRNA fragments (miTags) from the shotgun reads, assembled the polar reference gene catalog (PM-RGC) and reconstructed metagenome-assembled genomes (MAGs). The diversity and genome-coverage comparisons used 74 Tara Oceans metagenomes (55 surface, 19 deep); the OTU-overlap comparison used miTags from 243.
+
+海水经 0.22 µm 聚碳酸酯滤膜过滤后开展 Illumina 鸟枪法宏基因组测序。研究者从宏基因组读段中提取 16S rRNA 片段（miTags），构建极地海洋微生物参考基因目录（PM-RGC），并重建宏基因组组装基因组（MAG）。多样性和基因组覆盖度比较使用 Tara Oceans 的 74 份宏基因组（表层 55 份、深层 19 份）；操作分类单元（OTU）重叠分析则使用 243 份宏基因组的 miTags。
+
+**Finding / 发现**: Of 16,638,499 nonredundant gene entries in PM-RGC, 3,903,052 (23.46%) lacked a qualifying match in the Tara Oceans reference catalog (OM-RGC).
+
+PM-RGC 的 16,638,499 个非冗余基因条目中，有 3,903,052 个（23.46%）在 Tara Oceans 参考基因目录（OM-RGC）中未找到满足研究判据的匹配。
+
+**Citation limits / 引用边界**: Catalog non-matches and apparent polar specificity depend on the reference sequences, cutoffs and sampling coverage. The study measured seawater DNA, not gene expression, process rates, or communities in sea ice.
+
+目录间未匹配的条目及表观的极地特异性取决于参考序列、比对阈值和采样覆盖范围。研究分析的是海水 DNA，未测定基因表达、过程速率或海冰内的微生物群落。
+
+**Use / 用途**: Use as a historical reference for polar water-column communities, gene catalogs and MAGs. For studies of melted sea ice, it is a seawater comparison, not evidence from an equivalent sample type.
+
+可作为两极水柱微生物群、基因目录和 MAG 的历史基线。讨论海冰融水研究时，可用本文作海水对照，但不能视为来自相同样品类型的证据。
+
+**Voyage provenance / 航次来源**: Table S1 uses Arctic sample suffixes 7Ar, 8Ar and 9Ar and Antarctic suffixes 33An and 34An. The table does not name a ship or give dates; these identifiers are preserved without assigning a specific voyage or a Sanya departure.
+
+表 S1 中北极样品编号的后缀为 7Ar、8Ar 和 9Ar，南极为 33An 和 34An。表中未列船名或日期，故仅保留这些标识，不据此指定航次或认定从三亚启航。
+
+**Additional findings and citation limits / 其他发现及引用边界**
+
+- At the lowest read-count threshold in Fig. 4a, 7,520 OTUs were detected in the polar samples but not in miTags from 243 Tara Oceans metagenomes. Non-detection depends on sequencing depth, detection threshold and sites sampled. An OTU is not necessarily a species restricted to the poles. pp. 4–5, Taxonomic and functional specificity, Fig. 4a; p. 9, Venn analysis. / 在图 4a 所示的最低读段数阈值下，7,520 个 OTU 在极地样品中检出，但在 243 份 Tara Oceans 宏基因组的 miTags 中未检出。未检出受测序深度、检出阈值及采样范围影响；一个 OTU 不等于一个仅分布于两极的物种。第 4–5 页“分类与功能特异性”及图 4a；第 9 页重叠分析方法。
+- Of the 214 MAGs recovered, 32 had more than 50 times the average genome coverage in polar metagenomes compared with the 74 selected Tara metagenomes. Coverage is not an absolute cell count. Enrichment relative to these Tara samples does not establish geographic exclusivity. pp. 5–7, Microbes enriched in polar microbiomes and their genomic features; Fig. 6. / 重建的 214 个 MAG 中，有 32 个在极地宏基因组中的平均覆盖度超过其在所选 74 份 Tara 宏基因组中平均覆盖度的 50 倍。覆盖度不是细胞绝对数量；相对于这些 Tara 样品的富集不能证明其分布仅限于两极。第 5–7 页“极地微生物群中富集的微生物及其基因组特征”，图 6。
+- Genome annotations in the polar-enriched set identified candidate functions for carbon fixation, nitrogen and sulfur transformations, and sugar or lipid metabolism. These are gene-based predictions across the set, not evidence of a complete active pathway in every MAG or a measurement of carbon fixation or nutrient flux. pp. 6–8, genomic features and Fig. 7; p. 10, Genome binning and analyses. / 对极地富集 MAG 的基因注释提示了潜在的碳固定、氮与硫转化及糖类或脂质代谢功能。这些是基于整组 MAG 得出的基因功能预测，不能证明每个 MAG 均具备完整且活跃的通路，也不是碳固定速率或营养元素通量的实测结果。第 6–8 页基因组特征及图 7；第 10 页基因组分箱和分析方法。
+
+[Publisher correction / 出版社勘误](https://doi.org/10.1186/s40168-020-00871-4) (2020-06-01). The publisher corrected author order and funding. Cite Cao et al. (2020); Shunan Cao and Weipeng Zhang contributed equally. The notice is not a second study. / 出版社更正了作者顺序及资助信息。引用应为 Cao 等（2020）；Shunan Cao 与 Weipeng Zhang 为共同第一作者。勘误不另计为一项研究。
+
+Evidence / 证据：publisher_full_text_extracts; Corrected article, pp. 2–5 (Figs. 1–4), pp. 5–8 (Figs. 6–7), pp. 9–10 (Methods and Data availability); Additional file 2, Table S1, rows 4–63. 更正后的原文，第 2–5 页（图 1–4）、第 5–8 页（图 6–7）、第 9–10 页（方法及数据可用性）；附加文件 2 的表 S1，第 4–63 行。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1186/s40168-020-00826-9) · `src:av-cao-2020-polar-seawater-metagenomes` · 2026-11-18
+
+Data / 数据：PRJNA588686
 
 ## Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life
 

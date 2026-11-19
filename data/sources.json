@@ -34185,5 +34185,87 @@
       "evidence_url": "https://www.nature.com/articles/s41561-026-02060-8",
       "checked_at": "2026-11-16"
     }
+  },
+  {
+    "id": "src:av-cao-2020-polar-seawater-metagenomes",
+    "citation_key": "AVCao2020PolarSeawaterMetagenomes",
+    "doi": "10.1186/s40168-020-00826-9",
+    "title": "Structure and function of the Arctic and Antarctic marine microbiota as revealed by metagenomics",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Arctic",
+      "Antarctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Antarctic prokaryotes"
+    ],
+    "study_type": "Comparative shotgun metagenomics of polar seawater",
+    "study_profile": {
+      "spatial_scope": "60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.",
+      "temporal_scope": "Published on 2 April 2020. Table S1 gives station identifiers and depths but not collection dates; the publication date is not a sampling date.",
+      "sample_design": "The researchers filtered seawater through 0.22 µm polycarbonate membranes and shotgun-sequenced DNA from the retained material on an Illumina platform. The authors extracted 16S rRNA fragments (miTags) from the shotgun reads, assembled the polar reference gene catalog (PM-RGC) and reconstructed metagenome-assembled genomes (MAGs). The diversity and genome-coverage comparisons used 74 Tara Oceans metagenomes (55 surface, 19 deep); the OTU-overlap comparison used miTags from 243.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "The researchers filtered seawater through 0.22 µm polycarbonate membranes and shotgun-sequenced DNA from the retained material on an Illumina platform. The authors extracted 16S rRNA fragments (miTags) from the shotgun reads, assembled the polar reference gene catalog (PM-RGC) and reconstructed metagenome-assembled genomes (MAGs). The diversity and genome-coverage comparisons used 74 Tara Oceans metagenomes (55 surface, 19 deep); the OTU-overlap comparison used miTags from 243."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:carbon-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Of 16,638,499 nonredundant gene entries in PM-RGC, 3,903,052 (23.46%) lacked a qualifying match in the Tara Oceans reference catalog (OM-RGC).",
+      "At the lowest read-count threshold in Fig. 4a, 7,520 OTUs were detected in the polar samples but not in miTags from 243 Tara Oceans metagenomes.",
+      "Of the 214 MAGs recovered, 32 had more than 50 times the average genome coverage in polar metagenomes compared with the 74 selected Tara metagenomes.",
+      "Genome annotations in the polar-enriched set identified candidate functions for carbon fixation, nitrogen and sulfur transformations, and sugar or lipid metabolism."
+    ],
+    "limitations": [
+      "Catalog non-matches and apparent polar specificity depend on the reference sequences, cutoffs and sampling coverage. The study measured seawater DNA, not gene expression, process rates, or communities in sea ice."
+    ],
+    "cite_for": [
+      "Use as a historical reference for polar water-column communities, gene catalogs and MAGs. For studies of melted sea ice, it is a seawater comparison, not evidence from an equivalent sample type."
+    ],
+    "do_not_overcite": [
+      "Catalog non-matches and apparent polar specificity depend on the reference sequences, cutoffs and sampling coverage. The study measured seawater DNA, not gene expression, process rates, or communities in sea ice."
+    ],
+    "data_accessions": [
+      "PRJNA588686"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected. The publisher corrected author order and funding. Cite Cao et al. (2020); Shunan Cao and Weipeng Zhang contributed equally. The notice is not a second study.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-11-18",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-020-00826-9",
+      "review_packet": "config/arctic_voyage_reviewed_2026-11-18.json",
+      "correction": {
+        "doi": "10.1186/s40168-020-00871-4",
+        "published": "2020-06-01",
+        "note": [
+          "The publisher corrected author order and funding. Cite Cao et al. (2020); Shunan Cao and Weipeng Zhang contributed equally. The notice is not a second study.",
+          "出版社更正了作者顺序及资助信息。引用应为 Cao 等（2020）；Shunan Cao 与 Weipeng Zhang 为共同第一作者。勘误不另计为一项研究。"
+        ]
+      }
+    },
+    "expedition_ids": [],
+    "expedition_provenance": {
+      "classification": "comparison_not_direct_sanya",
+      "description": "Table S1 uses Arctic sample suffixes 7Ar, 8Ar and 9Ar and Antarctic suffixes 33An and 34An. The table does not name a ship or give dates; these identifiers are preserved without assigning a specific voyage or a Sanya departure.",
+      "description_zh": "表 S1 中北极样品编号的后缀为 7Ar、8Ar 和 9Ar，南极为 33An 和 34An。表中未列船名或日期，故仅保留这些标识，不据此指定航次或认定从三亚启航。",
+      "locator": "Corrected article, pp. 2–5 (Figs. 1–4), pp. 5–8 (Figs. 6–7), pp. 9–10 (Methods and Data availability); Additional file 2, Table S1, rows 4–63.",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-020-00826-9",
+      "checked_at": "2026-11-18"
+    }
   }
 ]

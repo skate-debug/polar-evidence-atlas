@@ -55,6 +55,20 @@ def expedition_ids(packet):
     return list(dict.fromkeys(packet.get("expedition_ids", []) + ([packet["expedition_id"]] if packet.get("expedition_id") else [])))
 
 
+def polar_claims(packet):
+    """One primary claim by default; independent findings keep their own evidence and locator."""
+    stem = 'claim:av-' + packet['slug']
+    items = [(stem, {**packet, 'design': packet.get('finding_basis', packet['design']),
+                     'locator': packet.get('finding_locator', packet['locator'])})]
+    for detail in packet.get('additional_claims', []):
+        if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', detail['suffix']):
+            raise ValueError('Invalid claim suffix in ' + packet['doi'])
+        items.append((stem + '-' + detail['suffix'], detail))
+    if len({cid for cid, _ in items}) != len(items):
+        raise ValueError('Duplicate claim suffix in ' + packet['doi'])
+    return items
+
+
 def prepare_global(packets, context):
     path = ROOT / "config/global_cold_seep_reviewed.json"
     original = json.loads(path.read_text())
@@ -82,7 +96,7 @@ def materialize(packets, context, refresh_owned=False):
     prior_reviews = {item['doi']: item for item in load('arctic_voyage_reviews.json', {'reviews': []})['reviews']}
     if refresh_owned:
         owned_sources = {'src:av-' + packet['slug'] for packet in packets if not packet.get('global_seep')}
-        owned_claims = {'claim:av-' + packet['slug'] for packet in packets if not packet.get('global_seep')}
+        owned_claims = {cid for packet in packets if not packet.get('global_seep') for cid, _ in polar_claims(packet)}
         sources = [item for item in sources if item['id'] not in owned_sources]
         claims = [item for item in claims if item['id'] not in owned_claims]
     metadata = load('metadata.json', {'records': {}})
@@ -91,9 +105,11 @@ def materialize(packets, context, refresh_owned=False):
         if doi in metadata['records']:
             metadata['records'][doi] = {**metadata['records'][doi], **fields}
     global_metadata = load('global_cold_seep_metadata.json', {'records': {}})
+    global_metadata_changed = False
     for doi, fields in overrides.items():
-        if doi in global_metadata['records']:
+        if doi in global_metadata['records'] and any(global_metadata['records'][doi].get(key) != value for key, value in fields.items()):
             global_metadata['records'][doi] = {**global_metadata['records'][doi], **fields}
+            global_metadata_changed = True
     translations = load('i18n.zh-CN.json', {})
     known = {item['id'] for item in concepts}
     by_doi = {source['doi']: source for source in sources}
@@ -138,6 +154,12 @@ def materialize(packets, context, refresh_owned=False):
         url = packet.get('evidence_url') or ('https://europepmc.org/articles/' + cache['record']['pmcid'] if cache.get('record', {}).get('pmcid') else 'https://doi.org/' + doi)
         basis = 'Explicit Arctic-voyage evidence review; ' + ('only the listed full-text passages were inspected.' if 'full_text' in packet['access'] else 'findings limited to the inspected abstract.')
         basis_zh = '北极航次专题明确证据核查；' + ('仅核查所列全文段落。' if 'full_text' in packet['access'] else '发现限定于所核查摘要。')
+        correction = packet.get('correction')
+        if correction:
+            if record.get('updated-by') and not any(row.get('DOI', '').lower() == correction['doi'] and row.get('type') == 'correction' for row in record['updated-by']):
+                raise SystemExit('Inspected correction does not match the DOI status record: ' + doi)
+            basis += ' ' + correction['note'][0]
+            basis_zh += correction['note'][1]
         if doi not in by_doi:
             if packet.get('global_seep'):
                 raise SystemExit('Materialize this explicit global packet first: ' + doi)
@@ -147,25 +169,30 @@ def materialize(packets, context, refresh_owned=False):
             if packet['slug'] in {'green-edge-under-ice-eukaryotes', 'mosaic-low-light-photosynthesis', 'hausgarten-pelagic-benthic-edna', 'chinare-ciliate-water-masses'}:
                 domains = ['Polar eukaryotes']
             domains = packet.get('domains', domains)
+            findings = polar_claims(packet)
             source = {'id': sid, 'citation_key': 'AV' + ''.join(part.title() for part in packet['slug'].split('-')), 'doi': doi,
                 'title': one(record.get('title')), 'year': int(bibliographic_date_parts(record)[0]), 'collection': 'polar', 'poles': packet.get('poles', ['Arctic']), 'domains': domains,
                 'study_type': packet['type'][0], 'study_profile': {'spatial_scope': packet['scope'][0], 'temporal_scope': packet['time'][0], 'sample_design': packet['design'][0],
                     'habitats': ['habitat:' + item for item in packet['habitats']], 'methods': ['method:' + item for item in packet['methods']],
-                    'measured_or_derived': [packet['design'][0]], 'focal_taxa': [], 'focal_processes': [packet['object']] if packet['object'].startswith('process:') else [], 'environmental_drivers': []},
-                'key_findings': [packet['finding'][0]], 'limitations': [packet['limit'][0]], 'cite_for': [packet['discussion'][0]], 'do_not_overcite': [packet['limit'][0]],
+                    'measured_or_derived': [packet['design'][0]], 'focal_taxa': [], 'focal_processes': list(dict.fromkeys(f['object'] for _, f in findings if f['object'].startswith('process:'))), 'environmental_drivers': []},
+                'key_findings': [f['finding'][0] for _, f in findings], 'limitations': [packet['limit'][0]], 'cite_for': [packet['discussion'][0]], 'do_not_overcite': [packet['limit'][0]],
                 'data_accessions': packet.get('accessions', []), 'curation': {'status': 'curated', 'basis': basis, 'access_level': packet['access'], 'last_verified': review_date, 'evidence_url': url, 'review_packet': packet.get('_packet_path', 'config/arctic_voyage_reviewed.json')}}
             sources.append(source)
             by_doi[doi] = source
             translations['sources'][sid] = {'title': packet['title_zh'], 'study_type': packet['type'][1],
                 'study_profile': {'spatial_scope': packet['scope'][1], 'temporal_scope': packet['time'][1], 'sample_design': packet['design'][1], 'measured_or_derived': [packet['design'][1]]},
-                'key_findings': [packet['finding'][1]], 'limitations': [packet['limit'][1]], 'cite_for': [packet['discussion'][1]], 'do_not_overcite': [packet['limit'][1]], 'curation_basis': basis_zh, '_source_hash': digest(source_payload(source))}
-            cid = 'claim:av-' + packet['slug']
-            if cid not in claim_ids:
-                claim = {'id': cid, 'source_id': sid, 'subject': sid, 'predicate': 'associated_with', 'object': packet['object'], 'statement': packet['finding'][0], 'scope': packet['scope'][0],
-                    'evidence_type': packet['evidence_type'], 'evidence_basis': packet['design'][0], 'locator': packet['locator'][0], 'confidence': 'moderate', 'confidence_note': packet['limit'][0]}
+                'key_findings': [f['finding'][1] for _, f in findings], 'limitations': [packet['limit'][1]], 'cite_for': [packet['discussion'][1]], 'do_not_overcite': [packet['limit'][1]], 'curation_basis': basis_zh, '_source_hash': digest(source_payload(source))}
+            for cid, finding in findings:
+                if cid in claim_ids:
+                    raise SystemExit('Cannot assign an existing claim ID to a newly added source: ' + cid)
+                claim = {'id': cid, 'source_id': sid, 'subject': sid, 'predicate': finding.get('predicate', 'associated_with'), 'object': finding['object'], 'statement': finding['finding'][0], 'scope': packet['scope'][0],
+                    'evidence_type': finding['evidence_type'], 'evidence_basis': finding['design'][0], 'locator': finding['locator'][0], 'confidence': 'moderate', 'confidence_note': finding['limit'][0]}
                 claims.append(claim)
-                translations['claims'][cid] = {'statement': packet['finding'][1], 'scope': packet['scope'][1], 'evidence_basis': packet['design'][1], 'locator': packet['locator'][1], 'confidence_note': packet['limit'][1], '_source_hash': digest(claim_payload(claim))}
+                claim_ids.add(cid)
+                translations['claims'][cid] = {'statement': finding['finding'][1], 'scope': packet['scope'][1], 'evidence_basis': finding['design'][1], 'locator': finding['locator'][1], 'confidence_note': finding['limit'][1], '_source_hash': digest(claim_payload(claim))}
         source = by_doi[doi]
+        if correction:
+            source['curation']['correction'] = correction
         if source['id'] != sid:
             raise SystemExit('DOI already exists under another ID; explicitly reuse rather than overwrite: ' + doi)
         source['expedition_ids'] = ['expedition:' + value for value in expedition_ids(packet)]
@@ -185,11 +212,14 @@ def materialize(packets, context, refresh_owned=False):
             'evidence_fingerprint': (prior_reviews.get(doi, {}).get('evidence_fingerprint') if not (cache.get('record', {}).get('abstractText') or record.get('abstract')) else None) or hashlib.sha256(json.dumps({'abstract': cache.get('record', {}).get('abstractText') or record.get('abstract'), 'locator': packet['locator'][0], 'url': url}, sort_keys=True).encode()).hexdigest()})
         if packet.get('date_evidence_url'):
             reviews[-1]['publication_date_evidence_url'] = packet['date_evidence_url']
+        if correction:
+            reviews[-1]['publication_status_check']['verified_correction'] = correction
     metadata['generated_at'] = context['as_of']
-    global_metadata['generated_at'] = context['as_of']
     for name, value in [('sources', sources), ('claims', claims), ('concepts', concepts), ('metadata', metadata), ('i18n.zh-CN', translations)]:
         write(DATA / (name + '.json'), value)
-    write(DATA / 'global_cold_seep_metadata.json', global_metadata)
+    if global_metadata_changed:
+        global_metadata['generated_at'] = context['as_of']
+        write(DATA / 'global_cold_seep_metadata.json', global_metadata)
     write(DATA / 'arctic_voyage_reviews.json', {'schema_version': '1.0', 'as_of': context['as_of'], 'recent_since': context['recent_since'], 'baseline_sources': context['baseline_sources'],
         'policy': 'Only explicit inspected packets enter the graph. Voyage provenance, publication date, sample date and access level are separate. No paper in this batch is attributed directly to the Sanya voyage.', 'reviews': reviews})
     print(f"Arctic voyage packets={len(packets)}; total unique sources={len(sources)}, claims={len(claims)}")
@@ -224,6 +254,16 @@ def report(packets, context):
             '**Category / 类别**: ' + ' / '.join(context['categories'][packet['category']]), '']
         for label, key in [('Scope / 范围', 'scope'), ('Sampling / 采样时间', 'time'), ('Design / 设计', 'design'), ('Finding / 发现', 'finding'), ('Citation limits / 引用边界', 'limit'), ('Use / 用途', 'discussion'), ('Voyage provenance / 航次来源', 'provenance')]:
             profiles += [f"**{label}**: {packet[key][0]}", '', packet[key][1], '']
+        if packet.get('additional_claims'):
+            profiles += ['**Additional findings and citation limits / 其他发现及引用边界**', '']
+            for finding in packet['additional_claims']:
+                profiles += ['- ' + ' '.join(finding[key][0] for key in ('finding', 'limit', 'locator')) +
+                             ' / ' + ''.join(finding[key][1] for key in ('finding', 'limit', 'locator'))]
+            profiles.append('')
+        if packet.get('correction'):
+            notice = packet['correction']
+            profiles += [f"[Publisher correction / 出版社勘误](https://doi.org/{notice['doi']}) ({notice['published']}). " +
+                         ' / '.join(notice['note']), '']
         profiles += [f"Evidence / 证据：{review['access_level']}; {packet['locator'][0]} {packet['locator'][1]}", '',
             f"[Inspected source / 核查来源]({review['evidence_url']}) · `{source['id']}` · {review['reviewed_at']}", '']
         if packet.get('accessions'):
@@ -257,7 +297,7 @@ def report(packets, context):
     if discovery['candidates']:
         status_counts = Counter(item['status'] for item in discovery['candidates'])
         summary += ['## Focused discovery queue / 专题发现队列', '',
-            f"{len(discovery['candidates'])} active DOI records; {dict(status_counts)}. These overlap the curated atlas and are not additional papers. / 共 {len(discovery['candidates'])} 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。", '']
+            f"Discovery snapshot {discovery['as_of']}: {len(discovery['candidates'])} active DOI records; {dict(status_counts)}. These overlap the curated atlas and are not additional papers. / 候选队列截至 {discovery['as_of']}，共 {len(discovery['candidates'])} 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。", '']
         for item in discovery['candidates']:
             if item['status'] != 'curated':
                 successor = ' Published successor: https://doi.org/' + item['published_successor_doi'] if item.get('published_successor_doi') else ''

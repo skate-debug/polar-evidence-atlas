@@ -96,6 +96,7 @@ def main():
             ("10.1038/s41597-024-04177-0", "ARA07C", ["ARA07C", "ARA10C"]),
             ("10.1371/journal.pbio.3003783", "87 个", ["Teisten"]),
             ("10.3389/fmicb.2025.1720187", "GS23", ["第 248 航次"]),
+            ("10.1186/s40168-020-00826-9", "PRJNA588686", []),
         ]:
             page.fill("#searchInput", doi)
             assert page.locator("#sourceList .source-card").count() == 1
@@ -104,6 +105,9 @@ def main():
             assert re.search(r"[\u4e00-\u9fff]", page.locator(".detail-title").inner_text())
             for expedition in expeditions:
                 assert page.locator(f"#graphSvg [aria-label*='{expedition}']").count() == 1, (doi, expedition)
+            if doi == "10.1186/s40168-020-00826-9":
+                assert page.locator("#detailBody .claim-box").count() == 4
+                assert page.get_by_role("link", name="已关联勘误").get_attribute("href") == "https://doi.org/10.1186/s40168-020-00871-4"
         page.click("#resetFilters")
         page.click("#openCommand")
         page.fill("#commandInput", "aed8728")

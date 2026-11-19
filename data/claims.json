@@ -7153,5 +7153,61 @@
     "locator": "Abstract; Location and approach; microbial lipid results; Data availability; Acknowledgements.",
     "confidence": "moderate",
     "confidence_note": "The estimate is site- and model-dependent and excludes possible degradation before deposition. It is not a pan-Arctic burial fraction or a denial of microbial degradation potential."
+  },
+  {
+    "id": "claim:av-cao-2020-polar-seawater-metagenomes",
+    "source_id": "src:av-cao-2020-polar-seawater-metagenomes",
+    "subject": "src:av-cao-2020-polar-seawater-metagenomes",
+    "predicate": "catalogues",
+    "object": "habitat:marine-water-column",
+    "statement": "Of 16,638,499 nonredundant gene entries in PM-RGC, 3,903,052 (23.46%) lacked a qualifying match in the Tara Oceans reference catalog (OM-RGC).",
+    "scope": "60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.",
+    "evidence_type": "reported",
+    "evidence_basis": "Protein-sequence comparison of the polar and Tara Oceans gene catalogs.",
+    "locator": "p. 4, Taxonomic and functional specificity; p. 5, Fig. 4c; p. 9, Functional analyses.",
+    "confidence": "moderate",
+    "confidence_note": "Catalog non-matches and apparent polar specificity depend on the reference sequences, cutoffs and sampling coverage. The study measured seawater DNA, not gene expression, process rates, or communities in sea ice."
+  },
+  {
+    "id": "claim:av-cao-2020-polar-seawater-metagenomes-otu-overlap",
+    "source_id": "src:av-cao-2020-polar-seawater-metagenomes",
+    "subject": "src:av-cao-2020-polar-seawater-metagenomes",
+    "predicate": "associated_with",
+    "object": "pole:bipolar",
+    "statement": "At the lowest read-count threshold in Fig. 4a, 7,520 OTUs were detected in the polar samples but not in miTags from 243 Tara Oceans metagenomes.",
+    "scope": "60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.",
+    "evidence_type": "reported",
+    "evidence_basis": "Overlap of 97%-identity 16S miTag OTUs across the two datasets.",
+    "locator": "pp. 4–5, Taxonomic and functional specificity, Fig. 4a; p. 9, Venn analysis.",
+    "confidence": "moderate",
+    "confidence_note": "Non-detection depends on sequencing depth, detection threshold and sites sampled. An OTU is not necessarily a species restricted to the poles."
+  },
+  {
+    "id": "claim:av-cao-2020-polar-seawater-metagenomes-genome-enrichment",
+    "source_id": "src:av-cao-2020-polar-seawater-metagenomes",
+    "subject": "src:av-cao-2020-polar-seawater-metagenomes",
+    "predicate": "associated_with",
+    "object": "method:genome-resolved-analysis",
+    "statement": "Of the 214 MAGs recovered, 32 had more than 50 times the average genome coverage in polar metagenomes compared with the 74 selected Tara metagenomes.",
+    "scope": "60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.",
+    "evidence_type": "reported",
+    "evidence_basis": "Relative enrichment calculated from metagenomic reads mapped to genome bins.",
+    "locator": "pp. 5–7, Microbes enriched in polar microbiomes and their genomic features; Fig. 6.",
+    "confidence": "moderate",
+    "confidence_note": "Coverage is not an absolute cell count. Enrichment relative to these Tara samples does not establish geographic exclusivity."
+  },
+  {
+    "id": "claim:av-cao-2020-polar-seawater-metagenomes-functional-potential",
+    "source_id": "src:av-cao-2020-polar-seawater-metagenomes",
+    "subject": "src:av-cao-2020-polar-seawater-metagenomes",
+    "predicate": "associated_with",
+    "object": "process:carbon-fixation",
+    "statement": "Genome annotations in the polar-enriched set identified candidate functions for carbon fixation, nitrogen and sulfur transformations, and sugar or lipid metabolism.",
+    "scope": "60 seawater samples from 28 locations: 39 Arctic (16 surface, 23 deep) and 21 Antarctic (12 surface, nine deep). Table S1 lists depths of 0–3,800 m; the paper groups samples into 0–100 m and 200–4,000 m depth classes.",
+    "evidence_type": "inferred",
+    "evidence_basis": "Reconstruction from KEGG annotations in the 32 polar-enriched MAGs.",
+    "locator": "pp. 6–8, genomic features and Fig. 7; p. 10, Genome binning and analyses.",
+    "confidence": "moderate",
+    "confidence_note": "These are gene-based predictions across the set, not evidence of a complete active pathway in every MAG or a measurement of carbon fixation or nutrient flux."
   }
 ]

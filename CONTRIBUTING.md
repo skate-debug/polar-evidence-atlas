@@ -97,6 +97,12 @@ in the query manifest, with their discovery provenance kept separate.
 `config/arctic_voyage_shortlist.json` is the historical first-release shortlist,
 not the cumulative packet inventory.
 
+A paper can support several independent claims. Use `additional_claims` for
+findings with their own stable suffix, evidence type, bilingual statement,
+design, locator and citation limit. Use `correction` to link an inspected
+publisher notice (DOI, publication date, bilingual note) without adding a
+second source. See the [Cao et al. packet](config/arctic_voyage_reviewed_2026-11-18.json).
+
 An institute in Sanya, an Arctic study area, or a ship name alone does not prove
 that a paper used the 2025 Sanya–Arctic samples. Record the actual cruise code,
 ship, sampling year and supporting locator. Keep official mission reports,

@@ -6344,6 +6344,14 @@
       "schema:sameAs": "https://doi.org/10.1038/s41561-026-02060-8"
     },
     {
+      "@id": "src:av-cao-2020-polar-seawater-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Structure and function of the Arctic and Antarctic marine microbiota as revealed by metagenomics",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1186/s40168-020-00826-9",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-020-00826-9"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -14822,6 +14830,74 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:av-qikiqtaruk-permafrost-carbon-fate"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-cao-2020-polar-seawater-metagenomes",
+      "@type": "pkg:Claim",
+      "schema:text": "Of 16,638,499 nonredundant gene entries in PM-RGC, 3,903,052 (23.46%) lacked a qualifying match in the Tara Oceans reference catalog (OM-RGC).",
+      "pkg:subject": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-cao-2020-polar-seawater-metagenomes-otu-overlap",
+      "@type": "pkg:Claim",
+      "schema:text": "At the lowest read-count threshold in Fig. 4a, 7,520 OTUs were detected in the polar samples but not in miTags from 243 Tara Oceans metagenomes.",
+      "pkg:subject": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "pole:bipolar"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-cao-2020-polar-seawater-metagenomes-genome-enrichment",
+      "@type": "pkg:Claim",
+      "schema:text": "Of the 214 MAGs recovered, 32 had more than 50 times the average genome coverage in polar metagenomes compared with the 74 selected Tara metagenomes.",
+      "pkg:subject": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:av-cao-2020-polar-seawater-metagenomes-functional-potential",
+      "@type": "pkg:Claim",
+      "schema:text": "Genome annotations in the polar-enriched set identified candidate functions for carbon fixation, nitrogen and sulfur transformations, and sugar or lipid metabolism.",
+      "pkg:subject": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:av-cao-2020-polar-seawater-metagenomes"
       },
       "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"

@@ -1,10 +1,10 @@
 # Sanya–Arctic research context / 三亚至北极科考文献指南
 
-Updated 16 November 2026. Recent-literature window: **16 November 2021–16 November 2026**, based on first publication, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
+Updated 18 November 2026. Recent-literature window: **18 November 2021–18 November 2026**, based on first publication, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
 
-更新于 2026 年 11 月 16 日。近期文献窗口为 **2021 年 11 月 16 日至 2026 年 11 月 16 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
+更新于 2026 年 11 月 18 日。近期文献窗口为 **2021 年 11 月 18 日至 2026 年 11 月 18 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
 
-[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [90 APA 7 references / 90 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
+[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [91 APA 7 references / 91 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
 
 ## Verified voyage scope / 已核实的航次范围
 
@@ -22,22 +22,19 @@ No paper added in this batch was assigned directly to the 2025 Sanya voyage. Thi
 
 ## What was added / 本轮新增
 
-- **26 new reviewed papers**, increasing the atlas from **454 to 480 unique sources** and from **473 to 499 claims**. All pre-existing source and claim records were preserved.
-- All 26 first appeared within the current five-year window: eight have 2026 citation years, eight 2025, four 2024, five 2023 and one 2022. Publication year does not imply recent sampling.
-- **22 profiles based on inspected full-text passages; four limited to abstracts**. This does not mean complete-paper or supplement review.
-- This release adds one international seep profile and 25 polar profiles. The 72-station Bering–Arctic transect is not assigned to a named Chinese voyage because the inspected source did not establish that link.
-- The Arctic module now contains **74 cumulative additions plus 16 reused sources = 90 references**, not 90 new papers. Access across its 74 reviewed packets: 59 full-text-passage and 15 abstract-scoped profiles.
+[Cao et al. (2020)](https://doi.org/10.1186/s40168-020-00826-9) is a reference for comparing water-column metagenomes across the two poles: 39 Arctic and 21 Antarctic seawater samples from 28 locations. Cite it for the polar gene catalog and its comparison with Tara Oceans, not for metabolic rates, a sea-ice community or the 2025 Sanya expedition. A [publisher correction](https://doi.org/10.1186/s40168-020-00871-4) revised author order and funding; use the Cao-first byline.
 
-本轮新增 **26 篇**，图谱由 **454 增至 480 个唯一来源**，论断由 **473 增至 499 条**，保留全部原有记录。26 篇均位于近五年首次发表窗口，其中 **22 篇**核查相关全文段落、**4 篇**限摘要；一篇加入国际冷泉专题，25 篇加入极地专题。72 站位白令海—北极断面未被擅自归属具名中国航次。专题累计新增 **74 篇**、复用 **16 篇**，共 **90 篇**参考文献；累计 59 篇全文段落级、15 篇摘要级。
+Cao 等（2020）为两极水柱宏基因组比较提供了基线：来自 28 个站位的海水样品中，北极 39 份、南极 21 份。可引用其极地基因目录及与 Tara Oceans 的比较；不能据此报告代谢速率、海冰内的微生物群落或 2025 年三亚航次成果。出版社已更正作者顺序及资助信息，引用时应使用 Cao 为第一作者的署名。
 
 | Review release / 核查批次 | Added papers / 新增 | Atlas sources / 图谱来源 |
 |---|---:|---:|
 | 9 November 2026 / 2026 年 11 月 9 日 | 48 | 454 |
 | 16 November 2026 / 2026 年 11 月 16 日 | 26 | 480 |
+| 18 November 2026 / 2026 年 11 月 18 日 | 1 | 481 |
 
-Of the 74 cumulative additions, 72 remain inside the moving window. The Scott Inlet paper first appeared in 2020; the Barents baseline first appeared on 15 November 2021 and has now aged out by one day. Both profiles remain available. / 累计 74 篇中，72 篇仍位于移动窗口。Scott Inlet 论文首次发表于 2020 年；巴伦支海基线发表于 2021 年 11 月 15 日，现已超出窗口一天。两者均保留档案，不因窗口移动而删除。
+The reading set contains **75 additions + 16 reused sources = 91 papers**. Among the 75 additions, 71 are within the five-year window; the other four are the bipolar seawater and Scott Inlet papers from 2020 and the Barents Sea and Kongsfjorden DMSP papers first published in November 2021. / 专题共 **91 篇：累计新增 75 篇，复用 16 篇**。新增中有 71 篇位于近五年窗口；另保留四篇较早基线，即 2020 年的两极海水及 Scott Inlet 研究，以及首次发表于 2021 年 11 月的巴伦支海研究和 Kongsfjorden 的 DMSP 研究。
 
-## Highlights of this release / 本轮重点
+## Highlights from 16 November / 11 月 16 日批次重点
 
 | Evidence added / 新增证据 | Why read it / 阅读用途 | Important limit / 关键边界 |
 |---|---|---|
@@ -79,6 +76,8 @@ For ice-filter samples, document the ice type and horizon, melt protocol, filter
 
 ## Remaining work / 待完成工作
 
+The following discovery counts are from **16 November**. The 18 November addition was a requested historical paper, not a new search. / 以下候选统计截至 **11 月 16 日**；11 月 18 日按指定题名补录历史文献，未重跑检索。
+
 The focused discovery queue contains **101 active DOI records: 78 already represented in the atlas, 10 awaiting source review, 12 requiring version checks and one linked preprint**, plus one archived older record. These are overlapping inventory records, not 101 additional or independently verified studies. Six Europe PMC and four Crossref queries yielded 876 unique DOI records before provisional scope filtering. Two separately inspected supplements are tracked explicitly. The pending source-review count decreased from 34 to 10; 24 additions came from that queue and two from the supplements.
 
 专题发现队列有 **101 个活跃 DOI 记录：78 个已在图谱中、10 个待原文核查、12 个待版本检查、1 个为已关联预印本**，另有一个较早记录归档。它们不是 101 篇新增或全部独立核实的研究。六条 Europe PMC、四条 Crossref 查询共发现 876 个去重 DOI，再进行范围筛选；另明确记录两个经核查补充条目。待原文核查由 34 个降至 10 个；本轮新增中 24 篇来自该队列、两篇来自补充检索。
@@ -108,6 +107,6 @@ make public-snapshot
 make public-check
 ```
 
-For a new review release, update the dates in both Arctic manifests and record the actual inspection date. Existing verification dates must not be advanced merely because metadata or exports were refreshed. Paper profiles and older mechanistic baselines persist after a discovery window moves.
+Record the actual inspection date in the evidence manifest. Advance the query manifest date only when running a new search; a requested historical addition need not change the discovery queue. Existing verification dates must not be advanced merely because metadata or exports were refreshed. Paper profiles and older baselines persist after a discovery window moves.
 
-新一轮核查时，应同步更新北极查询与专题背景配置日期，并记录实际阅读日期；仅刷新出版信息或导出文件，不应将原核查日期改为当天。发现窗口移动后，已有档案与较早机制基线仍保留。
+证据配置应记录实际核查日期；只有重跑检索时才更新查询配置日期。按题名补录历史文献不必改动候选队列。仅刷新出版信息或导出文件，不应将原核查日期改为当天。发现窗口移动后，已有档案及较早基线仍保留。

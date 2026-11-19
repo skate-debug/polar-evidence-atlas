@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-11-16",
-  "recent_since": "2021-11-16",
+  "as_of": "2026-11-18",
+  "recent_since": "2021-11-18",
   "baseline_sources": 406,
   "policy": "Only explicit inspected packets enter the graph. Voyage provenance, publication date, sample date and access level are separate. No paper in this batch is attributed directly to the Sanya voyage.",
   "reviews": [
@@ -622,7 +622,7 @@
       "evidence_url": "https://europepmc.org/articles/PMC8788697",
       "locator": "Abstract: growth and DMS/MT production.",
       "first_publication_date": "2021-11-17",
-      "recent_window": true,
+      "recent_window": false,
       "expedition_ids": [],
       "sanya_link": "not_established",
       "provenance": "Regional mechanism comparator; Sanya linkage unverified.",
@@ -1962,6 +1962,39 @@
         "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit."
       },
       "evidence_fingerprint": "3ae126db1ccc28b9d4e97b0589f1c7ac869e7120c222249f22f414feb64714a2"
+    },
+    {
+      "doi": "10.1186/s40168-020-00826-9",
+      "source_id": "src:av-cao-2020-polar-seawater-metagenomes",
+      "status": "curated",
+      "reviewed_at": "2026-11-18",
+      "category": "route-microbiomes",
+      "access_level": "publisher_full_text_extracts",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-020-00826-9",
+      "locator": "Corrected article, pp. 2–5 (Figs. 1–4), pp. 5–8 (Figs. 6–7), pp. 9–10 (Methods and Data availability); Additional file 2, Table S1, rows 4–63.",
+      "first_publication_date": "2020-04-02",
+      "recent_window": false,
+      "expedition_ids": [],
+      "sanya_link": "not_established",
+      "provenance": "Table S1 uses Arctic sample suffixes 7Ar, 8Ar and 9Ar and Antarctic suffixes 33An and 34An. The table does not name a ship or give dates; these identifiers are preserved without assigning a specific voyage or a Sanya departure.",
+      "provenance_zh": "表 S1 中北极样品编号的后缀为 7Ar、8Ar 和 9Ar，南极为 33An 和 34An。表中未列船名或日期，故仅保留这些标识，不据此指定航次或认定从三亚启航。",
+      "publication_status_check": {
+        "crossref_update_to": [],
+        "europepmc_is_retracted": null,
+        "checked_at": "2026-11-18",
+        "limit": "Available DOI/Europe PMC status fields checked; not an exhaustive misconduct audit.",
+        "verified_correction": {
+          "doi": "10.1186/s40168-020-00871-4",
+          "published": "2020-06-01",
+          "note": [
+            "The publisher corrected author order and funding. Cite Cao et al. (2020); Shunan Cao and Weipeng Zhang contributed equally. The notice is not a second study.",
+            "出版社更正了作者顺序及资助信息。引用应为 Cao 等（2020）；Shunan Cao 与 Weipeng Zhang 为共同第一作者。勘误不另计为一项研究。"
+          ]
+        }
+      },
+      "evidence_fingerprint": "08ab325d2c5acf8e2bc147e21de4ae9f563f9fddf905aa80f339dde89049e4a5"
     }
   ]
 }

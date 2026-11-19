@@ -1,6 +1,6 @@
 # Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献
 
-As of 2026-11-16: 74 cumulatively added papers (26 added in the latest release) and 16 reused sources; 90 unique references. / 截至 2026-11-16，专题累计新增 74 篇（本轮 26 篇），复用已有 16 篇，合计 90 个唯一参考来源。
+As of 2026-11-18: 75 cumulatively added papers (1 added in the latest release) and 16 reused sources; 91 unique references. / 截至 2026-11-18，专题累计新增 75 篇（本轮 1 篇），复用已有 16 篇，合计 91 个唯一参考来源。
 
 This is a thematic bibliography, not a claim that these papers used the Sanya–Arctic voyage. Publication and sampling dates differ. Official reports and unresolved preprints are excluded from this peer-reviewed-paper list. / 这是专题参考文献表，不代表这些论文采用三亚至北极航次样品。发表和采样日期不同。官方报道和待查预印本不计入此同行评议论文表。
 
@@ -23,6 +23,8 @@ Boulton, W., Salamov, A., Grigoriev, I. V., Calhoun, S., LaButti, K., Riley, R.,
 Brussee, M., Holmstrand, H., Wild, B., Kosmach, D., Chernykh, D., Shakhova, N., Kurilenko, A., Semiletov, I., & Gustafsson, Ö. (2026). Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea. *Communications Earth & Environment, 7*(1), Article 211. https://doi.org/10.1038/s43247-026-03222-7
 
 Calayag, A. M., Priest, T., Oldenburg, E., Muschiol, J., Popa, O., Wietz, M., & Needham, D. M. (2025). Arctic Ocean virus communities and their seasonality, bipolarity, and prokaryotic associations. *Nature Communications, 16*(1), Article 6427. https://doi.org/10.1038/s41467-025-61568-6
+
+Cao, S., Zhang, W., Ding, W., Wang, M., Fan, S., Yang, B., Mcminn, A., Wang, M., Xie, B.-B., Qin, Q.-L., Chen, X.-L., He, J., & Zhang, Y.-Z. (2020). Structure and function of the Arctic and Antarctic marine microbiota as revealed by metagenomics. *Microbiome, 8*(1), Article 47. https://doi.org/10.1186/s40168-020-00826-9
 
 Castenschiold, C. D. F., Mignani, C., Christiansen, S., Alsved, M., Ickes, L., Tesson, S. V. M., Löndahl, J., Bilde, M., Bataillon, T., Finster, K., & Šantl-Temkiv, T. (2025). Atmospheric biogenic ice-nucleating particles link to microbial communities in the Arctic marine environment in western Greenland. *Environmental Science & Technology, 59*(42), 22518–22532. https://doi.org/10.1021/acs.est.5c03650
 

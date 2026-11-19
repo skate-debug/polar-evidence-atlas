@@ -7,7 +7,7 @@ from export_cold_seep_references import author_text, reference, sentence_case
 from prepare_public_data import restricted_paths
 from update_global_cold_seep_candidates import load, in_window
 from build import bibtex
-from curate_arctic_voyage_reviews import load_packets
+from curate_arctic_voyage_reviews import load_packets, polar_claims
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,6 +18,8 @@ def main():
     reviews = load('arctic_voyage_reviews.json', {})
     sources = {item['doi']: item for item in load('sources.json', [])}
     metadata = load('metadata.json', {})['records']
+    claims = {item['id']: item for item in load('claims.json', [])}
+    reviews_by_doi = {item['doi']: item for item in reviews['reviews']}
     candidates = load('arctic_voyage_candidates.json', {})
     archive = load('arctic_voyage_archive.json', {})
     assert len({item['doi'] for item in packets}) == len(packets)
@@ -66,9 +68,20 @@ def main():
         if packet.get('poles'):
             assert source['poles'] == packet['poles']
         if packet.get('first_publication_date'):
-            review = next(item for item in reviews['reviews'] if item['doi'] == packet['doi'])
+            review = reviews_by_doi[packet['doi']]
             assert review['first_publication_date'] == packet['first_publication_date']
             assert review['publication_date_evidence_url'] == packet['date_evidence_url']
+        if not packet.get('global_seep'):
+            expected = polar_claims(packet)
+            assert source['key_findings'] == [finding['finding'][0] for _, finding in expected]
+            for cid, finding in expected:
+                claim = claims[cid]
+                assert (claim['source_id'], claim['statement'], claim['locator'], claim['evidence_type']) == (
+                    source['id'], finding['finding'][0], finding['locator'][0], finding['evidence_type'])
+        if packet.get('correction'):
+            notice = packet['correction']
+            assert notice == source['curation']['correction'] == reviews_by_doi[packet['doi']]['publication_status_check']['verified_correction']
+            assert notice['doi'] not in sources, 'Correction notice must not be counted as a second study'
     print('Arctic evidence/candidate joins, date windows, privacy and APA/BibTeX checks passed.')
     print('Curated access:', dict(Counter(item['access_level'] for item in reviews['reviews'])))
     print('Candidate status:', dict(Counter(item['status'] for item in candidates['candidates'])))
