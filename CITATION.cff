@@ -4,8 +4,8 @@ title: "Earth & Ocean Evidence Atlas"
 type: dataset
 authors:
   - name: "Earth & Ocean Evidence Atlas contributors"
-version: 2.4.1
-date-released: 2026-11-18
+version: 2.5.0
+date-released: 2026-11-29
 repository-code: "https://github.com/skate-debug/polar-evidence-atlas"
 url: "https://skate-debug.github.io/polar-evidence-atlas/"
 license: CC-BY-4.0
@@ -23,4 +23,5 @@ keywords:
 abstract: >-
   A bilingual knowledge graph and literature library connecting polar systems
   and South China Sea cold seeps, including microbial water-column, sediment,
-  interface, and host-associated evidence.
+  interface, and host-associated evidence, plus a two-tier field library of
+  recent works and highly cited classics for every field.

@@ -6,6 +6,8 @@
 
 [Sanya–Arctic voyage reading guide / 三亚至北极航次阅读指南](article/sanya-arctic-voyage-literature-guide.md) · [91-reference APA 7 reading set / 91 篇专题参考文献](references/arctic-voyage-apa7.md)
 
+[Field literature: recent works and classics / 领域文献：近期与经典](dist/field-literature-summary.md) · [Highly cited classics, APA 7 / 高被引经典文献](references/field-classics-apa7.md)
+
 Formerly **Polar Evidence Atlas**. The broader name covers the new South China Sea cold-seep collection alongside the original polar research. The existing repository URL and legacy explorer file remain available.
 
 An updateable, citation-first knowledge graph for:
@@ -33,7 +35,7 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `data/public/candidate_archive.json` — abstract-free public archive of retired candidates, preserved for provenance and stable review-ledger joins.
 - `data/i18n.zh-CN.json` — coverage-tracked Simplified-Chinese reading translations for the interface, concepts, evidence profiles, and atomic claims. English source records remain canonical for citation.
 - `article/polar-earth-systems-introduction.md` — a citation-keyed article opening on polar geography, geology, geochemistry, nutrients, and circulation.
-- `dist/polar-knowledge-graph.html` — a self-contained bilingual English/Chinese literature and graph explorer with a ThreeUI-inspired catalog shell, responsive evidence inspector, command search, active-filter chips, and light/dark/system themes.
+- `dist/polar-knowledge-graph.html` — a self-contained bilingual English/Chinese literature and graph explorer with a ThreeUI-inspired catalog shell, responsive evidence inspector, command search, active-filter chips, a two-tier field-literature panel, and light/dark/system themes.
 - `dist/nodes.csv`, `dist/edges.csv`, `dist/graph.graphml`, and `dist/kg.jsonld` — interoperable exports for Gephi, Cytoscape, Neo4j import workflows, and linked-data tools.
 - `references/polar-kg.bib` — BibTeX generated from DOI metadata and curated fallbacks.
 - `config/collections.json` — bilingual collection, compartment, topic, and site taxonomy.
@@ -53,10 +55,17 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `data/arctic_voyage_candidates.json` — abstract-free five-year discovery queue; records overlap existing sources and never become claims automatically.
 - `dist/arctic-voyage-evidence-profiles.md`, `dist/arctic-voyage-review-summary.md` and `references/arctic-voyage-apa7.md` — detailed profiles, pending review/version work and a 91-reference reading set.
 - `article/sanya-arctic-voyage-literature-guide.md` — separates the documented 2025 Sanya voyage, the 2026 mission announcement and published results from other expeditions.
+- `config/field_literature.json` — field definitions for the two-tier field library: Europe PMC and Crossref queries, scope patterns, rolling recent windows and classic citation rules.
+- `data/field_library.json` — abstract-free field library for every field: recent works inside its rolling window plus highly cited classics and field foundations published before it, with Crossref citation counts, how many of the field's recent papers cite each work, provisional themes and joins to curated sources and review ledgers. Records are candidates, never claims.
+- `dist/field-literature.csv`, `dist/field-literature-summary.md` and `references/field-classics-apa7.md` — the sortable field × tier inventory, ranked classics with query logs, and APA 7 classics by field.
 
 The polar collection prioritizes recent literature and retains older baselines. The Arctic-voyage reading set assesses recency over 18 November 2021–18 November 2026; its last broad discovery run was on 16 November 2026. The SCS cumulative discovery window remains 12 October 2016–5 November 2026; the international active window is 16 November 2016–16 November 2026, with older baselines preserved in its archive. Discovery uses first publication date; citations use the version-of-record bibliographic year. Global comparison studies enter the SCS collection only when SCS sampling is documented.
 
+Every field also has a two-tier [field library](#field-literature-recent-works-and-classics) with windows ending 26 November 2026: the recent tier keeps all screened works from the field's rolling window (five years for polar fields, ten for seep fields), and the classic and foundation tiers add highly cited older works the field relies on. Field-library records are discovery candidates; they extend reading coverage, not the curated evidence counts below.
+
 ## Current snapshot
+
+Field-library expansion: **29 November 2026**. All eight fields now list recent works, highly cited classics and the foundations their recent papers rely on: **16,590 unique DOI records**, forming 15,546 recent, 2,551 classic and 552 foundation field memberships (a paper can belong to several fields). They are discovery candidates and leave the curated counts below unchanged; all 481 curated sources appear in their fields. See [Field literature](#field-literature-recent-works-and-classics).
 
 Targeted source addition: **18 November 2026**. [Cao et al. (2020)](https://doi.org/10.1186/s40168-020-00826-9) is indexed under both Arctic and Antarctic prokaryotes. The 60 samples were seawater, not sea ice. The [author-order and funding correction](https://doi.org/10.1186/s40168-020-00871-4) is linked to the same profile and is not a second study.
 
@@ -79,6 +88,31 @@ Targeted source addition: **18 November 2026**. [Cao et al. (2020)](https://doi.
 Domain labels intentionally overlap: a paper about viruses beneath an ice shelf can contribute simultaneously to the Antarctic-virus, Antarctic-prokaryote, and polar-Earth-system views.
 
 The SCS inventory combines five Europe PMC queries, thirteen Crossref searches, and an explicit supplementary DOI list for studies whose SCS sampling is documented in the paper. It is a cumulative discovery inventory, not a completed systematic review. Uncurated discovery tags remain provisional; curated classifications follow inspected source material. Month/year-only publication dates retain their original precision and are accepted only when their entire possible date interval falls inside the window.
+
+## Field literature: recent works and classics
+
+Each field has its own discovery library in [`data/field_library.json`](data/field_library.json). Recent windows end on 26 November 2026; Crossref citation counts were retrieved between 26 and 30 November 2026 (UTC).
+
+| Field | Recent window | Recent works | Classics | Foundations | Already curated | Citation floor | Top per query | Cited by recent field papers |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| [Antarctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 124 | 62 | 30 | 11 | ≥30 | 40 | ≥4 |
+| [Arctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 89 | 45 | 21 | 10 | ≥30 | 40 | ≥4 |
+| [Antarctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 789 | 233 | 55 | 24 | ≥75 | 40 | ≥8 |
+| [Arctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 620 | 185 | 51 | 85 | ≥75 | 40 | ≥8 |
+| [Arctic and Antarctic eukaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-eukaryotes) | 26 Nov 2021 – 26 Nov 2026 | 2,216 | 446 | 56 | 70 | ≥100 | 30 | ≥12 |
+| [Polar geography, geology, geochemistry, nutrients and circulation](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-earth-system) | 26 Nov 2021 – 26 Nov 2026 | 8,181 | 915 | 128 | 129 | ≥150 | 25 | ≥25 |
+| [South China Sea cold seeps](https://skate-debug.github.io/polar-evidence-atlas/?field=scs-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 751 | 79 | 136 | 208 | ≥30 | 40 | ≥12 |
+| [Cold seeps across regions](https://skate-debug.github.io/polar-evidence-atlas/?field=global-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 2,776 | 586 | 75 | 195 | ≥75 | 40 | ≥12 |
+
+"Already curated" counts records with a curated profile anywhere in the atlas. Three older curated sources below their field's citation floor are listed as baselines.
+
+- **Recent works** are every record first published inside the field's window that passes its scope screen: the region and topic both in the title, or one in the title and repeated mentions of the other in the abstract. Abstracts are read during screening and never stored. Works that several recent field papers cite are added when they pass the same screen (494 field memberships).
+- **Classics** were first published before the window, pass the field's scope screen and meet its Crossref citation floor. 1,695 qualified by ranking among the most cited results of a field query. Another 852 are cited by enough of the field's recent journal records, read from Crossref's open reference lists, which cover 90–99% of those records. That route finds classics the searches ranked too low, such as the Vostok ice-core record (1999) and Martin's iron hypothesis (1990). The remaining 4 are older curated sources.
+- **Foundations** are older works that enough recent field papers cite, but whose titles name only the field's topic, not its region: for example Suttle's "Viruses in the sea" (2005) for Antarctic viruses, Boetius et al.'s anaerobic-methane-oxidizing consortium (2000) for South China Sea seeps, or the 30,000-year-old *Pithovirus* (2014) for Arctic viruses. They are ranked by how many recent field papers cite them. Software, database and method papers are skipped.
+- **Excluded or merged:** meeting abstracts, magazine news, proceedings series and supplementary-material records are excluded (2,873 field matches). Preprints merge into their version of record when Crossref links one, and duplicate titles are merged (2,142 merges); 1,401 preprints without a listed journal version remain, labelled as preprints. Three citation counts inflated by mis-matched references are documented in [`config/field_literature.json`](config/field_literature.json) and do not count towards any floor.
+- **Limits:** 156 bounded queries cannot find everything, and lexical screens admit some off-topic records. Crossref counts run lower than Scopus or Google Scholar, and are used only for ranking within a field.
+
+Browse the libraries in the explorer's field-literature panel, the [summary with ranked classics, foundations and query logs](dist/field-literature-summary.md), the [full CSV](dist/field-literature.csv) or the [APA 7 list of classics and foundations](references/field-classics-apa7.md). Field-library records are candidates for source review. They never become claims or graph edges automatically.
 
 ## Quick start
 
@@ -119,6 +153,14 @@ python3 scripts/update_arctic_voyage_candidates.py --until 2026-11-16 --refresh
 
 # Regenerate the existing Arctic evidence reading set without network access.
 make arctic-voyage-report
+
+# Collect recent works and highly cited classics for every field (network; one to two hours
+# from an empty cache because Crossref's public pool allows one request per second, and
+# reference lists are read for every recent journal record). No claims are created.
+make update-field-library
+
+# Regenerate the field-library CSV, summary and APA 7 classics without network access.
+make field-library-report
 
 # Independently refresh DOI metadata and regenerate the APA 7 inventory.
 python3 scripts/export_cold_seep_references.py --verify

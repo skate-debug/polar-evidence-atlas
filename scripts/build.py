@@ -153,6 +153,8 @@ def main() -> int:
     global_reviews = {item["doi"]: item for item in load(DATA / "global_cold_seep_reviews.json", {"reviews": []})["reviews"]}
     arctic_inventory = load(DATA / "arctic_voyage_candidates.json", {"candidates": []})
     arctic_reviews = load(DATA / "arctic_voyage_reviews.json", {"reviews": []})
+    field_library = load(DATA / "field_library.json", {"fields": [], "records": []})
+    field_config = load(ROOT / "config" / "field_literature.json", {"facets": {}})
     current_candidate_ids = {candidate.get("id") for candidate in candidates_payload.get("candidates", [])}
     current_reviews = [
         review for review in candidate_reviews.get("reviews", [])
@@ -278,6 +280,36 @@ def main() -> int:
     year_counts = Counter(str(source["year"]) for source in sources)
     evidence_counts = Counter(claim["evidence_type"] for claim in claims)
     generated_at = datetime.now(timezone.utc).isoformat()
+    def compact_field_library(payload):
+        """Columnar embed of the two-tier field library; the CSV holds every column."""
+        papers, index = [], {}
+        for record in payload.get("records", []):
+            authors = record.get("authors", [])
+            first = (authors[0][0] or authors[0][1]) if authors else ""
+            short = first + (" et al." if record.get("author_count", len(authors)) > 1 else "") if first else ""
+            citations = record["citations"].get("crossref")
+            index[record["doi"]] = len(papers)
+            papers.append([record["doi"], record["title"], short, record.get("year") or "", record.get("journal", ""), record.get("publication_date", ""),
+                           citations if citations is not None else record["citations"].get("europe_pmc"),
+                           record.get("publication_stage", ""), record["status"], record.get("source_id") or ""])
+        members = {field["id"]: [] for field in payload.get("fields", [])}
+        for record in payload.get("records", []):
+            for fid, entry in record["fields"].items():
+                members.setdefault(fid, []).append([index[record["doi"]], entry["tier"], entry.get("rank") or 0, entry.get("facets", []), entry.get("local_citations") or 0])
+        facet_ids = {facet for field in field_config.get("fields", []) for facet in field.get("facets", [])}
+        return {
+            "as_of": payload.get("as_of", ""),
+            "retrieved": payload.get("retrieved"),
+            "fields": [{**{key: field[key] for key in ("id", "label", "zh", "collection", "since", "until", "classic_min_citations", "classic_top_per_query", "counts", "curated")},
+                        "facets": next((item.get("facets", []) for item in field_config.get("fields", []) if item["id"] == field["id"]), [])}
+                       for field in payload.get("fields", [])],
+            "facets": {facet: {"label": value["label"], "zh": value["zh"]} for facet, value in field_config.get("facets", {}).items() if facet in facet_ids},
+            "paper_columns": ["doi", "title", "author", "year", "journal", "published", "citations", "stage", "status", "source_id"],
+            "papers": papers,
+            "member_columns": ["paper", "tier", "rank", "facets", "local"],
+            "members": members,
+        }
+
     def library(inventory, reviews):
         return {"since": inventory.get("since", ""), "until": inventory.get("until", ""), "generated_at": inventory.get("generated_at", ""),
             "review_counts": dict(Counter(reviews.get(item["doi"], {}).get("status", "awaiting_source_review") for item in inventory.get("candidates", []))),
@@ -330,7 +362,11 @@ def main() -> int:
             "since": candidates_payload.get("since", ""),
         },
         "stats": {
-            "discovery_records": len({item.get("doi") or item.get("id") for inventory in (candidates_payload, seep_inventory, global_inventory, arctic_inventory) for item in inventory.get("candidates", [])}),
+            "discovery_records": len({item.get("doi") or item.get("id") for inventory in (candidates_payload, seep_inventory, global_inventory, arctic_inventory) for item in inventory.get("candidates", [])}
+                                     | {record["doi"] for record in field_library.get("records", [])}),
+            "polar_discovery_records": len({item.get("doi") or item.get("id") for item in candidates_payload.get("candidates", [])}
+                                           | {record["doi"] for record in field_library.get("records", [])
+                                              if any(field["collection"] == "polar" and field["id"] in record["fields"] for field in field_library.get("fields", []))}),
             "sources": len(sources),
             "claims": len(claims),
             "concepts": len(concepts),
@@ -425,7 +461,8 @@ def main() -> int:
     (DIST / "kg.jsonld").write_text(json.dumps(jsonld, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     template = TEMPLATE.read_text(encoding="utf-8")
-    compact = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    # The explorer embeds the columnar field library; graph.json stays a graph export.
+    compact = json.dumps({**payload, "field_library": compact_field_library(field_library)}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     if "/*__POLAR_KG_DATA__*/" not in template:
         raise SystemExit("web/template.html is missing the data marker")
     if "/*__POLAR_KG_APP__*/" not in template:

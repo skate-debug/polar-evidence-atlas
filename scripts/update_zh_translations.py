@@ -326,6 +326,32 @@ UI_ZH.update({
     "review_ledger": "核查记录 ↗", "profile_export": "证据档案导出 ↗",
 })
 
+# Two-tier field library (recent works and highly cited classics).
+UI_EN.update({
+    "field_library_title": "Field literature: recent and classic", "field_library_window": "Recent window", "field_library_as_of": "Citations retrieved",
+    "field_library_note": "Every field lists recent works from its rolling window, highly cited classics published before it, and foundations: older works the field's recent papers rely on whose titles do not name its region. Records are discovery candidates, not evidence; citation counts are Crossref counts used for ranking only. Open a curated profile for checked findings.",
+    "download_field_library": "Download field library ↓", "field_label": "Field", "tier_label": "Tier", "facet_label": "Theme", "status_label": "Status", "sort_label": "Sort",
+    "citations_label": "Citations", "field_library_search": "Title, DOI, author, or journal…",
+    "all_tiers": "All tiers", "tier_classic": "Classic", "tier_foundation": "Foundation", "tier_recent": "Recent", "tier_baseline": "Curated baseline", "all_facets": "All themes",
+    "field_status_curated": "Curated evidence", "field_status_screened": "Screened in a ledger", "field_status_awaiting_screening": "Awaiting screening",
+    "sort_citations": "Most cited", "sort_local": "Most cited by recent field papers", "sort_newest": "Newest first", "sort_oldest": "Oldest first",
+    "field_library_local": "cited by {count} recent field papers",
+    "field_library_count": "{count} of {total} field records", "field_library_truncated": "(first {shown} shown; refine filters or download the CSV)",
+    "field_library_summary": "Field summary ↗", "field_library_classics": "Classics, APA 7 ↗",
+})
+UI_ZH.update({
+    "field_library_title": "领域文献：近期与经典", "field_library_window": "近期窗口", "field_library_as_of": "引用次数检索于",
+    "field_library_note": "各领域列出滚动窗口内的近期文献、窗口之前发表的高被引经典文献，以及基础文献（近期领域文献依赖、但标题不含领域地理词的早期研究）。记录仅为发现候选，不构成证据；引用次数取自 Crossref，仅用于排序。已核查的研究发现请查看精选证据档案。",
+    "download_field_library": "下载领域文献库 ↓", "field_label": "领域", "tier_label": "层级", "facet_label": "主题", "status_label": "状态", "sort_label": "排序",
+    "citations_label": "被引次数", "field_library_search": "输入标题、DOI、作者或期刊…",
+    "all_tiers": "全部层级", "tier_classic": "经典", "tier_foundation": "基础文献", "tier_recent": "近期", "tier_baseline": "已建档基线", "all_facets": "全部主题",
+    "field_status_curated": "已建立证据档案", "field_status_screened": "已在核查记录中筛查", "field_status_awaiting_screening": "待筛查",
+    "sort_citations": "被引最多", "sort_local": "近期领域文献引用最多", "sort_newest": "最新优先", "sort_oldest": "最早优先",
+    "field_library_local": "被 {count} 篇近期领域文献引用",
+    "field_library_count": "符合条件：{count} 条，共 {total} 条领域记录", "field_library_truncated": "（仅显示前 {shown} 条；请缩小筛选范围或下载 CSV）",
+    "field_library_summary": "领域概览 ↗", "field_library_classics": "经典文献 APA 7 ↗",
+})
+
 LABELS_ZH = {
     "domains": {
         "Antarctic prokaryotes": "南极原核生物",

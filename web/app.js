@@ -14,6 +14,11 @@
     const entry = (data.taxonomy?.[group] || []).find(item => item.id === id);
     return entry ? (isChinese() ? entry.zh : entry.label) : id;
   };
+  const fieldLibrary = data.field_library || {fields: [], facets: {}, papers: [], members: {}};
+  const fieldPapers = (fieldLibrary.papers || []).map(row => Object.fromEntries((fieldLibrary.paper_columns || []).map((key, index) => [key, row[index]])));
+  const FIELD_LIBRARY_ROW_LIMIT = 400;
+  const fieldName = field => isChinese() ? field.zh : field.label;
+  const facetName = id => (isChinese() ? fieldLibrary.facets?.[id]?.zh : fieldLibrary.facets?.[id]?.label) || id;
   const claimsBySource = new Map();
   data.claims.forEach(claim => {
     if (!claimsBySource.has(claim.source_id)) claimsBySource.set(claim.source_id, []);
@@ -37,6 +42,7 @@
     "activeFilterChips", "clearAllFilters", "openCommand", "commandScrim", "commandDialog",
     "commandInput", "commandResults", "commandPreview",
     "libraryCollection", "librarySearch", "libraryCompartment", "libraryTopic", "librarySite", "libraryPriority", "libraryReview", "libraryCount", "libraryRows", "libraryWindow", "libraryTitle", "libraryDownload", "libraryReviewExport", "libraryProfiles", "libraryRefs",
+    "fieldLibraryPanel", "fieldLibraryField", "fieldLibrarySearch", "fieldLibraryTier", "fieldLibraryFacet", "fieldLibraryStatus", "fieldLibrarySort", "fieldLibraryRows", "fieldLibraryCount", "fieldLibraryWindow", "fieldLibraryAsOf",
   ];
   const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
@@ -165,6 +171,7 @@
     applyStaticTranslations();
     populateControls();
     render();
+    renderFieldLibrary();
     if (state.commandOpen) renderCommand();
   }
 
@@ -217,6 +224,10 @@
     replaceOptions(els.libraryPriority, [[t("all_priorities"), ""], [t("microbial_priority"), "microbial"], [t("context_priority"), "context"]]);
     replaceOptions(els.libraryCollection, ["scs-cold-seeps", "global-cold-seeps"].map(id => [taxonomyLabel("collections", id), id]));
     replaceOptions(els.libraryReview, [[t("all_review_statuses"), ""], ...["curated", "awaiting_source_review", "awaiting_source_text", "screened_context", "excluded", "linked_notice", "version_check"].map(status => [t("review_" + status), status])]);
+    replaceOptions(els.fieldLibraryField, fieldLibrary.fields.map(field => [`${fieldName(field)} (${field.counts.recent + field.counts.classic + field.counts.baseline})`, field.id]));
+    replaceOptions(els.fieldLibraryTier, [[t("all_tiers"), ""], ...["classic", "foundation", "recent", "baseline"].map(tier => [t("tier_" + tier), tier])]);
+    replaceOptions(els.fieldLibraryStatus, [[t("all_review_statuses"), ""], ...["curated", "screened", "awaiting_screening"].map(status => [t("field_status_" + status), status])]);
+    replaceOptions(els.fieldLibrarySort, [[t("sort_citations"), "citations"], [t("sort_local"), "local"], [t("sort_newest"), "newest"], [t("sort_oldest"), "oldest"]]);
     replaceOptions(els.domainFilter, [
       [t("all_areas"), ""],
       ...data.domains.map(domain => [mappedLabel("domains", domain), domain]),
@@ -262,7 +273,7 @@
     els.statClaims.textContent = data.claims.filter(claim => sourceIds.has(claim.source_id)).length;
     els.statRecent.textContent = sources.filter(source => source.year >= 2024).length;
     const seepCount = data.cold_seep_library?.papers?.length || 0;
-    const polarCount = data.candidate_summary.count || 0;
+    const polarCount = data.stats.polar_discovery_records ?? data.candidate_summary.count ?? 0;
     els.statCandidates.textContent = data.cold_seep_libraries?.[els.collectionFilter.value]?.papers.length ?? (els.collectionFilter.value === "polar" ? polarCount : data.stats.discovery_records ?? seepCount + polarCount);
   }
 
@@ -714,6 +725,69 @@
     }));
   }
 
+  function renderFieldLibrary() {
+    if (!fieldLibrary.fields.length) {
+      els.fieldLibraryPanel.hidden = true;
+      return;
+    }
+    const field = fieldLibrary.fields.find(item => item.id === els.fieldLibraryField.value) || fieldLibrary.fields[0];
+    els.fieldLibraryField.value = field.id;
+    replaceOptions(els.fieldLibraryFacet, [[t("all_facets"), ""], ...field.facets.map(id => [facetName(id), id])]);
+    els.fieldLibraryWindow.textContent = `${field.since} → ${field.until}`;
+    const retrieved = fieldLibrary.retrieved;
+    els.fieldLibraryAsOf.textContent = !retrieved ? fieldLibrary.as_of : retrieved.from === retrieved.to ? retrieved.from : `${retrieved.from} – ${retrieved.to}`;
+    const query = els.fieldLibrarySearch.value.trim().toLowerCase();
+    const tier = els.fieldLibraryTier.value;
+    const facet = els.fieldLibraryFacet.value;
+    const status = els.fieldLibraryStatus.value;
+    const members = fieldLibrary.members[field.id] || [];
+    const rows = members.map(([paper, tierValue, rank, facets, local]) => ({...fieldPapers[paper], tier: tierValue, rank, facets, local: local || 0}))
+      .filter(row => (!tier || row.tier === tier) && (!facet || row.facets.includes(facet)) && (!status || row.status === status)
+        && (!query || [row.title, row.doi, row.author, row.journal, String(row.year)].join(" ").toLowerCase().includes(query)));
+    const byCitations = (a, b) => (b.citations ?? -1) - (a.citations ?? -1) || String(b.published).localeCompare(String(a.published));
+    const sorters = {
+      citations: byCitations,
+      local: (a, b) => b.local - a.local || byCitations(a, b),
+      newest: (a, b) => String(b.published).localeCompare(String(a.published)) || byCitations(a, b),
+      oldest: (a, b) => String(a.published).localeCompare(String(b.published)) || byCitations(a, b),
+    };
+    rows.sort(sorters[els.fieldLibrarySort.value] || byCitations);
+    const shown = rows.slice(0, FIELD_LIBRARY_ROW_LIMIT);
+    els.fieldLibraryCount.textContent = t("field_library_count", {count: rows.length, total: members.length})
+      + (rows.length > shown.length ? " " + t("field_library_truncated", {shown: shown.length}) : "");
+    els.fieldLibraryRows.innerHTML = shown.length ? shown.map(row => {
+      const curated = row.status === "curated" && row.source_id && sourceById.has(row.source_id);
+      const statusContent = curated
+        ? `<button class="button" data-field-source="${escapeHTML(row.source_id)}">${escapeHTML(t("view_evidence"))}</button>`
+        : `<span class="library-pending">${escapeHTML(t("field_status_" + row.status))}</span>`;
+      const author = row.author ? escapeHTML(row.author) + " · " : "";
+      return `<tr><td>${escapeHTML(row.published || row.year)}${row.stage === "preprint" ? `<br><span class="tag">${escapeHTML(t("preprint"))}</span>` : ""}</td>`
+        + `<td><a href="https://doi.org/${escapeHTML(row.doi)}" target="_blank" rel="noopener" lang="en">${escapeHTML(row.title)}</a><div class="library-meta" lang="en">${author}${escapeHTML(row.journal)}<br>${escapeHTML(row.doi)}</div></td>`
+        + `<td><span class="tag tier-${escapeHTML(row.tier)}">${escapeHTML(t("tier_" + row.tier))}</span>${row.rank ? `<div class="library-meta">#${row.rank}</div>` : ""}</td>`
+        + `<td class="numeric">${row.citations ?? "—"}${row.local ? `<div class="library-meta">${escapeHTML(t("field_library_local", {count: row.local}))}</div>` : ""}</td><td>${statusContent}</td></tr>`;
+    }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
+    els.fieldLibraryRows.querySelectorAll("[data-field-source]").forEach(button => button.addEventListener("click", () => {
+      reset();
+      state.selectedSource = button.dataset.fieldSource;
+      render();
+      document.querySelector(".detail").scrollIntoView({behavior: "smooth", block: "start"});
+    }));
+  }
+
+  function syncFieldLibrary() {
+    // Follow the main collection and literature-area filters when they name a field.
+    const domainField = fieldLibrary.fields.find(field => (field.label === els.domainFilter.value) || (els.domainFilter.value && field.id === els.domainFilter.value.toLowerCase().replaceAll(" ", "-")));
+    const collection = els.collectionFilter.value;
+    const current = fieldLibrary.fields.find(field => field.id === els.fieldLibraryField.value);
+    const target = domainField
+      || (collection && current?.collection !== collection ? fieldLibrary.fields.find(field => field.collection === collection) : null);
+    if (target && target.id !== els.fieldLibraryField.value) {
+      els.fieldLibraryField.value = target.id;
+      els.fieldLibraryFacet.value = "";
+      renderFieldLibrary();
+    }
+  }
+
   function commandPreview(source) {
     if (!source) {
       els.commandPreview.innerHTML = `<div class="command-section-label">${escapeHTML(t("command_preview"))}</div><p>${escapeHTML(t("command_initial"))}</p>`;
@@ -817,10 +891,15 @@
       state.selectedSource = null;
       if (control === els.collectionFilter && ["scs-cold-seeps", "global-cold-seeps"].includes(control.value)) els.libraryCollection.value = control.value;
       render();
+      if (control === els.collectionFilter || control === els.domainFilter) syncFieldLibrary();
     });
   });
   [els.libraryCollection, els.librarySearch, els.libraryCompartment, els.libraryTopic, els.librarySite, els.libraryPriority, els.libraryReview].forEach(control => {
     control.addEventListener(control === els.librarySearch ? "input" : "change", renderLibrary);
+  });
+  els.fieldLibraryField.addEventListener("change", () => { els.fieldLibraryFacet.value = ""; renderFieldLibrary(); });
+  [els.fieldLibrarySearch, els.fieldLibraryTier, els.fieldLibraryFacet, els.fieldLibraryStatus, els.fieldLibrarySort].forEach(control => {
+    control.addEventListener(control === els.fieldLibrarySearch ? "input" : "change", renderFieldLibrary);
   });
   els.resetFilters.addEventListener("click", reset);
   els.clearAllFilters.addEventListener("click", reset);
@@ -860,7 +939,11 @@
   if ((data.taxonomy?.collections || []).some(item => item.id === startupCollection)) els.collectionFilter.value = startupCollection;
   if (["scs-cold-seeps", "global-cold-seeps"].includes(startupCollection)) els.libraryCollection.value = startupCollection;
   if (startupSource && sourceById.has(startupSource)) state.selectedSource = startupSource;
+  const startupField = startupParameters.get("field");
+  const startupFieldEntry = fieldLibrary.fields.find(field => field.id === startupField) || fieldLibrary.fields.find(field => field.collection === startupCollection);
+  if (startupFieldEntry) els.fieldLibraryField.value = startupFieldEntry.id;
   render();
+  renderFieldLibrary();
   if (startupParameters.get("command") === "1") {
     openCommand();
     const startupQuery = startupParameters.get("q");

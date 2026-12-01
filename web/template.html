@@ -445,6 +445,13 @@
     .library-pending { color: var(--muted); font-size: 10px; }
     .library-footer { padding: 12px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 11px; }
     @media (max-width: 900px) { .library-controls { grid-template-columns: 1fr 1fr; } .library-controls label:first-child { grid-column: 1 / -1; } }
+    .field-library-controls { grid-template-columns: minmax(190px, 1.4fr) minmax(200px, 1.6fr) repeat(4, minmax(105px, 1fr)); }
+    .tag.tier-classic { color: var(--warning); }
+    .tag.tier-foundation { color: var(--euk); }
+    .tag.tier-recent { color: var(--prok); }
+    .tag.tier-baseline { color: var(--muted); }
+    .library-table td.numeric { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    @media (max-width: 900px) { .field-library-controls { grid-template-columns: 1fr 1fr; } }
     .dialog-scrim { position: fixed; inset: 0; z-index: 30; border: 0; background: rgba(0, 0, 0, .58); backdrop-filter: blur(5px); cursor: default; }
     .command-dialog {
       position: fixed;
@@ -655,6 +662,21 @@
         </div>
         <div class="library-table-wrap"><table class="library-table"><thead><tr><th data-i18n="published">Published</th><th data-i18n="paper">Paper</th><th data-i18n="compartment">Compartment</th><th data-i18n="topic">Topic</th><th data-i18n="source_review">Source review</th></tr></thead><tbody id="libraryRows"></tbody></table></div>
         <div class="library-footer"><span id="libraryCount" role="status" aria-live="polite"></span><a id="libraryReviewExport" href="cold-seep-review-summary.md" data-i18n="review_ledger">Review ledger ↗</a><a id="libraryProfiles" href="cold-seep-evidence-profiles.md" data-i18n="profile_export">Evidence profiles ↗</a><a id="libraryRefs" href="../references/cold-seep-curated-apa7.md" data-i18n="apa_references">APA 7 references ↗</a><a href="../article/cold-seep-discussion-comparisons.md" data-i18n="discussion_guide">Discussion comparisons ↗</a></div>
+      </section>
+
+      <section class="panel library-panel" id="fieldLibraryPanel" aria-labelledby="fieldLibraryTitle">
+        <div class="panel-header"><div><h2 id="fieldLibraryTitle" data-i18n="field_library_title">Field literature: recent and classic</h2><p><span data-i18n="field_library_window">Recent window</span> · <span id="fieldLibraryWindow"></span> · <span data-i18n="field_library_as_of">Citations retrieved</span> <span id="fieldLibraryAsOf"></span></p></div><a id="fieldLibraryDownload" class="link-button" href="field-literature.csv" download data-i18n="download_field_library">Download field library ↓</a></div>
+        <p class="library-intro" data-i18n="field_library_note">Every field lists recent works from its rolling window, highly cited classics published before it, and foundations: older works the field's recent papers rely on whose titles do not name its region. Records are discovery candidates, not evidence; citation counts are Crossref counts used for ranking only. Open a curated profile for checked findings.</p>
+        <div class="library-controls field-library-controls">
+          <label><span data-i18n="field_label">Field</span><select id="fieldLibraryField"></select></label>
+          <label><span data-i18n="search_label">Search literature</span><input type="search" id="fieldLibrarySearch" data-i18n-placeholder="field_library_search" placeholder="Title, DOI, author, or journal…"></label>
+          <label><span data-i18n="tier_label">Tier</span><select id="fieldLibraryTier"></select></label>
+          <label><span data-i18n="facet_label">Theme</span><select id="fieldLibraryFacet"></select></label>
+          <label><span data-i18n="status_label">Status</span><select id="fieldLibraryStatus"></select></label>
+          <label><span data-i18n="sort_label">Sort</span><select id="fieldLibrarySort"></select></label>
+        </div>
+        <div class="library-table-wrap"><table class="library-table"><thead><tr><th data-i18n="published">Published</th><th data-i18n="paper">Paper</th><th data-i18n="tier_label">Tier</th><th data-i18n="citations_label">Citations</th><th data-i18n="status_label">Status</th></tr></thead><tbody id="fieldLibraryRows"></tbody></table></div>
+        <div class="library-footer"><span id="fieldLibraryCount" role="status" aria-live="polite"></span><a href="field-literature-summary.md" data-i18n="field_library_summary">Field summary ↗</a><a href="../references/field-classics-apa7.md" data-i18n="field_library_classics">Classics, APA 7 ↗</a></div>
       </section>
 
       <footer class="footer">

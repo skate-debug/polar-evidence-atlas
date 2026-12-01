@@ -1,6 +1,6 @@
-.PHONY: all build validate metadata candidate-metadata update update-cold-seeps update-global-cold-seeps update-arctic-voyages global-cold-seep-report arctic-voyage-report cold-seep-inventory cold-seep-references cold-seep-review-report update-dry-run review-report translations translation-check public-snapshot public-check refresh serve clean
+.PHONY: all build validate metadata candidate-metadata update update-cold-seeps update-global-cold-seeps update-arctic-voyages update-field-library field-library-report global-cold-seep-report arctic-voyage-report cold-seep-inventory cold-seep-references cold-seep-review-report update-dry-run review-report translations translation-check public-snapshot public-check refresh serve clean
 
-all: validate build review-report cold-seep-inventory cold-seep-references cold-seep-review-report global-cold-seep-report arctic-voyage-report
+all: validate build review-report cold-seep-inventory cold-seep-references cold-seep-review-report global-cold-seep-report arctic-voyage-report field-library-report
 
 validate:
 	python3 scripts/validate.py
@@ -41,6 +41,14 @@ update-arctic-voyages:
 
 update-global-cold-seeps:
 	python3 scripts/update_global_cold_seep_candidates.py
+
+# Two-tier field library: recent works plus highly cited classics (network).
+update-field-library:
+	python3 scripts/update_field_library.py
+
+# Regenerate field-library CSV, summary and APA classics offline.
+field-library-report:
+	python3 scripts/update_field_library.py --report-only
 
 update-dry-run:
 	python3 scripts/update_candidates.py --since 2024-01-01 --dry-run

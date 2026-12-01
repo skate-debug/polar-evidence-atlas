@@ -79,6 +79,55 @@ evidence check.
 仅阅读摘要时应明确标注；核查相关全文段落不代表已检查全部图表或补充材料。
 未建档记录须保留处理原因和下一步工作，勘误及待核查的预印本版本也应可追溯。
 
+## Field library: recent works and classics / 领域文献库：近期与经典
+
+Every field keeps two discovery tiers in `data/field_library.json`: recent works
+first published inside the field's rolling window, and highly cited classics
+published before it. Edit `config/field_literature.json` to change a field's
+queries, scope patterns, `recent_years`, `classic_min_citations` or
+`classic_top_per_query`, then run `make update-field-library` (network) or
+`make field-library-report` (offline exports only). Provider responses are
+cached under `.research-cache/field-library/<as_of>/`; change `as_of` to start
+a fresh dated run.
+
+Classics qualify by query rank or by local citations: `classic_min_local_citations`
+is the number of the field's recent journal records whose Crossref reference
+lists must cite an older work. Cited works that pass the field screen become
+classics; those naming only the field topic, not its region, become the
+`foundation` tier, which skips software, database and method titles
+(`methods_title`). `foundation_topic` can widen the topic for that tier.
+`recent_min_local_citations` adds in-window works the searches missed when they
+pass the field screen. Lowering either threshold below its value in the last
+networked run needs another networked run, because the extra candidates must be
+looked up.
+
+Meeting abstracts, magazine news, proceedings series and supplementary-material
+records are excluded by `exclude_doi` and `notice_title`. When a citation count is
+inflated by mis-matched references, for example an article numbered 1 that
+collects ambiguous "volume, 1" citations, add it to `citation_anomalies` with the
+evidence you checked (such as a sample of unrelated citing papers). The paper
+stays citable, but the inflated count no longer makes it a classic.
+
+A landmark that the bounded search misses, typically because its title lacks
+the field's geography or topic terms, may be added to that field's
+`supplement_dois` after checking that the DOI resolves to the intended work.
+Supplements are labelled `explicit supplement`, keep the citation floor, and
+never bypass curation. Field-library membership is discovery only: promote a
+paper through the collection's own review packets before citing its findings.
+
+每个领域在 `data/field_library.json` 中分两层：滚动窗口内首次发表的近期文献，
+以及窗口之前发表的高被引经典文献。如需调整检索式、范围模式、窗口年限或经典
+引用规则，请修改 `config/field_literature.json`，再运行
+`make update-field-library`（联网）或 `make field-library-report`（仅离线导出）。
+经典文献可经检索排名或领域内引用入选：`classic_min_local_citations` 为须在
+Crossref 参考文献中引用该文献的近期领域期刊记录篇数；通过领域范围筛选者列为经典，
+标题只含领域主题词、不含地理词者列为基础文献（foundation），软件、数据库与方法类
+标题不计入。会议摘要、科普新闻、会议论文集与
+补充材料记录不予收录；若引用次数因参考文献误匹配而虚高，请连同核查依据记入
+`citation_anomalies`，该文献不再因虚高引用被列为经典。
+因标题缺少领域地理或主题词而被漏检的里程碑文献，可在核实 DOI 后加入该领域的
+`supplement_dois`；补充文献会被标注，仍须满足引用下限，且不能替代原文核查与建档。
+
 ## Arctic voyage provenance / 北极航次来源
 
 The Arctic-voyage workflow prioritizes the last five years and retains selected

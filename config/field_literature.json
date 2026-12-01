@@ -1,0 +1,650 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-26",
+  "policy": "Field-scoped bounded discovery in two tiers: recent works inside each field's rolling window, and highly cited classics published before it. Records are review candidates only; they never become claims or graph edges automatically. Citation counts are Crossref is-referenced-by-count values as retrieved (the inventory records the retrieval dates), with Europe PMC counts retained for comparison. Abstracts are used transiently for scope screening and are never written to the committed inventory.",
+  "providers": {
+    "europe_pmc": {
+      "page_size": 1000,
+      "classic_depth": 1000,
+      "recent_cap": 3000
+    },
+    "crossref": {
+      "rows": 1000,
+      "types": [
+        "journal-article",
+        "book-chapter",
+        "book",
+        "monograph",
+        "edited-book",
+        "reference-book",
+        "posted-content"
+      ]
+    }
+  },
+  "classic_rule": "Classics and foundations are first published before the field's recent window and have at least classic_min_citations Crossref citations. A classic passes the field scope screen and either ranks within classic_top_per_query among the screened pre-window results of at least one field query, or is cited by at least classic_min_local_citations of the field's recent journal records (Crossref open reference lists). A foundation is cited that often but names only the field topic in its title, not its region: a general work the field relies on. Software, database and method titles are not foundations. Curated sources and explicit supplements older than the window are classics when they meet the citation floor, otherwise baselines. Documented citation-matching artifacts do not count towards the floor.",
+  "citation_anomalies": [
+    {
+      "doi": "10.1038/s41467-020-20314-w",
+      "checked": "2026-11-29",
+      "reason": "Article number 1 of Nature Communications volume 12 attracts mis-matched references (\"Nat. Commun. 12, 1\"); its Crossref (4,686) and Europe PMC (938) counts are inflated."
+    },
+    {
+      "doi": "10.1371/journal.pone.0131080",
+      "checked": "2026-11-29",
+      "reason": "Europe PMC lists about 1,100 citing papers that are topically unrelated (for example animal behaviour, RNA modification and drug-discovery studies), indicating mis-matched references; the Crossref count (2,032) is inflated the same way."
+    },
+    {
+      "doi": "10.1111/j.1574-6941.2006.00060.x",
+      "checked": "2026-11-29",
+      "reason": "Europe PMC's citing papers are topically unrelated (for example insect fertility, fermentation-medium and fungal clock-protein studies), indicating mis-matched references; the Crossref (1,221) and Europe PMC (625) counts are inflated."
+    }
+  ],
+  "patterns": {
+    "arctic": "\\bArctic\\b(?!-like\\b|-related\\b|\\s+(?:char|charr|ground squirrels?|grayling|lamprey|cisco)\\b)|\\bSvalbard|Spitsbergen|Fram Strait|Greenland|Beaufort Sea|Beaufort Gyre|Chukchi|Barents|Laptev|Kara Sea|East Siberian|Siberian? (?:Arctic|shelf|permafrost|tundra)|Alaskan? (?:Arctic|North Slope|tundra|permafrost)|North Slope of Alaska|northern circumpolar|circumpolar permafrost|northern permafrost|Arctic-boreal|pan-Arctic|Canada Basin|Canadian Archipelago|Canadian High Arctic|Baffin Bay|Nordic Seas|Kongsfjord|Nunavut|Bering (?:Sea|Strait)|Eurasian Basin|Amerasia|Makarov Basin|Lomonosov|Gakkel|Yermak|Lena (?:River|Delta)|Mackenzie (?:River|Delta|shelf)|North Pole|Nares Strait|Lincoln Sea|Franz Josef|Novaya Zemlya|Severnaya Zemlya|Transpolar Drift|MOSAiC|Ny-[AÅ]lesund|Toolik|Barrow, Alaska|Utqia[gġ]vik|Disko Bay|Young Sound|Zackenberg",
+    "antarctic": "Antarctic|Antarctica|Southern Ocean|Ross Sea|Ross Ice Shelf|Weddell|McMurdo|Amundsen Sea|Bellingshausen|Drake Passage|Prydz|Scotia Sea|South Georgia|South Shetland|King George Island|Kerguelen|Lake Vostok|\\bVostok\\b|Dry Valleys|Signy Island|Marguerite Bay|Larsen [ABC]|Larsen Ice|Filchner|Ronne|Pine Island|Thwaites|Totten|Dome (?:C|Fuji|A|Argus)|Lake Whillans|Wilkes Land|Ad[eé]lie Land|Terre Ad[eé]lie|Ace Lake|Organic Lake|Vestfold Hills|Rothera|Palmer Station|Circumpolar Current|EPICA",
+    "scs": "South China Sea|\\bSCS\\b|Haima|Formosa Ridge|\\bSite F\\b|\\bF[- ]site|Jiaolong|Dongsha|Shenhu|Qiongdongnan|Wenhai|Lingshui|Haiyang ?4|Pearl River Mouth Basin|Xisha|Taixinan|south(?:west|western)? (?:of )?Taiwan|SW Taiwan|offshore Taiwan|Liwan|Baiyun Sag|Yinggehai|Jiulong methane reef",
+    "virus": "virus|viral|virom|viriom|(?<![a-z])(?:bacterio|pro|viro|cyano|myco)?phages?\\b|virophage|virion|VLPs?\\b|lysogen|influenza",
+    "prokaryote": "bacteri|archae|prokaryot|microb|micro-?organism|metagenom|16S|cyanobacteri|nitrif|methanogen|methanotroph|diazotroph|SAR11|Thaumarchae|Nitrosopumilus|Polaribacter|Psychrobacter|psychrophil|Colwellia|Shewanella|actinobacteri|proteobacteri|bacterioplankton",
+    "eukaryote": "eukaryot|phytoplankton|protist|diatom|dinoflagell|ciliat|haptophyte|Phaeocystis|coccolith|picoeukaryot|nanoflagell|flagellate|\\bfung|yeast|\\balga|algal|ice algae|snow algae|foraminifer|radiolar|zooplankton|copepod|Calanus|\\bkrill|Euphausia|benthic|benthos|macrofauna|meiofauna|sponge|choanoflagell|Micromonas|chlorophyte|cryptophyte|metabarcod|18S|plankton|pteropod|\\bsalps?\\b|amphipod|jellyfish|gelatinous|ctenophor|appendicularia|larvacean|chaetognath|mysid|ostracod|polychaete|bivalve|echinoderm|sea stars?|sea urchins?|ophiuroid|holothur|cnidaria|bryozoa|ascidian|tunicate|nematode|invertebrate|icefish|notothenioid|polar cod|Boreogadus|Dissostichus|toothfish",
+    "earth_system": "sea ice|sea-ice|ice sheet|ice shelf|ice shelves|glacier|iceberg|ice core|ice-core|permafrost|circulation|current|water mass|overturning|halocline|Atlantic Water|Bottom Water|polynya|fronts?\\b|mixing|stratification|freshwater|hydrograph|ocean heat|warming|climate|sea level|tectonic|geolog|geochem|geochron|basin|ridge|rift|bathymetr|seafloor|sediment|isotop|carbon|CO2|carbonate|acidification|alkalinity|nutrient|nitrate|nitrogen|phosph|silic|\\biron\\b|trace metal|manganese|primary production|productivity|export|biological pump|river|runoff|discharge|erosion|mercury|methane|hydrothermal|subglacial|meltwater|amplification|Annular Mode|oscillation|mass balance|mass loss|upwelling|eddy|eddies|gyre|deglacia|glacial|paleo|palaeo|Holocene|Pleistocene|Eocene|Miocene|volcan|magmat|crust|mantle|geophysic|seismic|ozone|ice loss|ice mass|ice volume|ice thickness|ice flow|ice velocit|ice discharge|ice dynamics|grounding line|calving|surface mass balance|\\bfirn\\b|snow cover|snowfall|albedo|atmospheric circulation|cyclones?|westerlies|sea surface temperature|air temperature|surface temperature|heat flux|cryospher",
+    "seep": "seeps?\\b|seepage|mud volcano|pockmark|gas hydrate|methane hydrate|hydrate ridge|hydrate-bearing|anaerobic (?:oxidation of methane|methane oxidation)|\\bAOM\\b|ANME|methanotroph|chemosynthe|brine pool|asphalt volcano|gas flare|methane plume|bubble plume|cold vent|hydrocarbon vent|seabed methane|seafloor methane|submarine methane|methane-derived|sulfate[- ]methane transition|sulphate[- ]methane transition|\\bSMTZ\\b",
+    "marine_context": "marine|ocean|\\bsea\\b|seafloor|seabed|sediment|seawater|deep-sea|continental margin|slope|shelf|seep|hydrate|consorti|syntroph|ANME|archae",
+    "seep_context": "seep|hydrate|methane|chemosynth|mud volcano|pockmark|authigenic carbonate|seep carbonate|methane-derived carbonate|carbonate chimney|carbonate crust|chemoherm|cold vent|gas chimney|ANME|methanotroph|\\bAOM\\b|SMTZ|sulfate[- ]methane|sulphate[- ]methane|bubble|gas flare|BSR|bottom simulating",
+    "exclude_title": "\\b(?:patients?|clinical|hospitals?|COVID|SARS-CoV|cancers?|tumou?rs?|vaccin\\w*|surgery|surgical|obesity|diabetes|psychiatr\\w*|mental health|students?|tourism|tourists?|geopolitic\\w*|governance|legal|treaty|shipping routes?|economics?|economy|nurses?|athletes?|military|soldiers?|crew members?|expeditioners?|wintering personnel|Inuit|human gut|infants?|children|pregnan\\w*|maternal|cohorts?|krill oil|supplementation|dietary supplements?|astronauts?|spaceflight|space analogue studies|catalys\\w*|catalysts?|electrochem\\w*|zeolites?|methanol synthesis|fuel cells?|batter(?:y|ies)|public health|health care|healthcare|working group|participatory|pandemics?|carcinomas?|leuka?emias?|lymphomas?|oncolog\\w*)\\b",
+    "notice_title": "^(?:supplement(?:al|ary) (?:material|information|data)|supporting information|correction|corrigendum|erratum|errata|retraction|retracted|expression of concern|author correction|publisher correction|addendum|reply to|response to|comment on|editorial|in memoriam|obituary|book review|preface|foreword|front matter|back matter|index)\\b|^(?:a )?correction to\\b",
+    "exclude_doi": "^10\\.5194/(?:egusphere-)?[a-z]+\\d{2,4}-\\d+$|^10\\.1029/\\d{4}eo\\d+$|^10\\.1063/pt\\.|^10\\.1038/d41586-|^10\\.46855/|^10\\.1016/j\\.fos\\.",
+    "methods_title": "\\b(?:software|model description|parameteri[sz]ations?|differential abundance|marker-gene surveys?|estimation|calculations?|MinHash|methods?|\\bdata\\b|datasets?|data sets?|Illumina|MiSeq|HiSeq|high-throughput|sequencing platforms?|at a depth of|metagenome assembl\\w*|genome assembl\\w*|long-read|short-read|gene identification|gene prediction|biomarker discovery|profiling|dereplication|scoring strategy|recovery of genomes|census of|rank normali[sz]ed|phylogenetically consistent|reference (?:database|tree)|taxonomy based on|standardi[sz]ed (?:bacterial )?taxonomy|workflow|framework for|approach(?:es)? for|estimating and mapping|null model|network analysis|machine learning|deep learning|random forest|taxonomic assignment|minimum information|novel tool|a tool|tool to|benchmark\\w*|methods? for|standards? for|guidelines? for|databases?|pipelines?|toolkit|tools? for|search tool|web ?server|re-?analysis|classifiers?|aligners?|sequence alignment|protein alignment|multiple alignment|algorithms?|R package|open-source|primers?|data science|data processing|data assimilation|bioinformatic\\w*|annotation|assembler|binning|quality control|QIIME\\s?2?|mothur|DADA2|SILVA|Greengenes|UPARSE|USEARCH|VSEARCH|PICRUSt2?|FAPROTAX|phyloseq|Kraken\\s?2?|MEGAHIT|metaSPAdes|SPAdes|Prokka|CheckM2?|CheckV|GTDB-Tk|MetaBAT\\s?2?|MaxBin\\s?2?|anvi'?o|VirSorter\\s?2?|vConTACT\\s?2?|VIBRANT|DeepVirFinder|geNomad|iPHoP|HMMER\\s?3?|Pfam|KEGG|eggNOG|InterProScan|CD-HIT|Prodigal|MAFFT|MUSCLE|RAxML|IQ-TREE\\s?2?|FastTree\\s?2?|Bowtie\\s?2?|SAMtools|Trimmomatic|fastp|DESeq2|edgeR|ggplot2|MEGA\\s?\\d+|ARB)\\b",
+    "hydrate_engineering": "gas production|production potential|production performance|production efficiency|production tests?|depressuri[sz]\\w*|huff[- ]and[- ]puff|thermal stimulation|horizontal wells?|vertical wells?|wellbores?|sand production|relative permeability|hydrate exploitation|exploitation of (?:natural )?gas hydrates?|reservoir simulation|CO2[- ](?:CH4 )?replacement|CH4[- ]CO2 (?:replacement|exchange)|hydrate-based|desalination|gas separation|gas storage|storage capacity|flow assurance|pipelines?|surfactants?|(?:kinetic|thermodynamic|hydrate) (?:promoters?|inhibitors?)|anti-agglomerants?|nucleation|(?:formation|dissociation|decomposition|growth) kinetics|kinetics of (?:methane |gas |natural gas |CH4 |CO2 )?hydrates?|kinetic study of (?:methane |gas )?hydrates?|hydrate (?:formation|growth|dissociation|decomposition) rates?|molecular dynamics|molecular simulations?|phase equilibri\\w*|dissociation curve|thermodynamic modell?ing|memory effect|self-preservation|tetrahydrofuran|\\bTHF\\b|\\bSDS\\b|low-field NMR|nuclear magnetic resonance|methane storage|natural gas (?:transport|storage)|promoted by|dissociation pressures?|gas mixtures|energy resources?|energy and environmental applications|shear strength|geomechanic\\w*|replacement of CH4|CH4 replacement|dissociation temperatures?|pore sizes?|anomalous preservation|magnetic resonance imaging|\\bMRI\\b|spontaneous conversion|surface effect|hexagonal ice|hydrate production|test production|pilot production|trial production|co-production|production wells?|commerciali[sz]\\w*|fracture (?:initiation|propagation)|hydraulic fractur\\w*|fracturing|CO2 hydrate sequestration|hydrate sequestration|hydrate technology|triaxial|stress behavio\\w*|oil and gas systems|reservoir stimulation",
+    "human_virus": "\\bhuman\\b|\\bhumans\\b|\\bmen\\b|\\bwomen\\b|eskimos?|indigenous|hepatitis|papillomavirus|herpes|Epstein|\\bHIV\\b|HTLV|sexually|seroreactivity|Gadus morhua|aquaculture|farmed|biotechnology|medicine|rotavirus|norovirus|enterovirus|respiratory|nasopharyngeal",
+    "krill_products": "chitin|chitosan|hydrolysates?|krill (?:meal|powder|peptides?|proteins?)|astaxanthin|phospholipid extraction|fish oil|omega-3|food (?:processing|products?)|shelf life|antioxidant activit",
+    "terrestrial_seepage": "coalbed|\\bcoal\\b|coalfields?|coal seams?|coal reservoirs?|wetlands?|hillslopes?|catchments?|levees?|embankments?|\\bdams?\\b|tailings|landfills?|tunnels?",
+    "natural_products": "anti-?influenza|anti-?viral|derivatives?|amides?|metabolites?|polyketides?|natural products?|spirocycl\\w*|caged"
+  },
+  "facets": {
+    "arctic": {
+      "label": "Arctic",
+      "zh": "北极",
+      "pattern": "@arctic"
+    },
+    "antarctic": {
+      "label": "Antarctic and Southern Ocean",
+      "zh": "南极与南大洋",
+      "pattern": "@antarctic"
+    },
+    "marine": {
+      "label": "Marine water column",
+      "zh": "海洋水体",
+      "pattern": "seawater|water column|pelagic|ocean|marine|plankton|\\bsea\\b|fjord|coastal water|upper ocean|deep water"
+    },
+    "sea-ice": {
+      "label": "Sea ice",
+      "zh": "海冰",
+      "pattern": "sea ice|sea-ice|sympagic|brine|pack ice|fast ice|landfast|ice floe"
+    },
+    "lakes": {
+      "label": "Lakes and ponds",
+      "zh": "湖泊与池塘",
+      "pattern": "\\blakes?\\b|lacustrine|ponds?\\b|meromictic|limnolog"
+    },
+    "soils": {
+      "label": "Soils, permafrost and tundra",
+      "zh": "土壤、冻土与苔原",
+      "pattern": "\\bsoils?\\b|permafrost|tundra|active layer|peat|\\bmoss|lichen|fellfield"
+    },
+    "glacial": {
+      "label": "Glacial, snow and subglacial",
+      "zh": "冰川、积雪与冰下环境",
+      "pattern": "glacier|glacial|subglacial|ice sheet|ice shelf|ice shelves|cryoconite|\\bsnow|supraglacial|englacial|ice core|ice-core|accretion ice|meltwater"
+    },
+    "sediments": {
+      "label": "Sediments and seafloor",
+      "zh": "沉积物与海底",
+      "pattern": "sediment|seafloor|seabed|benthic|benthos|subseafloor|porewater|pore water|hydrothermal|seep|mud volcano"
+    },
+    "host": {
+      "label": "Host-associated",
+      "zh": "宿主相关",
+      "pattern": "\\bhost-associated|holobiont|symbio|\\bgut\\b|microbiome of|penguin|seal|whale|krill|sponge|coral|fish|bird"
+    },
+    "genomics": {
+      "label": "Genomes and metagenomes",
+      "zh": "基因组与宏基因组",
+      "pattern": "genom|metagenom|transcriptom|proteom|metabarcod|amplicon|16S|18S|single-cell|phylogen"
+    },
+    "cultivation": {
+      "label": "Cultivation and physiology",
+      "zh": "培养与生理",
+      "pattern": "isolat|cultur|cultivat|strain|sp\\. nov|gen\\. nov|psychrophil|cold-adapted|cold adaptation|enzyme|physiolog|growth"
+    },
+    "biogeochemistry": {
+      "label": "Biogeochemical cycling",
+      "zh": "生物地球化学循环",
+      "pattern": "carbon|nitrogen|nitrif|denitrif|sulfur|sulphur|methane|iron|phosph|nutrient|biogeochem|fixation|respiration|production"
+    },
+    "sea-ice-climate": {
+      "label": "Sea ice and climate",
+      "zh": "海冰与气候",
+      "pattern": "sea ice|sea-ice|amplification|warming|climate|Annular Mode|oscillation|atmospher|weather"
+    },
+    "ice-sheets": {
+      "label": "Ice sheets, shelves and glaciers",
+      "zh": "冰盖、冰架与冰川",
+      "pattern": "ice sheet|ice shelf|ice shelves|glacier|iceberg|mass balance|mass loss|sea level|grounding line|basal melt|subglacial"
+    },
+    "circulation": {
+      "label": "Ocean circulation and water masses",
+      "zh": "海洋环流与水团",
+      "pattern": "circulation|current|water mass|overturning|halocline|Atlantic Water|Bottom Water|polynya|fronts?\\b|upwelling|eddy|eddies|gyre|mixing|stratification|transport|inflow|outflow|freshwater content"
+    },
+    "nutrients": {
+      "label": "Nutrients and productivity",
+      "zh": "营养盐与生产力",
+      "pattern": "nutrient|nitrate|nitrogen|phosph|silic|\\biron\\b|trace metal|manganese|zinc|cobalt|primary production|productivity|chlorophyll|bloom|limitation|fertiliz|fertilis"
+    },
+    "carbon": {
+      "label": "Carbon cycle and ocean chemistry",
+      "zh": "碳循环与海洋化学",
+      "pattern": "carbon|CO2|carbonate|acidification|alkalinity|methane|organic matter|biological pump|export|sink|pCO2"
+    },
+    "geology": {
+      "label": "Geology, tectonics and geophysics",
+      "zh": "地质、构造与地球物理",
+      "pattern": "tectonic|geolog|geochron|basin|ridge|rift|bathymetr|seafloor|crust|mantle|magmat|volcan|seismic|geophysic|craton|orogen|petrolog|mineral|hydrothermal"
+    },
+    "paleoclimate": {
+      "label": "Paleoclimate and ice cores",
+      "zh": "古气候与冰芯",
+      "pattern": "ice core|ice-core|paleo|palaeo|glacial-interglacial|deglacia|Holocene|Pleistocene|Eocene|Miocene|Pliocene|Last Glacial|interglacial|EPICA|Vostok|NGRIP|GISP|GRIP"
+    },
+    "land-ocean": {
+      "label": "Rivers, permafrost and coasts",
+      "zh": "河流、冻土与海岸",
+      "pattern": "river|runoff|discharge|delta|estuar|coastal erosion|permafrost|terrigenous|terrestrial|watershed"
+    },
+    "seep-methane": {
+      "label": "Methane cycling and AOM",
+      "zh": "甲烷循环与厌氧甲烷氧化",
+      "pattern": "methan|ANME|\\bAOM\\b|methanotroph|methanogen"
+    },
+    "seep-sulfur": {
+      "label": "Sulfur cycling and syntrophy",
+      "zh": "硫循环与互营",
+      "pattern": "sulf|sulph|syntroph|Desulfo|Beggiatoa"
+    },
+    "seep-symbiosis": {
+      "label": "Fauna and chemosynthetic symbioses",
+      "zh": "动物与化能合成共生",
+      "pattern": "symbio|holobiont|mussel|Bathymodiolus|clam|Calyptogena|vesicomyid|tubeworm|siboglinid|Lamellibrachia|fauna|megafauna|macrofauna|meiofauna|community structure|biodiversity"
+    },
+    "seep-geochemistry": {
+      "label": "Geochemistry, carbonates and hydrates",
+      "zh": "地球化学、碳酸盐与水合物",
+      "pattern": "geochem|isotop|carbonate|hydrate|porewater|pore water|fluid|flux|biomarker|lipid|authigenic|barite|chimney"
+    },
+    "seep-water": {
+      "label": "Water column and plumes",
+      "zh": "水体与羽流",
+      "pattern": "water column|bottom water|plume|bubble|seawater|flare|dissolved methane|aerobic methane"
+    },
+    "seep-microbes": {
+      "label": "Microbial communities and genomes",
+      "zh": "微生物群落与基因组",
+      "pattern": "microb|bacteri|archae|metagenom|genom|16S|community|communities|virus|viral|fung|protist"
+    }
+  },
+  "fields": [
+    {
+      "id": "antarctic-viruses",
+      "label": "Antarctic viruses",
+      "zh": "南极病毒",
+      "collection": "polar",
+      "curated_domains": [
+        "Antarctic viruses"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 30,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 4,
+      "recent_min_local_citations": 3,
+      "geography": "@antarctic",
+      "topic": "@virus",
+      "facets": [
+        "marine",
+        "sea-ice",
+        "lakes",
+        "soils",
+        "glacial",
+        "sediments",
+        "host",
+        "genomics"
+      ],
+      "europe_pmc": [
+        {
+          "id": "ant-virus-environment",
+          "query": "(TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\" OR TITLE_ABS:\"Ross Sea\" OR TITLE_ABS:\"Weddell Sea\" OR TITLE_ABS:McMurdo OR TITLE_ABS:subantarctic OR TITLE_ABS:\"sub-Antarctic\") AND (TITLE_ABS:virus* OR TITLE_ABS:viral OR TITLE_ABS:virome* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:virophage* OR TITLE_ABS:prophage* OR TITLE_ABS:influenza) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:COVID* OR TITLE_ABS:\"SARS-CoV-2\" OR TITLE_ABS:cancer)"
+        }
+      ],
+      "crossref": [
+        "Antarctic virus",
+        "Antarctic viruses metagenomics",
+        "Southern Ocean viruses",
+        "Antarctic lake virus virophage",
+        "Antarctic bacteriophage",
+        "Antarctic soil virome",
+        "Antarctic sea ice viruses",
+        "Antarctic avian influenza virus",
+        "Southern Ocean viral lysis bacterioplankton",
+        "Antarctic giant virus"
+      ],
+      "exclude": "antivir\\w*|virucid\\w*|glycosides?|terpen\\w*|nanoparticles?|polysaccharides?|immune responses?|human subjects|derived fung\\w*|fung\\w*-derived|secondary metabolites?|alkaloids?|chrodrimanin\\w*|@human_virus|@natural_products"
+    },
+    {
+      "id": "arctic-viruses",
+      "label": "Arctic viruses",
+      "zh": "北极病毒",
+      "collection": "polar",
+      "curated_domains": [
+        "Arctic viruses"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 30,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 4,
+      "recent_min_local_citations": 3,
+      "geography": "@arctic",
+      "topic": "@virus",
+      "facets": [
+        "marine",
+        "sea-ice",
+        "lakes",
+        "soils",
+        "glacial",
+        "sediments",
+        "host",
+        "genomics"
+      ],
+      "europe_pmc": [
+        {
+          "id": "arc-virus-environment",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:\"Fram Strait\" OR TITLE_ABS:Svalbard OR TITLE_ABS:Spitsbergen OR TITLE_ABS:\"Beaufort Sea\" OR TITLE_ABS:Chukchi OR TITLE_ABS:\"Barents Sea\" OR TITLE_ABS:Laptev OR TITLE_ABS:\"Canada Basin\" OR TITLE_ABS:\"Baffin Bay\" OR TITLE_ABS:Greenland OR TITLE_ABS:\"Kara Sea\" OR TITLE_ABS:\"Siberian permafrost\" OR TITLE_ABS:\"Arctic permafrost\") AND (TITLE_ABS:virus* OR TITLE_ABS:viral OR TITLE_ABS:virome* OR TITLE_ABS:phage* OR TITLE_ABS:bacteriophage* OR TITLE_ABS:virophage* OR TITLE_ABS:prophage* OR TITLE_ABS:influenza) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:COVID* OR TITLE_ABS:\"SARS-CoV-2\" OR TITLE_ABS:cancer)"
+        }
+      ],
+      "crossref": [
+        "Arctic virus",
+        "Arctic Ocean viruses",
+        "Arctic sea ice viruses",
+        "Arctic bacteriophage",
+        "Arctic permafrost virus",
+        "Siberian permafrost giant virus",
+        "Svalbard glacier viruses cryoconite",
+        "Greenland ice sheet viruses",
+        "Arctic avian influenza virus",
+        "Arctic fox rabies virus",
+        "Arctic marine virome metagenomics"
+      ],
+      "exclude": "antivir\\w*|virucid\\w*|glycosides?|terpen\\w*|nanoparticles?|polysaccharides?|immune responses?|human subjects|derived fung\\w*|fung\\w*-derived|secondary metabolites?|alkaloids?|chrodrimanin\\w*|@human_virus|@natural_products"
+    },
+    {
+      "id": "antarctic-prokaryotes",
+      "label": "Antarctic prokaryotes",
+      "zh": "南极原核生物",
+      "collection": "polar",
+      "curated_domains": [
+        "Antarctic prokaryotes"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 75,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 8,
+      "recent_min_local_citations": 4,
+      "geography": "@antarctic",
+      "topic": "@prokaryote",
+      "facets": [
+        "marine",
+        "sea-ice",
+        "lakes",
+        "soils",
+        "glacial",
+        "sediments",
+        "host",
+        "genomics",
+        "cultivation",
+        "biogeochemistry"
+      ],
+      "europe_pmc": [
+        {
+          "id": "ant-prok-environment",
+          "query": "(TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\" OR TITLE_ABS:\"Ross Sea\" OR TITLE_ABS:\"Weddell Sea\" OR TITLE_ABS:McMurdo OR TITLE_ABS:subantarctic OR TITLE_ABS:\"sub-Antarctic\") AND (TITLE_ABS:bacteri* OR TITLE_ABS:archaea* OR TITLE_ABS:prokaryot* OR TITLE_ABS:microbial OR TITLE_ABS:microbiome* OR TITLE_ABS:metagenom* OR TITLE_ABS:cyanobacteri* OR TITLE_ABS:bacterioplankton) AND (TITLE_ABS:ocean OR TITLE_ABS:marine OR TITLE_ABS:sea OR TITLE_ABS:seawater OR TITLE_ABS:\"sea ice\" OR TITLE_ABS:lake* OR TITLE_ABS:soil* OR TITLE_ABS:permafrost OR TITLE_ABS:glacier* OR TITLE_ABS:sediment* OR TITLE_ABS:snow OR TITLE_ABS:cryoconite OR TITLE_ABS:subglacial OR TITLE_ABS:\"ice shelf\" OR TITLE_ABS:mat OR TITLE_ABS:mats OR TITLE_ABS:coastal OR TITLE_ABS:water OR TITLE_ABS:\"Dry Valleys\") NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:COVID* OR TITLE_ABS:cancer)"
+        }
+      ],
+      "crossref": [
+        "Antarctic bacteria",
+        "Antarctic archaea",
+        "Southern Ocean bacterioplankton",
+        "Antarctic marine bacterial community",
+        "Antarctic soil bacteria",
+        "Antarctic Dry Valleys microbial communities",
+        "Antarctic lake microbial mats",
+        "Antarctic subglacial lake microbial",
+        "Antarctic sea ice bacteria",
+        "Antarctic cyanobacteria",
+        "Southern Ocean prokaryotes metagenomics",
+        "Antarctic psychrophilic bacterium genome",
+        "Antarctic sediment microbial community",
+        "Antarctic nitrification ammonia-oxidizing archaea"
+      ]
+    },
+    {
+      "id": "arctic-prokaryotes",
+      "label": "Arctic prokaryotes",
+      "zh": "北极原核生物",
+      "collection": "polar",
+      "curated_domains": [
+        "Arctic prokaryotes"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 75,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 8,
+      "recent_min_local_citations": 4,
+      "geography": "@arctic",
+      "topic": "@prokaryote",
+      "facets": [
+        "marine",
+        "sea-ice",
+        "lakes",
+        "soils",
+        "glacial",
+        "sediments",
+        "host",
+        "genomics",
+        "cultivation",
+        "biogeochemistry"
+      ],
+      "europe_pmc": [
+        {
+          "id": "arc-prok-environment",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:\"Fram Strait\" OR TITLE_ABS:Svalbard OR TITLE_ABS:Spitsbergen OR TITLE_ABS:\"Beaufort Sea\" OR TITLE_ABS:Chukchi OR TITLE_ABS:\"Barents Sea\" OR TITLE_ABS:Laptev OR TITLE_ABS:\"Canada Basin\" OR TITLE_ABS:\"Baffin Bay\" OR TITLE_ABS:Greenland OR TITLE_ABS:\"Kara Sea\" OR TITLE_ABS:\"Siberian permafrost\" OR TITLE_ABS:\"Arctic permafrost\") AND (TITLE_ABS:bacteri* OR TITLE_ABS:archaea* OR TITLE_ABS:prokaryot* OR TITLE_ABS:microbial OR TITLE_ABS:microbiome* OR TITLE_ABS:metagenom* OR TITLE_ABS:cyanobacteri* OR TITLE_ABS:bacterioplankton) AND (TITLE_ABS:ocean OR TITLE_ABS:marine OR TITLE_ABS:sea OR TITLE_ABS:seawater OR TITLE_ABS:\"sea ice\" OR TITLE_ABS:lake* OR TITLE_ABS:soil* OR TITLE_ABS:permafrost OR TITLE_ABS:tundra OR TITLE_ABS:glacier* OR TITLE_ABS:sediment* OR TITLE_ABS:snow OR TITLE_ABS:cryoconite OR TITLE_ABS:fjord* OR TITLE_ABS:peat OR TITLE_ABS:coastal OR TITLE_ABS:water) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:COVID* OR TITLE_ABS:cancer)"
+        }
+      ],
+      "crossref": [
+        "Arctic bacteria",
+        "Arctic Ocean bacterioplankton",
+        "Arctic archaea",
+        "Arctic marine bacterial community",
+        "Arctic sea ice bacteria",
+        "Arctic permafrost microbial community",
+        "Arctic soil bacteria",
+        "Arctic tundra soil microbial",
+        "Arctic marine sediment microbial",
+        "Svalbard bacteria",
+        "Greenland ice sheet microbial",
+        "Arctic fjord bacterial community",
+        "Arctic Ocean rare biosphere",
+        "Arctic diazotrophs nitrogen fixation",
+        "Arctic methane-oxidizing bacteria"
+      ]
+    },
+    {
+      "id": "polar-eukaryotes",
+      "label": "Arctic and Antarctic eukaryotes",
+      "zh": "南北极真核生物",
+      "collection": "polar",
+      "curated_domains": [
+        "Polar eukaryotes"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 100,
+      "classic_top_per_query": 30,
+      "classic_min_local_citations": 12,
+      "recent_min_local_citations": 6,
+      "geography": "@arctic|@antarctic",
+      "topic": "@eukaryote",
+      "facets": [
+        "arctic",
+        "antarctic",
+        "marine",
+        "sea-ice",
+        "lakes",
+        "soils",
+        "glacial",
+        "sediments",
+        "host",
+        "genomics"
+      ],
+      "europe_pmc": [
+        {
+          "id": "polar-euk-microbial",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\" OR TITLE_ABS:\"Fram Strait\" OR TITLE_ABS:Svalbard OR TITLE_ABS:Greenland OR TITLE_ABS:\"Ross Sea\" OR TITLE_ABS:\"Weddell Sea\" OR TITLE_ABS:\"Beaufort Sea\" OR TITLE_ABS:Chukchi OR TITLE_ABS:\"Barents Sea\") AND (TITLE_ABS:eukaryot* OR TITLE_ABS:phytoplankton OR TITLE_ABS:protist* OR TITLE_ABS:diatom* OR TITLE_ABS:dinoflagellate* OR TITLE_ABS:ciliate* OR TITLE_ABS:haptophyte* OR TITLE_ABS:Phaeocystis OR TITLE_ABS:coccolithophore* OR TITLE_ABS:picoeukaryot* OR TITLE_ABS:microeukaryot* OR TITLE_ABS:fungi OR TITLE_ABS:fungal OR TITLE_ABS:\"ice algae\" OR TITLE_ABS:\"snow algae\" OR TITLE_ABS:foraminifer* OR TITLE_ABS:metabarcoding) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:COVID* OR TITLE_ABS:cancer)"
+        },
+        {
+          "id": "polar-euk-zooplankton-benthos",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\" OR TITLE_ABS:\"Fram Strait\" OR TITLE_ABS:Svalbard OR TITLE_ABS:\"Ross Sea\" OR TITLE_ABS:\"Weddell Sea\" OR TITLE_ABS:\"Barents Sea\") AND (TITLE_ABS:zooplankton OR TITLE_ABS:copepod* OR TITLE_ABS:krill OR TITLE_ABS:Euphausia OR TITLE_ABS:benthic OR TITLE_ABS:benthos OR TITLE_ABS:macrofauna OR TITLE_ABS:sponge*) AND (TITLE_ABS:community OR TITLE_ABS:communities OR TITLE_ABS:diversity OR TITLE_ABS:distribution OR TITLE_ABS:genome* OR TITLE_ABS:abundance OR TITLE_ABS:ecosystem*) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital* OR TITLE_ABS:\"krill oil\" OR TITLE_ABS:supplement*)"
+        }
+      ],
+      "crossref": [
+        "Arctic phytoplankton",
+        "Antarctic phytoplankton",
+        "Southern Ocean phytoplankton bloom",
+        "Arctic sea ice algae",
+        "Antarctic sea ice algae diatoms",
+        "Arctic protists microbial eukaryotes",
+        "Antarctic protists microbial eukaryotes",
+        "polar diatom genome",
+        "Arctic picoeukaryotes Micromonas",
+        "Antarctic fungi",
+        "Arctic fungi",
+        "Antarctic krill",
+        "Arctic zooplankton Calanus copepods",
+        "Antarctic benthic communities",
+        "Arctic benthic communities",
+        "Phaeocystis antarctica",
+        "Arctic under-ice phytoplankton bloom",
+        "Antarctic snow algae",
+        "Greenland ice sheet algae",
+        "Southern Ocean coccolithophores",
+        "Arctic Ocean microbial eukaryotes metabarcoding",
+        "Southern Ocean pteropods ocean acidification",
+        "Antarctic salps",
+        "Arctic amphipods",
+        "Antarctic notothenioid fish",
+        "polar cod Boreogadus saida"
+      ],
+      "exclude": "@krill_products"
+    },
+    {
+      "id": "polar-earth-system",
+      "label": "Polar geography, geology, geochemistry, nutrients and circulation",
+      "zh": "极地地理、地质、地球化学、营养盐与环流",
+      "collection": "polar",
+      "curated_domains": [
+        "Polar Earth system"
+      ],
+      "recent_years": 5,
+      "classic_min_citations": 150,
+      "classic_top_per_query": 25,
+      "classic_min_local_citations": 25,
+      "recent_min_local_citations": 10,
+      "geography": "@arctic|@antarctic",
+      "topic": "@earth_system",
+      "facets": [
+        "arctic",
+        "antarctic",
+        "sea-ice-climate",
+        "ice-sheets",
+        "circulation",
+        "nutrients",
+        "carbon",
+        "geology",
+        "paleoclimate",
+        "land-ocean"
+      ],
+      "europe_pmc": [
+        {
+          "id": "polar-es-nutrients-carbon",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\") AND (TITLE_ABS:nutrient* OR TITLE_ABS:nitrate OR TITLE_ABS:iron OR TITLE_ABS:\"primary production\" OR TITLE_ABS:\"carbon cycle\" OR TITLE_ABS:\"carbon dioxide\" OR TITLE_ABS:CO2 OR TITLE_ABS:acidification OR TITLE_ABS:\"organic carbon\" OR TITLE_ABS:biogeochem*) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital*)"
+        },
+        {
+          "id": "polar-es-ice-ocean-geology",
+          "query": "(TITLE_ABS:Arctic OR TITLE_ABS:Antarctic* OR TITLE_ABS:\"Southern Ocean\" OR TITLE_ABS:Greenland) AND (TITLE_ABS:\"sea ice\" OR TITLE_ABS:\"ice sheet\" OR TITLE_ABS:\"ice shelf\" OR TITLE_ABS:\"ocean circulation\" OR TITLE_ABS:\"water mass\" OR TITLE_ABS:\"bottom water\" OR TITLE_ABS:permafrost OR TITLE_ABS:tectonic* OR TITLE_ABS:geochemi* OR TITLE_ABS:\"ice core\" OR TITLE_ABS:mercury OR TITLE_ABS:methane) NOT (TITLE_ABS:patient* OR TITLE_ABS:clinical OR TITLE_ABS:hospital*)"
+        }
+      ],
+      "crossref": [
+        "Arctic sea ice decline",
+        "Arctic amplification warming",
+        "Arctic Ocean circulation Atlantic Water",
+        "Arctic Ocean halocline freshwater Beaufort Gyre",
+        "Arctic Ocean primary production nutrients",
+        "Arctic Ocean carbon cycle acidification",
+        "Arctic permafrost carbon feedback",
+        "Arctic Ocean tectonics geology",
+        "Gakkel Ridge hydrothermal",
+        "Greenland ice sheet mass loss",
+        "Arctic rivers discharge organic matter",
+        "Arctic Ocean mercury",
+        "East Siberian Arctic Shelf methane",
+        "Greenland ice core climate",
+        "Antarctic Circumpolar Current",
+        "Antarctic Bottom Water formation",
+        "Southern Ocean overturning circulation upwelling",
+        "Southern Ocean iron limitation phytoplankton",
+        "Southern Ocean carbon sink CO2 uptake",
+        "Southern Ocean nutrients silicate nitrate",
+        "Antarctic ice sheet mass balance",
+        "Antarctic ice shelf basal melting",
+        "Antarctic sea ice variability",
+        "Antarctic coastal polynya",
+        "Antarctic subglacial lakes hydrology",
+        "East Antarctica geology tectonics",
+        "Southern Annular Mode",
+        "Antarctic ice core climate record",
+        "Greenland ice core chronology",
+        "Antarctic ice sheet satellite altimetry",
+        "Arctic atmospheric circulation",
+        "Antarctic surface mass balance"
+      ]
+    },
+    {
+      "id": "scs-cold-seeps",
+      "label": "South China Sea cold seeps",
+      "zh": "南海冷泉",
+      "collection": "scs-cold-seeps",
+      "curated_collections": [
+        "scs-cold-seeps"
+      ],
+      "import_inventory": "cold_seep_candidates.json",
+      "recent_years": 10,
+      "classic_min_citations": 30,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 12,
+      "recent_min_local_citations": 4,
+      "geography": "@scs",
+      "topic": "@seep_context",
+      "facets": [
+        "seep-microbes",
+        "seep-methane",
+        "seep-sulfur",
+        "seep-symbiosis",
+        "seep-geochemistry",
+        "seep-water"
+      ],
+      "europe_pmc": [
+        {
+          "id": "scs-named-seep",
+          "query": "(TITLE_ABS:\"South China Sea\" AND (TITLE_ABS:\"cold seep\" OR TITLE_ABS:\"cold seeps\" OR TITLE_ABS:\"methane seep\" OR TITLE_ABS:seepage))"
+        },
+        {
+          "id": "scs-hydrate-microbes",
+          "query": "TITLE_ABS:\"South China Sea\" AND (TITLE_ABS:hydrate OR TITLE_ABS:hydrates) AND (TITLE_ABS:microbial OR TITLE_ABS:microbiome OR TITLE_ABS:metagenomic OR TITLE_ABS:archaea OR TITLE_ABS:bacteria)"
+        },
+        {
+          "id": "scs-named-sites",
+          "query": "(TITLE_ABS:Haima OR TITLE_ABS:\"Site F\" OR TITLE_ABS:\"Formosa Ridge\" OR TITLE_ABS:Jiaolong OR TITLE_ABS:Dongsha OR TITLE_ABS:Qiongdongnan OR TITLE_ABS:Shenhu OR TITLE_ABS:Wenhai OR TITLE_ABS:Lingshui OR TITLE_ABS:\"Haiyang 4\") AND (TITLE_ABS:seep OR TITLE_ABS:seeps OR TITLE_ABS:hydrate OR TITLE_ABS:methane)"
+        }
+      ],
+      "crossref": [
+        "South China Sea cold seep",
+        "Haima cold seep",
+        "Formosa Ridge seep",
+        "South China Sea cold seep microbial community",
+        "South China Sea gas hydrate methane",
+        "South China Sea seep carbonates",
+        "Shenhu gas hydrate",
+        "Dongsha cold seep",
+        "Qiongdongnan Basin seep",
+        "South China Sea anaerobic oxidation of methane",
+        "South China Sea seep mussel symbiont",
+        "southwestern Taiwan methane seep",
+        "Jiulong methane reef",
+        "South China Sea pockmarks methane"
+      ],
+      "exclude": "@hydrate_engineering|@terrestrial_seepage"
+    },
+    {
+      "id": "global-cold-seeps",
+      "label": "Cold seeps across regions",
+      "zh": "全球冷泉比较",
+      "collection": "global-cold-seeps",
+      "curated_collections": [
+        "global-cold-seeps"
+      ],
+      "import_inventory": "global_cold_seep_candidates.json",
+      "recent_years": 10,
+      "classic_min_citations": 75,
+      "classic_top_per_query": 40,
+      "classic_min_local_citations": 12,
+      "recent_min_local_citations": 6,
+      "topic": "@seep",
+      "foundation_topic": "@seep|@seep_context|seabed fluid flow|fluid escape|chemosynthe",
+      "context": "@marine_context",
+      "facets": [
+        "seep-microbes",
+        "seep-methane",
+        "seep-sulfur",
+        "seep-symbiosis",
+        "seep-geochemistry",
+        "seep-water",
+        "arctic",
+        "antarctic"
+      ],
+      "europe_pmc": [
+        {
+          "id": "seep-microbiology",
+          "query": "(TITLE_ABS:\"cold seep\" OR TITLE_ABS:\"cold seeps\" OR TITLE_ABS:\"methane seep\" OR TITLE_ABS:\"methane seeps\" OR TITLE_ABS:\"hydrocarbon seep\" OR TITLE_ABS:\"mud volcano\") AND (TITLE_ABS:microbial OR TITLE_ABS:microbiome OR TITLE_ABS:metagenom* OR TITLE_ABS:archaea OR TITLE_ABS:bacteria OR TITLE_ABS:virus OR TITLE_ABS:fungi OR TITLE_ABS:protist OR TITLE_ABS:symbio*)"
+        },
+        {
+          "id": "marine-aom",
+          "query": "(TITLE_ABS:\"anaerobic oxidation of methane\" OR TITLE_ABS:\"anaerobic methane oxidation\" OR TITLE_ABS:ANME) AND (TITLE_ABS:marine OR TITLE_ABS:sediment* OR TITLE_ABS:seep* OR TITLE_ABS:hydrate* OR TITLE_ABS:ocean OR TITLE_ABS:sea)"
+        },
+        {
+          "id": "seep-fauna-geochemistry",
+          "query": "(TITLE_ABS:\"cold seep\" OR TITLE_ABS:\"cold seeps\" OR TITLE_ABS:\"methane seep\" OR TITLE_ABS:\"methane seeps\" OR TITLE_ABS:\"gas hydrate\") AND (TITLE_ABS:fauna OR TITLE_ABS:communities OR TITLE_ABS:carbonate* OR TITLE_ABS:isotop* OR TITLE_ABS:flux OR TITLE_ABS:geochemi* OR TITLE_ABS:mussel* OR TITLE_ABS:tubeworm*)"
+        }
+      ],
+      "crossref": [
+        "cold seep microbial communities",
+        "methane seep sediments archaea",
+        "anaerobic oxidation of methane marine sediments",
+        "ANME sulfate-reducing bacteria consortia",
+        "chemosynthetic communities cold seeps",
+        "authigenic carbonates methane seep",
+        "gas hydrate methane seepage seafloor",
+        "mud volcano methane microbial",
+        "seep tubeworm symbionts",
+        "Bathymodiolus symbiosis methane",
+        "Gulf of Mexico hydrocarbon seep",
+        "Hydrate Ridge methane",
+        "methane bubble plume water column",
+        "aerobic methane oxidation seep water column",
+        "Arctic cold seep methane",
+        "Hikurangi cold seep",
+        "Mediterranean mud volcano cold seep",
+        "Black Sea methane seep microbial mats",
+        "cold seep viruses",
+        "cold seep fungi"
+      ],
+      "exclude_scs_only": true,
+      "exclude": "@hydrate_engineering|@terrestrial_seepage"
+    }
+  ]
+}

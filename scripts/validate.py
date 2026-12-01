@@ -309,6 +309,95 @@ def main() -> int:
                     if not set(item.get(field, [])) <= {entry['id'] for entry in taxonomy[field]}:
                         errors.append(f"International review {doi} has invalid {field}")
 
+    field_library_path = DATA / "field_library.json"
+    if field_library_path.exists():
+        from update_field_library import TIERS, Patterns, curated_by_field, interval, non_research
+        library = json.loads(field_library_path.read_text(encoding="utf-8"))
+        field_config = json.loads((ROOT / "config" / "field_literature.json").read_text(encoding="utf-8"))
+        configured = {field["id"]: field for field in field_config["fields"]}
+        field_patterns = Patterns(field_config)
+        listed = {field["id"]: field for field in library.get("fields", [])}
+        records = library.get("records", [])
+        if set(listed) - set(configured):
+            errors.append(f"field library lists unconfigured fields: {sorted(set(listed) - set(configured))}")
+        if duplicate_values([item.get("doi") for item in records]):
+            errors.append("field library contains duplicate DOIs")
+
+        def restricted_keys(value, path=""):
+            if isinstance(value, dict):
+                for key, item in value.items():
+                    if key.lower() in {"abstract", "abstracttext", "full_text", "fulltext", "body"}:
+                        yield f"{path}.{key}"
+                    yield from restricted_keys(item, f"{path}.{key}")
+            elif isinstance(value, list):
+                for item in value:
+                    yield from restricted_keys(item, path)
+
+        leaked = list(restricted_keys(library))
+        if leaked:
+            errors.append(f"field library contains abstract or full-text fields: {leaked[:3]}")
+        sources_by_doi = {source["doi"].lower(): source for source in sources}
+        tier_counts = Counter()
+        for record in records:
+            doi = record.get("doi", "")
+            if not re.match(r"^10\.\S+?/\S+$", doi):
+                errors.append(f"field library DOI malformed: {doi}")
+            if not record.get("fields"):
+                errors.append(f"field library record lacks a field membership: {doi}")
+            source = sources_by_doi.get(doi)
+            if (record.get("status") == "curated") != bool(source) or (source and record.get("source_id") != source["id"]):
+                errors.append(f"field library curated join differs from sources.json: {doi}")
+            citations = record.get("citations", {})
+            count = citations.get("crossref") if citations.get("crossref") is not None else (citations.get("europe_pmc") or 0)
+            span = interval(record.get("publication_date", ""))
+            for fid, entry in record.get("fields", {}).items():
+                field = listed.get(fid)
+                if not field:
+                    errors.append(f"field library record {doi} names unknown field {fid}")
+                    continue
+                tier = entry.get("tier")
+                tier_counts[(fid, tier)] += 1
+                editorial = entry.get("basis") == "editorial"
+                if non_research(doi, field_patterns) and not editorial:
+                    errors.append(f"field library {fid} {doi}: meeting abstracts and news series are excluded")
+                if tier not in TIERS:
+                    errors.append(f"field library {fid} {doi}: invalid tier {tier}")
+                elif tier == "recent" and not editorial and not (span and field["since"] <= span[0].isoformat() and span[1].isoformat() <= field["until"]):
+                    errors.append(f"field library {fid} {doi}: recent record outside {field['since']}–{field['until']}")
+                elif tier == "classic":
+                    if not span or span[1].isoformat() >= field["since"]:
+                        errors.append(f"field library {fid} {doi}: classic is not first published before the recent window")
+                    if count < field["classic_min_citations"]:
+                        errors.append(f"field library {fid} {doi}: classic below the citation floor")
+                    if (not editorial and not entry.get("retained_from") and entry.get("query_rank", 10**9) > field["classic_top_per_query"]
+                            and entry.get("local_citations", 0) < field.get("classic_min_local_citations", 10**9)):
+                        errors.append(f"field library {fid} {doi}: classic meets neither the per-query rank nor the local-citation rule")
+                    if record.get("citation_anomaly") and not editorial:
+                        errors.append(f"field library {fid} {doi}: documented citation artifact listed as a classic")
+                    if record.get("publication_stage") == "preprint":
+                        errors.append(f"field library {fid} {doi}: preprints cannot be classics")
+                elif tier == "foundation":
+                    if not span or span[1].isoformat() >= field["since"]:
+                        errors.append(f"field library {fid} {doi}: foundation is not first published before the recent window")
+                    if count < field["classic_min_citations"] or record.get("citation_anomaly"):
+                        errors.append(f"field library {fid} {doi}: foundation below the citation floor")
+                    if entry.get("local_citations", 0) < field.get("classic_min_local_citations", 10**9) or entry.get("basis") != "field citations":
+                        errors.append(f"field library {fid} {doi}: foundation lacks the local-citation basis")
+                    if record.get("publication_stage") == "preprint":
+                        errors.append(f"field library {fid} {doi}: preprints cannot be foundations")
+                elif tier == "baseline" and not ({"curated source", "explicit supplement"} & set(entry.get("provenance", []))):
+                    errors.append(f"field library {fid} {doi}: baselines must be curated sources or explicit supplements")
+        for fid, field in listed.items():
+            expected = {tier: tier_counts.get((fid, tier), 0) for tier in TIERS}
+            if field.get("counts") != expected:
+                errors.append(f"field library {fid} counts {field.get('counts')} differ from records {expected}")
+        collapsed = {(item["field"], item["doi"]) for item in library.get("collapsed_versions", [])}
+        members = {(fid, record["doi"]) for record in records for fid in record.get("fields", {})}
+        for fid, items in curated_by_field([configured[fid] for fid in listed], sources).items():
+            missing = [source["doi"] for source in items if (fid, source["doi"].lower()) not in members | collapsed]
+            if missing:
+                errors.append(f"field library {fid} omits {len(missing)} curated source(s), e.g. {missing[0]}")
+
     candidates = candidates_payload.get("candidates", [])
     archived_candidates = candidate_archive.get("candidates", [])
     reviews = candidate_reviews.get("reviews", [])

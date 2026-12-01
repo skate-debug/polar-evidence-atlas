@@ -19,8 +19,19 @@ body:
         - Antarctic / 南极
         - Bipolar or comparative / 两极或比较研究
         - South China Sea cold seeps / 南海冷泉
+        - Cold seeps in other regions / 其他海域冷泉
     validations:
       required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Literature tier / 文献层级
+      description: Classics are older, highly cited works about the field's region; foundations are general works the field relies on. / 经典文献指针对该区域、仍被广泛引用的较早高被引研究；基础文献指领域依赖的通用研究。
+      options:
+        - Recent work / 近期文献
+        - Highly cited classic / 高被引经典
+        - Foundation the field relies on / 领域基础文献
+        - Not sure / 不确定
   - type: textarea
     id: compartment
     attributes:
