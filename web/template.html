@@ -277,7 +277,8 @@
       transition: background .18s ease, border-color .18s ease, transform .18s ease;
     }
     .button:hover, .link-button:hover { background: var(--surface-3); border-color: var(--border-strong); transform: translateY(-1px); }
-    .button.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .button.primary, .link-button.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .jump-count { margin-left: 6px; opacity: .72; font-variant-numeric: tabular-nums; }
     .button.quiet { background: transparent; color: var(--muted); }
     .stats {
       display: grid;
@@ -607,6 +608,7 @@
           <p class="subtitle" data-i18n="hero_subtitle">Explore polar systems and South China Sea cold seeps. Follow microbial communities from water columns to sediments, with every curated claim linked to its study scope and citation limits.</p>
         </div>
         <nav class="header-actions" aria-label="Project files" data-i18n-aria="project_files">
+          <a class="link-button primary" id="fieldLibraryJump" href="#fieldLibraryPanel"><span data-i18n="jump_field_library">Field literature</span><span class="jump-count" id="fieldLibraryJumpCount"></span></a>
           <a class="link-button" href="../article/polar-earth-systems-introduction.md"><span data-i18n="article_opening">Article opening</span>&nbsp;↗</a>
           <a class="link-button" href="../article/south-china-sea-cold-seep-guide.md"><span data-i18n="cold_seep_guide">Cold-seep guide</span>&nbsp;↗</a>
           <a class="link-button" href="graph.graphml" download><span data-i18n="download_graphml">GraphML</span>&nbsp;↓</a>
@@ -676,7 +678,7 @@
           <label><span data-i18n="sort_label">Sort</span><select id="fieldLibrarySort"></select></label>
         </div>
         <div class="library-table-wrap"><table class="library-table"><thead><tr><th data-i18n="published">Published</th><th data-i18n="paper">Paper</th><th data-i18n="tier_label">Tier</th><th data-i18n="citations_label">Citations</th><th data-i18n="status_label">Status</th></tr></thead><tbody id="fieldLibraryRows"></tbody></table></div>
-        <div class="library-footer"><span id="fieldLibraryCount" role="status" aria-live="polite"></span><a href="field-literature-summary.md" data-i18n="field_library_summary">Field summary ↗</a><a href="../references/field-classics-apa7.md" data-i18n="field_library_classics">Classics, APA 7 ↗</a></div>
+        <div class="library-footer"><span id="fieldLibraryCount" role="status" aria-live="polite"></span><button class="button" id="fieldLibraryMore" type="button" hidden></button><a href="field-literature-summary.md" data-i18n="field_library_summary">Field summary ↗</a><a href="../references/field-classics-apa7.md" data-i18n="field_library_classics">Classics, APA 7 ↗</a></div>
       </section>
 
       <footer class="footer">

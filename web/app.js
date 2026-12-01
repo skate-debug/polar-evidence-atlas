@@ -17,6 +17,8 @@
   const fieldLibrary = data.field_library || {fields: [], facets: {}, papers: [], members: {}};
   const fieldPapers = (fieldLibrary.papers || []).map(row => Object.fromEntries((fieldLibrary.paper_columns || []).map((key, index) => [key, row[index]])));
   const FIELD_LIBRARY_ROW_LIMIT = 400;
+  const FIELD_TIER_ORDER = ["classic", "recent", "foundation", "baseline"];
+  let fieldLibraryLimit = FIELD_LIBRARY_ROW_LIMIT;
   const fieldName = field => isChinese() ? field.zh : field.label;
   const facetName = id => (isChinese() ? fieldLibrary.facets?.[id]?.zh : fieldLibrary.facets?.[id]?.label) || id;
   const claimsBySource = new Map();
@@ -43,6 +45,7 @@
     "commandInput", "commandResults", "commandPreview",
     "libraryCollection", "librarySearch", "libraryCompartment", "libraryTopic", "librarySite", "libraryPriority", "libraryReview", "libraryCount", "libraryRows", "libraryWindow", "libraryTitle", "libraryDownload", "libraryReviewExport", "libraryProfiles", "libraryRefs",
     "fieldLibraryPanel", "fieldLibraryField", "fieldLibrarySearch", "fieldLibraryTier", "fieldLibraryFacet", "fieldLibraryStatus", "fieldLibrarySort", "fieldLibraryRows", "fieldLibraryCount", "fieldLibraryWindow", "fieldLibraryAsOf",
+    "fieldLibraryJump", "fieldLibraryJumpCount", "fieldLibraryMore",
   ];
   const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
@@ -224,10 +227,10 @@
     replaceOptions(els.libraryPriority, [[t("all_priorities"), ""], [t("microbial_priority"), "microbial"], [t("context_priority"), "context"]]);
     replaceOptions(els.libraryCollection, ["scs-cold-seeps", "global-cold-seeps"].map(id => [taxonomyLabel("collections", id), id]));
     replaceOptions(els.libraryReview, [[t("all_review_statuses"), ""], ...["curated", "awaiting_source_review", "awaiting_source_text", "screened_context", "excluded", "linked_notice", "version_check"].map(status => [t("review_" + status), status])]);
-    replaceOptions(els.fieldLibraryField, fieldLibrary.fields.map(field => [`${fieldName(field)} (${field.counts.recent + field.counts.classic + field.counts.baseline})`, field.id]));
+    replaceOptions(els.fieldLibraryField, fieldLibrary.fields.map(field => [`${fieldName(field)} (${FIELD_TIER_ORDER.reduce((sum, tier) => sum + (field.counts[tier] || 0), 0)})`, field.id]));
     replaceOptions(els.fieldLibraryTier, [[t("all_tiers"), ""], ...["classic", "foundation", "recent", "baseline"].map(tier => [t("tier_" + tier), tier])]);
     replaceOptions(els.fieldLibraryStatus, [[t("all_review_statuses"), ""], ...["curated", "screened", "awaiting_screening"].map(status => [t("field_status_" + status), status])]);
-    replaceOptions(els.fieldLibrarySort, [[t("sort_citations"), "citations"], [t("sort_local"), "local"], [t("sort_newest"), "newest"], [t("sort_oldest"), "oldest"]]);
+    replaceOptions(els.fieldLibrarySort, [[t("sort_tier"), "tier"], [t("sort_citations"), "citations"], [t("sort_local"), "local"], [t("sort_newest"), "newest"], [t("sort_oldest"), "oldest"]]);
     replaceOptions(els.domainFilter, [
       [t("all_areas"), ""],
       ...data.domains.map(domain => [mappedLabel("domains", domain), domain]),
@@ -578,7 +581,9 @@
 
   function renderDetail(source) {
     if (!source) {
-      els.detailBody.innerHTML = `<h3>${escapeHTML(t("how_to_read"))}</h3><p class="overview-help">${escapeHTML(t("how_to_read_body"))}</p>
+      const fieldPointer = fieldPapers.length
+        ? `<p class="overview-help">${escapeHTML(t("field_library_pointer", {count: fieldPapers.length.toLocaleString(locale())}))} <a href="#fieldLibraryPanel">${escapeHTML(t("jump_field_library"))}&nbsp;↓</a></p>` : "";
+      els.detailBody.innerHTML = `<h3>${escapeHTML(t("how_to_read"))}</h3><p class="overview-help">${escapeHTML(t("how_to_read_body"))}</p>${fieldPointer}
         <h3>${escapeHTML(t("evidence_classes"))}</h3><div class="legend">
           <div class="legend-row"><span class="dot reported"></span><strong>${escapeHTML(t("reported"))}</strong><span>${escapeHTML(t("reported_definition"))}</span></div>
           <div class="legend-row"><span class="dot inferred"></span><strong>${escapeHTML(t("inferred"))}</strong><span>${escapeHTML(t("inferred_definition"))}</span></div>
@@ -728,8 +733,10 @@
   function renderFieldLibrary() {
     if (!fieldLibrary.fields.length) {
       els.fieldLibraryPanel.hidden = true;
+      els.fieldLibraryJump.hidden = true;
       return;
     }
+    els.fieldLibraryJumpCount.textContent = fieldPapers.length.toLocaleString(locale());
     const field = fieldLibrary.fields.find(item => item.id === els.fieldLibraryField.value) || fieldLibrary.fields[0];
     els.fieldLibraryField.value = field.id;
     replaceOptions(els.fieldLibraryFacet, [[t("all_facets"), ""], ...field.facets.map(id => [facetName(id), id])]);
@@ -745,16 +752,22 @@
       .filter(row => (!tier || row.tier === tier) && (!facet || row.facets.includes(facet)) && (!status || row.status === status)
         && (!query || [row.title, row.doi, row.author, row.journal, String(row.year)].join(" ").toLowerCase().includes(query)));
     const byCitations = (a, b) => (b.citations ?? -1) - (a.citations ?? -1) || String(b.published).localeCompare(String(a.published));
+    const newest = (a, b) => String(b.published).localeCompare(String(a.published)) || byCitations(a, b);
     const sorters = {
+      // Classics and foundations by their field rank, recent works and baselines newest first.
+      tier: (a, b) => FIELD_TIER_ORDER.indexOf(a.tier) - FIELD_TIER_ORDER.indexOf(b.tier)
+        || (a.rank || Infinity) - (b.rank || Infinity) || newest(a, b),
       citations: byCitations,
       local: (a, b) => b.local - a.local || byCitations(a, b),
-      newest: (a, b) => String(b.published).localeCompare(String(a.published)) || byCitations(a, b),
+      newest,
       oldest: (a, b) => String(a.published).localeCompare(String(b.published)) || byCitations(a, b),
     };
-    rows.sort(sorters[els.fieldLibrarySort.value] || byCitations);
-    const shown = rows.slice(0, FIELD_LIBRARY_ROW_LIMIT);
+    rows.sort(sorters[els.fieldLibrarySort.value] || sorters.tier);
+    const shown = rows.slice(0, fieldLibraryLimit);
     els.fieldLibraryCount.textContent = t("field_library_count", {count: rows.length, total: members.length})
       + (rows.length > shown.length ? " " + t("field_library_truncated", {shown: shown.length}) : "");
+    els.fieldLibraryMore.hidden = rows.length <= shown.length;
+    els.fieldLibraryMore.textContent = t("field_library_more", {count: Math.min(rows.length - shown.length, FIELD_LIBRARY_ROW_LIMIT)});
     els.fieldLibraryRows.innerHTML = shown.length ? shown.map(row => {
       const curated = row.status === "curated" && row.source_id && sourceById.has(row.source_id);
       const statusContent = curated
@@ -784,6 +797,7 @@
     if (target && target.id !== els.fieldLibraryField.value) {
       els.fieldLibraryField.value = target.id;
       els.fieldLibraryFacet.value = "";
+      fieldLibraryLimit = FIELD_LIBRARY_ROW_LIMIT;
       renderFieldLibrary();
     }
   }
@@ -897,10 +911,12 @@
   [els.libraryCollection, els.librarySearch, els.libraryCompartment, els.libraryTopic, els.librarySite, els.libraryPriority, els.libraryReview].forEach(control => {
     control.addEventListener(control === els.librarySearch ? "input" : "change", renderLibrary);
   });
-  els.fieldLibraryField.addEventListener("change", () => { els.fieldLibraryFacet.value = ""; renderFieldLibrary(); });
+  const refreshFieldLibrary = () => { fieldLibraryLimit = FIELD_LIBRARY_ROW_LIMIT; renderFieldLibrary(); };
+  els.fieldLibraryField.addEventListener("change", () => { els.fieldLibraryFacet.value = ""; refreshFieldLibrary(); });
   [els.fieldLibrarySearch, els.fieldLibraryTier, els.fieldLibraryFacet, els.fieldLibraryStatus, els.fieldLibrarySort].forEach(control => {
-    control.addEventListener(control === els.fieldLibrarySearch ? "input" : "change", renderFieldLibrary);
+    control.addEventListener(control === els.fieldLibrarySearch ? "input" : "change", refreshFieldLibrary);
   });
+  els.fieldLibraryMore.addEventListener("click", () => { fieldLibraryLimit += FIELD_LIBRARY_ROW_LIMIT; renderFieldLibrary(); });
   els.resetFilters.addEventListener("click", reset);
   els.clearAllFilters.addEventListener("click", reset);
   els.overviewButton.addEventListener("click", () => { state.selectedSource = null; render(); });
@@ -944,6 +960,10 @@
   if (startupFieldEntry) els.fieldLibraryField.value = startupFieldEntry.id;
   render();
   renderFieldLibrary();
+  // A ?field= link asks for that field's library, so open the page there rather than at the graph.
+  if (!state.selectedSource && (fieldLibrary.fields.some(field => field.id === startupField) || location.hash === "#fieldLibraryPanel")) {
+    requestAnimationFrame(() => els.fieldLibraryPanel.scrollIntoView({block: "start"}));
+  }
   if (startupParameters.get("command") === "1") {
     openCommand();
     const startupQuery = startupParameters.get("q");

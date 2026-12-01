@@ -334,8 +334,9 @@ UI_EN.update({
     "citations_label": "Citations", "field_library_search": "Title, DOI, author, or journal…",
     "all_tiers": "All tiers", "tier_classic": "Classic", "tier_foundation": "Foundation", "tier_recent": "Recent", "tier_baseline": "Curated baseline", "all_facets": "All themes",
     "field_status_curated": "Curated evidence", "field_status_screened": "Screened in a ledger", "field_status_awaiting_screening": "Awaiting screening",
-    "sort_citations": "Most cited", "sort_local": "Most cited by recent field papers", "sort_newest": "Newest first", "sort_oldest": "Oldest first",
-    "field_library_local": "cited by {count} recent field papers",
+    "sort_tier": "Classics first", "sort_citations": "Most cited", "sort_local": "Most cited by recent field papers", "sort_newest": "Newest first", "sort_oldest": "Oldest first",
+    "field_library_local": "cited by {count} recent field papers", "field_library_more": "Show {count} more", "jump_field_library": "Field literature",
+    "field_library_pointer": "The field literature table below lists {count} papers across the fields: recent works, classics and foundations. Most are discovery records awaiting review, not evidence.",
     "field_library_count": "{count} of {total} field records", "field_library_truncated": "(first {shown} shown; refine filters or download the CSV)",
     "field_library_summary": "Field summary ↗", "field_library_classics": "Classics, APA 7 ↗",
 })
@@ -346,8 +347,9 @@ UI_ZH.update({
     "citations_label": "被引次数", "field_library_search": "输入标题、DOI、作者或期刊…",
     "all_tiers": "全部层级", "tier_classic": "经典", "tier_foundation": "基础文献", "tier_recent": "近期", "tier_baseline": "已建档基线", "all_facets": "全部主题",
     "field_status_curated": "已建立证据档案", "field_status_screened": "已在核查记录中筛查", "field_status_awaiting_screening": "待筛查",
-    "sort_citations": "被引最多", "sort_local": "近期领域文献引用最多", "sort_newest": "最新优先", "sort_oldest": "最早优先",
-    "field_library_local": "被 {count} 篇近期领域文献引用",
+    "sort_tier": "经典优先", "sort_citations": "被引最多", "sort_local": "近期领域文献引用最多", "sort_newest": "最新优先", "sort_oldest": "最早优先",
+    "field_library_local": "被 {count} 篇近期领域文献引用", "field_library_more": "再显示 {count} 条", "jump_field_library": "领域文献",
+    "field_library_pointer": "下方领域文献表收录各领域共 {count} 篇论文，包括近期文献、经典文献与基础文献；其中多数为待核查的发现记录，不构成证据。",
     "field_library_count": "符合条件：{count} 条，共 {total} 条领域记录", "field_library_truncated": "（仅显示前 {shown} 条；请缩小筛选范围或下载 CSV）",
     "field_library_summary": "领域概览 ↗", "field_library_classics": "经典文献 APA 7 ↗",
 })

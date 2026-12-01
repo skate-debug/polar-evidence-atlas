@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:48:46.948891+00:00",
+  "generated_at": "2026-12-01T09:23:25.736419+00:00",
   "sources": [
     {
       "id": "src:piedade-2024-antarctic-viral-seascape",
@@ -126540,11 +126540,15 @@
         "field_status_curated": "Curated evidence",
         "field_status_screened": "Screened in a ledger",
         "field_status_awaiting_screening": "Awaiting screening",
+        "sort_tier": "Classics first",
         "sort_citations": "Most cited",
         "sort_local": "Most cited by recent field papers",
         "sort_newest": "Newest first",
         "sort_oldest": "Oldest first",
         "field_library_local": "cited by {count} recent field papers",
+        "field_library_more": "Show {count} more",
+        "jump_field_library": "Field literature",
+        "field_library_pointer": "The field literature table below lists {count} papers across the fields: recent works, classics and foundations. Most are discovery records awaiting review, not evidence.",
         "field_library_count": "{count} of {total} field records",
         "field_library_truncated": "(first {shown} shown; refine filters or download the CSV)",
         "field_library_summary": "Field summary ↗",
@@ -126732,11 +126736,15 @@
         "field_status_curated": "已建立证据档案",
         "field_status_screened": "已在核查记录中筛查",
         "field_status_awaiting_screening": "待筛查",
+        "sort_tier": "经典优先",
         "sort_citations": "被引最多",
         "sort_local": "近期领域文献引用最多",
         "sort_newest": "最新优先",
         "sort_oldest": "最早优先",
         "field_library_local": "被 {count} 篇近期领域文献引用",
+        "field_library_more": "再显示 {count} 条",
+        "jump_field_library": "领域文献",
+        "field_library_pointer": "下方领域文献表收录各领域共 {count} 篇论文，包括近期文献、经典文献与基础文献；其中多数为待核查的发现记录，不构成证据。",
         "field_library_count": "符合条件：{count} 条，共 {total} 条领域记录",
         "field_library_truncated": "（仅显示前 {shown} 条；请缩小筛选范围或下载 CSV）",
         "field_library_summary": "领域概览 ↗",
@@ -126825,7 +126833,7 @@
         "Concept": "概念"
       }
     },
-    "generated_at": "2026-11-30T03:44:19.237851+00:00",
+    "generated_at": "2026-12-01T09:23:24.855102+00:00",
     "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
   },
   "taxonomy": {
