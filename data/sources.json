@@ -35706,5 +35706,390 @@
         "global-cold-seeps"
       ]
     }
+  },
+  {
+    "id": "src:fl-greenland-runoff-methane-assembly",
+    "doi": "10.1128/aem.00875-26",
+    "citation_key": "FLGreenlandRunoffMethaneAssembly",
+    "title": "Methane is an important selection factor in microbial community assembly along the Greenland Ice Sheet margin",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Meltwater transect with paired chemistry and microbial community profiles",
+    "study_profile": {
+      "spatial_scope": "Sixteen terrestrial outlets along about 2,000 km of the western Greenland Ice Sheet margin. The study collected runoff, not sea ice or subglacial sediment.",
+      "temporal_scope": "The 2021, 2022 and 2023 summer melt seasons; 26 site-date sampling events before quality exclusions.",
+      "sample_design": "Compare 16S rRNA gene profiles with dissolved methane and other measured meltwater properties; apply distance-based redundancy analysis and phylogenetic null modeling.",
+      "habitats": [
+        "habitat:glacier-fed-freshwater"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Partial distance-based redundancy analysis of the 16S assemblages with measured chemistry and site characteristics.",
+        "iCAMP-based assignment of assembly processes after pooling within-event replicates."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly",
+        "process:subglacial-drainage"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Dissolved methane had the largest test statistic among predictors retained in the reduced assemblage model (F = 8.766, p = .001). The adjusted R² of 0.436 applies to the complete retained predictor set, not methane alone.",
+      "The phylogenetic null model assigned 56.5% of community-pair comparisons to homogeneous selection overall."
+    ],
+    "limitations": [
+      "These are correlations in exported meltwater, not manipulative methane additions, direct sampling of ice-sheet-bed communities, or measurements of methanogenesis and oxidation rates."
+    ],
+    "cite_for": [
+      "A terrestrial cryosphere comparison for separating methane–community associations from measured turnover rates."
+    ],
+    "do_not_overcite": [
+      "These are correlations in exported meltwater, not manipulative methane additions, direct sampling of ice-sheet-bed communities, or measurements of methanogenesis and oxidation rates."
+    ],
+    "data_accessions": [
+      "PRJNA1289195",
+      "10.5281/zenodo.22085960"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://journals.asm.org/doi/10.1128/aem.00875-26",
+      "review_packet": "config/field_reviewed_2026-12-01_followup.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-lake-joyce-mats-and-plankton",
+    "doi": "10.1093/femsec/fiag078",
+    "citation_key": "FLLakeJoyceMatsAndPlankton",
+    "title": "Distinct benthic and planktonic microbial communities within the stratified water column of the perennially ice-covered Lake Joyce, Antarctica",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Depth-resolved lake-water and microbial-mat comparison",
+    "study_profile": {
+      "spatial_scope": "Lake Joyce, McMurdo Dry Valleys: 42 mat samples from five depths (7.4–17.4 m) and a separate water-column series from six depths (12–37 m).",
+      "temporal_scope": "Late November to early December 2014, austral summer.",
+      "sample_design": "Compare lake microplankton and flat or laminated benthic mats by 16S and 18S rRNA gene profiling, alongside the measured water-column stratification.",
+      "habitats": [
+        "habitat:lake",
+        "habitat:benthic-microbial-mat"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Habitat-level dissimilarities in 16S and 18S rRNA gene profiles, tested by PERMANOVA.",
+        "Relative 16S read composition along the sampled water-column profile."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Flat mat and water samples separated in community-composition tests for both marker datasets: PERMANOVA R² was 0.32 for 16S and 0.41 for 18S (both p < .01).",
+      "Cyanobacterial reads made up 27% of the 16S profile at 12 m, 4.1% at 27 m near the base of the oxycline, and 0.8% in anoxic water at 37 m."
+    ],
+    "limitations": [
+      "The study sampled lake water and mats, not the ice or marine water. Marker composition and read fractions do not establish biomass, activity, dispersal rates, or winter patterns."
+    ],
+    "cite_for": [
+      "A paired benthic–planktonic comparator for studies sampling below an ice cover, especially where the sampling depth and material are easily conflated."
+    ],
+    "do_not_overcite": [
+      "The study sampled lake water and mats, not the ice or marine water. Marker composition and read fractions do not establish biomass, activity, dispersal rates, or winter patterns."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://academic.oup.com/femsec/article/102/8/fiag078/8753270",
+      "review_packet": "config/field_reviewed_2026-12-01_followup.json",
+      "verified_fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "first_publication_date": "2026-08-06",
+      "date_evidence_url": "https://academic.oup.com/femsec/article/102/8/fiag078/8753270"
+    }
+  },
+  {
+    "id": "src:fl-formosa-seep-campylobacterota-setae",
+    "doi": "10.3390/microorganisms13051028",
+    "citation_key": "FLFormosaSeepCampylobacterotaSetae",
+    "title": "Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production",
+    "year": 2025,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep microbial resources",
+      "Cold-seep symbioses"
+    ],
+    "regions": [
+      "region:south-china-sea",
+      "region:site-f-seep"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seep sediment and host-seta survey with isolate characterization",
+    "compartments": [
+      "sediment",
+      "symbiosis"
+    ],
+    "topics": [
+      "community",
+      "symbioses",
+      "cultivation"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Formosa cold seep, northern South China Sea. The community comparison used twelve 2-cm sections of a single 24-cm core and eight foot- or abdomen-seta samples from Shinkaia crosnieri.",
+      "temporal_scope": "Collection date not specified in the inspected sampling and Results sections.",
+      "sample_design": "Profile 16S rRNA gene diversity in sediment and host-associated samples, recover seep isolates, and characterize nutrient compounds in laboratory-grown biomass.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:cultivation",
+        "method:metabolomics"
+      ],
+      "measured_or_derived": [
+        "16S rRNA gene amplicon assignments across the sediment and seta samples.",
+        "Vitamin measurements on cultured isolate biomass."
+      ],
+      "focal_taxa": [
+        "taxon:campylobacterota"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The survey recovered 1,091 Campylobacterota ASVs overall. Campylobacterota accounted for 12.2–53.6% of reads in sediment intervals and 33.0–87.7% in the seta samples.",
+      "Chemical profiling reported 14 vitamins in biomass from the cultured Sulfurimonas isolate FCS5; the measurement was of cells grown in the laboratory, not of host tissues or seep water."
+    ],
+    "limitations": [
+      "One core and selected host material are not a regional prevalence estimate. Amplicon fractions are not cell fractions, and nutrient detection in cultured cells does not measure transfer to hosts or in situ production."
+    ],
+    "cite_for": [
+      "Use for comparing Campylobacterota across sediment and host setae and for laboratory evidence of isolate nutrient composition. The study does not sample a water-column community."
+    ],
+    "do_not_overcite": [
+      "One core and selected host material are not a regional prevalence estimate. Amplicon fractions are not cell fractions, and nutrient detection in cultured cells does not measure transfer to hosts or in situ production."
+    ],
+    "data_accessions": [
+      "PRJNA1206233",
+      "PRJNA1206339",
+      "PRJNA1206344",
+      "PRJNA1206546"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12113678/",
+      "review_packet": "config/field_reviewed_2026-12-01_followup.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-rio-grande-cone-deep-seep-communities",
+    "doi": "10.1002/ece3.72973",
+    "citation_key": "FLRioGrandeConeDeepSeepCommunities",
+    "title": "Structure and Spatial Heterogeneity of Chemosynthesis‐Based Deep‐Sea Archaeal and Bacterial Communities in Western South Atlantic",
+    "year": 2026,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:atlantic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Across-core sediment community and porewater comparison",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "sulfur",
+      "geochemistry"
+    ],
+    "sites": [
+      "atlantic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Rio Grande Cone, Pelotas Basin, off southern Brazil: 59 sediment intervals from seven piston cores in areas A, C and E, from the core surface to as deep as 18 m below seafloor.",
+      "temporal_scope": "July 2013, MD195 campaign aboard Marion Dufresne.",
+      "sample_design": "Compare 16S rRNA gene profiles within and below the local sulfate–methane transition zone. Analyze the authors’ taxonomically defined ANME–SRB subset separately from the remaining prokaryotes.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Marker-variant overlap between sediment groups for each operational taxonomic subset.",
+        "Separate distance-based redundancy analyses combining amplicon dissimilarity and measured chemistry."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Within- and below-transition samples shared 65% of the ASVs in the authors’ ANME–SRB subset, versus 49% in the remaining prokaryotic subset.",
+      "The ordinations associated community composition with depth and methane in both subsets. Conductivity was also significant for the remaining prokaryotes in their fitted model."
+    ],
+    "limitations": [
+      "The taxonomic ANME–SRB subset does not identify actual microbial partnerships. Relative reads and taxon-based predictions do not measure pathway activity or methane oxidation rate."
+    ],
+    "cite_for": [
+      "An international comparison of depth and geochemical structure in seep sediments. Match each paper’s transition-zone definition and depth scale before comparing to the SCS."
+    ],
+    "do_not_overcite": [
+      "The taxonomic ANME–SRB subset does not identify actual microbial partnerships. Relative reads and taxon-based predictions do not measure pathway activity or methane oxidation rate."
+    ],
+    "data_accessions": [
+      "PRJNA1266721"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912882/",
+      "review_packet": "config/field_reviewed_2026-12-01_followup.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-california-seep-carbonate-methane-reactivation",
+    "doi": "10.1093/ismejo/wraf153",
+    "citation_key": "FLCaliforniaSeepCarbonateMethaneReactivation",
+    "title": "Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity",
+    "year": 2025,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:northeast-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Carbonate–environment sampling and long-term incubation",
+    "compartments": [
+      "carbonate",
+      "sediment",
+      "bottom-water"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "sulfur",
+      "genomes"
+    ],
+    "sites": [
+      "northeast-pacific"
+    ],
+    "study_profile": {
+      "spatial_scope": "Eight carbonate rocks from Del Mar (about 1,023 m) and Santa Monica Mound 800 (about 800 m), with adjacent sediment and water for marker-gene comparison. Reactivation tests used Del Mar outcrop material.",
+      "temporal_scope": "May 2021, MBARI WF05–21, Western Flyer and ROV Doc Ricketts; long-term laboratory follow-up.",
+      "sample_design": "Profile communities inside and on carbonate and follow sulfide production after experimental methane exposure of initially low-activity rocks.",
+      "habitats": [
+        "habitat:seep-carbonate",
+        "habitat:seep-sediment",
+        "habitat:seep-bottom-water"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Time-resolved sulfide measurements and a separate methane-dependency comparison."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The Del Mar rock R4 showed an exponential rise in sulfide after a lag of about 300 days. A follow-up incubation confirmed that sulfide production in the reactivated sample depended on methane."
+    ],
+    "limitations": [
+      "Sulfide is a proxy for sulfate-coupled anaerobic methane oxidation in this experiment. The lag in one carbonate and corroborating incubations do not give an in situ recovery time, carbon flux, or universal seep response."
+    ],
+    "cite_for": [
+      "Laboratory evidence that an initially low-activity seep rock can recover a methane-dependent sulfide signal after a long lag."
+    ],
+    "do_not_overcite": [
+      "Sulfide is a proxy for sulfate-coupled anaerobic methane oxidation in this experiment. The lag in one carbonate and corroborating incubations do not give an in situ recovery time, carbon flux, or universal seep response."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341",
+      "review_packet": "config/field_reviewed_2026-12-01_followup.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ],
+      "first_publication_date": "2025-09-05",
+      "date_evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341"
+    }
   }
 ]

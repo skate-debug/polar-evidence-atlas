@@ -6520,6 +6520,46 @@
       "schema:sameAs": "https://doi.org/10.1038/s41467-026-79632-0"
     },
     {
+      "@id": "src:fl-greenland-runoff-methane-assembly",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methane is an important selection factor in microbial community assembly along the Greenland Ice Sheet margin",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/aem.00875-26",
+      "schema:sameAs": "https://doi.org/10.1128/aem.00875-26"
+    },
+    {
+      "@id": "src:fl-lake-joyce-mats-and-plankton",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distinct benthic and planktonic microbial communities within the stratified water column of the perennially ice-covered Lake Joyce, Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag078",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag078"
+    },
+    {
+      "@id": "src:fl-formosa-seep-campylobacterota-setae",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3390/microorganisms13051028",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms13051028"
+    },
+    {
+      "@id": "src:fl-rio-grande-cone-deep-seep-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Structure and Spatial Heterogeneity of Chemosynthesis‐Based Deep‐Sea Archaeal and Bacterial Communities in Western South Atlantic",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1002/ece3.72973",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.72973"
+    },
+    {
+      "@id": "src:fl-california-seep-carbonate-methane-reactivation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismejo/wraf153",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wraf153"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -15457,6 +15497,159 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-astoria-methane-dependent-disaccharides"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-runoff-methane-assembly-methane-assemblage-association",
+      "@type": "pkg:Claim",
+      "schema:text": "Dissolved methane had the largest test statistic among predictors retained in the reduced assemblage model (F = 8.766, p = .001). The adjusted R² of 0.436 applies to the complete retained predictor set, not methane alone.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-runoff-methane-assembly"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-runoff-methane-assembly"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-runoff-methane-assembly-assembly-null-model",
+      "@type": "pkg:Claim",
+      "schema:text": "The phylogenetic null model assigned 56.5% of community-pair comparisons to homogeneous selection overall.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-runoff-methane-assembly"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:environmental-filtering"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-runoff-methane-assembly"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-joyce-mats-and-plankton-benthic-planktonic-separation",
+      "@type": "pkg:Claim",
+      "schema:text": "Flat mat and water samples separated in community-composition tests for both marker datasets: PERMANOVA R² was 0.32 for 16S and 0.41 for 18S (both p < .01).",
+      "pkg:subject": {
+        "@id": "src:fl-lake-joyce-mats-and-plankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthic-microbial-mat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-joyce-mats-and-plankton"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-joyce-mats-and-plankton-plankton-marker-depth-pattern",
+      "@type": "pkg:Claim",
+      "schema:text": "Cyanobacterial reads made up 27% of the 16S profile at 12 m, 4.1% at 27 m near the base of the oxycline, and 0.8% in anoxic water at 37 m.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-joyce-mats-and-plankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-joyce-mats-and-plankton"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-seep-campylobacterota-setae-sediment-seta-marker-diversity",
+      "@type": "pkg:Claim",
+      "schema:text": "The survey recovered 1,091 Campylobacterota ASVs overall. Campylobacterota accounted for 12.2–53.6% of reads in sediment intervals and 33.0–87.7% in the seta samples.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-seep-campylobacterota-setae"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:campylobacterota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-seep-campylobacterota-setae"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-seep-campylobacterota-setae-isolate-vitamin-detection",
+      "@type": "pkg:Claim",
+      "schema:text": "Chemical profiling reported 14 vitamins in biomass from the cultured Sulfurimonas isolate FCS5; the measurement was of cells grown in the laboratory, not of host tissues or seep water.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-seep-campylobacterota-setae"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:metabolomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-seep-campylobacterota-setae"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-rio-grande-cone-deep-seep-communities-transition-overlap",
+      "@type": "pkg:Claim",
+      "schema:text": "Within- and below-transition samples shared 65% of the ASVs in the authors’ ANME–SRB subset, versus 49% in the remaining prokaryotic subset.",
+      "pkg:subject": {
+        "@id": "src:fl-rio-grande-cone-deep-seep-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-rio-grande-cone-deep-seep-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-rio-grande-cone-deep-seep-communities-depth-and-methane-ordination",
+      "@type": "pkg:Claim",
+      "schema:text": "The ordinations associated community composition with depth and methane in both subsets. Conductivity was also significant for the remaining prokaryotes in their fitted model.",
+      "pkg:subject": {
+        "@id": "src:fl-rio-grande-cone-deep-seep-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-rio-grande-cone-deep-seep-communities"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-california-seep-carbonate-methane-reactivation-del-mar-methane-dependent-sulfide",
+      "@type": "pkg:Claim",
+      "schema:text": "The Del Mar rock R4 showed an exponential rise in sulfide after a lag of about 300 days. A follow-up incubation confirmed that sulfide production in the reactivated sample depended on methane.",
+      "pkg:subject": {
+        "@id": "src:fl-california-seep-carbonate-methane-reactivation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-california-seep-carbonate-methane-reactivation"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

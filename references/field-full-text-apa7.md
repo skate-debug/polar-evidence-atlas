@@ -8,6 +8,8 @@ Feord, H. K., Zervas, A., Sipes, K., Jaarsma, A. H., Tranter, M., Benning, L. G.
 
 Frey, B., Varliero, G., Rüthi, J., Alekseev, I., Qi, W., Povazhnyi, V., Zemlianskii, V., Stierli, B., Ermokhina, K., Schaepman-Strub, G., & Cuartero, J. (2026). Metagenomic insights into viral and microbial genes of Russian High-Arctic soil microbiomes. *Communications Biology, 9*(1), Article 819. https://doi.org/10.1038/s42003-026-10050-0
 
+Greco, C., Hawes, I., Sumner, D. Y., Mackey, T. J., Oteo-García, G., Yallop, M., Barker, G., Morgan-Kiss, R., & Jungblut, A. D. (2026). Distinct benthic and planktonic microbial communities within the stratified water column of the perennially ice-covered Lake Joyce, Antarctica. *FEMS Microbiology Ecology, 102*(8), Article fiag078. https://doi.org/10.1093/femsec/fiag078
+
 Hooper, P. M., Vincent, W. F., Girard, C., Feil, E. J., Bass, D., & Jungblut, A. D. (2026). Diversity and connectivity of microbial eukaryotes in High Arctic terrestrial and aquatic ecosystems. *FEMS Microbiology Ecology, 102*(11), Article fiag096. https://doi.org/10.1093/femsec/fiag096
 
 Isler, T., Albers, E., Schlindwein, V., Dorschel, B., & German, C. R. (2026). Fault-controlled hydrothermal activity and volcanic architecture at the Polaris vent field (Gakkel Ridge) revealed by high-resolution bathymetry and photogrammetry. *Frontiers in Earth Science, 14*, Article 1928791. https://doi.org/10.3389/feart.2026.1928791
@@ -20,7 +22,11 @@ Kopylov, A. I., Zabotkina, E. A., Sazhin, A. F., Romanova, N., Belyaev, N., & Dr
 
 Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
 
+Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
+
 Mau, S., Tu, T.-H., Becker, M., dos Santos Ferreira, C., Chen, J.-N., Lin, L.-H., Wang, P.-L., Lin, S., & Bohrmann, G. (2020). Methane seeps and independent methane plumes in the South China Sea offshore Taiwan. *Frontiers in Marine Science, 7*, Article 543. https://doi.org/10.3389/fmars.2020.00543
+
+Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
 
 McCain, J. S. P., Jabre, L. J., Rowland, E., Jung, J., Lee, Y., Kim, T.-W., Brussaard, C. P. D., Middag, R., & Bertrand, E. M. (2026). Superoxide dismutase shapes manganese stoichiometry in Southern Ocean diatoms. *Science Advances, 12*(46), Article eaee6210. https://doi.org/10.1126/sciadv.aee6210
 
@@ -39,5 +45,9 @@ Stock, L., Wegener, G., Pohlman, J. W., Lapham, L. L., Lloyd, K. G., Williams, L
 Sun, S., Zheng, K., Su, Y., Liang, Y., Wu, M., Yu, H., Sun, J., Wang, W., Martin, A., Kennedy, F., Ryan, K., Gao, C., McMinn, A., & Wang, M. (2026). Diversity of Antarctic sea ice and under-ice seawater RNA viruses. *Applied and Environmental Microbiology, 92*(9), Article e01472-26. https://doi.org/10.1128/aem.01472-26
 
 Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps. *Frontiers in Marine Science, 10*, Article 1111133. https://doi.org/10.3389/fmars.2023.1111133
+
+Wentzel, L. C. P., Klímová, P., Kohler, T. J., Hatton, J. E., Stehrer-Polášková, A., Žárský, J. D., Trubač, J., Píka, P. A., Hawkings, J. R., Doting, E. L., Murphy, J. G., & Stibal, M. (2026). Methane is an important selection factor in microbial community assembly along the Greenland Ice Sheet margin. *Applied and Environmental Microbiology, 92*(10), Article e00875-26. https://doi.org/10.1128/aem.00875-26
+
+Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 
 Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus *Acharax* Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618

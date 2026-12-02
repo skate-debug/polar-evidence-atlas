@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-155 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 155 篇已核查比较档案，6 篇按 DOI 复用已有来源。
+157 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 157 篇已核查比较档案，6 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -156,9 +156,13 @@ Li, Z., Pan, D., Wei, G., Pi, W., Zhang, C., Wang, J.-H., Peng, Y., Zhang, L., W
 
 Linse, K., Boehringer, L., Brix, S., Dannheim, J., Hagemann, J., Hemmateenejad, F., Láruson, Á. J., Panieri, G., Schmidt, L. A., Schrade, M., Uhlir, C., & Purser, A. (2026). Discovery of a bathyal methane seep field at the north-western Vestnesa Ridge, Fram Strait. *Deep Sea Research Part II: Topical Studies in Oceanography, 227*, Article 105620. https://doi.org/10.1016/j.dsr2.2026.105620
 
+Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
+
 Lösekann, T., Robador, A., Niemann, H., Knittel, K., Boetius, A., & Dubilier, N. (2008). Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic cold seep (Haakon Mosby mud volcano, Barents Sea). *Environmental Microbiology, 10*(12), 3237–3254. https://doi.org/10.1111/j.1462-2920.2008.01712.x
 
 Marlow, J. J., Hoer, D., Jungbluth, S. P., Reynard, L. M., Gartman, A., Chavez, M. S., El-Naggar, M. Y., Tuross, N., Orphan, V. J., & Girguis, P. R. (2021). Carbonate-hosted microbial communities are prolific and pervasive methane oxidizers at geologically diverse marine methane seep sites. *Proceedings of the National Academy of Sciences, 118*(25), Article e2006857118. https://doi.org/10.1073/pnas.2006857118
+
+Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
 
 Metcalfe, K. S., Murali, R., Mullin, S. W., Connon, S. A., & Orphan, V. J. (2021). Experimentally-validated correlation analysis reveals new anaerobic methane oxidation partnerships with consortium-level heterogeneity in diazotrophy. *The ISME Journal, 15*(2), 377–396. https://doi.org/10.1038/s41396-020-00757-1
 

@@ -1,0 +1,128 @@
+{
+  "reviewed_at": "2026-12-01",
+  "papers": [
+    {
+      "doi": "10.1128/aem.00875-26", "slug": "greenland-runoff-methane-assembly",
+      "title_zh": "格陵兰冰盖边缘融水甲烷与微生物群落组装",
+      "fields": ["arctic-prokaryotes", "polar-earth-system"], "domains": ["Arctic prokaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:greenland"], "habitats": ["habitat:glacier-fed-freshwater"],
+      "methods": ["method:amplicon-sequencing", "method:geochemistry"], "processes": ["process:community-assembly", "process:subglacial-drainage"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://journals.asm.org/doi/10.1128/aem.00875-26",
+      "accessions": ["PRJNA1289195", "10.5281/zenodo.22085960"],
+      "type": ["Meltwater transect with paired chemistry and microbial community profiles", "配对测定水化学与微生物群落的冰川融水断面调查"],
+      "scope": ["Sixteen terrestrial outlets along about 2,000 km of the western Greenland Ice Sheet margin. The study collected runoff, not sea ice or subglacial sediment.", "格陵兰冰盖西缘约 2,000 公里断面上的 16 条陆地融水河流。样品为融水，不是海冰或冰下沉积物。"],
+      "time": ["The 2021, 2022 and 2023 summer melt seasons; 26 site-date sampling events before quality exclusions.", "2021、2022 和 2023 年夏季融冰期；质量筛选前共 26 个站点–日期采样事件。"],
+      "design": ["Compare 16S rRNA gene profiles with dissolved methane and other measured meltwater properties; apply distance-based redundancy analysis and phylogenetic null modeling.", "以 16S rRNA 基因扩增子分析群落，与实测溶解甲烷及其他融水指标比较，并进行基于距离的冗余分析与系统发育零模型分析。"],
+      "use": ["A terrestrial cryosphere comparison for separating methane–community associations from measured turnover rates.", "作为陆地冰冻圈对照，区分甲烷与微生物群落的关联和直接测得的周转速率。"],
+      "limit": ["These are correlations in exported meltwater, not manipulative methane additions, direct sampling of ice-sheet-bed communities, or measurements of methanogenesis and oxidation rates.", "结果为输出融水中的相关关系，并非甲烷添加实验、冰盖底部群落直接采样或产甲烷与氧化速率的实测。"],
+      "findings": [
+        {"id": "methane-assemblage-association", "object": "process:community-assembly", "evidence": "inferred",
+         "statement": ["Dissolved methane had the largest test statistic among predictors retained in the reduced assemblage model (F = 8.766, p = .001). The adjusted R² of 0.436 applies to the complete retained predictor set, not methane alone.", "在群落组成简化模型保留的预测因子中，溶解甲烷的检验统计量最大（F = 8.766，p = .001）。调整后 R² = 0.436 对应全部保留因子，而非甲烷单一因子。"],
+         "basis": ["Partial distance-based redundancy analysis of the 16S assemblages with measured chemistry and site characteristics.", "结合实测水化学与站点特征对 16S 群落进行偏距离冗余分析。"],
+         "locator": ["Materials and methods, Field sites and sampling, Table 1; Results and discussion, Assemblage patterns and environmental drivers, Figure 3.", "材料与方法：站点及采样、表 1；结果与讨论：群落格局与环境驱动因子、图 3。"]},
+        {"id": "assembly-null-model", "object": "driver:environmental-filtering", "evidence": "inferred",
+         "statement": ["The phylogenetic null model assigned 56.5% of community-pair comparisons to homogeneous selection overall.", "系统发育零模型总体上将 56.5% 的群落成对比较归为同质选择。"],
+         "basis": ["iCAMP-based assignment of assembly processes after pooling within-event replicates.", "合并同一采样事件的重复样后，用 iCAMP 推断群落组装过程。"],
+         "locator": ["Results and discussion, Ecological processes driving community assembly, Figure 6A.", "结果与讨论：驱动群落组装的生态过程、图 6A。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiag078", "slug": "lake-joyce-mats-and-plankton",
+      "title_zh": "南极常年冰封乔伊斯湖的底栖微生物席与浮游微生物群落",
+      "fields": ["antarctic-prokaryotes", "polar-eukaryotes"], "domains": ["Antarctic prokaryotes", "Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:antarctica"], "habitats": ["habitat:lake", "habitat:benthic-microbial-mat"], "methods": ["method:amplicon-sequencing", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://academic.oup.com/femsec/article/102/8/fiag078/8753270",
+      "first_publication_date": "2026-08-06", "date_evidence_url": "https://academic.oup.com/femsec/article/102/8/fiag078/8753270",
+      "type": ["Depth-resolved lake-water and microbial-mat comparison", "不同深度湖水与底栖微生物席的比较"],
+      "scope": ["Lake Joyce, McMurdo Dry Valleys: 42 mat samples from five depths (7.4–17.4 m) and a separate water-column series from six depths (12–37 m).", "南极麦克默多干谷乔伊斯湖：在 5 个深度（7.4–17.4 米）采集 42 份微生物席，并单独在 6 个深度（12–37 米）采集水体。"],
+      "time": ["Late November to early December 2014, austral summer.", "2014 年 11 月下旬至 12 月上旬，南半球夏季。"],
+      "design": ["Compare lake microplankton and flat or laminated benthic mats by 16S and 18S rRNA gene profiling, alongside the measured water-column stratification.", "以 16S 和 18S rRNA 基因扩增子比较湖泊微型浮游生物及平展型或具层理的底栖微生物席，并结合实测水体分层。"],
+      "use": ["A paired benthic–planktonic comparator for studies sampling below an ice cover, especially where the sampling depth and material are easily conflated.", "为冰盖下采样研究提供配对的底栖与浮游比较，尤其适用于容易混淆取样深度和样品介质的情况。"],
+      "limit": ["The study sampled lake water and mats, not the ice or marine water. Marker composition and read fractions do not establish biomass, activity, dispersal rates, or winter patterns.", "样品为湖水和微生物席，不是冰芯或海水。标记基因组成及读段比例不能证明生物量、活性、迁移速率或冬季格局。"],
+      "findings": [
+        {"id": "benthic-planktonic-separation", "object": "habitat:benthic-microbial-mat", "evidence": "inferred",
+         "statement": ["Flat mat and water samples separated in community-composition tests for both marker datasets: PERMANOVA R² was 0.32 for 16S and 0.41 for 18S (both p < .01).", "平展型微生物席与水样在两套标记基因数据的群落组成检验中均分离：16S 和 18S 的 PERMANOVA R² 分别为 0.32 和 0.41（均 p < .01）。"],
+         "basis": ["Habitat-level dissimilarities in 16S and 18S rRNA gene profiles, tested by PERMANOVA.", "根据 16S 和 18S rRNA 基因谱的生境间差异进行 PERMANOVA 检验。"],
+         "locator": ["Material and methods, Table 1; Results, Comparison of prostrate microbial mat and microplankton communities, Figure 4A–D.", "材料与方法：表 1；结果：平展型微生物席与微型浮游群落的比较、图 4A–D。"]},
+        {"id": "plankton-marker-depth-pattern", "object": "realm:bacteria", "evidence": "reported",
+         "statement": ["Cyanobacterial reads made up 27% of the 16S profile at 12 m, 4.1% at 27 m near the base of the oxycline, and 0.8% in anoxic water at 37 m.", "蓝细菌读段在 16S 基因谱中的比例从 12 米处的 27%，降至氧跃层底部附近 27 米处的 4.1%，以及 37 米无氧水层的 0.8%。"],
+         "basis": ["Relative 16S read composition along the sampled water-column profile.", "沿采样水柱剖面的 16S 相对读段组成。"],
+         "locator": ["Results, Bacteria, archaea, and microbial eukaryote planktonic communities across the stratified water column of Lake Joyce, Figure 2 and Supplementary Figure 1.", "结果：乔伊斯湖分层水柱中的浮游细菌、古菌和微生物真核生物群落、图 2 与补图 1。"]}
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms13051028", "slug": "formosa-seep-campylobacterota-setae",
+      "title_zh": "南海福尔摩沙冷泉沉积物和宿主附生弯曲菌门的多样性及培养表征",
+      "fields": ["scs-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep microbial resources", "Cold-seep symbioses"], "collection": "scs-cold-seeps", "poles": [],
+      "regions": ["region:south-china-sea", "region:site-f-seep"], "compartments": ["sediment", "symbiosis"], "topics": ["community", "symbioses", "cultivation"],
+      "sites": ["site-f"], "habitats": ["habitat:seep-sediment", "habitat:seep-symbiosis"],
+      "methods": ["method:amplicon-sequencing", "method:cultivation", "method:metabolomics"], "taxa": ["taxon:campylobacterota"],
+      "access": "full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12113678/",
+      "accessions": ["PRJNA1206233", "PRJNA1206339", "PRJNA1206344", "PRJNA1206546"],
+      "type": ["Seep sediment and host-seta survey with isolate characterization", "冷泉沉积物与宿主刚毛群落调查及分离株表征"],
+      "scope": ["Formosa cold seep, northern South China Sea. The community comparison used twelve 2-cm sections of a single 24-cm core and eight foot- or abdomen-seta samples from Shinkaia crosnieri.", "南海北部福尔摩沙冷泉。群落比较使用一根 24 厘米沉积岩芯的 12 个 2 厘米切段，以及 8 份 Shinkaia crosnieri 足部或腹部刚毛样品。"],
+      "time": ["Collection date not specified in the inspected sampling and Results sections.", "所核查的采样及结果段落未注明采集日期。"],
+      "design": ["Profile 16S rRNA gene diversity in sediment and host-associated samples, recover seep isolates, and characterize nutrient compounds in laboratory-grown biomass.", "用 16S rRNA 基因比较沉积物与宿主相关样品的多样性，并对冷泉分离株及其培养生物量中的营养组分进行表征。"],
+      "use": ["Use for comparing Campylobacterota across sediment and host setae and for laboratory evidence of isolate nutrient composition. The study does not sample a water-column community.", "用于比较沉积物与宿主刚毛上的弯曲菌门，并引用分离株营养组成的实验室证据。本研究未采集水柱群落。"],
+      "limit": ["One core and selected host material are not a regional prevalence estimate. Amplicon fractions are not cell fractions, and nutrient detection in cultured cells does not measure transfer to hosts or in situ production.", "单根岩芯和选取的宿主材料不能代表区域普遍程度。扩增子读段比例不等于细胞比例，培养细胞中检测到的营养物也不等于宿主转移或原位产量。"],
+      "findings": [
+        {"id": "sediment-seta-marker-diversity", "object": "taxon:campylobacterota", "evidence": "reported",
+         "statement": ["The survey recovered 1,091 Campylobacterota ASVs overall. Campylobacterota accounted for 12.2–53.6% of reads in sediment intervals and 33.0–87.7% in the seta samples.", "共检出 1,091 个弯曲菌门 ASV；该门读段在各沉积层中占 12.2–53.6%，在刚毛样品中占 33.0–87.7%。"],
+         "basis": ["16S rRNA gene amplicon assignments across the sediment and seta samples.", "沉积物切段和刚毛样品中的 16S rRNA 基因扩增子分类。"],
+         "locator": ["Results §3.1, Figure 1A and Supplementary Table S2.", "结果第 3.1 节、图 1A 及补表 S2。"]},
+        {"id": "isolate-vitamin-detection", "object": "method:metabolomics", "evidence": "reported",
+         "statement": ["Chemical profiling reported 14 vitamins in biomass from the cultured Sulfurimonas isolate FCS5; the measurement was of cells grown in the laboratory, not of host tissues or seep water.", "化学分析在硫单胞菌属分离株 FCS5 的培养生物量中报告了 14 种维生素；测定对象是实验室培养细胞，不是宿主组织或冷泉水。"],
+         "basis": ["Vitamin measurements on cultured isolate biomass.", "培养分离株生物量的维生素测定。"],
+         "locator": ["Methods §2.5; Results §3.4, Table 2.", "方法第 2.5 节；结果第 3.4 节、表 2。"]}
+      ]
+    },
+    {
+      "doi": "10.1002/ece3.72973", "slug": "rio-grande-cone-deep-seep-communities",
+      "title_zh": "西南大西洋里奥格兰德锥冷泉沉积物的原核群落异质性",
+      "fields": ["global-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "collection": "global-cold-seeps", "poles": [],
+      "regions": ["region:atlantic-seeps"], "compartments": ["sediment"], "topics": ["community", "methane", "sulfur", "geochemistry"],
+      "sites": ["atlantic-seeps"], "habitats": ["habitat:seep-sediment"], "methods": ["method:amplicon-sequencing", "method:geochemistry"],
+      "taxa": ["taxon:anme"], "access": "full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912882/",
+      "accessions": ["PRJNA1266721"], "comparison_role": "regional_comparison",
+      "type": ["Across-core sediment community and porewater comparison", "跨岩芯的沉积物群落与孔隙水比较"],
+      "scope": ["Rio Grande Cone, Pelotas Basin, off southern Brazil: 59 sediment intervals from seven piston cores in areas A, C and E, from the core surface to as deep as 18 m below seafloor.", "巴西南部外海佩洛塔斯盆地里奥格兰德锥：A、C、E 区 7 根活塞岩芯的 59 份沉积层样品，最深至海床下 18 米。"],
+      "time": ["July 2013, MD195 campaign aboard Marion Dufresne.", "2013 年 7 月，Marion Dufresne 号 MD195 航次。"],
+      "design": ["Compare 16S rRNA gene profiles within and below the local sulfate–methane transition zone. Analyze the authors’ taxonomically defined ANME–SRB subset separately from the remaining prokaryotes.", "比较各岩芯局地硫酸盐–甲烷过渡带内及其下方的 16S rRNA 基因群落；将作者按分类界定的 ANME–SRB 子集与其余原核生物分开分析。"],
+      "use": ["An international comparison of depth and geochemical structure in seep sediments. Match each paper’s transition-zone definition and depth scale before comparing to the SCS.", "用于国际冷泉沉积物深度及地球化学分异的比较；与南海比较时应先匹配各研究的过渡带定义与深度尺度。"],
+      "limit": ["The taxonomic ANME–SRB subset does not identify actual microbial partnerships. Relative reads and taxon-based predictions do not measure pathway activity or methane oxidation rate.", "按分类归入 ANME–SRB 的序列不能证明实际的微生物伙伴关系；相对读段及基于分类的预测不能量化通路活性或甲烷氧化速率。"],
+      "findings": [
+        {"id": "transition-overlap", "object": "habitat:seep-sediment", "evidence": "reported",
+         "statement": ["Within- and below-transition samples shared 65% of the ASVs in the authors’ ANME–SRB subset, versus 49% in the remaining prokaryotic subset.", "过渡带内及其下方样品共享作者 ANME–SRB 子集中 65% 的 ASV，其余原核子集的共享比例为 49%。"],
+         "basis": ["Marker-variant overlap between sediment groups for each operational taxonomic subset.", "对每个操作性分类子集，比较两组沉积物的标记基因变体重叠。"],
+         "locator": ["Results, Community Composition and Spatial Heterogeneity, Figure 3E–F.", "结果：群落组成与空间异质性、图 3E–F。"]},
+        {"id": "depth-and-methane-ordination", "object": "process:community-assembly", "evidence": "inferred",
+         "statement": ["The ordinations associated community composition with depth and methane in both subsets. Conductivity was also significant for the remaining prokaryotes in their fitted model.", "排序分析显示，两组群落组成均与深度和甲烷有关；对于其余原核生物，电导率在拟合模型中也显著相关。"],
+         "basis": ["Separate distance-based redundancy analyses combining amplicon dissimilarity and measured chemistry.", "将扩增子群落差异与实测地球化学变量结合，分别进行基于距离的冗余分析。"],
+         "locator": ["Results, Community Composition and Spatial Heterogeneity, Figure 3C–D.", "结果：群落组成与空间异质性、图 3C–D。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/ismejo/wraf153", "slug": "california-seep-carbonate-methane-reactivation",
+      "title_zh": "南加州冷泉碳酸盐的微生物组成与甲烷依赖硫化物生成恢复",
+      "fields": ["global-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "collection": "global-cold-seeps", "poles": [],
+      "regions": ["region:northeast-pacific-seeps"], "compartments": ["carbonate", "sediment", "bottom-water"], "topics": ["community", "methane", "sulfur", "genomes"],
+      "sites": ["northeast-pacific"], "habitats": ["habitat:seep-carbonate", "habitat:seep-sediment", "habitat:seep-bottom-water"],
+      "methods": ["method:amplicon-sequencing", "method:shotgun-metagenomics", "method:laboratory-incubation"], "taxa": ["taxon:anme"],
+      "processes": ["process:anaerobic-methane-oxidation"], "comparison_role": "mechanistic_context",
+      "access": "publisher_full_text_extracts", "evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341",
+      "first_publication_date": "2025-09-05", "date_evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341",
+      "type": ["Carbonate–environment sampling and long-term incubation", "冷泉碳酸盐与周围环境采样及长期培养"],
+      "scope": ["Eight carbonate rocks from Del Mar (about 1,023 m) and Santa Monica Mound 800 (about 800 m), with adjacent sediment and water for marker-gene comparison. Reactivation tests used Del Mar outcrop material.", "德尔马（约 1,023 米）和圣莫尼卡丘 800（约 800 米）的 8 块碳酸盐岩，并采集邻近沉积物、海水作标记基因对照；再活化试验使用德尔马露头材料。"],
+      "time": ["May 2021, MBARI WF05–21, Western Flyer and ROV Doc Ricketts; long-term laboratory follow-up.", "2021 年 5 月，MBARI WF05–21 航次，Western Flyer 号与 Doc Ricketts 遥控潜器；另进行长期室内培养。"],
+      "design": ["Profile communities inside and on carbonate and follow sulfide production after experimental methane exposure of initially low-activity rocks.", "分析碳酸盐岩内部与表面的微生物群落，并跟踪初始低活性岩石在实验性甲烷暴露后的硫化物生成。"],
+      "use": ["Laboratory evidence that an initially low-activity seep rock can recover a methane-dependent sulfide signal after a long lag.", "用于引用初始低活性冷泉岩石经过较长滞后期后可恢复甲烷依赖硫化物信号的室内证据。"],
+      "limit": ["Sulfide is a proxy for sulfate-coupled anaerobic methane oxidation in this experiment. The lag in one carbonate and corroborating incubations do not give an in situ recovery time, carbon flux, or universal seep response.", "本实验以硫化物作为硫酸盐耦合厌氧甲烷氧化的代理指标。单块岩石的滞后期及补充培养不能推定原位恢复时间、碳通量或普遍冷泉响应。"],
+      "findings": [
+        {"id": "del-mar-methane-dependent-sulfide", "object": "process:anaerobic-methane-oxidation", "evidence": "reported",
+         "statement": ["The Del Mar rock R4 showed an exponential rise in sulfide after a lag of about 300 days. A follow-up incubation confirmed that sulfide production in the reactivated sample depended on methane.", "德尔马岩石 R4 经约 300 天滞后后，硫化物呈指数式增加。补充培养确认重新活化样品的硫化物生成依赖甲烷。"],
+         "basis": ["Time-resolved sulfide measurements and a separate methane-dependency comparison.", "硫化物时间序列测量，以及独立的有、无甲烷对照。"],
+         "locator": ["Methods, Sampling; Results, Reactivation of low AOM carbonates in long-term incubations, Figure 6A and Supplementary Figure S12.", "方法：采样；结果：低 AOM 活性碳酸盐长期培养再活化、图 6A 与补图 S12。"]}
+      ]
+    }
+  ]
+}

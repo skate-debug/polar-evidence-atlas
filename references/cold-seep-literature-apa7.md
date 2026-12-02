@@ -2,7 +2,7 @@
 
 Publication discovery window: 2016-10-12 to 2026-11-05. Source-review update: 13 October 2026.
 
-331 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 331 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+332 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 332 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -543,6 +543,8 @@ Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & L
 Xu, Z., Feng, J.-C., Jiang, S., Xie, Y., Wang, B., & Chen, X. (2025). Phase equilibria of methane hydrate in various mineral systems in the Haima cold seep area. *Energy & Fuels, 39*(17), 8061–8072. https://doi.org/10.1021/acs.energyfuels.5c00909
 
 Xue, M., Cheng, Y., Li, Y., Yan, C., Han, Z., Chen, Y., & Sun, B. (2023). Numerical analysis on gas production and geomechanical responses of natural gas hydrate reservoirs. *ACS Omega, 8*(42), 39604–39615. https://doi.org/10.1021/acsomega.3c05484
+
+Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 
 Yan, Y., Seim, I., Guo, Y., Chi, X., Zhong, Z., Wang, D., Li, M., Wang, H., Zhang, H., Wang, M., & Li, C. (2025). Degenerated vision, altered lipid metabolism, and expanded chemoreceptor repertoires enable *Lindaspio polybranchiata* to thrive in deep-sea cold seeps. *BMC Biology, 23*(1), Article 13. https://doi.org/10.1186/s12915-025-02112-2
 

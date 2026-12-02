@@ -1073,6 +1073,300 @@
       },
       "article-number": "e11546"
     },
+    "10.1002/ece3.72973": {
+      "publisher": "Wiley",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                17
+              ]
+            ],
+            "date-time": "2026-02-17T00:00:00Z",
+            "timestamp": 1771286400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 16,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2026-02-01T00:00:00Z",
+            "timestamp": 1769904000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1002/ece3.72973",
+      "type": "journal-article",
+      "title": [
+        "Structure and Spatial Heterogeneity of Chemosynthesis‐Based Deep‐Sea Archaeal and Bacterial Communities in Western South Atlantic"
+      ],
+      "volume": "16",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9723-6391",
+          "authenticated-orcid": false,
+          "given": "Taiz L.",
+          "family": "Lopes Simão",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul School of Health and Life Sciences  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9999-3166",
+          "authenticated-orcid": false,
+          "given": "Karine A.",
+          "family": "Felix Ribeiro",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul School of Health and Life Sciences  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8387-1324",
+          "authenticated-orcid": false,
+          "given": "Raquel",
+          "family": "Dias",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Microbiology and Cell Science University of Florida  Gainesville Florida USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4889-9735",
+          "authenticated-orcid": false,
+          "given": "Adolpho H.",
+          "family": "Augustin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul Institute of Petroleum and Natural Resources  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5960-4843",
+          "authenticated-orcid": false,
+          "given": "Luiz F.",
+          "family": "Rodrigues",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul Institute of Petroleum and Natural Resources  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8587-4182",
+          "authenticated-orcid": false,
+          "given": "Dennis J.",
+          "family": "Miller",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Petrobras Centro de Pesquisas e Desenvolvimento Leopoldo Américo Miguez de Mello (CENPES)  Rio de Janeiro RJ Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8527-3080",
+          "authenticated-orcid": false,
+          "given": "Adriano R.",
+          "family": "Viana",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Petrobras EandP‐EXP  Rio de Janeiro RJ Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1845-4866",
+          "authenticated-orcid": false,
+          "given": "Eric W.",
+          "family": "Triplett",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Microbiology and Cell Science University of Florida  Gainesville Florida USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4796-8177",
+          "authenticated-orcid": false,
+          "given": "João M. M.",
+          "family": "Ketzer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul Institute of Petroleum and Natural Resources  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1412-7040",
+          "authenticated-orcid": false,
+          "given": "Adriana",
+          "family": "Giongo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul Institute of Petroleum and Natural Resources  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9658-0999",
+          "authenticated-orcid": false,
+          "given": "Eduardo",
+          "family": "Eizirik",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul School of Health and Life Sciences  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5466-4908",
+          "authenticated-orcid": false,
+          "given": "Renata",
+          "family": "Medina‐Silva",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Pontifical Catholic University of Rio Grande do Sul School of Health and Life Sciences  Porto Alegre RS Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            17
+          ]
+        ]
+      },
+      "container-title": [
+        "Ecology and Evolution"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1002/ece3.72973",
+      "relation": {},
+      "article-number": "e72973"
+    },
     "10.1002/ece3.74597": {
       "publisher": "Wiley",
       "issue": "10",
@@ -55513,6 +55807,257 @@
       "relation": {},
       "article-number": "fiag077"
     },
+    "10.1093/femsec/fiag078": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "8",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                6
+              ]
+            ],
+            "date-time": "2026-08-06T00:00:00Z",
+            "timestamp": 1785974400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 20,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            17
+          ]
+        ]
+      },
+      "DOI": "10.1093/femsec/fiag078",
+      "type": "journal-article",
+      "title": "Distinct benthic and planktonic microbial communities within the stratified water column of the perennially ice-covered Lake Joyce, Antarctica",
+      "volume": "102",
+      "author": [
+        {
+          "given": "Carla",
+          "family": "Greco",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Natural History Museum, Department of Sciences , London, SW7 5BD ,",
+              "place": [
+                "United Kingdom"
+              ]
+            },
+            {
+              "name": "School of Biological Sciences, University of Bristol , Bristol, BS8 1TQ ,",
+              "place": [
+                "United Kingdom"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ian",
+          "family": "Hawes",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Coastal Marine Field Station, University of Waikato , Sulphur Point, Tauranga 3110 ,",
+              "place": [
+                "New Zealand"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dawn Y",
+          "family": "Sumner",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of California Davis, Davis Department of Earth and Planetary Sciences, , One Shields Avenue, Davis, CA 95616 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tyler J",
+          "family": "Mackey",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of New Mexico Department of Earth and Planetary Sciences, , NM 87131 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gonzalo",
+          "family": "Oteo-García",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Centre for Palaeogenetics, Stockholm University, Frescativägen 8 , SE-114 18 Stockholm ,",
+              "place": [
+                "Sweden"
+              ]
+            },
+            {
+              "name": "Dipartimento di Biologia Ambientale, Sapienza Università di Roma, Via Cesare de Lollis, 21 , 00185 Rome ,",
+              "place": [
+                "Italy"
+              ]
+            },
+            {
+              "name": "Stockholm University, Wallenberglaboratoriet Department of Archaeology and Classical Studies, , SE-106 91 Stockholm ,",
+              "place": [
+                "Sweden"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marian",
+          "family": "Yallop",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Biological Sciences, University of Bristol , Bristol, BS8 1TQ ,",
+              "place": [
+                "United Kingdom"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gary",
+          "family": "Barker",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Biological Sciences, University of Bristol , Bristol, BS8 1TQ ,",
+              "place": [
+                "United Kingdom"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rachael",
+          "family": "Morgan-Kiss",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Miami University Department of Microbiology, , Oxford, OH 45056 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4569-8233",
+          "authenticated-orcid": false,
+          "given": "Anne D",
+          "family": "Jungblut",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Natural History Museum, Department of Sciences , London, SW7 5BD ,",
+              "place": [
+                "United Kingdom"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            6
+          ]
+        ]
+      },
+      "container-title": "FEMS Microbiology Ecology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            17
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1093/femsec/fiag078",
+      "relation": {},
+      "article-number": "fiag078"
+    },
     "10.1093/femsec/fiag096": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "11",
@@ -58667,6 +59212,230 @@
       "URL": "https://doi.org/10.1093/ismejo/wrae170",
       "relation": {},
       "article-number": "wrae170"
+    },
+    "10.1093/ismejo/wraf153": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2025-01-01T00:00:00Z",
+            "timestamp": 1735689600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1093/ismejo/wraf153",
+      "type": "journal-article",
+      "title": "Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity",
+      "volume": "19",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-3182-1480",
+          "authenticated-orcid": false,
+          "given": "Magdalena J",
+          "family": "Mayr",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            },
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sergio A",
+          "family": "Parra",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stephanie A",
+          "family": "Connon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0627-1859",
+          "authenticated-orcid": false,
+          "given": "Aditi K",
+          "family": "Narayanan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ranjani",
+          "family": "Murali",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            },
+            {
+              "name": "School of Life Sciences, University of Nevada, Las Vegas , Las Vegas, NV 89154 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7382-2097",
+          "authenticated-orcid": false,
+          "given": "Antoine",
+          "family": "Crémière",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            },
+            {
+              "name": "Geo-Ocean, Univ Brest, CNRS, Ifremer, UMR6538 , Plouzané F-29280 ,",
+              "place": [
+                "France"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5374-6178",
+          "authenticated-orcid": false,
+          "given": "Victoria J",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            },
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA 91125 ,",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            5
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1093/ismejo/wraf153",
+      "relation": {},
+      "article-number": "wraf153"
     },
     "10.1093/ismejo/wrag025": {
       "publisher": "Oxford University Press (OUP)",
@@ -67144,6 +67913,445 @@
       "URL": "http://dx.doi.org/10.1128/aem.00523-19",
       "relation": {},
       "article-number": "e00523-19"
+    },
+    "10.1128/aem.00875-26": {
+      "publisher": "American Society for Microbiology",
+      "issue": "10",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                21
+              ]
+            ],
+            "date-time": "2026-10-21T00:00:00Z",
+            "timestamp": 1792540800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                21
+              ]
+            ],
+            "date-time": "2026-10-21T00:00:00Z",
+            "timestamp": 1792540800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            21
+          ]
+        ]
+      },
+      "DOI": "10.1128/aem.00875-26",
+      "type": "journal-article",
+      "title": "Methane is an important selection factor in microbial community assembly along the Greenland Ice Sheet margin",
+      "volume": "92",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9018-8569",
+          "authenticated-orcid": false,
+          "given": "Lia C. P.",
+          "family": "Wentzel",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5445-0387",
+          "authenticated-orcid": true,
+          "given": "Petra",
+          "family": "Klímová",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5137-4844",
+          "authenticated-orcid": true,
+          "given": "Tyler J.",
+          "family": "Kohler",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9408-7981",
+          "authenticated-orcid": true,
+          "given": "Jade E.",
+          "family": "Hatton",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            },
+            {
+              "name": "Environment Centre Wales, UK Centre for Ecology & Hydrology",
+              "place": [
+                "Bangor, United Kingdom"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Anna",
+          "family": "Stehrer-Polášková",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7072-0327",
+          "authenticated-orcid": true,
+          "given": "Jakub D.",
+          "family": "Žárský",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9470-1304",
+          "authenticated-orcid": true,
+          "given": "Jakub",
+          "family": "Trubač",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Institute of Geochemistry, Mineralogy and Mineral Resources, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2381-1386",
+          "authenticated-orcid": true,
+          "given": "Philip A.",
+          "family": "Píka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/01r9htc13",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Geosciences, Environment and Society Department, Université Libre de Bruxelles",
+              "place": [
+                "Brussels, Belgium"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4813-8474",
+          "authenticated-orcid": true,
+          "given": "Jon R.",
+          "family": "Hawkings",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "iC3—Centre for Ice, Cryosphere, Carbon and Climate, Institute for Geosciences, UiT – The Arctic University of Norway",
+              "place": [
+                "Tromsø, Norway"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00b30xv10",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Earth and Environmental Science, University of Pennsylvania",
+              "place": [
+                "Philadelphia, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2195-8299",
+          "authenticated-orcid": true,
+          "given": "Eva L.",
+          "family": "Doting",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00b30xv10",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Earth and Environmental Science, University of Pennsylvania",
+              "place": [
+                "Philadelphia, USA"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/04aha0598",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Arctic Ecology, Norwegian Institute for Nature Research",
+              "place": [
+                "Tromsø, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7579-6213",
+          "authenticated-orcid": true,
+          "given": "Jack G.",
+          "family": "Murphy",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00b30xv10",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Earth and Environmental Science, University of Pennsylvania",
+              "place": [
+                "Philadelphia, USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9998-5086",
+          "authenticated-orcid": true,
+          "given": "Marek",
+          "family": "Stibal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/024d6js02",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ecology, Faculty of Science, Charles University",
+              "place": [
+                "Prague, Czechia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Applied and Environmental Microbiology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            21
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/aem.00875-26",
+      "relation": {},
+      "article-number": "e00875-26"
     },
     "10.1128/aem.01429-26": {
       "publisher": "American Society for Microbiology",
@@ -94802,6 +96010,218 @@
         ]
       },
       "URL": "https://doi.org/10.3390/microorganisms13020222",
+      "relation": {}
+    },
+    "10.3390/microorganisms13051028": {
+      "publisher": "MDPI AG",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2025-04-29T00:00:00Z",
+            "timestamp": 1745884800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/microorganisms13051028",
+      "type": "journal-article",
+      "page": "1028",
+      "title": "Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Xiaoman",
+          "family": "Yan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qinglei",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ke",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jintao",
+          "family": "Zhuo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory, Qingdao 266237, China"
+            },
+            {
+              "name": "Key Laboratory of Ocean Observation and Forecasting, Key Laboratory of Marine Geology and Environment & Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuanyuan",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guowei",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory, Qingdao 266237, China"
+            },
+            {
+              "name": "Key Laboratory of Ocean Observation and Forecasting, Key Laboratory of Marine Geology and Environment & Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            29
+          ]
+        ]
+      },
+      "container-title": "Microorganisms",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            29
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/microorganisms13051028",
       "relation": {}
     },
     "10.3390/microorganisms13092143": {

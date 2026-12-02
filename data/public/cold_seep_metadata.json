@@ -54905,6 +54905,218 @@
       "URL": "https://doi.org/10.3390/microorganisms12122452",
       "relation": {}
     },
+    "10.3390/microorganisms13051028": {
+      "publisher": "MDPI AG",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                29
+              ]
+            ],
+            "date-time": "2025-04-29T00:00:00Z",
+            "timestamp": 1745884800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/microorganisms13051028",
+      "type": "journal-article",
+      "page": "1028",
+      "title": "Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Xiaoman",
+          "family": "Yan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qinglei",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ke",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Life Science, Qingdao Agricultural University, Qingdao 266109, China"
+            },
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jintao",
+          "family": "Zhuo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory, Qingdao 266237, China"
+            },
+            {
+              "name": "Key Laboratory of Ocean Observation and Forecasting, Key Laboratory of Marine Geology and Environment & Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuanyuan",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guowei",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory, Qingdao 266237, China"
+            },
+            {
+              "name": "Key Laboratory of Ocean Observation and Forecasting, Key Laboratory of Marine Geology and Environment & Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS and Shandong Province Key Laboratory of Experimental Marine Biology, Center for Ocean Mega-Science, Institute of Oceanology, Chinese Academy of Sciences, 7 Nanhai Road, Qingdao 266071, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Laoshan Laboratory, Qingdao 266200, China"
+            },
+            {
+              "name": "College of Marine Sciences, University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            29
+          ]
+        ]
+      },
+      "container-title": "Microorganisms",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            29
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/microorganisms13051028",
+      "relation": {}
+    },
     "10.3390/microorganisms13122672": {
       "publisher": "MDPI AG",
       "issue": "12",

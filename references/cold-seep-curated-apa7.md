@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-202 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 202 篇证据档案，核查材料及引用边界见各档案。
+203 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 203 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -327,6 +327,8 @@ Xu, X.-D., Zhou, D.-D., Zhang, B.-Z., & Zhang, J. (2024). *Fontisubflavum oceani
 Xu, Z., Chen, J., Li, Y., Shekarriz, E., Wu, W., Chen, B., & Liu, H. (2023). High microeukaryotic diversity in the cold-seep sediment. *Microbial Ecology, 86*(3), 2003–2020. https://doi.org/10.1007/s00248-023-02212-y
 
 Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & Liu, H. (2025). Contrasting diversity patterns between microeukaryotic and prokaryotic communities in cold-seep sediments. *ISME Communications, 5*(1), Article ycaf002. https://doi.org/10.1093/ismeco/ycaf002
+
+Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 
 Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus *Acharax* Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618
 

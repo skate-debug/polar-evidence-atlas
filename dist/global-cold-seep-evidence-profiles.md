@@ -1482,6 +1482,44 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1002/lno.70312) · `src:gcs-svalbard-seep-substrate-imagery` · Regional comparison / 区域比较
 
+## Structure and Spatial Heterogeneity of Chemosynthesis‐Based Deep‐Sea Archaeal and Bacterial Communities in Western South Atlantic
+
+西南大西洋里奥格兰德锥冷泉沉积物的原核群落异质性
+
+Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
+
+**Study scope / 研究范围**: Rio Grande Cone, Pelotas Basin, off southern Brazil: 59 sediment intervals from seven piston cores in areas A, C and E, from the core surface to as deep as 18 m below seafloor.
+
+巴西南部外海佩洛塔斯盆地里奥格兰德锥：A、C、E 区 7 根活塞岩芯的 59 份沉积层样品，最深至海床下 18 米。
+
+**Design / 研究设计**: Compare 16S rRNA gene profiles within and below the local sulfate–methane transition zone. Analyze the authors’ taxonomically defined ANME–SRB subset separately from the remaining prokaryotes.
+
+比较各岩芯局地硫酸盐–甲烷过渡带内及其下方的 16S rRNA 基因群落；将作者按分类界定的 ANME–SRB 子集与其余原核生物分开分析。
+
+**Finding / 发现**: Within- and below-transition samples shared 65% of the ASVs in the authors’ ANME–SRB subset, versus 49% in the remaining prokaryotic subset. The ordinations associated community composition with depth and methane in both subsets. Conductivity was also significant for the remaining prokaryotes in their fitted model.
+
+过渡带内及其下方样品共享作者 ANME–SRB 子集中 65% 的 ASV，其余原核子集的共享比例为 49%。 排序分析显示，两组群落组成均与深度和甲烷有关；对于其余原核生物，电导率在拟合模型中也显著相关。
+
+**Citation limits / 引用边界**: The taxonomic ANME–SRB subset does not identify actual microbial partnerships. Relative reads and taxon-based predictions do not measure pathway activity or methane oxidation rate.
+
+按分类归入 ANME–SRB 的序列不能证明实际的微生物伙伴关系；相对读段及基于分类的预测不能量化通路活性或甲烷氧化速率。
+
+**Discussion use / 讨论用途**: An international comparison of depth and geochemical structure in seep sediments. Match each paper’s transition-zone definition and depth scale before comparing to the SCS.
+
+用于国际冷泉沉积物深度及地球化学分异的比较；与南海比较时应先匹配各研究的过渡带定义与深度尺度。
+
+Sampling time / 采样时间：July 2013, MD195 campaign aboard Marion Dufresne. 2013 年 7 月，Marion Dufresne 号 MD195 航次。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Results, Community Composition and Spatial Heterogeneity, Figure 3E–F.
+
+结果：群落组成与空间异质性、图 3E–F。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12912882/) · `src:fl-rio-grande-cone-deep-seep-communities` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA1266721
+
 ## Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea
 
 三重同位素约束拉普捷夫海内陆架海底多年冻土释放的微生物成因甲烷
@@ -1829,6 +1867,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41408043) · `src:gcs-molloy-hydrate-mounds` · Regional comparison / 区域比较
+
+## Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity
+
+南加州冷泉碳酸盐的微生物组成与甲烷依赖硫化物生成恢复
+
+Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
+
+**Study scope / 研究范围**: Eight carbonate rocks from Del Mar (about 1,023 m) and Santa Monica Mound 800 (about 800 m), with adjacent sediment and water for marker-gene comparison. Reactivation tests used Del Mar outcrop material.
+
+德尔马（约 1,023 米）和圣莫尼卡丘 800（约 800 米）的 8 块碳酸盐岩，并采集邻近沉积物、海水作标记基因对照；再活化试验使用德尔马露头材料。
+
+**Design / 研究设计**: Profile communities inside and on carbonate and follow sulfide production after experimental methane exposure of initially low-activity rocks.
+
+分析碳酸盐岩内部与表面的微生物群落，并跟踪初始低活性岩石在实验性甲烷暴露后的硫化物生成。
+
+**Finding / 发现**: The Del Mar rock R4 showed an exponential rise in sulfide after a lag of about 300 days. A follow-up incubation confirmed that sulfide production in the reactivated sample depended on methane.
+
+德尔马岩石 R4 经约 300 天滞后后，硫化物呈指数式增加。补充培养确认重新活化样品的硫化物生成依赖甲烷。
+
+**Citation limits / 引用边界**: Sulfide is a proxy for sulfate-coupled anaerobic methane oxidation in this experiment. The lag in one carbonate and corroborating incubations do not give an in situ recovery time, carbon flux, or universal seep response.
+
+本实验以硫化物作为硫酸盐耦合厌氧甲烷氧化的代理指标。单块岩石的滞后期及补充培养不能推定原位恢复时间、碳通量或普遍冷泉响应。
+
+**Discussion use / 讨论用途**: Laboratory evidence that an initially low-activity seep rock can recover a methane-dependent sulfide signal after a long lag.
+
+用于引用初始低活性冷泉岩石经过较长滞后期后可恢复甲烷依赖硫化物信号的室内证据。
+
+Sampling time / 采样时间：May 2021, MBARI WF05–21, Western Flyer and ROV Doc Ricketts; long-term laboratory follow-up. 2021 年 5 月，MBARI WF05–21 航次，Western Flyer 号与 Doc Ricketts 遥控潜器；另进行长期室内培养。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Methods, Sampling; Results, Reactivation of low AOM carbonates in long-term incubations, Figure 6A and Supplementary Figure S12.
+
+方法：采样；结果：低 AOM 活性碳酸盐长期培养再活化、图 6A 与补图 S12。
+
+[Inspected source / 核查来源](https://academic.oup.com/ismej/article/19/1/wraf153/8248341) · `src:fl-california-seep-carbonate-methane-reactivation` · Mechanistic precedent / 机制先例
 
 ## Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps
 

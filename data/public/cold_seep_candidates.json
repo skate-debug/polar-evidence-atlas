@@ -11015,6 +11015,88 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-3390-microorganisms13051028",
+      "doi": "10.3390/microorganisms13051028",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production",
+      "publication_date": "2025-04-29",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Xiaoman Yan",
+        "Qinglei Sun",
+        "Ke Xu",
+        "Jintao Zhuo",
+        "Yuanyuan Sun",
+        "Guowei Qian",
+        "Xin Zhang",
+        "Li Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Xiaoman",
+          "lastName": "Yan"
+        },
+        {
+          "firstName": "Qinglei",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Ke",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Jintao",
+          "lastName": "Zhuo"
+        },
+        {
+          "firstName": "Yuanyuan",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Guowei",
+          "lastName": "Qian"
+        },
+        {
+          "firstName": "Xin",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "Microorganisms",
+      "volume": "13",
+      "issue": "5",
+      "pages": "1028",
+      "pmid": "",
+      "pmcid": "PMC12113678",
+      "url": "https://doi.org/10.3390/microorganisms13051028",
+      "compartments": [
+        "sediment",
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "symbioses",
+        "cultivation"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-02T03:36:15.468369+00:00",
+      "last_seen_at": "2026-12-02T03:36:15.468369+00:00"
+    },
+    {
       "id": "seep-candidate:10-1128-aem-02456-24",
       "collection": "scs-cold-seeps",
       "status": "candidate",

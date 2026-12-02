@@ -2656,6 +2656,54 @@ Evidence locator / 证据位置：Abstract; Sampling collection and measurement 
 
 [Inspected source / 核查来源](https://doi.org/10.1093/ismeco/ycaf002) · `src:scs-haima-microeukaryote-dna-rna`
 
+## Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production
+
+南海福尔摩沙冷泉沉积物和宿主附生弯曲菌门的多样性及培养表征
+
+Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
+
+**Design / 研究设计**: Profile 16S rRNA gene diversity in sediment and host-associated samples, recover seep isolates, and characterize nutrient compounds in laboratory-grown biomass.
+
+用 16S rRNA 基因比较沉积物与宿主相关样品的多样性，并对冷泉分离株及其培养生物量中的营养组分进行表征。
+
+**Sampling scope / 采样范围**: Formosa cold seep, northern South China Sea. The community comparison used twelve 2-cm sections of a single 24-cm core and eight foot- or abdomen-seta samples from Shinkaia crosnieri.
+
+南海北部福尔摩沙冷泉。群落比较使用一根 24 厘米沉积岩芯的 12 个 2 厘米切段，以及 8 份 Shinkaia crosnieri 足部或腹部刚毛样品。
+
+**Time / 时间**: Collection date not specified in the inspected sampling and Results sections.
+
+所核查的采样及结果段落未注明采集日期。
+
+**Methods / 方法**: Marker-gene amplicon sequencing; Microbial cultivation; Metabolomics
+
+标记基因扩增子测序；微生物培养；代谢组学
+
+**Measured or derived / 测量或推导指标**: 16S rRNA gene amplicon assignments across the sediment and seta samples.; Vitamin measurements on cultured isolate biomass.
+
+沉积物切段和刚毛样品中的 16S rRNA 基因扩增子分类。；培养分离株生物量的维生素测定。
+
+**Findings / 发现**: The survey recovered 1,091 Campylobacterota ASVs overall. Campylobacterota accounted for 12.2–53.6% of reads in sediment intervals and 33.0–87.7% in the seta samples. Chemical profiling reported 14 vitamins in biomass from the cultured Sulfurimonas isolate FCS5; the measurement was of cells grown in the laboratory, not of host tissues or seep water.
+
+共检出 1,091 个弯曲菌门 ASV；该门读段在各沉积层中占 12.2–53.6%，在刚毛样品中占 33.0–87.7%。 化学分析在硫单胞菌属分离株 FCS5 的培养生物量中报告了 14 种维生素；测定对象是实验室培养细胞，不是宿主组织或冷泉水。
+
+**Citation limits / 引用边界**: One core and selected host material are not a regional prevalence estimate. Amplicon fractions are not cell fractions, and nutrient detection in cultured cells does not measure transfer to hosts or in situ production.
+
+单根岩芯和选取的宿主材料不能代表区域普遍程度。扩增子读段比例不等于细胞比例，培养细胞中检测到的营养物也不等于宿主转移或原位产量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Results §3.1, Figure 1A and Supplementary Table S2.
+
+结果第 3.1 节、图 1A 及补表 S2。
+
+Evidence locator / 证据位置：Methods §2.5; Results §3.4, Table 2.
+
+方法第 2.5 节；结果第 3.4 节、表 2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12113678/) · `src:fl-formosa-seep-campylobacterota-setae`
+
+Data accessions / 数据登录号：PRJNA1206233, PRJNA1206339, PRJNA1206344, PRJNA1206546
+
 ## Deep-sea viral diversity and their role in host metabolism of complex organic matter
 
 南海冷泉与海山 DNA／RNA 病毒多样性及有机质代谢基因表达

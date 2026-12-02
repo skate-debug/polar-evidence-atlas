@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:32:13.580288+00:00",
+  "generated_at": "2026-12-02T03:36:15.581460+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -10553,6 +10553,179 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-1093-ismejo-wraf153",
+      "doi": "10.1093/ismejo/wraf153",
+      "title": "Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity.",
+      "publication_date": "2025-09-05",
+      "year": 2025,
+      "authors": [
+        "Mayr MJ",
+        "Parra SA",
+        "Connon SA",
+        "Narayanan AK",
+        "Murali R",
+        "Crémière A",
+        "Orphan VJ"
+      ],
+      "journal": "The ISME journal",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1093/ismejo/wraf153",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane",
+        "sulfur",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "40910361",
+      "pmcid": "PMC12422003",
+      "volume": "19",
+      "issue": "1",
+      "pages": "wraf153",
+      "author_records": [
+        {
+          "fullName": "Mayr MJ",
+          "lastName": "Mayr",
+          "firstName": "Magdalena J",
+          "initials": "MJ",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-3182-1480"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
+              },
+              {
+                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Parra SA",
+          "lastName": "Parra",
+          "firstName": "Sergio A",
+          "initials": "SA",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Connon SA",
+          "lastName": "Connon",
+          "firstName": "Stephanie A",
+          "initials": "SA",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Narayanan AK",
+          "lastName": "Narayanan",
+          "firstName": "Aditi K",
+          "initials": "AK",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-0627-1859"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Murali R",
+          "lastName": "Murali",
+          "firstName": "Ranjani",
+          "initials": "R",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-4073-9910"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
+              },
+              {
+                "affiliation": "School of Life Sciences, University of Nevada, Las Vegas, Las Vegas, NV 89154, United States."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Crémière A",
+          "lastName": "Crémière",
+          "firstName": "Antoine",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-7382-2097"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
+              },
+              {
+                "affiliation": "Geo-Ocean, Univ Brest, CNRS, Ifremer, UMR6538, Plouzané F-29280, France."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Orphan VJ",
+          "lastName": "Orphan",
+          "firstName": "Victoria J",
+          "initials": "VJ",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-5374-6178"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
+              },
+              {
+                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
+              }
+            ]
+          }
+        }
+      ],
+      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
+      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
+      "matched_queries": [
+        "seep_microbiology"
+      ],
+      "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-1126-science-adv8438",
       "doi": "10.1126/science.adv8438",
       "title": "Very-long-range dynamic triggering of mud volcano unrest and silent magnitude-6 fault slip.",
@@ -17319,179 +17492,6 @@
       "matched_queries": [
         "seep_microbiology",
         "arctic_margins"
-      ],
-      "discovery_source": "Europe PMC core API",
-      "discovery_scope_screen": "lexical_or_editorial"
-    },
-    {
-      "id": "global-seep-candidate:10-1093-ismejo-wraf153",
-      "doi": "10.1093/ismejo/wraf153",
-      "title": "Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity.",
-      "publication_date": "2025-01-01",
-      "year": 2025,
-      "authors": [
-        "Mayr MJ",
-        "Parra SA",
-        "Connon SA",
-        "Narayanan AK",
-        "Murali R",
-        "Crémière A",
-        "Orphan VJ"
-      ],
-      "journal": "The ISME journal",
-      "collection": "global-cold-seeps",
-      "url": "https://doi.org/10.1093/ismejo/wraf153",
-      "publication_stage": "journal_record",
-      "compartments": [
-        "carbonate"
-      ],
-      "topics": [
-        "community",
-        "genomes",
-        "methane",
-        "sulfur",
-        "geochemistry",
-        "methods"
-      ],
-      "sites": [
-        "global-comparison"
-      ],
-      "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
-      "pmid": "40910361",
-      "pmcid": "PMC12422003",
-      "volume": "19",
-      "issue": "1",
-      "pages": "wraf153",
-      "author_records": [
-        {
-          "fullName": "Mayr MJ",
-          "lastName": "Mayr",
-          "firstName": "Magdalena J",
-          "initials": "MJ",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-3182-1480"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
-              },
-              {
-                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Parra SA",
-          "lastName": "Parra",
-          "firstName": "Sergio A",
-          "initials": "SA",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Connon SA",
-          "lastName": "Connon",
-          "firstName": "Stephanie A",
-          "initials": "SA",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Narayanan AK",
-          "lastName": "Narayanan",
-          "firstName": "Aditi K",
-          "initials": "AK",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0003-0627-1859"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Murali R",
-          "lastName": "Murali",
-          "firstName": "Ranjani",
-          "initials": "R",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0003-4073-9910"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
-              },
-              {
-                "affiliation": "School of Life Sciences, University of Nevada, Las Vegas, Las Vegas, NV 89154, United States."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Crémière A",
-          "lastName": "Crémière",
-          "firstName": "Antoine",
-          "initials": "A",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0001-7382-2097"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
-              },
-              {
-                "affiliation": "Geo-Ocean, Univ Brest, CNRS, Ifremer, UMR6538, Plouzané F-29280, France."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Orphan VJ",
-          "lastName": "Orphan",
-          "firstName": "Victoria J",
-          "initials": "VJ",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-5374-6178"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, United States."
-              },
-              {
-                "affiliation": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, United States."
-              }
-            ]
-          }
-        }
-      ],
-      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
-      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
-      "matched_queries": [
-        "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
       "discovery_scope_screen": "lexical_or_editorial"

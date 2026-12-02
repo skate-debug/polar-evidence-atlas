@@ -133,13 +133,30 @@
     {
       "doi": "10.1002/ece3.72973",
       "candidate_id": "global-seep-candidate:10-1002-ece3-72973",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-rio-grande-cone-deep-seep-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912882/",
+      "locator": "Results, Community Composition and Spatial Heterogeneity, Figure 3E–F.",
+      "reason": "An international comparison of depth and geochemical structure in seep sediments. Match each paper’s transition-zone definition and depth scale before comparing to the SCS.",
+      "reason_zh": "用于国际冷泉沉积物深度及地球化学分异的比较；与南海比较时应先匹配各研究的过渡带定义与深度尺度。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1002/ece3.74597",
@@ -4210,13 +4227,32 @@
     {
       "doi": "10.1093/ismejo/wraf153",
       "candidate_id": "global-seep-candidate:10-1093-ismejo-wraf153",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-california-seep-carbonate-methane-reactivation",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341",
+      "locator": "Methods, Sampling; Results, Reactivation of low AOM carbonates in long-term incubations, Figure 6A and Supplementary Figure S12.",
+      "reason": "Laboratory evidence that an initially low-activity seep rock can recover a methane-dependent sulfide signal after a long lag.",
+      "reason_zh": "用于引用初始低活性冷泉岩石经过较长滞后期后可恢复甲烷依赖硫化物信号的室内证据。",
+      "compartments": [
+        "carbonate",
+        "sediment",
+        "bottom-water"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "genomes"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1093/ismejo/wraf242",
@@ -7839,13 +7875,16 @@
     {
       "doi": "10.3390/microorganisms13051028",
       "candidate_id": "global-seep-candidate:10-3390-microorganisms13051028",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "status": "excluded",
+      "reviewed_at": "2026-12-01",
+      "access_level": "full_text_extracts",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "out_of_scope",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12113678/",
+      "locator": "Results §3.1 and Figure 1.",
+      "reason": "The reported samples were collected at the Formosa cold seep in the South China Sea; this paper does not provide an independent international site comparison.",
+      "reason_zh": "论文报告的样品来自南海福尔摩沙冷泉，不提供独立的国际站位比较。",
+      "next_action": "Use the single curated profile in the South China Sea collection."
     },
     {
       "doi": "10.3390/microorganisms8030367",

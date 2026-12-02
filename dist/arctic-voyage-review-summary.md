@@ -1,6 +1,6 @@
 # Arctic voyage review ledger / 北极航次核查记录
 
-As of 2026-11-18. Original baseline 406 unique papers; 75 cumulative additions (1 this release); atlas now 502 unique sources. / 原基线 406 篇，累计新增 75 篇（本轮 1 篇），图谱现共 502 个唯一来源。
+As of 2026-11-18. Original baseline 406 unique papers; 75 cumulative additions (1 this release); atlas now 507 unique sources. / 原基线 406 篇，累计新增 75 篇（本轮 1 篇），图谱现共 507 个唯一来源。
 
 71/75 additions are within the recent first-publication window. 16 previously curated sources are reused only in this reading set. / 新增中 71/75 篇位于近五年首次发表窗口，阅读专题另复用 16 篇已有来源。
 

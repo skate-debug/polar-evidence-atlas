@@ -4608,6 +4608,33 @@
       "inspected_abstract_sha256": "213d5c27c04a31692b50c95bc99ef61edb8e9d01bd0cea5f2fbdfe32bed37050"
     },
     {
+      "doi": "10.3390/microorganisms13051028",
+      "candidate_id": "seep-candidate:10-3390-microorganisms13051028",
+      "source_id": "src:fl-formosa-seep-campylobacterota-setae",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12113678/",
+      "locator": "Results §3.1, Figure 1A and Supplementary Table S2.",
+      "reason": "Use for comparing Campylobacterota across sediment and host setae and for laboratory evidence of isolate nutrient composition. The study does not sample a water-column community.",
+      "reason_zh": "用于比较沉积物与宿主刚毛上的弯曲菌门，并引用分离株营养组成的实验室证据。本研究未采集水柱群落。",
+      "compartments": [
+        "sediment",
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "symbioses",
+        "cultivation"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.3390/microorganisms13122672",
       "candidate_id": "seep-candidate:10-3390-microorganisms13122672",
       "source_id": "src:scs-site-f-sponge-partitioning",

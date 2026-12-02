@@ -490,7 +490,7 @@ Liu, Y.-P., Fang, S.-T., Shi, Z.-Z., Wang, B.-G., Li, X.-N., & Ji, N.-Y. (2020).
 
 Liu, Z., Li, M., Yi, Q., Wang, L., & Song, L. (2018). The neuroendocrine-immune regulation in response to environmental stress in marine bivalves. *Frontiers in Physiology, 9*, Article 1456. https://doi.org/10.3389/fphys.2018.01456
 
-Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western south Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
+Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
 
 Lu, R., Li, D., Guo, Y., Cui, Z., Wei, Z., Fan, G., Zhang, W., Wang, Y., Gu, Y., Han, M., Liu, S., & Meng, L. (2024). Comparative metagenomics highlights the habitat-related diversity in taxonomic composition and metabolic potential of deep-sea sediment microbiota. *Heliyon, 10*(22), Article e39055. https://doi.org/10.1016/j.heliyon.2024.e39055
 
@@ -522,9 +522,9 @@ Martin, J. W., Wall, A. R., Shank, T., Cha, H., Seid, C. A., & Rouse, G. W. (201
 
 Matsumoto, Y., Luo, Z., Sato, T., Shitashima, K., Maeda, Y., Koike, M., Kumakura, E., Suzuki, Y., Sugiyama, T., Mori, A., & Goto, K. (2026). Development of machine learning models to determine CO2 seepage in the ocean based on the seepage and non-seepage database. *Marine Pollution Bulletin, 232*, Article 120036. https://doi.org/10.1016/j.marpolbul.2026.120036
 
-Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). *Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and novel pmmo diversity*. [Preprint]. Preprint server. https://doi.org/10.1101/2025.02.04.636526
+Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). *Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and novel pMMO diversity*. [Preprint]. Preprint server. https://doi.org/10.1101/2025.02.04.636526
 
-Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pmmo diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
+Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
 
 Mccowin, M. F., & Rouse, G. W. (2018). A new lamellibrachia species and confirmed range extension for lamellibrachia barhami (Siboglinidae, Annelida) from Costa Rica methane seeps. *Zootaxa, 4504*(1), 1–22. https://doi.org/10.11646/zootaxa.4504.1.1
 

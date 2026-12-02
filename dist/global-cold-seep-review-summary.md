@@ -1,16 +1,16 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 514 active DOI records; 155 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 514 active DOI records; 157 persistent curated comparisons; 22 archived records.
 
-Access: 103 abstract-scoped, 14 bibliographic-record only, 38 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，38 篇已核查相关全文段落。
+Access: 103 abstract-scoped, 14 bibliographic-record only, 40 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，40 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 323 |
-| curated | 135 |
-| excluded | 1 |
+| awaiting_source_review | 320 |
+| curated | 137 |
+| excluded | 2 |
 | version_check | 55 |
 
 ## Remaining candidates / 待核查候选
@@ -66,8 +66,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Distinctive microfabrics and radiometric age of seep carbonates from the Romagna Apennines (San Vernicio, Italy): Insights into seepage dynamics](https://doi.org/10.21203/rs.3.rs-9200516/v1) (2026; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Carbon, nitrogen, and sulfur cycling unveil deep-sea microbial niches in the Atacama Trench.](https://doi.org/10.1038/s41467-026-70869-3) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Structure and Spatial Heterogeneity of Chemosynthesis-Based Deep-Sea Archaeal and Bacterial Communities in Western South Atlantic.](https://doi.org/10.1002/ece3.72973) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species Novipirellula methanifontis sp. nov.](https://doi.org/10.1038/s41598-025-33410-y) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -141,8 +139,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Influence of ambient geochemical and microbiological variables on the bacterial diversity in a cold seep ecosystem in North Indian Ocean](https://doi.org/10.1016/j.gsf.2025.102015) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production.](https://doi.org/10.3390/microorganisms13051028) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production.](https://doi.org/10.3390/microorganisms13051028) (2025; excluded). The reported samples were collected at the Formosa cold seep in the South China Sea; this paper does not provide an independent international site comparison. 论文报告的样品来自南海福尔摩沙冷泉，不提供独立的国际站位比较。
+  Next action: Use the single curated profile in the South China Sea collection.
 - [CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning](https://doi.org/10.1101/2025.04.20.649691) (2025; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Black Carbon Formation at Cold Seeps and Its Potential Contribution to the Marine Black Carbon Budget.](https://doi.org/10.1021/acs.est.4c12940) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -174,8 +172,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Hydrate formation in porous media with upward-migrating methane and its implications for the evolution of deep-sea cold seep ecosystems.](https://doi.org/10.1016/j.scitotenv.2024.178299) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [﻿A faunal inventory of methane seeps on the Pacific margin of Costa Rica.](https://doi.org/10.3897/zookeys.1222.134385) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity.](https://doi.org/10.1093/ismejo/wraf153) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Ammonia oxidation by aerobic methanotrophs as a source of marine nitrous oxide.](https://doi.org/10.1093/ismejo/wraf242) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
