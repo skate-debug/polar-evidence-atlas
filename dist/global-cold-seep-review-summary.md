@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-16–2026-11-16. 514 active DOI records; 151 persistent curated comparisons; 21 archived records.
+Window: 2016-11-26–2026-11-26. 514 active DOI records; 155 persistent curated comparisons; 22 archived records.
 
-Access: 103 abstract-scoped, 14 bibliographic-record only, 34 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，34 篇已核查相关全文段落。
+Access: 103 abstract-scoped, 14 bibliographic-record only, 38 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，38 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 327 |
-| curated | 131 |
+| awaiting_source_review | 323 |
+| curated | 135 |
 | excluded | 1 |
 | version_check | 55 |
 
@@ -43,8 +43,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Development of machine learning models to determine CO2 seepage in the ocean based on the seepage and non-seepage database.](https://doi.org/10.1016/j.marpolbul.2026.120036) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep.](https://doi.org/10.1128/aem.02490-25) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea.](https://doi.org/10.1073/pnas.2608127123) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal.](https://doi.org/10.1038/s41598-026-54088-w) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -68,8 +66,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Distinctive microfabrics and radiometric age of seep carbonates from the Romagna Apennines (San Vernicio, Italy): Insights into seepage dynamics](https://doi.org/10.21203/rs.3.rs-9200516/v1) (2026; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Carbon, nitrogen, and sulfur cycling unveil deep-sea microbial niches in the Atacama Trench.](https://doi.org/10.1038/s41467-026-70869-3) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps.](https://doi.org/10.1038/s41598-025-32153-0) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Structure and Spatial Heterogeneity of Chemosynthesis-Based Deep-Sea Archaeal and Bacterial Communities in Western South Atlantic.](https://doi.org/10.1002/ece3.72973) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -200,8 +196,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [CABO-16S – A Combined Archaea, Bacteria, Organelle 16S database for amplicon analysis of prokaryotes and eukaryotes in environmental samples](https://doi.org/10.1101/2024.10.23.619938) (2024; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [﻿New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin.](https://doi.org/10.3897/zookeys.1214.128594) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications.](https://doi.org/10.1186/s40168-024-01912-y) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Comparative metagenomics highlights the habitat-related diversity in taxonomic composition and metabolic potential of deep-sea sediment microbiota.](https://doi.org/10.1016/j.heliyon.2024.e39055) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -779,8 +773,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Tropical CO2 seeps reveal the impact of ocean acidification on coral reef invertebrate recruitment.](https://doi.org/10.1016/j.marpolbul.2016.12.031) (2016; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).](https://doi.org/10.11646/zootaxa.4196.3.1) (2016; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 
 ## Discovery filtering / 发现阶段过滤
 
@@ -913,5 +905,6 @@ Older source profiles and decisions remain available after their discovery recor
 - [Comparative Analysis of Methane-Oxidizing Archaea and Sulfate-Reducing Bacteria in Anoxic Marine Sediments](https://doi.org/10.1128/aem.67.4.1922-1934.2001): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Diversity and Distribution of Methanotrophic Archaea at Cold Seeps](https://doi.org/10.1128/aem.71.1.467-479.2005): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Anaerobic Oxidation of Methane: Progress with an Unknown Process](https://doi.org/10.1146/annurev.micro.61.080706.093130): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).](https://doi.org/10.11646/zootaxa.4196.3.1): Outside the current rolling discovery window; evidence and reviews remain available.
 - [Ecology of Cold Seep Sediments](https://doi.org/10.1201/9781420037449.ch1): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Genomic and Transcriptomic Evidence for Carbohydrate Consumption among Microorganisms in a Cold Seep Brine Pool.](https://doi.org/10.3389/fmicb.2016.01825): Outside the current rolling discovery window; evidence and reviews remain available.

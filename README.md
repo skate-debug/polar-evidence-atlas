@@ -57,30 +57,31 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `article/sanya-arctic-voyage-literature-guide.md` — separates the documented 2025 Sanya voyage, the 2026 mission announcement and published results from other expeditions.
 - `config/field_literature.json` — field definitions for the two-tier field library: Europe PMC and Crossref queries, scope patterns, rolling recent windows and classic citation rules.
 - `data/field_library.json` — abstract-free field library for every field: recent works inside its rolling window plus highly cited classics and field foundations published before it, with Crossref citation counts, how many of the field's recent papers cite each work, provisional themes and joins to curated sources and review ledgers. Records are candidates, never claims.
+- [Field full-text review](dist/field-full-text-review.md) and [its APA 7 references](references/field-full-text-apa7.md) — bilingual profiles and located claims from the dated editorial packets in `config/field_reviewed_*.json`, plus access/version holds and a DOI-level status tally.
 - `dist/field-literature.csv`, `dist/field-literature-summary.md` and `references/field-classics-apa7.md` — the sortable field × tier inventory, ranked classics with query logs, and APA 7 classics by field.
 
-The polar collection prioritizes recent literature and retains older baselines. The Arctic-voyage reading set assesses recency over 18 November 2021–18 November 2026; its last broad discovery run was on 16 November 2026. The SCS cumulative discovery window remains 12 October 2016–5 November 2026; the international active window is 16 November 2016–16 November 2026, with older baselines preserved in its archive. Discovery uses first publication date; citations use the version-of-record bibliographic year. Global comparison studies enter the SCS collection only when SCS sampling is documented.
+The polar collection prioritizes recent literature and retains older baselines. The Arctic-voyage reading set assesses recency over 18 November 2021–18 November 2026; its last broad discovery run was on 16 November 2026. The SCS cumulative discovery window remains 12 October 2016–5 November 2026; the international active window is 26 November 2016–26 November 2026, with older records preserved in its archive. Discovery uses first publication date; citations use the version-of-record bibliographic year. Global comparison studies enter the SCS collection only when SCS sampling is documented.
 
 Every field also has a two-tier [field library](#field-literature-recent-works-and-classics) with windows ending 26 November 2026: the recent tier keeps all screened works from the field's rolling window (five years for polar fields, ten for seep fields), and the classic and foundation tiers add highly cited older works the field relies on. Field-library records are discovery candidates; they extend reading coverage, not the curated evidence counts below.
 
 ## Current snapshot
 
-Field-library expansion: **29 November 2026**. All eight fields now list recent works, highly cited classics and the foundations their recent papers rely on: **16,590 unique DOI records**, forming 15,546 recent, 2,551 classic and 552 foundation field memberships (a paper can belong to several fields). They are discovery candidates and leave the curated counts below unchanged; all 481 curated sources appear in their fields. See [Field literature](#field-literature-recent-works-and-classics).
+Field full-text curation: **1 December 2026**. The first [review batch](dist/field-full-text-review.md) adds **21 new papers and 23 located claims** across all eight fields. Each profile records sampled scope, method, contribution, evidence locator and citation limits. Sixteen unconfirmed discovery memberships were moved to audit provenance. No new search was run and all **16,590 unique DOI records** are retained. The inventory and curated library have different denominators.
 
 Targeted source addition: **18 November 2026**. [Cao et al. (2020)](https://doi.org/10.1186/s40168-020-00826-9) is indexed under both Arctic and Antarctic prokaryotes. The 60 samples were seawater, not sea ice. The [author-order and funding correction](https://doi.org/10.1186/s40168-020-00871-4) is linked to the same profile and is not a second study.
 
-- **481 unique curated source records = 137 polar + 198 SCS + 146 international sources**. The Arctic module has added 75 cumulatively since the 406-source baseline; its 16 reused references are not counted again
-- **503 evidence claims = 499 pre-existing + four new**. The new claims distinguish gene-catalog coverage, taxonomic overlap, genome enrichment and predicted function
-- 376 controlled concepts, including 43 documented expedition/program nodes; 870 graph nodes and 4,648 edges in this build
-- Of the 75 cumulative additions, 60 profiles are based on inspected full-text passages and 15 are abstract-scoped. By first publication, 71 are inside the five-year window; four are retained as older baselines
-- 329 SCS inventory DOI records with retrieved metadata, including 9 labeled preprints and 3 correction notices; DOI records are not independent studies
-- SCS decisions: 198 curated, 41 awaiting supporting source text, 68 screened as context, 12 excluded, 3 linked notices and 7 awaiting version checks
-- SCS access: 143 abstract-scoped, 41 inspected full-text-passage profiles and 14 legacy bibliographic-only records. Bibliographic-only records must not be used as verified scientific-result evidence
-- The international view contains 151 curated records: 146 primary international sources plus five shared SCS/global sources, counted once in the atlas. Access: 103 abstract-scoped, 34 inspected full-text-passage profiles and 14 legacy bibliographic-only records
-- International inventory: 514 active DOI records and 21 archived baselines. Active decisions: 131 curated, 327 awaiting source review, 55 awaiting version checks and one withdrawn preprint excluded from evidence
-- SCS/international active overlap: 18 DOIs, so **329 + 514 − 18 = 825 unique active cold-seep inventory records**. Discovery records, curated sources and graph nodes are different objects
+- **502 unique curated source records = 151 polar + 202 SCS + 149 international sources**. Four recent full-text profiles in the international view include one shared with SCS; it is counted once in the atlas
+- **526 evidence claims = 503 pre-existing + 23 new**. Earlier profiles and claims are unchanged
+- 376 controlled concepts, including 43 documented expedition/program nodes; 891 graph nodes and 4,836 edges in this build
+- The earlier Arctic voyage module retains 75 reviewed additions, 60 from full-text passages and 15 abstract-scoped, plus 16 reused references. Its own date window and DOI provenance are separate from this field batch
+- 331 SCS inventory DOI records with retrieved metadata, including eight labeled preprints and three correction notices; one preprint is now linked to its published version in provenance, not counted twice
+- SCS active decisions: 202 curated, 41 awaiting supporting source text, 67 screened as context, 11 excluded, three linked notices and seven awaiting version checks
+- SCS access: 143 abstract-scoped, 45 inspected full-text-passage profiles and 14 legacy bibliographic-only records. Bibliographic-only records must not be used as verified scientific-result evidence
+- The international view contains 155 curated records: 149 primary international sources plus six shared SCS/global sources. Access: 103 abstract-scoped, 38 inspected full-text-passage profiles and 14 legacy bibliographic-only records
+- International inventory: 514 active DOI records and 22 archived records. Active decisions: 135 curated, 323 awaiting source review, 55 awaiting version checks and one withdrawn preprint excluded from evidence
+- SCS/international active overlap: 19 DOIs, so **331 + 514 − 19 = 826 unique active cold-seep inventory records**. Discovery records, curated sources and graph nodes are different objects
 - Focused Arctic discovery: 101 active DOI records, comprising 78 already represented in the atlas, 10 awaiting source review, 12 awaiting version checks and one linked preprint; one older record is archived. These overlap the other inventories and cannot be added to their paper totals. The bounded searches returned 876 unique DOI records before scope screening; two separately inspected supplements are tracked explicitly
-- 176 SCS inventory records have a provisional microbial-priority tag; thematic tags overlap and are not additive paper counts
+- 179 SCS inventory records have a microbial-priority tag; thematic tags overlap and are not additive paper counts
 - Nine compartment labels, including explicit categories for unreported sampling medium, wood/organic substrates and terrestrial seep water/ice, and fifteen microbial/environmental themes, including mercury and methylmercury
 - The original polar queue remains separate: 161 screened current candidates, with 12 retained for verification, 10 background/methods references, 12 deferred, and 127 excluded
 - Across the polar current-and-archived review ledger, 27 retained candidates have verification packets: 14 full-text checked and promoted, 1 publisher page checked, and 12 DOI/abstract checked
@@ -95,16 +96,18 @@ Each field has its own discovery library in [`data/field_library.json`](data/fie
 
 | Field | Recent window | Recent works | Classics | Foundations | Already curated | Citation floor | Top per query | Cited by recent field papers |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [Antarctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 124 | 62 | 30 | 11 | ≥30 | 40 | ≥4 |
-| [Arctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 89 | 45 | 21 | 10 | ≥30 | 40 | ≥4 |
-| [Antarctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 789 | 233 | 55 | 24 | ≥75 | 40 | ≥8 |
-| [Arctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 620 | 185 | 51 | 85 | ≥75 | 40 | ≥8 |
-| [Arctic and Antarctic eukaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-eukaryotes) | 26 Nov 2021 – 26 Nov 2026 | 2,216 | 446 | 56 | 70 | ≥100 | 30 | ≥12 |
-| [Polar geography, geology, geochemistry, nutrients and circulation](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-earth-system) | 26 Nov 2021 – 26 Nov 2026 | 8,181 | 915 | 128 | 129 | ≥150 | 25 | ≥25 |
-| [South China Sea cold seeps](https://skate-debug.github.io/polar-evidence-atlas/?field=scs-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 751 | 79 | 136 | 208 | ≥30 | 40 | ≥12 |
-| [Cold seeps across regions](https://skate-debug.github.io/polar-evidence-atlas/?field=global-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 2,776 | 586 | 75 | 195 | ≥75 | 40 | ≥12 |
+| [Antarctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 124 | 62 | 30 | 15 | ≥30 | 40 | ≥4 |
+| [Arctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 89 | 45 | 21 | 12 | ≥30 | 40 | ≥4 |
+| [Antarctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 787 | 233 | 55 | 26 | ≥75 | 40 | ≥8 |
+| [Arctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 619 | 185 | 51 | 90 | ≥75 | 40 | ≥8 |
+| [Arctic and Antarctic eukaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-eukaryotes) | 26 Nov 2021 – 26 Nov 2026 | 2,213 | 446 | 56 | 75 | ≥100 | 30 | ≥12 |
+| [Polar geography, geology, geochemistry, nutrients and circulation](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-earth-system) | 26 Nov 2021 – 26 Nov 2026 | 8,171 | 915 | 128 | 132 | ≥150 | 25 | ≥25 |
+| [South China Sea cold seeps](https://skate-debug.github.io/polar-evidence-atlas/?field=scs-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 751 | 79 | 136 | 212 | ≥30 | 40 | ≥12 |
+| [Cold seeps across regions](https://skate-debug.github.io/polar-evidence-atlas/?field=global-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 2,776 | 586 | 75 | 199 | ≥75 | 40 | ≥12 |
 
 "Already curated" counts records with a curated profile anywhere in the atlas. Three older curated sources below their field's citation floor are listed as baselines.
+
+The full-text queue accounts for the whole DOI inventory without implying universal review: 502 linked profiles (including the new 21), 14,351 journal records waiting for source review, 1,401 preprints waiting for version review, 332 other publication types, and four targeted access/version holds. Journal status and PMCID availability are not substitutes for passage inspection. New verified assignments supersede provisional field tags for the reviewed DOI only.
 
 - **Recent works** are every record first published inside the field's window that passes its scope screen: the region and topic both in the title, or one in the title and repeated mentions of the other in the abstract. Abstracts are read during screening and never stored. Works that several recent field papers cite are added when they pass the same screen (494 field memberships).
 - **Classics** were first published before the window, pass the field's scope screen and meet its Crossref citation floor. 1,695 qualified by ranking among the most cited results of a field query. Another 852 are cited by enough of the field's recent journal records, read from Crossref's open reference lists, which cover 90–99% of those records. That route finds classics the searches ranked too low, such as the Vostok ice-core record (1999) and Martin's iron hypothesis (1990). The remaining 4 are older curated sources.

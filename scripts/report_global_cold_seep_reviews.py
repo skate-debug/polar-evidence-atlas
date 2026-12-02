@@ -5,6 +5,7 @@ import csv
 import json
 from collections import Counter
 from pathlib import Path
+from curate_field_reviews import load_batches
 from export_cold_seep_references import reference
 from update_global_cold_seep_candidates import load, export_inventory
 
@@ -18,6 +19,16 @@ def main():
     reviews = {item["doi"]: item for item in load("global_cold_seep_reviews.json", {"reviews": []})["reviews"]}
     packets = json.loads((ROOT / "config/global_cold_seep_reviewed.json").read_text())
     sources = {item["doi"]: item for item in load("sources.json", [])}
+    # Field reviews are original evidence packets too; retain their one DOI
+    # source and include them in the international view and APA set.
+    present = {p["doi"] for p in packets}
+    field_packets, _ = load_batches()
+    for doi, row in field_packets.items():
+        if "global-cold-seeps" not in row["fields"] or doi not in sources or doi in present:
+            continue
+        packets.append({**row, "discussion": row["use"], "locator": row["findings"][0]["locator"],
+                        "finding": [" ".join(f["statement"][i] for f in row["findings"]) for i in (0, 1)],
+                        "existing_source_id": sources[doi]["id"] if sources[doi]["collection"] != "global-cold-seeps" else None})
     candidates = {item["doi"]: item for item in archive["candidates"] + inventory["candidates"]}
     active_count = len(inventory["candidates"])
     export_inventory(inventory)

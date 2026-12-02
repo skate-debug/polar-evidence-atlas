@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-12-01",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
@@ -317,6 +317,22 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.1007/s42995-026-00368-3",
+      "candidate_id": "seep-candidate:10-1007-s42995-026-00368-3",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-haima-chiridota-gut-symbionts",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://doi.org/10.1007/s42995-026-00368-3",
+      "locator": "Abstract; Materials and methods (Sample collections and metagenomic sequencing); Results (taxonomic composition, and the methane, sulfur and carbohydrate sections).",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Extend with additional section- or figure-specific claims as needed.",
+      "inspected_abstract_sha256": null
+    },
+    {
       "doi": "10.1016/j.apenergy.2025.125482",
       "status": "excluded",
       "access_level": "title_only",
@@ -388,6 +404,22 @@
       "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Extend with additional section- or figure-specific claims as needed.",
+      "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1016/j.chemgeo.2026.123408",
+      "candidate_id": "seep-candidate:10-1016-j-chemgeo-2026-123408",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-carbonate-reactive-phosphorus",
+      "access_level": "abstract",
+      "evidence_url": "https://doi.org/10.1016/j.chemgeo.2026.123408",
+      "locator": "Publisher abstract on the ScienceDirect landing page: carbonate mineralogy and phosphorus retention at South China Sea seeps.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": null
     },
     {
@@ -707,6 +739,22 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Extend with additional section- or figure-specific claims as needed.",
       "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1016/j.gca.2026.10.006",
+      "candidate_id": "seep-candidate:10-1016-j-gca-2026-10-006",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-haima-anme-lipid-hydrogen",
+      "access_level": "abstract",
+      "evidence_url": "https://doi.org/10.1016/j.gca.2026.10.006",
+      "locator": "Publisher abstract on ScienceDirect; Crossref deposited no abstract.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "inspected_abstract_sha256": "34493cb62d4ea466d1f4e320674813bb86776ec3eb2cb72d3d874da44a29fddd"
     },
     {
       "doi": "10.1016/j.gloplacha.2024.104439",
@@ -1370,6 +1418,22 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.1016/j.marpetgeo.2025.107449",
+      "candidate_id": "seep-candidate:10-1016-j-marpetgeo-2025-107449",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-haima-hydrate-clumped-methane",
+      "access_level": "abstract",
+      "evidence_url": "https://ui.adsabs.harvard.edu/abs/2025MarPG.18007449C/abstract",
+      "locator": "Publisher abstract as carried by the NASA ADS record; Crossref deposited no abstract.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "inspected_abstract_sha256": "fdb102ca6057de8e1d9e1423add55d714e4453606d26b1bea670d76ebd6ee71b"
+    },
+    {
       "doi": "10.1016/j.marpetgeo.2025.107522",
       "candidate_id": "seep-candidate:10-1016-j-marpetgeo-2025-107522",
       "status": "curated",
@@ -1869,6 +1933,22 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.1021/acs.energyfuels.6c01480",
+      "candidate_id": "seep-candidate:10-1021-acs-energyfuels-6c01480",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-shenhu-methane-solubility",
+      "access_level": "abstract",
+      "evidence_url": "https://doi.org/10.1021/acs.energyfuels.6c01480",
+      "locator": "Publisher abstract as indexed by OpenAlex; Crossref deposited no abstract.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "inspected_abstract_sha256": "c3811a94ce0807290d2dc971fc55ea395d5bd2307bff54e6d33193d323188c03"
+    },
+    {
       "doi": "10.1021/acs.est.3c01276",
       "status": "screened_context",
       "access_level": "abstract",
@@ -2051,6 +2131,22 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "b44647bb3f03809f65d1254952f8dd14bdc9d4cd1923c62bbb16e6c5bd7b4f56"
+    },
+    {
+      "doi": "10.1029/2025gb008735",
+      "candidate_id": "seep-candidate:10-1029-2025gb008735",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-haima-aom-iron-phosphorus-efflux",
+      "access_level": "abstract",
+      "evidence_url": "https://doi.org/10.1029/2025gb008735",
+      "locator": "Crossref-deposited abstract: efflux comparison and the proposed anaerobic-methane-oxidation cascade.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "inspected_abstract_sha256": null
     },
     {
       "doi": "10.1029/2025gl115957",
@@ -3396,6 +3492,35 @@
       "inspected_abstract_sha256": "9f991527e3470cdbb47cdab8b7c4b21de3026c7828315a7bca0ac09dc36f19c7"
     },
     {
+      "doi": "10.1186/s40168-024-01912-y",
+      "candidate_id": "seep-candidate:10-1186-s40168-024-01912-y",
+      "source_id": "src:fl-seep-thaumarchaeota-nitrification",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC11463064",
+      "locator": "Results, Distribution of Thaumarchaeota and ammonia-utilization genes; Figure 2C–E.",
+      "reason": "An SCS-based comparison showing why shallow sediment nitrogen metabolism should be considered alongside methane cycling.",
+      "reason_zh": "以南海为实测基础的比较，提示讨论甲烷循环时也应关注浅层沉积物的氮代谢。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "nitrogen",
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "haima",
+        "site-f",
+        "regional",
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1186/s40168-025-02116-8",
       "candidate_id": "seep-candidate:10-1186-s40168-025-02116-8",
       "status": "curated",
@@ -3684,6 +3809,34 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.3389/fmars.2020.00543",
+      "candidate_id": "seep-candidate:10-3389-fmars-2020-00543",
+      "source_id": "src:fl-taiwan-seep-water-methane-plumes",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00543/full",
+      "locator": "Methods, Water Sampling and Methane Oxidation; Results, Oceanographic Data and Methane Distribution; Conclusion.",
+      "reason": "A water-column comparator for matching height above the seabed and separating near-seep methane from upper-ocean anomalies.",
+      "reason_zh": "作为水柱比较文献，匹配距海底高度并区分近泉甲烷与上层海洋异常。",
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "site-f",
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.3389/fmars.2021.698945",
       "candidate_id": "seep-candidate:10-3389-fmars-2021-698945",
       "status": "curated",
@@ -3845,6 +3998,33 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.3389/fmars.2023.1111133",
+      "candidate_id": "seep-candidate:10-3389-fmars-2023-1111133",
+      "source_id": "src:fl-northern-scs-seep-sulfate-model",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1111133/full",
+      "locator": "Table 1 and Sections 3.2, 4.1 and 5.",
+      "reason": "A regional geochemical comparison for separating organic matter-driven and methane-associated sulfate consumption.",
+      "reason_zh": "为区分有机质驱动与甲烷相关的硫酸盐消耗提供区域地球化学参照。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "qiongdongnan",
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.3389/fmars.2023.1147751",
       "status": "screened_context",
       "access_level": "abstract",
@@ -3902,6 +4082,22 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "a41a20c9ba603888e2f02c2ece0ba15693e6622980d341dc2b05a851d16c1676"
+    },
+    {
+      "doi": "10.3389/fmars.2025.1528106",
+      "candidate_id": "seep-candidate:10-3389-fmars-2025-1528106",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-formosa-haima-bivalve-shell-archives",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://doi.org/10.3389/fmars.2025.1528106",
+      "locator": "Abstract; section 2.1 Sample acquisition and pretreatment; opening of section 3.1 on element heterogeneity.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Extend with additional section- or figure-specific claims as needed.",
+      "inspected_abstract_sha256": null
     },
     {
       "doi": "10.3389/fmars.2025.1530207",
@@ -4253,6 +4449,22 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "4a906e0905899be6e73a751dc158e972d55bf3fff0f2831e39803264eb387772"
+    },
+    {
+      "doi": "10.3390/jmse14191846",
+      "candidate_id": "seep-candidate:10-3390-jmse14191846",
+      "status": "curated",
+      "reviewed_at": "2026-11-05",
+      "source_id": "src:scs-shenhu-hydrate-free-gas-logs",
+      "access_level": "abstract",
+      "evidence_url": "https://doi.org/10.3390/jmse14191846",
+      "locator": "Crossref-deposited publisher abstract: log identification and the core-experiment comparison.",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
+      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
+      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "inspected_abstract_sha256": "95badda421f1cdafcd150aef99a09c00e8d20e1eb44d32885250db361ef66147"
     },
     {
       "doi": "10.3390/jmse14201881",
@@ -4608,17 +4820,27 @@
     },
     {
       "doi": "10.3897/zookeys.1198.112618",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3897/zookeys.1198.112618",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3897-zookeys-1198-112618",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-acharax-holotype",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC11063622",
+      "locator": "Materials and methods; Material examined; Molecular support; Figure 3.",
+      "reason": "Cite as a taxonomic reference for Haima seep fauna and as the voucher anchor for subsequent host–microbe comparisons.",
+      "reason_zh": "可引用为海马冷泉底栖动物的分类学依据，亦可作为后续宿主—微生物比较的标本参照。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3897/zookeys.1204.121088",
@@ -4777,134 +4999,6 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "b873b55a87cc375b2be10a2c2f5ab1ece7e8b388c86ef0ff226432688929f77f"
-    },
-    {
-      "doi": "10.1016/j.gca.2026.10.006",
-      "candidate_id": "seep-candidate:10-1016-j-gca-2026-10-006",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-haima-anme-lipid-hydrogen",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1016/j.gca.2026.10.006",
-      "locator": "Publisher abstract on ScienceDirect; Crossref deposited no abstract.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": "34493cb62d4ea466d1f4e320674813bb86776ec3eb2cb72d3d874da44a29fddd"
-    },
-    {
-      "doi": "10.1016/j.marpetgeo.2025.107449",
-      "candidate_id": "seep-candidate:10-1016-j-marpetgeo-2025-107449",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-haima-hydrate-clumped-methane",
-      "access_level": "abstract",
-      "evidence_url": "https://ui.adsabs.harvard.edu/abs/2025MarPG.18007449C/abstract",
-      "locator": "Publisher abstract as carried by the NASA ADS record; Crossref deposited no abstract.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": "fdb102ca6057de8e1d9e1423add55d714e4453606d26b1bea670d76ebd6ee71b"
-    },
-    {
-      "doi": "10.1021/acs.energyfuels.6c01480",
-      "candidate_id": "seep-candidate:10-1021-acs-energyfuels-6c01480",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-shenhu-methane-solubility",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1021/acs.energyfuels.6c01480",
-      "locator": "Publisher abstract as indexed by OpenAlex; Crossref deposited no abstract.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": "c3811a94ce0807290d2dc971fc55ea395d5bd2307bff54e6d33193d323188c03"
-    },
-    {
-      "doi": "10.3390/jmse14191846",
-      "candidate_id": "seep-candidate:10-3390-jmse14191846",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-shenhu-hydrate-free-gas-logs",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3390/jmse14191846",
-      "locator": "Crossref-deposited publisher abstract: log identification and the core-experiment comparison.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": "95badda421f1cdafcd150aef99a09c00e8d20e1eb44d32885250db361ef66147"
-    },
-    {
-      "doi": "10.1007/s42995-026-00368-3",
-      "candidate_id": "seep-candidate:10-1007-s42995-026-00368-3",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-haima-chiridota-gut-symbionts",
-      "access_level": "full_text_extracts",
-      "evidence_url": "https://doi.org/10.1007/s42995-026-00368-3",
-      "locator": "Abstract; Materials and methods (Sample collections and metagenomic sequencing); Results (taxonomic composition, and the methane, sulfur and carbohydrate sections).",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Extend with additional section- or figure-specific claims as needed.",
-      "inspected_abstract_sha256": null
-    },
-    {
-      "doi": "10.1016/j.chemgeo.2026.123408",
-      "candidate_id": "seep-candidate:10-1016-j-chemgeo-2026-123408",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-carbonate-reactive-phosphorus",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1016/j.chemgeo.2026.123408",
-      "locator": "Publisher abstract on the ScienceDirect landing page: carbonate mineralogy and phosphorus retention at South China Sea seeps.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": null
-    },
-    {
-      "doi": "10.1029/2025gb008735",
-      "candidate_id": "seep-candidate:10-1029-2025gb008735",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-haima-aom-iron-phosphorus-efflux",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1029/2025gb008735",
-      "locator": "Crossref-deposited abstract: efflux comparison and the proposed anaerobic-methane-oxidation cascade.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
-      "inspected_abstract_sha256": null
-    },
-    {
-      "doi": "10.3389/fmars.2025.1528106",
-      "candidate_id": "seep-candidate:10-3389-fmars-2025-1528106",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
-      "source_id": "src:scs-formosa-haima-bivalve-shell-archives",
-      "access_level": "full_text_extracts",
-      "evidence_url": "https://doi.org/10.3389/fmars.2025.1528106",
-      "locator": "Abstract; section 2.1 Sample acquisition and pretreatment; opening of section 3.1 on element heterogeneity.",
-      "metadata_status": "verified",
-      "support_status": "supported_after_narrowing",
-      "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
-      "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Extend with additional section- or figure-specific claims as needed.",
-      "inspected_abstract_sha256": null
     }
   ]
 }

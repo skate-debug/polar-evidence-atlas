@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-16",
+  "updated_at": "2026-12-01",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -3169,6 +3169,34 @@
       "inspected_abstract_sha256": "aefadb397fcc7e9db91d6c986670092e7eb10c57a2e6712752c37bddca0d036c"
     },
     {
+      "doi": "10.1038/s41467-026-79632-0",
+      "candidate_id": "global-seep-candidate:10-1038-s41467-026-79632-0",
+      "source_id": "src:fl-astoria-methane-dependent-disaccharides",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC13788033",
+      "locator": "Methods, Sampling location and sediment processing; Results, Stable isotope probing; Figure 5b and Table 2.",
+      "reason": "Direct compound-level evidence for linking methane-dependent microbial processes to dissolved organic substrates at a seep.",
+      "reason_zh": "作为冷泉甲烷依赖微生物过程与溶解有机底物相联系的化合物层级证据。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1038/s41522-023-00382-8",
       "candidate_id": "global-seep-candidate:10-1038-s41522-023-00382-8",
       "status": "awaiting_source_review",
@@ -3511,13 +3539,29 @@
     {
       "doi": "10.1038/s41598-025-32153-0",
       "candidate_id": "global-seep-candidate:10-1038-s41598-025-32153-0",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-costa-rica-seep-coral-carbon",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC13009185",
+      "locator": "Methods, Shipboard isotope labelling experiments; Results, Isotopic evidence of chemosynthetic nutritional input; Table 1 and Figure 7.",
+      "reason": "A seep-fauna nutrition comparison with an explicit test of methane-derived carbon incorporation.",
+      "reason_zh": "为讨论冷泉动物营养提供明确检验甲烷来源碳纳入的比较文献。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "methane",
+        "carbon",
+        "symbioses"
+      ],
+      "sites": [
+        "costa-rica"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41598-025-33410-y",
@@ -5310,13 +5354,29 @@
     {
       "doi": "10.1128/aem.02490-25",
       "candidate_id": "global-seep-candidate:10-1128-aem-02490-25",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-brian-seep-plastisphere",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC13390349",
+      "locator": "Results, Surface chemistry; Bacterial communities varied by sample type; Figures 1 and 3; Discussion.",
+      "reason": "A negative-control example for distinguishing plastisphere colonization from polymer breakdown at seeps.",
+      "reason_zh": "用于讨论渗漏塑料表面定殖与聚合物降解的区别，提供带对照的例证。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "disturbance",
+        "carbon"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1128/aem.67.4.1922-1934.2001",
@@ -6137,13 +6197,32 @@
     {
       "doi": "10.1186/s40168-024-01912-y",
       "candidate_id": "global-seep-candidate:10-1186-s40168-024-01912-y",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-seep-thaumarchaeota-nitrification",
+      "status": "curated",
+      "reviewed_at": "2026-12-01",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://europepmc.org/articles/PMC11463064",
+      "locator": "Results, Distribution of Thaumarchaeota and ammonia-utilization genes; Figure 2C–E.",
+      "reason": "An SCS-based comparison showing why shallow sediment nitrogen metabolism should be considered alongside methane cycling.",
+      "reason_zh": "以南海为实测基础的比较，提示讨论甲烷循环时也应关注浅层沉积物的氮代谢。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "nitrogen",
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "haima",
+        "site-f",
+        "regional",
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1186/s40168-025-02147-1",

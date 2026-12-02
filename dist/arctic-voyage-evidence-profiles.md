@@ -10,7 +10,7 @@ No newly curated paper is assigned directly to the 2025 Sanya voyage. Other Chin
 
 高北极峡湾沉积物中真菌促进微生物碳保留
 
-Trejos-Espeleta, J. C., Bradley, J. A., Coskun, Ö. K., Wehrmann, L. M., Gomez-Saez, G. V., & Orsi, W. D. (2026). Fungi enhance microbial carbon retention in high Arctic fjord sediment. *PLOS Biology, 24*(6), Article e3003783. https://doi.org/10.1371/journal.pbio.3003783
+Trejos-Espeleta, J. C., Bradley, J. A., Coskun, Ö. K., Wehrmann, L. M., Gomez-Saez, G. V., & Orsi, W. D. (2026). Fungi enhance microbial carbon retention in High Arctic fjord sediment. *PLOS Biology, 24*(6), Article e3003783. https://doi.org/10.1371/journal.pbio.3003783
 
 **Category / 类别**: Measured benthic ecological functions / 底栖生态功能实测
 
@@ -498,7 +498,7 @@ Evidence / 证据：full_text_extracts; Sediment cores and DNA extraction; Ancie
 
 受废水影响的高北极峡湾沉积物抗性基因与新微生物基因组
 
-Victor, M. P., Øvreås, L., & Marathe, N. P. (2025). Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments. *Science of The Total Environment, 985*, Article 179699. https://doi.org/10.1016/j.scitotenv.2025.179699
+Victor, M. P., Øvreås, L., & Marathe, N. P. (2025). Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted High Arctic fjord sediments. *Science of The Total Environment, 985*, Article 179699. https://doi.org/10.1016/j.scitotenv.2025.179699
 
 **Category / 类别**: Cultures and reference genomes / 培养与参考基因组
 
@@ -2882,7 +2882,7 @@ Evidence / 证据：publisher_full_text_extracts; Abstract; Materials and method
 
 挪威巴伦支海 Storbanken 高北极冷泉瞬变甲烷通量与生物群落
 
-Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in high-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 **Category / 类别**: Seep microbes and food-web tests / 冷泉微生物及食物网检验
 

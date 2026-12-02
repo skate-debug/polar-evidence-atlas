@@ -24,7 +24,8 @@ def main():
     archive = load('arctic_voyage_archive.json', {})
     assert len({item['doi'] for item in packets}) == len(packets)
     assert {item['doi'] for item in reviews['reviews']} == {item['doi'] for item in packets}
-    assert len(reviews['reviews']) + context['baseline_sources'] == len(sources)
+    # The baseline is historical; other field workflows may subsequently add papers.
+    assert len(reviews['reviews']) + context['baseline_sources'] <= len(sources)
     assert reviews['as_of'] == context['as_of']
     for item in reviews['reviews']:
         assert sources[item['doi']]['id'] == item['source_id']

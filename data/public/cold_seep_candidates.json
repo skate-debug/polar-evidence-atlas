@@ -506,15 +506,19 @@
       "pmid": "",
       "pmcid": "",
       "url": "https://doi.org/10.3390/jmse14191846",
-      "compartments": [],
+      "compartments": [
+        "sediment"
+      ],
       "topics": [
-        "geochemistry"
+        "geochemistry",
+        "methane",
+        "methods"
       ],
       "sites": [
         "shenhu"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -1651,107 +1655,6 @@
       "discovery_source": "Primary-source citation and Methods follow-up",
       "first_discovered_at": "2026-11-05T02:43:50.628008+00:00",
       "last_seen_at": "2026-11-05T02:43:50.628008+00:00"
-    },
-    {
-      "id": "seep-candidate:10-20944-preprints202609-0451-v1",
-      "collection": "scs-cold-seeps",
-      "status": "candidate",
-      "title": "Well-Log-Based Identification and Quantitative Evaluation for Marine Gas Hydrate-Free Gas Co-Existence Zones",
-      "authors": [
-        "Li H",
-        "Wei B",
-        "Kang D",
-        "Liu J",
-        "Qu C",
-        "Xie Y",
-        "Zhong C",
-        "Zhang Y"
-      ],
-      "author_records": [
-        {
-          "fullName": "Li H",
-          "lastName": "Li",
-          "firstName": "Haiyan",
-          "initials": "H"
-        },
-        {
-          "fullName": "Wei B",
-          "lastName": "Wei",
-          "firstName": "Bing",
-          "initials": "B"
-        },
-        {
-          "fullName": "Kang D",
-          "lastName": "Kang",
-          "firstName": "Dongju",
-          "initials": "D"
-        },
-        {
-          "fullName": "Liu J",
-          "lastName": "Liu",
-          "firstName": "Jundong",
-          "initials": "J"
-        },
-        {
-          "fullName": "Qu C",
-          "lastName": "Qu",
-          "firstName": "Cuixia",
-          "initials": "C"
-        },
-        {
-          "fullName": "Xie Y",
-          "lastName": "Xie",
-          "firstName": "Yingfeng",
-          "initials": "Y",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-4309-7119"
-          }
-        },
-        {
-          "fullName": "Zhong C",
-          "lastName": "Zhong",
-          "firstName": "Chao",
-          "initials": "C"
-        },
-        {
-          "fullName": "Zhang Y",
-          "lastName": "Zhang",
-          "firstName": "Yanlong",
-          "initials": "Y"
-        }
-      ],
-      "journal": "",
-      "volume": "",
-      "issue": "",
-      "pages": "",
-      "year": 2026,
-      "publication_date": "2026-09-07",
-      "doi": "10.20944/preprints202609.0451.v1",
-      "pmid": "",
-      "pmcid": "",
-      "url": "https://doi.org/10.20944/preprints202609.0451.v1",
-      "compartments": [
-        "sediment"
-      ],
-      "topics": [
-        "geochemistry"
-      ],
-      "sites": [
-        "shenhu"
-      ],
-      "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
-      "matched_queries": [
-        "scs_named_sites_expanded"
-      ],
-      "discovery_source": "Europe PMC title/abstract queries",
-      "first_discovered_at": "2026-10-13T04:23:57.759838+00:00",
-      "last_seen_at": "2026-10-13T04:23:57.759838+00:00",
-      "publication_type": [
-        "Preprint"
-      ],
-      "publication_stage": "preprint"
     },
     {
       "id": "seep-candidate:10-1016-j-gca-2026-08-002",
@@ -15943,6 +15846,80 @@
       "publication_stage": "preprint"
     },
     {
+      "id": "seep-candidate:10-1186-s40168-024-01912-y",
+      "doi": "10.1186/s40168-024-01912-y",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications",
+      "publication_date": "2024-10-09",
+      "publication_date_precision": "day",
+      "year": 2024,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yingdong Li",
+        "Jiawei Chen",
+        "Yanxun Lin",
+        "Cheng Zhong",
+        "Hongmei Jing",
+        "Hongbin Liu"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yingdong",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Jiawei",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Yanxun",
+          "lastName": "Lin"
+        },
+        {
+          "firstName": "Cheng",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Hongmei",
+          "lastName": "Jing"
+        },
+        {
+          "firstName": "Hongbin",
+          "lastName": "Liu"
+        }
+      ],
+      "journal": "Microbiome",
+      "volume": "12",
+      "issue": "1",
+      "pages": "",
+      "pmid": "39385283",
+      "pmcid": "PMC11463064",
+      "url": "https://doi.org/10.1186/s40168-024-01912-y",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "nitrogen",
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "haima",
+        "site-f",
+        "regional",
+        "comparative"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-02T02:32:13.556829+00:00",
+      "last_seen_at": "2026-12-02T02:32:13.556829+00:00"
+    },
+    {
       "id": "seep-candidate:10-1128-msphere-00549-24",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -18102,15 +18079,13 @@
         "symbiosis"
       ],
       "topics": [
-        "phosphorus",
-        "symbioses",
-        "cultivation"
+        "symbioses"
       ],
       "sites": [
         "haima"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep",
         "scs_haima"
@@ -23759,6 +23734,68 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-3389-fmars-2023-1111133",
+      "doi": "10.3389/fmars.2023.1111133",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps",
+      "publication_date": "2023-03-13",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Tiantian Sun",
+        "Daidai Wu",
+        "Nengyou Wu",
+        "Ping Yin"
+      ],
+      "author_records": [
+        {
+          "firstName": "Tiantian",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Daidai",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Nengyou",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Ping",
+          "lastName": "Yin"
+        }
+      ],
+      "journal": "Frontiers in Marine Science",
+      "volume": "10",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fmars.2023.1111133",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "qiongdongnan",
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-02T02:32:13.556829+00:00",
+      "last_seen_at": "2026-12-02T02:32:13.556829+00:00"
     },
     {
       "id": "seep-candidate:10-1128-spectrum-01978-22",
@@ -35720,6 +35757,94 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-3389-fmars-2020-00543",
+      "doi": "10.3389/fmars.2020.00543",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Methane Seeps and Independent Methane Plumes in the South China Sea Offshore Taiwan",
+      "publication_date": "2020-07-13",
+      "publication_date_precision": "day",
+      "year": 2020,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Susan Mau",
+        "Tzu-Hsuan Tu",
+        "Marius Becker",
+        "Christian dos Santos Ferreira",
+        "Jhen-Nien Chen",
+        "Li-Hung Lin",
+        "Pei-Ling Wang",
+        "Saulwood Lin",
+        "Gerhard Bohrmann"
+      ],
+      "author_records": [
+        {
+          "firstName": "Susan",
+          "lastName": "Mau"
+        },
+        {
+          "firstName": "Tzu-Hsuan",
+          "lastName": "Tu"
+        },
+        {
+          "firstName": "Marius",
+          "lastName": "Becker"
+        },
+        {
+          "firstName": "Christian",
+          "lastName": "dos Santos Ferreira"
+        },
+        {
+          "firstName": "Jhen-Nien",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Li-Hung",
+          "lastName": "Lin"
+        },
+        {
+          "firstName": "Pei-Ling",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Saulwood",
+          "lastName": "Lin"
+        },
+        {
+          "firstName": "Gerhard",
+          "lastName": "Bohrmann"
+        }
+      ],
+      "journal": "Frontiers in Marine Science",
+      "volume": "7",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fmars.2020.00543",
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "site-f",
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-02T02:32:13.556829+00:00",
+      "last_seen_at": "2026-12-02T02:32:13.556829+00:00"
+    },
+    {
       "id": "seep-candidate:10-1038-s41396-020-0684-5",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -39778,6 +39903,12 @@
       "id": "seep-candidate:10-21203-rs-3-rs-4562993-v1",
       "doi": "10.21203/rs.3.rs-4562993/v1",
       "published_doi": "10.1038/s42003-024-07382-0",
+      "basis": "Crossref is-preprint-of relation"
+    },
+    {
+      "id": "seep-candidate:10-20944-preprints202609-0451-v1",
+      "doi": "10.20944/preprints202609.0451.v1",
+      "published_doi": "10.3390/jmse14191846",
       "basis": "Crossref is-preprint-of relation"
     }
   ],

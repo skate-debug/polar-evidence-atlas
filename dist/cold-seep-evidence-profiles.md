@@ -4006,6 +4006,50 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40367785) · `src:scs-haima-viral-stages`
 
+## A new chemosymbiotic bivalve species of the genus Acharax Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea
+
+海马冷泉双壳类新种 Acharax haimaensis 的形态与分子证据
+
+Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus *Acharax* Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618
+
+**Design / 研究设计**: Compare shell/anatomical features and host molecular markers; deposit the assembled mitogenome.
+
+比较贝壳、解剖特征及宿主分子标记，提交组装的线粒体基因组。
+
+**Sampling scope / 采样范围**: One Haima cold-seep solemyid specimen at 1,390 m water depth.
+
+海马冷泉水深 1,390 米，1 件蛏蚌类标本。
+
+**Time / 时间**: Holotype record: 17 May 2018, MBM287872.
+
+正模记录：2018 年 5 月 17 日，MBM287872。
+
+**Methods / 方法**: Phylogenetic analysis
+
+系统发育分析
+
+**Measured or derived / 测量或推导指标**: Examined holotype, diagnoses, and host marker tree.
+
+正模检视、形态鉴别及宿主标记基因树。
+
+**Findings / 发现**: Shell morphology and marker phylogeny support placement of the newly described Acharax haimaensis in Acharax; its mitochondrial genome is available as ON023263.
+
+贝壳形态与标记基因系统发育支持将新描述的 Acharax haimaensis 归入 Acharax 属；线粒体基因组登录号 ON023263。
+
+**Citation limits / 引用边界**: One host voucher and its molecular phylogeny do not establish symbiont composition, activity, prevalence or host distribution beyond the documented site.
+
+单件宿主标本和系统发育不能确定共生菌组成、活性、普遍性或宿主的站外分布。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Materials and methods; Material examined; Molecular support; Figure 3.
+
+材料与方法；检视标本；分子支持；图 3。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC11063622) · `src:fl-haima-acharax-holotype`
+
+Data accessions / 数据登录号：ON023263, MBM287872
+
 ## Cold seep nitrogen fixation and its potential relationship with sulfur cycling
 
 冷泉固氮作用及其与硫循环的潜在联系
@@ -4763,6 +4807,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38493606) · `src:scs-scs-arsenic-speciation-incubation`
+
+## Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications
+
+南海与其他深海甲烷渗漏沉积物中的氨氧化古菌
+
+Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
+
+**Design / 研究设计**: Compare core geochemistry, ammonia-utilization markers and MAGs in seep-sediment datasets; check targeted expression at Haima.
+
+比较渗漏沉积数据集的岩芯地球化学、氨利用标记及 MAG，并在海马核查目标基因表达。
+
+**Sampling scope / 采样范围**: Haima, Site F and Xisha Trough samples plus public surface-sediment metagenomes from eight other methane seep locations.
+
+海马、F 站、西沙海槽样品，结合其他 8 处甲烷渗漏区域表层沉积物的公共宏基因组。
+
+**Time / 时间**: South China Sea cores: TS07 (June 2018) and HYDZ6-202,102 (May 2021); public samples are separate.
+
+南海岩芯来自 TS07（2018 年 6 月）与 HYDZ6-202,102（2021 年 5 月）；公共样品独立记录。
+
+**Methods / 方法**: Shotgun metagenomics; Genome-resolved metagenomic analysis; Porewater and water geochemistry
+
+鸟枪法宏基因组测序；基因组解析宏基因组分析；孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Relative composition of annotated ammonia-utilization genes, not a rate assay.; Genome binning with the paper’s completeness and contamination thresholds.
+
+已注释氨利用基因的相对组成，非速率测量。；按论文完整度和污染阈值进行基因组分箱。
+
+**Findings / 发现**: Thaumarchaeal ammonia-oxidation annotations accounted for more than 75% of the quantified ammonia-utilization gene pool in the studied shallow seep layers (above 30 cm). Eighteen ammonia-oxidizing archaeal MAGs were recovered, all from the gas-hydrate seep samples in the screened dataset.
+
+所研究渗漏浅层（30 厘米以上）定量的氨利用基因池中，奇古菌氨氧化相关注释占比超过 75%。 重建了 18 个氨氧化古菌 MAG，均来自所筛查数据集的天然气水合物渗漏样品。
+
+**Citation limits / 引用边界**: Marker prevalence and local expression do not give an ammonia oxidation rate or identify methane oxidizers. Dataset coverage and recovery thresholds affect depth/layer comparisons.
+
+标记比例和局部表达不能定量氨氧化速率，也不等同于识别甲烷氧化者；数据覆盖和组装阈值影响层位比较。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Results, Distribution of Thaumarchaeota and ammonia-utilization genes; Figure 2C–E.
+
+结果：奇古菌及氨利用基因分布；图 2C–E。
+
+Evidence locator / 证据位置：Results, Genomes of AOA derived from the DMS; Table 1.
+
+结果：深海甲烷渗漏来源的氨氧化古菌基因组；表 1。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC11463064) · `src:fl-seep-thaumarchaeota-nitrification`
 
 ## The diversification and potential function of microbiome in sediment-water interface of methane seeps in South China Sea
 
@@ -5867,6 +5957,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37764000) · `src:scs-abyssisolibacter-m8s5`
+
+## The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps
+
+南海北部渗漏沉积物中有机质与甲烷相关硫酸盐还原
+
+Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps. *Frontiers in Marine Science, 10*, Article 1111133. https://doi.org/10.3389/fmars.2023.1111133
+
+**Design / 研究设计**: Fit one-dimensional steady-state diffusion–reaction models to selected porewater profiles; compare sulfate and methane gradients with sulfate isotope signatures.
+
+用一维稳态扩散—反应模型拟合选定孔隙水剖面，结合硫酸盐同位素比较硫酸盐及甲烷梯度。
+
+**Sampling scope / 采样范围**: Six existing cores from the Qiongdongnan and Taixinan basins. Table 1 records water depths from 829 to 3,009 m.
+
+琼东南与台西南盆地 6 根既有岩芯；表 1 所列水深为 829–3,009 米。
+
+**Time / 时间**: Reanalysis of source studies from 2010–2014 listed in Table 1, not six new 2023 cores.
+
+再分析表 1 中 2010–2014 年发表的原始研究，并非 2023 年新采 6 根岩芯。
+
+**Methods / 方法**: Porewater and water geochemistry; Reactive-transport modeling
+
+孔隙水与水体地球化学；反应输运模拟
+
+**Measured or derived / 测量或推导指标**: Reaction–transport fits to depth profiles and interpretation of sulfate gradients.
+
+深度剖面的反应输运拟合及硫酸盐梯度解译。
+
+**Findings / 发现**: For cores C9 and C14, the porewater fits supported organic matter-driven sulfate reduction in the uppermost metre and stronger methane-associated sulfate consumption near the transition zone.
+
+C9、C14 岩芯孔隙水拟合支持最上部 1 米中有机质驱动的硫酸盐还原，以及转化带附近更强的甲烷相关硫酸盐消耗。
+
+**Citation limits / 引用边界**: The estimates depend on diffusion and steady-state assumptions; they are not direct isotope-incubation rates and do not resolve the taxa carrying out either process.
+
+估算依赖扩散与稳态假设，不是同位素培养直接测得的速率，也不能识别执行这些过程的类群。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Table 1 and Sections 3.2, 4.1 and 5.
+
+表 1 与第 3.2、4.1 和 5 节。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1111133/full) · `src:fl-northern-scs-seep-sulfate-model`
 
 ## The majority of microorganisms in gas hydrate-bearing subseafloor sediments ferment macromolecules
 
@@ -7681,6 +7813,50 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://doi.org/10.1007/s42995-020-00057-9) · `src:scs-jiaolong-anme-metabolic-diversity`
+
+## Methane Seeps and Independent Methane Plumes in the South China Sea Offshore Taiwan
+
+台湾西南外海冷泉与独立上层水体甲烷异常
+
+Mau, S., Tu, T.-H., Becker, M., dos Santos Ferreira, C., Chen, J.-N., Lin, L.-H., Wang, P.-L., Lin, S., & Bohrmann, G. (2020). Methane seeps and independent methane plumes in the South China Sea offshore Taiwan. *Frontiers in Marine Science, 7*, Article 543. https://doi.org/10.3389/fmars.2020.00543
+
+**Design / 研究设计**: Targeted CTD profiles and towed near-bottom surveys, hydroacoustics, dissolved methane, radiotracer oxidation measurements and 16S/pmoA marker analysis.
+
+以 CTD 剖面、近底拖曳调查、水声探测、溶解甲烷、放射性示踪氧化测量及 16S/pmoA 标记分析相结合。
+
+**Sampling scope / 采样范围**: Four Way Closure Ridge, Southern Summit Formosa Ridge and nearby northern SCS water profiles; includes near-bottom and upper water.
+
+南海北部 Four Way Closure 海脊、福尔摩沙海脊南峰及邻近水柱剖面，覆盖近底层及上层水体。
+
+**Time / 时间**: RV Sonne SO266, October–November 2018.
+
+Sonne 号 SO266 航次，2018 年 10–11 月。
+
+**Methods / 方法**: Porewater and water geochemistry; Isotope-based process-rate assay; Marker-gene amplicon sequencing
+
+孔隙水与水体地球化学；同位素过程速率测量；标记基因扩增子测序
+
+**Measured or derived / 测量或推导指标**: Dissolved methane profiles across seep and upper water strata.
+
+跨近泉与上层水体的溶解甲烷剖面。
+
+**Findings / 发现**: Dissolved methane reached 2,100 nM near seafloor seeps, whereas elevated concentrations in the upper 400 m remained below 10 nM.
+
+海底渗漏附近溶解甲烷最高为 2,100 nM，而上层 400 米水体的甲烷异常仍低于 10 nM。
+
+**Citation limits / 引用边界**: The spatial contrast is a cruise snapshot. Upper-water methane is not automatically a seep plume, and tracer incubations do not uniquely assign oxidation to a specific taxon.
+
+空间对比为单航次快照；上层水体甲烷不必然是冷泉羽流，示踪培养也不能唯一确定执行氧化的类群。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Methods, Water Sampling and Methane Oxidation; Results, Oceanographic Data and Methane Distribution; Conclusion.
+
+方法：采水及甲烷氧化；结果：海洋观测及甲烷分布；结论。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00543/full) · `src:fl-taiwan-seep-water-methane-plumes`
+
+Data accessions / 数据登录号：10.1594/PANGAEA.916201
 
 ## Methanofollis fontis sp. nov., a methanogen isolated from marine sediment near a cold seep at Four-Way Closure Ridge offshore southwestern Taiwan
 

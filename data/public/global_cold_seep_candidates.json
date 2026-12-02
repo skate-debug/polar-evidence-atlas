@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-17T07:31:22.927597+00:00",
-  "since": "2016-11-16",
-  "until": "2026-11-16",
+  "generated_at": "2026-12-02T02:32:13.580288+00:00",
+  "since": "2016-11-26",
+  "until": "2026-11-26",
   "collection": "global-cold-seeps",
   "queries": [
     {
@@ -595,6 +595,57 @@
     }
   ],
   "candidates": [
+    {
+      "id": "global-seep-candidate:10-1038-s41467-026-79632-0",
+      "doi": "10.1038/s41467-026-79632-0",
+      "title": "Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane",
+      "publication_date": "2026-11-20",
+      "year": 2026,
+      "authors": [
+        "Lennart Stock",
+        "Gunter Wegener",
+        "John W. Pohlman",
+        "Laura L. Lapham",
+        "Karen G. Lloyd",
+        "Leketha Williams",
+        "Stian Torset",
+        "Ellen Lalk",
+        "Anna Hildebrand",
+        "Lukas Dirksen",
+        "Aman Akeerath Mundanatt",
+        "Rachel Wilson",
+        "Jeffrey S. Seewald",
+        "Manuel Liebeke",
+        "Marcus Elvert"
+      ],
+      "journal": "Nature Communications",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41467-026-79632-0",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "carbon",
+        "cultivation",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "43064694",
+      "pmcid": "PMC13788033",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-02T02:32:13.580288+00:00",
+      "last_seen_at": "2026-12-02T02:32:13.580288+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
     {
       "id": "global-seep-candidate:10-1126-sciadv-aei5868",
       "doi": "10.1126/sciadv.aei5868",
@@ -63513,66 +63564,6 @@
       "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
       "matched_queries": [
         "mediterranean_black_caspian"
-      ],
-      "discovery_source": "Europe PMC core API",
-      "discovery_scope_screen": "lexical_or_editorial"
-    },
-    {
-      "id": "global-seep-candidate:10-11646-zootaxa-4196-3-1",
-      "doi": "10.11646/zootaxa.4196.3.1",
-      "title": "Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).",
-      "publication_date": "2016-11-23",
-      "year": 2016,
-      "authors": [
-        "Taylor OD",
-        "Glover EA"
-      ],
-      "journal": "Zootaxa",
-      "collection": "global-cold-seeps",
-      "url": "https://doi.org/10.11646/zootaxa.4196.3.1",
-      "publication_stage": "journal_record",
-      "compartments": [
-        "unspecified"
-      ],
-      "topics": [
-        "carbon",
-        "methods"
-      ],
-      "sites": [
-        "gulf-mexico"
-      ],
-      "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
-      "pmid": "27988661",
-      "pmcid": "",
-      "volume": "4196",
-      "issue": "3",
-      "pages": "zootaxa.4196.3.1",
-      "author_records": [
-        {
-          "fullName": "Taylor OD",
-          "lastName": "Taylor",
-          "firstName": "Ohn D",
-          "initials": "OD",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Life Sciences, The Natural History Museum, London SW7 5BD, United Kingdom.. j.taylor@nhm.ac.uk."
-              }
-            ]
-          }
-        },
-        {
-          "fullName": "Glover EA",
-          "lastName": "Glover",
-          "firstName": "Emily A",
-          "initials": "EA"
-        }
-      ],
-      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
-      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
-      "matched_queries": [
-        "gulf_mexico"
       ],
       "discovery_source": "Europe PMC core API",
       "discovery_scope_screen": "lexical_or_editorial"

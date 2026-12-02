@@ -941,6 +941,8 @@ def carry_forward(payload: dict, previous: dict) -> dict:
         prior = old.get(doi, {})
         item["first_discovered_at"] = prior.get("first_discovered_at", payload["as_of"])
         item["last_seen_at"] = payload["as_of"]
+        if prior.get("unconfirmed_discovery_fields"):
+            item["unconfirmed_discovery_fields"] = prior["unconfirmed_discovery_fields"]
     for doi, prior in old.items():
         for fid, entry in prior.get("fields", {}).items():
             if fid not in windows or (doi in current and fid in current[doi]["fields"]):
@@ -959,6 +961,50 @@ def carry_forward(payload: dict, previous: dict) -> dict:
 
 # ----------------------------------------------------------------------------
 # Reports
+
+
+def curate_memberships(payload: dict) -> dict:
+    """Join source IDs and apply only explicit, source-reviewed field placements."""
+    sources = {item["doi"]: item for item in load_data("sources.json", [])}
+    fields = {f["id"]: f for f in payload["fields"]}
+    joins = ledgers()
+    for row in payload["records"]:
+        doi = row["doi"]
+        source = sources.get(doi)
+        if not source:
+            continue
+        row.update(status="curated", source_id=source["id"], ledgers=joins.get(doi, {}))
+        reviewed = source["curation"].get("verified_fields")
+        if not reviewed:
+            continue
+        approved = set(reviewed) & set(fields)
+        # A field-limited discovery export may not contain a reviewed field.
+        if not approved:
+            continue
+        if first_day := source["curation"].get("first_publication_date"):
+            row.update(publication_date=first_day, publication_date_precision="day")
+        prior = dict(row.get("unconfirmed_discovery_fields", {}))
+        for fid in sorted(set(row["fields"]) - approved):
+            prior.setdefault(fid, row["fields"].pop(fid))
+        if prior:
+            row["unconfirmed_discovery_fields"] = prior
+        for fid in sorted(approved):
+            field = fields[fid]
+            if fid not in row["fields"]:
+                when = date_class(row["publication_date"], date.fromisoformat(field["since"]), date.fromisoformat(field["until"]))
+                row["fields"][fid] = {"tier": "baseline" if when == "pre-window" else "recent",
+                                      "basis": "editorial", "queries": [], "facets": [], "provenance": ["curated source"]}
+            entry = row["fields"][fid]
+            if "curated source" not in entry["provenance"]:
+                entry["provenance"].append("curated source")
+            entry["scope_review"] = "verified_full_text"
+        row["fields"] = dict(sorted(row["fields"].items()))
+    for fid, field in fields.items():
+        members = [r for r in payload["records"] if fid in r["fields"]]
+        counts = Counter(r["fields"][fid]["tier"] for r in members)
+        field["counts"] = {tier: counts.get(tier, 0) for tier in TIERS}
+        field["curated"] = sum(r["status"] == "curated" for r in members)
+    return payload
 
 
 def citations(record: dict):
@@ -1259,7 +1305,7 @@ def main() -> int:
     client = Client(CACHE_ROOT / config["as_of"], refresh=args.refresh, offline=args.offline)
     payload = discover(config, client, set(args.fields) if args.fields else None)
     previous = json.loads(args.output.read_text(encoding="utf-8")) if args.output.exists() else {"records": []}
-    payload = carry_forward(payload, previous)
+    payload = curate_memberships(carry_forward(payload, previous))
     write_inventory(args.output, payload)
     if args.output == OUTPUT:
         report(payload)

@@ -841,7 +841,7 @@ Van Trappen, S., Vandecandelaere, I., Mergaert, J., & Swings, J. (2004). *Flavob
 
 Van Trappen, S., Vandecandelaere, I., Mergaert, J., & Swings, J. (2005). *Flavobacterium fryxellicola* sp. nov. and *Flavobacterium psychrolimnae* sp. nov., novel psychrophilic bacteria isolated from microbial mats in Antarctic lakes. *International Journal of Systematic and Evolutionary Microbiology, 55*(2), 769–772. https://doi.org/10.1099/ijs.0.03056-0
 
-Varin, T., Lovejoy, C., Jungblut, A. D., Vincent, W. F., & Corbeil, J. (2012). Metagenomic analysis of stress genes in microbial mat communities from Antarctica and the high Arctic. *Applied and Environmental Microbiology, 78*(2), 549–559. https://doi.org/10.1128/aem.06354-11
+Varin, T., Lovejoy, C., Jungblut, A. D., Vincent, W. F., & Corbeil, J. (2012). Metagenomic analysis of stress genes in microbial mat communities from Antarctica and the High Arctic. *Applied and Environmental Microbiology, 78*(2), 549–559. https://doi.org/10.1128/aem.06354-11
 
 Vick-Majors, T. J., Priscu, J. C., & Amaral-Zettler, L. A. (2013). Modular community structure suggests metabolic plasticity during the transition to polar night in ice-covered Antarctic lakes. *The ISME Journal, 8*(4), 778–789. https://doi.org/10.1038/ismej.2013.190
 
@@ -1067,7 +1067,7 @@ Ghiglione, J.-F., Galand, P. E., Pommier, T., Pedrós-Alió, C., Maas, E. W., Ba
 
 Gihring, T. M., Lavik, G., Kuypers, M. M. M., & Kostka, J. E. (2010). Direct determination of nitrogen cycling rates and pathways in Arctic fjord sediments (Svalbard, Norway). *Limnology and Oceanography, 55*(2), 740–752. https://doi.org/10.4319/lo.2010.55.2.0740
 
-Goordial, J., Altshuler, I., Hindson, K., Chan-Yam, K., Marcolefas, E., & Whyte, L. G. (2017). In situ field sequencing and life detection in remote (79°26′n) Canadian high Arctic permafrost ice wedge microbial communities. *Frontiers in Microbiology, 8*, Article 2594. https://doi.org/10.3389/fmicb.2017.02594
+Goordial, J., Altshuler, I., Hindson, K., Chan-Yam, K., Marcolefas, E., & Whyte, L. G. (2017). In situ field sequencing and life detection in remote (79°26′n) Canadian High Arctic permafrost ice wedge microbial communities. *Frontiers in Microbiology, 8*, Article 2594. https://doi.org/10.3389/fmicb.2017.02594
 
 Grogan, P., Michelsen, A., Ambus, P., & Jonasson, S. (2004). Freeze–thaw regime effects on carbon and nitrogen dynamics in sub-arctic heath tundra mesocosms. *Soil Biology and Biochemistry, 36*(4), 641–654. https://doi.org/10.1016/j.soilbio.2003.12.007
 
@@ -1079,7 +1079,7 @@ Hanson, C. A., Fuhrman, J. A., Horner-Devine, M. C., & Martiny, J. B. H. (2012).
 
 Harding, K., Turk-Kubo, K. A., Sipler, R. E., Mills, M. M., Bronk, D. A., & Zehr, J. P. (2018). Symbiotic unicellular cyanobacteria fix nitrogen in the Arctic Ocean. *Proceedings of the National Academy of Sciences, 115*(52), 13371–13375. https://doi.org/10.1073/pnas.1813658115
 
-Harding, T., Jungblut, A. D., Lovejoy, C., & Vincent, W. F. (2011). Microbes in high Arctic snow and implications for the cold biosphere. *Applied and Environmental Microbiology, 77*(10), 3234–3243. https://doi.org/10.1128/aem.02611-10
+Harding, T., Jungblut, A. D., Lovejoy, C., & Vincent, W. F. (2011). Microbes in High Arctic snow and implications for the cold biosphere. *Applied and Environmental Microbiology, 77*(10), 3234–3243. https://doi.org/10.1128/aem.02611-10
 
 Hartley, I. P., Hopkins, D. W., Garnett, M. H., Sommerkorn, M., & Wookey, P. A. (2008). Soil microbial respiration in arctic soil does not acclimate to temperature. *Ecology Letters, 11*(10), 1092–1100. https://doi.org/10.1111/j.1461-0248.2008.01223.x
 
@@ -1125,7 +1125,7 @@ Kalanetra, K. M., Bano, N., & Hollibaugh, J. T. (2009). Ammonia‐oxidizing arch
 
 Karhu, K., Auffret, M. D., Dungait, J. A. J., Hopkins, D. W., Prosser, J. I., Singh, B. K., Subke, J.-A., Wookey, P. A., Ågren, G. I., Sebastià, M.-T., Gouriveau, F., Bergkvist, G., Meir, P., Nottingham, A. T., Salinas, N., & Hartley, I. P. (2014). Temperature sensitivity of soil respiration rates enhanced by microbial community response. *Nature, 513*(7516), 81–84. https://doi.org/10.1038/nature13604
 
-Kaštovská, K., Elster, J., Stibal, M., & Šantrůčková, H. (2005). Microbial assemblages in soil microbial succession after glacial retreat in Svalbard (high Arctic). *Microbial Ecology, 50*(3), 396–407. https://doi.org/10.1007/s00248-005-0246-4
+Kaštovská, K., Elster, J., Stibal, M., & Šantrůčková, H. (2005). Microbial assemblages in soil microbial succession after glacial retreat in Svalbard (High Arctic). *Microbial Ecology, 50*(3), 396–407. https://doi.org/10.1007/s00248-005-0246-4
 
 Kirchman, D. L., Elifantz, H., Dittel, A. I., Malmstrom, R. R., & Cottrell, M. T. (2007). Standing stocks and activity of Archaea and Bacteria in the western Arctic Ocean. *Limnology and Oceanography, 52*(2), 495–507. https://doi.org/10.4319/lo.2007.52.2.0495
 
@@ -1195,9 +1195,9 @@ Maranger, R., Bird, D., & Juniper, S. (1994). Viral and bacterial dynamics in Ar
 
 Margesin, R., & Collins, T. (2019). Microbial ecology of the cryosphere (glacial and permafrost habitats): Current knowledge. *Applied Microbiology and Biotechnology, 103*(6), 2537–2549. https://doi.org/10.1007/s00253-019-09631-3 [Foundation]
 
-Marquardt, M., Vader, A., Stübner, E. I., Reigstad, M., & Gabrielsen, T. M. (2016). Strong seasonality of marine microbial eukaryotes in a high-Arctic fjord (Isfjorden, in West Spitsbergen, Norway). *Applied and Environmental Microbiology, 82*(6), 1868–1880. https://doi.org/10.1128/aem.03208-15
+Marquardt, M., Vader, A., Stübner, E. I., Reigstad, M., & Gabrielsen, T. M. (2016). Strong seasonality of marine microbial eukaryotes in a High-Arctic fjord (Isfjorden, in West Spitsbergen, Norway). *Applied and Environmental Microbiology, 82*(6), 1868–1880. https://doi.org/10.1128/aem.03208-15
 
-Martineau, C., Whyte, L. G., & Greer, C. W. (2010). Stable isotope probing analysis of the diversity and activity of methanotrophic bacteria in soils from the Canadian high Arctic. *Applied and Environmental Microbiology, 76*(17), 5773–5784. https://doi.org/10.1128/aem.03094-09
+Martineau, C., Whyte, L. G., & Greer, C. W. (2010). Stable isotope probing analysis of the diversity and activity of methanotrophic bacteria in soils from the Canadian High Arctic. *Applied and Environmental Microbiology, 76*(17), 5773–5784. https://doi.org/10.1128/aem.03094-09
 
 Martiny, J. B. H., Bohannan, B. J. M., Brown, J. H., Colwell, R. K., Fuhrman, J. A., Green, J. L., Horner-Devine, M. C., Kane, M., Krumins, J. A., Kuske, C. R., Morin, P. J., Naeem, S., Øvreås, L., Reysenbach, A.-L., Smith, V. H., & Staley, J. T. (2006). Microbial biogeography: Putting microorganisms on the map. *Nature Reviews Microbiology, 4*(2), 102–112. https://doi.org/10.1038/nrmicro1341 [Foundation]
 
@@ -1305,7 +1305,7 @@ Sistla, S. A., Asao, S., & Schimel, J. P. (2012). Detecting microbial N-limitati
 
 Sjölund, M., Bonnedahl, J., Hernandez, J., Bengtsson, S., Cederbrant, G., Pinhassi, J., Kahlmeter, G., & Olsen, B. (2008). Dissemination of multidrug-resistant bacteria into the Arctic. *Emerging Infectious Diseases, 14*(1), 70–72. https://doi.org/10.3201/eid1401.070704
 
-Skidmore, M. L., Foght, J. M., & Sharp, M. J. (2000). Microbial life beneath a high Arctic glacier. *Applied and Environmental Microbiology, 66*(8), 3214–3220. https://doi.org/10.1128/aem.66.8.3214-3220.2000
+Skidmore, M. L., Foght, J. M., & Sharp, M. J. (2000). Microbial life beneath a High Arctic glacier. *Applied and Environmental Microbiology, 66*(8), 3214–3220. https://doi.org/10.1128/aem.66.8.3214-3220.2000
 
 Srinivas, T. N. R., Nageswara Rao, S. S. S., Vishnu Vardhan Reddy, P., Pratibha, M. S., Sailaja, B., Kavya, B., Hara Kishore, K., Begum, Z., Singh, S. M., & Shivaji, S. (2009). Bacterial diversity and bioprospecting for cold-active lipases, amylases and proteases, from culturable bacteria of Kongsfjorden and Ny-Ålesund, Svalbard, Arctic. *Current Microbiology, 59*(5), 537–547. https://doi.org/10.1007/s00284-009-9473-0
 
@@ -1369,13 +1369,13 @@ Xing, P., Hahnke, R. L., Unfried, F., Markert, S., Huang, S., Barbeyron, T., Har
 
 Xue, K., M. Yuan, M., J. Shi, Z., Qin, Y., Deng, Y., Cheng, L., Wu, L., He, Z., Van Nostrand, J. D., Bracho, R., Natali, S., Schuur, E. A. G., Luo, C., Konstantinidis, K. T., Wang, Q., Cole, J. R., Tiedje, J. M., Luo, Y., & Zhou, J. (2016). Tundra soil carbon is vulnerable to rapid microbial decomposition under climate warming. *Nature Climate Change, 6*(6), 595–600. https://doi.org/10.1038/nclimate2940 [Foundation]
 
-Yergeau, E., Arbour, M., Brousseau, R., Juck, D., Lawrence, J. R., Masson, L., Whyte, L. G., & Greer, C. W. (2009). Microarray and real-time PCR analyses of the responses of high-Arctic soil bacteria to hydrocarbon pollution and bioremediation treatments. *Applied and Environmental Microbiology, 75*(19), 6258–6267. https://doi.org/10.1128/aem.01029-09
+Yergeau, E., Arbour, M., Brousseau, R., Juck, D., Lawrence, J. R., Masson, L., Whyte, L. G., & Greer, C. W. (2009). Microarray and real-time PCR analyses of the responses of High-Arctic soil bacteria to hydrocarbon pollution and bioremediation treatments. *Applied and Environmental Microbiology, 75*(19), 6258–6267. https://doi.org/10.1128/aem.01029-09
 
 Yergeau, E., Hogues, H., Whyte, L. G., & Greer, C. W. (2010). The functional potential of high Arctic permafrost revealed by metagenomic sequencing, qPCR and microarray analyses. *The ISME Journal, 4*(9), 1206–1214. https://doi.org/10.1038/ismej.2010.41
 
 Yergeau, E., Michel, C., Tremblay, J., Niemi, A., King, T. L., Wyglinski, J., Lee, K., & Greer, C. W. (2017). Metagenomic survey of the taxonomic and functional microbial communities of seawater and sea ice from the Canadian Arctic. *Scientific Reports, 7*(1), Article 42242. https://doi.org/10.1038/srep42242
 
-Yergeau, E., Sanschagrin, S., Beaumier, D., & Greer, C. W. (2012). Metagenomic analysis of the bioremediation of diesel-contaminated Canadian high Arctic soils. *PLoS ONE, 7*(1), Article e30058. https://doi.org/10.1371/journal.pone.0030058
+Yergeau, E., Sanschagrin, S., Beaumier, D., & Greer, C. W. (2012). Metagenomic analysis of the bioremediation of diesel-contaminated Canadian High Arctic soils. *PLoS ONE, 7*(1), Article e30058. https://doi.org/10.1371/journal.pone.0030058
 
 Yoshitake, S., Uchida, M., Koizumi, H., & Nakatsubo, T. (2007). Carbon and nitrogen limitation of soil microbial respiration in a High Arctic successional glacier foreland near Ny-Ålesund, Svalbard. *Polar Research, 26*(1), 22–30. https://doi.org/10.1111/j.1751-8369.2007.00001.x
 
@@ -1507,7 +1507,7 @@ Bluhm, B. A., & Gradinger, R. (2008). Regional variability in food availability 
 
 Boetius, A., Albrecht, S., Bakker, K., Bienhold, C., Felden, J., Fernández-Méndez, M., Hendricks, S., Katlein, C., Lalande, C., Krumpen, T., Nicolaus, M., Peeken, I., Rabe, B., Rogacheva, A., Rybakova, E., Somavilla, R., Wenzhöfer, F., & RV Polarstern ARK27-3-Shipboard Science Party. (2013). Export of algal biomass from the melting Arctic sea ice. *Science, 339*(6126), 1430–1432. https://doi.org/10.1126/science.1231346
 
-Bonilla, S., Villeneuve, V., & Vincent, W. F. (2005). Benthic and planktonic algal communities in a high Arctic lake: Pigment structure and contrasting responses to nutrient enrichment 1. *Journal of Phycology, 41*(6), 1120–1130. https://doi.org/10.1111/j.1529-8817.2005.00154.x
+Bonilla, S., Villeneuve, V., & Vincent, W. F. (2005). Benthic and planktonic algal communities in a High Arctic lake: Pigment structure and contrasting responses to nutrient enrichment 1. *Journal of Phycology, 41*(6), 1120–1130. https://doi.org/10.1111/j.1529-8817.2005.00154.x
 
 Bouchard, C., & Fortier, L. (2011). Circum-arctic comparison of the hatching season of polar cod *Boreogadus saida*: A test of the freshwater winter refuge hypothesis. *Progress in Oceanography, 90*(1-4), 105–116. https://doi.org/10.1016/j.pocean.2011.02.008
 
@@ -1851,7 +1851,7 @@ Katsuki, K., & Takahashi, K. (2005). Diatoms as paleoenvironmental proxies for s
 
 Kawaguchi, S., Ishida, A., King, R., Raymond, B., Waller, N., Constable, A., Nicol, S., Wakita, M., & Ishimatsu, A. (2013). Risk maps for Antarctic krill under projected Southern Ocean acidification. *Nature Climate Change, 3*(9), 843–847. https://doi.org/10.1038/nclimate1937
 
-Kaštovská, K., Elster, J., Stibal, M., & Šantrůčková, H. (2005). Microbial assemblages in soil microbial succession after glacial retreat in Svalbard (high Arctic). *Microbial Ecology, 50*(3), 396–407. https://doi.org/10.1007/s00248-005-0246-4
+Kaštovská, K., Elster, J., Stibal, M., & Šantrůčková, H. (2005). Microbial assemblages in soil microbial succession after glacial retreat in Svalbard (High Arctic). *Microbial Ecology, 50*(3), 396–407. https://doi.org/10.1007/s00248-005-0246-4
 
 Kirchman, D. L., Hill, V., Cottrell, M. T., Gradinger, R., Malmstrom, R. R., & Parker, A. (2009). Standing stocks, production, and respiration of phytoplankton and heterotrophic bacteria in the western Arctic Ocean. *Deep Sea Research Part II: Topical Studies in Oceanography, 56*(17), 1237–1248. https://doi.org/10.1016/j.dsr2.2008.10.018
 
@@ -1947,7 +1947,7 @@ Malviya, S., Scalco, E., Audic, S., Vincent, F., Veluchamy, A., Poulain, J., Win
 
 Maranger, R., Bird, D., & Juniper, S. (1994). Viral and bacterial dynamics in Arctic sea ice during the spring algal bloom near Resolute, N.W.T., Canada. *Marine Ecology Progress Series, 111*, 121–127. https://doi.org/10.3354/meps111121
 
-Marquardt, M., Vader, A., Stübner, E. I., Reigstad, M., & Gabrielsen, T. M. (2016). Strong seasonality of marine microbial eukaryotes in a high-Arctic fjord (Isfjorden, in West Spitsbergen, Norway). *Applied and Environmental Microbiology, 82*(6), 1868–1880. https://doi.org/10.1128/aem.03208-15
+Marquardt, M., Vader, A., Stübner, E. I., Reigstad, M., & Gabrielsen, T. M. (2016). Strong seasonality of marine microbial eukaryotes in a High-Arctic fjord (Isfjorden, in West Spitsbergen, Norway). *Applied and Environmental Microbiology, 82*(6), 1868–1880. https://doi.org/10.1128/aem.03208-15
 
 Marschall, H.-P. (1988). The overwintering strategy of Antarctic krill under the pack-ice of the Weddell Sea. *Polar Biology, 9*(2), 129–135. https://doi.org/10.1007/bf00442041
 
@@ -2875,7 +2875,7 @@ Fahnestock, M., Bindschadler, R., Kwok, R., & Jezek, K. (1993). Greenland Ice Sh
 
 Fahrbach, E., Rohardt, G., Scheele, N., Schröder, M., Strass, V., & Wisotzki, A. (1995). Formation and discharge of deep and bottom water in the northwestern Weddell Sea. *Journal of Marine Research, 53*(4), 515–538. https://doi.org/10.1357/0022240953213089
 
-Farquharson, L. M., Romanovsky, V. E., Cable, W. L., Walker, D. A., Kokelj, S. V., & Nicolsky, D. (2019). Climate change drives widespread and rapid thermokarst development in very cold permafrost in the Canadian high Arctic. *Geophysical Research Letters, 46*(12), 6681–6689. https://doi.org/10.1029/2019gl082187
+Farquharson, L. M., Romanovsky, V. E., Cable, W. L., Walker, D. A., Kokelj, S. V., & Nicolsky, D. (2019). Climate change drives widespread and rapid thermokarst development in very cold permafrost in the Canadian High Arctic. *Geophysical Research Letters, 46*(12), 6681–6689. https://doi.org/10.1029/2019gl082187
 
 Favier, L., Durand, G., Cornford, S. L., Gudmundsson, G. H., Gagliardini, O., Gillet-Chaulet, F., Zwinger, T., Payne, A. J., & Le Brocq, A. M. (2014). Retreat of Pine Island Glacier controlled by marine ice-sheet instability. *Nature Climate Change, 4*(2), 117–121. https://doi.org/10.1038/nclimate2094
 
@@ -2883,7 +2883,7 @@ Feng, D., Gleason, C. J., Lin, P., Yang, X., Pan, M., & Ishitsuka, Y. (2021). Re
 
 Ferrari, R., Jansen, M. F., Adkins, J. F., Burke, A., Stewart, A. L., & Thompson, A. F. (2014). Antarctic sea ice control on ocean circulation in present and glacial climates. *Proceedings of the National Academy of Sciences, 111*(24), 8753–8758. https://doi.org/10.1073/pnas.1323922111
 
-Ferreira, D., Marshall, J., Bitz, C. M., Solomon, S., & Plumb, A. (2015). Antarctic ocean and sea ice response to ozone depletion: A two-time-scale problem. *Journal of Climate, 28*(3), 1206–1226. https://doi.org/10.1175/jcli-d-14-00313.1
+Ferreira, D., Marshall, J., Bitz, C. M., Solomon, S., & Plumb, A. (2015). Antarctic Ocean and sea ice response to ozone depletion: A two-time-scale problem. *Journal of Climate, 28*(3), 1206–1226. https://doi.org/10.1175/jcli-d-14-00313.1
 
 Fettweis, X. (2007). Reconstruction of the 1979–2006 Greenland ice sheet surface mass balance using the regional climate model MAR. *The Cryosphere, 1*(1), 21–40. https://doi.org/10.5194/tc-1-21-2007
 

@@ -6352,6 +6352,174 @@
       "schema:sameAs": "https://doi.org/10.1186/s40168-020-00826-9"
     },
     {
+      "@id": "src:fl-cape-evans-ice-rna-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity of Antarctic sea ice and under-ice seawater RNA viruses",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/aem.01472-26",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01472-26"
+    },
+    {
+      "@id": "src:fl-palmer-grazing-phage-loss",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "An Explicit Test of Kill the Winner: Protistan Grazing and Phage Lysis Differentially Impact Fast‐Growing Bacterial Taxa in the Coastal Antarctic",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/1462-2920.70254",
+      "schema:sameAs": "https://doi.org/10.1111/1462-2920.70254"
+    },
+    {
+      "@id": "src:fl-antarctic-subglacial-lake-phages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacteriophages in Antarctic subglacial lakes reveal novel biodiversity and biogeochemical potential",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/ismeco/ycag252",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycag252"
+    },
+    {
+      "@id": "src:fl-taylor-valley-lake-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic lake viromes reveal potential virus associated influences on nutrient cycling in ice-covered lakes",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fmicb.2024.1422941",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2024.1422941"
+    },
+    {
+      "@id": "src:fl-kara-sea-viral-mortality",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Virioplankton and virus-induced mortality of prokaryotes in the Kara Sea (Arctic) in summer",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.7717/peerj.15457",
+      "schema:sameAs": "https://doi.org/10.7717/peerj.15457"
+    },
+    {
+      "@id": "src:fl-antarctic-deep-sea-mags",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep-sea Microbial Dataset of the Antarctic Ocean (dsMDAO): A high-resolution deep-sea microbial dataset of the Antarctic Ocean reveals potential for taxonomic and functional diversity",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1099/mgen.0.001847",
+      "schema:sameAs": "https://doi.org/10.1099/mgen.0.001847"
+    },
+    {
+      "@id": "src:fl-greenland-ice-aap",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Aerobic anoxygenic phototrophs are widespread and active members of Greenland Ice Sheet microbiomes",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag116",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag116"
+    },
+    {
+      "@id": "src:fl-ilulissat-cryoconite-transcripts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Highly stable active core microbiomes in Greenland cryoconite holes during the bare ice period",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag074",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag074"
+    },
+    {
+      "@id": "src:fl-ward-hunt-microbial-eukaryotes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity and connectivity of microbial eukaryotes in High Arctic terrestrial and aquatic ecosystems",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag096",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag096"
+    },
+    {
+      "@id": "src:fl-arctic-diatom-exudate-processing",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The diatom Thalassiosira gravida under Arctic change: algal exudates and their microbial transformation under contrasting temperatures and photoperiods",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/aem.01429-26",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01429-26"
+    },
+    {
+      "@id": "src:fl-amundsen-diatom-manganese",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Superoxide dismutase shapes manganese stoichiometry in Southern Ocean diatoms",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1126/sciadv.aee6210",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aee6210"
+    },
+    {
+      "@id": "src:fl-gakkel-polaris-vent-faults",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Fault-controlled hydrothermal activity and volcanic architecture at the Polaris vent field (Gakkel Ridge) revealed by high-resolution bathymetry and photogrammetry",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/feart.2026.1928791",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2026.1928791"
+    },
+    {
+      "@id": "src:fl-east-antarctica-gv7c-climate-proxies",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate-related signals in the GV7-C ice core from East Antarctica for 1782–2013 CE: potential relevance to climate and teleconnections between the tropics and Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/esd-17-1799-2026",
+      "schema:sameAs": "https://doi.org/10.5194/esd-17-1799-2026"
+    },
+    {
+      "@id": "src:fl-haima-acharax-holotype",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A new chemosymbiotic bivalve species of the genus Acharax Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3897/zookeys.1198.112618",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1198.112618"
+    },
+    {
+      "@id": "src:fl-seep-thaumarchaeota-nitrification",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1186/s40168-024-01912-y",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-024-01912-y"
+    },
+    {
+      "@id": "src:fl-russian-arctic-island-soil-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic insights into viral and microbial genes of Russian High-Arctic soil microbiomes",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s42003-026-10050-0",
+      "schema:sameAs": "https://doi.org/10.1038/s42003-026-10050-0"
+    },
+    {
+      "@id": "src:fl-northern-scs-seep-sulfate-model",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmars.2023.1111133",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2023.1111133"
+    },
+    {
+      "@id": "src:fl-taiwan-seep-water-methane-plumes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methane Seeps and Independent Methane Plumes in the South China Sea Offshore Taiwan",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3389/fmars.2020.00543",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2020.00543"
+    },
+    {
+      "@id": "src:fl-brian-seep-plastisphere",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/aem.02490-25",
+      "schema:sameAs": "https://doi.org/10.1128/aem.02490-25"
+    },
+    {
+      "@id": "src:fl-costa-rica-seep-coral-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-025-32153-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-025-32153-0"
+    },
+    {
+      "@id": "src:fl-astoria-methane-dependent-disaccharides",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-79632-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-79632-0"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -14900,6 +15068,397 @@
         "@id": "src:av-cao-2020-polar-seawater-metagenomes"
       },
       "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cape-evans-ice-rna-viromes-ice-water",
+      "@type": "pkg:Claim",
+      "schema:text": "The 11 libraries yielded 180 viral operational taxonomic units; the ice group showed lower RNA-virus diversity than the underlying water.",
+      "pkg:subject": {
+        "@id": "src:fl-cape-evans-ice-rna-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cape-evans-ice-rna-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-palmer-grazing-phage-loss-predation-timing",
+      "@type": "pkg:Claim",
+      "schema:text": "The dilution assays indicated stronger grazing control later in both summers and the clearest phage-associated losses after phytoplankton blooms; individual bacterial lineages did not uniformly follow the community pattern.",
+      "pkg:subject": {
+        "@id": "src:fl-palmer-grazing-phage-loss"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-predation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-palmer-grazing-phage-loss"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-subglacial-lake-phages-phage-catalog",
+      "@type": "pkg:Claim",
+      "schema:text": "The lake datasets yielded 861 unique double-stranded DNA phage contigs and 66 gene-sharing clusters. Only one cluster included a RefSeq201 classification.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-subglacial-lake-phages"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:subglacial-lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-subglacial-lake-phages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-subglacial-lake-phages-predicted-amgs",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors annotated 114 putative auxiliary metabolic genes; 96 lacked complete pathway classification in the viral annotation summary.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-subglacial-lake-phages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-subglacial-lake-phages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-taylor-valley-lake-viromes-mat-heterogeneity",
+      "@type": "pkg:Claim",
+      "schema:text": "Viral gene-sharing cluster profiles were comparatively consistent within replicate lake-water samples but much more variable among individual Fryxell mats.",
+      "pkg:subject": {
+        "@id": "src:fl-taylor-valley-lake-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-taylor-valley-lake-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kara-sea-viral-mortality-mortality",
+      "@type": "pkg:Claim",
+      "schema:text": "Visible infection ranged from 0.4% to 3.5% of Kara Sea prokaryotic cells; the corresponding estimated viral loss was 4–34% of prokaryotic production.",
+      "pkg:subject": {
+        "@id": "src:fl-kara-sea-viral-mortality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kara-sea-viral-mortality"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-deep-sea-mags-mag-resource",
+      "@type": "pkg:Claim",
+      "schema:text": "The assembled resource contains 186 dereplicated MAGs at >50% completeness and <10% contamination: 175 bacterial and 11 archaeal; 90 came from sediment and 96 from seawater.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-deep-sea-mags"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-deep-sea-mags"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-aap-bare-ice-aap",
+      "@type": "pkg:Claim",
+      "schema:text": "Nine aerobic anoxygenic phototroph MAGs were identified among 229 MAGs. On average they were about tenfold more abundant in bare ice and cryoconite than in snow; phototrophy transcripts were also detected.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-aap"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-aap"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ilulissat-cryoconite-transcripts-stable-taxonomy",
+      "@type": "pkg:Claim",
+      "schema:text": "Both rRNA and mRNA profiles differed among holes, but only mRNA showed clear sampling-day separation. Cyanobacteria formed the major prokaryotic rRNA component, with algae contributing to short-lived transcriptional changes.",
+      "pkg:subject": {
+        "@id": "src:fl-ilulissat-cryoconite-transcripts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ilulissat-cryoconite-transcripts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ward-hunt-microbial-eukaryotes-cross-habitat-taxa",
+      "@type": "pkg:Claim",
+      "schema:text": "The study detected 80 microbial eukaryotic taxa across all three habitat groups, about 10% of observed richness; terrestrial and freshwater groups shared more taxa with one another than with coastal groups.",
+      "pkg:subject": {
+        "@id": "src:fl-ward-hunt-microbial-eukaryotes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ward-hunt-microbial-eukaryotes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-diatom-exudate-processing-doc-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "Cultures with bacteria contained 50–80% less extracellular DOC per diatom cell than their axenic counterparts across treatments.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-diatom-exudate-processing"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-diatom-exudate-processing"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-diatom-manganese-mnsod-quota",
+      "@type": "pkg:Claim",
+      "schema:text": "The taxon-normalized median for manganese superoxide dismutase was estimated as 94 fmol per µg of diatom protein (95% credible interval 64–125).",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-diatom-manganese"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:trace-metal-cycling"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-diatom-manganese"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gakkel-polaris-vent-faults-mapped-fault",
+      "@type": "pkg:Claim",
+      "schema:text": "In the mapped area, diffuse-vent indicators clustered near the main fault, with about 20 m throw. Manganese-oxide deposits and most observed mats were on its downthrown northern side.",
+      "pkg:subject": {
+        "@id": "src:fl-gakkel-polaris-vent-faults"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrothermal-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gakkel-polaris-vent-faults"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctica-gv7c-climate-proxies-proxy-associations",
+      "@type": "pkg:Claim",
+      "schema:text": "Deuterium excess retained its association with southeastern Indian Ocean sea-surface temperature in both comparison intervals, while several oxygen-isotope relationships weakened in the longer interval.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctica-gv7c-climate-proxies"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctica-gv7c-climate-proxies"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-acharax-holotype-species-description",
+      "@type": "pkg:Claim",
+      "schema:text": "Shell morphology and marker phylogeny support placement of the newly described Acharax haimaensis in Acharax; its mitochondrial genome is available as ON023263.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-acharax-holotype"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-acharax-holotype"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-thaumarchaeota-nitrification-shallow-aoa-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "Thaumarchaeal ammonia-oxidation annotations accounted for more than 75% of the quantified ammonia-utilization gene pool in the studied shallow seep layers (above 30 cm).",
+      "pkg:subject": {
+        "@id": "src:fl-seep-thaumarchaeota-nitrification"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-thaumarchaeota-nitrification"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-thaumarchaeota-nitrification-aoa-mags",
+      "@type": "pkg:Claim",
+      "schema:text": "Eighteen ammonia-oxidizing archaeal MAGs were recovered, all from the gas-hydrate seep samples in the screened dataset.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-thaumarchaeota-nitrification"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-thaumarchaeota-nitrification"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-russian-arctic-island-soil-viromes-viral-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "Viral composition differed with vegetation category and soil depth. The bacterial and archaeal comparison recovered 230 genome bins using the study’s quality thresholds.",
+      "pkg:subject": {
+        "@id": "src:fl-russian-arctic-island-soil-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-russian-arctic-island-soil-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northern-scs-seep-sulfate-model-sulfate-pathways",
+      "@type": "pkg:Claim",
+      "schema:text": "For cores C9 and C14, the porewater fits supported organic matter-driven sulfate reduction in the uppermost metre and stronger methane-associated sulfate consumption near the transition zone.",
+      "pkg:subject": {
+        "@id": "src:fl-northern-scs-seep-sulfate-model"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-reduction"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northern-scs-seep-sulfate-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-taiwan-seep-water-methane-plumes-plume-depth-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "Dissolved methane reached 2,100 nM near seafloor seeps, whereas elevated concentrations in the upper 400 m remained below 10 nM.",
+      "pkg:subject": {
+        "@id": "src:fl-taiwan-seep-water-methane-plumes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-taiwan-seep-water-methane-plumes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-brian-seep-plastisphere-limited-polymer-change",
+      "@type": "pkg:Claim",
+      "schema:text": "Attached bacterial communities diverged across substrates with time, while most physical and chemical tests showed little change of PET or EVOH. Cellulose acetate showed clearer surface alteration.",
+      "pkg:subject": {
+        "@id": "src:fl-brian-seep-plastisphere"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:plastisphere"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-brian-seep-plastisphere"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-seep-coral-carbon-coral-label",
+      "@type": "pkg:Claim",
+      "schema:text": "After seven days, one active-seep specimen shifted in tissue δ¹³C from −28.1‰ to +34.1‰; the three transition-zone specimens showed no comparable enrichment.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-seep-coral-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-seep-coral-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-astoria-methane-dependent-disaccharides-methane-dependent-sugar-label",
+      "@type": "pkg:Claim",
+      "schema:text": "In methane-amended incubations, trehalose and sucrose showed Δδ¹³C enrichments of +1,130‰ and +795‰ after 30 days, versus +24‰ and +22‰ without methane.",
+      "pkg:subject": {
+        "@id": "src:fl-astoria-methane-dependent-disaccharides"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-astoria-methane-dependent-disaccharides"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

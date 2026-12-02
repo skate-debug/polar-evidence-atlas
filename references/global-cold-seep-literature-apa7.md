@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-16–2026-11-16; 514 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 514 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -278,7 +278,7 @@ Hatch, A. S., Liew, H., Hourdez, S., & Rouse, G. W. (2020). Hungry scale worms: 
 
 Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schivalocchi, F., Fusca, C., & Savini, A. (2026). Seafloor‐image analysis techniques to highlight the role of substrate as a driver of benthic community structure in Arctic cold seep areas. *Limnology and Oceanography, 71*(1), Article e70312. https://doi.org/10.1002/lno.70312
 
-Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in high-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 Higgs, B., Mountjoy, J. J., Crutchley, G. J., Townend, J., Ladroit, Y., Greinert, J., & McGovern, C. (2019). Seep-bubble characteristics and gas flow rates from a shallow-water, high-density seep field on the shelf-to-slope transition of the hikurangi subduction margin. *Marine Geology, 417*, Article 105985. https://doi.org/10.1016/j.margeo.2019.105985
 
@@ -506,7 +506,7 @@ Ma, Y., Halsall, C. J., Xie, Z., Koetke, D., Mi, W., Ebinghaus, R., & Gao, G. (2
 
 Machain-Castillo, M. L., Ruiz-Fernández, A. C., Gracia, A., Sanchez-Cabeza, J. A., Rodríguez-Ramírez, A., Alexander-Valdés, H. M., Pérez-Bernal, L. H., Nava-Fernández, X. A., Gómez-Lizárraga, L. E., Almaraz-Ruiz, L., Schwing, P. T., & Hollander, D. J. (2019). Natural and anthropogenic oil impacts on benthic foraminifera in the southern Gulf of Mexico. *Marine Environmental Research, 149*, 111–125. https://doi.org/10.1016/j.marenvres.2019.06.006
 
-MacInnis, J., De Silva, A. O., Lehnherr, I., Muir, D. C. G., St. Pierre, K. A., St. Louis, V. L., & Spencer, C. (2022). Investigation of perfluoroalkyl substances in proglacial rivers and permafrost seep in a high Arctic watershed. *Environmental Science: Processes & Impacts, 24*(1), 42–51. https://doi.org/10.1039/d1em00349f
+MacInnis, J., De Silva, A. O., Lehnherr, I., Muir, D. C. G., St. Pierre, K. A., St. Louis, V. L., & Spencer, C. (2022). Investigation of perfluoroalkyl substances in proglacial rivers and permafrost seep in a High Arctic watershed. *Environmental Science: Processes & Impacts, 24*(1), 42–51. https://doi.org/10.1039/d1em00349f
 
 Malakhova, T. V., Budnikov, A. A., Ivanova, I. N., Khurchak, A. I., Khurchak, A. P., & Krasnova, E. A. (2024). Passive acoustic monitoring for seabed bubble flows: Case of shallow methane seeps at laspi bay (Black Sea). *The Journal of the Acoustical Society of America, 156*(6), 4202–4216. https://doi.org/10.1121/10.0034605
 
@@ -730,7 +730,7 @@ Sen, A., Caudan, C., Rodés, N., Chand, S., Hong, W. L., ten Hietbrink, S., Szym
 
 Sen, A., Chitkara, C., Hong, W.-L., Lepland, A., Cochrane, S., di Primio, R., & Brunstad, H. (2019). Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea. *PeerJ, 7*, Article e7398. https://doi.org/10.7717/peerj.7398
 
-Sen, A., Didriksen, A., Hourdez, S., Svenning, M. M., & Rasmussen, T. L. (2020). Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution. *Ecology and Evolution, 10*(3), 1339–1351. https://doi.org/10.1002/ece3.5988
+Sen, A., Didriksen, A., Hourdez, S., Svenning, M. M., & Rasmussen, T. L. (2020). Frenulate siboglinids at High Arctic methane seeps and insight into high latitude frenulate distribution. *Ecology and Evolution, 10*(3), 1339–1351. https://doi.org/10.1002/ece3.5988
 
 Sen, A., Duperron, S., Hourdez, S., Piquet, B., Léger, N., Gebruk, A., Le Port, A.-S., Svenning, M. M., & Andersen, A. C. (2018). Cryptic frenulates are the dominant chemosymbiotrophic fauna at Arctic and high latitude Atlantic cold seeps. *PLOS ONE, 13*(12), Article e0209273. https://doi.org/10.1371/journal.pone.0209273
 
@@ -738,7 +738,7 @@ Sen, A., Sevin, B., Kotliarov, A., Hong, W. L., Szymczycha, B., Diak, M., Leplan
 
 Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
 
-Sen, A., Åström, E. K. L., Hong, W.-L., Portnov, A., Waage, M., Serov, P., Carroll, M. L., & Carroll, J. (2018). Geophysical and geochemical controls on the megafaunal community of a high Arctic cold seep. *Biogeosciences, 15*(14), 4533–4559. https://doi.org/10.5194/bg-15-4533-2018
+Sen, A., Åström, E. K. L., Hong, W.-L., Portnov, A., Waage, M., Serov, P., Carroll, M. L., & Carroll, J. (2018). Geophysical and geochemical controls on the megafaunal community of a High Arctic cold seep. *Biogeosciences, 15*(14), 4533–4559. https://doi.org/10.5194/bg-15-4533-2018
 
 Serov, P., Andreassen, K., Winsborrow, M., Mattingsdal, R., & Patton, H. (2024). Geological and glaciological controls of 21,700 active methane seeps in the northern Norwegian Barents Sea. *Frontiers in Earth Science, 12*, Article 1404027. https://doi.org/10.3389/feart.2024.1404027
 
@@ -778,6 +778,8 @@ Stabbins, A., Goffredi, S., Gasbarro, R., Dawson, K., Magyar, J., Glazier, A., M
 
 Stagars, M. H., Mishra, S., Treude, T., Amann, R., & Knittel, K. (2017). Microbial community response to simulated petroleum seepage in Caspian sea sediments. *Frontiers in Microbiology, 8*, Article 764. https://doi.org/10.3389/fmicb.2017.00764
 
+Stock, L., Wegener, G., Pohlman, J. W., Lapham, L. L., Lloyd, K. G., Williams, L., Torset, S., Lalk, E., Hildebrand, A., Dirksen, L., Akeerath Mundanatt, A., Wilson, R., Seewald, J. S., Liebeke, M., & Elvert, M. (2026). Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane. *Nature Communications, 17*(1), Article 11875. https://doi.org/10.1038/s41467-026-79632-0
+
 Stock, L., Wegener, G., Pohlman, J., Lapham, L., Lloyd, K., Williams, L., Torset, S., Lalk, E., Hildebrand, A., Dirksen, L., Mundanatt, A. A., Wilson, R., Seewald, J., Liebeke, M., & Elvert, M. (2026). *WITHDRAWN: Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane*. [Preprint]. Preprint server. https://doi.org/10.21203/rs.3.rs-9427392/v1
 
 Stock, L., Wegener, G., Wang, Y., Zander, Y., & Elvert, M. (2025). Marine cold seep ANME ‐2/ SRB consortia produce their lipid biomass from inorganic carbon. *Environmental Microbiology, 27*(12), Article e70213. https://doi.org/10.1111/1462-2920.70213
@@ -811,8 +813,6 @@ Tang, Y., Lu, H., & Yang, H. (2024). Magnesium geochemistry of authigenic carbon
 Tarnovetskii, I. Y., Merkel, A. Y., Kanapatskiy, T. A., Ivanova, E. A., Gulin, M. B., Toshchakov, S., & Pimenov, N. V. (2018). Decoupling between sulfate reduction and the anaerobic oxidation of methane in the shallow methane seep of the Black Sea. *FEMS Microbiology Letters, 365*(21). https://doi.org/10.1093/femsle/fny235
 
 Taubert, M., Grob, C., Crombie, A., Howat, A. M., Burns, O. J., Weber, M., Lott, C., Kaster, A., Vollmers, J., Jehmlich, N., von Bergen, M., Chen, Y., & Murrell, J. C. (2019). Communal metabolism by *Methylococcaceae* and *Methylophilaceae* is driving rapid aerobic methane oxidation in sediments of a shallow seep near elba, italy. *Environmental Microbiology, 21*(10), 3780–3795. https://doi.org/10.1111/1462-2920.14728
-
-Taylor, O. D., & Glover, E. A. (2016). Lucinid bivalves of guadeloupe: Diversity and systematics in the context of the tropical western Atlantic (mollusca: Bivalvia: Lucinidae). *Zootaxa, 4196*(3), zootaxa.4196.3.1. https://doi.org/10.11646/zootaxa.4196.3.1
 
 Teske, A. (2026). Cold seep seafloor observatories revise the notion of ‘life in the slow lane’. *National Science Review, 13*(12), Article nwag267. https://doi.org/10.1093/nsr/nwag267
 

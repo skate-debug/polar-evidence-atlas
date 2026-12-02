@@ -394,6 +394,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.marger.2026.207714) · `src:gcs-laptev-carbonate-thorium-ages` · Regional comparison / 区域比较
 
+## Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep
+
+加州甲烷渗漏沉积中塑料定殖不等于降解
+
+Kefela, T., Li, D., Van De Werfhorst, L. C., Reynolds, R. M., Behrens, R., Floyd, Y., Brown, J. L., Smith, J., O’Malley, M. A., & Holden, P. A. (2026). Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep. *Applied and Environmental Microbiology, 92*(7), Article e02490-25. https://doi.org/10.1128/aem.02490-25
+
+**Study scope / 研究范围**: Brian Seep, Santa Barbara Channel, 10–11 m water depth; sediments used ex situ.
+
+圣巴巴拉海峡 Brian 渗漏区，水深 10–11 米；沉积物用于离体实验。
+
+**Design / 研究设计**: Bury polymer and glass coupons in flow-through seep-sediment microcosms; compare attached 16S profiles and multiple physicochemical surface tests with abiotic controls.
+
+在流水渗漏沉积物微宇宙中埋置聚合物与玻璃试片，以非生物对照比较附着 16S 群落及多种表面理化指标。
+
+**Finding / 发现**: Attached bacterial communities diverged across substrates with time, while most physical and chemical tests showed little change of PET or EVOH. Cellulose acetate showed clearer surface alteration.
+
+附着细菌群落随时间在基质间分异，但多数理化检测发现 PET 或 EVOH 变化很小；醋酸纤维素的表面变化更清楚。
+
+**Citation limits / 引用边界**: A shallow seep sediment tank cannot represent deep-sea in situ decay. Surface modification is not material mineralization, and marker taxa do not prove biodegradation.
+
+浅水渗漏沉积物水槽不能代表深海原位降解；表面变化不是矿化，标记类群不能证明生物降解。
+
+**Discussion use / 讨论用途**: A negative-control example for distinguishing plastisphere colonization from polymer breakdown at seeps.
+
+用于讨论渗漏塑料表面定殖与聚合物降解的区别，提供带对照的例证。
+
+Sampling time / 采样时间：December 2020 collection; up to 180 days in the live experiment. 2020 年 12 月采样；活体实验最长 180 天。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Results, Surface chemistry; Bacterial communities varied by sample type; Figures 1 and 3; Discussion.
+
+结果：表面化学及样品间细菌群落差异；图 1、3；讨论。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13390349) · `src:fl-brian-seep-plastisphere` · Regional comparison / 区域比较
+
 ## Carbon monoxide oxidation expands the known metabolic capacity in anaerobic methanotrophic consortia
 
 哥斯达黎加来源 ANME–SRB 联合体的 CO 氧化与维持代谢
@@ -599,6 +635,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 经核验的 DOI 书目记录与标题；未检索到摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1007/s11802-026-6261-4) · `src:gcs-seep-carbonate-factory-review` · Mechanistic precedent / 机制先例
+
+## Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane
+
+Astoria 峡谷冷泉甲烷依赖的双糖合成
+
+Stock, L., Wegener, G., Pohlman, J. W., Lapham, L. L., Lloyd, K. G., Williams, L., Torset, S., Lalk, E., Hildebrand, A., Dirksen, L., Akeerath Mundanatt, A., Wilson, R., Seewald, J. S., Liebeke, M., & Elvert, M. (2026). Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane. *Nature Communications, 17*(1), Article 11875. https://doi.org/10.1038/s41467-026-79632-0
+
+**Study scope / 研究范围**: Sable Seep in Astoria Canyon, Oregon margin (760 m), and a reference site (820 m). The labeling assay used one seep core, MUC10.
+
+俄勒冈陆缘 Astoria 峡谷 Sable 冷泉（水深 760 米）及 820 米深参考站；标记试验使用一根渗漏岩芯 MUC10。
+
+**Design / 研究设计**: Measure porewater sugars and lipid indicators, then contrast incorporation of labeled dissolved inorganic carbon into sugars with versus without methane.
+
+测量孔隙水双糖及脂质指标，再比较加甲烷与不加甲烷时，标记溶解无机碳进入双糖的程度。
+
+**Finding / 发现**: In methane-amended incubations, trehalose and sucrose showed Δδ¹³C enrichments of +1,130‰ and +795‰ after 30 days, versus +24‰ and +22‰ without methane.
+
+加甲烷培养 30 天后，海藻糖与蔗糖的 Δδ¹³C 分别增加 +1,130‰、+795‰；无甲烷时分别为 +24‰、+22‰。
+
+**Citation limits / 引用边界**: The tracer was inorganic carbon; methane supported incorporation but was not itself the labeled carbon in this assay. One core incubation cannot establish producer identity or global production rates.
+
+示踪剂是无机碳；甲烷支持标记纳入，但本实验标记的不是甲烷碳。单一岩芯培养不能确定生产者身份或全球生产速率。
+
+**Discussion use / 讨论用途**: Direct compound-level evidence for linking methane-dependent microbial processes to dissolved organic substrates at a seep.
+
+作为冷泉甲烷依赖微生物过程与溶解有机底物相联系的化合物层级证据。
+
+Sampling time / 采样时间：August 2023, RV Atlantis AT50-14; 30-day sediment labeling experiment. 2023 年 8 月 Atlantis 号 AT50-14 航次；30 天沉积物标记实验。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Methods, Sampling location and sediment processing; Results, Stable isotope probing; Figure 5b and Table 2.
+
+方法：采样及沉积物处理；结果：稳定同位素探测；图 5b、表 2。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13788033) · `src:fl-astoria-methane-dependent-disaccharides` · Regional comparison / 区域比较
 
 ## Discovery of a bathyal methane seep field at the north-western Vestnesa Ridge, Fram Strait
 
@@ -1269,6 +1341,44 @@ Evidence locator / 证据位置：Methods: Sample collection and Lipid biomarker
 方法：采样与脂质代用指标；摘要；更正说明指出轻微修改未改变科学内容。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41847193) · `src:gcs-scotian-seep-architecture` · Regional comparison / 区域比较
+
+## Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps
+
+哥斯达黎加冷泉冷水珊瑚的微生物相关碳利用
+
+Stabbins, A., Goffredi, S., Gasbarro, R., Dawson, K., Magyar, J., Glazier, A., Meinert, K., Orphan, V., & Cordes, E. (2026). Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps. *Scientific Reports, 16*(1), Article 9603. https://doi.org/10.1038/s41598-025-32153-0
+
+**Study scope / 研究范围**: Cold-water coral Swiftia sahlingi at Mound 12, roughly 1,000 m on the Costa Rica margin.
+
+哥斯达黎加陆缘约水深 1,000 米 Mound 12 冷泉的冷水珊瑚 Swiftia sahlingi。
+
+**Design / 研究设计**: Compare isotopic composition of coral tissues, barcode-associated bacteria, and six shipboard methane-label incubations from active and transition zones.
+
+比较珊瑚组织同位素组成、伴生细菌条形码及活跃区与过渡区 6 件样品的船上甲烷标记试验。
+
+**Finding / 发现**: After seven days, one active-seep specimen shifted in tissue δ¹³C from −28.1‰ to +34.1‰; the three transition-zone specimens showed no comparable enrichment.
+
+7 天后，1 件活跃渗漏区标本的组织 δ¹³C 由 −28.1‰ 升至 +34.1‰，3 件过渡区标本未出现可比富集。
+
+**Citation limits / 引用边界**: Only one incubated colony showed strong label enrichment. It supports possible incorporation, not obligatory symbiosis or a population-wide methane-derived diet fraction.
+
+只有 1 件培养珊瑚显著富集标记；支持可能纳入该碳源，不证明专性共生或整个种群甲烷来源食物比例。
+
+**Discussion use / 讨论用途**: A seep-fauna nutrition comparison with an explicit test of methane-derived carbon incorporation.
+
+为讨论冷泉动物营养提供明确检验甲烷来源碳纳入的比较文献。
+
+Sampling time / 采样时间：Coral collections in 2017 and 2019 (AT37-13, FK190106); comparative corals also in 2018. 珊瑚采集于 2017、2019 年（AT37-13、FK190106）；比较珊瑚还包括 2018 年样品。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Methods, Shipboard isotope labelling experiments; Results, Isotopic evidence of chemosynthetic nutritional input; Table 1 and Figure 7.
+
+方法：船上同位素标记；结果：化能合成营养输入同位素证据；表 1、图 7。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC13009185) · `src:fl-costa-rica-seep-coral-carbon` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA1085978
 
 ## Progression of organic and inorganic matter in cold seep rocks during anaerobic oxidation of methane studied by solid-state NMR
 
@@ -2892,6 +3002,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38517574) · `src:gcs-svalbard-methylobacter-isolate` · Habitat context / 生境背景
 
+## Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications
+
+南海与其他深海甲烷渗漏沉积物中的氨氧化古菌
+
+Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
+
+**Study scope / 研究范围**: Haima, Site F and Xisha Trough samples plus public surface-sediment metagenomes from eight other methane seep locations.
+
+海马、F 站、西沙海槽样品，结合其他 8 处甲烷渗漏区域表层沉积物的公共宏基因组。
+
+**Design / 研究设计**: Compare core geochemistry, ammonia-utilization markers and MAGs in seep-sediment datasets; check targeted expression at Haima.
+
+比较渗漏沉积数据集的岩芯地球化学、氨利用标记及 MAG，并在海马核查目标基因表达。
+
+**Finding / 发现**: Thaumarchaeal ammonia-oxidation annotations accounted for more than 75% of the quantified ammonia-utilization gene pool in the studied shallow seep layers (above 30 cm). Eighteen ammonia-oxidizing archaeal MAGs were recovered, all from the gas-hydrate seep samples in the screened dataset.
+
+所研究渗漏浅层（30 厘米以上）定量的氨利用基因池中，奇古菌氨氧化相关注释占比超过 75%。 重建了 18 个氨氧化古菌 MAG，均来自所筛查数据集的天然气水合物渗漏样品。
+
+**Citation limits / 引用边界**: Marker prevalence and local expression do not give an ammonia oxidation rate or identify methane oxidizers. Dataset coverage and recovery thresholds affect depth/layer comparisons.
+
+标记比例和局部表达不能定量氨氧化速率，也不等同于识别甲烷氧化者；数据覆盖和组装阈值影响层位比较。
+
+**Discussion use / 讨论用途**: An SCS-based comparison showing why shallow sediment nitrogen metabolism should be considered alongside methane cycling.
+
+以南海为实测基础的比较，提示讨论甲烷循环时也应关注浅层沉积物的氮代谢。
+
+Sampling time / 采样时间：South China Sea cores: TS07 (June 2018) and HYDZ6-202,102 (May 2021); public samples are separate. 南海岩芯来自 TS07（2018 年 6 月）与 HYDZ6-202,102（2021 年 5 月）；公共样品独立记录。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-01.
+
+Evidence locator / 证据位置：Results, Distribution of Thaumarchaeota and ammonia-utilization genes; Figure 2C–E.
+
+结果：奇古菌及氨利用基因分布；图 2C–E。
+
+[Inspected source / 核查来源](https://europepmc.org/articles/PMC11463064) · `src:fl-seep-thaumarchaeota-nitrification` · Regional comparison / 区域比较
+
 ## Tidal and seasonal influence on cold seep activity and methanotroph efficiency in the North Sea
 
 北海冷泉潮汐、季节与水体甲烷过滤效率
@@ -3172,7 +3318,7 @@ Evidence locator / 证据位置：Methods: Data collection; Abstract and conclus
 
 挪威巴伦支海 Storbanken 高北极冷泉瞬变甲烷通量与生物群落
 
-Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in high-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 **Study scope / 研究范围**: Storbanken Crater, Barents Sea, 120–300 m water depth; crater and non-crater habitats.
 

@@ -311,10 +311,18 @@ def main() -> int:
         }
 
     def library(inventory, reviews):
+        def library_paper(item):
+            review = reviews.get(item["doi"], {"status": "awaiting_source_review"})
+            paper = {key: item.get(key, "") for key in ("id", "title", "authors", "journal", "year", "publication_date", "doi", "pmcid", "url", "compartments", "topics", "sites", "priority", "classification_basis", "publication_stage")}
+            # The discovery snapshot preserves provisional tags; the evidence
+            # ledger controls classification for papers that passed review.
+            if review["status"] == "curated":
+                paper.update({key: review[key] for key in ("compartments", "topics", "sites") if key in review})
+            return {**paper, "review": review}
+
         return {"since": inventory.get("since", ""), "until": inventory.get("until", ""), "generated_at": inventory.get("generated_at", ""),
             "review_counts": dict(Counter(reviews.get(item["doi"], {}).get("status", "awaiting_source_review") for item in inventory.get("candidates", []))),
-            "papers": [{**{key: item.get(key, "") for key in ("id", "title", "authors", "journal", "year", "publication_date", "doi", "pmcid", "url", "compartments", "topics", "sites", "priority", "classification_basis", "publication_stage")},
-                "review": reviews.get(item["doi"], {"status": "awaiting_source_review"})} for item in inventory.get("candidates", [])]}
+            "papers": [library_paper(item) for item in inventory.get("candidates", [])]}
     payload = {
         "generated_at": generated_at,
         "sources": enriched_sources,

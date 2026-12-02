@@ -257,11 +257,19 @@ def main() -> int:
         if duplicate_values([item["doi"] for item in seep_reviews]):
             errors.append("SCS review ledger contains duplicate DOIs")
         inventory_by_doi = {item["doi"]: item for item in seep_records}
+        collapsed_by_doi = {item["doi"]: item for item in seep_inventory.get("collapsed_versions", [])}
         sources_by_doi = {item["doi"]: item for item in sources}
         allowed_seep_statuses = {"curated", "screened_context", "awaiting_source_text", "excluded", "linked_notice", "version_check"}
         for review in seep_reviews:
             doi = review["doi"]
             if doi not in inventory_by_doi:
+                # A source screen can predate discovery of a published successor.
+                # Preserve the old decision while keeping the linked version out
+                # of the active evidence and inventory counts.
+                version = collapsed_by_doi.get(doi, {})
+                if (review["status"] != "curated" and version.get("published_doi") in inventory_by_doi
+                        and review.get("candidate_id") == version.get("id")):
+                    continue
                 errors.append(f"SCS review DOI missing from active inventory: {doi}")
                 continue
             if review.get("candidate_id") != inventory_by_doi[doi]["id"]:
@@ -347,6 +355,10 @@ def main() -> int:
             source = sources_by_doi.get(doi)
             if (record.get("status") == "curated") != bool(source) or (source and record.get("source_id") != source["id"]):
                 errors.append(f"field library curated join differs from sources.json: {doi}")
+            verified = source.get("curation", {}).get("verified_fields") if source else None
+            if verified and (set(record["fields"]) != set(verified)
+                             or any(entry.get("scope_review") != "verified_full_text" for entry in record["fields"].values())):
+                errors.append(f"field library full-text classification differs from the reviewed profile: {doi}")
             citations = record.get("citations", {})
             count = citations.get("crossref") if citations.get("crossref") is not None else (citations.get("europe_pmc") or 0)
             span = interval(record.get("publication_date", ""))

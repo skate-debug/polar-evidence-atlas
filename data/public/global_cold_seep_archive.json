@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T07:31:22.927597+00:00",
+  "generated_at": "2026-12-02T02:32:13.580288+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {
@@ -994,6 +994,68 @@
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-11646-zootaxa-4196-3-1",
+      "doi": "10.11646/zootaxa.4196.3.1",
+      "title": "Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).",
+      "publication_date": "2016-11-23",
+      "year": 2016,
+      "authors": [
+        "Taylor OD",
+        "Glover EA"
+      ],
+      "journal": "Zootaxa",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.11646/zootaxa.4196.3.1",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "carbon",
+        "methods"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "27988661",
+      "pmcid": "",
+      "volume": "4196",
+      "issue": "3",
+      "pages": "zootaxa.4196.3.1",
+      "author_records": [
+        {
+          "fullName": "Taylor OD",
+          "lastName": "Taylor",
+          "firstName": "Ohn D",
+          "initials": "OD",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Life Sciences, The Natural History Museum, London SW7 5BD, United Kingdom.. j.taylor@nhm.ac.uk."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Glover EA",
+          "lastName": "Glover",
+          "firstName": "Emily A",
+          "initials": "EA"
+        }
+      ],
+      "first_discovered_at": "2026-10-13T09:29:06.260438+00:00",
+      "last_seen_at": "2026-10-13T09:29:06.260438+00:00",
+      "matched_queries": [
+        "gulf_mexico"
+      ],
+      "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial",
+      "archived_at": "2026-12-02T02:32:13.579522+00:00",
+      "archive_reason": "Outside the current rolling discovery window; evidence and reviews remain available"
     },
     {
       "id": "global-seep-candidate:10-1201-9781420037449-ch1",

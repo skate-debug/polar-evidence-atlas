@@ -36990,6 +36990,275 @@
       "URL": "https://doi.org/10.1038/s41467-026-78965-0",
       "relation": {}
     },
+    "10.1038/s41467-026-79632-0": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                20
+              ]
+            ],
+            "date-time": "2026-11-20T00:00:00Z",
+            "timestamp": 1795132800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                20
+              ]
+            ],
+            "date-time": "2026-11-20T00:00:00Z",
+            "timestamp": 1795132800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-026-79632-0",
+      "type": "journal-article",
+      "title": "Disaccharide production in marine cold seeps links dissolved organic carbon to anaerobic oxidation of methane",
+      "volume": "17",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-3039-5127",
+          "authenticated-orcid": false,
+          "given": "Lennart",
+          "family": "Stock",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6819-373X",
+          "authenticated-orcid": false,
+          "given": "Gunter",
+          "family": "Wegener",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3563-4586",
+          "authenticated-orcid": false,
+          "given": "John W.",
+          "family": "Pohlman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Laura L.",
+          "family": "Lapham",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0914-6375",
+          "authenticated-orcid": false,
+          "given": "Karen G.",
+          "family": "Lloyd",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Leketha",
+          "family": "Williams",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Stian",
+          "family": "Torset",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9843-9278",
+          "authenticated-orcid": false,
+          "given": "Ellen",
+          "family": "Lalk",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Anna",
+          "family": "Hildebrand",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Lukas",
+          "family": "Dirksen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-5167-2761",
+          "authenticated-orcid": false,
+          "given": "Aman",
+          "family": "Akeerath Mundanatt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Rachel",
+          "family": "Wilson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jeffrey S.",
+          "family": "Seewald",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2339-1409",
+          "authenticated-orcid": false,
+          "given": "Manuel",
+          "family": "Liebeke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Marcus",
+          "family": "Elvert",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-026-79632-0",
+      "relation": {},
+      "article-number": "11875"
+    },
     "10.1038/s41522-023-00382-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -40434,9 +40703,7 @@
       ],
       "DOI": "10.1038/s41598-025-32153-0",
       "type": "journal-article",
-      "title": [
-        "Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps"
-      ],
+      "title": "Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps",
       "volume": "16",
       "author": [
         {
@@ -40557,9 +40824,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Scientific Reports"
-      ],
+      "container-title": "Scientific Reports",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -40570,7 +40835,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1038/s41598-025-32153-0",
+      "URL": "http://dx.doi.org/10.1038/s41598-025-32153-0",
       "relation": {},
       "article-number": "9603"
     },
@@ -62154,9 +62419,7 @@
       },
       "DOI": "10.1128/aem.02490-25",
       "type": "journal-article",
-      "title": [
-        "Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep"
-      ],
+      "title": "Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep",
       "volume": "92",
       "author": [
         {
@@ -62451,9 +62714,7 @@
           ]
         }
       ],
-      "container-title": [
-        "Applied and Environmental Microbiology"
-      ],
+      "container-title": "Applied and Environmental Microbiology",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -62464,7 +62725,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1128/aem.02490-25",
+      "URL": "http://dx.doi.org/10.1128/aem.02490-25",
       "relation": {},
       "article-number": "e02490-25"
     },
@@ -71310,9 +71571,7 @@
       ],
       "DOI": "10.1186/s40168-024-01912-y",
       "type": "journal-article",
-      "title": [
-        "Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications"
-      ],
+      "title": "Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications",
       "volume": "12",
       "author": [
         {
@@ -71397,9 +71656,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Microbiome"
-      ],
+      "container-title": "Microbiome",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -71410,7 +71667,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1186/s40168-024-01912-y",
+      "URL": "http://dx.doi.org/10.1186/s40168-024-01912-y",
       "relation": {},
       "article-number": "197"
     },

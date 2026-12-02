@@ -338,7 +338,7 @@ UI_EN.update({
     "field_library_local": "cited by {count} recent field papers", "field_library_more": "Show {count} more", "jump_field_library": "Field literature",
     "field_library_pointer": "The field literature table below lists {count} papers across the fields: recent works, classics and foundations. Most are discovery records awaiting review, not evidence.",
     "field_library_count": "{count} of {total} field records", "field_library_truncated": "(first {shown} shown; refine filters or download the CSV)",
-    "field_library_summary": "Field summary ↗", "field_library_classics": "Classics, APA 7 ↗",
+    "field_library_summary": "Field summary ↗", "field_library_classics": "Classics, APA 7 ↗", "field_library_full_text": "Full-text reviews ↗",
 })
 UI_ZH.update({
     "field_library_title": "领域文献：近期与经典", "field_library_window": "近期窗口", "field_library_as_of": "引用次数检索于",
@@ -351,7 +351,7 @@ UI_ZH.update({
     "field_library_local": "被 {count} 篇近期领域文献引用", "field_library_more": "再显示 {count} 条", "jump_field_library": "领域文献",
     "field_library_pointer": "下方领域文献表收录各领域共 {count} 篇论文，包括近期文献、经典文献与基础文献；其中多数为待核查的发现记录，不构成证据。",
     "field_library_count": "符合条件：{count} 条，共 {total} 条领域记录", "field_library_truncated": "（仅显示前 {shown} 条；请缩小筛选范围或下载 CSV）",
-    "field_library_summary": "领域概览 ↗", "field_library_classics": "经典文献 APA 7 ↗",
+    "field_library_summary": "领域概览 ↗", "field_library_classics": "经典文献 APA 7 ↗", "field_library_full_text": "全文核查 ↗",
 })
 
 LABELS_ZH = {

@@ -72,6 +72,9 @@ def sentence_case(title):
     protected += ["Gakkel Ridge", "Gakkel", "Aurora", "Langseth Ridge", "Lena Trough", "Lena River", "Canada Basin", "Canadian Arctic", "Baffin Bay", "Cape Dyer", "Nunavut", "Scott Inlet", "Storbanken", "Storfjordrenna", "Kongsfjorden", "Pikialasorsuaq", "North Water", "North Pole", "Sea of Japan", "Bering-Chukchi", "Bering", "Chukchi Sea", "Greenland", "Nonionellina", "Methyloprofundus", "Porticoccus", "Allohahella", "Pelagibacter", "Pseudothioglobus", "Njordibacter", "MOSAiC", "SUP05", "SAR11", "SAR116", "ANME", "PCoA", "WGCNA", "RiPP", "RiPPs"]
     protected += ["Laptev Sea", "Norwegian", "3D", "75°N", "Aurora Vent Field"]
     protected += ["White Sea", "White and Barents Seas", "Bering Sea", "Russia", "Roseobacter", "SAGs", "Canadian Arctic Gateway"]
+    protected += ["Antarctica", "East Antarctica", "Antarctic Ocean", "Kara Sea", "Greenland Ice Sheet", "Russian", "High Arctic", "High-Arctic", "dsMDAO", "Dall"]
+    if re.search(r"\bgenus Acharax\b", title, re.I):
+        italic_terms.append("Acharax")
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = re.compile(r"(?<![A-Za-z])" + re.escape(term) + r"(?![A-Za-z])", 0 if len(term) == 1 else re.I)

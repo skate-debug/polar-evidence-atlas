@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -20,8 +21,19 @@ def fetch(doi, metadata_only=False):
     if metadata_only:
         payload = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"doi": doi, "record": {}, "sections": []}
         request = urllib.request.Request(f"https://doi.org/{doi}", headers={"Accept": "application/vnd.citationstyles.csl+json", "User-Agent": "EarthOceanEvidenceAtlas/2.0"})
-        with urllib.request.urlopen(request, timeout=45) as response:
-            payload["csl"] = json.load(response)
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                metadata = json.load(response)
+        except (urllib.error.URLError, TimeoutError):
+            # Crossref's public Works endpoint supplies equivalent bibliographic fields.
+            url = "https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="")
+            with urllib.request.urlopen(url, timeout=25) as response:
+                metadata = json.load(response)["message"]
+        if metadata.get("DOI", "").lower() != doi.lower():
+            raise ValueError("Resolved DOI does not match requested DOI")
+        if path.exists():
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        payload["csl"] = metadata
         path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         return doi, str(payload["csl"].get("title", "")), len(payload["sections"])
     params = urllib.parse.urlencode({"query": f'DOI:"{doi}"', "format": "json", "resultType": "core"})
@@ -40,6 +52,8 @@ def fetch(doi, metadata_only=False):
                     sections.append({"section": title, "paragraphs": paragraphs})
         except Exception as exc:
             record["full_text_error"] = str(exc)
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
     payload = {**previous, "doi": doi, "record": record or previous.get("record", {}), "sections": sections or previous.get("sections", [])}
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return doi, record.get("title", ""), len(sections)

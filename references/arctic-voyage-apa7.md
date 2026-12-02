@@ -56,7 +56,7 @@ Han, D., Richter-Heitmann, T., Kim, J.-H., Friedrich, M. W., Yin, X., Elvert, M.
 
 Hanz, U., Mueller, B., Bart, M. C., Busch, K., Reichart, G.-J., Rapp, H. T., de Goeij, J. M., & Mienis, F. (2026). Unveiling in situ oxygen, carbon and nutrient cycling of a sponge-driven biological hotspot in the Arctic. *Scientific Reports, 16*(1), Article 7743. https://doi.org/10.1038/s41598-026-41798-4
 
-Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in high-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 Hoppe, C. J. M., Fuchs, N., Notz, D., Anderson, P., Assmy, P., Berge, J., Bratbak, G., Guillou, G., Kraberg, A., Larsen, A., Lebreton, B., Leu, E., Lucassen, M., Müller, O., Oziel, L., Rost, B., Schartmüller, B., Torstensson, A., & Wloka, J. (2024). Photosynthetic light requirement near the theoretical minimum detected in Arctic microalgae. *Nature Communications, 15*(1), Article 7385. https://doi.org/10.1038/s41467-024-51636-8
 
@@ -150,11 +150,11 @@ Sun, J., Zhou, H., Cheng, H., Chen, Z., & Wang, Y. (2025). Archaea show differen
 
 Thiele, S., Vader, A., Thomson, S., Saubrekka, K., Petelenz, E., Müller, O., Bratbak, G., & Øvreås, L. (2023). Seasonality of the bacterial and archaeal community composition of the northern Barents Sea. *Frontiers in Microbiology, 14*, Article 1213718. https://doi.org/10.3389/fmicb.2023.1213718
 
-Trejos-Espeleta, J. C., Bradley, J. A., Coskun, Ö. K., Wehrmann, L. M., Gomez-Saez, G. V., & Orsi, W. D. (2026). Fungi enhance microbial carbon retention in high Arctic fjord sediment. *PLOS Biology, 24*(6), Article e3003783. https://doi.org/10.1371/journal.pbio.3003783
+Trejos-Espeleta, J. C., Bradley, J. A., Coskun, Ö. K., Wehrmann, L. M., Gomez-Saez, G. V., & Orsi, W. D. (2026). Fungi enhance microbial carbon retention in High Arctic fjord sediment. *PLOS Biology, 24*(6), Article e3003783. https://doi.org/10.1371/journal.pbio.3003783
 
 Venkatachalam, S., Granskog, M. A., Gonçalves‐Araujo, R., Divine, D. V., Vipindas, P. V., Jabir, T., Shereef, A., & Jain, A. (2025). Distinct bacterial community structures with abundant carbon degradation and sulfur metabolisms found in different sea-ice types from the central Arctic Ocean. *Microbiology Spectrum, 13*(11), Article e01291-25. https://doi.org/10.1128/spectrum.01291-25
 
-Victor, M. P., Øvreås, L., & Marathe, N. P. (2025). Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted high Arctic fjord sediments. *Science of The Total Environment, 985*, Article 179699. https://doi.org/10.1016/j.scitotenv.2025.179699
+Victor, M. P., Øvreås, L., & Marathe, N. P. (2025). Characterization of known and novel clinically important antibiotic resistance genes and novel microbes from wastewater-impacted High Arctic fjord sediments. *Science of The Total Environment, 985*, Article 179699. https://doi.org/10.1016/j.scitotenv.2025.179699
 
 von Friesen, L. W., Farnelid, H., von Appen, W.-J., Benavides, M., Grosso, O., Laber, C. P., Schüttler, J., Sundbom, M., Torres-Valdés, S., Bertilsson, S., Peeken, I., Snoeijs-Leijonmalm, P., & Riemann, L. (2025). Nitrogen fixation under declining Arctic sea ice. *Communications Earth & Environment, 6*(1), Article 811. https://doi.org/10.1038/s43247-025-02782-4
 

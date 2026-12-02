@@ -128,6 +128,33 @@ Crossref 参考文献中引用该文献的近期领域期刊记录篇数；通�
 因标题缺少领域地理或主题词而被漏检的里程碑文献，可在核实 DOI 后加入该领域的
 `supplement_dois`；补充文献会被标注，仍须满足引用下限，且不能替代原文核查与建档。
 
+### Full-text field batches / 领域全文批次
+
+Resume from the existing DOI inventory rather than rerunning discovery:
+
+```bash
+python3 scripts/curate_field_reviews.py --queue antarctic-viruses --limit 15
+# Retrieve source material separately; inspect Methods, Results, and relevant tables or figures.
+# Add the verified paper or a documented hold to config/field_reviewed_YYYY-MM-DD.json.
+python3 scripts/curate_field_reviews.py --materialize
+make all public-snapshot public-check translation-check
+```
+
+Use the [first packet batch](config/field_reviewed_2026-12-01.json) as a schema
+example. Assign fields by sampled system and analysis, separating direct
+measures from inferred or modeled findings. Record one DOI and one source ID
+even when it belongs in several fields. A non-SCS comparison and a local SCS
+sample are distinct; add verified regional supplements to the relevant
+inventory before materializing a new regional record. The packet stores only
+bilingual paraphrases, claim locators, and limits, never full text. Held and
+preprint records stay out of evidence counts. For the reviewed DOI, the atlas
+uses the approved fields and keeps rejected discovery tags in audit
+provenance. Legacy profiles are not silently upgraded to full text.
+
+从现有 DOI 队列续查，逐篇核对方法、结果、证据位置及引用边界。跨领域文献只计一个来源；
+不能把标题、摘要、可获取全文或期刊状态当作全文核查。无法取得正文或版本待核查时记录
+暂缓原因，不生成图谱论断。
+
 ## Arctic voyage provenance / 北极航次来源
 
 The Arctic-voyage workflow prioritizes the last five years and retains selected

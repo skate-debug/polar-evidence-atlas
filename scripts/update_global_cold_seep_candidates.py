@@ -105,6 +105,8 @@ def export_inventory(payload):
     for item in payload["candidates"]:
         review = reviews.get(item["doi"], {})
         row = {key: item.get(key, review.get(key, "")) for key in fields}
+        if review.get("status") == "curated":
+            row.update({key: review[key] for key in ("compartments", "topics", "sites") if key in review})
         row["status"] = review.get("status", "awaiting_source_review")
         rows.append({key: " | ".join(str(part) for part in value) if isinstance(value, list) else value for key, value in row.items()})
     target = ROOT / "dist/global-cold-seep-literature.csv"

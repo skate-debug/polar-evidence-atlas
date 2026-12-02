@@ -2,7 +2,7 @@
 
 Publication discovery window: 2016-10-12 to 2026-11-05. Source-review update: 13 October 2026.
 
-329 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 329 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+331 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 331 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -218,8 +218,6 @@ Li, C.-P., Shi, Z.-Z., Fang, S.-T., Song, Y.-P., & Ji, N.-Y. (2023). Lipids and 
 
 Li, H., Lei, Y., Jin, H., Yang, Z., Shi, J., & Yu, F. (2026). Foraminiferal eDNA reveals ecological dynamics of a deep-sea cold seep ecosystem: Evidence from the “Haima” seep, South China Sea. *Journal of Sea Research, 212*, Article 102725. https://doi.org/10.1016/j.seares.2026.102725
 
-Li, H., Wei, B., Kang, D., Liu, J., Qu, C., Xie, Y., Zhong, C., & Zhang, Y. (2026). *Well-log-based identification and quantitative evaluation for marine gas hydrate-free gas co-existence zones*. [Preprint]. Preprint server. https://doi.org/10.20944/preprints202609.0451.v1
-
 Li, H., Wei, B., Kang, D., Liu, J., Qu, C., Xie, Y., Zhong, C., & Zhang, Y. (2026). Well-log-based identification and quantitative evaluation of marine gas hydrate–free gas co-existence zones in the Shenhu area, South China Sea. *Journal of Marine Science and Engineering, 14*(19), Article 1846. https://doi.org/10.3390/jmse14191846
 
 Li, J., Dong, X., Liu, S., Chen, W., Liao, J., Zhang, C., Bai, S., Xu, H., Zhang, J., Chen, S., Ta, K., Dasgupta, S., & Peng, X. (2025). Methane‐driven arsenic biogeochemical cycling in deep‐sea cold seeps: Implications for oceanic arsenic geochemistry. *Geophysical Research Letters, 52*(16), Article e2025GL115957. https://doi.org/10.1029/2025gl115957
@@ -261,6 +259,8 @@ Li, W.-L., Wu, Y.-Z., Zhou, G.-W., Huang, H., & Wang, Y. (2020). Metabolic diver
 Li, X. (2017). Taxonomic research on deep‐sea macrofauna in the South China Sea using the chinese deep‐sea submersiblejiaolong. *Integrative Zoology, 12*(4), 270–282. https://doi.org/10.1111/1749-4877.12254
 
 Li, X., Dai, Z., Di, P., Feng, J., Tao, J., Chen, D., Li, N., & Li, Y. (2021). Distinct bottom-water bacterial communities at methane seeps with various seepage intensities in Haima, South China Sea. *Frontiers in Marine Science, 8*, Article 753952. https://doi.org/10.3389/fmars.2021.753952
+
+Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
 
 Li, Y., Li, X., Li, X., Yang, S., Wang, B., & Li, H. (2022). Verrucosidin derivatives from the deep sea cold-seep-derived fungus *Penicillium polonicum* CS-252. *International Journal of Molecular Sciences, 23*(10), Article 5567. https://doi.org/10.3390/ijms23105567
 
@@ -360,6 +360,8 @@ Ma, L., Wang, M.-X., & Li, X.-Z. (2020). A new species of stygiopontius (copepod
 
 Ma, M., Wang, M., Liang, Y., Guo, Y., Zhang, H., Cao, L., Fu, L., Hu, G., Li, C., Mock, T., & Li, C. (2025). Microbial communities and metabolic functions vary with spatial heterogeneity in cold-seep carbonates. *ISME Communications, 5*(1), Article ycaf232. https://doi.org/10.1093/ismeco/ycaf232
 
+Mau, S., Tu, T.-H., Becker, M., dos Santos Ferreira, C., Chen, J.-N., Lin, L.-H., Wang, P.-L., Lin, S., & Bohrmann, G. (2020). Methane seeps and independent methane plumes in the South China Sea offshore Taiwan. *Frontiers in Marine Science, 7*, Article 543. https://doi.org/10.3389/fmars.2020.00543
+
 Miao, X., Li, J., Liu, X., Jia, X., Nan, H., He, Z., Li, J., Guan, H., & Algeo, T. J. (2026). Uranium isotopic constraints on the biogeochemistry of methane-seep environments. *Geochimica et Cosmochimica Acta, 429*, 221–236. https://doi.org/10.1016/j.gca.2026.08.002
 
 Nethupul, H., Stöhr, S., & Zhang, H. (2022). ﻿review of Ophioplinthaca verrill, 1899 (echinodermata, ophiuroidea, ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the northwest Pacific and the South China Sea. *ZooKeys, 1099*, 155–202. https://doi.org/10.3897/zookeys.1099.76479
@@ -405,6 +407,8 @@ Sun, Q.-L., Xu, K., Cao, L., Du, Z., Wang, M., & Sun, L. (2023). Nitrogen and su
 Sun, Q.-L., Zhang, J., Wang, M.-X., Cao, L., Du, Z.-F., Sun, Y.-Y., Liu, S.-Q., Li, C.-L., & Sun, L. (2020). High-throughput sequencing reveals a potentially novel Sulfurovum species dominating the microbial communities of the seawater–sediment interface of a deep-sea cold seep in South China Sea. *Microorganisms, 8*(5), Article 687. https://doi.org/10.3390/microorganisms8050687
 
 Sun, S., Mei, Z., & Sha, Z. (2025). Endoxocrinus (diplocrinus) kexuei, a new species of stalked crinoid (echinodermata, crinoidea, isocrinida, balanocrinidae) from rotten wood in the cold seep area of the taixinan basin, South China Sea. *ZooKeys, 1241*, 185–204. https://doi.org/10.3897/zookeys.1241.128991
+
+Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps. *Frontiers in Marine Science, 10*, Article 1111133. https://doi.org/10.3389/fmars.2023.1111133
 
 Sun, X., Jia, R., Yin, R., & Yang, X. (2026). Anomalous mercury isotopic composition highlights the essential role of terrestrial erosion in forming cold seeps in the continental margin of the South China Sea. *Journal of Asian Earth Sciences, 310*, Article 107253. https://doi.org/10.1016/j.jseaes.2026.107253
 
@@ -546,7 +550,7 @@ Yang, L., Chen, C., Jia, R., Sun, Y., Guo, W., Pan, D., Li, X., & Chen, Y. (2017
 
 Yang, M., Dong, D., & Li, X. (2021). The complete mitogenome of *Phymorhynchus* sp. (neogastropoda, conoidea, raphitomidae) provides insights into the deep‐sea adaptive evolution of conoidea. *Ecology and Evolution, 11*(12), 7518–7531. https://doi.org/10.1002/ece3.7582
 
-Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus Acharax dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618
+Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus *Acharax* Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618
 
 Yang, S.-Q., Song, Q., Li, X.-M., Li, X., Li, H.-L., Meng, L.-H., & Wang, B.-G. (2023). Antimicrobial polyketides and sesquiterpene lactones from the deep-sea cold-seep-derived fungus *Talaromyces minioluteus* CS-113 triggered by the histone deacetylase inhibitor SAHA. *Organic & Biomolecular Chemistry, 21*(12), 2575–2585. https://doi.org/10.1039/d3ob00058c
 

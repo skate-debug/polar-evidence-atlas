@@ -2985,6 +2985,134 @@
       "URL": "https://doi.org/10.1007/s42995-020-00073-9",
       "relation": {}
     },
+    "10.1007/s42995-026-00368-3": {
+      "publisher": "Springer Science and Business Media LLC",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2026-03-18T00:00:00Z",
+            "timestamp": 1773792000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                18
+              ]
+            ],
+            "date-time": "2026-03-18T00:00:00Z",
+            "timestamp": 1773792000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      },
+      "DOI": "10.1007/s42995-026-00368-3",
+      "type": "journal-article",
+      "title": [
+        "Specialised gut symbionts in deep-sea holothurian Chiridota hydrothermica support host nutrition and biogeochemical cycling in cold seep ecosystems"
+      ],
+      "author": [
+        {
+          "given": "Dian-Hang",
+          "family": "Jiang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ting",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Wei-Zhi",
+          "family": "Song",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Marine Life Science & Technology"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            18
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1007/s42995-026-00368-3",
+      "relation": {}
+    },
     "10.1016/j.apenergy.2025.125482": {
       "publisher": "Elsevier BV",
       "license": [
@@ -3973,6 +4101,243 @@
         ]
       },
       "article-number": "122524"
+    },
+    "10.1016/j.chemgeo.2026.123408": {
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            20
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.chemgeo.2026.123408",
+      "type": "journal-article",
+      "page": "123408",
+      "title": [
+        "Reactive phosphorus retention in seabed cold-seep carbonates: Implications for phosphorus recycling and efflux in anoxic marine environments"
+      ],
+      "volume": "711",
+      "author": [
+        {
+          "given": "Chao",
+          "family": "Gao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yu",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jörn",
+          "family": "Peckmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Linying",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qianyong",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Duofu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dong",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Chemical Geology"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            20
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1016/j.chemgeo.2026.123408",
+      "relation": {},
+      "article-number": "123408",
+      "metadata_verification_url": "https://api.elsevier.com/content/article/pii/S0009254126001774",
+      "metadata_verification_basis": "Publisher cover date 20 June 2026 from Elsevier article core data. Crossref issued date is month precision (June 2026) and contains no abstract."
     },
     "10.1016/j.chemgeo.2026.123625": {
       "publisher": "Elsevier BV",
@@ -7075,6 +7440,269 @@
       },
       "URL": "http://dx.doi.org/10.1016/j.gca.2026.08.002",
       "relation": {}
+    },
+    "10.1016/j.gca.2026.10.006": {
+      "DOI": "10.1016/j.gca.2026.10.006",
+      "URL": "https://doi.org/10.1016/j.gca.2026.10.006",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0001-6517-0436",
+          "authenticated-orcid": false,
+          "given": "Jiachen",
+          "family": "Fan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5662-8137",
+          "authenticated-orcid": false,
+          "given": "Hongxiang",
+          "family": "Guan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zeji",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-8487-8008",
+          "authenticated-orcid": false,
+          "given": "Xiaoyan",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaoming",
+          "family": "Miao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qi",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7708-0788",
+          "authenticated-orcid": false,
+          "given": "Huaichun",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sanzhong",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nengyou",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Geochimica et Cosmochimica Acta"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "language": "en",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "page": "260-271",
+      "publisher": "Elsevier BV",
+      "title": [
+        "Archaeal lipid hydrogen isotope fractionation reveals carbon and energy metabolism in seep ecosystems"
+      ],
+      "type": "journal-article",
+      "volume": "433",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      }
     },
     "10.1016/j.gloplacha.2024.104439": {
       "publisher": "Elsevier BV",
@@ -14644,6 +15272,262 @@
       },
       "article-number": "106829"
     },
+    "10.1016/j.marpetgeo.2025.107449": {
+      "DOI": "10.1016/j.marpetgeo.2025.107449",
+      "URL": "https://doi.org/10.1016/j.marpetgeo.2025.107449",
+      "author": [
+        {
+          "given": "Haodong",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qianyong",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiacheng",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junxi",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xi",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zongheng",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongqiang",
+          "family": "Xiong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Marine and Petroleum Geology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      },
+      "language": "en",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                1
+              ]
+            ],
+            "date-time": "2025-10-01T00:00:00Z",
+            "timestamp": 1759276800000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "page": "107449",
+      "publisher": "Elsevier BV",
+      "title": [
+        "Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration"
+      ],
+      "type": "journal-article",
+      "volume": "180",
+      "article-number": "107449",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      }
+    },
     "10.1016/j.marpetgeo.2025.107522": {
       "published-print": {
         "date-parts": [
@@ -21261,6 +22145,345 @@
         ]
       }
     },
+    "10.1021/acs.energyfuels.6c01480": {
+      "DOI": "10.1021/acs.energyfuels.6c01480",
+      "URL": "https://doi.org/10.1021/acs.energyfuels.6c01480",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5767-096X",
+          "authenticated-orcid": true,
+          "given": "Hongfeng",
+          "family": "Lu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Changwen",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chenlu",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6196-8654",
+          "authenticated-orcid": true,
+          "given": "Donghui",
+          "family": "Xing",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiyong",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lu",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xian",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rina",
+          "family": "Sa",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zijie",
+          "family": "Ning",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8934-9158",
+          "authenticated-orcid": true,
+          "given": "Rongrong",
+          "family": "Qi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            },
+            {
+              "name": "China Geological Survey",
+              "place": [
+                "Guangzhou, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Energy &amp; Fuels"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            27
+          ]
+        ]
+      },
+      "language": "en",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2026-05-27T00:00:00Z",
+            "timestamp": 1779840000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2026-05-27T00:00:00Z",
+            "timestamp": 1779840000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2026-05-27T00:00:00Z",
+            "timestamp": 1779840000000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-045"
+        }
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "title": [
+        "Methane Solubility in a Gas Hydrate Environment at the Shenhu Trial Production Area, Northern South China Sea"
+      ],
+      "type": "journal-article",
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            27
+          ]
+        ]
+      }
+    },
     "10.1021/acs.est.3c01276": {
       "publisher": "American Chemical Society (ACS)",
       "issue": "16",
@@ -24301,6 +25524,237 @@
       "URL": "https://doi.org/10.1029/2023gc011379",
       "relation": {},
       "article-number": "e2023GC011379"
+    },
+    "10.1029/2025gb008735": {
+      "publisher": "American Geophysical Union (AGU)",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2025-08-22T00:00:00Z",
+            "timestamp": 1755820800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 21,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            8
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      },
+      "DOI": "10.1029/2025gb008735",
+      "type": "journal-article",
+      "title": [
+        "Chemoautotrophy Enhances Iron and Phosphorus Recycling From Sediments at Deep‐Sea Methane Seeps"
+      ],
+      "volume": "39",
+      "issue": "8",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5651-8816",
+          "authenticated-orcid": false,
+          "given": "Yuxuan",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7698-7679",
+          "authenticated-orcid": false,
+          "given": "Jing",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-8779-2875",
+          "authenticated-orcid": false,
+          "given": "Xiaotian",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8709-7444",
+          "authenticated-orcid": false,
+          "given": "Cheng",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            },
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xingyu",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5492-8213",
+          "authenticated-orcid": false,
+          "given": "Liuqian",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Earth Ocean and Atmospheric Sciences Thrust The Hong Kong University of Science and Technology (Guangzhou)  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8002-6881",
+          "authenticated-orcid": false,
+          "given": "Jin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Evolution &amp; Marine Biodiversity (Ministry of Education) and Institute of Evolution &amp; Marine Biodiversity Ocean University of China  Qingdao China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4074-9078",
+          "authenticated-orcid": false,
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            },
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1677-6922",
+          "authenticated-orcid": false,
+          "given": "Jiying",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
+            },
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Global Biogeochemical Cycles"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            8
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1029/2025gb008735",
+      "relation": {},
+      "article-number": "e2025GB008735"
     },
     "10.1029/2025gl115957": {
       "publisher": "American Geophysical Union (AGU)",
@@ -42275,6 +43729,145 @@
       "relation": {},
       "article-number": "276"
     },
+    "10.1186/s40168-024-01912-y": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1186/s40168-024-01912-y",
+      "type": "journal-article",
+      "title": "Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications",
+      "volume": "12",
+      "author": [
+        {
+          "given": "Yingdong",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiawei",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanxun",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cheng",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hongmei",
+          "family": "Jing",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hongbin",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "container-title": "Microbiome",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1186/s40168-024-01912-y",
+      "relation": {},
+      "article-number": "197"
+    },
     "10.1186/s40168-025-02116-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -45176,6 +46769,181 @@
       },
       "article-number": "1027139"
     },
+    "10.3389/fmars.2020.00543": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                7,
+                13
+              ]
+            ],
+            "date-time": "2020-07-13T00:00:00Z",
+            "timestamp": 1594598400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2020.00543",
+      "type": "journal-article",
+      "title": "Methane Seeps and Independent Methane Plumes in the South China Sea Offshore Taiwan",
+      "volume": "7",
+      "author": [
+        {
+          "given": "Susan",
+          "family": "Mau",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tzu-Hsuan",
+          "family": "Tu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marius",
+          "family": "Becker",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christian",
+          "family": "dos Santos Ferreira",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jhen-Nien",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li-Hung",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pei-Ling",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Saulwood",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gerhard",
+          "family": "Bohrmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            13
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            13
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2020.00543",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2020.00543.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2020.00543.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2020.00543.s003",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "article-number": "543"
+    },
     "10.3389/fmars.2021.698945": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -46462,6 +48230,103 @@
       },
       "article-number": "1068916"
     },
+    "10.3389/fmars.2023.1111133": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                13
+              ]
+            ],
+            "date-time": "2023-03-13T00:00:00Z",
+            "timestamp": 1678665600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2023.1111133",
+      "type": "journal-article",
+      "title": "The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Tiantian",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Daidai",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nengyou",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ping",
+          "family": "Yin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            13
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            13
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2023.1111133",
+      "relation": {},
+      "article-number": "1111133"
+    },
     "10.3389/fmars.2023.1147751": {
       "DOI": "10.3389/fmars.2023.1147751",
       "type": "journal-article",
@@ -47018,6 +48883,155 @@
       "URL": "https://doi.org/10.3389/fmars.2024.1451624",
       "relation": {},
       "article-number": "1451624"
+    },
+    "10.3389/fmars.2025.1528106": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                3,
+                13
+              ]
+            ],
+            "date-time": "2025-03-13T00:00:00Z",
+            "timestamp": 1741824000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            13
+          ]
+        ]
+      },
+      "DOI": "10.3389/fmars.2025.1528106",
+      "type": "journal-article",
+      "title": [
+        "Combined uranium-series and trace elements analysis in cold seep bivalves: possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification"
+      ],
+      "volume": "12",
+      "author": [
+        {
+          "given": "Chaofeng",
+          "family": "Cai",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jing-Chun",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guozhong",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rui",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jinyi",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaochun",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Si",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Frontiers in Marine Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            13
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/fmars.2025.1528106",
+      "relation": {},
+      "article-number": "1528106"
     },
     "10.3389/fmars.2025.1530207": {
       "DOI": "10.3389/fmars.2025.1530207",
@@ -50652,6 +52666,219 @@
         ]
       },
       "URL": "https://doi.org/10.3390/jmse14181699",
+      "relation": {}
+    },
+    "10.3390/jmse14191846": {
+      "publisher": "MDPI AG",
+      "issue": "19",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                3
+              ]
+            ],
+            "date-time": "2026-10-03T00:00:00Z",
+            "timestamp": 1790985600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/jmse14191846",
+      "type": "journal-article",
+      "page": "1846",
+      "title": "Well-Log-Based Identification and Quantitative Evaluation of Marine Gas Hydrate–Free Gas Co-Existence Zones in the Shenhu Area, South China Sea",
+      "volume": "14",
+      "author": [
+        {
+          "given": "Haiyan",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Bing",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Dongju",
+          "family": "Kang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Jundong",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Cuixia",
+          "family": "Qu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4309-7119",
+          "authenticated-orcid": false,
+          "given": "Yingfeng",
+          "family": "Xie",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "supervision",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Yanlong",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            3
+          ]
+        ]
+      },
+      "container-title": "Journal of Marine Science and Engineering",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            3
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/jmse14191846",
       "relation": {}
     },
     "10.3390/jmse14201881": {
@@ -55130,9 +57357,7 @@
       "DOI": "10.3897/zookeys.1198.112618",
       "type": "journal-article",
       "page": "185-192",
-      "title": [
-        "A new chemosymbiotic bivalve species of the genus Acharax Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea"
-      ],
+      "title": "A new chemosymbiotic bivalve species of the genus Acharax Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea",
       "volume": "1198",
       "author": [
         {
@@ -55205,9 +57430,7 @@
           ]
         ]
       },
-      "container-title": [
-        "ZooKeys"
-      ],
+      "container-title": "ZooKeys",
       "issued": {
         "date-parts": [
           [
@@ -55217,8 +57440,31 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3897/zookeys.1198.112618",
-      "relation": {}
+      "URL": "http://dx.doi.org/10.3897/zookeys.1198.112618",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1198.112618.figure1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1198.112618.figure2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1198.112618.figure3",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1198.112618.suppl1",
+            "asserted-by": "subject"
+          }
+        ]
+      }
     },
     "10.3897/zookeys.1204.121088": {
       "publisher": "Pensoft Publishers",
@@ -56440,1882 +58686,6 @@
       "URL": "https://doi.org/10.7717/peerj.3565",
       "relation": {},
       "article-number": "e3565"
-    },
-    "10.1016/j.gca.2026.10.006": {
-      "DOI": "10.1016/j.gca.2026.10.006",
-      "URL": "https://doi.org/10.1016/j.gca.2026.10.006",
-      "author": [
-        {
-          "ORCID": "https://orcid.org/0009-0001-6517-0436",
-          "authenticated-orcid": false,
-          "given": "Jiachen",
-          "family": "Fan",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0001-5662-8137",
-          "authenticated-orcid": false,
-          "given": "Hongxiang",
-          "family": "Guan",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Zeji",
-          "family": "Wang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0009-0009-8487-8008",
-          "authenticated-orcid": false,
-          "given": "Xiaoyan",
-          "family": "Xu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xiaoming",
-          "family": "Miao",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Qi",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-7708-0788",
-          "authenticated-orcid": false,
-          "given": "Huaichun",
-          "family": "Wu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Sanzhong",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Nengyou",
-          "family": "Wu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Geochimica et Cosmochimica Acta"
-      ],
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "language": "en",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/legal/tdmrep-license"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-017"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-037"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-012"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-029"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                11,
-                1
-              ]
-            ],
-            "date-time": "2026-11-01T00:00:00Z",
-            "timestamp": 1793491200000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-004"
-        }
-      ],
-      "page": "260-271",
-      "publisher": "Elsevier BV",
-      "title": [
-        "Archaeal lipid hydrogen isotope fractionation reveals carbon and energy metabolism in seep ecosystems"
-      ],
-      "type": "journal-article",
-      "volume": "433",
-      "published-print": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            11
-          ]
-        ]
-      }
-    },
-    "10.1016/j.marpetgeo.2025.107449": {
-      "DOI": "10.1016/j.marpetgeo.2025.107449",
-      "URL": "https://doi.org/10.1016/j.marpetgeo.2025.107449",
-      "author": [
-        {
-          "given": "Haodong",
-          "family": "Chen",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jing",
-          "family": "Zhao",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Qianyong",
-          "family": "Liang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jiacheng",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Junxi",
-          "family": "Feng",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xi",
-          "family": "Xiao",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Zongheng",
-          "family": "Chen",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Yun",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Yongqiang",
-          "family": "Xiong",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Marine and Petroleum Geology"
-      ],
-      "issued": {
-        "date-parts": [
-          [
-            2025,
-            10
-          ]
-        ]
-      },
-      "language": "en",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/legal/tdmrep-license"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-017"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-037"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-012"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-029"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                10,
-                1
-              ]
-            ],
-            "date-time": "2025-10-01T00:00:00Z",
-            "timestamp": 1759276800000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-004"
-        }
-      ],
-      "page": "107449",
-      "publisher": "Elsevier BV",
-      "title": [
-        "Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration"
-      ],
-      "type": "journal-article",
-      "volume": "180",
-      "article-number": "107449",
-      "published-print": {
-        "date-parts": [
-          [
-            2025,
-            10
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2025,
-            10
-          ]
-        ]
-      }
-    },
-    "10.1021/acs.energyfuels.6c01480": {
-      "DOI": "10.1021/acs.energyfuels.6c01480",
-      "URL": "https://doi.org/10.1021/acs.energyfuels.6c01480",
-      "author": [
-        {
-          "ORCID": "https://orcid.org/0000-0001-5767-096X",
-          "authenticated-orcid": true,
-          "given": "Hongfeng",
-          "family": "Lu",
-          "sequence": "first",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Changwen",
-          "family": "Xiao",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Chenlu",
-          "family": "Xu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0001-6196-8654",
-          "authenticated-orcid": true,
-          "given": "Donghui",
-          "family": "Xing",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jiyong",
-          "family": "Liu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Lu",
-          "family": "Yu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xian",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Rina",
-          "family": "Sa",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Zijie",
-          "family": "Ning",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-8934-9158",
-          "authenticated-orcid": true,
-          "given": "Rongrong",
-          "family": "Qi",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "National Engineering Research Center of Gas Hydrate Exploration and Development, Guangzhou Marine Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            },
-            {
-              "name": "China Geological Survey",
-              "place": [
-                "Guangzhou, P. R. China"
-              ]
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Energy &amp; Fuels"
-      ],
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            5,
-            27
-          ]
-        ]
-      },
-      "language": "en",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                5,
-                27
-              ]
-            ],
-            "date-time": "2026-05-27T00:00:00Z",
-            "timestamp": 1779840000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-029"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                5,
-                27
-              ]
-            ],
-            "date-time": "2026-05-27T00:00:00Z",
-            "timestamp": 1779840000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-037"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                5,
-                27
-              ]
-            ],
-            "date-time": "2026-05-27T00:00:00Z",
-            "timestamp": 1779840000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-045"
-        }
-      ],
-      "publisher": "American Chemical Society (ACS)",
-      "title": [
-        "Methane Solubility in a Gas Hydrate Environment at the Shenhu Trial Production Area, Northern South China Sea"
-      ],
-      "type": "journal-article",
-      "published-online": {
-        "date-parts": [
-          [
-            2026,
-            5,
-            27
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            5,
-            27
-          ]
-        ]
-      }
-    },
-    "10.3390/jmse14191846": {
-      "publisher": "MDPI AG",
-      "issue": "19",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                10,
-                3
-              ]
-            ],
-            "date-time": "2026-10-03T00:00:00Z",
-            "timestamp": 1790985600000
-          },
-          "content-version": "vor",
-          "delay-in-days": 0,
-          "URL": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "DOI": "10.3390/jmse14191846",
-      "type": "journal-article",
-      "page": "1846",
-      "title": "Well-Log-Based Identification and Quantitative Evaluation of Marine Gas Hydrate–Free Gas Co-Existence Zones in the Shenhu Area, South China Sea",
-      "volume": "14",
-      "author": [
-        {
-          "given": "Haiyan",
-          "family": "Li",
-          "sequence": "first",
-          "affiliation": [
-            {
-              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "conceptualization",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Bing",
-          "family": "Wei",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "investigation",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Dongju",
-          "family": "Kang",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "resources",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Jundong",
-          "family": "Liu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "validation",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Cuixia",
-          "family": "Qu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "methodology",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-4309-7119",
-          "authenticated-orcid": false,
-          "given": "Yingfeng",
-          "family": "Xie",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "formal-analysis",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Chao",
-          "family": "Zhong",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Guangzhou Marine Geological Survey, China Geological Survey, Guangzhou 510760, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "supervision",
-              "vocabulary": "credit"
-            }
-          ]
-        },
-        {
-          "given": "Yanlong",
-          "family": "Zhang",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Tianjin Branch, China National Logging Corporation, Tianjin 300280, China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            },
-            {
-              "role": "formal-analysis",
-              "vocabulary": "credit"
-            }
-          ]
-        }
-      ],
-      "published-online": {
-        "date-parts": [
-          [
-            2026,
-            10,
-            3
-          ]
-        ]
-      },
-      "container-title": "Journal of Marine Science and Engineering",
-      "language": "en",
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            10,
-            3
-          ]
-        ]
-      },
-      "URL": "http://dx.doi.org/10.3390/jmse14191846",
-      "relation": {}
-    },
-    "10.1007/s42995-026-00368-3": {
-      "publisher": "Springer Science and Business Media LLC",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                3,
-                18
-              ]
-            ],
-            "date-time": "2026-03-18T00:00:00Z",
-            "timestamp": 1773792000000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://creativecommons.org/licenses/by/4.0"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                3,
-                18
-              ]
-            ],
-            "date-time": "2026-03-18T00:00:00Z",
-            "timestamp": 1773792000000
-          },
-          "content-version": "vor",
-          "delay-in-days": 0,
-          "URL": "https://creativecommons.org/licenses/by/4.0"
-        }
-      ],
-      "published-online": {
-        "date-parts": [
-          [
-            2026,
-            3,
-            18
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            3,
-            18
-          ]
-        ]
-      },
-      "DOI": "10.1007/s42995-026-00368-3",
-      "type": "journal-article",
-      "title": [
-        "Specialised gut symbionts in deep-sea holothurian Chiridota hydrothermica support host nutrition and biogeochemical cycling in cold seep ecosystems"
-      ],
-      "author": [
-        {
-          "given": "Dian-Hang",
-          "family": "Jiang",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "given": "Ting",
-          "family": "Xu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "given": "Kai",
-          "family": "Zhang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "given": "Wei-Zhi",
-          "family": "Song",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "given": "Pei-Yuan",
-          "family": "Qian",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Marine Life Science & Technology"
-      ],
-      "language": "en",
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            3,
-            18
-          ]
-        ]
-      },
-      "URL": "https://doi.org/10.1007/s42995-026-00368-3",
-      "relation": {}
-    },
-    "10.1016/j.chemgeo.2026.123408": {
-      "publisher": "Elsevier BV",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "tdm",
-          "delay-in-days": 0,
-          "URL": "https://www.elsevier.com/legal/tdmrep-license"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-017"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-037"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-012"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-029"
-        },
-        {
-          "start": {
-            "date-parts": [
-              [
-                2026,
-                6,
-                1
-              ]
-            ],
-            "date-time": "2026-06-01T00:00:00Z",
-            "timestamp": 1780272000000
-          },
-          "content-version": "stm-asf",
-          "delay-in-days": 0,
-          "URL": "https://doi.org/10.15223/policy-004"
-        }
-      ],
-      "published-print": {
-        "date-parts": [
-          [
-            2026,
-            6,
-            20
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2026,
-            6,
-            20
-          ]
-        ]
-      },
-      "DOI": "10.1016/j.chemgeo.2026.123408",
-      "type": "journal-article",
-      "page": "123408",
-      "title": [
-        "Reactive phosphorus retention in seabed cold-seep carbonates: Implications for phosphorus recycling and efflux in anoxic marine environments"
-      ],
-      "volume": "711",
-      "author": [
-        {
-          "given": "Chao",
-          "family": "Gao",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Yu",
-          "family": "Hu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jörn",
-          "family": "Peckmann",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Linying",
-          "family": "Chen",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Qianyong",
-          "family": "Liang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Duofu",
-          "family": "Chen",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Dong",
-          "family": "Feng",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Chemical Geology"
-      ],
-      "language": "en",
-      "issued": {
-        "date-parts": [
-          [
-            2026,
-            6,
-            20
-          ]
-        ]
-      },
-      "URL": "https://doi.org/10.1016/j.chemgeo.2026.123408",
-      "relation": {},
-      "article-number": "123408",
-      "metadata_verification_url": "https://api.elsevier.com/content/article/pii/S0009254126001774",
-      "metadata_verification_basis": "Publisher cover date 20 June 2026 from Elsevier article core data. Crossref issued date is month precision (June 2026) and contains no abstract."
-    },
-    "10.1029/2025gb008735": {
-      "publisher": "American Geophysical Union (AGU)",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                8,
-                22
-              ]
-            ],
-            "date-time": "2025-08-22T00:00:00Z",
-            "timestamp": 1755820800000
-          },
-          "content-version": "vor",
-          "delay-in-days": 21,
-          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
-        }
-      ],
-      "published-print": {
-        "date-parts": [
-          [
-            2025,
-            8
-          ]
-        ]
-      },
-      "published-online": {
-        "date-parts": [
-          [
-            2025,
-            8,
-            22
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2025,
-            8
-          ]
-        ]
-      },
-      "DOI": "10.1029/2025gb008735",
-      "type": "journal-article",
-      "title": [
-        "Chemoautotrophy Enhances Iron and Phosphorus Recycling From Sediments at Deep‐Sea Methane Seeps"
-      ],
-      "volume": "39",
-      "issue": "8",
-      "author": [
-        {
-          "ORCID": "https://orcid.org/0000-0002-5651-8816",
-          "authenticated-orcid": false,
-          "given": "Yuxuan",
-          "family": "Lin",
-          "sequence": "first",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-7698-7679",
-          "authenticated-orcid": false,
-          "given": "Jing",
-          "family": "Sun",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0009-0009-8779-2875",
-          "authenticated-orcid": false,
-          "given": "Xiaotian",
-          "family": "Zhou",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-8709-7444",
-          "authenticated-orcid": false,
-          "given": "Cheng",
-          "family": "Zhong",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            },
-            {
-              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xingyu",
-          "family": "Yang",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0002-5492-8213",
-          "authenticated-orcid": false,
-          "given": "Liuqian",
-          "family": "Yu",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Earth Ocean and Atmospheric Sciences Thrust The Hong Kong University of Science and Technology (Guangzhou)  Guangzhou China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0001-8002-6881",
-          "authenticated-orcid": false,
-          "given": "Jin",
-          "family": "Sun",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Key Laboratory of Evolution &amp; Marine Biodiversity (Ministry of Education) and Institute of Evolution &amp; Marine Biodiversity Ocean University of China  Qingdao China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0003-4074-9078",
-          "authenticated-orcid": false,
-          "given": "Pei-Yuan",
-          "family": "Qian",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            },
-            {
-              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "ORCID": "https://orcid.org/0000-0003-1677-6922",
-          "authenticated-orcid": false,
-          "given": "Jiying",
-          "family": "Li",
-          "sequence": "additional",
-          "affiliation": [
-            {
-              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong SAR China"
-            },
-            {
-              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
-            }
-          ],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Global Biogeochemical Cycles"
-      ],
-      "language": "en",
-      "issued": {
-        "date-parts": [
-          [
-            2025,
-            8
-          ]
-        ]
-      },
-      "URL": "https://doi.org/10.1029/2025gb008735",
-      "relation": {},
-      "article-number": "e2025GB008735"
-    },
-    "10.3389/fmars.2025.1528106": {
-      "publisher": "Frontiers Media SA",
-      "license": [
-        {
-          "start": {
-            "date-parts": [
-              [
-                2025,
-                3,
-                13
-              ]
-            ],
-            "date-time": "2025-03-13T00:00:00Z",
-            "timestamp": 1741824000000
-          },
-          "content-version": "vor",
-          "delay-in-days": 0,
-          "URL": "https://creativecommons.org/licenses/by/4.0/"
-        }
-      ],
-      "published-online": {
-        "date-parts": [
-          [
-            2025,
-            3,
-            13
-          ]
-        ]
-      },
-      "published": {
-        "date-parts": [
-          [
-            2025,
-            3,
-            13
-          ]
-        ]
-      },
-      "DOI": "10.3389/fmars.2025.1528106",
-      "type": "journal-article",
-      "title": [
-        "Combined uranium-series and trace elements analysis in cold seep bivalves: possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification"
-      ],
-      "volume": "12",
-      "author": [
-        {
-          "given": "Chaofeng",
-          "family": "Cai",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jing-Chun",
-          "family": "Feng",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Guozhong",
-          "family": "Wu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Rui",
-          "family": "Hou",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xiao",
-          "family": "Chen",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Jinyi",
-          "family": "Liu",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Xiaochun",
-          "family": "Zhang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        },
-        {
-          "given": "Si",
-          "family": "Zhang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "vocabulary": "crossref",
-              "role": "author"
-            }
-          ]
-        }
-      ],
-      "container-title": [
-        "Frontiers in Marine Science"
-      ],
-      "issued": {
-        "date-parts": [
-          [
-            2025,
-            3,
-            13
-          ]
-        ]
-      },
-      "URL": "https://doi.org/10.3389/fmars.2025.1528106",
-      "relation": {},
-      "article-number": "1528106"
     }
   },
   "errors": {}

@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-198 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 198 篇证据档案，核查材料及引用边界见各档案。
+202 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 202 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -156,6 +156,8 @@ Li, W.-L., Wu, Y.-Z., Zhou, G.-W., Huang, H., & Wang, Y. (2020). Metabolic diver
 
 Li, X., Dai, Z., Di, P., Feng, J., Tao, J., Chen, D., Li, N., & Li, Y. (2021). Distinct bottom-water bacterial communities at methane seeps with various seepage intensities in Haima, South China Sea. *Frontiers in Marine Science, 8*, Article 753952. https://doi.org/10.3389/fmars.2021.753952
 
+Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
+
 Li, Y., Li, X., Li, X., Yang, S., Wang, B., & Li, H. (2022). Verrucosidin derivatives from the deep sea cold-seep-derived fungus *Penicillium polonicum* CS-252. *International Journal of Molecular Sciences, 23*(10), Article 5567. https://doi.org/10.3390/ijms23105567
 
 Li, Y., Pang, L., Wang, Z., Meng, Q., Guan, P., Xu, X., Fang, Y., Lu, H., Ye, J., & Xie, W. (2022). Geochemical characteristics and significance of organic matter in hydrate-bearing sediments from Shenhu area, South China Sea. *Molecules, 27*(8), Article 2533. https://doi.org/10.3390/molecules27082533
@@ -210,6 +212,8 @@ Lyu, L., Li, J., Chen, Y., Mai, Z., Wang, L., Li, Q., & Zhang, S. (2022). Degrad
 
 Ma, M., Wang, M., Liang, Y., Guo, Y., Zhang, H., Cao, L., Fu, L., Hu, G., Li, C., Mock, T., & Li, C. (2025). Microbial communities and metabolic functions vary with spatial heterogeneity in cold-seep carbonates. *ISME Communications, 5*(1), Article ycaf232. https://doi.org/10.1093/ismeco/ycaf232
 
+Mau, S., Tu, T.-H., Becker, M., dos Santos Ferreira, C., Chen, J.-N., Lin, L.-H., Wang, P.-L., Lin, S., & Bohrmann, G. (2020). Methane seeps and independent methane plumes in the South China Sea offshore Taiwan. *Frontiers in Marine Science, 7*, Article 543. https://doi.org/10.3389/fmars.2020.00543
+
 Miao, X., Li, J., Liu, X., Jia, X., Nan, H., He, Z., Li, J., Guan, H., & Algeo, T. J. (2026). Uranium isotopic constraints on the biogeochemistry of methane-seep environments. *Geochimica et Cosmochimica Acta, 429*, 221–236. https://doi.org/10.1016/j.gca.2026.08.002
 
 Niu, M., Deng, L., Su, L., Ruff, S. E., Yang, N., Luo, M., Qi, Q., Li, J., & Wang, F. (2023). Methane supply drives prokaryotic community assembly and networks at cold seeps of the South China Sea. *Molecular Ecology, 32*(3), 660–679. https://doi.org/10.1111/mec.16786
@@ -239,6 +243,8 @@ Sun, Q.-L., Sun, Y.-L., Sun, Y.-Y., Luan, Z.-D., & Lian, C. (2020). *Marinobacte
 Sun, Q.-L., Xu, K., Cao, L., Du, Z., Wang, M., & Sun, L. (2023). Nitrogen and sulfur cycling driven by Campylobacterota in the sediment–water interface of deep-sea cold seep: A case in the South China Sea. *mBio, 14*(4), Article e00117-23. https://doi.org/10.1128/mbio.00117-23
 
 Sun, Q.-L., Zhang, J., Wang, M.-X., Cao, L., Du, Z.-F., Sun, Y.-Y., Liu, S.-Q., Li, C.-L., & Sun, L. (2020). High-throughput sequencing reveals a potentially novel Sulfurovum species dominating the microbial communities of the seawater–sediment interface of a deep-sea cold seep in South China Sea. *Microorganisms, 8*(5), Article 687. https://doi.org/10.3390/microorganisms8050687
+
+Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps. *Frontiers in Marine Science, 10*, Article 1111133. https://doi.org/10.3389/fmars.2023.1111133
 
 Sun, X., Jia, R., Yin, R., & Yang, X. (2026). Anomalous mercury isotopic composition highlights the essential role of terrestrial erosion in forming cold seeps in the continental margin of the South China Sea. *Journal of Asian Earth Sciences, 310*, Article 107253. https://doi.org/10.1016/j.jseaes.2026.107253
 
@@ -321,6 +327,8 @@ Xu, X.-D., Zhou, D.-D., Zhang, B.-Z., & Zhang, J. (2024). *Fontisubflavum oceani
 Xu, Z., Chen, J., Li, Y., Shekarriz, E., Wu, W., Chen, B., & Liu, H. (2023). High microeukaryotic diversity in the cold-seep sediment. *Microbial Ecology, 86*(3), 2003–2020. https://doi.org/10.1007/s00248-023-02212-y
 
 Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & Liu, H. (2025). Contrasting diversity patterns between microeukaryotic and prokaryotic communities in cold-seep sediments. *ISME Communications, 5*(1), Article ycaf002. https://doi.org/10.1093/ismeco/ycaf002
+
+Yang, M., Li, B., Gan, Z., Dong, D., & Li, X. (2024). A new chemosymbiotic bivalve species of the genus *Acharax* Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea. *ZooKeys, 1198*, 185–192. https://doi.org/10.3897/zookeys.1198.112618
 
 Yang, S.-Q., Song, Q., Li, X.-M., Li, X., Li, H.-L., Meng, L.-H., & Wang, B.-G. (2023). Antimicrobial polyketides and sesquiterpene lactones from the deep-sea cold-seep-derived fungus *Talaromyces minioluteus* CS-113 triggered by the histone deacetylase inhibitor SAHA. *Organic & Biomolecular Chemistry, 21*(12), 2575–2585. https://doi.org/10.1039/d3ob00058c
 
