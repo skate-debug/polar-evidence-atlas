@@ -82802,6 +82802,101 @@
       "URL": "http://dx.doi.org/10.1371/journal.pbio.3003783",
       "relation": {}
     },
+    "10.1371/journal.pone.0340414": {
+      "publisher": "Public Library of Science (PLoS)",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                22
+              ]
+            ],
+            "date-time": "2026-01-22T00:00:00Z",
+            "timestamp": 1769040000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.1371/journal.pone.0340414",
+      "type": "journal-article",
+      "page": "e0340414",
+      "title": [
+        "Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer"
+      ],
+      "volume": "21",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5477-6427",
+          "authenticated-orcid": true,
+          "given": "Carlissa D.",
+          "family": "Salant",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jean-Éric",
+          "family": "Tremblay",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2386-9556",
+          "authenticated-orcid": true,
+          "given": "Christopher C.",
+          "family": "Parrish",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            22
+          ]
+        ]
+      },
+      "container-title": [
+        "PLOS One"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            22
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1371/journal.pone.0340414",
+      "relation": {}
+    },
     "10.1371/journal.pone.0357159": {
       "publisher": "Public Library of Science (PLoS)",
       "issue": "8",

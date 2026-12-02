@@ -1,0 +1,29 @@
+{
+  "reviewed_at": "2026-12-01",
+  "papers": [
+    {
+      "doi": "10.1371/journal.pone.0340414", "slug": "amundsen-canadian-arctic-seston-fatty-acids",
+      "title_zh": "加拿大北极晚夏水体颗粒脂肪酸与温度、盐度及磷酸盐的关系",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:lipid-biomarker-analysis", "method:geochemistry"],
+      "access": "full_text_extracts", "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0340414",
+      "type": ["Two-cruise seawater particulate lipid and hydrography survey", "两个航次的海水颗粒脂类与水文调查"],
+      "scope": ["Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites.", "加拿大北极海域表层及次表层叶绿素最大层，涵盖波弗特海、加拿大北极群岛、巴芬湾及北部开放水域。2019 年和 2021 年分别有 33 个和 42 个站次，部分站点重复采样。"],
+      "time": ["CCGS Amundsen, 8 July–3 September 2019 and 15 August–4 October 2021. These are Canadian Arctic cruises, not the Sanya voyage.", "加拿大海岸警卫队 Amundsen 号，2019 年 7 月 8 日至 9 月 3 日、2021 年 8 月 15 日至 10 月 4 日；为加拿大北极航次，并非三亚航次。"],
+      "design": ["Measure lipids and fatty-acid proportions in seawater particles alongside hydrographic and nutrient measurements. Analyze the four depth-by-year groups separately. Multiple filters, when used, were pooled into one analytical sample per station and layer.", "同步测定水文、营养盐及海水颗粒中的脂类和脂肪酸比例，按深度与年份划分四组分别分析。使用多张滤膜时合并为每站每层一个分析样品。"],
+      "use": ["Use as a water-column comparison for how fatty-acid composition covaries with hydrography at different depths and in different cruise years.", "可作为水柱对照，比较脂肪酸组成与水文条件的关联如何随深度及航次年份变化。"],
+      "limit": ["The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects.", "比较为相关关系。滤膜截留的混合颗粒既不是分类群分辨的生物量、宏基因组，也不是海冰。每站每层仅一个合并样，不能估计站内重复性；相关关系不能证明营养盐的因果效应。"],
+      "findings": [
+        {"id": "surface-salinity-associations", "object": "driver:salinity", "evidence": "inferred",
+         "statement": ["In 2021 surface waters, salinity was significantly correlated with 11 of the 17 individually analyzed fatty-acid proportions, more than the other physical variables tested in that stratum.", "2021 年表层水中，盐度与逐一分析的 17 种脂肪酸比例中的 11 种显著相关；在该层所检验的水文变量中，相关项数最多。"],
+         "basis": ["Within-year, within-layer correlation tests on fatty-acid proportions and measured hydrography.", "在同年同水层内检验脂肪酸比例与实测水文变量的相关性。"],
+         "locator": ["Methods, Phytoplankton sampling and Statistical analyses; Results, 2021 Surface correlations, Figure 4 and Supplementary Table S9.", "方法：浮游植物采样与统计分析；结果：2021 年表层水相关性、图 4 及补表 S9。"]},
+        {"id": "scm-phosphate-associations", "object": "nutrient:phosphate", "evidence": "inferred",
+         "statement": ["At the 2019 subsurface chlorophyll maximum, phosphate was significantly associated with seven of the 17 individually analyzed fatty-acid proportions. The study did not find a single measured variable that consistently predicted total omega-3 or total polyunsaturated fatty acids across layers and years.", "2019 年次表层叶绿素最大层中，磷酸盐与逐一分析的 17 种脂肪酸比例中的 7 种显著相关。跨水层和年份，没有单一实测变量可一致预测总 ω-3 或总多不饱和脂肪酸。"],
+         "basis": ["Stratified nutrient–lipid correlations and the authors’ comparison across the four depth-by-year groups.", "分层分析营养盐与脂类的相关性，并比较四个深度–年份组。"],
+         "locator": ["Results, 2019 SCM correlations, Figure 4 and Supplementary Table S4; Conclusions.", "结果：2019 年次表层叶绿素最大层相关性、图 4 及补表 S4；结论。"]}
+      ]
+    }
+  ]
+}

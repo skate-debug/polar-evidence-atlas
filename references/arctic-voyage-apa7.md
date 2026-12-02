@@ -1,6 +1,6 @@
 # Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献
 
-As of 2026-11-18: 75 cumulatively added papers (1 added in the latest release) and 16 reused sources; 91 unique references. / 截至 2026-11-18，专题累计新增 75 篇（本轮 1 篇），复用已有 16 篇，合计 91 个唯一参考来源。
+As of 2026-11-18: 75 cumulatively added papers (1 added in the latest release) and 17 reused sources; 92 unique references. / 截至 2026-11-18，专题累计新增 75 篇（本轮 1 篇），复用已有 17 篇，合计 92 个唯一参考来源。
 
 This is a thematic bibliography, not a claim that these papers used the Sanya–Arctic voyage. Publication and sampling dates differ. Official reports and unresolved preprints are excluded from this peer-reviewed-paper list. / 这是专题参考文献表，不代表这些论文采用三亚至北极航次样品。发表和采样日期不同。官方报道和待查预印本不计入此同行评议论文表。
 
@@ -125,6 +125,8 @@ Ruben, M., Wei, B., von Jackowski, A., Hefter, J., Gentz, T., Schubotz, F., Taub
 Sadler, M. C., Mino, S., & Morris, R. M. (2025). Complete genome sequences of 34 Arctic marine bacteria. *Microbiology Resource Announcements, 14*(10), Article e00158-25. https://doi.org/10.1128/mra.00158-25
 
 Sadler, M. C., Wietz, M., Mino, S., & Morris, R. M. (2025). Genomic diversity and adaptation in Arctic marine bacteria. *mBio, 16*(9), Article e01555-25. https://doi.org/10.1128/mbio.01555-25
+
+Salant, C. D., Tremblay, J.-É., & Parrish, C. C. (2026). Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer. *PLOS One, 21*(1), Article e0340414. https://doi.org/10.1371/journal.pone.0340414
 
 Savvichev, A. S., Demidenko, N. A., Kadnikov, V. V., Beletsky, A. V., Belenkova, V. V., Rusanov, I. I., Sigalevich, P. A., & Ivanova, D. A. (2025). Dams determine the composition and activity of microbial communities in semiclosed marine basins of the White and Barents Seas, Russia. *Microorganisms, 13*(9), Article 2143. https://doi.org/10.3390/microorganisms13092143
 

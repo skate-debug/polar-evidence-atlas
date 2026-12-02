@@ -7657,5 +7657,33 @@
     "locator": "Methods, Sampling; Results, Reactivation of low AOM carbonates in long-term incubations, Figure 6A and Supplementary Figure S12.",
     "confidence": "moderate",
     "confidence_note": "Sulfide is a proxy for sulfate-coupled anaerobic methane oxidation in this experiment. The lag in one carbonate and corroborating incubations do not give an in situ recovery time, carbon flux, or universal seep response."
+  },
+  {
+    "id": "claim:fl-amundsen-canadian-arctic-seston-fatty-acids-surface-salinity-associations",
+    "source_id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+    "subject": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+    "predicate": "associated_with",
+    "object": "driver:salinity",
+    "statement": "In 2021 surface waters, salinity was significantly correlated with 11 of the 17 individually analyzed fatty-acid proportions, more than the other physical variables tested in that stratum.",
+    "scope": "Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites.",
+    "evidence_type": "inferred",
+    "evidence_basis": "Within-year, within-layer correlation tests on fatty-acid proportions and measured hydrography.",
+    "locator": "Methods, Phytoplankton sampling and Statistical analyses; Results, 2021 Surface correlations, Figure 4 and Supplementary Table S9.",
+    "confidence": "moderate",
+    "confidence_note": "The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects."
+  },
+  {
+    "id": "claim:fl-amundsen-canadian-arctic-seston-fatty-acids-scm-phosphate-associations",
+    "source_id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+    "subject": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+    "predicate": "associated_with",
+    "object": "nutrient:phosphate",
+    "statement": "At the 2019 subsurface chlorophyll maximum, phosphate was significantly associated with seven of the 17 individually analyzed fatty-acid proportions. The study did not find a single measured variable that consistently predicted total omega-3 or total polyunsaturated fatty acids across layers and years.",
+    "scope": "Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites.",
+    "evidence_type": "inferred",
+    "evidence_basis": "Stratified nutrient–lipid correlations and the authors’ comparison across the four depth-by-year groups.",
+    "locator": "Results, 2019 SCM correlations, Figure 4 and Supplementary Table S4; Conclusions.",
+    "confidence": "moderate",
+    "confidence_note": "The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects."
   }
 ]

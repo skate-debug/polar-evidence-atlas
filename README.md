@@ -4,7 +4,7 @@
 
 [South China Sea cold seeps / 南海冷泉](https://skate-debug.github.io/polar-evidence-atlas/?collection=scs-cold-seeps) · [Cold seeps across regions / 全球冷泉比较](https://skate-debug.github.io/polar-evidence-atlas/?collection=global-cold-seeps) · [Discussion comparison guide / 讨论比较指南](article/cold-seep-discussion-comparisons.md)
 
-[Sanya–Arctic voyage reading guide / 三亚至北极航次阅读指南](article/sanya-arctic-voyage-literature-guide.md) · [91-reference APA 7 reading set / 91 篇专题参考文献](references/arctic-voyage-apa7.md)
+[Sanya–Arctic voyage reading guide / 三亚至北极航次阅读指南](article/sanya-arctic-voyage-literature-guide.md) · [92-reference APA 7 reading set / 92 篇专题参考文献](references/arctic-voyage-apa7.md)
 
 [Field literature: recent works and classics / 领域文献：近期与经典](dist/field-literature-summary.md) · [Highly cited classics, APA 7 / 高被引经典文献](references/field-classics-apa7.md)
 
@@ -53,7 +53,7 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `article/cold-seep-discussion-comparisons.md` — thematic SCS/international comparison guide with sampling and citation limits.
 - `config/arctic_voyage_reviewed.json`, dated `config/arctic_voyage_reviewed_*.json` batches and `data/arctic_voyage_reviews.json` — 75 explicitly inspected bilingual voyage/seep and comparative profiles, with sampling and publication dates, evidence access, citation limits and cruise provenance kept separate.
 - `data/arctic_voyage_candidates.json` — abstract-free five-year discovery queue; records overlap existing sources and never become claims automatically.
-- `dist/arctic-voyage-evidence-profiles.md`, `dist/arctic-voyage-review-summary.md` and `references/arctic-voyage-apa7.md` — detailed profiles, pending review/version work and a 91-reference reading set.
+- `dist/arctic-voyage-evidence-profiles.md`, `dist/arctic-voyage-review-summary.md` and `references/arctic-voyage-apa7.md` — detailed profiles, pending review/version work and a 92-reference reading set.
 - `article/sanya-arctic-voyage-literature-guide.md` — separates the documented 2025 Sanya voyage, the 2026 mission announcement and published results from other expeditions.
 - `config/field_literature.json` — field definitions for the two-tier field library: Europe PMC and Crossref queries, scope patterns, rolling recent windows and classic citation rules.
 - `data/field_library.json` — abstract-free field library for every field: recent works inside its rolling window plus highly cited classics and field foundations published before it, with Crossref citation counts, how many of the field's recent papers cite each work, provisional themes and joins to curated sources and review ledgers. Records are candidates, never claims.
@@ -66,21 +66,21 @@ Every field also has a two-tier [field library](#field-literature-recent-works-a
 
 ## Current snapshot
 
-Field full-text curation: **1 December 2026**. The [review batches](dist/field-full-text-review.md) cover **26 papers and 32 located claims** across all eight fields. The follow-up adds five profiles: western Greenland meltwater, Lake Joyce, Formosa cold-seep sediment and host material, the Rio Grande Cone, and southern California seep carbonates. It resolves the carbonate paper’s previous access hold and places the Formosa paper only in the SCS collection. The discovery inventory still contains **16,590 unique DOI records**.
+Field full-text curation: **1 December 2026**. The [review batches](dist/field-full-text-review.md) cover **27 papers and 34 located claims** across all eight fields. The follow-ups add six profiles: western Greenland meltwater, Lake Joyce, Formosa cold-seep sediment and host material, the Rio Grande Cone, southern California seep carbonates, and Canadian Arctic *Amundsen* seawater particles. The follow-ups resolve the carbonate paper’s previous access hold, place the Formosa paper only in the SCS collection, and reuse the *Amundsen* paper in the Arctic voyage reading set without attributing it to Sanya. The discovery inventory still contains **16,590 unique DOI records**.
 
 Targeted source addition: **18 November 2026**. [Cao et al. (2020)](https://doi.org/10.1186/s40168-020-00826-9) is indexed under both Arctic and Antarctic prokaryotes. The 60 samples were seawater, not sea ice. The [author-order and funding correction](https://doi.org/10.1186/s40168-020-00871-4) is linked to the same profile and is not a second study.
 
-- **507 unique curated source records = 153 polar + 203 SCS + 151 international sources**. Papers shown in multiple fields or views count once in the atlas
-- **535 evidence claims = 503 pre-existing + 32 field full-text claims**. Earlier profiles and claims are unchanged
-- 376 controlled concepts, including 43 documented expedition/program nodes; 896 graph nodes and 4,891 edges in this build
-- The earlier Arctic voyage module retains 75 reviewed additions, 60 from full-text passages and 15 abstract-scoped, plus 16 reused references. Its own date window and DOI provenance are separate from this field batch
+- **508 unique curated source records = 154 polar + 203 SCS + 151 international sources**. Papers shown in multiple fields or views count once in the atlas
+- **537 evidence claims = 503 pre-existing + 34 field full-text claims**. Earlier profiles and claims are unchanged
+- 376 controlled concepts, including 43 documented expedition/program nodes; 897 graph nodes and 4,900 edges in this build
+- The earlier Arctic voyage module retains 75 reviewed additions, 60 from full-text passages and 15 abstract-scoped, plus 17 reused references. Its own date window and DOI provenance are separate from this field batch
 - 332 SCS inventory DOI records with retrieved metadata, including eight labeled preprints and three correction notices; one preprint is linked to its published version in provenance, not counted twice
 - SCS active decisions: 203 curated, 41 awaiting supporting source text, 67 screened as context, 11 excluded, three linked notices and seven awaiting version checks
 - SCS access: 143 abstract-scoped, 46 inspected full-text-passage profiles and 14 legacy bibliographic-only records. Bibliographic-only records must not be used as verified scientific-result evidence
 - The international view contains 157 curated records: 151 primary international sources plus six shared SCS/global sources. Access: 103 abstract-scoped, 40 inspected full-text-passage profiles and 14 legacy bibliographic-only records
 - International inventory: 514 active DOI records and 22 archived records. Active decisions: 137 curated, 320 awaiting source review, 55 awaiting version checks and two excluded from the international view (one withdrawn preprint and one SCS-only paper)
 - SCS/international active overlap: 20 discovery DOIs, so **332 + 514 − 20 = 826 unique active cold-seep inventory records**. Discovery records, curated sources and graph nodes are different objects
-- Focused Arctic discovery: 101 active DOI records, comprising 78 already represented in the atlas, 10 awaiting source review, 12 awaiting version checks and one linked preprint; one older record is archived. These overlap the other inventories and cannot be added to their paper totals. The bounded searches returned 876 unique DOI records before scope screening; two separately inspected supplements are tracked explicitly
+- Focused Arctic discovery: 101 active DOI records, comprising 79 already represented in the atlas, nine awaiting source review, 12 awaiting version checks and one linked preprint; one older record is archived. These overlap the other inventories and cannot be added to their paper totals. The bounded searches returned 876 unique DOI records before scope screening; two separately inspected supplements are tracked explicitly
 - 180 SCS inventory records have a microbial-priority tag; thematic tags overlap and are not additive paper counts
 - Nine compartment labels, including explicit categories for unreported sampling medium, wood/organic substrates and terrestrial seep water/ice, and fifteen microbial/environmental themes, including mercury and methylmercury
 - The original polar queue remains separate: 161 screened current candidates, with 12 retained for verification, 10 background/methods references, 12 deferred, and 127 excluded
@@ -100,14 +100,14 @@ Each field has its own discovery library in [`data/field_library.json`](data/fie
 | [Arctic viruses](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-viruses) | 26 Nov 2021 – 26 Nov 2026 | 89 | 45 | 21 | 12 | ≥30 | 40 | ≥4 |
 | [Antarctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=antarctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 787 | 233 | 55 | 27 | ≥75 | 40 | ≥8 |
 | [Arctic prokaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=arctic-prokaryotes) | 26 Nov 2021 – 26 Nov 2026 | 619 | 185 | 51 | 91 | ≥75 | 40 | ≥8 |
-| [Arctic and Antarctic eukaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-eukaryotes) | 26 Nov 2021 – 26 Nov 2026 | 2,213 | 446 | 56 | 76 | ≥100 | 30 | ≥12 |
-| [Polar geography, geology, geochemistry, nutrients and circulation](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-earth-system) | 26 Nov 2021 – 26 Nov 2026 | 8,171 | 915 | 128 | 133 | ≥150 | 25 | ≥25 |
+| [Arctic and Antarctic eukaryotes](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-eukaryotes) | 26 Nov 2021 – 26 Nov 2026 | 2,213 | 446 | 56 | 77 | ≥100 | 30 | ≥12 |
+| [Polar geography, geology, geochemistry, nutrients and circulation](https://skate-debug.github.io/polar-evidence-atlas/?field=polar-earth-system) | 26 Nov 2021 – 26 Nov 2026 | 8,171 | 915 | 128 | 134 | ≥150 | 25 | ≥25 |
 | [South China Sea cold seeps](https://skate-debug.github.io/polar-evidence-atlas/?field=scs-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 752 | 79 | 136 | 213 | ≥30 | 40 | ≥12 |
 | [Cold seeps across regions](https://skate-debug.github.io/polar-evidence-atlas/?field=global-cold-seeps) | 26 Nov 2016 – 26 Nov 2026 | 2,775 | 586 | 75 | 201 | ≥75 | 40 | ≥12 |
 
 "Already curated" counts records with a curated profile anywhere in the atlas. Three older curated sources below their field's citation floor are listed as baselines.
 
-The full-text queue accounts for the whole DOI inventory without implying universal review: 507 linked profiles (including the 26 field full-text profiles), 14,347 journal records waiting for source review, 1,401 preprints waiting for version review, 332 other publication types, and three targeted access/version holds. Journal status and PMCID availability are not substitutes for passage inspection. New verified assignments supersede provisional field tags for the reviewed DOI only.
+The full-text queue accounts for the whole DOI inventory without implying universal review: 508 linked profiles (including the 27 field full-text profiles), 14,346 journal records waiting for source review, 1,401 preprints waiting for version review, 332 other publication types, and three targeted access/version holds. Journal status and PMCID availability are not substitutes for passage inspection. New verified assignments supersede provisional field tags for the reviewed DOI only.
 
 - **Recent works** are every record first published inside the field's window that passes its scope screen: the region and topic both in the title, or one in the title and repeated mentions of the other in the abstract. Abstracts are read during screening and never stored. Works that several recent field papers cite are added when they pass the same screen (494 field memberships).
 - **Classics** were first published before the window, pass the field's scope screen and meet its Crossref citation floor. 1,695 qualified by ranking among the most cited results of a field query. Another 852 are cited by enough of the field's recent journal records, read from Crossref's open reference lists, which cover 90–99% of those records. That route finds classics the searches ranked too low, such as the Vostok ice-core record (1999) and Martin's iron hypothesis (1990). The remaining 4 are older curated sources.

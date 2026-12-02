@@ -690,14 +690,14 @@
       "matched_queries": [
         "ocean-latitude-transects"
       ],
-      "status": "awaiting_source_review",
-      "source_id": null,
+      "status": "curated",
+      "source_id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
       "published_successor_doi": null,
-      "metadata_status": "discovery_provider_record_only",
+      "metadata_status": "independently_verified_for_curated_source",
       "classification_basis": "Provisional lexical marine/Arctic/biology screen; no scientific claim or voyage attribution is inferred.",
       "scope_screen": "provisional_arctic_marine_biology",
-      "access_level": "unreviewed",
-      "next_action": "Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.",
+      "access_level": "full_text_extracts",
+      "next_action": "Use the source-specific verification record.",
       "first_discovered_at": "2026-11-09",
       "last_seen_at": "2026-11-16"
     },

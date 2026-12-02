@@ -4,7 +4,7 @@ Updated 18 November 2026. Recent-literature window: **18 November 2021–18 Nove
 
 更新于 2026 年 11 月 18 日。近期文献窗口为 **2021 年 11 月 18 日至 2026 年 11 月 18 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
 
-[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [91 APA 7 references / 91 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
+[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [92 APA 7 references / 92 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
 
 ## Verified voyage scope / 已核实的航次范围
 
@@ -32,7 +32,9 @@ Cao 等（2020）为两极水柱宏基因组比较提供了基线：来自 28 �
 | 16 November 2026 / 2026 年 11 月 16 日 | 26 | 480 |
 | 18 November 2026 / 2026 年 11 月 18 日 | 1 | 481 |
 
-The reading set contains **75 additions + 16 reused sources = 91 papers**. Among the 75 additions, 71 are within the five-year window; the other four are the bipolar seawater and Scott Inlet papers from 2020 and the Barents Sea and Kongsfjorden DMSP papers first published in November 2021. / 专题共 **91 篇：累计新增 75 篇，复用 16 篇**。新增中有 71 篇位于近五年窗口；另保留四篇较早基线，即 2020 年的两极海水及 Scott Inlet 研究，以及首次发表于 2021 年 11 月的巴伦支海研究和 Kongsfjorden 的 DMSP 研究。
+The reading set contains **75 additions + 17 reused sources = 92 papers**. Among the 75 additions, 71 are within the five-year window; the other four are the bipolar seawater and Scott Inlet papers from 2020 and the Barents Sea and Kongsfjorden DMSP papers first published in November 2021. / 专题共 **92 篇：累计新增 75 篇，复用 17 篇**。新增中有 71 篇位于近五年窗口；另保留四篇较早基线，即 2020 年的两极海水及 Scott Inlet 研究，以及首次发表于 2021 年 11 月的巴伦支海研究和 Kongsfjorden 的 DMSP 研究。
+
+The 1 December field review added [Salant et al. (2026)](https://doi.org/10.1371/journal.pone.0340414) as a reused comparison. It reports fatty-acid proportions in filtered Canadian Arctic seawater from the *Amundsen* in 2019 and 2021, not sea-ice metagenomes or a Sanya voyage result. / 12 月 1 日的领域核查将 Salant 等（2026）纳入复用比较：样品为 Amundsen 号 2019 和 2021 年航次的加拿大北极海水滤膜截留颗粒，不是海冰宏基因组或三亚航次成果。
 
 ## Highlights from 16 November / 11 月 16 日批次重点
 
@@ -76,11 +78,11 @@ For ice-filter samples, document the ice type and horizon, melt protocol, filter
 
 ## Remaining work / 待完成工作
 
-The following discovery counts are from **16 November**. The 18 November addition was a requested historical paper, not a new search. / 以下候选统计截至 **11 月 16 日**；11 月 18 日按指定题名补录历史文献，未重跑检索。
+The discovery inventory dates to **16 November**; the 1 December field review changed one DOI’s status without rerunning the searches. / 候选目录检索截至 **11 月 16 日**；12 月 1 日领域核查更新了一个 DOI 的状态，未重跑检索。
 
-The focused discovery queue contains **101 active DOI records: 78 already represented in the atlas, 10 awaiting source review, 12 requiring version checks and one linked preprint**, plus one archived older record. These are overlapping inventory records, not 101 additional or independently verified studies. Six Europe PMC and four Crossref queries yielded 876 unique DOI records before provisional scope filtering. Two separately inspected supplements are tracked explicitly. The pending source-review count decreased from 34 to 10; 24 additions came from that queue and two from the supplements.
+The focused discovery queue contains **101 active DOI records: 79 already represented in the atlas, nine awaiting source review, 12 requiring version checks and one linked preprint**, plus one archived older record. These are overlapping inventory records, not 101 additional or independently verified studies. Six Europe PMC and four Crossref queries yielded 876 unique DOI records before provisional scope filtering. Two separately inspected supplements are tracked explicitly.
 
-专题发现队列有 **101 个活跃 DOI 记录：78 个已在图谱中、10 个待原文核查、12 个待版本检查、1 个为已关联预印本**，另有一个较早记录归档。它们不是 101 篇新增或全部独立核实的研究。六条 Europe PMC、四条 Crossref 查询共发现 876 个去重 DOI，再进行范围筛选；另明确记录两个经核查补充条目。待原文核查由 34 个降至 10 个；本轮新增中 24 篇来自该队列、两篇来自补充检索。
+专题发现队列有 **101 个活跃 DOI 记录：79 个已在图谱中、9 个待原文核查、12 个待版本检查、1 个为已关联预印本**，另有一个较早记录归档。它们不是 101 篇新增或全部独立核实的研究。六条 Europe PMC、四条 Crossref 查询共发现 876 个去重 DOI，再进行范围筛选；另明确记录两个经核查补充条目。
 
 The immediate priority is to obtain the actual Sanya voyage code, station/dive/event table and sample accessions. Only then should matching papers receive direct cruise links. Next, inspect Methods and supplements for abstract-scoped papers and resolve the three highlighted recent preprints in the [review ledger](../dist/arctic-voyage-review-summary.md). Preprints and mission announcements do not create graph claims automatically.
 

@@ -36091,5 +36091,70 @@
       "first_publication_date": "2025-09-05",
       "date_evidence_url": "https://academic.oup.com/ismej/article/19/1/wraf153/8248341"
     }
+  },
+  {
+    "id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+    "doi": "10.1371/journal.pone.0340414",
+    "citation_key": "FLAmundsenCanadianArcticSestonFattyAcids",
+    "title": "Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Two-cruise seawater particulate lipid and hydrography survey",
+    "study_profile": {
+      "spatial_scope": "Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites.",
+      "temporal_scope": "CCGS Amundsen, 8 July–3 September 2019 and 15 August–4 October 2021. These are Canadian Arctic cruises, not the Sanya voyage.",
+      "sample_design": "Measure lipids and fatty-acid proportions in seawater particles alongside hydrographic and nutrient measurements. Analyze the four depth-by-year groups separately. Multiple filters, when used, were pooled into one analytical sample per station and layer.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:lipid-biomarker-analysis",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Within-year, within-layer correlation tests on fatty-acid proportions and measured hydrography.",
+        "Stratified nutrient–lipid correlations and the authors’ comparison across the four depth-by-year groups."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In 2021 surface waters, salinity was significantly correlated with 11 of the 17 individually analyzed fatty-acid proportions, more than the other physical variables tested in that stratum.",
+      "At the 2019 subsurface chlorophyll maximum, phosphate was significantly associated with seven of the 17 individually analyzed fatty-acid proportions. The study did not find a single measured variable that consistently predicted total omega-3 or total polyunsaturated fatty acids across layers and years."
+    ],
+    "limitations": [
+      "The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects."
+    ],
+    "cite_for": [
+      "Use as a water-column comparison for how fatty-acid composition covaries with hydrography at different depths and in different cruise years."
+    ],
+    "do_not_overcite": [
+      "The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-01",
+      "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0340414",
+      "review_packet": "config/field_reviewed_2026-12-01_arctic_followup.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
   }
 ]

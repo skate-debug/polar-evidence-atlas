@@ -36,6 +36,8 @@ Robinson, D. M., Li, W., Breitbart, M., Takacs-Vesbach, C., & Priscu, J. C. (202
 
 Robinson, D., Morgan-Kiss, R. M., Wang, Z., & Takacs-Vesbach, C. (2024). Antarctic lake viromes reveal potential virus associated influences on nutrient cycling in ice-covered lakes. *Frontiers in Microbiology, 15*, Article 1422941. https://doi.org/10.3389/fmicb.2024.1422941
 
+Salant, C. D., Tremblay, J.-É., & Parrish, C. C. (2026). Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer. *PLOS One, 21*(1), Article e0340414. https://doi.org/10.1371/journal.pone.0340414
+
 Song, X., Jia, S., Chen, L., Cao, C., Chen, Z., Hang, L., Jiang, H., & Chen, Z. (2026). Deep-sea microbial dataset of the Antarctic Ocean (dsMDAO): A high-resolution deep-sea microbial dataset of the Antarctic Ocean reveals potential for taxonomic and functional diversity. *Microbial Genomics, 12*(10), Article 001847. https://doi.org/10.1099/mgen.0.001847
 
 Stabbins, A., Goffredi, S., Gasbarro, R., Dawson, K., Magyar, J., Glazier, A., Meinert, K., Orphan, V., & Cordes, E. (2026). Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps. *Scientific Reports, 16*(1), Article 9603. https://doi.org/10.1038/s41598-025-32153-0

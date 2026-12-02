@@ -6560,6 +6560,14 @@
       "schema:sameAs": "https://doi.org/10.1093/ismejo/wraf153"
     },
     {
+      "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1371/journal.pone.0340414",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0340414"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -15652,6 +15660,40 @@
         "@id": "src:fl-california-seep-carbonate-methane-reactivation"
       },
       "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-canadian-arctic-seston-fatty-acids-surface-salinity-associations",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2021 surface waters, salinity was significantly correlated with 11 of the 17 individually analyzed fatty-acid proportions, more than the other physical variables tested in that stratum.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:salinity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-canadian-arctic-seston-fatty-acids-scm-phosphate-associations",
+      "@type": "pkg:Claim",
+      "schema:text": "At the 2019 subsurface chlorophyll maximum, phosphate was significantly associated with seven of the 17 individually analyzed fatty-acid proportions. The study did not find a single measured variable that consistently predicted total omega-3 or total polyunsaturated fatty acids across layers and years.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:phosphate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids"
+      },
+      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     }
   ]

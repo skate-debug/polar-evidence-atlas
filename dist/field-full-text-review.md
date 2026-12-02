@@ -1,13 +1,13 @@
 # Field full-text review / 领域全文核查
 
-Discovery snapshot: 2026-11-26. 16,590 unique DOI records; 507 atlas profiles. 26 papers received full-text profiles through this workflow, supporting 32 located claims. An older atlas profile is not necessarily full-text reviewed.
+Discovery snapshot: 2026-11-26. 16,590 unique DOI records; 508 atlas profiles. 27 papers received full-text profiles through this workflow, supporting 34 located claims. An older atlas profile is not necessarily full-text reviewed.
 
 提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。旧档案的证据层级保持不变；候选记录及已获取全文均不自动算作已核查。
 
 | DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |
 |---|---:|
-| Linked atlas profile / 已关联图谱档案 | 507 |
-| Journal record awaiting source review / 期刊记录待原文核查 | 14,347 |
+| Linked atlas profile / 已关联图谱档案 | 508 |
+| Journal record awaiting source review / 期刊记录待原文核查 | 14,346 |
 | Full text not obtained / 未取得全文 | 2 |
 | Non-journal record awaiting type/scope review / 非期刊记录待类型或范围核查 | 332 |
 | Preprint awaiting version review / 预印本待版本核查 | 1,401 |
@@ -19,8 +19,8 @@ Discovery snapshot: 2026-11-26. 16,590 unique DOI records; 507 atlas profiles. 2
 | Arctic viruses / 北极病毒 | 2 |
 | Antarctic prokaryotes / 南极原核生物 | 3 |
 | Arctic prokaryotes / 北极原核生物 | 6 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 6 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 4 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 7 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 5 |
 | South China Sea cold seeps / 南海冷泉 | 5 |
 | Cold seeps across regions / 全球冷泉比较 | 6 |
 
@@ -792,6 +792,41 @@ DOC 差异为培养体系的净结果，并非区分来源的摄取率或北极�
 
 - **reported**: Cultures with bacteria contained 50–80% less extracellular DOC per diatom cell than their axenic counterparts across treatments. (Results, Extracellular DOC concentrations; Figure 2 and Tables S2/S4.)
   各处理下，含菌培养每个硅藻细胞对应的胞外 DOC 比相应无菌培养低 50%–80%。（结果：胞外 DOC 浓度；图 2、表 S2/S4。）
+
+### Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer
+
+加拿大北极晚夏水体颗粒脂肪酸与温度、盐度及磷酸盐的关系
+
+Salant, C. D., Tremblay, J.-É., & Parrish, C. C. (2026). Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer. *PLOS One, 21*(1), Article e0340414. https://doi.org/10.1371/journal.pone.0340414
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-amundsen-canadian-arctic-seston-fatty-acids) · [Inspected text / 原文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0340414) · 2026-12-01
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites.
+
+加拿大北极海域表层及次表层叶绿素最大层，涵盖波弗特海、加拿大北极群岛、巴芬湾及北部开放水域。2019 年和 2021 年分别有 33 个和 42 个站次，部分站点重复采样。
+
+**Sampling / 采样**: CCGS Amundsen, 8 July–3 September 2019 and 15 August–4 October 2021. These are Canadian Arctic cruises, not the Sanya voyage.
+
+加拿大海岸警卫队 Amundsen 号，2019 年 7 月 8 日至 9 月 3 日、2021 年 8 月 15 日至 10 月 4 日；为加拿大北极航次，并非三亚航次。
+
+**Methods / 方法**: Measure lipids and fatty-acid proportions in seawater particles alongside hydrographic and nutrient measurements. Analyze the four depth-by-year groups separately. Multiple filters, when used, were pooled into one analytical sample per station and layer.
+
+同步测定水文、营养盐及海水颗粒中的脂类和脂肪酸比例，按深度与年份划分四组分别分析。使用多张滤膜时合并为每站每层一个分析样品。
+
+**Cite for / 引用用途**: Use as a water-column comparison for how fatty-acid composition covaries with hydrography at different depths and in different cruise years.
+
+可作为水柱对照，比较脂肪酸组成与水文条件的关联如何随深度及航次年份变化。
+
+**Limits / 局限**: The comparisons are correlative. Bulk filtered particles are not taxon-resolved biomass, metagenomes, or sea ice. One composite per station and layer does not provide within-station replication, and the reported associations do not establish causal nutrient effects.
+
+比较为相关关系。滤膜截留的混合颗粒既不是分类群分辨的生物量、宏基因组，也不是海冰。每站每层仅一个合并样，不能估计站内重复性；相关关系不能证明营养盐的因果效应。
+
+- **inferred**: In 2021 surface waters, salinity was significantly correlated with 11 of the 17 individually analyzed fatty-acid proportions, more than the other physical variables tested in that stratum. (Methods, Phytoplankton sampling and Statistical analyses; Results, 2021 Surface correlations, Figure 4 and Supplementary Table S9.)
+  2021 年表层水中，盐度与逐一分析的 17 种脂肪酸比例中的 11 种显著相关；在该层所检验的水文变量中，相关项数最多。（方法：浮游植物采样与统计分析；结果：2021 年表层水相关性、图 4 及补表 S9。）
+- **inferred**: At the 2019 subsurface chlorophyll maximum, phosphate was significantly associated with seven of the 17 individually analyzed fatty-acid proportions. The study did not find a single measured variable that consistently predicted total omega-3 or total polyunsaturated fatty acids across layers and years. (Results, 2019 SCM correlations, Figure 4 and Supplementary Table S4; Conclusions.)
+  2019 年次表层叶绿素最大层中，磷酸盐与逐一分析的 17 种脂肪酸比例中的 7 种显著相关。跨水层和年份，没有单一实测变量可一致预测总 ω-3 或总多不饱和脂肪酸。（结果：2019 年次表层叶绿素最大层相关性、图 4 及补表 S4；结论。）
 
 ### Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production
 

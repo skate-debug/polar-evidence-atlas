@@ -1,8 +1,8 @@
 # Arctic voyage review ledger / 北极航次核查记录
 
-As of 2026-11-18. Original baseline 406 unique papers; 75 cumulative additions (1 this release); atlas now 507 unique sources. / 原基线 406 篇，累计新增 75 篇（本轮 1 篇），图谱现共 507 个唯一来源。
+As of 2026-11-18. Original baseline 406 unique papers; 75 cumulative additions (1 this release); atlas now 508 unique sources. / 原基线 406 篇，累计新增 75 篇（本轮 1 篇），图谱现共 508 个唯一来源。
 
-71/75 additions are within the recent first-publication window. 16 previously curated sources are reused only in this reading set. / 新增中 71/75 篇位于近五年首次发表窗口，阅读专题另复用 16 篇已有来源。
+71/75 additions are within the recent first-publication window. 17 previously curated sources are reused only in this reading set. / 新增中 71/75 篇位于近五年首次发表窗口，阅读专题另复用 17 篇已有来源。
 
 Access: {'abstract': 15, 'full_text_passages': 60}. No direct Sanya-voyage peer-reviewed attribution was established in this batch; this is not an exhaustive absence claim. / 本批未确立任何论文与三亚航次的直接同行评议归属，不代表穷尽性文献缺失结论。
 
@@ -52,7 +52,7 @@ Access: {'abstract': 15, 'full_text_passages': 60}. No direct Sanya-voyage peer-
 
 ## Focused discovery queue / 专题发现队列
 
-Discovery snapshot 2026-11-16: 101 active DOI records; {'version_check': 12, 'curated': 78, 'awaiting_source_review': 10, 'linked_preprint': 1}. These overlap the curated atlas and are not additional papers. / 候选队列截至 2026-11-16，共 101 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。
+Discovery snapshot 2026-11-16: 101 active DOI records; {'version_check': 12, 'curated': 79, 'awaiting_source_review': 9, 'linked_preprint': 1}. These overlap the curated atlas and are not additional papers. / 候选队列截至 2026-11-16，共 101 个活跃 DOI 记录，与图谱有重叠，不是新增论文数。
 
 - [Marine Group II Archaea: A Review with a Focus on the Arctic Ocean](https://doi.org/10.32942/x2zt43) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [Metagenome-assembled genomes reveal water-mass-associated distribution ecotypes of marine Archaea in the Western Arctic Ocean](https://doi.org/10.64898/2026.11.02.763590) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
@@ -63,7 +63,6 @@ Discovery snapshot 2026-11-16: 101 active DOI records; {'version_check': 12, 'cu
 - [Population dynamics of Arctic phytoplankton and mycoplankton reveal chytrid-mediated diatom bloom termination](https://doi.org/10.64898/2026.07.07.736921) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [The ultrasmall ocean microbiome: a reservoir of microbial diversity and nitrogen fixation.](https://doi.org/10.64898/2026.06.16.732551) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [Aurora vent field is a hotspot for microbial hydrogen oxidation in the Arctic Ocean](https://doi.org/10.64898/2026.02.17.706317) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
-- [Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer.](https://doi.org/10.1371/journal.pone.0340414) (`awaiting_source_review`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [Picophytoplankton implicated in productivity and biogeochemistry in the North Pacific Transition Zone.](https://doi.org/10.1128/msystems.00801-25) (`awaiting_source_review`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [Terrestrial DNA viromes are systematically more divergent from reference databases than marine ones, with polar ecosystems amplifying the contrast](https://doi.org/10.64898/2025.12.09.693195) (`version_check`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
 - [On the ecological duality between ciliates and dinoflagellates across marine ecosystems.](https://doi.org/10.1093/plankt/fbaf049) (`awaiting_source_review`). Check primary source, publication version, sampling date, cruise provenance and claim support before promotion.
