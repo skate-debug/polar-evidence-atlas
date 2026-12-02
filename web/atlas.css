@@ -526,8 +526,8 @@ input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 2px 
 @media (max-width: 700px) {
   :root { --header-height: 96px; }
   .site-header-inner { flex-wrap: wrap; gap: 0; padding-top: 6px; padding-bottom: 6px; }
-  .site-nav { order: 3; width: 100%; justify-content: space-between; }
-  .site-nav a { padding: 6px 9px; }
+  .site-nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 5px; }
+  .site-nav a { padding: 6px 4px; text-align: center; font-size: clamp(.74rem, 3.35vw, .875rem); }
   .brand { max-width: calc(100% - 124px); gap: 7px; }
   .brand-name { font-size: .89rem; }
   .brand-mark { width: 27px; height: 27px; flex-basis: 27px; }

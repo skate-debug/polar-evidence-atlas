@@ -178,6 +178,10 @@ def main():
         assert page.locator("#sourceList .source-card").count() == global_count
         assert page.input_value("#libraryCollection") == "global-cold-seeps"
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+        page.set_viewport_size({"width": 320, "height": 760})
+        page.goto(args.url + "?lang=en#intro", wait_until="networkidle")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+        assert page.locator(".site-nav a").last.evaluate("el => el.getBoundingClientRect().right <= innerWidth")
         assert not errors, errors
         print(json.dumps({"desktop_and_mobile": "passed", "bilingual": "passed", "globe_and_graph_navigation": "passed", "legacy_and_deep_links": "passed", "collection_compartment_filters": "passed", "international_collection_and_shared_dois": "passed", "arctic_voyage_profiles": "passed", "library_search": "passed", "command_search": "passed", "javascript_errors": errors}, ensure_ascii=False))
         browser.close()
