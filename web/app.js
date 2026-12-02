@@ -6,8 +6,9 @@
 
   const i18n = data.i18n || {};
   const root = document.documentElement;
-  const byId = new Map([...data.concepts, ...data.nodes].map(item => [item.id, item]));
+  const byId = new Map(data.concepts.map(item => [item.id, item]));
   const sourceById = new Map(data.sources.map(item => [item.id, item]));
+  const sourceByDoi = new Map(data.sources.map(item => [item.doi.toLowerCase(), item]));
   const sourceScopes = source => source.geographic_scopes || source.poles || [];
   const sourceTags = (source, field) => source.collection_tags?.[els.collectionFilter.value]?.[field] || source[field] || [];
   const taxonomyLabel = (group, id) => {
@@ -37,20 +38,28 @@
   };
 
   const ids = [
-    "statSources", "statClaims", "statRecent", "statCandidates", "searchInput", "domainFilter",
+    "statSources", "statClaims", "statFields", "statCandidates", "searchInput", "domainFilter",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
-    "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "overviewButton", "conceptFocus",
-    "detailBody", "freshness", "toast", "brandHome", "metaDescription", "activeFilterBar",
+    "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "graphScrollHint", "overviewButton", "conceptFocus",
+    "detailBody", "freshness", "toast", "explorer", "openSiteSearch", "metaDescription", "activeFilterBar",
     "activeFilterChips", "clearAllFilters", "openCommand", "commandScrim", "commandDialog",
     "commandInput", "commandResults", "commandPreview",
     "libraryCollection", "librarySearch", "libraryCompartment", "libraryTopic", "librarySite", "libraryPriority", "libraryReview", "libraryCount", "libraryRows", "libraryWindow", "libraryTitle", "libraryDownload", "libraryReviewExport", "libraryProfiles", "libraryRefs",
     "fieldLibraryPanel", "fieldLibraryField", "fieldLibrarySearch", "fieldLibraryTier", "fieldLibraryFacet", "fieldLibraryStatus", "fieldLibrarySort", "fieldLibraryRows", "fieldLibraryCount", "fieldLibraryWindow", "fieldLibraryAsOf",
-    "fieldLibraryJump", "fieldLibraryJumpCount", "fieldLibraryMore",
+    "fieldLibraryJump", "fieldLibraryMore",
   ];
   const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
+  const graphViewport = els.graphSvg.parentElement;
+  const updateGraphHint = () => { els.graphScrollHint.hidden = graphViewport.scrollWidth <= graphViewport.clientWidth + 1; };
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
   const languageButtons = [...document.querySelectorAll("[data-language-choice]")];
   const systemPreference = window.matchMedia("(prefers-color-scheme: dark)");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let globe;
+  const jump = (element, {smooth = true, focus = false} = {}) => {
+    if (focus) element.focus({preventScroll: true});
+    element.scrollIntoView({block: "start", behavior: smooth && !reducedMotion.matches ? "smooth" : "instant"});
+  };
 
   const escapeHTML = value => String(value ?? "").replace(/[&<>'"]/g, character => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;",
@@ -173,6 +182,8 @@
     }
     applyStaticTranslations();
     populateControls();
+    renderStats();
+    globe?.localize();
     render();
     renderFieldLibrary();
     if (state.commandOpen) renderCommand();
@@ -192,10 +203,12 @@
     ...(claimsBySource.get(source.id) || []).flatMap(claim => [claim.subject, claim.object]).filter(id => !id.startsWith("src:")),
   ]);
 
+  const searchText = new Map();
   const sourceText = source => {
+    if (searchText.has(source.id)) return searchText.get(source.id);
     const translation = translatedSource(source);
     const translatedClaims = (claimsBySource.get(source.id) || []).map(translatedClaim);
-    return [
+    const text = [
       source.title, source.doi, source.citation_key, source.study_type,
       source.bibliographic.authors.join(" "), source.study_profile.spatial_scope,
       source.study_profile.temporal_scope, source.study_profile.sample_design,
@@ -204,6 +217,8 @@
       ...sourceConcepts(source).flatMap(id => [byId.get(id)?.label || id, i18n.concepts?.[id]?.label || ""]),
       JSON.stringify(translation), JSON.stringify(translatedClaims),
     ].join(" ").toLowerCase();
+    searchText.set(source.id, text);
+    return text;
   };
 
   function replaceOptions(select, options) {
@@ -270,14 +285,11 @@
     }).sort((a, b) => b.year - a.year || sourceTitle(a).localeCompare(sourceTitle(b), locale()));
   }
 
-  function renderStats(sources) {
-    const sourceIds = new Set(sources.map(source => source.id));
-    els.statSources.textContent = sources.length;
-    els.statClaims.textContent = data.claims.filter(claim => sourceIds.has(claim.source_id)).length;
-    els.statRecent.textContent = sources.filter(source => source.year >= 2024).length;
-    const seepCount = data.cold_seep_library?.papers?.length || 0;
-    const polarCount = data.stats.polar_discovery_records ?? data.candidate_summary.count ?? 0;
-    els.statCandidates.textContent = data.cold_seep_libraries?.[els.collectionFilter.value]?.papers.length ?? (els.collectionFilter.value === "polar" ? polarCount : data.stats.discovery_records ?? seepCount + polarCount);
+  function renderStats() {
+    els.statSources.textContent = data.sources.length.toLocaleString(locale());
+    els.statClaims.textContent = data.claims.length.toLocaleString(locale());
+    els.statFields.textContent = fieldLibrary.fields.length.toLocaleString(locale());
+    els.statCandidates.textContent = fieldPapers.length.toLocaleString(locale());
   }
 
   function domainClass(domain) {
@@ -288,16 +300,16 @@
   }
 
   function renderSourceList(sources) {
-    els.sourceCount.textContent = t("matching_papers", {count: sources.length});
+    els.sourceCount.textContent = t("matching_papers", {count: sources.length.toLocaleString(locale())});
     if (!sources.length) {
       els.sourceList.innerHTML = `<div class="empty">${escapeHTML(t("no_sources"))}</div>`;
       return;
     }
-    els.sourceList.innerHTML = sources.map((source, index) => {
+    els.sourceList.innerHTML = sources.map(source => {
       const claim = (claimsBySource.get(source.id) || [])[0];
       const original = isChinese() && sourceTitle(source) !== source.title
         ? `<span class="source-original-title" lang="en">${escapeHTML(source.title)}</span>` : "";
-      return `<button type="button" class="source-card" style="--source-index:${index}" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
+      return `<button type="button" class="source-card" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
         <span class="source-title">${escapeHTML(sourceTitle(source))}</span>${original}
         <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}</span>
         <span class="tags">${source.domains.slice(0, 2).map(domain => `<span class="tag ${domainClass(domain)}">${escapeHTML(mappedLabel("domains", domain))}</span>`).join("")}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}</span>
@@ -306,9 +318,7 @@
     els.sourceList.querySelectorAll("[data-source-id]").forEach(button => button.addEventListener("click", () => {
       state.selectedSource = button.dataset.sourceId;
       render();
-      if (window.matchMedia("(max-width: 1260px)").matches) {
-        document.querySelector(".detail").scrollIntoView({behavior: "smooth", block: "start"});
-      }
+      if (window.matchMedia("(max-width: 1120px)").matches) jump(els.detailBody.closest(".detail"));
     }));
   }
 
@@ -351,65 +361,73 @@
     return element;
   }
 
-  function wrapLabel(value, maxChars = 22, maxLines = 2) {
-    const text = String(value);
-    const characterMode = /[\u3400-\u9fff]/.test(text) && !/\s/.test(text);
-    const units = characterMode ? [...text] : text.split(/\s+/);
-    const joiner = characterMode ? "" : " ";
-    const limit = characterMode ? Math.max(5, Math.floor(maxChars * .58)) : maxChars;
+  const labelMeasure = document.createElement("canvas").getContext("2d");
+  if (labelMeasure) labelMeasure.font = `590 14px ${getComputedStyle(root).getPropertyValue("--sans")}`;
+  const labelWidth = value => labelMeasure?.measureText(value).width ?? [...value].reduce((sum, char) => sum + (/\p{Script=Han}/u.test(char) ? 14 : 7), 0);
+  const chineseWords = typeof Intl.Segmenter === "function" ? new Intl.Segmenter("zh-CN", {granularity: "word"}) : null;
+  function wrapLabel(value, width, maxLines = 2) {
+    const text = String(value).trim();
+    const cjk = /\p{Script=Han}/u.test(text);
+    const units = cjk && chineseWords ? [...chineseWords.segment(text)].map(item => item.segment)
+      : cjk ? [...text] : text.match(/\S+\s*/g) || [text];
     const lines = [];
-    let line = "";
-    let consumed = 0;
+    let current = "";
     for (const unit of units) {
-      const candidate = line ? `${line}${joiner}${unit}` : unit;
-      if (!line || candidate.length <= limit) line = candidate;
-      else {
-        lines.push(line);
-        line = unit;
-        if (lines.length === maxLines - 1) break;
+      const candidate = current + unit;
+      if (labelWidth(candidate.trimEnd()) <= width) {
+        current = candidate;
+        continue;
       }
-      consumed += unit.length;
+      if (current && lines.length < maxLines - 1 && labelWidth(unit.trim()) <= width) {
+        lines.push(current.trimEnd());
+        current = unit.trimStart();
+        continue;
+      }
+      const chars = [...candidate.trimEnd()];
+      while (chars.length && labelWidth(chars.join("") + "…") > width) chars.pop();
+      return [...lines, chars.join("").trimEnd() + "…"];
     }
-    if (line && lines.length < maxLines) lines.push(line);
-    if (consumed < units.reduce((sum, unit) => sum + unit.length, 0) && lines.length) {
-      lines[lines.length - 1] = lines[lines.length - 1].replace(/[.…]*$/, "") + "…";
-    }
-    return lines;
+    return [...lines, current.trimEnd()];
   }
 
   function nodeWidth(label, min = 126, max = 220) {
-    const visualLength = [...String(label)].reduce((sum, char) => sum + (/\p{Script=Han}/u.test(char) ? 11 : 6.4), 0);
-    return Math.max(min, Math.min(max, visualLength + 30));
+    return Math.max(min, Math.min(max, labelWidth(String(label)) + 28));
   }
 
   function drawNode(svg, node, x, y, options = {}) {
     const label = options.label || labelFor(node.id) || node.label;
     const width = options.width || nodeWidth(label, options.minWidth || 126, options.maxWidth || 220);
-    const lines = wrapLabel(label, Math.max(14, Math.floor((width - 20) / 6.4)), options.maxLines || 2);
-    const height = options.height || Math.max(42, 19 + lines.length * 15 + (options.count ? 11 : 0));
+    const lines = wrapLabel(label, width - 21, options.maxLines || 2);
+    const height = options.height || Math.max(44, 16 + lines.length * 16 + (options.count ? 15 : 0));
     const group = addSvg(svg, "g", {
       class: `graph-node ${options.kind || "facet"}`,
       transform: `translate(${x - width / 2} ${y - height / 2})`,
-      role: "button", tabindex: "0", "aria-label": label,
+      "aria-label": options.count ? `${label}, ${t("source_count", {count: options.count})}` : label,
     });
-    addSvg(group, "rect", {width, height, rx: 8});
-    const text = addSvg(group, "text", {x: width / 2, y: lines.length === 1 ? height / 2 + 4 : height / 2 - 3, "text-anchor": "middle"});
+    if (options.onSelect) {
+      group.setAttribute("role", "button");
+      group.setAttribute("tabindex", "0");
+    }
+    addSvg(group, "rect", {width, height, rx: 9});
+    const labelY = (height - (options.count ? 14 : 0) - (lines.length - 1) * 16) / 2 + 4;
+    const text = addSvg(group, "text", {x: width / 2, y: labelY, "text-anchor": "middle"});
     lines.forEach((line, index) => {
-      const span = addSvg(text, "tspan", {x: width / 2, dy: index === 0 ? 0 : 15});
+      const span = addSvg(text, "tspan", {x: width / 2, dy: index === 0 ? 0 : 16});
       span.textContent = line;
     });
     if (options.count) {
-      const count = addSvg(group, "text", {class: "node-count", x: width / 2, y: height - 7, "text-anchor": "middle"});
+      const count = addSvg(group, "text", {class: "node-count", x: width / 2, y: height - 9, "text-anchor": "middle"});
       count.textContent = t("source_count", {count: options.count});
     }
-    const activate = () => options.onSelect?.(node);
-    group.addEventListener("click", activate);
-    group.addEventListener("keydown", event => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        activate();
-      }
-    });
+    if (options.onSelect) {
+      group.addEventListener("click", () => options.onSelect(node));
+      group.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          options.onSelect(node);
+        }
+      });
+    }
     const title = addSvg(group, "title");
     title.textContent = options.title || label;
     return {group, width, height, x, y};
@@ -419,7 +437,7 @@
     const path = addSvg(svg, "path", {
       class: `graph-edge ${className}`,
       d: `M ${start.x} ${start.y} C ${(start.x + end.x) / 2} ${start.y}, ${(start.x + end.x) / 2} ${end.y}, ${end.x} ${end.y}`,
-      "stroke-width": Math.min(9, .8 + Math.log2(weight + 1) * 1.35),
+      "stroke-width": Math.min(6.5, 1.05 + Math.sqrt(weight) * .32),
     });
     if (titleText) {
       const title = addSvg(path, "title");
@@ -431,6 +449,9 @@
   function renderOverview(sources) {
     const svg = els.graphSvg;
     svg.replaceChildren();
+    svg.dataset.mode = "overview";
+    svg.classList.remove("has-focus");
+    els.overviewButton.hidden = true;
     els.graphTitle.textContent = t("graph_structure");
     els.graphSubtitle.textContent = t("graph_structure_subtitle");
     els.graphNote.textContent = t("graph_note_overview");
@@ -453,43 +474,76 @@
         domainFacet.set(key, (domainFacet.get(key) || 0) + 1);
       }));
     });
-    const poles = [...poleCounts].sort((a, b) => b[1] - a[1]);
-    const domains = [...domainCounts].sort((a, b) => b[1] - a[1]);
-    const facets = [...facetCounts].sort((a, b) => b[1] - a[1] || labelFor(a[0]).localeCompare(labelFor(b[0]), locale())).slice(0, 14);
-    const height = Math.max(600, 100 + Math.max(poles.length * 90, domains.length * 80, facets.length * 43));
-    svg.setAttribute("viewBox", `0 0 1000 ${height}`);
+    const sorted = counts => [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "en"));
+    const domains = sorted(domainCounts).slice(0, 6);
+    const poles = sorted(poleCounts).filter(([pole]) => domains.some(([domain]) => poleDomain.has(`${pole}\u0000${domain}`))).slice(0, 5);
+    const rankedFacets = sorted(facetCounts);
+    const primaryFacet = ([domain]) => rankedFacets.filter(([id]) => domainFacet.has(`${domain}\u0000${id}`))
+      .sort(([a], [b]) => domainFacet.get(`${domain}\u0000${b}`) - domainFacet.get(`${domain}\u0000${a}`))[0]?.[0];
+    const visibleFacets = new Set(uniq([...domains.map(primaryFacet), ...rankedFacets.filter(([id]) => domains.some(([domain]) => domainFacet.has(`${domain}\u0000${id}`))).map(([id]) => id)]).slice(0, 7));
+    const facets = rankedFacets.filter(([id]) => visibleFacets.has(id));
+    const height = Math.max(324, 83 + Math.max(poles.length, domains.length, facets.length) * 65);
+    svg.setAttribute("viewBox", `0 0 820 ${height}`);
     if (!sources.length) {
-      const text = addSvg(svg, "text", {x: 500, y: 280, "text-anchor": "middle", fill: "currentColor"});
+      const text = addSvg(svg, "text", {x: 410, y: 165, "text-anchor": "middle", fill: "currentColor"});
       text.textContent = t("graph_no_matches");
       return;
     }
-    [[100, t("layer_pole")], [450, t("layer_area")], [840, t("layer_facet")]].forEach(([x, label]) => {
-      const text = addSvg(svg, "text", {class: "layer-label", x, y: 30, "text-anchor": "middle"});
-      text.textContent = label;
+    const columns = [
+      {kind: "pole", title: "layer_pole", rows: poles, x: 115, w: 184, label: id => mappedLabel("poles", id), filter: id => { els.poleFilter.value = id; }},
+      {kind: "domain", title: "layer_area", rows: domains, x: 405, w: 220, label: id => mappedLabel("domains", id), filter: id => { els.domainFilter.value = id; }},
+      {kind: "facet", title: "layer_facet", rows: facets, x: 699, w: 210, label: labelFor, filter: id => { state.conceptFocus = id; }},
+    ];
+    columns.forEach(column => {
+      const label = addSvg(svg, "text", {class: "layer-label", x: column.x, y: 32, "text-anchor": "middle"});
+      label.textContent = t(column.title);
+      const gap = column.rows.length > 1 ? Math.min(92, (height - 125) / (column.rows.length - 1)) : 0;
+      column.nodes = column.rows.map(([id, count], index) => ({id, count, key: `${column.kind}:${id}`, x: column.x, w: column.w,
+        y: (height + 28 - gap * (column.rows.length - 1)) / 2 + gap * index}));
     });
-    const positions = {pole: new Map(), domain: new Map(), facet: new Map()};
-    poles.forEach(([pole, count], index) => positions.pole.set(pole, {x: 100, y: 78 + index * ((height - 125) / Math.max(1, poles.length - 1 || 1)), count}));
-    domains.forEach(([domain, count], index) => positions.domain.set(domain, {x: 450, y: 72 + index * ((height - 110) / Math.max(1, domains.length - 1 || 1)), count}));
-    facets.forEach(([id, count], index) => positions.facet.set(id, {x: 840, y: 58 + index * ((height - 82) / Math.max(1, facets.length - 1 || 1)), count}));
-    poleDomain.forEach((count, key) => {
-      const [pole, domain] = key.split("\u0000");
-      if (positions.pole.has(pole) && positions.domain.has(domain)) curve(svg, positions.pole.get(pole), positions.domain.get(domain), "pole-domain", count, t("matching_sources", {count}));
-    });
-    domainFacet.forEach((count, key) => {
-      const [domain, id] = key.split("\u0000");
-      if (positions.domain.has(domain) && positions.facet.has(id)) curve(svg, positions.domain.get(domain), positions.facet.get(id), "domain-facet", count, t("matching_sources", {count}));
-    });
-    poles.forEach(([pole, count]) => drawNode(svg, {id: pole}, positions.pole.get(pole).x, positions.pole.get(pole).y, {
-      kind: "pole", count, label: mappedLabel("poles", pole),
-      onSelect: () => { els.poleFilter.value = pole; state.selectedSource = null; render(); },
-    }));
-    domains.forEach(([domain, count]) => drawNode(svg, {id: domain}, positions.domain.get(domain).x, positions.domain.get(domain).y, {
-      kind: "domain", count, label: mappedLabel("domains", domain), minWidth: 170, maxWidth: 230,
-      onSelect: () => { els.domainFilter.value = domain; state.selectedSource = null; render(); },
-    }));
-    facets.forEach(([id, count]) => drawNode(svg, byId.get(id) || {id}, positions.facet.get(id).x, positions.facet.get(id).y, {
-      count, label: labelFor(id), minWidth: 150, maxWidth: 245,
-      onSelect: () => { state.conceptFocus = id; state.selectedSource = null; render(); },
+    const links = [];
+    function leading(left, right, counts, type) {
+      const pairs = left.flatMap(a => right.map(b => ({a, b, count: counts.get(`${a.id}\u0000${b.id}`) || 0})))
+        .filter(pair => pair.count).sort((a, b) => b.count - a.count);
+      const shown = new Set();
+      // At least one link per endpoint, then the two leading outgoing paths.
+      right.forEach(node => pairs.filter(pair => pair.b === node).slice(0, 1).forEach(pair => shown.add(pair)));
+      left.forEach(node => pairs.filter(pair => pair.a === node).slice(0, 2).forEach(pair => shown.add(pair)));
+      shown.forEach(({a, b, count}) => {
+        const path = curve(svg, {x: a.x + a.w / 2, y: a.y}, {x: b.x - b.w / 2, y: b.y}, type, count, t("matching_sources", {count}));
+        links.push({a: a.key, b: b.key, path});
+      });
+    }
+    leading(columns[0].nodes, columns[1].nodes, poleDomain, "pole-domain");
+    leading(columns[1].nodes, columns[2].nodes, domainFacet, "domain-facet");
+    const renderedNodes = new Map();
+    const highlight = key => {
+      svg.classList.toggle("has-focus", Boolean(key));
+      const related = new Set([key]);
+      links.forEach(link => {
+        const active = link.a === key || link.b === key;
+        link.path.classList.toggle("is-related", active);
+        if (active) { related.add(link.a); related.add(link.b); }
+      });
+      renderedNodes.forEach((group, id) => group.classList.toggle("is-related", related.has(id)));
+    };
+    columns.forEach(column => column.nodes.forEach(node => {
+      const {group} = drawNode(svg, node, node.x, node.y, {
+        width: node.w, kind: column.kind, count: node.count, label: column.label(node.id),
+        onSelect: () => {
+          const restoreFocus = document.activeElement?.matches("#graphSvg :focus-visible");
+          column.filter(node.id);
+          state.selectedSource = null;
+          render();
+          syncFieldLibrary();
+          if (restoreFocus) graphViewport.focus({preventScroll: true});
+        },
+      });
+      renderedNodes.set(node.key, group);
+      group.addEventListener("pointerenter", () => highlight(node.key));
+      group.addEventListener("pointerleave", () => highlight(group.matches(":focus-visible") ? node.key : null));
+      group.addEventListener("focus", () => highlight(node.key));
+      group.addEventListener("blur", () => highlight(null));
     }));
   }
 
@@ -509,19 +563,24 @@
   function renderSourceGraph(source) {
     const svg = els.graphSvg;
     svg.replaceChildren();
+    svg.dataset.mode = "source";
+    svg.classList.remove("has-focus");
+    els.overviewButton.hidden = false;
     const groups = sourceFacetGroups(source);
     const leftGroups = groups.filter(([name]) => ["pole", "area", "habitat", "method"].includes(name));
     const rightGroups = groups.filter(([name]) => !["pole", "area", "habitat", "method"].includes(name));
     const leftItems = leftGroups.flatMap(([group, items]) => items.map(item => ({...item, group})));
     const rightItems = rightGroups.flatMap(([group, items]) => items.map(item => ({...item, group})));
     const claims = claimsBySource.get(source.id) || [];
-    const height = Math.max(610, 120 + Math.max(leftItems.length, rightItems.length) * 58 + claims.length * 125);
+    const profileHeight = Math.max(280, 32 + Math.max(leftItems.length, rightItems.length) * 62);
+    const height = profileHeight + (claims.length ? 38 + claims.length * 92 : 12);
     svg.setAttribute("viewBox", `0 0 1000 ${height}`);
-    const sourcePosition = {x: 500, y: Math.min(270, height * .36)};
-    const leftPositions = leftItems.map((item, index) => ({x: 165, y: 65 + index * ((Math.min(height - 220, 520) - 55) / Math.max(1, leftItems.length - 1 || 1))}));
-    const rightPositions = rightItems.map((item, index) => ({x: 835, y: 65 + index * ((Math.min(height - 220, 520) - 55) / Math.max(1, rightItems.length - 1 || 1))}));
-    leftPositions.forEach(position => curve(svg, {x: position.x + 90, y: position.y}, {x: sourcePosition.x - 135, y: sourcePosition.y}, "profile", 1));
-    rightPositions.forEach(position => curve(svg, {x: sourcePosition.x + 135, y: sourcePosition.y}, {x: position.x - 90, y: position.y}, "profile", 1));
+    const sourcePosition = {x: 500, y: profileHeight / 2};
+    const positions = (items, x) => items.map((item, i) => ({x, w: nodeWidth(item.label, 145, 210), y: items.length === 1 ? profileHeight / 2 : 45 + i * (profileHeight - 90) / (items.length - 1)}));
+    const leftPositions = positions(leftItems, 165);
+    const rightPositions = positions(rightItems, 835);
+    leftPositions.forEach(position => curve(svg, {x: position.x + position.w / 2, y: position.y}, {x: sourcePosition.x - 140, y: sourcePosition.y}, "profile", 1));
+    rightPositions.forEach(position => curve(svg, {x: sourcePosition.x + 140, y: sourcePosition.y}, {x: position.x - position.w / 2, y: position.y}, "profile", 1));
     drawNode(svg, {id: source.id}, sourcePosition.x, sourcePosition.y, {
       kind: "source", width: 280, height: 88, maxLines: 3, label: sourceTitle(source), title: `${source.title} (${source.year})`,
     });
@@ -538,9 +597,10 @@
       }
       render();
     };
-    leftItems.forEach((item, index) => drawNode(svg, item, leftPositions[index].x, leftPositions[index].y, {label: item.label, minWidth: 145, maxWidth: 210, onSelect: facetSelect, title: item.label}));
-    rightItems.forEach((item, index) => drawNode(svg, item, rightPositions[index].x, rightPositions[index].y, {label: item.label, minWidth: 145, maxWidth: 210, onSelect: facetSelect, title: item.label}));
-    let y = Math.max(565, sourcePosition.y + 240);
+    const drawFacets = (items, coords) => items.forEach((item, i) => drawNode(svg, item, coords[i].x, coords[i].y, {label: item.label, width: coords[i].w, kind: item.kind, onSelect: facetSelect, title: item.label}));
+    drawFacets(leftItems, leftPositions);
+    drawFacets(rightItems, rightPositions);
+    let y = profileHeight + 53;
     claims.forEach((claim, index) => {
       const view = claimView(claim);
       if (index) addSvg(svg, "line", {x1: 120, x2: 880, y1: y - 30, y2: y - 30, stroke: "var(--border)"});
@@ -564,7 +624,7 @@
       evidence.textContent = isChinese()
         ? `${mappedLabel("evidence", claim.evidence_type)} · ${t("confidence")}：${mappedLabel("confidence", claim.confidence)}`
         : `${mappedLabel("evidence", claim.evidence_type)} · ${mappedLabel("confidence", claim.confidence)} ${t("confidence")}`;
-      y += 125;
+      y += 92;
     });
     els.graphTitle.textContent = t("source_graph");
     els.graphSubtitle.textContent = `${source.bibliographic.author_short || source.citation_key}, ${source.year}`;
@@ -582,7 +642,7 @@
   function renderDetail(source) {
     if (!source) {
       const fieldPointer = fieldPapers.length
-        ? `<p class="overview-help">${escapeHTML(t("field_library_pointer", {count: fieldPapers.length.toLocaleString(locale())}))} <a href="#fieldLibraryPanel">${escapeHTML(t("jump_field_library"))}&nbsp;↓</a></p>` : "";
+        ? `<p class="overview-help">${escapeHTML(t("field_library_pointer", {count: fieldPapers.length.toLocaleString(locale())}))} <a href="#fieldLibraryPanel">${escapeHTML(t("jump_field_library"))}</a></p>` : "";
       els.detailBody.innerHTML = `<h3>${escapeHTML(t("how_to_read"))}</h3><p class="overview-help">${escapeHTML(t("how_to_read_body"))}</p>${fieldPointer}
         <h3>${escapeHTML(t("evidence_classes"))}</h3><div class="legend">
           <div class="legend-row"><span class="dot reported"></span><strong>${escapeHTML(t("reported"))}</strong><span>${escapeHTML(t("reported_definition"))}</span></div>
@@ -675,7 +735,6 @@
     const sources = filteredSources();
     if (state.selectedSource && !sources.some(source => source.id === state.selectedSource)) state.selectedSource = null;
     const selected = state.selectedSource ? sourceById.get(state.selectedSource) : null;
-    renderStats(sources);
     renderSourceList(sources);
     renderActiveFilters();
     renderConceptFocus();
@@ -684,18 +743,23 @@
     renderLibrary();
     if (selected) renderSourceGraph(selected);
     else renderOverview(sources);
+    updateGraphHint();
   }
 
-  function reset() {
+  function clearFilters() {
     [els.searchInput, els.domainFilter, els.poleFilter, els.collectionFilter, els.compartmentFilter, els.topicFilter, els.siteFilter, els.yearFilter, els.evidenceFilter].forEach(control => { control.value = ""; });
     state.selectedSource = null;
     state.conceptFocus = null;
+  }
+
+  function reset() {
+    clearFilters();
     render();
   }
 
   function renderLibrary() {
     const collection = els.libraryCollection.value || "scs-cold-seeps";
-    const library = data.cold_seep_libraries?.[collection] || data.cold_seep_library || {papers: []};
+    const library = data.cold_seep_libraries?.[collection] || {papers: []};
     const prefix = collection === "global-cold-seeps" ? "global-cold-seep" : "cold-seep";
     els.libraryTitle.textContent = taxonomyLabel("collections", collection);
     els.libraryDownload.href = `${prefix}-literature.csv`;
@@ -716,17 +780,17 @@
     els.libraryCount.textContent = t("library_count", {count: papers.length, total: library.papers.length});
     els.libraryRows.innerHTML = papers.length ? papers.map(paper => {
       const review = paper.review || {status: "awaiting_source_review"};
-      const curated = review.status === "curated" ? data.sources.find(source => source.doi.toLowerCase() === paper.doi.toLowerCase()) : null;
+      const curated = review.status === "curated" ? sourceByDoi.get(paper.doi.toLowerCase()) : null;
       const reason = isChinese() ? review.reason_zh || "" : review.reason || "";
       const access = curated ? `<div class="library-meta">${escapeHTML(t((review.access_level || curated.curation.access_level || "").includes("full_text") ? "access_full_text_extracts" : "access_abstract"))}</div>` : "";
       const reviewContent = curated ? `<button class="button" data-library-source="${escapeHTML(curated.id)}">${escapeHTML(t("view_evidence"))}</button>${access}` : `<span class="library-pending">${escapeHTML(t("review_" + review.status))}</span>${reason ? `<div class="library-meta">${escapeHTML(reason)}</div>` : ""}`;
       return `<tr><td>${paper.publication_date || paper.year}${paper.publication_stage === "preprint" ? `<br><span class="tag">${escapeHTML(t("preprint"))}</span>` : ""}</td><td><a href="${escapeHTML(paper.url)}" target="_blank" rel="noopener" lang="en">${escapeHTML(paper.title)}</a><div class="library-meta" lang="en">${escapeHTML(paper.authors[0] || "")} ${paper.authors.length > 1 ? "et al." : ""} · ${escapeHTML(paper.journal)}<br>${escapeHTML(paper.doi)}</div></td><td>${paper.compartments.map(id => escapeHTML(taxonomyLabel("compartments", id))).join("<br>") || "—"}</td><td>${paper.topics.map(id => `<span class="tag">${escapeHTML(taxonomyLabel("topics", id))}</span>`).join(" ")}</td><td>${reviewContent}</td></tr>`;
     }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
     els.libraryRows.querySelectorAll("[data-library-source]").forEach(button => button.addEventListener("click", () => {
-      reset();
+      clearFilters();
       state.selectedSource = button.dataset.librarySource;
       render();
-      document.querySelector(".detail").scrollIntoView({behavior: "smooth", block: "start"});
+      jump(els.detailBody.closest(".detail"));
     }));
   }
 
@@ -736,7 +800,6 @@
       els.fieldLibraryJump.hidden = true;
       return;
     }
-    els.fieldLibraryJumpCount.textContent = fieldPapers.length.toLocaleString(locale());
     const field = fieldLibrary.fields.find(item => item.id === els.fieldLibraryField.value) || fieldLibrary.fields[0];
     els.fieldLibraryField.value = field.id;
     replaceOptions(els.fieldLibraryFacet, [[t("all_facets"), ""], ...field.facets.map(id => [facetName(id), id])]);
@@ -780,10 +843,10 @@
         + `<td class="numeric">${row.citations ?? "—"}${row.local ? `<div class="library-meta">${escapeHTML(t("field_library_local", {count: row.local}))}</div>` : ""}</td><td>${statusContent}</td></tr>`;
     }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
     els.fieldLibraryRows.querySelectorAll("[data-field-source]").forEach(button => button.addEventListener("click", () => {
-      reset();
+      clearFilters();
       state.selectedSource = button.dataset.fieldSource;
       render();
-      document.querySelector(".detail").scrollIntoView({behavior: "smooth", block: "start"});
+      jump(els.detailBody.closest(".detail"));
     }));
   }
 
@@ -882,18 +945,37 @@
   function selectCommandSource(index) {
     const source = state.commandMatches[index];
     if (!source) return;
-    [els.searchInput, els.domainFilter, els.poleFilter, els.collectionFilter, els.compartmentFilter, els.topicFilter, els.siteFilter, els.yearFilter, els.evidenceFilter].forEach(control => { control.value = ""; });
-    state.conceptFocus = null;
+    clearFilters();
     state.selectedSource = source.id;
     closeCommand();
     render();
-    document.querySelector(`[data-source-id="${CSS.escape(source.id)}"]`)?.scrollIntoView({block: "nearest"});
-    if (window.matchMedia("(max-width: 1260px)").matches) document.querySelector(".detail").scrollIntoView({behavior: "smooth", block: "start"});
+    jump(els.detailBody.closest(".detail"));
   }
 
   applyTheme(root.dataset.theme || "dark", {persist: false});
   applyStaticTranslations();
   populateControls();
+  renderStats();
+  globe = window.mountAtlasGlobe({
+    mask: data.land_mask, translate: t,
+    countFor: view => data.sources.filter(source => (!view.pole || sourceScopes(source).includes(view.pole))
+      && (!view.collection || (source.collections || [source.collection]).includes(view.collection))).length.toLocaleString(locale()),
+    openView: view => {
+      clearFilters();
+      els.collectionFilter.value = view.collection || "";
+      els.poleFilter.value = view.pole || "";
+      if (view.collection) els.libraryCollection.value = view.collection;
+      const url = new URL(location.href);
+      for (const param of ["source", "field", "command", "q", "collection", "pole"]) url.searchParams.delete(param);
+      if (view.collection) url.searchParams.set("collection", view.collection);
+      if (view.pole) url.searchParams.set("pole", view.pole);
+      url.hash = "#explorer";
+      history.replaceState(null, "", url);
+      render();
+      syncFieldLibrary();
+      jump(els.explorer, {focus: true});
+    },
+  });
 
   themeButtons.forEach(button => button.addEventListener("click", () => applyTheme(button.dataset.themeChoice)));
   languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.languageChoice)));
@@ -921,12 +1003,8 @@
   els.clearAllFilters.addEventListener("click", reset);
   els.overviewButton.addEventListener("click", () => { state.selectedSource = null; render(); });
   els.conceptFocus.querySelector("button").addEventListener("click", () => { state.conceptFocus = null; state.selectedSource = null; render(); });
-  els.brandHome.addEventListener("click", event => {
-    event.preventDefault();
-    reset();
-    window.scrollTo({top: 0, behavior: "smooth"});
-  });
   els.openCommand.addEventListener("click", openCommand);
+  els.openSiteSearch.addEventListener("click", openCommand);
   els.commandScrim.addEventListener("click", closeCommand);
   els.commandInput.addEventListener("input", () => { state.commandIndex = 0; renderCommand(); });
   els.commandInput.addEventListener("keydown", event => {
@@ -935,6 +1013,15 @@
     if (event.key === "Enter") { event.preventDefault(); selectCommandSource(state.commandIndex); }
   });
   document.addEventListener("keydown", event => {
+    if (event.key === "Tab" && state.commandOpen) {
+      const controls = [...els.commandDialog.querySelectorAll("input, button:not([disabled])")];
+      const first = controls[0], last = controls.at(-1);
+      const wrap = event.shiftKey ? document.activeElement === first : document.activeElement === last;
+      if (wrap) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
+    }
     if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
       event.preventDefault();
       if (!state.commandOpen) openCommand();
@@ -953,17 +1040,37 @@
   const startupSource = startupParameters.get("source");
   const startupCollection = startupParameters.get("collection");
   if ((data.taxonomy?.collections || []).some(item => item.id === startupCollection)) els.collectionFilter.value = startupCollection;
+  const startupPole = startupParameters.get("pole");
+  if ([...els.poleFilter.options].some(option => option.value === startupPole)) els.poleFilter.value = startupPole;
   if (["scs-cold-seeps", "global-cold-seeps"].includes(startupCollection)) els.libraryCollection.value = startupCollection;
+  const startupView = {"scs-cold-seeps": "scs", "global-cold-seeps": "global"}[startupCollection] || {Arctic: "arctic", Antarctic: "antarctic"}[startupPole];
+  if (startupView) globe.setView(startupView, {animate: false});
   if (startupSource && sourceById.has(startupSource)) state.selectedSource = startupSource;
   const startupField = startupParameters.get("field");
   const startupFieldEntry = fieldLibrary.fields.find(field => field.id === startupField) || fieldLibrary.fields.find(field => field.collection === startupCollection);
   if (startupFieldEntry) els.fieldLibraryField.value = startupFieldEntry.id;
   render();
   renderFieldLibrary();
-  // A ?field= link asks for that field's library, so open the page there rather than at the graph.
-  if (!state.selectedSource && (fieldLibrary.fields.some(field => field.id === startupField) || location.hash === "#fieldLibraryPanel")) {
-    requestAnimationFrame(() => els.fieldLibraryPanel.scrollIntoView({block: "start"}));
-  }
+  // Shared links still reach their workbench or library directly, bypassing the intro.
+  const anchor = document.getElementById(location.hash.slice(1));
+  const destination = state.selectedSource ? els.detailBody.closest(".detail")
+    : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
+      : (els.collectionFilter.value || els.poleFilter.value) ? els.explorer : null);
+  if (destination) requestAnimationFrame(() => jump(destination, {smooth: false}));
+  const nav = [...document.querySelectorAll(".site-nav a")].map(link => [link, document.getElementById(link.hash.slice(1))]);
+  let navFrame = 0;
+  const markChapter = () => {
+    navFrame = 0;
+    const limit = document.querySelector(".site-header").clientHeight + 82;
+    const active = nav.filter(([, section]) => section.getBoundingClientRect().top <= limit).at(-1) || nav[0];
+    nav.forEach(([link]) => { if (link === active[0]) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current"); });
+  };
+  const scheduleChapter = () => { if (!navFrame) navFrame = requestAnimationFrame(markChapter); };
+  addEventListener("scroll", scheduleChapter, {passive: true});
+  addEventListener("resize", scheduleChapter, {passive: true});
+  if (typeof ResizeObserver === "function") new ResizeObserver(updateGraphHint).observe(graphViewport);
+  else addEventListener("resize", updateGraphHint);
+  scheduleChapter();
   if (startupParameters.get("command") === "1") {
     openCommand();
     const startupQuery = startupParameters.get("q");

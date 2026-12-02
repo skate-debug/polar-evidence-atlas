@@ -4,8 +4,8 @@ import argparse
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlparse
-from playwright.sync_api import sync_playwright
+from urllib.parse import quote, urljoin, urlparse
+from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -20,6 +20,7 @@ def main():
         inventory_path = ROOT / "data/public/cold_seep_candidates.json"
     inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
     sources = json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8"))
+    field_library = json.loads((ROOT / "data/field_library.json").read_text(encoding="utf-8"))
     seep_count = sum(source.get("collection") == "scs-cold-seeps" for source in sources)
     review_counts = {}
     for item in json.loads((ROOT / "data/cold_seep_reviews.json").read_text(encoding="utf-8"))["reviews"]:
@@ -36,9 +37,44 @@ def main():
     with sync_playwright() as playwright:
         local = urlparse(args.url).hostname in {"localhost", "127.0.0.1", "::1"}
         browser = playwright.chromium.launch(executable_path=args.chrome, headless=True, args=["--no-proxy-server"] if local else [])
-        page = browser.new_page(viewport={"width": 1600, "height": 1050})
+        page = browser.new_page(viewport={"width": 1600, "height": 1050}, reduced_motion="reduce")
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
+        shots = ROOT / ".research-cache" / "qa"
+        shots.mkdir(parents=True, exist_ok=True)
+        page.goto(args.url + "?lang=en#intro", wait_until="networkidle")
+        assert "From polar ice" in page.locator("#atlasTitle").inner_text()
+        assert page.locator("#statSources").inner_text() == f"{len(sources):,}"
+        assert page.locator("#statCandidates").inner_text() == f"{len(field_library['records']):,}"
+        canvas = page.locator("#atlasGlobeCanvas")
+        earth = canvas.evaluate("node => node.toDataURL()")
+        assert len(earth) > 10_000
+        page.screenshot(path=str(shots / "intro-desktop.png"))
+        page.locator("[data-atlas-region='antarctic']").focus()
+        page.keyboard.press("Enter")
+        assert page.locator("[data-atlas-region='antarctic']").get_attribute("aria-pressed") == "true"
+        assert canvas.evaluate("node => node.toDataURL()") != earth
+        assert page.locator("#globeOpen").get_attribute("href").endswith("#explorer")
+        page.click("#globeOpen")
+        assert page.input_value("#poleFilter") == "Antarctic"
+        assert page.locator("#sourceList .source-card").count() > 0
+        assert "pole=Antarctic" in page.url
+        assert page.locator("#statSources").inner_text() == f"{len(sources):,}"
+        node = page.locator("#graphSvg .graph-node.domain").first
+        node.focus()
+        assert page.locator("#graphSvg.has-focus .graph-edge.is-related").count() > 0
+        page.keyboard.press("Enter")
+        assert page.input_value("#domainFilter")
+        assert page.locator(".graph-wrap").evaluate("el => document.activeElement === el")
+        page.goto(args.url + "?lang=zh-CN#intro", wait_until="networkidle")
+        assert "从极地冰层" in page.locator("#atlasTitle").inner_text()
+        page.click("[data-atlas-region='scs']")
+        assert page.locator("#globeRegionName").inner_text() == "南海"
+        assert str(seep_count) in page.locator("#globeRegionCaption").inner_text()
+        page.click("#globeOpen")
+        assert page.input_value("#collectionFilter") == "scs-cold-seeps"
+        assert page.locator("#sourceList .source-card").count() == seep_count
+
         page.goto(args.url + "?collection=scs-cold-seeps", wait_until="networkidle")
         page.wait_for_selector("#sourceList .source-card")
         assert page.title() == "Earth & Ocean Evidence Atlas"
@@ -114,27 +150,36 @@ def main():
         assert page.locator(".command-result").count() == 1
         page.keyboard.press("Enter")
         assert "硫化物" in page.locator(".detail-title").inner_text()
-        shots = ROOT / ".research-cache" / "qa"
-        shots.mkdir(parents=True, exist_ok=True)
-        page.evaluate("window.scrollTo(0, 0)")
-        page.wait_for_timeout(1500)
+        page.locator(".detail").scroll_into_view_if_needed()
         page.screenshot(path=str(shots / "desktop-source.png"), full_page=False)
         page.click("#resetFilters")
-        page.select_option("#collectionFilter", "scs-cold-seeps")
-        page.evaluate("window.scrollTo(0, 0)")
-        page.wait_for_timeout(700)
+        page.locator(".site-nav a[href='#explorer']").click()
         page.screenshot(path=str(shots / "desktop.png"), full_page=False)
+        source_id = quote(sources[0]["id"], safe="")
+        page.goto(urljoin(page.url, "polar-knowledge-graph.html") + f"?source={source_id}&lang=en", wait_until="networkidle")
+        assert "earth-ocean-evidence-atlas.html" in page.url and f"source={source_id}" in page.url
+        assert page.locator(".detail-title").inner_text() == sources[0]["title"]
+        expect(page.locator(".detail-title")).to_be_in_viewport()
+        page.goto(args.url + "?field=arctic-viruses&lang=en", wait_until="networkidle")
+        assert page.input_value("#fieldLibraryField") == "arctic-viruses"
+        assert page.locator("#fieldLibraryPanel").evaluate("el => el.getBoundingClientRect().top < innerHeight")
         page.set_viewport_size({"width": 390, "height": 844})
+        page.goto(args.url + "?lang=zh-CN#intro", wait_until="networkidle")
+        assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+        page.screenshot(path=str(shots / "intro-mobile.png"))
         page.goto(args.url + "?collection=scs-cold-seeps&lang=zh-CN", wait_until="networkidle")
         assert page.locator("#sourceList .source-card").count() == seep_count
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
+        assert page.locator("#graphScrollHint").is_visible()
+        page.click("[data-theme-choice='light']")
+        assert page.locator("html").get_attribute("data-scheme") == "light"
         page.screenshot(path=str(shots / "mobile.png"), full_page=False)
         page.goto(args.url + "?collection=global-cold-seeps&lang=en", wait_until="networkidle")
         assert page.locator("#sourceList .source-card").count() == global_count
         assert page.input_value("#libraryCollection") == "global-cold-seeps"
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
         assert not errors, errors
-        print(json.dumps({"desktop_and_mobile": "passed", "bilingual": "passed", "collection_compartment_filters": "passed", "international_collection_and_shared_dois": "passed", "arctic_voyage_profiles": "passed", "library_search": "passed", "command_search": "passed", "javascript_errors": errors}, ensure_ascii=False))
+        print(json.dumps({"desktop_and_mobile": "passed", "bilingual": "passed", "globe_and_graph_navigation": "passed", "legacy_and_deep_links": "passed", "collection_compartment_filters": "passed", "international_collection_and_shared_dois": "passed", "arctic_voyage_profiles": "passed", "library_search": "passed", "command_search": "passed", "javascript_errors": errors}, ensure_ascii=False))
         browser.close()
 
 

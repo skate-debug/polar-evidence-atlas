@@ -1,14 +1,14 @@
 # Earth & Ocean Evidence Atlas
 
-[Open the bilingual atlas / 打开双语图谱](https://skate-debug.github.io/polar-evidence-atlas/) · [South China Sea cold seeps / 南海冷泉](https://skate-debug.github.io/polar-evidence-atlas/?collection=scs-cold-seeps)
+[Atlas overview / 图谱概览](https://skate-debug.github.io/polar-evidence-atlas/#intro) · [Evidence explorer / 证据浏览器](https://skate-debug.github.io/polar-evidence-atlas/#explorer) · [Field literature / 领域文献](https://skate-debug.github.io/polar-evidence-atlas/#fieldLibraryPanel)
 
-[Cold seeps across regions / 全球冷泉比较](https://skate-debug.github.io/polar-evidence-atlas/?collection=global-cold-seeps) · [Discussion comparison guide / 讨论比较指南](article/cold-seep-discussion-comparisons.md)
+[South China Sea cold seeps / 南海冷泉](https://skate-debug.github.io/polar-evidence-atlas/?collection=scs-cold-seeps) · [Cold seeps across regions / 全球冷泉比较](https://skate-debug.github.io/polar-evidence-atlas/?collection=global-cold-seeps) · [Discussion comparison guide / 讨论比较指南](article/cold-seep-discussion-comparisons.md)
 
 [Sanya–Arctic voyage reading guide / 三亚至北极航次阅读指南](article/sanya-arctic-voyage-literature-guide.md) · [91-reference APA 7 reading set / 91 篇专题参考文献](references/arctic-voyage-apa7.md)
 
 [Field literature: recent works and classics / 领域文献：近期与经典](dist/field-literature-summary.md) · [Highly cited classics, APA 7 / 高被引经典文献](references/field-classics-apa7.md)
 
-Formerly **Polar Evidence Atlas**. The broader name covers the new South China Sea cold-seep collection alongside the original polar research. The existing repository URL and legacy explorer file remain available.
+Formerly **Polar Evidence Atlas**. The geographic overview leads into a bilingual evidence explorer and separate literature inventories. The legacy explorer URL forwards to the same site, preserving query and anchor links.
 
 An updateable, citation-first knowledge graph for:
 
@@ -35,7 +35,7 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `data/public/candidate_archive.json` — abstract-free public archive of retired candidates, preserved for provenance and stable review-ledger joins.
 - `data/i18n.zh-CN.json` — coverage-tracked Simplified-Chinese reading translations for the interface, concepts, evidence profiles, and atomic claims. English source records remain canonical for citation.
 - `article/polar-earth-systems-introduction.md` — a citation-keyed article opening on polar geography, geology, geochemistry, nutrients, and circulation.
-- `dist/polar-knowledge-graph.html` — a self-contained bilingual English/Chinese literature and graph explorer with a ThreeUI-inspired catalog shell, responsive evidence inspector, command search, active-filter chips, a two-tier field-literature panel, and light/dark/system themes.
+- `dist/earth-ocean-evidence-atlas.html` — the single portable bilingual site, with an interactive globe, evidence pathways, source profiles, and the literature libraries. Download this file to open the explorer offline. `dist/polar-knowledge-graph.html` is a small compatibility redirect.
 - `dist/nodes.csv`, `dist/edges.csv`, `dist/graph.graphml`, and `dist/kg.jsonld` — interoperable exports for Gephi, Cytoscape, Neo4j import workflows, and linked-data tools.
 - `references/polar-kg.bib` — BibTeX generated from DOI metadata and curated fallbacks.
 - `config/collections.json` — bilingual collection, compartment, topic, and site taxonomy.
@@ -115,25 +115,33 @@ The full-text queue accounts for the whole DOI inventory without implying univer
 - **Excluded or merged:** meeting abstracts, magazine news, proceedings series and supplementary-material records are excluded (2,873 field matches). Preprints merge into their version of record when Crossref links one, and duplicate titles are merged (2,142 merges); 1,401 preprints without a listed journal version remain, labelled as preprints. Three citation counts inflated by mis-matched references are documented in [`config/field_literature.json`](config/field_literature.json) and do not count towards any floor.
 - **Limits:** 156 bounded queries cannot find everything, and lexical screens admit some off-topic records. Crossref counts run lower than Scopus or Google Scholar, and are used only for ranking within a field.
 
-Browse the libraries in the explorer's field-literature panel, the [summary with ranked classics, foundations and query logs](dist/field-literature-summary.md), the [full CSV](dist/field-literature.csv) or the [APA 7 list of classics and foundations](references/field-classics-apa7.md). In the explorer, the **Field literature** button at the top jumps to the panel, the field links in the table above open it directly, and each field opens with its classics in rank order. Field-library records are candidates for source review. They never become claims or graph edges automatically.
+Browse the libraries through **Literature** in the site navigation, the [summary with ranked classics, foundations and query logs](dist/field-literature-summary.md), the [full CSV](dist/field-literature.csv) or the [APA 7 list of classics and foundations](references/field-classics-apa7.md). The field links above open the corresponding library directly, with its classics in rank order. Field-library records are candidates for source review. They never become claims or graph edges automatically.
 
-## Quick start
+## Preview or rebuild the website
 
 ```bash
-make all
-open index.html
+make build
+open dist/earth-ocean-evidence-atlas.html
 ```
 
 Or serve the exports locally:
 
 ```bash
 make serve
-# http://localhost:8000/dist/polar-knowledge-graph.html
+# http://localhost:8000/#intro
 ```
 
-Only Python's standard library is required.
+Only Python's standard library is required for the build. `make build` packages existing evidence and discovery snapshots; it does not retrieve, review, or add papers. Run `make all public-check translation-check` for the complete offline build and checks.
 
-The explorer borrows interface ideas from the MIT-licensed [ThreeUI Community](https://github.com/MengTo/threeui)—especially its compact catalog rail, contextual command search, active controls, restrained surfaces, and theme selector—while retaining this repository's dependency-free HTML, CSS, and JavaScript implementation. No ThreeUI runtime code or bundled media assets are included.
+The globe provides regional orientation, not cruise tracks or station coordinates. Its region buttons open the corresponding evidence filters. At the workbench, focus or hover a graph node to see its leading links; activate it to filter. Curated papers, checked claims, and field-library DOIs are counted separately.
+
+### Where to make changes
+
+- `web/`: HTML template, shared stylesheet, evidence interactions and the geographic scene. `scripts/build.py` inlines these with the public data into one portable page.
+- `data/`, `config/` and `schema/`: canonical study records, classification and validation rules. The generated interface strings in `data/i18n.zh-CN.json` come from `scripts/update_zh_translations.py`.
+- `article/`, `references/` and `dist/`: reading guides, citation exports and generated site/graph artifacts. Edit source files, not the generated HTML.
+
+The atlas credits the original catalog interaction patterns to [ThreeUI Community](https://github.com/MengTo/threeui) and the globe basemap to [Natural Earth](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/). No framework, web fonts, or remote map service is needed.
 
 ## Update workflow
 

@@ -354,6 +354,50 @@ UI_ZH.update({
     "field_library_summary": "领域概览 ↗", "field_library_classics": "经典文献 APA 7 ↗", "field_library_full_text": "全文核查 ↗",
 })
 
+# Public navigation and geographic overview. Only UI copy changes here.
+UI_EN.update({
+    "skip_explorer": "Skip to evidence explorer", "site_nav": "Atlas sections",
+    "nav_intro": "Overview", "nav_evidence": "Evidence", "nav_literature": "Literature", "nav_project": "Project",
+    "intro_kicker": "Polar science and cold seeps", "intro_title_a": "From polar ice", "intro_title_b": "to the deep ocean.",
+    "intro_summary": "Explore microbial life, ocean circulation, and seafloor geochemistry. Follow each curated finding back to the study, the sample, and the limits of the evidence.",
+    "intro_explore": "Explore evidence", "intro_library": "Browse literature", "intro_claims": "Evidence claims", "intro_fields": "Research fields", "intro_discovery": "Field-library DOIs",
+    "matching_papers": "{count} matching", "field_library_pointer": "The field library contains {count} DOI records. Most are discovery records awaiting review, not checked evidence.",
+    "globe_kicker": "Geographic index", "globe_views": "Geographic views", "globe_open": "View evidence",
+    "globe_note": "Regional orientation; markers do not show sampling stations.", "globe_scope": "{count} curated papers in this view",
+    "region_world": "World", "region_arctic": "Arctic", "region_antarctic": "Antarctic", "region_scs": "South China Sea", "region_global": "Global seeps",
+    "map_gulf": "Gulf of Mexico", "map_costa_rica": "Costa Rica margin", "map_ne_pacific": "NE Pacific margin", "globe_credit": "Basemap: Natural Earth",
+    "explorer_kicker": "Research workbench", "explorer_title": "Evidence explorer", "explorer_summary": "Filter the curated corpus, then open a paper to inspect its methods, findings, and citation limits.",
+    "jump_seep_library": "Cold-seep library", "graph_structure": "Evidence pathways", "graph_structure_subtitle": "Leading connections in the filtered evidence.",
+    "graph_description": "Interactive links between regions, research areas, and study concepts. Select a node to filter the curated corpus.",
+    "graph_note_overview": "The graph shows leading links; wider lines mean more matching papers. Hover or focus a node to trace its links. Select it to filter. A paper may appear in more than one category.",
+    "graph_scroll_hint": "Scroll sideways to see all columns.", "layer_facet": "Study facet", "source_count": "{count} papers",
+    "project_title": "Read, cite, and reuse.", "project_summary": "The evidence, classification rules, and exports live in the same public repository. Discovery records are distinct from checked evidence.",
+    "project_read": "Reading guides", "project_data": "Data downloads", "project_source": "Project source", "project_repo": "GitHub repository", "project_contribute": "Contributing guide", "project_voyages": "Arctic voyage guide",
+    "download_inventory": "Download inventory", "download_field_library": "Download field library", "apa_references": "APA 7 references", "review_ledger": "Review ledger",
+    "profile_export": "Evidence profiles", "discussion_guide": "Discussion comparisons", "field_library_summary": "Field summary", "field_library_classics": "Classics, APA 7", "field_library_full_text": "Full-text reviews",
+})
+UI_ZH.update({
+    "skip_explorer": "跳转至证据浏览器", "site_nav": "图谱栏目",
+    "nav_intro": "概览", "nav_evidence": "证据", "nav_literature": "文献", "nav_project": "项目",
+    "intro_kicker": "极地科学与冷泉研究", "intro_title_a": "从极地冰层", "intro_title_b": "到深海",
+    "intro_summary": "探索微生物多样性、海洋环流与海底地球化学。每条精选结论均可追溯到原始研究、样品范围和证据局限。",
+    "intro_explore": "浏览证据", "intro_library": "查阅文献", "intro_claims": "证据论断", "intro_fields": "研究领域", "intro_discovery": "领域文献库 DOI",
+    "matching_papers": "符合条件：{count} 篇", "field_library_pointer": "领域文献库共收录 {count} 条 DOI 记录，多数是待核查的检索记录，并非已核查的证据。",
+    "globe_kicker": "地理索引", "globe_views": "地理视图", "globe_open": "查看证据",
+    "globe_note": "标记仅指示大致区域，不代表实际采样站位。", "globe_scope": "此视图包含 {count} 篇精选文献",
+    "region_world": "全球概览", "region_arctic": "北极", "region_antarctic": "南极", "region_scs": "南海", "region_global": "全球冷泉",
+    "map_gulf": "墨西哥湾", "map_costa_rica": "哥斯达黎加陆缘", "map_ne_pacific": "东北太平洋陆缘", "globe_credit": "底图：Natural Earth",
+    "explorer_kicker": "研究工作台", "explorer_title": "证据浏览器", "explorer_summary": "筛选精选文献，打开论文档案查看研究方法、主要发现及引用边界。",
+    "jump_seep_library": "冷泉文献目录", "graph_structure": "证据关联", "graph_structure_subtitle": "当前筛选条件下的主要证据关联。",
+    "graph_description": "区域、研究领域与研究要素之间的交互图。选择节点可筛选精选文献。",
+    "graph_note_overview": "图中仅展示主要关联。连线越粗，符合条件的文献越多。悬停或聚焦节点可查看相关连线，选择节点可筛选。一篇文献可归入多个类别。",
+    "graph_scroll_hint": "横向滚动以查看全部列。", "layer_facet": "研究要素", "source_count": "{count} 篇",
+    "project_title": "查阅、引用与复用", "project_summary": "证据档案、分类规则和导出文件统一保存在公开仓库。检索发现的文献记录与已核查的证据分开管理。",
+    "project_read": "阅读指南", "project_data": "数据下载", "project_source": "项目源码", "project_repo": "GitHub 仓库", "project_contribute": "参与贡献", "project_voyages": "北极航次文献指南",
+    "download_inventory": "下载文献目录", "download_field_library": "下载领域文献库", "apa_references": "APA 7 参考文献", "review_ledger": "核查记录",
+    "profile_export": "证据档案", "discussion_guide": "讨论比较指南", "field_library_summary": "领域概览", "field_library_classics": "经典文献（APA 7）", "field_library_full_text": "全文核查",
+})
+
 LABELS_ZH = {
     "domains": {
         "Antarctic prokaryotes": "南极原核生物",

@@ -17,6 +17,9 @@ DIST = ROOT / "dist"
 REFERENCES = ROOT / "references"
 TEMPLATE = ROOT / "web" / "template.html"
 APP = ROOT / "web" / "app.js"
+STYLES = ROOT / "web" / "atlas.css"
+GEOGRAPHY = ROOT / "web" / "geography.js"
+LAND_MASK = ROOT / "web" / "land-mask.json"
 ARTICLE = ROOT / "article" / "polar-earth-systems-introduction.md"
 
 
@@ -469,17 +472,32 @@ def main() -> int:
     (DIST / "kg.jsonld").write_text(json.dumps(jsonld, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     template = TEMPLATE.read_text(encoding="utf-8")
-    # The explorer embeds the columnar field library; graph.json stays a graph export.
-    compact = json.dumps({**payload, "field_library": compact_field_library(field_library)}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    if "/*__POLAR_KG_DATA__*/" not in template:
-        raise SystemExit("web/template.html is missing the data marker")
-    if "/*__POLAR_KG_APP__*/" not in template:
-        raise SystemExit("web/template.html is missing the app marker")
-    app = APP.read_text(encoding="utf-8").replace("</", "<\\/")
-    document = template.replace("/*__POLAR_KG_DATA__*/", f"window.POLAR_KG_DATA={compact};")
-    document = document.replace("/*__POLAR_KG_APP__*/", app)
-    (DIST / "polar-knowledge-graph.html").write_text(document, encoding="utf-8")
-    (DIST / "earth-ocean-evidence-atlas.html").write_text(document, encoding="utf-8")
+    # Keep the portable page self-contained without embedding graph exports twice.
+    browser_payload = {key: payload[key] for key in ("generated_at", "sources", "claims", "domains", "i18n", "taxonomy", "cold_seep_libraries")}
+    browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library))
+    compact = json.dumps(browser_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    replacements = {
+        "/*__ATLAS_STYLES__*/": STYLES.read_text(encoding="utf-8"),
+        "/*__POLAR_KG_DATA__*/": f"window.POLAR_KG_DATA={compact};",
+        "/*__ATLAS_GEOGRAPHY__*/": GEOGRAPHY.read_text(encoding="utf-8"),
+        "/*__POLAR_KG_APP__*/": APP.read_text(encoding="utf-8"),
+    }
+    for marker, value in replacements.items():
+        if template.count(marker) != 1:
+            raise SystemExit(f"Expected one {marker} in web/template.html")
+        template = template.replace(marker, value.rstrip())
+    target = "earth-ocean-evidence-atlas.html"
+    (DIST / target).write_text(template, encoding="utf-8")
+    (DIST / "polar-knowledge-graph.html").write_text(f'''<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earth &amp; Ocean Evidence Atlas</title>
+<link rel="canonical" href="{target}">
+<script>location.replace("{target}" + location.search + location.hash);</script>
+<p><a href="{target}">Open the Earth &amp; Ocean Evidence Atlas / 打开地球与海洋证据图谱</a></p>
+</html>
+''', encoding="utf-8")
     print(f"Built {len(nodes)} nodes, {len(edges)} edges, {len(bib_records)} references, and the explorer.")
     return 0
 
