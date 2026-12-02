@@ -1202,7 +1202,7 @@ Evidence locator / 证据位置：Utrecht University repository abstract: design
 
 斯瓦尔巴峡湾海底地下水排放与一处冷泉的大型底栖动物
 
-Schramm, J., Hong, W., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
+Schramm, J., Hong, W.-L., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
 
 **Study scope / 研究范围**: Three Svalbard fjord submarine-groundwater sites and one Svalbard shelf cold seep, at about 40–117 m.
 
@@ -1519,6 +1519,42 @@ Evidence locator / 证据位置：Results, Community Composition and Spatial Het
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12912882/) · `src:fl-rio-grande-cone-deep-seep-communities` · Regional comparison / 区域比较
 
 Data accessions / 数据登录号：PRJNA1266721
+
+## Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal
+
+孟加拉湾克里希纳–戈达瓦里盆地冷泉丘凹地及海床水合物迹象
+
+Raj, V. B. S., Lal, M. A. S., Ramesh, S., Ramesh, N. R., Gullapalli, S., Peketi, A., Gowri, R. S., Deepak, V., Vadivelan, A., & Ramakrishnan, B. (2026). Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal. *Scientific Reports, 16*(1), Article 24593. https://doi.org/10.1038/s41598-026-54088-w
+
+**Study scope / 研究范围**: An active seep and nearby mound and pockmark at about 1,750 m water depth in the Krishna–Godavari Basin, Bay of Bengal.
+
+孟加拉湾克里希纳–戈达瓦里盆地约 1,750 米水深处的活跃冷泉及邻近丘体与麻坑。
+
+**Design / 研究设计**: Co-register AUV bathymetry, sonar backscatter and sub-bottom profiles with optical observations and near-bottom methane readings.
+
+将自主水下航行器的测深、声呐背散射及浅地层剖面，与光学观察和近底层甲烷读数配准对照。
+
+**Finding / 发现**: At the mound rim the imagery resolved an exposed white layer about 0.65 m thick. Together with acoustic reflectivity and local stability conditions, the authors interpreted the feature as near-seafloor gas hydrate.
+
+在丘缘，影像辨识到一层约 0.65 米厚的白色露头。结合声学反射与当地稳定条件，作者将其解释为近海床气体水合物。
+
+**Citation limits / 引用边界**: The white material was interpreted as hydrate from co-registered observations and stability conditions, not chemically identified by sampling the layer. The methane anomaly exceeds the sensor's calibration range and is qualitative. No microbial composition or methane flux was measured.
+
+白色物质根据配准观测和稳定条件解释为水合物，未通过取样进行化学鉴定。甲烷异常超出传感器校准范围，只作定性解释；未测微生物组成或甲烷通量。
+
+**Discussion use / 讨论用途**: Cite as a Bay of Bengal comparison for matching seep morphology, imaging and bottom-water observations in a single survey.
+
+可用作孟加拉湾对照，说明如何在同一航次结合冷泉地貌、影像及底层水观测。
+
+Sampling time / 采样时间：ORV Sagar Nidhi cruise 184; the Methods identify the cruise by number. Sagar Nidhi 号第 184 航次；方法部分以编号标识该航次。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Data and methods, Data acquisition and processing; Results, Evidence from visual data, Figures 2, 4 and 5a.
+
+数据与方法：数据获取与处理；结果：视觉证据，图 2、4、5a。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-026-54088-w) · `src:fl-krishna-godavari-seep-hydrate-interface` · Regional comparison / 区域比较
 
 ## Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea
 
@@ -4808,7 +4844,7 @@ OpenAlex 摘要：陆坡和北极陆架很可能正在分解，以及向大气�
 
 北冰洋汞与甲基汞的质量收支
 
-Soerensen, A. L., Jacob, D. J., Schartup, A. T., Fisher, J. A., Lehnherr, I., St. Louis, V. L., Heimbürger, L., Sonke, J. E., Krabbenhoft, D. P., & Sunderland, E. M. (2016). A mass budget for mercury and methylmercury in the Arctic Ocean. *Global Biogeochemical Cycles, 30*(4), 560–575. https://doi.org/10.1002/2015gb005280
+Soerensen, A. L., Jacob, D. J., Schartup, A. T., Fisher, J. A., Lehnherr, I., St. Louis, V. L., Heimbürger, L.-E., Sonke, J. E., Krabbenhoft, D. P., & Sunderland, E. M. (2016). A mass budget for mercury and methylmercury in the Arctic Ocean. *Global Biogeochemical Cycles, 30*(4), 560–575. https://doi.org/10.1002/2015gb005280
 
 **Study scope / 研究范围**: Arctic Ocean water column, using observations available since 2004; not a cold-seep survey.
 

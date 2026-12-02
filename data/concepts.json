@@ -46,6 +46,20 @@
     "broader": "region:arctic-ocean"
   },
   {
+    "id": "region:barents-sea-opening",
+    "type": "Region",
+    "label": "Barents Sea Opening",
+    "description": "Atlantic gateway to the Barents Sea between mainland Norway and the Svalbard region.",
+    "broader": "pole:arctic"
+  },
+  {
+    "id": "region:northern-bering-sea",
+    "type": "Region",
+    "label": "Northern Bering Sea",
+    "description": "The Pacific shelf south of the Bering Strait, including the Distributed Biological Observatory sites near St. Lawrence Island.",
+    "broader": "pole:arctic"
+  },
+  {
     "id": "region:west-spitsbergen-current",
     "type": "WaterMass",
     "label": "West Spitsbergen Current",
@@ -1007,6 +1021,12 @@
     "description": "Tracing substrate assimilation using isotopically labeled material."
   },
   {
+    "id": "method:compound-specific-isotopes",
+    "type": "Method",
+    "label": "Compound-specific stable isotope analysis",
+    "description": "Measures stable isotope ratios in individual chemical compounds such as amino acids, rather than bulk material."
+  },
+  {
     "id": "method:flow-cytometry",
     "type": "Method",
     "label": "Flow cytometry",
@@ -1391,6 +1411,12 @@
     "description": "Land-derived glacier ice and its resident or entrained microbial community."
   },
   {
+    "id": "habitat:firn",
+    "type": "Habitat",
+    "label": "Firn",
+    "description": "Compacted, still porous snow on land ice, distinct from consolidated glacier ice and from sea ice."
+  },
+  {
     "id": "habitat:glacier-fed-freshwater",
     "type": "Habitat",
     "label": "Glacier-fed freshwater",
@@ -1401,6 +1427,12 @@
     "type": "Habitat",
     "label": "Fjord",
     "description": "Glacially carved coastal marine basin receiving terrestrial, glacial, and oceanic inputs."
+  },
+  {
+    "id": "process:phytoplankton-bloom-phenology",
+    "type": "Process",
+    "label": "Phytoplankton bloom phenology",
+    "description": "Timing of bloom development and decline, not necessarily a change in species composition."
   },
   {
     "id": "taxon:gammaproteobacteria",

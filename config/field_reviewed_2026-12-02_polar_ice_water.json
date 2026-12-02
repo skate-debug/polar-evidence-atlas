@@ -1,0 +1,55 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.1038/s41598-026-41468-5", "slug": "greenland-dark-ice-chytrids",
+      "title_zh": "格陵兰冰盖深色冰与冰尘穴的壶菌多样性及标记丰度",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:greenland"], "habitats": ["habitat:glacial-ice", "habitat:ice-cap-surface"],
+      "methods": ["method:q-pcr", "method:shotgun-metagenomics", "method:metatranscriptomics", "method:phylogenetics"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41598-026-41468-5",
+      "type": ["Supraglacial fungal marker diversity and seasonal qPCR survey", "冰川表面真菌标记多样性与季节性 qPCR 调查"],
+      "scope": ["Dark glacier ice, pigmented snow and cryoconite from several Greenland regions; the qPCR contrast uses central-west dark ice and cryoconite.", "格陵兰多个区域的深色冰、彩色雪与冰尘；qPCR 比较仅使用中西部深色冰和冰尘样品。"],
+      "time": ["Four Greenland campaigns in July or August in 2019–2023; the central-west qPCR comparison used the 2022 melt-season samples.", "2019–2023 年间在 7 月或 8 月开展四次格陵兰调查；中西部的 qPCR 比较采用 2022 年融冰季样品。"],
+      "design": ["Use environmental rRNA assemblies to compare fungal lineages across habitats and quantify target marker copies in five dark-ice and five cryoconite samples.", "以环境样品组装得到的 rRNA 序列比较不同生境的真菌谱系，并对五份深色冰和五份冰尘样品的目标标记进行定量。"],
+      "use": ["Cite for habitat-specific fungal marker distributions on glacial surfaces and for the sensitivity of lineage richness estimates to sequence thresholds.", "可用于引用冰川表面不同生境的真菌标记分布，并说明谱系丰富度估计对序列阈值的敏感性。"],
+      "limit": ["Marker copies per unit DNA are not fungal cell counts or infection rates. Sequence-defined lineages are not formally described species, and the datasets do not measure causal suppression of algal blooms.", "单位 DNA 的标记拷贝数不是菌体计数或感染率。按序列划分的谱系也并非正式描述的物种，数据不能证明真菌抑制藻华。"],
+      "findings": [
+        {"id": "dark-ice-chytrid-marker-copies", "object": "realm:eukaryota", "evidence": "reported",
+         "statement": ["In the central-west 2022 comparison, chytrid target copies per ng of extracted DNA ranged from 1.1 × 10³ to 1.4 × 10⁵ in dark ice and from 6.6 × 10² to 4.7 × 10³ in cryoconite.", "在中西部 2022 年样品对比中，每纳克所提取 DNA 的壶菌目标拷贝数在深色冰中为 1.1 × 10³ 至 1.4 × 10⁵，冰尘中为 6.6 × 10² 至 4.7 × 10³。"],
+         "basis": ["Study-specific quantitative PCR ranges normalized by extracted DNA, not by original sample volume or mass.", "该研究按所提取 DNA 归一化的 qPCR 范围，未按原样体积或质量归一化。"],
+         "locator": ["Methods, field sampling and qPCR; Results, Chytrid dynamics during the 2022 melting season, Figure 5a and Supplementary Table S15.", "方法：野外采样与 qPCR；结果：2022 年融冰季壶菌动态，图 5a 及补表 S15。"]},
+        {"id": "chytrid-lineage-thresholds", "object": "method:phylogenetics", "evidence": "inferred",
+         "statement": ["The environmental sequence comparison distinguished 63 or 81 potentially undescribed fungal lineages using 97% or 98% 18S identity cut-offs, respectively.", "用 97% 和 98% 的 18S 同一性阈值比较环境序列时，分别划分出 63 和 81 个可能尚未描述的真菌谱系。"],
+         "basis": ["Sequence-threshold analysis of environmental ribosomal assemblies; changing the threshold changes both grouping and novelty estimates.", "对环境核糖体序列组装进行阈值分析；改变阈值会同时改变分组和新颖性估计。"],
+         "locator": ["Results, Known and unknown species with a 97% cut-off; Discussion, Surface ice environments and chytrid diversity.", "结果：97% 阈值下的已知和未知类群；讨论：表层冰与壶菌多样性。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiag053", "slug": "vernadsky-coastal-plankton-summer-autumn",
+      "title_zh": "南极半岛西部夏秋转换期的浮游植物与浮游细菌动态",
+      "fields": ["antarctic-prokaryotes", "polar-eukaryotes", "polar-earth-system"],
+      "domains": ["Antarctic prokaryotes", "Polar eukaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:microscopy", "method:fluorescence-in-situ-hybridization", "method:amplicon-sequencing", "method:shotgun-metagenomics", "method:metatranscriptomics", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://academic.oup.com/femsec/article/102/6/fiag053/8692784",
+      "first_publication_date": "2026-05-25", "date_evidence_url": "https://academic.oup.com/femsec/article/102/6/fiag053/8692784",
+      "type": ["Coastal plankton time series with cell counts, environmental observations and omics subsets", "近岸浮游生物时间序列，结合细胞计数、环境观测与部分组学分析"],
+      "scope": ["Surface seawater at approximately 1 m depth near Akademik Vernadsky Station, Wilhelm Archipelago, western Antarctic Peninsula. Microbial sequencing covers the operational 0.22–10 µm size fraction.", "南极半岛西部威廉群岛韦尔纳茨基站附近约 1 米深表层海水；微生物测序针对操作定义下的 0.22–10 微米粒级。"],
+      "time": ["Ten sampling dates, 17 February through 10 April 2021, spanning austral summer to autumn.", "2021 年 2 月 17 日至 4 月 10 日共十次采样，跨越南半球夏秋转换期。"],
+      "design": ["Pair phytoplankton microscopy and group-specific bacterioplankton cell counting with profiles of marker genes, selected metagenomes and metatranscriptomes, and local hydrography.", "将浮游植物显微观察和浮游细菌类群特异性计数与标记基因、部分宏基因组和宏转录组及当地水文观测结合。"],
+      "use": ["Cite for a seasonal-transition example in which targeted bacterial cell counts and environmental conditions were tracked at the same Antarctic coastal station.", "可作为南极近岸季节转换案例，引用同一站点同步观测的目标细菌细胞计数与环境条件。"],
+      "limit": ["The coastal series spans one site and one short interval. Temporal associations and transcript abundances do not establish organism-specific degradation rates or prove phytoplankton caused the bacterial shift.", "近岸序列仅涵盖一个站点和一个短时间段。时间相关性和转录本丰度不能确定特定生物的降解速率，也不能证明浮游植物导致细菌群落变化。"],
+      "findings": [
+        {"id": "wilhelm-sar11-and-polaribacter-counts", "object": "realm:bacteria", "evidence": "reported",
+         "statement": ["Targeted cell counts reached about 40,000 SAR11 cells mL⁻¹ on 5 April. Polaribacter declined from about 28,000 to 11,000 cells mL⁻¹ between 24 March and 5 April.", "目标类群计数显示，4 月 5 日 SAR11 达约 40,000 个细胞 mL⁻¹；3 月 24 日至 4 月 5 日，Polaribacter 由约 28,000 降至 11,000 个细胞 mL⁻¹。"],
+         "basis": ["Group-specific CARD-FISH cell counts, distinct from proportions of marker reads or mapped transcripts.", "类群特异性 CARD-FISH 细胞计数，区别于标记读段比例或转录本比对丰度。"],
+         "locator": ["Methods, Sampling and Bacterioplankton cell enumeration; Results, bacterioplankton shift, Figure 2d–e.", "方法：采样与浮游细菌计数；结果：浮游细菌群落变化，图 2d–e。"]},
+        {"id": "vernadsky-coastal-freshening", "object": "driver:salinity", "evidence": "reported",
+         "statement": ["At the sampled site between 11 and 30 March, reported salinity fell from 32.3 to 30.0 and temperature from 1.4 °C to −0.7 °C. The authors interpreted the interval as a meltwater pulse.", "3 月 11–30 日，该站观测盐度从 32.3 降至 30.0，温度从 1.4 °C 降至 −0.7 °C；作者将该时段解释为一次融水脉冲。"],
+         "basis": ["Measured temperature and salinity at one site; the source of freshening is the authors' interpretation.", "单一站点实测温度及盐度；淡化来源为作者解释。"],
+         "locator": ["Methods, Physicochemical analysis; Results, Physical and chemical conditions, Figure S1a and Table S1.", "方法：理化分析；结果：理化条件，补图 S1a 与补表 S1。"]}
+      ]
+    }
+  ]
+}

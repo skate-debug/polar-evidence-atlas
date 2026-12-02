@@ -49,10 +49,13 @@ def main():
         assert not ('Antarctic' in item['title'] and 'Arctic' not in item['title'])
     assert author_text({'given': 'Cara C.M.', 'family': 'Manning'}) == 'Manning, C. C. M.'
     assert author_text({'given': 'Dong-Hun', 'family': 'Lee'}) == 'Lee, D.-H.'
+    assert author_text({'given': 'Jing‐Chun', 'family': 'Feng'}) == 'Feng, J.-C.'
     assert author_text({'name': 'the PROSPECTOMICS Consortium'}) == 'the PROSPECTOMICS Consortium'
     assert author_text({'collectiveName': 'Research Consortium'}) == 'Research Consortium'
     assert 'White and Barents Seas' in sentence_case('THE WHITE AND BARENTS SEAS')
     assert 'Laptev Sea' in sentence_case('MICROBES IN THE LAPTEV SEA')
+    assert sentence_case('Surface Gas Hydrates in the Krishna Godavari Basin, Bay of Bengal') == 'Surface gas hydrates in the Krishna Godavari Basin, Bay of Bengal'
+    assert '*Yoldiella* (Bivalvia, Protobranchia, Yoldiidae)' in sentence_case('A new species of the genus Yoldiella (Bivalvia, Protobranchia, Yoldiidae) from Haima')
     freya = metadata['10.1038/s41467-025-67165-x']
     assert len(freya['author']) == 9 and freya['author'][7]['literal']
     assert 'and {the Arctic Deep - Extreme24 consortium} and' in bibtex(sources['10.1038/s41467-025-67165-x'], freya)

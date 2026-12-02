@@ -1,10 +1,10 @@
 # Sanya–Arctic research context / 三亚至北极科考文献指南
 
-Updated 18 November 2026. Recent-literature window: **18 November 2021–18 November 2026**, based on first publication, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
+Reading set updated 2 December 2026. The dedicated voyage review used the first-publication window **18 November 2021–18 November 2026**, not sampling year. This is an evidence-led reading guide, not a reconstruction of an undocumented cruise track or a manuscript Results section.
 
-更新于 2026 年 11 月 18 日。近期文献窗口为 **2021 年 11 月 18 日至 2026 年 11 月 18 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
+阅读专题更新于 2026 年 12 月 2 日。航次专题核查的近期文献窗口为 **2021 年 11 月 18 日至 2026 年 11 月 18 日**，按首次发表而非采样年份计算。本指南用于组织证据与阅读，不重建缺乏记录的航迹，也不代写尚未提供数据的论文结果。
 
-[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [92 APA 7 references / 92 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
+[Detailed bilingual profiles / 双语证据档案](../dist/arctic-voyage-evidence-profiles.md) · [95 APA 7 references / 95 篇 APA 7 文献](../references/arctic-voyage-apa7.md) · [Review queue / 核查队列](../dist/arctic-voyage-review-summary.md)
 
 ## Verified voyage scope / 已核实的航次范围
 
@@ -32,9 +32,11 @@ Cao 等（2020）为两极水柱宏基因组比较提供了基线：来自 28 �
 | 16 November 2026 / 2026 年 11 月 16 日 | 26 | 480 |
 | 18 November 2026 / 2026 年 11 月 18 日 | 1 | 481 |
 
-The reading set contains **75 additions + 17 reused sources = 92 papers**. Among the 75 additions, 71 are within the five-year window; the other four are the bipolar seawater and Scott Inlet papers from 2020 and the Barents Sea and Kongsfjorden DMSP papers first published in November 2021. / 专题共 **92 篇：累计新增 75 篇，复用 17 篇**。新增中有 71 篇位于近五年窗口；另保留四篇较早基线，即 2020 年的两极海水及 Scott Inlet 研究，以及首次发表于 2021 年 11 月的巴伦支海研究和 Kongsfjorden 的 DMSP 研究。
+The reading set contains **75 dedicated reviews + 20 reused sources = 95 papers**. Among the 75 dedicated reviews, 71 are within the five-year window; the other four are the bipolar seawater and Scott Inlet studies from 2020 and the Barents Sea and Kongsfjorden DMSP papers first published in November 2021. / 专题共 **95 篇：专门核查 75 篇，复用 20 篇**。专门核查中有 71 篇位于近五年窗口；另保留四篇较早基线，即 2020 年的两极海水及 Scott Inlet 研究，以及首次发表于 2021 年 11 月的巴伦支海研究和 Kongsfjorden 的 DMSP 研究。
 
 The 1 December field review added [Salant et al. (2026)](https://doi.org/10.1371/journal.pone.0340414) as a reused comparison. It reports fatty-acid proportions in filtered Canadian Arctic seawater from the *Amundsen* in 2019 and 2021, not sea-ice metagenomes or a Sanya voyage result. / 12 月 1 日的领域核查将 Salant 等（2026）纳入复用比较：样品为 Amundsen 号 2019 和 2021 年航次的加拿大北极海水滤膜截留颗粒，不是海冰宏基因组或三亚航次成果。
+
+The expanded set reuses three additional full-text profiles: [ARCLIM-24-1 planktonic foraminifera](https://doi.org/10.1093/plankt/fbag064), [the Tromsø–Svalbard isotope transect](https://doi.org/10.1002/ece3.71080), and [the northern Bering Sea DBO cruises](https://doi.org/10.1371/journal.pone.0267586). These are Arctic-gateway comparators; none used samples from the Sanya voyage. / 扩充后的专题再复用三篇经全文核查的北极门户海域研究：ARCLIM-24-1 航次的浮游有孔虫、特罗姆瑟至斯瓦尔巴同位素断面，以及白令海北部分布式生物观测航次。三者均未使用三亚航次样品。
 
 ## Highlights from 16 November / 11 月 16 日批次重点
 

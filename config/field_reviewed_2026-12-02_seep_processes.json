@@ -1,0 +1,64 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.3389/fmicb.2020.01409", "slug": "jiaolong-f3-vertical-methane-cycling",
+      "title_zh": "蛟龙 F3 冷泉沉积物的垂向甲烷循环与古菌分层",
+      "fields": ["scs-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "poles": [],
+      "collection": "scs-cold-seeps", "regions": ["region:site-f-seep"], "habitats": ["habitat:seep-sediment"],
+      "methods": ["method:geochemistry", "method:amplicon-sequencing", "method:fluorescence-in-situ-hybridization", "method:laboratory-incubation"],
+      "accessions": ["PRJNA574743", "PRJNA574745"],
+      "compartments": ["sediment"], "topics": ["community", "methane", "sulfur", "geochemistry"], "sites": ["site-f"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01409/full",
+      "type": ["Sediment depth profiles with marker sequencing, cell imaging and potential process rates", "沉积物深度剖面，结合标记测序、细胞成像与潜在过程速率估算"],
+      "scope": ["Two 32 cm push cores beneath a black microbial mat at Jiaolong F3 (about 1,163 m water depth) on the northern South China Sea margin. The paper discusses previously published records from other sites.", "南海北部蛟龙 F3 站（水深约 1,163 米）黑色微生物席下的两根 32 厘米短岩芯；文章另讨论其他站点的已发表记录。"],
+      "time": ["ROV ROPOS, Tan Kah Kee expedition 1083, April–May 2018.", "嘉庚号 1083 航次，ROPOS 遥控潜水器，2018 年 4–5 月。"],
+      "design": ["Profile porewater chemistry, marker sequences and CARD-FISH cell distributions in one core, and test potential methane transformations in sediment from the other core.", "在一根岩芯中测定孔隙水化学、标记序列及 CARD-FISH 细胞分布，在另一根岩芯的沉积物中检验潜在甲烷转化。"],
+      "use": ["Cite as a northern SCS example pairing sediment geochemistry and cell distributions with potential, depth-resolved methane oxidation under controlled conditions.", "可作为南海北部案例，结合沉积地球化学与细胞分布，比较受控条件下不同深度的潜在甲烷氧化。"],
+      "limit": ["These cores represent one seep location. Electron-acceptor amendment rates are ex situ potentials, not natural fluxes, and they do not by themselves identify the cells carrying out each pathway.", "岩芯仅代表一处冷泉点位。添加电子受体后的速率是离体潜在速率，不是自然通量；仅据此不能判定各途径由哪些细胞执行。"],
+      "findings": [
+        {"id": "jiaolong-shallow-sulfate-methane-transition", "object": "nutrient:sulfate", "evidence": "inferred",
+         "statement": ["Sulfate dropped sharply and methane increased in the upper 6 cm of the geochemical core, placing the inferred sulfate–methane transition within that interval. Dissolved ferrous iron peaked at 26.6 µM at 12 cm.", "在地球化学岩芯的表层 6 厘米内，硫酸盐急降、甲烷上升，据此推断硫酸盐–甲烷转换带位于该区间内；溶解态亚铁在 12 厘米深处达峰值 26.6 µM。"],
+         "basis": ["Depth-resolved concentrations of sulfate, methane and dissolved iron; the transition depth is inferred from their profiles.", "按深度实测硫酸盐、甲烷及溶解态铁；转换带深度根据剖面推断。"],
+         "locator": ["Methods, Site Description and Sampling; Results, Geochemistry Profiles; Figure 1 geochemical profiles.", "方法：站位与采样；结果：地球化学剖面；图 1 地球化学剖面。"]},
+        {"id": "jiaolong-anme-depth-partition", "object": "taxon:anme", "evidence": "reported",
+         "statement": ["ANME-2a/b represented 44.5% of archaeal reads at 8–10 cm. The amplicon profile shifted toward ANME-3 at 20–22 cm, and CARD-FISH indicated ANME-3 predominance among the targeted groups in deep sediment.", "ANME-2a/b 在 8–10 厘米层占古菌读段的 44.5%；扩增子剖面在 20–22 厘米层转向 ANME-3，CARD-FISH 也显示深部沉积物的目标类群中 ANME-3 占优。"],
+         "basis": ["Archaeal 16S relative read abundance and separate probe-based cell observations.", "古菌 16S 相对读段丰度及独立的探针细胞观察。"],
+         "locator": ["Results, Microbial Diversity and Relative Cell Distribution and Abundance of Microorganisms, Figures 3b and 5.", "结果：微生物多样性与微生物细胞相对分布和丰度，图 3b、5。"]},
+        {"id": "jiaolong-potential-methane-oxidation", "object": "process:anaerobic-methane-oxidation", "evidence": "reported",
+         "statement": ["The largest reported net potentials were 900.20 nmol cm⁻³ d⁻¹ in the sulfate-amended 8–10 cm sediment and 37.99 nmol cm⁻³ d⁻¹ in the ferrihydrite-amended 12–14 cm sediment.", "论文报告的最高净潜在速率分别为：添加硫酸盐的 8–10 厘米沉积物 900.20 nmol cm⁻³ d⁻¹，及添加水合氧化铁的 12–14 厘米沉积物 37.99 nmol cm⁻³ d⁻¹。"],
+         "basis": ["Net potential rates in separately amended sediment incubations, not field methane flux.", "单独添加不同受体的沉积物培养净潜在速率，并非现场甲烷通量。"],
+         "locator": ["Methods, methane-metabolism incubations and Table 2; Results, Incubation Conditions of Methane-Metabolizing Microorganisms.", "方法：甲烷代谢培养及表 2；结果：甲烷代谢微生物培养结果。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-54088-w", "slug": "krishna-godavari-seep-hydrate-interface",
+      "title_zh": "孟加拉湾克里希纳–戈达瓦里盆地冷泉丘凹地及海床水合物迹象",
+      "fields": ["global-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": [],
+      "collection": "global-cold-seeps", "regions": ["region:indian-ocean-seeps"],
+      "habitats": ["habitat:seep-bottom-water", "habitat:seep-interface", "habitat:hydrate-bearing-sediment"],
+      "methods": ["method:multibeam-bathymetry", "method:marine-geophysics", "method:geochemistry"],
+      "compartments": ["bottom-water", "interface", "sediment"], "topics": ["methane", "geochemistry", "methods"], "sites": ["indian-ocean-seeps"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41598-026-54088-w",
+      "type": ["AUV acoustic and optical survey with near-bottom methane observations", "自主水下航行器声学、光学与近底层甲烷调查"],
+      "scope": ["An active seep and nearby mound and pockmark at about 1,750 m water depth in the Krishna–Godavari Basin, Bay of Bengal.", "孟加拉湾克里希纳–戈达瓦里盆地约 1,750 米水深处的活跃冷泉及邻近丘体与麻坑。"],
+      "time": ["ORV Sagar Nidhi cruise 184; the Methods identify the cruise by number.", "Sagar Nidhi 号第 184 航次；方法部分以编号标识该航次。"],
+      "design": ["Co-register AUV bathymetry, sonar backscatter and sub-bottom profiles with optical observations and near-bottom methane readings.", "将自主水下航行器的测深、声呐背散射及浅地层剖面，与光学观察和近底层甲烷读数配准对照。"],
+      "use": ["Cite as a Bay of Bengal comparison for matching seep morphology, imaging and bottom-water observations in a single survey.", "可用作孟加拉湾对照，说明如何在同一航次结合冷泉地貌、影像及底层水观测。"],
+      "limit": ["The white material was interpreted as hydrate from co-registered observations and stability conditions, not chemically identified by sampling the layer. The methane anomaly exceeds the sensor's calibration range and is qualitative. No microbial composition or methane flux was measured.", "白色物质根据配准观测和稳定条件解释为水合物，未通过取样进行化学鉴定。甲烷异常超出传感器校准范围，只作定性解释；未测微生物组成或甲烷通量。"],
+      "findings": [
+        {"id": "bay-of-bengal-hydrate-interpretation", "object": "habitat:hydrate-bearing-sediment", "evidence": "inferred",
+         "statement": ["At the mound rim the imagery resolved an exposed white layer about 0.65 m thick. Together with acoustic reflectivity and local stability conditions, the authors interpreted the feature as near-seafloor gas hydrate.", "在丘缘，影像辨识到一层约 0.65 米厚的白色露头。结合声学反射与当地稳定条件，作者将其解释为近海床气体水合物。"],
+         "basis": ["Image-derived thickness and convergent interpretation of optical, acoustic and environmental observations.", "由影像估算厚度，并综合光学、声学与环境观测进行解释。"],
+         "locator": ["Data and methods, Data acquisition and processing; Results, Evidence from visual data, Figures 2, 4 and 5a.", "数据与方法：数据获取与处理；结果：视觉证据，图 2、4、5a。"]}
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1029/2026jc024269", "decision": "needs_full_text",
+      "evidence_url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024269",
+      "reason": ["The journal version and abstract are identifiable, but the accessible publisher view lacks the body specifying core sampling, isotope endmembers and mixing-model uncertainty. Keep the DOI in the queue, without promoting the abstract's estimate.", "可确认期刊版本及摘要，但所访问的出版社页面未提供说明岩芯采样、同位素端元及混合模型不确定性的正文。保留待核查状态，不将摘要中的估算值纳入精选。"]
+    }
+  ]
+}

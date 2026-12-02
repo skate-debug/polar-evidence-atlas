@@ -241,7 +241,8 @@ def report(packets, context):
         raise SystemExit('Missing previously curated comparison DOI')
     entries = [reference(sources[doi], metadata[doi]) for doi in list(reviews) + reused]
     entries.sort(key=lambda item: (item[1], str(item[2]), item[0]))
-    refs = ['# Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献', '', f"As of {context['as_of']}: {len(packets)} cumulatively added papers ({latest_count} added in the latest release) and {len(reused)} reused sources; {len(entries)} unique references. / 截至 {context['as_of']}，专题累计新增 {len(packets)} 篇（本轮 {latest_count} 篇），复用已有 {len(reused)} 篇，合计 {len(entries)} 个唯一参考来源。", '',
+    reading_day = context.get("reading_set_as_of", context["as_of"])
+    refs = ['# Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献', '', f"Reading set as of {reading_day}: {len(packets)} dedicated reviews and {len(reused)} reused sources; {len(entries)} unique references. Dedicated review window ends {context['as_of']}. / 阅读专题截至 {reading_day}：专门核查 {len(packets)} 篇，复用 {len(reused)} 篇，合计 {len(entries)} 篇唯一参考文献。航次专题核查窗口截至 {context['as_of']}。", '',
         'This is a thematic bibliography, not a claim that these papers used the Sanya–Arctic voyage. Publication and sampling dates differ. Official reports and unresolved preprints are excluded from this peer-reviewed-paper list. / 这是专题参考文献表，不代表这些论文采用三亚至北极航次样品。发表和采样日期不同。官方报道和待查预印本不计入此同行评议论文表。', '']
     refs += [entry[0] + '\n' for entry in entries]
     (ROOT / 'references/arctic-voyage-apa7.md').write_text('\n'.join(refs), encoding='utf-8')
@@ -268,7 +269,7 @@ def report(packets, context):
             f"[Inspected source / 核查来源]({review['evidence_url']}) · `{source['id']}` · {review['reviewed_at']}", '']
         if packet.get('accessions'):
             profiles += ['Data / 数据：' + ', '.join(packet['accessions']), '']
-    profiles += ['## Reused evidence / 复用证据', '', 'These existing verification records were reused, not counted again as new papers or newly reviewed full text. / 以下复用已有核查记录，不重复计为新增论文或本轮新增全文核查。', '',
+    profiles += ['## Reused evidence / 复用证据', '', f'Reading set updated {reading_day}. These profiles are reused without counting a paper again. / 阅读专题更新于 {reading_day}；以下复用档案不重复计为新增论文。', '',
         '| Source / 来源 | Previous verification / 原核查日期 | Scope / 范围 |', '|---|---|---|']
     for doi in reused:
         source = sources[doi]

@@ -7231,14 +7231,18 @@
       "pmid": "41357955",
       "pmcid": "PMC12676479",
       "url": "https://doi.org/10.3897/zookeys.1261.171276",
-      "compartments": [],
-      "topics": [],
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community"
+      ],
       "sites": [
         "haima",
         "site-f"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep",
         "scs_haima",
@@ -7894,18 +7898,18 @@
       "pmid": "41296401",
       "pmcid": "PMC12651276",
       "url": "https://doi.org/10.3390/cimb47110897",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "genomes",
-        "phosphorus",
-        "cultivation",
-        "methods"
+        "community",
+        "genomes"
       ],
       "sites": [
         "lingshui"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -10064,15 +10068,17 @@
       "pmid": "40546768",
       "pmcid": "PMC12179643",
       "url": "https://doi.org/10.3897/zookeys.1241.128991",
-      "compartments": [],
+      "compartments": [
+        "organic-substrate"
+      ],
       "topics": [
-        "cultivation"
+        "community"
       ],
       "sites": [
         "regional"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -13013,17 +13019,19 @@
       "pmid": "39870578",
       "pmcid": "PMC12971625",
       "url": "https://doi.org/10.1111/1749-4877.12954",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "genomes",
-        "methods"
+        "community",
+        "genomes"
       ],
       "sites": [
         "haima",
-        "comparative"
+        "site-f"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_haima"
       ],
@@ -13469,18 +13477,17 @@
       "pmid": "39806408",
       "pmcid": "PMC11730519",
       "url": "https://doi.org/10.1186/s12915-025-02112-2",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "genomes",
-        "methane",
-        "phosphorus",
-        "cultivation"
+        "genomes"
       ],
       "sites": [
         "lingshui"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_sites_expanded"
       ],
@@ -17453,15 +17460,17 @@
       "pmid": "38882561",
       "pmcid": "PMC11176815",
       "url": "https://doi.org/10.3897/zookeys.1204.121088",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "cultivation"
+        "community"
       ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep",
         "scs_haima"
@@ -24886,18 +24895,15 @@
         "sediment"
       ],
       "topics": [
-        "genomes",
-        "methane",
-        "phosphorus",
+        "disturbance",
         "geochemistry",
-        "disturbance"
+        "community"
       ],
       "sites": [
-        "haima",
-        "comparative"
+        "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_haima"
       ],
@@ -34439,16 +34445,18 @@
       "pmid": "37073389",
       "pmcid": "PMC10077165",
       "url": "https://doi.org/10.1007/s42995-020-00073-9",
-      "compartments": [],
+      "compartments": [
+        "interface"
+      ],
       "topics": [
-        "community",
-        "methods"
+        "community"
       ],
       "sites": [
-        "haima"
+        "haima",
+        "regional"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep",
         "scs_haima"
@@ -35925,6 +35933,63 @@
       "discovery_source": "Primary-source citation and Methods follow-up",
       "first_discovered_at": "2026-12-02T02:32:13.556829+00:00",
       "last_seen_at": "2026-12-02T02:32:13.556829+00:00"
+    },
+    {
+      "id": "seep-candidate:10-3389-fmicb-2020-01409",
+      "doi": "10.3389/fmicb.2020.01409",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Niche Differentiation of Sulfate- and Iron-Dependent Anaerobic Methane Oxidation and Methylotrophic Methanogenesis in Deep Sea Methane Seeps",
+      "publication_date": "2020-07-08",
+      "publication_date_precision": "day",
+      "year": 2020,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Haizhou Li",
+        "Qunhui Yang",
+        "Huaiyang Zhou"
+      ],
+      "author_records": [
+        {
+          "firstName": "Haizhou",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Qunhui",
+          "lastName": "Yang"
+        },
+        {
+          "firstName": "Huaiyang",
+          "lastName": "Zhou"
+        }
+      ],
+      "journal": "Frontiers in Microbiology",
+      "volume": "11",
+      "issue": "",
+      "pages": "",
+      "pmid": "32733397",
+      "pmcid": "PMC7360803",
+      "url": "https://doi.org/10.3389/fmicb.2020.01409",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-02T12:51:10.726316+00:00",
+      "last_seen_at": "2026-12-02T12:51:10.726316+00:00"
     },
     {
       "id": "seep-candidate:10-1038-s41396-020-0684-5",
@@ -37513,21 +37578,18 @@
       "pmcid": "PMC6650871",
       "url": "https://doi.org/10.3390/ijerph16132299",
       "compartments": [
-        "sediment",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
-        "genomes",
         "methane",
         "sulfur",
-        "carbon",
         "geochemistry"
       ],
       "sites": [
         "regional"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -37621,17 +37683,17 @@
       "pmid": "31103028",
       "pmcid": "PMC6525460",
       "url": "https://doi.org/10.1186/s12864-019-5753-7",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "genomes",
-        "phosphorus",
-        "disturbance"
+        "genomes"
       ],
       "sites": [
-        "regional"
+        "site-f"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],

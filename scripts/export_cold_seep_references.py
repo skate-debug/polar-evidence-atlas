@@ -55,6 +55,8 @@ def sentence_case(title):
         if re.search(r"\b" + genus + r"\s+sp\.", title):
             italic_terms.append(genus)
     italic_terms = [term for term in italic_terms if not re.search(r"\b(?:gen|species|strains|and|from|with|isolated)$", term)]
+    italic_terms += [term for term in ("Yoldiella", "Macellicephaloides", "Munidopsis", "Endoxocrinus (Diplocrinus) kexuei")
+                     if re.search(r"\b" + re.escape(term) + r"\b", title)]
     # Inline markup can leave whitespace inside stereochemical identifiers.
     title = re.sub(r"(\d)\s+([RS])\s*[-‐]", r"\1\2-", title)
     protected = ["South China Sea", "Haima", "Jiaolong", "Formosa", "Site F", "Haiyang", "Shenhu", "Qiongdongnan", "Dongsha", "Taiwan", "China", "Gulf of Mexico", "LucaPCycle", "Campylobacterota", "Sulfurovum", "Sulfurimonas", "Gigantidas", "Bathymodiolus", "Archivesica", "Aspergillus", "Penicillium", "Bacillus", "Abyssisolibacter", "Candidatus", "Effluviviacota", "Stenotrophomonas", "Dechloromonas", "Methyloprofundus", "ANME", "SMTZ", "DNA", "RNA", "MAG", "MAGs", "DMSP", "DMS", "N2O", "PFAS", "CO2", "PVC", "SCS", "EPS364", "aCPSF1", "κ", "H2S"]
@@ -73,6 +75,9 @@ def sentence_case(title):
     protected += ["Laptev Sea", "Norwegian", "3D", "75°N", "Aurora Vent Field"]
     protected += ["White Sea", "White and Barents Seas", "Bering Sea", "Russia", "Roseobacter", "SAGs", "Canadian Arctic Gateway"]
     protected += ["Antarctica", "East Antarctica", "Antarctic Ocean", "Kara Sea", "Greenland Ice Sheet", "Russian", "High Arctic", "High-Arctic", "dsMDAO", "Dall", "Lake Joyce", "South Atlantic", "pMMO"]
+    protected += ["Antarctic Circumpolar Current", "Eastern Antarctic Ice Sheet", "Western Antarctic Peninsula",
+                  "Krishna Godavari Basin", "Bay of Bengal", "Taixinan Basin", "Protobranchia", "Yoldiidae",
+                  "Echinodermata", "Crinoidea", "Isocrinida", "Balanocrinidae", "Crustacea", "Anomura", "Munidopsidae"]
     if re.search(r"\bgenus Acharax\b", title, re.I):
         italic_terms.append("Acharax")
     tokens = {}
@@ -107,7 +112,7 @@ def author_text(author):
         if groups and all(len(group) == 1 for group in groups):
             return " ".join(group.upper() + "." for group in groups)
         return groups[0][0].upper() + "." if groups else ""
-    initials = " ".join("-".join(initial(piece) for piece in part.split("-") if piece) for part in given.split() if part)
+    initials = " ".join("-".join(initial(piece) for piece in re.split(r"[-‐‑]", part) if piece) for part in given.split() if part)
     return family + (", " + initials if initials else "")
 
 

@@ -1,16 +1,16 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 514 active DOI records; 157 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 514 active DOI records; 158 persistent curated comparisons; 22 archived records.
 
-Access: 103 abstract-scoped, 14 bibliographic-record only, 40 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，40 篇已核查相关全文段落。
+Access: 103 abstract-scoped, 14 bibliographic-record only, 41 inspected full-text passages. / 核查材料：103 篇限于摘要，14 篇仅有经核验书目记录，41 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 320 |
-| curated | 137 |
-| excluded | 2 |
+| awaiting_source_review | 318 |
+| curated | 138 |
+| excluded | 3 |
 | version_check | 55 |
 
 ## Remaining candidates / 待核查候选
@@ -44,8 +44,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Development of machine learning models to determine CO2 seepage in the ocean based on the seepage and non-seepage database.](https://doi.org/10.1016/j.marpolbul.2026.120036) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea.](https://doi.org/10.1073/pnas.2608127123) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal.](https://doi.org/10.1038/s41598-026-54088-w) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [A new species of chemosymbiotic clam (Bivalvia: Vesicomyidae) from the Nankai Trough and Mariana Forearc.](https://doi.org/10.11646/zootaxa.5814.4.7) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -555,8 +553,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Polycyclic aromatic compounds (PACs) and trace elements in four marine bird species from northern Canada in a region of natural marine oil and gas seeps.](https://doi.org/10.1016/j.scitotenv.2020.140959) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Niche Differentiation of Sulfate- and Iron-Dependent Anaerobic Methane Oxidation and Methylotrophic Methanogenesis in Deep Sea Methane Seeps.](https://doi.org/10.3389/fmicb.2020.01409) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Niche Differentiation of Sulfate- and Iron-Dependent Anaerobic Methane Oxidation and Methylotrophic Methanogenesis in Deep Sea Methane Seeps.](https://doi.org/10.3389/fmicb.2020.01409) (2020; excluded). The two new cores were collected at Jiaolong F3 in the South China Sea; out-of-region results are secondary literature context. 新增两根岩芯均采自南海蛟龙 F3；其他地区结果来自既有文献，用于背景比较。
+  Next action: Use the curated South China Sea profile; cite the original regional papers for independent international measurements.
 - [Geochemical signatures of intense episodic anaerobic oxidation of methane in near-surface sediments of a recently discovered cold seep (Kveithola trough, NW Barents Sea)](https://doi.org/10.1016/j.margeo.2020.106189) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Evidence for an expanded repertoire of electron acceptors for the anaerobic oxidation of methane in authigenic carbonates in the Atlantic and Pacific Ocean](https://doi.org/10.1101/2020.06.12.148429) (2020; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。

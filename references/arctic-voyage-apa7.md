@@ -1,6 +1,6 @@
 # Arctic voyages and seeps: APA 7 / 北极航次与冷泉参考文献
 
-As of 2026-11-18: 75 cumulatively added papers (1 added in the latest release) and 17 reused sources; 92 unique references. / 截至 2026-11-18，专题累计新增 75 篇（本轮 1 篇），复用已有 17 篇，合计 92 个唯一参考来源。
+Reading set as of 2026-12-02: 75 dedicated reviews and 20 reused sources; 95 unique references. Dedicated review window ends 2026-11-18. / 阅读专题截至 2026-12-02：专门核查 75 篇，复用 20 篇，合计 95 篇唯一参考文献。航次专题核查窗口截至 2026-11-18。
 
 This is a thematic bibliography, not a claim that these papers used the Sanya–Arctic voyage. Publication and sampling dates differ. Official reports and unresolved preprints are excluded from this peer-reviewed-paper list. / 这是专题参考文献表，不代表这些论文采用三亚至北极航次样品。发表和采样日期不同。官方报道和待查预印本不计入此同行评议论文表。
 
@@ -40,6 +40,8 @@ de Groot, T. R., Kalenitchenko, D., Moser, M., Argentino, C., Panieri, G., Lindg
 
 Delpech, L.-M., Tveit, A. T., Hodson, A. J., Hand, K. P., & Kalenitchenko, D. (2024). Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep. *The ISME Journal, 18*(1), Article wrae170. https://doi.org/10.1093/ismejo/wrae170
 
+Fabbrini, A., Meilland, J., Westgård, A., Sykes, F. E., Ezat, M. M., & Morley, A. (2026). Extensive culturing experiment on *Turborotalita quinqueloba* (spinose planktonic foraminifera). *Journal of Plankton Research, 48*(5), Article fbag064. https://doi.org/10.1093/plankt/fbag064
+
 Faizieva, K., Wollenburg, J. E., Nagy, M., Berndt, C., & Heinz, P. (2026). Benthic foraminiferal colonisation of phytodetritus during spring bloom within the marginal sea ice zone off northern Svalbard continental margin. *Scientific Reports, 16*(1), Article 10889. https://doi.org/10.1038/s41598-026-45090-3
 
 Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025). Shotgun metagenomics reveals the flexibility and diversity of Arctic marine microbiomes. *ISME Communications, 5*(1), Article ycaf007. https://doi.org/10.1093/ismeco/ycaf007
@@ -47,6 +49,8 @@ Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025
 Fu, G.-Y., Ye, Y.-L., Xu, L., Sun, C., & Xu, X.-W. (2026). Complete genome sequence of *Allohahella* sp. A8 isolated from the east Gakkel Ridge sediment. *Microbiology Resource Announcements, 15*(10), Article e00638-26. https://doi.org/10.1128/mra.00638-26
 
 Fukai, Y., Fujiwara, A., & Matsuno, K. (2026). Effects of settled diatoms on autumn phytoplankton blooms in the Pacific Arctic: A process study of sediment resuspension in the Chukchi shelf. *PLOS One, 21*(8), Article e0357159. https://doi.org/10.1371/journal.pone.0357159
+
+Gaffey, C. B., Frey, K. E., Cooper, L. W., & Grebmeier, J. M. (2022). Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea. *PLOS ONE, 17*(7), Article e0267586. https://doi.org/10.1371/journal.pone.0267586
 
 German, C. R., Reeves, E. P., Türke, A., Diehl, A., Albers, E., Bach, W., Purser, A., Ramalho, S. P., Suman, S., Mertens, C., Walter, M., Ramirez-Llodra, E., Schlindwein, V., Bünz, S., & Boetius, A. (2022). Volcanically hosted venting with indications of ultramafic influence at Aurora hydrothermal field on Gakkel Ridge. *Nature Communications, 13*(1), Article 6517. https://doi.org/10.1038/s41467-022-34014-0
 
@@ -105,6 +109,8 @@ Panieri, G., Argentino, C., Savini, A., Ferré, B., Hemmateenejad, F., Eilertsen
 Panieri, G., Copley, J. T., Linse, K., Nye, V., Ramirez-Llodra, E., Argentino, C., Ferré, B., the Arctic Deep - Extreme24 consortium, & Rogers, A. D. (2025). Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea. *Nature Communications, 16*(1), Article 11287. https://doi.org/10.1038/s41467-025-67165-x
 
 Pilot, M., Schmidt‐Aursch, M. C., Eagles, G., & Schlindwein, V. (2026). The Aurora Vent Field at the transition from magmatic accretion to tectonic extension on Gakkel Ridge: Constraints from microseismicity and aeromagnetic observations. *Geochemistry, Geophysics, Geosystems, 27*(10), Article e2025GC012799. https://doi.org/10.1029/2025gc012799
+
+Price, E., Mahaffey, C., Stern, R., Castellani, C., & Jeffreys, R. M. (2025). Dietary flexibility of calanoid copepods in the sub‐Arctic Atlantic: The role of protistan microzooplankton. *Ecology and Evolution, 15*(3), Article e71080. https://doi.org/10.1002/ece3.71080
 
 Priest, T., von Appen, W.-J., Oldenburg, E., Popa, O., Torres-Valdés, S., Bienhold, C., Metfies, K., Boulton, W., Mock, T., Fuchs, B. M., Amann, R., Boetius, A., & Wietz, M. (2023). Atlantic water influx and sea-ice cover drive taxonomic and functional shifts in Arctic marine bacterial communities. *The ISME Journal, 17*(10), 1612–1625. https://doi.org/10.1038/s41396-023-01461-6
 

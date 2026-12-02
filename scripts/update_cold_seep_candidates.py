@@ -270,20 +270,23 @@ def add_inspected_supplements(payload: dict) -> dict:
     dois = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     known = {item.get("doi") for item in payload["candidates"]}
     metadata = read_data("cold_seep_metadata.json", {"records": {}, "errors": {}})
+    international = read_data("global_cold_seep_metadata.json", {"records": {}})["records"]
+    international_candidates = {c["doi"]: c for c in read_data("global_cold_seep_candidates.json", {"candidates": []})["candidates"]}
     run_at = datetime.now(timezone.utc).isoformat()
     for doi in dois:
         if doi in known:
             continue
         cache = ROOT / ".research-cache" / (re.sub(r"[^a-z0-9]+", "-", doi) + ".json")
         cached = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
-        record, csl = cached.get("record", {}), cached.get("csl") or metadata["records"].get(doi)
+        record = cached.get("record") or international_candidates.get(doi, {})
+        csl = cached.get("csl") or metadata["records"].get(doi) or international.get(doi)
         if not csl:
             req = urllib.request.Request("https://doi.org/" + doi, headers={"Accept": "application/vnd.citationstyles.csl+json", "User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=45) as response:
                 csl = json.load(response)
         dates = [value.get("date-parts", [[]])[0] for key, value in csl.items() if key in {"issued", "published", "published-online", "published-print"}]
         parts = min((p for p in dates if p), default=[])
-        publication = record.get("firstPublicationDate") or "-".join(str(part).zfill(2) if i else str(part) for i, part in enumerate(parts))
+        publication = record.get("firstPublicationDate") or record.get("publication_date") or "-".join(str(part).zfill(2) if i else str(part) for i, part in enumerate(parts))
         if not publication or not payload["since"] <= publication <= payload["until"]:
             raise ValueError(f"Supplementary DOI outside configured publication window: {doi} ({publication})")
         title = plain_text(csl["title"][0] if isinstance(csl["title"], list) else csl["title"])

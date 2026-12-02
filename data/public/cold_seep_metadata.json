@@ -49580,6 +49580,95 @@
       },
       "article-number": "1714180"
     },
+    "10.3389/fmicb.2020.01409": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                7,
+                8
+              ]
+            ],
+            "date-time": "2020-07-08T00:00:00Z",
+            "timestamp": 1594166400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2020.01409",
+      "type": "journal-article",
+      "title": [
+        "Niche Differentiation of Sulfate- and Iron-Dependent Anaerobic Methane Oxidation and Methylotrophic Methanogenesis in Deep Sea Methane Seeps"
+      ],
+      "volume": "11",
+      "author": [
+        {
+          "given": "Haizhou",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qunhui",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huaiyang",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            8
+          ]
+        ]
+      },
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            8
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/fmicb.2020.01409",
+      "relation": {},
+      "article-number": "1409"
+    },
     "10.3389/fmicb.2020.612135": {
       "publisher": "Frontiers Media SA",
       "license": [

@@ -1,21 +1,33 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
       "doi": "10.1002/advs.202206120",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1002/advs.202206120",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted.",
-      "reason_zh": "已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。",
-      "next_action": "Inspect the abstract and relevant Methods/results before adding a context evidence profile.",
       "candidate_id": "seep-candidate:10-1002-advs-202206120",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-microplastics-microbial-geochemistry",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10074074/",
+      "locator": "Experimental Section, Sample Collection and Sample Testing; Results, MP abundance and geochemistry, Figure 5a.",
+      "reason": "Cite for hypotheses about how microplastic distribution varies with seep chemistry and sediment microbial assemblages.",
+      "reason_zh": "可用于提出微塑料分布如何随冷泉化学条件和沉积物微生物群落变化的假设。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "disturbance",
+        "geochemistry",
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1002/cbdv.202200550",
@@ -304,17 +316,28 @@
     },
     {
       "doi": "10.1007/s42995-020-00073-9",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1007/s42995-020-00073-9",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1007-s42995-020-00073-9",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-ganquan-faunal-baseline",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077165/",
+      "locator": "Materials and methods; Results, Faunal composition and species list, Table 1.",
+      "reason": "Cite as an early site-comparison faunal baseline, with a distinction between cold-seep and neighbouring deep-sea habitats.",
+      "reason_zh": "可作为早期点位对比的动物基线，区分冷泉与邻近的其他深海生境。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "haima",
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1007/s42995-026-00368-3",
@@ -2833,17 +2856,29 @@
     },
     {
       "doi": "10.1111/1749-4877.12954",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1111/1749-4877.12954",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1111-1749-4877-12954",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-sitef-alvinocaris-population-genetics",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971625/",
+      "locator": "Methods, Sample Collection and Genetic Differentiation and Population Divergence; Results, Genetic Differentiation Between Populations, Table 2.",
+      "reason": "Cite for species-specific mitochondrial comparisons between SCS seep populations and other western Pacific chemosynthetic habitats.",
+      "reason_zh": "可比较南海冷泉种群与西太平洋其他化能合成生境种群在特定虾种线粒体标记上的差异。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "haima",
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1111/1755-6724.14928",
@@ -3406,17 +3441,27 @@
     },
     {
       "doi": "10.1186/s12864-019-5753-7",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1186/s12864-019-5753-7",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1186-s12864-019-5753-7",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-formosa-shinkaia-host-transcriptome-comparison",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525460/",
+      "locator": "Methods, sampling and quantification of gene expression; Results, DEGs between HV and CS.",
+      "reason": "Cite as a host gene-expression comparison between a cold-seep site and a hydrothermal-vent site.",
+      "reason_zh": "可用于引用一个冷泉点位与一个热液点位之间的宿主基因表达对比。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1186/s12864-022-08407-w",
@@ -3450,17 +3495,27 @@
     },
     {
       "doi": "10.1186/s12915-025-02112-2",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1186/s12915-025-02112-2",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1186-s12915-025-02112-2",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-lingshui-lindaspio-reference-genome",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11730519/",
+      "locator": "Methods, Sampling and sequencing and Genome assembly; Results, genome characteristics, Table 1; Data availability.",
+      "reason": "Cite the Lingshui host reference as a resource for identifying animal-derived sequences and comparing deep-sea annelid genomes.",
+      "reason_zh": "可引用该陵水宿主参考基因组，用于识别动物来源序列以及比较深海环节动物基因组。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "lingshui"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1186/s40168-023-01482-5",
@@ -4162,6 +4217,33 @@
       "inspected_abstract_sha256": "4465b6c9528e7b27f61a98dfe2ca47f25a4b343bf0a768878950b0011dfdc42c"
     },
     {
+      "doi": "10.3389/fmicb.2020.01409",
+      "candidate_id": "seep-candidate:10-3389-fmicb-2020-01409",
+      "source_id": "src:fl-jiaolong-f3-vertical-methane-cycling",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01409/full",
+      "locator": "Methods, Site Description and Sampling; Results, Geochemistry Profiles; Figure 1 geochemical profiles.",
+      "reason": "Cite as a northern SCS example pairing sediment geochemistry and cell distributions with potential, depth-resolved methane oxidation under controlled conditions.",
+      "reason_zh": "可作为南海北部案例，结合沉积地球化学与细胞分布，比较受控条件下不同深度的潜在甲烷氧化。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.3389/fmicb.2020.612135",
       "candidate_id": "seep-candidate:10-3389-fmicb-2020-612135",
       "source_id": "src:scs-new-seep-dna-rna",
@@ -4348,17 +4430,28 @@
     },
     {
       "doi": "10.3390/cimb47110897",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3390/cimb47110897",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3390-cimb47110897",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-lingshui-macellicephaloides-vouchers",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12651276/",
+      "locator": "Methods §2.1; Results §3.2.2, Material examined and Figure 2.",
+      "reason": "Cite for a voucher-backed record of M. lingshuiensis at Lingshui and for distinguishing the reference species in regional invertebrate inventories.",
+      "reason_zh": "可引用带凭证标本的陵水 M. lingshuiensis 出现记录，或用于区域无脊椎动物名录中的物种鉴别。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "lingshui"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3390/en12193688",
@@ -4392,17 +4485,29 @@
     },
     {
       "doi": "10.3390/ijerph16132299",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3390/ijerph16132299",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted.",
-      "reason_zh": "已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。",
-      "next_action": "Inspect the abstract and relevant Methods/results before adding a context evidence profile.",
       "candidate_id": "seep-candidate:10-3390-ijerph16132299",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-jiulong-sulfur-mineral-core",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6650871/",
+      "locator": "Section 2.2; Results §3.3, Figure 4 and Appendix A Table A1; interpretation in §4.1.",
+      "reason": "Use as a site-specific geochemical comparison for sedimentary sulfur enrichment and possible former methane-oxidation horizons.",
+      "reason_zh": "可作为局地点位对照，比较沉积硫富集及潜在古甲烷氧化层位。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3390/ijms23105567",
@@ -4871,45 +4976,76 @@
     },
     {
       "doi": "10.3897/zookeys.1204.121088",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3897/zookeys.1204.121088",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3897-zookeys-1204-121088",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-yoldiella-species-delimitation",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11176815/",
+      "locator": "Methods, Species delimitation; Results, Type specimens, Type locality and Species delimitation, Figure 5.",
+      "reason": "Cite for the Haima bivalve type locality and a molecular comparison that supports the new species despite different delimitations of other taxa.",
+      "reason_zh": "可引用海马该双壳类的模式产地及分子比较；不同方法对其他类群划分不完全一致，但均支持该新种。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3897/zookeys.1241.128991",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3897/zookeys.1241.128991",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3897-zookeys-1241-128991",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-taixinan-crinoid-wood-fall",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179643/",
+      "locator": "Materials and methods, sampling; Systematics, Material examined and Habitat.",
+      "reason": "Cite this as a precise wood-fall occurrence within a seep region when distinguishing organic hard substrates from adjacent methane-seep habitats.",
+      "reason_zh": "可引用为冷泉区内的明确沉木栖息记录，用于区分有机硬基质与邻近的甲烷渗漏生境。",
+      "compartments": [
+        "organic-substrate"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3897/zookeys.1261.171276",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3897/zookeys.1261.171276",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3897-zookeys-1261-171276",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-sitef-munidopsis-taxonomy",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12676479/",
+      "locator": "Methods, Morphological examination and Genetic analysis; Taxonomy, M. ryukyuensis material examined and genetics, Table 2.",
+      "reason": "Use to cite revised identities and voucher-backed occurrence records, especially when reconciling older Haima and Site F faunal lists.",
+      "reason_zh": "可引用订正后的物种身份与凭证标本支持的分布记录，尤其适于核对较早的海马与 F 站动物名录。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "haima",
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3897/zse.100.125409",

@@ -62,6 +62,24 @@
       }
     },
     {
+      "@id": "region:barents-sea-opening",
+      "@type": "pkg:Region",
+      "rdfs:label": "Barents Sea Opening",
+      "schema:description": "Atlantic gateway to the Barents Sea between mainland Norway and the Svalbard region.",
+      "skos:broader": {
+        "@id": "pole:arctic"
+      }
+    },
+    {
+      "@id": "region:northern-bering-sea",
+      "@type": "pkg:Region",
+      "rdfs:label": "Northern Bering Sea",
+      "schema:description": "The Pacific shelf south of the Bering Strait, including the Distributed Biological Observatory sites near St. Lawrence Island.",
+      "skos:broader": {
+        "@id": "pole:arctic"
+      }
+    },
+    {
       "@id": "region:west-spitsbergen-current",
       "@type": "pkg:WaterMass",
       "rdfs:label": "West Spitsbergen Current",
@@ -1085,6 +1103,12 @@
       "schema:description": "Tracing substrate assimilation using isotopically labeled material."
     },
     {
+      "@id": "method:compound-specific-isotopes",
+      "@type": "pkg:Method",
+      "rdfs:label": "Compound-specific stable isotope analysis",
+      "schema:description": "Measures stable isotope ratios in individual chemical compounds such as amino acids, rather than bulk material."
+    },
+    {
       "@id": "method:flow-cytometry",
       "@type": "pkg:Method",
       "rdfs:label": "Flow cytometry",
@@ -1469,6 +1493,12 @@
       "schema:description": "Land-derived glacier ice and its resident or entrained microbial community."
     },
     {
+      "@id": "habitat:firn",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Firn",
+      "schema:description": "Compacted, still porous snow on land ice, distinct from consolidated glacier ice and from sea ice."
+    },
+    {
       "@id": "habitat:glacier-fed-freshwater",
       "@type": "pkg:Habitat",
       "rdfs:label": "Glacier-fed freshwater",
@@ -1479,6 +1509,12 @@
       "@type": "pkg:Habitat",
       "rdfs:label": "Fjord",
       "schema:description": "Glacially carved coastal marine basin receiving terrestrial, glacial, and oceanic inputs."
+    },
+    {
+      "@id": "process:phytoplankton-bloom-phenology",
+      "@type": "pkg:Process",
+      "rdfs:label": "Phytoplankton bloom phenology",
+      "schema:description": "Timing of bloom development and decline, not necessarily a change in species composition."
     },
     {
       "@id": "taxon:gammaproteobacteria",
@@ -6566,6 +6602,182 @@
       "schema:datePublished": 2026,
       "schema:identifier": "10.1371/journal.pone.0340414",
       "schema:sameAs": "https://doi.org/10.1371/journal.pone.0340414"
+    },
+    {
+      "@id": "src:fl-arclim-barents-foraminifer-culture",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Extensive culturing experiment on Turborotalita quinqueloba (spinose planktonic foraminifera)",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/plankt/fbag064",
+      "schema:sameAs": "https://doi.org/10.1093/plankt/fbag064"
+    },
+    {
+      "@id": "src:fl-barents-copepod-trophic-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Dietary Flexibility of Calanoid Copepods in the Sub‐Arctic Atlantic: The Role of Protistan Microzooplankton",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1002/ece3.71080",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.71080"
+    },
+    {
+      "@id": "src:fl-bering-dbo-pigment-bloom-stages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1371/journal.pone.0267586",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0267586"
+    },
+    {
+      "@id": "src:fl-greenland-dark-ice-chytrids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The diversity and abundance of chytrids on the Greenland Ice Sheet",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-41468-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-41468-5"
+    },
+    {
+      "@id": "src:fl-vernadsky-coastal-plankton-summer-autumn",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phytoplankton dynamics shape bacterioplankton community structure and metabolism during the austral summer-autumn transition in the Western Antarctic Peninsula",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag053",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag053"
+    },
+    {
+      "@id": "src:fl-east-antarctic-firn-transect-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial community structure in the firn associated with a ∼1000 km transect of the Eastern Antarctic Ice Sheet",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag095",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag095"
+    },
+    {
+      "@id": "src:fl-bipolar-lake-sediment-bacteria-contaminants",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diverging contaminant profiles and prokaryotic assemblages in Arctic and Antarctic lake sediments",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2025.1722478",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2025.1722478"
+    },
+    {
+      "@id": "src:fl-arctic-tundra-ammonia-oxidizing-archaeal-clades",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Environmental distribution, physiology and genomic adaptations of arctic ammonia-oxidizing archaea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1722591",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1722591"
+    },
+    {
+      "@id": "src:fl-nw-greenland-ice-algae-macronutrients",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ablation provides key macronutrients (nitrogen and phosphorous) to glacier ice algae in NW Greenland",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-68625-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-68625-8"
+    },
+    {
+      "@id": "src:fl-southern-ocean-acc-bacterioplankton-fronts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic Circumpolar Current creates a boundary limiting the meridional dispersal of bacteria in the Southern Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1002/mlf2.70094",
+      "schema:sameAs": "https://doi.org/10.1002/mlf2.70094"
+    },
+    {
+      "@id": "src:fl-haima-microplastics-microbial-geochemistry",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Tracing the Century‐Long Evolution of Microplastics Deposition in a Cold Seep",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1002/advs.202206120",
+      "schema:sameAs": "https://doi.org/10.1002/advs.202206120"
+    },
+    {
+      "@id": "src:fl-jiulong-sulfur-mineral-core",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characteristics of Authigenic Minerals around the Sulfate-Methane Transition Zone in the Methane-Rich Sediments of the Northern South China Sea: Inorganic Geochemical Evidence",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.3390/ijerph16132299",
+      "schema:sameAs": "https://doi.org/10.3390/ijerph16132299"
+    },
+    {
+      "@id": "src:fl-lingshui-lindaspio-reference-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Degenerated vision, altered lipid metabolism, and expanded chemoreceptor repertoires enable Lindaspio polybranchiata to thrive in deep-sea cold seeps",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1186/s12915-025-02112-2",
+      "schema:sameAs": "https://doi.org/10.1186/s12915-025-02112-2"
+    },
+    {
+      "@id": "src:fl-haima-sitef-alvinocaris-population-genetics",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Comparative Population Genetics of Two Alvinocaridid Shrimp Species in Chemosynthetic Ecosystems of the Western Pacific",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/1749-4877.12954",
+      "schema:sameAs": "https://doi.org/10.1111/1749-4877.12954"
+    },
+    {
+      "@id": "src:fl-haima-sitef-munidopsis-taxonomy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Taxonomic revision of two dominant Munidopsis species (Decapoda, Anomura, Munidopsidae) from the cold seeps in the northern South China Sea: new records and complementary descriptions",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3897/zookeys.1261.171276",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1261.171276"
+    },
+    {
+      "@id": "src:fl-lingshui-macellicephaloides-vouchers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A New Species of Macellicephaloides Uschakov, 1955 (Annelida, Polynoidae) from Cold Seeps in the South China Sea: Insights into the Taxonomy and Phylogeny of Macellicephaloides and Related Genera",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3390/cimb47110897",
+      "schema:sameAs": "https://doi.org/10.3390/cimb47110897"
+    },
+    {
+      "@id": "src:fl-taixinan-crinoid-wood-fall",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Endoxocrinus (Diplocrinus) kexuei, a new species of stalked crinoid (Echinodermata, Crinoidea, Isocrinida, Balanocrinidae) from rotten wood in the cold seep area of the Taixinan Basin, South China Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3897/zookeys.1241.128991",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1241.128991"
+    },
+    {
+      "@id": "src:fl-haima-yoldiella-species-delimitation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A new species of the genus Yoldiella (Bivalvia, Protobranchia, Yoldiidae) from Haima Cold Seep, South China Sea, China",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3897/zookeys.1204.121088",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1204.121088"
+    },
+    {
+      "@id": "src:fl-formosa-shinkaia-host-transcriptome-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Transcriptomic analysis reveals insights into deep-sea adaptations of the dominant species, Shinkaia crosnieri (Crustacea: Decapoda: Anomura), inhabiting both hydrothermal vents and cold seeps",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1186/s12864-019-5753-7",
+      "schema:sameAs": "https://doi.org/10.1186/s12864-019-5753-7"
+    },
+    {
+      "@id": "src:fl-haima-ganquan-faunal-baseline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Report of epibenthic macrofauna found from Haima cold seeps and adjacent deep-sea habitats, South China Sea",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1007/s42995-020-00073-9",
+      "schema:sameAs": "https://doi.org/10.1007/s42995-020-00073-9"
+    },
+    {
+      "@id": "src:fl-jiaolong-f3-vertical-methane-cycling",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Niche Differentiation of Sulfate- and Iron-Dependent Anaerobic Methane Oxidation and Methylotrophic Methanogenesis in Deep Sea Methane Seeps",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3389/fmicb.2020.01409",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2020.01409"
+    },
+    {
+      "@id": "src:fl-krishna-godavari-seep-hydrate-interface",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-54088-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-54088-w"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -15692,6 +15904,516 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-amundsen-canadian-arctic-seston-fatty-acids"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arclim-barents-foraminifer-culture-spine-regrowth",
+      "@type": "pkg:Claim",
+      "schema:text": "Among 355 tracked individuals, 87 regrew spines on days 4–12; 35 of those individuals were observed floating.",
+      "pkg:subject": {
+        "@id": "src:fl-arclim-barents-foraminifer-culture"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arclim-barents-foraminifer-culture"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-copepod-trophic-isotopes-isotope-baseline",
+      "@type": "pkg:Claim",
+      "schema:text": "Mean copepod phenylalanine δ¹⁵N was 4.8‰ in the authors' coastal group and 2.7‰ in the open-water group.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-copepod-trophic-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-copepod-trophic-isotopes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-copepod-trophic-isotopes-trophic-proxy-difference",
+      "@type": "pkg:Claim",
+      "schema:text": "Trophic-position estimates were 2.1–4.4 using alanine and 1.5–2.5 using glutamate. The difference was consistent with an intermediate protistan food-web contribution under the study's proxy assumptions.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-copepod-trophic-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-copepod-trophic-isotopes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bering-dbo-pigment-bloom-stages-pigment-satellite-agreement",
+      "@type": "pkg:Claim",
+      "schema:text": "A 28% pheophytin fraction cut-off produced 75% agreement with satellite-derived bloom stages across 28 station-year observations with sufficient satellite records and a classifiable bloom.",
+      "pkg:subject": {
+        "@id": "src:fl-bering-dbo-pigment-bloom-stages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:phytoplankton-bloom-phenology"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bering-dbo-pigment-bloom-stages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-dark-ice-chytrids-dark-ice-chytrid-marker-copies",
+      "@type": "pkg:Claim",
+      "schema:text": "In the central-west 2022 comparison, chytrid target copies per ng of extracted DNA ranged from 1.1 × 10³ to 1.4 × 10⁵ in dark ice and from 6.6 × 10² to 4.7 × 10³ in cryoconite.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-dark-ice-chytrids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-dark-ice-chytrids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-dark-ice-chytrids-chytrid-lineage-thresholds",
+      "@type": "pkg:Claim",
+      "schema:text": "The environmental sequence comparison distinguished 63 or 81 potentially undescribed fungal lineages using 97% or 98% 18S identity cut-offs, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-dark-ice-chytrids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:phylogenetics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-dark-ice-chytrids"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vernadsky-coastal-plankton-summer-autumn-wilhelm-sar11-and-polaribacter-counts",
+      "@type": "pkg:Claim",
+      "schema:text": "Targeted cell counts reached about 40,000 SAR11 cells mL⁻¹ on 5 April. Polaribacter declined from about 28,000 to 11,000 cells mL⁻¹ between 24 March and 5 April.",
+      "pkg:subject": {
+        "@id": "src:fl-vernadsky-coastal-plankton-summer-autumn"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vernadsky-coastal-plankton-summer-autumn"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vernadsky-coastal-plankton-summer-autumn-vernadsky-coastal-freshening",
+      "@type": "pkg:Claim",
+      "schema:text": "At the sampled site between 11 and 30 March, reported salinity fell from 32.3 to 30.0 and temperature from 1.4 °C to −0.7 °C. The authors interpreted the interval as a meltwater pulse.",
+      "pkg:subject": {
+        "@id": "src:fl-vernadsky-coastal-plankton-summer-autumn"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:salinity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vernadsky-coastal-plankton-summer-autumn"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctic-firn-transect-bacteria-firn-marker-diversity",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the core profiles the study assigned 1,329 amplicon sequence variants to 187 orders in 39 phyla. Eighty-six of 90 samples met the 1,000-read cut-off used for most statistical analyses.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctic-firn-transect-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:firn"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctic-firn-transect-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bipolar-lake-sediment-bacteria-contaminants-lake-bacterial-dissimilarity",
+      "@type": "pkg:Claim",
+      "schema:text": "In the sampled lakes with microbial data, the authors' combined region-and-area PERMANOVA accounted for 45.4% of the Bray–Curtis community variation (p = .0008); alpha diversity nonetheless overlapped between regions.",
+      "pkg:subject": {
+        "@id": "src:fl-bipolar-lake-sediment-bacteria-contaminants"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bipolar-lake-sediment-bacteria-contaminants"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bipolar-lake-sediment-bacteria-contaminants-lake-sediment-pah-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "The measured sum of polycyclic aromatic hydrocarbons was 18.5–686.1 ppb in the sampled Arctic sediments and 2.6–6.3 ppb in the sampled Antarctic sediments.",
+      "pkg:subject": {
+        "@id": "src:fl-bipolar-lake-sediment-bacteria-contaminants"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:hydrocarbon-contamination"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bipolar-lake-sediment-bacteria-contaminants"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-tundra-ammonia-oxidizing-archaeal-clades-ammonia-oxidizer-archaeal-reads",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the soils, lineages assigned as ammonia-oxidizing archaea represented 5–48% of archaeal reads. The three assigned clades NS-zeta, NS-gamma and NS-delta co-occurred across all 15 profiles, with one usually predominating within the ammonia-oxidizer reads.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-tundra-ammonia-oxidizing-archaeal-clades"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:archaea"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-tundra-ammonia-oxidizing-archaeal-clades"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nw-greenland-ice-algae-macronutrients-greenland-ice-reactive-phosphorus",
+      "@type": "pkg:Claim",
+      "schema:text": "Median soluble reactive phosphorus in the Qaanaaq weathering crust and unweathered ice was 35 and 18 nM, respectively. The corresponding medians at the Greenland Ice Sheet site were 28 and 20 nM.",
+      "pkg:subject": {
+        "@id": "src:fl-nw-greenland-ice-algae-macronutrients"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:phosphate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nw-greenland-ice-algae-macronutrients"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-acc-bacterioplankton-fronts-fronts-bacterial-turnover",
+      "@type": "pkg:Claim",
+      "schema:text": "The front-based groups differed in bacterioplankton composition (ANOSIM R = 0.9, p < .01). In the null-model comparison of the circum-Antarctic and northern groups, 40.5% of turnover was assigned to dispersal limitation.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-acc-bacterioplankton-fronts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-acc-bacterioplankton-fronts"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-acc-bacterioplankton-fronts-silicate-front-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "The study reported a surface silicate contrast from 40.9 µmol L⁻¹ in its circum-Antarctic group to near the detection limit north of the Subtropical Front.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-acc-bacterioplankton-fronts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:silicate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-acc-bacterioplankton-fronts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-microplastics-microbial-geochemistry-geochemical-associations",
+      "@type": "pkg:Claim",
+      "schema:text": "The Mantel analysis linked microplastic abundance to sediment depth, total and organic carbon, and porewater iron, manganese and phosphate at the sampled sites.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-microplastics-microbial-geochemistry"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-microplastics-microbial-geochemistry"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-microplastics-microbial-geochemistry-microbial-network",
+      "@type": "pkg:Claim",
+      "schema:text": "The correlation network linked counts of several polymer types to bacterial orders including Actinomarinales. These order-level associations do not identify organisms that consumed the particles.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-microplastics-microbial-geochemistry"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-microplastics-microbial-geochemistry"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jiulong-sulfur-mineral-core-chromium-reducible-sulfur",
+      "@type": "pkg:Claim",
+      "schema:text": "Chromium-reducible sulfur in core 973-4 ranged from 0.072 to 0.139 wt% in the shallowest unit and reached 1.211 wt% within unit III.",
+      "pkg:subject": {
+        "@id": "src:fl-jiulong-sulfur-mineral-core"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-reduction"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jiulong-sulfur-mineral-core"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lingshui-lindaspio-reference-genome-reference-assembly",
+      "@type": "pkg:Claim",
+      "schema:text": "The 1.66 Gb L. polybranchiata assembly comprised 8,977 contigs, with a contig N50 of 303,282 bp and 90.1% completeness for the metazoan BUSCO gene model assessment.",
+      "pkg:subject": {
+        "@id": "src:fl-lingshui-lindaspio-reference-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:long-read-genome-sequencing"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lingshui-lindaspio-reference-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-sitef-alvinocaris-population-genetics-haima-manus-shrimp-differentiation",
+      "@type": "pkg:Claim",
+      "schema:text": "For Alvinocaris longirostris, the COI-based comparison of Haima seep and Manus Basin vent samples gave a pairwise F_ST of 0.05176 (reported p < .05).",
+      "pkg:subject": {
+        "@id": "src:fl-haima-sitef-alvinocaris-population-genetics"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-sitef-alvinocaris-population-genetics"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-sitef-munidopsis-taxonomy-ryukyuensis-taxonomic-comparison",
+      "@type": "pkg:Claim",
+      "schema:text": "COI distances between Haima and Okinawa Trough M. ryukyuensis were 0.5–0.6%. The distance between M. ryukyuensis and M. lauensis was 13.1–13.8% in the authors' comparison.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-sitef-munidopsis-taxonomy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-sitef-munidopsis-taxonomy"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lingshui-macellicephaloides-vouchers-scale-worm-type-series",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors described M. lingshuiensis from the Lingshui material and deposited the holotype as MBM286812; the paratype lot MBM286813 has the same collection information.",
+      "pkg:subject": {
+        "@id": "src:fl-lingshui-macellicephaloides-vouchers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lingshui-macellicephaloides-vouchers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-taixinan-crinoid-wood-fall-crinoid-on-decaying-wood",
+      "@type": "pkg:Claim",
+      "schema:text": "The holotype and paratype of Endoxocrinus (Diplocrinus) kexuei, MBM287584 and MBM287585, were collected from a single piece of decaying wood at the Taixinan station.",
+      "pkg:subject": {
+        "@id": "src:fl-taixinan-crinoid-wood-fall"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-organic-substrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-taixinan-crinoid-wood-fall"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-yoldiella-species-delimitation-yoldiella-marker-delimitation",
+      "@type": "pkg:Claim",
+      "schema:text": "Each of the three molecular delimitation methods grouped the two Haima sequences together and apart from other sampled Yoldiidae, although the total number of groups differed across the methods.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-yoldiella-species-delimitation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-yoldiella-species-delimitation"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-shinkaia-host-transcriptome-comparison-host-expression-differences",
+      "@type": "pkg:Claim",
+      "schema:text": "The analysis identified 545 differentially expressed unigenes, with 339 higher and 206 lower in the vent samples relative to the Site F samples.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-shinkaia-host-transcriptome-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:host-transcriptomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-shinkaia-host-transcriptome-comparison"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-ganquan-faunal-baseline-combined-faunal-checklist",
+      "@type": "pkg:Claim",
+      "schema:text": "Across all three habitat groups, the expedition reported 41 taxa identified to genus or species, including 16 crustacean and 14 molluscan taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-ganquan-faunal-baseline"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-ganquan-faunal-baseline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jiaolong-f3-vertical-methane-cycling-jiaolong-shallow-sulfate-methane-transition",
+      "@type": "pkg:Claim",
+      "schema:text": "Sulfate dropped sharply and methane increased in the upper 6 cm of the geochemical core, placing the inferred sulfate–methane transition within that interval. Dissolved ferrous iron peaked at 26.6 µM at 12 cm.",
+      "pkg:subject": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:sulfate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jiaolong-f3-vertical-methane-cycling-jiaolong-anme-depth-partition",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-2a/b represented 44.5% of archaeal reads at 8–10 cm. The amplicon profile shifted toward ANME-3 at 20–22 cm, and CARD-FISH indicated ANME-3 predominance among the targeted groups in deep sediment.",
+      "pkg:subject": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jiaolong-f3-vertical-methane-cycling-jiaolong-potential-methane-oxidation",
+      "@type": "pkg:Claim",
+      "schema:text": "The largest reported net potentials were 900.20 nmol cm⁻³ d⁻¹ in the sulfate-amended 8–10 cm sediment and 37.99 nmol cm⁻³ d⁻¹ in the ferrihydrite-amended 12–14 cm sediment.",
+      "pkg:subject": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jiaolong-f3-vertical-methane-cycling"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-krishna-godavari-seep-hydrate-interface-bay-of-bengal-hydrate-interpretation",
+      "@type": "pkg:Claim",
+      "schema:text": "At the mound rim the imagery resolved an exposed white layer about 0.65 m thick. Together with acoustic reflectivity and local stability conditions, the authors interpreted the feature as near-seafloor gas hydrate.",
+      "pkg:subject": {
+        "@id": "src:fl-krishna-godavari-seep-hydrate-interface"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-krishna-godavari-seep-hydrate-interface"
       },
       "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"

@@ -1,0 +1,112 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.1093/femsec/fiag095", "slug": "east-antarctic-firn-transect-bacteria",
+      "title_zh": "东南极冰盖粒雪约千公里断面的微生物群落",
+      "fields": ["antarctic-prokaryotes"], "domains": ["Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"], "habitats": ["habitat:firn"], "methods": ["method:amplicon-sequencing", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://academic.oup.com/femsec/article/102/9/fiag095/8770426",
+      "first_publication_date": "2026-08-25", "date_evidence_url": "https://academic.oup.com/femsec/article/102/9/fiag095/8770426",
+      "type": ["Low-biomass firn-core transect with 16S profiles and ion measurements", "低生物量粒雪岩芯断面的 16S 群落剖面与离子测定"],
+      "scope": ["Four East Antarctic plateau firn cores along the 989 km inland transect. Core lengths were 19–27 m at elevations above 3,450 m.", "东南极高原一条 989 公里的内陆断面上采集的四根粒雪岩芯，芯长 19–27 米，采点海拔均超过 3,450 米。"],
+      "time": ["Norwegian–U.S. International Polar Year traverse, 2007/2008 field season; article published in 2026.", "挪威—美国国际极地年穿越考察的 2007/2008 野外季；论文于 2026 年发表。"],
+      "design": ["Profile bacterial and archaeal marker DNA at multiple depths in each core. Use sequencing controls and contaminant screening, examine read-depth sensitivity, and compare selected horizons with measured ion chemistry.", "分析每根岩芯多个深度的细菌与古菌标记 DNA，纳入测序对照与污染筛查，检验测序深度的影响，并对部分层位比较实测离子化学。"],
+      "use": ["Cite as a low-biomass sampling and community benchmark for East Antarctic plateau firn, with four spatially distinct cores and multiple within-core observations.", "可作为东南极高原低生物量粒雪的采样和群落基线，共有四根空间分离的岩芯，每根含多个深度观测。"],
+      "limit": ["Firn is compacted land snow, not sea ice. Marker DNA is not viability or functional evidence. Multiple depths within a core are not independent sites, and measured ions do not establish nutrient control.", "粒雪是陆地积雪压实而成，不是海冰。标记 DNA 不代表微生物存活或功能；同根岩芯的多个深度并非独立点位，离子测定不能证明营养盐调控。"],
+      "findings": [
+        {"id": "firn-marker-diversity", "object": "habitat:firn", "evidence": "reported",
+         "statement": ["Across the core profiles the study assigned 1,329 amplicon sequence variants to 187 orders in 39 phyla. Eighty-six of 90 samples met the 1,000-read cut-off used for most statistical analyses.", "岩芯剖面的 1,329 个扩增子序列变体被归入 39 个门、187 个目。90 个样品中有 86 个达到多数统计分析所采用的 1,000 条读段阈值。"],
+         "basis": ["A marker-DNA inventory and the number of samples retained at the stated read-depth threshold.", "标记 DNA 名录及在指定测序深度阈值下保留的样品数。"],
+         "locator": ["Materials and methods, Sampling protocol, Table 1, and DNA extraction and sequencing; Results, Number of reads between cores and Community composition, Figures 2–4.", "材料与方法：采样、表 1 及 DNA 提取与测序；结果：各岩芯读段数与群落组成，图 2–4。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1722478", "slug": "bipolar-lake-sediment-bacteria-contaminants",
+      "title_zh": "两极湖泊表层沉积物细菌群落与污染物剖面对比",
+      "fields": ["arctic-prokaryotes", "antarctic-prokaryotes"], "domains": ["Arctic prokaryotes", "Antarctic prokaryotes"], "poles": ["Arctic", "Antarctic"],
+      "regions": ["region:ny-alesund", "region:deception-island", "region:livingston-island"], "habitats": ["habitat:lake"],
+      "methods": ["method:amplicon-sequencing", "method:trace-metal-analysis", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1722478/full",
+      "type": ["Bipolar lake-sediment survey with bacterial markers, persistent pollutants and trace metals", "两极湖泊沉积物调查，结合细菌标记、持久性污染物和微量金属"],
+      "scope": ["Upper sediment from five lakes near Ny-Ålesund and seven on Livingston and Deception islands. One Arctic lake was profiled chemically but lacked usable microbiome data.", "新奥勒松附近五个湖泊与利文斯顿岛、欺骗岛上七个湖泊的表层沉积物。其中一个北极湖泊有化学数据，但缺少可用微生物组数据。"],
+      "time": ["Ny-Ålesund, 5–18 August 2021; South Shetland Islands, 25 January–1 February 2022.", "新奥勒松为 2021 年 8 月 5–18 日；南设得兰群岛为 2022 年 1 月 25 日至 2 月 1 日。"],
+      "design": ["Compare bacterial 16S amplicon profiles and the organic pollutant and trace-element measurements from the top 10 cm of lake sediment across lake categories and regions.", "比较各区域及湖泊类别的表层 10 厘米沉积物细菌 16S 扩增子谱、有机污染物与微量元素实测值。"],
+      "use": ["Cite as a matched-compartment bipolar comparison and as a baseline for distinguishing community composition from contaminant chemistry.", "可作为两极同类样品的比较基线，用来区分群落组成与污染物化学。"],
+      "limit": ["Regions, lake categories and sampling dates are not experimentally balanced. The marker data and ordinations cannot isolate pollutants as the cause of community differences or establish microbial degradation.", "区域、湖泊类别和采样日期未在实验上均衡。标记数据和排序分析不能判定污染物是群落差异的成因，也不能证明微生物降解。"],
+      "findings": [
+        {"id": "lake-bacterial-dissimilarity", "object": "realm:bacteria", "evidence": "inferred",
+         "statement": ["In the sampled lakes with microbial data, the authors' combined region-and-area PERMANOVA accounted for 45.4% of the Bray–Curtis community variation (p = .0008); alpha diversity nonetheless overlapped between regions.", "在具微生物数据的湖泊中，论文将区域及具体地点纳入同一个 PERMANOVA 模型，解释了 45.4% 的 Bray–Curtis 群落变异（p = .0008）；两区域的 α 多样性仍有重叠。"],
+         "basis": ["Bacterial ASV composition, Bray–Curtis dissimilarity and the specified joint permutation model.", "细菌扩增子序列变体组成、Bray–Curtis 相异度及指定联合置换模型。"],
+         "locator": ["Methods §§2.1–2.2 and Table 1; Results §3.4 and Figure 4a–b.", "方法第 2.1–2.2 节及表 1；结果第 3.4 节及图 4a–b。"]},
+        {"id": "lake-sediment-pah-contrast", "object": "driver:hydrocarbon-contamination", "evidence": "reported",
+         "statement": ["The measured sum of polycyclic aromatic hydrocarbons was 18.5–686.1 ppb in the sampled Arctic sediments and 2.6–6.3 ppb in the sampled Antarctic sediments.", "所采北极沉积物的多环芳烃实测总量为 18.5–686.1 ppb，所采南极沉积物为 2.6–6.3 ppb。"],
+         "basis": ["Measured concentrations across the selected lakes; not an estimate for either pole as a whole.", "所选湖泊的实测浓度，并非任一极区整体的估计。"],
+         "locator": ["Results §3.2, Figure 3 and Supplementary Table S2.", "结果第 3.2 节、图 3 及补表 S2。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1722591", "slug": "arctic-tundra-ammonia-oxidizing-archaeal-clades",
+      "title_zh": "环北极苔原土壤氨氧化古菌类群的分布",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:greenland", "pole:arctic"], "habitats": ["habitat:polar-soil"], "methods": ["method:amplicon-sequencing", "method:phylogenetics"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1722591/full",
+      "type": ["Archaeal community profiles of archived tundra soils, with a separate isolate comparison", "历史留存苔原土壤的古菌群落剖面及独立分离株对比"],
+      "scope": ["Archived tundra-soil DNA from Cherskii, Taymyr, Tazovsky and Zackenberg; the field component analyzed 15 samples including grouped topsoils and buried topsoil horizons.", "来自切尔斯基、泰梅尔、塔佐夫斯基及扎肯贝格的历史苔原土壤 DNA；野外样品部分分析 15 个样品，包括合并的表土及埋藏表土层。"],
+      "time": ["Reanalysed soil extracts from previously published surveys rather than a new synchronized sampling campaign.", "重新分析已发表调查保存的土壤提取物，并非一次新开展的同步采样。"],
+      "design": ["Classify archaeal 16S marker variants using phylogenetic placement and an existing 16S–amoA correspondence, and compare clade profiles with archived soil measurements.", "使用系统发育关系及已有 16S–amoA 对照关系对古菌 16S 标记变体归类，将类群谱与此前的土壤实测指标比较。"],
+      "use": ["Cite for the relative distribution of soil ammonia-oxidizer clades and for the need to distinguish marker-based representation from realized nitrification.", "可用于引用土壤氨氧化古菌类群的相对分布，并说明需区分标记序列组成与实际硝化作用。"],
+      "limit": ["Read proportions and 16S-based clade assignments are not absolute abundances or field activity measurements. Associations with soil properties do not isolate individual drivers.", "读段比例和基于 16S 的类群分配不是绝对丰度，也不等于野外活性测量。与土壤性质的关联不能分离单个驱动因素的作用。"],
+      "findings": [
+        {"id": "ammonia-oxidizer-archaeal-reads", "object": "realm:archaea", "evidence": "inferred",
+         "statement": ["Across the soils, lineages assigned as ammonia-oxidizing archaea represented 5–48% of archaeal reads. The three assigned clades NS-zeta, NS-gamma and NS-delta co-occurred across all 15 profiles, with one usually predominating within the ammonia-oxidizer reads.", "在这些土壤中，归为氨氧化古菌的类群占古菌读段的 5–48%。NS-zeta、NS-gamma 和 NS-delta 三个类群在全部 15 个剖面中共同出现，通常有一支在氨氧化古菌读段中占优势。"],
+         "basis": ["Within-library marker-read proportions after reference-based clade assignment.", "基于参考关系完成类群分配后，测序文库内的标记读段比例。"],
+         "locator": ["Methods, Sample collection and Sequence processing and amoA clade assignment; Results, Environmental distribution of Nitrososphaerales, Figure 2 and Supplementary Table S4.", "方法：采样、序列分析与 amoA 类群分配；结果：Nitrososphaerales 的环境分布，图 2 及补表 S4。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-68625-8", "slug": "nw-greenland-ice-algae-macronutrients",
+      "title_zh": "格陵兰西北部冰川冰藻栖境的消融与溶解态氮磷",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:greenland"], "habitats": ["habitat:glacial-ice", "habitat:ice-cap-surface"],
+      "methods": ["method:geochemistry", "method:microscopy"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41467-026-68625-8",
+      "type": ["Two-site nutrient profiles and glacier-algal mass-balance comparison", "两处冰体的营养盐剖面与冰川藻类质量平衡对比"],
+      "scope": ["Qaanaaq ice cap and an adjacent inland Greenland Ice Sheet site. Surface weathering crust, transition ice and deeper unweathered ice were analyzed.", "卡纳克冰帽及邻近的格陵兰冰盖内陆点位；分别分析表层风化壳、过渡冰和较深的未风化冰。"],
+      "time": ["Northwest Greenland fieldwork, 27 July–3 August 2023.", "格陵兰西北部野外调查，2023 年 7 月 27 日至 8 月 3 日。"],
+      "design": ["Measure low concentrations of dissolved nitrogen and phosphorus in the ice zones, count surface glacier algae and compare seasonal nutrient supply with biomass requirements using a mass balance.", "测定不同冰层中低浓度的溶解态氮磷，对表面冰川藻类进行计数，并利用质量平衡比较季节性营养盐供给与生物量需求。"],
+      "use": ["Cite for directly measured dissolved nutrients in algal glacier ice and distinguish concentration from seasonal supply.", "可用于引用冰川藻类所处冰层的溶解态营养盐实测值，并区分营养盐浓度与季节性供给量。"],
+      "limit": ["Two late-summer glacier-ice sites do not establish nutrient limitation throughout Greenland or in marine sea ice. Bulk melt chemistry and a mass balance do not measure uptake kinetics or growth responses to a nutrient manipulation.", "两个夏末冰川点位不能确定整个格陵兰或海洋海冰中的营养限制。整体融冰化学与质量平衡均不测定吸收动力学，也不等同于营养盐操纵下的生长响应。"],
+      "findings": [
+        {"id": "greenland-ice-reactive-phosphorus", "object": "nutrient:phosphate", "evidence": "reported",
+         "statement": ["Median soluble reactive phosphorus in the Qaanaaq weathering crust and unweathered ice was 35 and 18 nM, respectively. The corresponding medians at the Greenland Ice Sheet site were 28 and 20 nM.", "卡纳克风化壳与未风化冰中的可溶性活性磷中位数分别为 35 和 18 nM；格陵兰冰盖点位分别为 28 和 20 nM。"],
+         "basis": ["Direct dissolved-nutrient measurements reported by site and ice zone; the medians alone do not establish a significant depth effect.", "按点位、冰层报告的溶解态营养盐实测值；仅由中位数不能判定深度效应显著。"],
+         "locator": ["Methods, Site description and sampling; Results and Discussion, Nutrient availability at and below the weathering crust, Figure 2a and Table 1.", "方法：站位与采样；结果与讨论：风化壳及其下方的营养盐可用性，图 2a 及表 1。"]}
+      ]
+    },
+    {
+      "doi": "10.1002/mlf2.70094", "slug": "southern-ocean-acc-bacterioplankton-fronts",
+      "title_zh": "环南极流锋面两侧表层细菌群落及硅酸盐对比",
+      "fields": ["antarctic-prokaryotes", "polar-earth-system"], "domains": ["Antarctic prokaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing", "method:shotgun-metagenomics", "method:geochemistry"], "accessions": ["CRA016334", "CRA033109"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13439544/",
+      "type": ["Research letter: front-stratified Southern Ocean bacterioplankton survey", "研究快报：按锋面分组的南大洋浮游细菌调查"],
+      "scope": ["Forty-five surface seawater samples between 42°S and 70°S, divided into a circum-Antarctic group (28), a group spanning the fronts (9), and a group north of the Subtropical Front (8). Eight samples had metagenomic data.", "42°S 至 70°S 的 45 个表层海水样品，分为环南极组（28）、横跨锋面组（9）及副热带锋以北组（8）；其中 8 个有宏基因组数据。"],
+      "time": ["The survey sampled during the austral polar-day period and acknowledges RV Xue Long 2. It does not provide a seasonal comparison of the front transect.", "断面调查在南极极昼时段采样，论文鸣谢雪龙 2 号科考船；该锋面断面未做季节对照。"],
+      "design": ["Contrast front-defined groups using bacterial marker profiles, a community-assembly null model, dissolved nutrients and a subset of metagenomes.", "结合细菌标记谱、群落构建零模型、溶解营养盐和部分宏基因组，比较按锋面界定的样品组。"],
+      "use": ["Cite as a Southern Ocean case where surface bacterial turnover and nutrient contrasts co-occur across fronts defined by the Antarctic Circumpolar Current.", "可作为南大洋案例，说明环南极流锋面两侧同时存在表层细菌群落更替和营养盐差异。"],
+      "limit": ["The survey and null model do not track trajectories of individual organisms or experimentally isolate cross-front transport from water-mass chemistry. Metagenomic genes indicate functional potential, not a process rate.", "调查与零模型未追踪个体移动，也没有通过实验把跨锋输运与水团化学区分开。宏基因组基因反映功能潜力，不代表过程速率。"],
+      "findings": [
+        {"id": "fronts-bacterial-turnover", "object": "process:microbial-dispersal", "evidence": "inferred",
+         "statement": ["The front-based groups differed in bacterioplankton composition (ANOSIM R = 0.9, p < .01). In the null-model comparison of the circum-Antarctic and northern groups, 40.5% of turnover was assigned to dispersal limitation.", "不同锋面组的浮游细菌组成有差异（ANOSIM R = 0.9，p < .01）。比较环南极组与北侧组时，零模型将 40.5% 的群落更替归为扩散限制。"],
+         "basis": ["Bray–Curtis analysis of similarities and an iCAMP partition, not a measured migration rate.", "Bray–Curtis 相异度的相似性分析与 iCAMP 划分结果，并非实测迁移率。"],
+         "locator": ["Main text, sampling group definitions and bacterial assembly results, Figure 1a–d.", "正文：采样分组说明与细菌群落构建结果，图 1a–d。"]},
+        {"id": "silicate-front-contrast", "object": "nutrient:silicate", "evidence": "reported",
+         "statement": ["The study reported a surface silicate contrast from 40.9 µmol L⁻¹ in its circum-Antarctic group to near the detection limit north of the Subtropical Front.", "论文报告，表层硅酸盐由环南极组的 40.9 µmol L⁻¹ 降至副热带锋以北接近检测限。"],
+         "basis": ["The paper's group-level comparison of dissolved nutrient data.", "论文对各组溶解营养盐数据的比较。"],
+         "locator": ["Main text, front and nutrient comparison, Supporting Information Figure S8A–C.", "正文：锋面与营养盐对比，补图 S8A–C。"]}
+      ]
+    }
+  ]
+}

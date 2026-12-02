@@ -1,0 +1,70 @@
+{
+  "reviewed_at": "2026-12-01",
+  "papers": [
+    {
+      "doi": "10.1093/plankt/fbag064", "slug": "arclim-barents-foraminifer-culture",
+      "title_zh": "巴伦支海入口浮游有孔虫 Turborotalita quinqueloba 的培养与棘再生观察",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:barents-sea-opening"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:cultivation", "method:microscopy"],
+      "access": "full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13496244/",
+      "first_publication_date": "2026-08-21", "date_evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42630937/",
+      "type": ["Shipboard sampling followed by individual protist culture observations", "船载采样与原生生物个体培养观察"],
+      "scope": ["Planktonic foraminifera from the upper 50 m at station HH24-NP-866-870 (71°N, 11°E) in the Atlantic inflow approach to the Barents Sea. The other station supplied seawater, not an independent sample of foraminifera.", "浮游有孔虫采自大西洋水进入巴伦支海入口处 HH24-NP-866-870 站（71°N，11°E）的上层 50 米；另一站仅提供海水，并非独立的有孔虫采样站。"],
+      "time": ["RV Helmer Hanssen cruise ARCLIM-24-1, 5–11 June 2024; the culture experiment ended on day 29.", "Helmer Hanssen 号 ARCLIM-24-1 航次，2024 年 6 月 5–11 日；培养实验在第 29 天结束。"],
+      "design": ["Follow field-collected Turborotalita quinqueloba individually and document spine condition, buoyancy, calcification and survival over the culture period.", "对野外采集的 Turborotalita quinqueloba 逐个跟踪，记录培养期间的棘、浮力状态、钙化与存活。"],
+      "use": ["Cite as a direct observation of spine recovery in a living subpolar planktonic foraminifer collected at an Arctic gateway.", "可引用为北极门户海域所采亚极地浮游有孔虫活体棘再生的直接观察证据。"],
+      "limit": ["The observations concern one collection and the study's culture conditions. They did not establish a complete life cycle, population-level survival at sea, or an effect on natural dispersal.", "观察仅对应一次采集以及该研究的培养条件；未证实完整生活史、海上种群存活率或对自然扩散的影响。"],
+      "findings": [
+        {"id": "spine-regrowth", "object": "realm:eukaryota", "evidence": "reported",
+         "statement": ["Among 355 tracked individuals, 87 regrew spines on days 4–12; 35 of those individuals were observed floating.", "在跟踪的 355 个个体中，87 个于第 4–12 天重新长出棘，其中 35 个被观察到呈漂浮状态。"],
+         "basis": ["Individual microscope observations and counts among the retained animals.", "对纳入分析的个体逐一进行显微观察和计数。"],
+         "locator": ["Methods, Oceanographic setting and Plankton sampling; Results, Culturing response.", "方法：海洋环境与浮游生物采样；结果：培养响应。"]}
+      ]
+    },
+    {
+      "doi": "10.1002/ece3.71080", "slug": "barents-copepod-trophic-isotopes",
+      "title_zh": "巴伦支海入口桡足类的氨基酸氮同位素基线与营养级",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:barents-sea-opening", "region:svalbard"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:compound-specific-isotopes"], "accessions": ["BODC ULV230047"],
+      "access": "full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11911133/",
+      "type": ["Multi-year plankton transect with amino-acid-specific nitrogen isotope analysis", "多年浮游生物断面与氨基酸单体氮同位素分析"],
+      "scope": ["Near-surface Continuous Plankton Recorder samples of Calanus spp. on the Tromsø–Svalbard route across the Barents Sea Opening.", "特罗姆瑟至斯瓦尔巴断面横跨巴伦支海入口；通过连续浮游生物记录仪采集近表层 Calanus 属桡足类样品。"],
+      "time": ["The transect comparison used June samples in 2010, 2011, 2013, 2014 and 2016; 2015 did not provide comparable route coverage.", "断面对比采用 2010、2011、2013、2014 和 2016 年的 6 月样品；2015 年的断面覆盖不足以纳入比较。"],
+      "design": ["Compare phenylalanine δ¹⁵N baselines and alanine- versus glutamate-based trophic-position estimates across the route; contextualize the isotope measurements with gridded environmental data.", "比较断面各区段的苯丙氨酸 δ¹⁵N 基线，以及由丙氨酸和谷氨酸分别估算的营养级；结合格点环境数据解释同位素差异。"],
+      "use": ["Cite for spatial variation in a sub-Arctic nitrogen isotope baseline and for the sensitivity of copepod trophic-position estimates to the chosen amino-acid proxy.", "可用于说明亚北极氮同位素基线具有空间差异，以及桡足类营养级估算对氨基酸指标选择的敏感性。"],
+      "limit": ["Trophic positions are isotope-derived. The study did not directly measure grazing, identify individual prey, or resolve feeding by each Calanus species; environmental associations do not isolate the effect of any one water mass.", "营养级来自同位素推算。该研究未直接测定摄食、鉴定具体猎物或区分 Calanus 属各物种的食性；环境相关性也不能单独识别某一水团的效应。"],
+      "findings": [
+        {"id": "isotope-baseline", "object": "driver:water-mass", "evidence": "reported",
+         "statement": ["Mean copepod phenylalanine δ¹⁵N was 4.8‰ in the authors' coastal group and 2.7‰ in the open-water group.", "按研究的分组，近岸组桡足类苯丙氨酸 δ¹⁵N 均值为 4.8‰，外海组为 2.7‰。"],
+         "basis": ["Measured amino-acid isotope ratios compared between coastal and open-water samples.", "比较近岸与外海样品实测的氨基酸同位素比值。"],
+         "locator": ["Methods, Study Area and Plankton Sampling and Selection; Results, Spatio-Temporal Variability in Nitrogen Isotope Baseline, Figure 6a.", "方法：研究海域及浮游生物采样与筛选；结果：氮同位素基线的时空变异，图 6a。"]},
+        {"id": "trophic-proxy-difference", "object": "realm:eukaryota", "evidence": "inferred",
+         "statement": ["Trophic-position estimates were 2.1–4.4 using alanine and 1.5–2.5 using glutamate. The difference was consistent with an intermediate protistan food-web contribution under the study's proxy assumptions.", "基于丙氨酸推算的营养级为 2.1–4.4，基于谷氨酸推算的为 1.5–2.5。在研究所用替代指标的假设下，这一差异与原生生物参与食物网中间环节的解释相符。"],
+         "basis": ["Comparison of two compound-specific isotope estimators, not a feeding or prey-tracing assay.", "两种化合物单体同位素估算方法的比较，并非摄食实验或猎物追踪。"],
+         "locator": ["Results, trophic-position results, Figure 8; Discussion.", "结果：营养级估算，图 8；讨论。"]}
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0267586", "slug": "bering-dbo-pigment-bloom-stages",
+      "title_zh": "白令海北部浮游植物水华阶段的色素估算与海冰背景",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:northern-bering-sea"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:pigment-analysis", "method:remote-sensing"],
+      "access": "full_text_extracts", "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267586",
+      "type": ["Repeated shipboard pigment sampling compared with ocean-colour and sea-ice time series", "重复船载色素采样与海色及海冰时间序列的对比"],
+      "scope": ["Northern Bering Sea stations in Distributed Biological Observatory regions DBO1 and DBO2; comparison uses near-surface shipboard water and satellite products.", "白令海北部分布式生物观测网 DBO1 与 DBO2 站点；对比近表层船采海水与卫星产品。"],
+      "time": ["July visits during seven CCGS Sir Wilfrid Laurier cruises, 2013–2019.", "加拿大海岸警卫队 Sir Wilfrid Laurier 号于 2013–2019 年每年 7 月开展的七个航次。"],
+      "design": ["Use the pheophytin fraction at 5 m to distinguish early and post-bloom observations classified using seasonal satellite chlorophyll curves; contextualize the comparison with ice concentration and breakup timing.", "结合卫星叶绿素季节曲线的分类，用 5 米水深脱镁叶绿素比例区分水华早期和峰后观测，并结合海冰密集度与解体时间比较。"],
+      "use": ["Cite as a northern Bering Sea example of comparing a snapshot shipboard pigment indicator with satellite-derived bloom phenology.", "可作为用单次船载色素观测与卫星推断的水华物候进行比较的白令海北部实证案例。"],
+      "limit": ["The cut-off was selected and assessed on the same restricted subset; it is not an external validation. Neither classifier directly measures primary production, taxonomy or in-ice microbiomes.", "阈值在同一个受限样本子集上确定并评估，不是独立验证。两种分类方法均不直接测定初级生产力、分类组成或海冰内微生物群落。"],
+      "findings": [
+        {"id": "pigment-satellite-agreement", "object": "process:phytoplankton-bloom-phenology", "evidence": "inferred",
+         "statement": ["A 28% pheophytin fraction cut-off produced 75% agreement with satellite-derived bloom stages across 28 station-year observations with sufficient satellite records and a classifiable bloom.", "在卫星时间序列覆盖充分且可判定水华阶段的 28 个站次–年份观测中，脱镁叶绿素比例取 28% 为阈值时，与卫星推断的水华阶段判定一致率为 75%。"],
+         "basis": ["Classification agreement within the analyzed subset, excluding inadequate satellite series and the satellite no-bloom class.", "分析子集内的分类一致性；剔除覆盖不足的卫星时间序列及卫星判为无水华的观测。"],
+         "locator": ["Methods, Shipboard measurements and Pheophytin threshold model; Results, chlorophyll comparison and Table 1.", "方法：船载测定及脱镁叶绿素阈值模型；结果：叶绿素对比及表 1。"]}
+      ]
+    }
+  ]
+}

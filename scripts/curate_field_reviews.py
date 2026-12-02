@@ -8,6 +8,7 @@ Builds and reports read no publisher text from the private cache.
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import re
 from collections import Counter
@@ -17,7 +18,7 @@ from pathlib import Path
 from citation_utils import bibliographic_date_parts
 from export_cold_seep_references import one, reference
 from prepare_public_data import restricted_paths
-from update_field_library import CONFIG, DATA, OUTPUT, ROOT, load_data, write_inventory, curate_memberships
+from update_field_library import CACHE_ROOT, CONFIG, DATA, OUTPUT, ROOT, load_data, write_inventory, curate_memberships
 from update_zh_translations import claim_payload, digest, source_payload
 
 FULL_TEXT = {"full_text_extracts", "publisher_full_text_extracts"}
@@ -61,6 +62,36 @@ def load_batches():
     return packets, {doi: row for doi, row in holds.items() if doi not in packets}
 
 
+def discovery_citation_records(cache_dir, dois):
+    """Reuse the original, dated Crossref deposits, never discovery titles alone."""
+    records = {}
+    for path in sorted(cache_dir.glob("*.json.gz")):
+        if path.name in {"crossref-doi-records.json.gz", "crossref-references.json.gz"}:
+            continue
+        with gzip.open(path, "rt", encoding="utf-8") as stream:
+            envelope = json.load(stream)
+        if not envelope.get("key", "").startswith("crossref|"):
+            continue
+        for work in envelope["payload"]["results"]:
+            doi = work["DOI"].lower()
+            if doi not in dois:
+                continue
+            if work.get("author_count") != len(work.get("author", [])):
+                continue
+            # The cached search also contains abstracts; copy only citation and
+            # publication-version fields into the canonical metadata.
+            fields = {
+                "DOI", "type", "title", "author", "container-title", "issued",
+                "published", "published-print", "published-online", "volume",
+                "issue", "page", "article-number", "update-to", "updated-by",
+            }
+            record = {key: value for key, value in work.items() if key in fields}
+            record["author"] = [{"family": family, "given": given} if family else {"literal": given}
+                                for family, given in work["author"]]
+            records[doi] = record
+    return records
+
+
 def materialize(library, packets):
     from validate import ALLOWED_PREDICATES, EVIDENCE_TYPES
 
@@ -81,6 +112,7 @@ def materialize(library, packets):
         seep_metadata[collection] = load_data(prefix + "_metadata.json", {"records": {}})
         seep_reviews[collection] = load_data(prefix + "_reviews.json", {"reviews": []})
     added = 0
+    discovery_metadata = None
     for doi, row in packets.items():
         sid = "src:fl-" + row["slug"]
         if doi in source_by_doi:
@@ -93,7 +125,19 @@ def materialize(library, packets):
         cache_name = re.sub(r"[^a-z0-9]+", "-", doi) + ".json"
         cache_path = ROOT / ".research-cache" / cache_name
         cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
-        record = cache.get("csl") or metadata["records"].get(doi, {})
+        # A Crossref deposit verifies the citation, not the claim.
+        record = cache.get("csl") or metadata["records"].get(doi) or next(
+            (inventory["records"][doi] for inventory in seep_metadata.values() if doi in inventory["records"]), {}
+        )
+        if not record:
+            # This fallback is reserved for a dated publisher-text review of a
+            # journal DOI previously resolved in the field discovery run.
+            require(row["access"] == "publisher_full_text_extracts" and candidates[doi].get("crossref_resolved"),
+                    "Resolve journal metadata first: " + doi)
+            if discovery_metadata is None:
+                snapshot_date = date.fromisoformat(library["as_of"]).isoformat()
+                discovery_metadata = discovery_citation_records(CACHE_ROOT / snapshot_date, set(packets) - set(source_by_doi))
+            record = discovery_metadata.get(doi, {})
         require(str(record.get("DOI", "")).lower() == doi and record.get("author") and record.get("type") == "journal-article", "Resolve journal metadata first: " + doi)
         require(not record.get("update-to") and not record.get("updated-by") and cache.get("record", {}).get("isRetracted") != "Y"
                 and not re.match(r"^(withdrawn|retracted|correction to|corrigendum)", one(record["title"]), re.I),

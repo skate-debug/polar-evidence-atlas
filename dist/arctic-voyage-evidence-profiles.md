@@ -3040,7 +3040,7 @@ Evidence / 证据：full_text_extracts; Abstract; sections 2.1 and 3.1: station 
 
 ## Reused evidence / 复用证据
 
-These existing verification records were reused, not counted again as new papers or newly reviewed full text. / 以下复用已有核查记录，不重复计为新增论文或本轮新增全文核查。
+Reading set updated 2026-12-02. These profiles are reused without counting a paper again. / 阅读专题更新于 2026-12-02；以下复用档案不重复计为新增论文。
 
 | Source / 来源 | Previous verification / 原核查日期 | Scope / 范围 |
 |---|---|---|
@@ -3061,3 +3061,6 @@ These existing verification records were reused, not counted again as new papers
 | [Atlantic water influx and sea-ice cover drive taxonomic and functional shifts in Arctic marine bacterial communities](https://doi.org/10.1038/s41396-023-01461-6) | 2026-08-09 | East Greenland Current time series with Tara Arctic and MOSAiC comparisons. |
 | [Novel microbial communities of the Haakon Mosby mud volcano and their role as a methane sink](https://doi.org/10.1038/nature05227) | 2026-11-04 | Haakon Mosby Mud Volcano, Barents Sea, 72°N, 14°44′E, 1,250 m water depth. |
 | [Phytoplankton fatty acid proportions in the Canadian Arctic are strongly affected by temperature, salinity, and phosphate in late summer](https://doi.org/10.1371/journal.pone.0340414) | 2026-12-01 | Canadian Arctic seawater at the surface and subsurface chlorophyll maximum (SCM), including the Beaufort Sea, archipelago, Baffin Bay and North Water Polynya. The study reports 33 stations in 2019 and 42 in 2021, with some revisited sites. |
+| [Extensive culturing experiment on Turborotalita quinqueloba (spinose planktonic foraminifera)](https://doi.org/10.1093/plankt/fbag064) | 2026-12-01 | Planktonic foraminifera from the upper 50 m at station HH24-NP-866-870 (71°N, 11°E) in the Atlantic inflow approach to the Barents Sea. The other station supplied seawater, not an independent sample of foraminifera. |
+| [Dietary Flexibility of Calanoid Copepods in the Sub‐Arctic Atlantic: The Role of Protistan Microzooplankton](https://doi.org/10.1002/ece3.71080) | 2026-12-01 | Near-surface Continuous Plankton Recorder samples of Calanus spp. on the Tromsø–Svalbard route across the Barents Sea Opening. |
+| [Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea](https://doi.org/10.1371/journal.pone.0267586) | 2026-12-01 | Northern Bering Sea stations in Distributed Biological Observatory regions DBO1 and DBO2; comparison uses near-surface shipboard water and satellite products. |

@@ -2,7 +2,7 @@
 
 Publication discovery window: 2016-10-12 to 2026-11-05. Source-review update: 13 October 2026.
 
-332 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 332 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+333 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 333 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -54,13 +54,13 @@ Chen, Z., Ma, S., Qin, G., Qu, M., Zhang, B., & Lin, Q. (2022). Strategy of micr
 
 Chen, Z., Wang, L., Liu, D., & Pan, Z. (2026). Occurrence patterns, spatial heterogeneity, and compositional variation of PFASs in deep-sea cold seep sediments from the northern South China Sea. *Environmental Pollution, 403*, Article 128425. https://doi.org/10.1016/j.envpol.2026.128425
 
-Cheng, J., Hui, M., & Sha, Z. (2019). Transcriptomic analysis reveals insights into deep-sea adaptations of the dominant species, *Shinkaia crosnieri* (crustacea: Decapoda: Anomura), inhabiting both hydrothermal vents and cold seeps. *BMC Genomics, 20*(1), Article 388. https://doi.org/10.1186/s12864-019-5753-7
+Cheng, J., Hui, M., & Sha, Z. (2019). Transcriptomic analysis reveals insights into deep-sea adaptations of the dominant species, *Shinkaia crosnieri* (Crustacea: Decapoda: Anomura), inhabiting both hydrothermal vents and cold seeps. *BMC Genomics, 20*(1), Article 388. https://doi.org/10.1186/s12864-019-5753-7
 
 Cong, M., Zhang, Y., Feng, X., Pang, X., Liu, Y., Zhang, X., Yang, Z., & Wang, J. (2022). Anti-inflammatory alkaloids from the cold-seep-derived fungus *Talaromyces helicus* SCSIO41311. *3 Biotech, 12*(8), Article 161. https://doi.org/10.1007/s13205-022-03237-9
 
 Cui, H., Su, X., Chen, F., Holland, M., Yang, S., Liang, J., Su, P., Dong, H., & Hou, W. (2019). Microbial diversity of two cold seep systems in gas hydrate-bearing sediments in the South China Sea. *Marine Environmental Research, 144*, 230–239. https://doi.org/10.1016/j.marenvres.2019.01.009
 
-Dai, Q., Xu, T., Li, Y., Sun, Y., Lin, Y., Yahagi, T., Perez, M., Qian, P., & Qiu, J. (2026). Comparative population genetics of two alvinocaridid shrimp species in chemosynthetic ecosystems of the western Pacific. *Integrative Zoology, 21*(2), 291–303. https://doi.org/10.1111/1749-4877.12954
+Dai, Q., Xu, T., Li, Y., Sun, Y., Lin, Y., Yahagi, T., Perez, M., Qian, P.-Y., & Qiu, J.-W. (2026). Comparative population genetics of two alvinocaridid shrimp species in chemosynthetic ecosystems of the western Pacific. *Integrative Zoology, 21*(2), 291–303. https://doi.org/10.1111/1749-4877.12954
 
 Deng, Y., Chen, F., Hu, Y., Guo, Q., Cao, J., Chen, H., Zhou, J., Jiang, X., & Zhu, J. (2020). Methane seepage patterns during the middle Pleistocene inferred from molybdenum enrichments of seep carbonates in the South China Sea. *Ore Geology Reviews, 125*, Article 103701. https://doi.org/10.1016/j.oregeorev.2020.103701
 
@@ -78,9 +78,9 @@ Ding, L., Zhao, M., Yu, M., Li, L., & Huang, C.-Y. (2017). Biomarker assessments
 
 Dong, D., Li, X., Yang, M., Gong, L., Li, Y., Sui, J., Gan, Z., Kou, Q., Xiao, N., & Zhang, J. (2021). Report of epibenthic macrofauna found from Haima cold seeps and adjacent deep-sea habitats, South China Sea. *Marine Life Science & Technology, 3*(1), 1–12. https://doi.org/10.1007/s42995-020-00073-9
 
-Dong, D., Seid, C. A., Li, X., & Rouse, G. W. (2025). Taxonomic revision of two dominant Munidopsis species (Decapoda, anomura, munidopsidae) from the cold seeps in the northern South China Sea: New records and complementary descriptions. *ZooKeys, 1261*, 165–188. https://doi.org/10.3897/zookeys.1261.171276
+Dong, D., Seid, C. A., Li, X., & Rouse, G. W. (2025). Taxonomic revision of two dominant *Munidopsis* species (Decapoda, Anomura, Munidopsidae) from the cold seeps in the northern South China Sea: New records and complementary descriptions. *ZooKeys, 1261*, 165–188. https://doi.org/10.3897/zookeys.1261.171276
 
-Dong, G., Li, X., Wang, B., & Meng, L. (2025). Three new meroterpenoids with antimicrobial activity characterized from the cold‐seep‐derived *Alternaria alstroemeriae* CS‐745. *Chemistry & Biodiversity, 22*(10), Article e01369. https://doi.org/10.1002/cbdv.202501369
+Dong, G.-H., Li, X.-M., Wang, B.-G., & Meng, L.-H. (2025). Three new meroterpenoids with antimicrobial activity characterized from the cold‐seep‐derived *Alternaria alstroemeriae* CS‐745. *Chemistry & Biodiversity, 22*(10), Article e01369. https://doi.org/10.1002/cbdv.202501369
 
 Dong, X., Peng, Y., Wang, M., Woods, L., Wu, W., Wang, Y., Xiao, X., Li, J., Jia, K., Greening, C., Shao, Z., & Hubert, C. R. J. (2023). Evolutionary ecology of microbial populations inhabiting deep sea sediments associated with cold seeps. *Nature Communications, 14*(1), Article 1127. https://doi.org/10.1038/s41467-023-36877-3
 
@@ -98,11 +98,11 @@ Fang, Y., Wei, J., Lu, H., Liang, J., Lu, J., Fu, J., & Cao, J. (2019). Chemical
 
 Feng, D., Qiu, J.-W., Hu, Y., Peckmann, J., Guan, H., Tong, H., Chen, C., Chen, J., Gong, S., Li, N., & Chen, D. (2018). Cold seep systems in the South China Sea: An overview. *Journal of Asian Earth Sciences, 168*, 3–16. https://doi.org/10.1016/j.jseaes.2018.09.021
 
-Feng, J., Li, C., Tang, L., Wu, X., Wang, Y., Yang, Z., Yuan, W., Sun, L., Hu, W., & Zhang, S. (2023). Tracing the century‐long evolution of microplastics deposition in a cold seep. *Advanced Science, 10*(10), Article 2206120. https://doi.org/10.1002/advs.202206120
-
 Feng, J., Yang, S., Wang, H., Liang, J., Fang, Y., & Luo, M. (2019). Methane source and turnover in the shallow sediments to the west of Haima cold seeps on the northwestern slope of the South China Sea. *Geofluids, 2019*, 1–18. https://doi.org/10.1155/2019/1010824
 
 Feng, J.-C., Li, C.-R., Tang, L., Wu, X.-N., Wang, Y., Yang, Z., Yuan, W., Sun, L., Hu, W., & Zhang, S. (2022). *Tracing the century-long evolution of microplastics deposited in cold seep*. [Preprint]. Preprint server. https://doi.org/10.21203/rs.3.rs-1948792/v1
+
+Feng, J.-C., Li, C.-R., Tang, L., Wu, X.-N., Wang, Y., Yang, Z., Yuan, W., Sun, L., Hu, W., & Zhang, S. (2023). Tracing the century‐long evolution of microplastics deposition in a cold seep. *Advanced Science, 10*(10), Article 2206120. https://doi.org/10.1002/advs.202206120
 
 Fu, L., Liu, Y., Wang, M., Lian, C., Cao, L., Wang, W., Sun, Y., Wang, N., & Li, C. (2024). The diversification and potential function of microbiome in sediment-water interface of methane seeps in South China Sea. *Frontiers in Microbiology, 15*, Article 1287147. https://doi.org/10.3389/fmicb.2024.1287147
 
@@ -110,7 +110,7 @@ Gao, C., Hu, Y., Peckmann, J., Chen, L., Liang, Q., Chen, D., & Feng, D. (2026).
 
 Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung, E. L.-H., Liu, D., & Yan, W. (2024). Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing. *mSphere, 9*(12), Article e00770-24. https://doi.org/10.1128/msphere.00770-24
 
-Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus yoldiella (Bivalvia, protobranchia, yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
+Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus *Yoldiella* (Bivalvia, Protobranchia, Yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
 
 Ge, L., Chen, W., Zhu, B., Fan, M., Yang, T., & Jiang, S. (2020). Sr and nd isotopes of cold seep carbonates from the northern South China Sea as proxies for fluid sources. *Marine and Petroleum Geology, 115*, Article 104284. https://doi.org/10.1016/j.marpetgeo.2020.104284
 
@@ -150,9 +150,9 @@ Hu, T., Luo, M., Qi, Y., He, D., Chen, L., Xu, Y., & Chen, D. (2023). Molecular 
 
 Hu, T., Luo, M., Xu, Y., Gong, S., & Chen, D. (2021). Production of labile protein-like dissolved organic carbon associated with anaerobic methane oxidization in the Haima cold seeps, South China Sea. *Frontiers in Marine Science, 8*, Article 797084. https://doi.org/10.3389/fmars.2021.797084
 
-Hu, X., Li, X., Yang, S., Wang, B., & Meng, L. (2022). New cytochalasin derivatives from deep‐sea cold seep‐derived endozoic fungus *Curvularia verruculosa* CS‐129. *Chemistry & Biodiversity, 19*(8), Article e202200550. https://doi.org/10.1002/cbdv.202200550
-
 Hu, X.-Y., Li, X.-M., Li, X., Wang, B.-G., & Meng, L.-H. (2026). Genome analysis-led discovery of antimicrobial and herbicidal cytochalasans from the cold-seep-sourced endozoic *Curvularia verruculosa* CS-129. *Bioorganic Chemistry, 168*, Article 109304. https://doi.org/10.1016/j.bioorg.2025.109304
+
+Hu, X.-Y., Li, X.-M., Yang, S.-Q., Wang, B.-G., & Meng, L.-H. (2022). New cytochalasin derivatives from deep‐sea cold seep‐derived endozoic fungus *Curvularia verruculosa* CS‐129. *Chemistry & Biodiversity, 19*(8), Article e202200550. https://doi.org/10.1002/cbdv.202200550
 
 Hu, X.-Y., Wang, C.-Y., Li, X.-M., Yang, S.-Q., Li, X., Wang, B.-G., Si, S.-Y., & Meng, L.-H. (2021). Cytochalasin derivatives from the endozoic *Curvularia verruculosa* CS-129, a fungus isolated from the deep-sea squat lobster *Shinkaia crosnieri* living in the cold seep environment. *Journal of Natural Products, 84*(12), 3122–3130. https://doi.org/10.1021/acs.jnatprod.1c00907
 
@@ -206,7 +206,7 @@ Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting mi
 
 Kong, Y., Lei, H., Zhang, Z., Cheng, W., Wang, B., Pan, F., Huang, F., Huang, F., & Li, W. (2021). Depth profiles of geochemical features, geochemical activities and biodiversity of microbial communities in marine sediments from the Shenhu area, the northern South China Sea. *Science of The Total Environment, 779*, Article 146233. https://doi.org/10.1016/j.scitotenv.2021.146233
 
-Kunath, P., Crutchley, G., Chi, W., Berndt, C., Liu, C., Elger, J., Klaeschen, D., & Bohrmann, G. (2022). Episodic venting of a submarine gas seep on geological time scales: Formosa ridge, northern South China Sea. *Journal of Geophysical Research: Solid Earth, 127*(9), Article e2022JB024668. https://doi.org/10.1029/2022jb024668
+Kunath, P., Crutchley, G., Chi, W.-C., Berndt, C., Liu, C.-S., Elger, J., Klaeschen, D., & Bohrmann, G. (2022). Episodic venting of a submarine gas seep on geological time scales: Formosa ridge, northern South China Sea. *Journal of Geophysical Research: Solid Earth, 127*(9), Article e2022JB024668. https://doi.org/10.1029/2022jb024668
 
 Lan, Y., Yan, G., Wang, H., Gao, K., Lin, Y., Bhardwaj, T., Lian, C., Wu, B.-Z., Li, J., Hubert, C. R. J., Sun, J., & Qian, P.-Y. (2026). In situ evidence of tiered adaptations buffering a chemosynthetic clam holobiont against environmental sulfide fluctuations. *Science Advances, 12*(40), Article eaed8728. https://doi.org/10.1126/sciadv.aed8728
 
@@ -219,6 +219,8 @@ Li, C.-P., Shi, Z.-Z., Fang, S.-T., Song, Y.-P., & Ji, N.-Y. (2023). Lipids and 
 Li, H., Lei, Y., Jin, H., Yang, Z., Shi, J., & Yu, F. (2026). Foraminiferal eDNA reveals ecological dynamics of a deep-sea cold seep ecosystem: Evidence from the “Haima” seep, South China Sea. *Journal of Sea Research, 212*, Article 102725. https://doi.org/10.1016/j.seares.2026.102725
 
 Li, H., Wei, B., Kang, D., Liu, J., Qu, C., Xie, Y., Zhong, C., & Zhang, Y. (2026). Well-log-based identification and quantitative evaluation of marine gas hydrate–free gas co-existence zones in the Shenhu area, South China Sea. *Journal of Marine Science and Engineering, 14*(19), Article 1846. https://doi.org/10.3390/jmse14191846
+
+Li, H., Yang, Q., & Zhou, H. (2020). Niche differentiation of sulfate- and iron-dependent anaerobic methane oxidation and methylotrophic methanogenesis in deep sea methane seeps. *Frontiers in Microbiology, 11*, Article 1409. https://doi.org/10.3389/fmicb.2020.01409
 
 Li, J., Dong, X., Liu, S., Chen, W., Liao, J., Zhang, C., Bai, S., Xu, H., Zhang, J., Chen, S., Ta, K., Dasgupta, S., & Peng, X. (2025). Methane‐driven arsenic biogeochemical cycling in deep‐sea cold seeps: Implications for oceanic arsenic geochemistry. *Geophysical Research Letters, 52*(16), Article e2025GL115957. https://doi.org/10.1029/2025gl115957
 
@@ -234,7 +236,7 @@ Li, J., Miao, X., Feng, X., Jiang, R., Zhao, M., Dan, X., Xiao, Q., & Wei, J. (2
 
 Li, J., Wu, Z., Chen, X., Jing, J., Yu, P., Luo, X., Wen, M., Su, P., Chen, K., Wang, M., Gao, Y., & Zhang, Y. (2025). Gas hydrate exploration using deep-towed controlled-source electromagnetics in the Shenhu area, South China Sea. *Journal of Marine Science and Engineering, 13*(9), Article 1665. https://doi.org/10.3390/jmse13091665
 
-Li, J., Zhang, L., Wang, M., & Wu, X. (2025). A new species of Macellicephaloides Uschakov, 1955 (Annelida, Polynoidae) from cold seeps in the South China Sea: Insights into the taxonomy and phylogeny of Macellicephaloides and related genera. *Current Issues in Molecular Biology, 47*(11), Article 897. https://doi.org/10.3390/cimb47110897
+Li, J., Zhang, L., Wang, M., & Wu, X. (2025). A new species of *Macellicephaloides* Uschakov, 1955 (Annelida, Polynoidae) from cold seeps in the South China Sea: Insights into the taxonomy and phylogeny of *Macellicephaloides* and related genera. *Current Issues in Molecular Biology, 47*(11), Article 897. https://doi.org/10.3390/cimb47110897
 
 Li, J., Zheng, X., Li, L., Zhang, S., Ren, M., Huang, L., & Dong, X. (2021). The archaeal transcription termination factor aCPSF1 is a robust phylogenetic marker for archaeal taxonomy. *Microbiology Spectrum, 9*(3), Article e01539-21. https://doi.org/10.1128/spectrum.01539-21
 
@@ -252,7 +254,7 @@ Li, Q., Xing, L., Lyu, B., Peng, W., Zhang, H., Zhang, J., & Zhu, X. (2026). Est
 
 Li, W., Cheng, H., Miao, X., Wu, T., Xie, Z., Wu, G., & Wei, J. (2023). Element variation in a clam shell and its implications for cold seep irregular eruptions: *Calyptogena* sp. in the Haima cold seep. *Science of The Total Environment, 858*(Pt 3), Article 160159. https://doi.org/10.1016/j.scitotenv.2022.160159
 
-Li, W., Dong, X., Lu, R., Zhou, Y., Zheng, P., Feng, D., & Wang, Y. (2021). Microbial ecology of sulfur cycling near the sulfate–methane transition of deep‐sea cold seep sediments. *Environmental Microbiology, 23*(11), 6844–6858. https://doi.org/10.1111/1462-2920.15796
+Li, W.-L., Dong, X., Lu, R., Zhou, Y.-L., Zheng, P.-F., Feng, D., & Wang, Y. (2021). Microbial ecology of sulfur cycling near the sulfate–methane transition of deep‐sea cold seep sediments. *Environmental Microbiology, 23*(11), 6844–6858. https://doi.org/10.1111/1462-2920.15796
 
 Li, W.-L., Wu, Y.-Z., Zhou, G.-W., Huang, H., & Wang, Y. (2020). Metabolic diversification of anaerobic methanotrophic archaea in a deep-sea cold seep. *Marine Life Science & Technology, 2*(4), 431–441. https://doi.org/10.1007/s42995-020-00057-9
 
@@ -364,7 +366,7 @@ Mau, S., Tu, T.-H., Becker, M., dos Santos Ferreira, C., Chen, J.-N., Lin, L.-H.
 
 Miao, X., Li, J., Liu, X., Jia, X., Nan, H., He, Z., Li, J., Guan, H., & Algeo, T. J. (2026). Uranium isotopic constraints on the biogeochemistry of methane-seep environments. *Geochimica et Cosmochimica Acta, 429*, 221–236. https://doi.org/10.1016/j.gca.2026.08.002
 
-Nethupul, H., Stöhr, S., & Zhang, H. (2022). ﻿review of Ophioplinthaca verrill, 1899 (echinodermata, ophiuroidea, ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the northwest Pacific and the South China Sea. *ZooKeys, 1099*, 155–202. https://doi.org/10.3897/zookeys.1099.76479
+Nethupul, H., Stöhr, S., & Zhang, H. (2022). ﻿review of Ophioplinthaca verrill, 1899 (Echinodermata, ophiuroidea, ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the northwest Pacific and the South China Sea. *ZooKeys, 1099*, 155–202. https://doi.org/10.3897/zookeys.1099.76479
 
 Nie, S., Liu, K., Xu, K., Zhong, X., Tang, S., Song, J., Zhang, H., Li, J., & Wang, Y. (2024). Numerical study on the stimulation effect of boundary sealing and hot water injection in marine challenging gas hydrate extraction. *Scientific Reports, 14*(1), Article 15280. https://doi.org/10.1038/s41598-024-66321-5
 
@@ -406,7 +408,7 @@ Sun, Q.-L., Xu, K., Cao, L., Du, Z., Wang, M., & Sun, L. (2023). Nitrogen and su
 
 Sun, Q.-L., Zhang, J., Wang, M.-X., Cao, L., Du, Z.-F., Sun, Y.-Y., Liu, S.-Q., Li, C.-L., & Sun, L. (2020). High-throughput sequencing reveals a potentially novel Sulfurovum species dominating the microbial communities of the seawater–sediment interface of a deep-sea cold seep in South China Sea. *Microorganisms, 8*(5), Article 687. https://doi.org/10.3390/microorganisms8050687
 
-Sun, S., Mei, Z., & Sha, Z. (2025). Endoxocrinus (diplocrinus) kexuei, a new species of stalked crinoid (echinodermata, crinoidea, isocrinida, balanocrinidae) from rotten wood in the cold seep area of the taixinan basin, South China Sea. *ZooKeys, 1241*, 185–204. https://doi.org/10.3897/zookeys.1241.128991
+Sun, S., Mei, Z., & Sha, Z. (2025). *Endoxocrinus (Diplocrinus) kexuei*, a new species of stalked crinoid (Echinodermata, Crinoidea, Isocrinida, Balanocrinidae) from rotten wood in the cold seep area of the Taixinan Basin, South China Sea. *ZooKeys, 1241*, 185–204. https://doi.org/10.3897/zookeys.1241.128991
 
 Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and anaerobic oxidation of methane on the microbial sulfate reduction in cold seeps. *Frontiers in Marine Science, 10*, Article 1111133. https://doi.org/10.3389/fmars.2023.1111133
 
@@ -424,7 +426,7 @@ Sun, Y.-Y., Zhou, H.-Z., & Sun, Q.-L. (2021). *Bacillus fonticola* sp. nov., iso
 
 Tang, L., Feng, J.-C., Li, C.-R., Chen, X., Zhang, H., & Zhang, S. (2025). Distribution and potential drivers of methane emissions from deep-sea environments in Haima cold seep areas. *Frontiers in Marine Science, 12*, Article 1714180. https://doi.org/10.3389/fmars.2025.1714180
 
-Teng, J., Zhao, J., Sun, C., Shan, E., Wang, M., & Wang, Q. (2023). First record of microplastics in the *Gigantidas platifrons* (mytilidae: Bathymodiolus) and *Shinkaia crosnieri* (munidopsidae: Shinkaia) from cold-seep in the South China Sea. *Marine Pollution Bulletin, 187*, Article 114523. https://doi.org/10.1016/j.marpolbul.2022.114523
+Teng, J., Zhao, J., Sun, C., Shan, E., Wang, M., & Wang, Q. (2023). First record of microplastics in the *Gigantidas platifrons* (mytilidae: Bathymodiolus) and *Shinkaia crosnieri* (Munidopsidae: Shinkaia) from cold-seep in the South China Sea. *Marine Pollution Bulletin, 187*, Article 114523. https://doi.org/10.1016/j.marpolbul.2022.114523
 
 Tian, Z., & Bian, S. (2025). New discovery of submarine active cold seep and influencing factors of plume morphology in the South China Sea. *Physics of Fluids, 37*(10), Article 103347. https://doi.org/10.1063/5.0298170
 
@@ -530,7 +532,7 @@ Xu, H., Du, M., Li, J., Zhang, H., Chen, W., Wei, J., Wu, Z., Zhang, H., Li, J.,
 
 Xu, J., Zhao, R., Liu, A., Li, L., Li, S., Li, Y., Qu, M., & Di, Y. (2024). To live or die: “fine-tuning” adaptation revealed by systemic analyses in symbiotic bathymodiolin mussels from diverse deep-sea extreme ecosystems. *Science of The Total Environment, 917*, Article 170434. https://doi.org/10.1016/j.scitotenv.2024.170434
 
-Xu, T., Chai, X., Chen, C., Watanabe, H. K., Sun, J., Xiao, Y., Wang, Y., Chen, J., Qiu, J., & Qian, P. (2024). Genetic divergence and migration patterns of a galatheoid squat lobster highlight the need for deep‐sea conservation. *Molecular Ecology, 33*(1), Article e17200. https://doi.org/10.1111/mec.17200
+Xu, T., Chai, X., Chen, C., Watanabe, H. K., Sun, J., Xiao, Y., Wang, Y., Chen, J., Qiu, J.-W., & Qian, P.-Y. (2024). Genetic divergence and migration patterns of a galatheoid squat lobster highlight the need for deep‐sea conservation. *Molecular Ecology, 33*(1), Article e17200. https://doi.org/10.1111/mec.17200
 
 Xu, X.-D., Zhang, J., Sun, Q.-L., Sun, Y.-Y., & Tang, Y.-Z. (2021). *Psychrosphaera ytuae* sp. nov., isolated from the deep-sea cold seep sediment of South China Sea. *International Journal of Systematic and Evolutionary Microbiology, 71*(8). https://doi.org/10.1099/ijsem.0.004983
 

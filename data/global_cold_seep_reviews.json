@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -3621,13 +3621,31 @@
     {
       "doi": "10.1038/s41598-026-54088-w",
       "candidate_id": "global-seep-candidate:10-1038-s41598-026-54088-w",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-krishna-godavari-seep-hydrate-interface",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-026-54088-w",
+      "locator": "Data and methods, Data acquisition and processing; Results, Evidence from visual data, Figures 2, 4 and 5a.",
+      "reason": "Cite as a Bay of Bengal comparison for matching seep morphology, imaging and bottom-water observations in a single survey.",
+      "reason_zh": "可用作孟加拉湾对照，说明如何在同一航次结合冷泉地貌、影像及底层水观测。",
+      "compartments": [
+        "bottom-water",
+        "interface",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "indian-ocean-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s43247-024-01483-8",
@@ -7420,13 +7438,16 @@
     {
       "doi": "10.3389/fmicb.2020.01409",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2020-01409",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "status": "excluded",
+      "reviewed_at": "2026-12-02",
+      "access_level": "publisher_full_text_extracts",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "out_of_scope",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01409/full",
+      "locator": "Methods, Site Description and Sampling; Discussion, Niches and Diversity of Microbes in the Jiaolong Methane Seep.",
+      "reason": "The two new cores were collected at Jiaolong F3 in the South China Sea; out-of-region results are secondary literature context.",
+      "reason_zh": "新增两根岩芯均采自南海蛟龙 F3；其他地区结果来自既有文献，用于背景比较。",
+      "next_action": "Use the curated South China Sea profile; cite the original regional papers for independent international measurements."
     },
     {
       "doi": "10.3389/fmicb.2020.01636",
