@@ -3041,13 +3041,31 @@
     {
       "doi": "10.1038/s41467-025-63404-3",
       "candidate_id": "global-seep-candidate:10-1038-s41467-025-63404-3",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-ross-sea-shallow-seep-discovery",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12489121/",
+      "locator": "Results, McMurdo Sound; Methods, Sediment geochemistry.",
+      "reason": "Use as a nearshore Antarctic comparison that distinguishes measured point-source benthic methane flux from acoustic plume discovery.",
+      "reason_zh": "可作近岸南极对照，区分点源海床甲烷通量实测与声学羽流发现。",
+      "compartments": [
+        "interface",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "community",
+        "methods"
+      ],
+      "sites": [
+        "antarctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41467-025-67165-x",
@@ -3583,13 +3601,28 @@
     {
       "doi": "10.1038/s41598-025-33410-y",
       "candidate_id": "global-seep-candidate:10-1038-s41598-025-33410-y",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-kattegat-seep-planctomycetota-taxonomy",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-025-33410-y",
+      "locator": "Results and discussion, Phylogenetic analysis and Genomic and genome-encoded features; Figures 1–2, Table 1.",
+      "reason": "Use as a Nordic example of seep-associated bacterial diversity that is not evidence of methanotrophy.",
+      "reason_zh": "可作北欧冷泉细菌多样性的实例，不应当作甲烷氧化的证据。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41598-025-99578-5",
@@ -5125,13 +5158,29 @@
     {
       "doi": "10.1111/gbi.70015",
       "candidate_id": "global-seep-candidate:10-1111-gbi-70015",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-sicily-monte-palco-sulfur-carbonate-history",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/gbi.70015",
+      "locator": "Methods, stable isotope analyses; Discussion §5.1, Figures 2b, 3a and 7.",
+      "reason": "Use as a geological comparison for disentangling post-depositional carbonate replacement from depositional seep signals.",
+      "reason_zh": "可作地质对照，用于区分沉积后碳酸盐交代与沉积期冷泉信号。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1111/gcb.16447",
@@ -6572,13 +6621,29 @@
     {
       "doi": "10.1371/journal.pone.0227053",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0227053",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-eastern-pacific-seep-tubeworm-symbiont-resolution",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227053",
+      "locator": "Methods, Sample collection and DNA extraction; Results, 16S amplicon sequencing and OTU clustering and CARD-FISH; Figure 3C and Table S2.",
+      "reason": "Cite when distinguishing a single recovered marker OTU from true absence of within-host symbiont variation.",
+      "reason_zh": "用于说明单一标记 OTU 的检出不能证明宿主体内不存在共生体变异。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community",
+        "methods"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1371/journal.pone.0271635",
@@ -6887,13 +6952,29 @@
     {
       "doi": "10.3389/feart.2020.570742",
       "candidate_id": "global-seep-candidate:10-3389-feart-2020-570742",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-vestnesa-storfjordrenna-carbonate-proxies",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2020.570742/full",
+      "locator": "Methods, Carbonate Sampling and Mineralogy and Petrography; Results, Carbonate Mineralogy, Petrography and Stable Carbon and Oxygen Isotopes; Tables 1–2.",
+      "reason": "Use for Arctic comparisons of seafloor versus buried authigenic carbonate mineralogies while retaining sample-level context.",
+      "reason_zh": "可用于比较北极冷泉海床与埋藏自生碳酸盐的矿物组成，需保留各标本背景。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/feart.2020.592557",
@@ -7618,13 +7699,16 @@
     {
       "doi": "10.3389/fmicb.2025.1533506",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2025-1533506",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "out_of_scope",
+      "reason": "Both newly sequenced host datasets came from Haima. The 24 other genomes are comparison data from prior deposits, not new sampling in other regions.",
+      "reason_zh": "两套新测序的宿主样品均来自海马冷泉，另 24 个比较基因组来自已有数据，并非其他区域的新采样。",
+      "next_action": "Use the SCS evidence profile; retain this discovery record for provenance.",
+      "reviewed_at": "2026-12-02",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1533506/full",
+      "locator": "Methods §§2.1, 2.3–2.4; Results §3.1, Fig. 2 and Table S2."
     },
     {
       "doi": "10.3389/fmicb.2025.1636046",
@@ -7856,13 +7940,29 @@
     {
       "doi": "10.3390/microorganisms11122956",
       "candidate_id": "global-seep-candidate:10-3390-microorganisms11122956",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-guaymas-drilling-methane-cycling-archaea",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2076-2607/11/12/2956",
+      "locator": "Section 2, Sampling and mcrA gene phylogeny; Section 3, ANME-1 diversity; Table 1 and Figures 5–6.",
+      "reason": "Cite for depth-resolved occurrence of seep-associated methane-cycling markers and distinguish the Guaymas cold-seep boreholes from the separate Ringvent hydrothermal boreholes.",
+      "reason_zh": "可引作冷泉相关甲烷循环标记的深度分布证据，并区分瓜伊马斯冷泉钻孔与另设的 Ringvent 热液钻孔。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3390/microorganisms13020222",
@@ -7960,13 +8060,16 @@
     {
       "doi": "10.3390/min10121135",
       "candidate_id": "global-seep-candidate:10-3390-min10121135",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "out_of_scope",
+      "reason": "The carbonate samples were from core W08B in the Qiongdongnan Basin. The study does not add independent measurements from a second seep region.",
+      "reason_zh": "碳酸盐样品来自琼东南盆地 W08B 岩芯；本研究未对其他冷泉区作独立测量。",
+      "next_action": "Use the SCS evidence profile; retain this discovery record for provenance.",
+      "reviewed_at": "2026-12-02",
+      "evidence_url": "https://www.mdpi.com/2075-163X/10/12/1135",
+      "locator": "Materials and Methods §3; Results §4.3, Fig. 4."
     },
     {
       "doi": "10.3390/molecules31030547",

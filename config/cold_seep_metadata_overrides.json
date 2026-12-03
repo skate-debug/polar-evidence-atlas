@@ -1,4 +1,8 @@
 {
+  "reviewed_priorities": {
+    "10.3389/fmars.2022.858860": "context",
+    "10.3389/feart.2022.1003510": "context"
+  },
   "doi_records": {
     "10.6620/zs.2023.62-26": {
       "DOI": "10.6620/ZS.2023.62-26", "title": "A new Paralepetopsis limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae",

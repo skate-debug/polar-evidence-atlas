@@ -9,6 +9,7 @@ import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from functools import lru_cache
 from pathlib import Path
 from citation_utils import bibliographic_date_parts
 
@@ -47,8 +48,18 @@ def one(value):
 
 def sentence_case(title):
     raw = title[0] if isinstance(title, list) and title else title
+    return _sentence_case(str(raw or ""))
+
+
+@lru_cache(maxsize=4096)
+def protected_pattern(term):
+    return re.compile(r"(?<![A-Za-z])" + re.escape(term) + r"(?![A-Za-z])", 0 if len(term) == 1 else re.I)
+
+
+@lru_cache(maxsize=8192)
+def _sentence_case(raw):
     italic_terms = [one(term) for term in re.findall(r"<(?:i|em)>(.*?)</(?:i|em)>", str(raw or ""), re.S)]
-    title = one(title)
+    title = one(raw).lstrip("\ufeff").lstrip()
     for genus in GENERA:
         # Source-reported binomials and a genus followed by "sp." retain italics.
         italic_terms += re.findall(r"\b" + genus + r" [a-z]{3,}\b(?=\s|[,.])", title)
@@ -80,9 +91,14 @@ def sentence_case(title):
                   "Echinodermata", "Crinoidea", "Isocrinida", "Balanocrinidae", "Crustacea", "Anomura", "Munidopsidae"]
     if re.search(r"\bgenus Acharax\b", title, re.I):
         italic_terms.append("Acharax")
+    protected += ["Nares Strait", "Kattegat", "Messinian", "Monte Palco", "Sicily", "Qiongdongnan Basin", "Verrill", "Ophiuroidea", "Ophiacanthidae", "Amphilochidea", "Cyphocarididae", "Neogastropoda", "Conoidea", "Raphitomidae"]
+    for term in ("Synechococcus", "Novipirellula methanifontis", "Gigantidas haimaensis", "Ophioplinthaca", "Ophiophthalmus", "Cyphocaris"):
+        if re.search(r"\b" + term + r"\b", title) and not any(term in other for other in italic_terms):
+            protected.append(term)
+            italic_terms.append(term)
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
-        pattern = re.compile(r"(?<![A-Za-z])" + re.escape(term) + r"(?![A-Za-z])", 0 if len(term) == 1 else re.I)
+        pattern = protected_pattern(term)
         token = f"zxq{index}qxz"
         if pattern.search(title):
             title = pattern.sub(token, title)
@@ -111,6 +127,8 @@ def author_text(author):
         groups = re.findall(r"[^\W\d_]+", piece, re.UNICODE)
         if groups and all(len(group) == 1 for group in groups):
             return " ".join(group.upper() + "." for group in groups)
+        if piece in {"JianYu", "WenBin", "WeiWei"}:  # Publisher's initials in EPP2023073.
+            return " ".join(letter + "." for letter in piece if letter.isupper())
         return groups[0][0].upper() + "." if groups else ""
     initials = " ".join("-".join(initial(piece) for piece in re.split(r"[-‐‑]", part) if piece) for part in given.split() if part)
     return family + (", " + initials if initials else "")
@@ -192,7 +210,8 @@ def main():
         payload = {"provider": "Crossref REST API, DOI content negotiation, and explicitly inspected publisher records", "records": dict(sorted(records.items())), "errors": errors}
         OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     entries = [reference(item, records.get(item.get("doi"), {})) for item in inventory["candidates"]]
-    lines = ["# South China Sea cold-seep literature: APA 7", "", f"Publication discovery window: {inventory.get('since')} to {inventory.get('until')}. Source-review update: 13 October 2026.", "", f"{len(entries)} unique inventory DOI records. Bibliographic metadata has been independently retrieved for {sum(item.get('doi') in records for item in inventory['candidates'])} records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.", ""]
+    review_date = load("cold_seep_reviews.json", {}).get("updated_at", "not recorded")
+    lines = ["# South China Sea cold-seep literature: APA 7", "", f"Publication discovery window: {inventory.get('since')} to {inventory.get('until')}. Latest source-review ledger: {review_date}.", "", f"{len(entries)} unique inventory DOI records. Bibliographic metadata has been independently retrieved for {sum(item.get('doi') in records for item in inventory['candidates'])} records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.", ""]
     lines.extend(entry[0] + "\n" for entry in sorted(entries, key=lambda x: (x[1], str(x[2]), x[0])))
     target = ROOT / "references" / "cold-seep-literature-apa7.md"
     target.write_text("\n".join(lines), encoding="utf-8")

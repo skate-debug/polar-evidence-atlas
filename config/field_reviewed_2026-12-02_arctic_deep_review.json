@@ -1,0 +1,149 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.1371/journal.pone.0345559",
+      "slug": "nares-strait-benthic-core-fluxes",
+      "title_zh": "奈尔斯海峡与巴芬湾北部的底栖动物功能特征及沉积物通量",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:benthos", "habitat:marine-sediment"],
+      "methods": ["method:laboratory-incubation", "method:geochemistry", "method:pigment-analysis"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0345559",
+      "type": ["Cruise-based benthic survey and whole-core flux incubations", "航次底栖调查与完整柱样通量培养"],
+      "scope": ["Nine stations from Kennedy Channel and Kane Basin through Smith Sound to northern Baffin Bay, with one box core per station and three incubation sub-cores from each box core.", "从肯尼迪海峡和凯恩盆地经史密斯海峡至巴芬湾北部的九个站位；每站一个箱式岩芯，从中取三份培养子芯。"],
+      "time": ["September 2024, RefugeArctic cruise on CCGS Amundsen.", "2024 年 9 月，加拿大海岸警卫队破冰船 Amundsen 号执行 RefugeArctic 航次。"],
+      "design": ["Estimate oxygen and dissolved nutrient exchanges from time-dependent measurements in whole-core incubations with bottom-water controls. Pair the fluxes with macrofaunal identifications, trait assignments, sediment properties, and sea-ice history.", "根据完整柱样培养的时序测量估算氧和溶解营养盐的交换通量，并设底层水对照；结合大型底栖动物鉴定、功能性状、沉积物特征和海冰历史分析通量。"],
+      "use": ["Cite as a regional example linking sediment-core oxygen and nutrient exchange measurements to benthic fauna and local ice conditions.", "可作为区域案例，说明如何结合底栖动物和当地海冰条件解释沉积物柱样氧和营养盐的交换。"],
+      "limit": ["One cruise and one independently collected box core per station do not resolve seasonal trends or independent within-station variance. Incubation fluxes are not in situ exchange rates, and the design does not isolate microbial from faunal activity.", "一次航次、每站一个独立箱式岩芯不足以判定季节趋势或站内独立变异。培养通量并非原位交换速率，研究也未分离微生物与动物活动的贡献。"],
+      "findings": [
+        {"id": "sediment-oxygen-demand", "object": "driver:oxygen", "evidence": "reported",
+         "statement": ["Mean oxygen demand in the sediment-core incubations spanned 0.7–4.4 mmol O₂ m⁻² d⁻¹, with the lowest station value in Kennedy Channel.", "沉积物柱样培养的站位平均耗氧量为 0.7–4.4 mmol O₂ m⁻² d⁻¹，最低值出现在肯尼迪海峡。"],
+         "basis": ["Control-corrected oxygen concentration changes during whole-core incubations, converted to sediment surface area and time.", "根据完整柱样培养期间的氧浓度变化扣除对照，并按沉积物表面积和时间换算。"],
+         "locator": ["Methods, Field sampling and Quantification of oxygen and nutrient fluxes; Results, Spatial variability of fluxes, Fig. 3a.", "方法：现场采样和氧与营养盐通量测定；结果：通量的空间变化，图 3a。"]},
+        {"id": "infaunal-identifications", "object": "habitat:benthos", "evidence": "reported",
+         "statement": ["The incubated cores yielded 2,213 macrofaunal individuals assigned to 66 taxa at mixed taxonomic ranks; station-level richness ranged from 4 to 24 taxa.", "培养岩芯共检出 2,213 个大型底栖动物个体，归为 66 个不同分类层级的单元，各站分类单元丰富度为 4–24。"],
+         "basis": ["Morphological identifications of retained infauna after incubations; not a count of 66 species.", "培养后筛取沉积物内动物并进行形态学鉴定；66 指不同层级的分类单元，并非 66 种。"],
+         "locator": ["Methods, Macrofauna abundance, biomass and taxonomic diversity; Results, Taxonomic and functional structure of the benthic communities; Table S1.", "方法：大型底栖动物的丰度、生物量和分类多样性；结果：底栖群落的分类和功能结构；补充表 S1。"]}
+      ]
+    },
+    {
+      "doi": "10.3390/plants14172614",
+      "slug": "kara-autumn-picocyanobacteria",
+      "title_zh": "喀拉海秋末微微型蓝细菌的丰度与标记基因谱系",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:siberian-shelves"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:microscopy", "method:amplicon-sequencing", "method:phylogenetics", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.mdpi.com/2223-7747/14/17/2614",
+      "type": ["Cruise transect of picocyanobacterial counts and marker diversity", "航次断面的微微型蓝细菌计数和标记多样性分析"],
+      "scope": ["Eleven stations from the northern Kara Sea ice edge toward river-influenced southeastern waters. Cell observations used 49 depth samples; petB profiling used 17 samples from eight stations.", "自喀拉海北部冰缘至受河流影响的东南部海域，覆盖 11 个站位。细胞观测使用 49 份深度样品；petB 标记分析使用 8 站的 17 份样品。"],
+      "time": ["30 September–3 October 2022, cruise 89 of RV Akademik Mstislav Keldysh, as stated in Methods and Discussion.", "据方法和讨论，采样为 Akademik Mstislav Keldysh 号第 89 航次的 2022 年 9 月 30 日至 10 月 3 日。"],
+      "design": ["Combine epifluorescence counts, hydrographic and nutrient measurements, and petB amplicon phylogenetics to compare picocyanobacteria along the transect.", "结合荧光显微镜计数、水文及营养盐测量和 petB 扩增子系统发育分析，比较断面上的微微型蓝细菌。"],
+      "use": ["Cite for a late-autumn, depth-resolved observation of Synechococcus-like picocyanobacteria along a Kara Sea ice-edge to river-influenced transect.", "可引用为秋末喀拉海冰缘至河流影响区断面的聚球藻样微微型蓝细菌深度分布观测。"],
+      "limit": ["One autumn transect and a marker survey cannot establish annual dynamics, viability, or the origin of individual cells. The supporting-materials description lists 2019 for Table S1, whereas the Methods and Discussion give 2022.", "一次秋季断面和标记调查不能判定全年动态、细胞活性或单个细胞来源。补充材料说明将表 S1 采样年写为 2019 年，与方法及讨论中的 2022 年不一致。"],
+      "accessions": ["PRJNA1231002"],
+      "findings": [
+        {"id": "kara-upper-water-counts", "object": "realm:bacteria", "evidence": "reported",
+         "statement": ["Where detected in the upper 50 m, picocyanobacterial abundance ranged from 2 to 88 cells mL⁻¹. At the five southern stations, the cells were detected at every sampled depth.", "在上部 50 m 水体有检出的样品中，微微型蓝细菌为 2–88 个细胞 mL⁻¹；五个南部站位的所有采样深度均检出。"],
+         "basis": ["Morphological and autofluorescence-based cell counts, distinct from marker read fractions.", "依据形态与自发荧光进行的细胞计数，有别于标记序列占比。"],
+         "locator": ["Methods §§4.1 and 4.3; Results §2.2, Fig. 2 and Table S1.", "方法第 4.1、4.3 节；结果第 2.2 节，图 2 及补充表 S1。"]},
+        {"id": "kara-petb-subclusters", "object": "method:phylogenetics", "evidence": "inferred",
+         "statement": ["The 17 sequenced samples yielded 100 petB operational taxonomic units. The reported phylogenetic assignment placed 87 in Synechococcus subcluster 5.1 and 13 in subcluster 5.2.", "17 份测序样品得到 100 个 petB 操作分类单元，系统发育分析将 87 个归入聚球藻亚簇 5.1，13 个归入亚簇 5.2。"],
+         "basis": ["Clustering and phylogenetic placement of environmental marker sequences, not enumeration of distinct species or living cells.", "对环境标记序列聚类和系统发育归类，不是对不同物种或活细胞的计数。"],
+         "locator": ["Methods §4.5; Results §2.3, Figs. 3–5 and Table S2.", "方法第 4.5 节；结果第 2.3 节，图 3–5 及补充表 S2。"]}
+      ]
+    },
+    {
+      "doi": "10.1128/msystems.01147-25",
+      "slug": "white-sea-sponge-associated-bacteria",
+      "title_zh": "白海共域海绵的细菌群落差异与宏基因组重建",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:sponge-holobiont", "habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing", "method:genome-resolved-analysis", "method:fluorescence-in-situ-hybridization"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://journals.asm.org/doi/10.1128/msystems.01147-25",
+      "type": ["Repeated coastal sponge microbiome survey with surrounding-water controls", "有邻近海水对照的重复采样沿岸海绵微生物组调查"],
+      "scope": ["Three co-occurring sponge species and surrounding seawater at the N. Pertsov station, Kandalaksha Bay, White Sea; focal sponge samples were from 5–7 m depth. Additional comparative samples were from the Barents Sea and published datasets.", "白海坎达拉克沙湾佩尔佐夫站的三种共域海绵及周边海水，海绵样品主要采自 5–7 米水深；另纳入巴伦支海样品和已发表数据作为比较。"],
+      "time": ["White Sea sampling in August–September of 2016, 2018 and 2022, with the Barents Sea comparison from August 2022.", "白海于 2016、2018 和 2022 年的 8–9 月采样；巴伦支海对照采于 2022 年 8 月。"],
+      "design": ["Compare sponge and seawater bacterial marker profiles, reconstruct metagenome-assembled genomes from sponge tissue, and use fluorescence microscopy for in-tissue localization of selected bacteria.", "比较海绵与海水的细菌标记谱，从海绵组织样品重建宏基因组组装基因组，并用荧光显微镜定位部分组织内细菌。"],
+      "use": ["Cite for the composition and metagenomic characterization of shallow White Sea sponge-associated communities across separated field seasons.", "可用于引用分隔多个野外季节采集的浅海白海海绵相关细菌群落组成及其宏基因组特征。"],
+      "limit": ["Relative read fractions are not absolute abundance, and samples from three years do not provide a continuous trajectory. Genomic potential and localization do not quantify metabolite transfer or demonstrate a causal response to temperature.", "相对序列占比不是绝对丰度，三年采样并不构成连续时间序列；基因组功能潜力和组织定位不能量化代谢物交换，也不能证实温度的因果作用。"],
+      "findings": [
+        {"id": "dominant-white-sea-markers", "object": "taxon:sponge-microbiome", "evidence": "reported",
+         "statement": ["The dominant bacterial marker units averaged 33% of reads in White Sea Halichondria panicea, 30% in H. sitiens, and 57% in Isodictya palmata, respectively. Each of these percentages refers to a different marker unit.", "在白海样品中，各自占主导的不同细菌标记单元在 Halichondria panicea、H. sitiens 和 Isodictya palmata 中的平均序列占比分别为 33%、30% 和 57%。"],
+         "basis": ["Relative abundances of the dominant operational taxonomic unit within each sponge species' bacterial 16S profiles, not absolute cell densities.", "各海绵物种细菌 16S 谱中优势操作分类单元的相对丰度，并非细胞密度。"],
+         "locator": ["Methods, Sample collection and Analysis of microbiome 16S rRNA gene amplicon and shotgun metagenomic sequencing data; Results, Fig. 1D–E and Table 1.", "方法：样品采集与微生物组 16S 扩增子和鸟枪法宏基因组数据分析；结果：图 1D–E 及表 1。"]},
+        {"id": "sponge-associated-mags-quality", "object": "method:genome-resolved-analysis", "evidence": "inferred",
+         "statement": ["The authors recovered genome bins for the seven marker-defined sponge-associated units in Table 2. The estimated bin completeness exceeded 80% for six of the units and was 63% for OTU23; estimated contamination was below 5%.", "作者为表 2 所列七个海绵相关标记单元重建基因组分箱。六个单元的分箱估计完整度超过 80%，OTU23 为 63%；估计污染率低于 5%。"],
+         "basis": ["Reconstructed genome bins with quality estimates; these are not seven cultured isolates.", "重建的基因组分箱及其质量估计值，并非七个已培养的分离株。"],
+         "locator": ["Results, Recovery of SAB MAGs and their refining with CORITES; Table 2 and Supplementary Table S11.", "结果：海绵相关细菌宏基因组组装基因组的获取及优化；表 2 及补充表 S11。"]}
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.aej4633",
+      "slug": "arctic-lidar-low-light-productivity",
+      "title_zh": "卫星激光雷达重建北极弱光季节的浮游植物净初级生产力",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean", "region:siberian-shelves"], "habitats": ["habitat:surface-ocean"],
+      "methods": ["method:remote-sensing", "method:machine-learning"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754007/",
+      "first_publication_date": "2026-11-11", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754007/",
+      "type": ["Satellite-observation-based productivity reconstruction", "基于卫星观测的生产力重建"],
+      "scope": ["Ocean pixels north of the Arctic Circle, including marginal seas and seasonal ice-edge regions; active CALIOP and passive MODIS observations are compared.", "北极圈以北海洋像元，包含边缘海及季节性冰缘区；比较主动式 CALIOP 与被动式 MODIS 观测。"],
+      "time": ["CALIOP data from June 2006 through June 2023; October–March totals were reconstructed for the 2007–2023 winter years.", "CALIOP 数据涵盖 2006 年 6 月至 2023 年 6 月；重建 2007–2023 年各冬季对应的 10 月至翌年 3 月总量。"],
+      "design": ["Estimate bio-optical variables from CALIOP using an illuminated MODIS training domain, then apply a light-dependent carbon-based model to reconstruct net primary production.", "用有充足光照的 MODIS 观测训练模型，由 CALIOP 估算生物光学变量，再以受光照约束的基于碳的模型重建净初级生产力。"],
+      "use": ["Cite for a modeled Arctic winter-shoulder production estimate and a demonstration of how active and passive sensors differ in the sampled period.", "可用于引用北极冬季过渡期生产力的模型估计，以及主动与被动传感器在该时段的观测差异。"],
+      "limit": ["LiDAR does not directly measure productivity. Low-light retrievals extrapolate beyond the main training domain and have limited in situ validation. The production model imposes zero production in absolute darkness, so the results do not demonstrate polar-night photosynthesis.", "激光雷达并不直接测量生产力。弱光反演超出主要训练域，原位验证有限。模型规定完全无光时生产力为零，因此不能据此认定极夜存在光合作用。"],
+      "findings": [
+        {"id": "winter-shoulder-productivity-trend", "object": "process:carbon-fixation", "evidence": "modeled",
+         "statement": ["The CALIOP-based reconstruction estimated that Arctic October–March net primary production increased by 0.75 Tg C per year of the 2007–2023 time series.", "基于 CALIOP 的重建估计，在 2007–2023 年时间序列中，北极 10 月至翌年 3 月的净初级生产总量以每年 0.75 Tg C 的速率增加。"],
+         "basis": ["Trend in the basin-integrated model estimates, with a light constraint and an explicit low-light extrapolation boundary.", "全盆地积分后模型估计量的趋势，计算受光照约束，并明确限定了弱光外推范围。"],
+         "locator": ["Materials and Methods, Estimation of Arctic NPP and Trend estimation and significance testing; Results, Fig. 1E.", "材料与方法：北极净初级生产力估计、趋势估计与显著性检验；结果：图 1E。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2026.1735700",
+      "slug": "mirai-western-arctic-freshwater-microplankton",
+      "title_zh": "Mirai 号三次航次的西北极海域微型浮游生物与淡水来源",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean", "region:canada-basin"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:microscopy", "method:geochemistry", "method:remote-sensing"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1735700/full",
+      "type": ["Repeated shipboard microplankton and hydrography surveys", "重复航次的微型浮游生物与水文调查"],
+      "scope": ["Surface and subsurface chlorophyll maximum samples from 41, 36 and 36 stations in the three respective survey years, mainly in the Chukchi Sea and southwestern Canada Basin.", "三年分别在 41、36 和 36 个站位采集表层与次表层叶绿素最大值层样品，范围以楚科奇海和加拿大海盆西南部为主。"],
+      "time": ["RV Mirai cruises, 12 September–1 October 2021, 7–30 September 2023, and 5–26 September 2024.", "Mirai 号航次：2021 年 9 月 12 日至 10 月 1 日、2023 年 9 月 7–30 日、2024 年 9 月 5–26 日。"],
+      "design": ["Count and identify 20–200 µm microplankton by microscopy. Compare assemblages with measured nutrients and hydrography, freshwater fractions estimated from salinity and total alkalinity, and satellite-derived time since ice retreat.", "显微计数并鉴定 20–200 µm 微型浮游生物，将群落与实测营养盐和水文条件、用盐度及总碱度估算的淡水分量、由卫星获得的退冰后时长进行比较。"],
+      "use": ["Cite for microscopy-based comparisons across western Arctic water masses and for a quantified example of how much community variance the selected hydrographic factors account for.", "可用于引用西北极不同水团的显微群落比较，以及所选水文因素能解释多少群落变异的量化实例。"],
+      "limit": ["Seasonal coverage is limited to late summer and early autumn, concentration procedures differed in 2024, and compositional associations cannot isolate causal freshwater effects or represent smaller plankton.", "观测时间限于夏末秋初，2024 年样品浓缩方式有所改变；群落关联不能分离淡水的因果作用，也不能代表更小粒级的浮游生物。"],
+      "findings": [
+        {"id": "mirai-diatom-genera", "object": "taxon:diatoms", "evidence": "reported",
+         "statement": ["Microscopy distinguished 30 diatom genera across the survey, of which 17 were classified as centric and 13 as pennate.", "航次样品显微识别出 30 个硅藻属，其中中心硅藻 17 属、羽纹硅藻 13 属。"],
+         "basis": ["Morphological identification and counts in the 20–200 µm microplankton fraction; not marker sequencing.", "20–200 µm 粒级微型浮游生物的形态鉴定与计数，非标记测序。"],
+         "locator": ["Methods §2.1; Results §3.2, Fig. 5.", "方法第 2.1 节；结果第 3.2 节，图 5。"]},
+        {"id": "mirai-environment-variance", "object": "driver:freshwater", "evidence": "inferred",
+         "statement": ["The eight predictors retained in distance-based linear modeling explained 19% of the variation in microplankton composition. Dissolved inorganic nitrogen made the largest contribution among that predictor set.", "距离线性模型保留的八个预测变量解释了微型浮游群落 19% 的组成变异；在该组变量中，溶解无机氮贡献最大。"],
+         "basis": ["A model of multivariate composition against measured or derived environmental variables, including an estimated river-runoff fraction.", "以实测或推导的环境变量（包括估算的河流径流分量）解释群落组成的多变量模型。"],
+         "locator": ["Methods §2.3, Equations 1–3 and DistLM description; Results, paragraph immediately preceding Table 2.", "方法第 2.3 节，方程 1–3 及距离线性模型说明；结果：表 2 前一段。"]}
+      ]
+    },
+    {
+      "doi": "10.5194/bg-23-3023-2026",
+      "slug": "hornsund-spring-snow-bacterial-composition",
+      "title_zh": "霍恩松峡湾沿岸春季积雪的细菌群落与雪化学",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:svalbard"], "habitats": [],
+      "methods": ["method:amplicon-sequencing", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://bg.copernicus.org/articles/23/3023/2026/",
+      "type": ["Coastal snow-transect survey combining 16S markers and snow chemistry", "结合 16S 标记与积雪化学的沿岸积雪断面调查"],
+      "scope": ["Forty samples from the upper 10 cm of snow along four terrestrial transects near Polish Polar Station Hornsund, southwest Spitsbergen, Svalbard.", "斯瓦尔巴群岛斯匹次卑尔根岛西南部波兰霍恩松极地站附近四条陆地断面，共 40 份表层 10 cm 积雪样品。"],
+      "time": ["May 2024 spring snow sampling.", "2024 年 5 月春季积雪采样。"],
+      "design": ["Analyze bacterial 16S amplicons with procedural blanks and screen sequence variants before comparing community profiles among transects and with snow physicochemistry.", "采用带过程空白的细菌 16S 扩增子分析，筛选序列变体后比较各断面群落，并分析其与积雪理化特征的关系。"],
+      "use": ["Cite for bacterial marker heterogeneity in coastal spring snow and for the contrast between a transect-level test and exploratory community grouping.", "可用于引用沿岸春季积雪细菌标记组成的异质性，并区分按断面检验与探索性群落分组。"],
+      "limit": ["This is one campaign in terrestrial seasonal snow, not a sea-ice survey. DNA does not establish cell viability, and ordination-defined groups are not independent evidence of causal vertebrate effects.", "这是对陆地季节积雪的一次采样而非海冰调查。DNA 不能证实细胞活性；按排序分析划分的组别也不能独立证实脊椎动物的因果作用。"],
+      "findings": [
+        {"id": "snow-markers-transect-test", "object": "realm:bacteria", "evidence": "reported",
+         "statement": ["The final filtered dataset contained 854 bacterial sequence variants. The overall composition test using the four predefined transect lines as groups did not reach the study's significance threshold (PERMANOVA P = 0.089).", "最终筛选后的数据包含 854 个细菌序列变体。以预先设定的四条断面分组时，整体组成差异未达研究的显著性阈值（PERMANOVA P = 0.089）。"],
+         "basis": ["Filtered V3–V4 amplicon profiles and a generalized UniFrac-based comparison of predefined transect groups.", "筛选后的 V3–V4 扩增子谱，并按预定断面用广义 UniFrac 距离比较群落组成。"],
+         "locator": ["Methods §§2.1–2.2; Results §3.1, Figs. 2 and S1 and Table S1.", "方法第 2.1–2.2 节；结果第 3.1 节，图 2、补充图 S1 及补充表 S1。"]}
+      ]
+    }
+  ]
+}

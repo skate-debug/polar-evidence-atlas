@@ -11,6 +11,8 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+from export_cold_seep_references import reference as apa_reference
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DIST = ROOT / "dist"
@@ -76,6 +78,7 @@ def slim_metadata(source: dict, metadata: dict) -> dict:
         "volume": str(metadata.get("volume", "")),
         "issue": str(metadata.get("issue", "")),
         "pages": str(metadata.get("page", "")),
+        "apa": apa_reference(source, metadata)[0] if authors and metadata.get("container-title") else "",
         "publisher": str(metadata.get("publisher", "")),
         "type": str(metadata.get("type", "article-journal")),
         "url": f"https://doi.org/{source['doi']}",

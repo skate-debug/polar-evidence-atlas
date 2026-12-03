@@ -48,7 +48,7 @@
         <nav class="site-nav" aria-label="Atlas sections" data-i18n-aria="site_nav">
           <a href="#intro" data-i18n="nav_intro">Overview</a>
           <a href="#explorer" data-i18n="nav_evidence">Evidence</a>
-          <a href="#fieldLibraryPanel" data-i18n="nav_literature">Literature</a>
+          <a href="#discovery" data-i18n="nav_literature">Discovery</a>
           <a href="#project" data-i18n="nav_project">Project</a>
         </nav>
         <div class="site-controls">
@@ -67,20 +67,22 @@
     <section class="atlas-hero" id="intro" aria-labelledby="atlasTitle">
       <div class="atlas-hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="intro_kicker">Polar science and cold seeps</p>
-          <h1 id="atlasTitle"><span data-i18n="intro_title_a">From polar ice</span>
-            <span data-i18n="intro_title_b">to the deep ocean.</span></h1>
-          <p class="hero-summary" data-i18n="intro_summary">Explore microbial life, ocean circulation, and seafloor geochemistry. Follow each curated finding back to the study, the sample, and the limits of the evidence.</p>
+          <p class="eyebrow hero-kicker" data-i18n="intro_kicker">A research atlas for polar science and cold seeps</p>
+          <h1 id="atlasTitle"><span data-i18n="intro_title_a">Trace the</span>
+            <span data-i18n="intro_title_b">evidence.</span></h1>
+          <p class="hero-summary" data-i18n="intro_summary">From polar ice to the deep seafloor, find the studies behind a claim, inspect how the evidence was collected, and compare what the results support.</p>
           <div class="hero-actions">
-            <a class="hero-action hero-primary" href="#explorer" data-i18n="intro_explore">Explore evidence</a>
-            <a class="hero-action hero-secondary" id="fieldLibraryJump" href="#fieldLibraryPanel" data-i18n="intro_library">Browse literature</a>
+            <button class="hero-action hero-primary" id="startFullText" type="button" data-i18n="intro_explore">Explore full-text papers</button>
+            <a class="hero-action hero-secondary" href="#explorer" data-i18n="intro_library">Open research desk</a>
           </div>
+          <p class="hero-review-stamp" id="reviewStamp"></p>
         </div>
 
         <figure class="atlas-globe" id="atlasGlobe" data-region="world" aria-labelledby="globeRegionName">
           <div class="globe-stage">
             <canvas id="atlasGlobeCanvas" aria-hidden="true"></canvas>
             <span class="globe-kicker" data-i18n="globe_kicker">Geographic index</span>
+            <span class="globe-coordinate" aria-hidden="true">90° N · 90° S</span>
           </div>
           <div class="globe-console">
             <div class="globe-tabs" role="group" aria-label="Geographic views" data-i18n-aria="globe_views">
@@ -101,11 +103,19 @@
       <section class="atlas-metrics" aria-label="Atlas totals" data-i18n-aria="graph_totals">
         <div class="atlas-metrics-inner">
           <div class="atlas-metric"><strong id="statSources">–</strong><span data-i18n="stat_sources">Curated papers</span></div>
+          <button class="atlas-metric metric-button" id="metricFullText" type="button"><strong id="statReviewed">–</strong><span data-i18n="stat_full_text">Full-text reviewed</span></button>
           <div class="atlas-metric"><strong id="statClaims">–</strong><span data-i18n="intro_claims">Evidence claims</span></div>
-          <div class="atlas-metric"><strong id="statFields">–</strong><span data-i18n="intro_fields">Research fields</span></div>
           <a class="atlas-metric" href="#fieldLibraryPanel"><strong id="statCandidates">–</strong><span data-i18n="intro_discovery">Field-library DOIs</span></a>
         </div>
       </section>
+    </section>
+
+    <section class="coverage" id="coverage" aria-labelledby="coverageTitle">
+      <header class="coverage-heading">
+        <div><p class="eyebrow" data-i18n="coverage_kicker">Research coverage</p><h2 id="coverageTitle" data-i18n="coverage_title">Start with a region.</h2></div>
+        <p data-i18n="coverage_summary">Each view shows its curated papers and the subset with inspected full-text evidence. A paper may appear in more than one view.</p>
+      </header>
+      <div class="coverage-grid" id="coverageGrid"></div>
     </section>
 
     <section class="workspace" id="explorer" tabindex="-1" aria-labelledby="explorerTitle">
@@ -123,8 +133,10 @@
           <input id="searchInput" type="search" placeholder="Search evidence…" data-i18n-placeholder="search_placeholder" autocomplete="off">
           <button class="search-command" id="openCommand" type="button" aria-label="Open command search" data-i18n-aria="open_command_search"><kbd>⌘ K</kbd></button>
         </div>
-        <p class="rail-label" data-i18n="refine_corpus">Refine corpus</p>
-        <div class="filter-stack">
+        <button class="review-toggle" id="fullTextFilter" type="button" aria-pressed="false"><span class="review-switch" aria-hidden="true"></span><span data-i18n="full_text_only">Full text only</span></button>
+        <details class="filter-details">
+          <summary data-i18n="refine_corpus">Refine corpus</summary>
+          <div class="filter-stack">
           <label><span class="filter-name" data-i18n="collection">Collection</span><select id="collectionFilter"></select></label>
           <label><span class="filter-name" data-i18n="compartment">Compartment</span><select id="compartmentFilter"></select></label>
           <label><span class="filter-name" data-i18n="topic">Topic</span><select id="topicFilter"></select></label>
@@ -133,8 +145,9 @@
           <label><span class="filter-name" data-i18n="pole">Pole</span><select id="poleFilter"></select></label>
           <label><span class="filter-name" data-i18n="year">Year</span><select id="yearFilter"></select></label>
           <label><span class="filter-name" data-i18n="evidence">Evidence</span><select id="evidenceFilter"></select></label>
-        </div>
-        <button class="button quiet rail-reset" id="resetFilters" type="button" data-i18n="reset_filters">Reset filters</button>
+          </div>
+          <button class="button quiet rail-reset" id="resetFilters" type="button" data-i18n="reset_filters">Reset filters</button>
+        </details>
       </section>
 
       <div class="rail-list-head"><h3 data-i18n="curated_sources">Curated sources</h3><p id="sourceCount" role="status">0 papers</p></div>
@@ -150,14 +163,22 @@
     </aside>
 
     <div class="content-shell">
+      <div class="desk-bar">
+        <div class="desk-modes" role="group" aria-label="Evidence views" data-i18n-aria="desk_aria">
+          <button type="button" data-desk-mode="papers" aria-pressed="true"><span data-i18n="mode_papers">Papers</span></button>
+          <button type="button" data-desk-mode="graph" aria-pressed="false"><span data-i18n="mode_graph">Connections</span></button>
+          <button type="button" data-desk-mode="compare" aria-pressed="false"><span data-i18n="mode_compare">Compare</span> <span id="compareCount" class="mode-count" hidden></span></button>
+        </div>
+        <label class="desk-sort" for="curatedSort"><span data-i18n="sort_label">Sort</span><select id="curatedSort"></select></label>
+      </div>
       <div class="active-filter-bar" id="activeFilterBar" hidden>
         <span class="active-filter-label" data-i18n="active_filters">Active filters</span>
         <div class="active-filter-chips" id="activeFilterChips"></div>
         <button class="clear-all-filters" id="clearAllFilters" type="button" data-i18n="clear_all">Clear all</button>
       </div>
 
-      <section class="stage-grid">
-        <section class="panel graph-panel" aria-labelledby="graphTitle">
+      <section class="stage-grid" id="deskStage">
+        <section class="panel graph-panel" id="graphPanel" aria-labelledby="graphTitle" hidden>
           <div class="panel-header">
             <div><h2 id="graphTitle">Evidence structure</h2><p id="graphSubtitle">Areas connect to their most frequent study facets.</p></div>
             <div class="graph-controls"><button class="button" id="overviewButton" type="button" data-i18n="overview" hidden>Overview</button></div>
@@ -171,12 +192,24 @@
           <div class="graph-note" id="graphNote">Node width and edge thickness reflect the number of matching sources. Select an area, pole, or facet to narrow the corpus.</div>
         </section>
 
-        <aside class="panel detail" aria-label="Source evidence profile" data-i18n-aria="evidence_profile">
-          <div class="panel-header"><div><h2 data-i18n="evidence_profile">Evidence profile</h2><p data-i18n="evidence_profile_subtitle">What the paper supports—and what it does not.</p></div></div>
+        <article class="panel detail" id="paperPanel" tabindex="-1" aria-label="Source evidence profile" data-i18n-aria="evidence_profile">
           <div class="detail-body" id="detailBody"></div>
-        </aside>
-      </section>
+        </article>
 
+        <section class="panel comparison-panel" id="comparePanel" aria-labelledby="compareTitle" hidden>
+          <header class="panel-header">
+            <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="compareTitle" data-i18n="comparison_title">Compare evidence</h2></div>
+          </header>
+          <div id="compareBody"></div>
+        </section>
+      </section>
+    </div>
+    </div>
+
+    <div class="discovery-zone" id="discovery">
+      <header class="workspace-heading discovery-heading">
+        <div><p class="eyebrow" data-i18n="discovery_kicker">Discovery index</p><h2 data-i18n="discovery_title">Find the next paper.</h2><p data-i18n="discovery_summary">Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed.</p></div>
+      </header>
       <section class="panel library-panel" id="seepLibraryPanel" tabindex="-1" aria-labelledby="libraryTitle">
         <div class="panel-header"><div><h2 id="libraryTitle" data-i18n="library_title">Cold-seep literature</h2><p><span data-i18n="library_window">Publication window</span> · <span id="libraryWindow"></span></p></div><a id="libraryDownload" class="link-button" href="cold-seep-literature.csv" download data-i18n="download_inventory">Download inventory ↓</a></div>
         <p class="library-intro" data-i18n="library_note">Discover studies by sampled compartment, topic, and site. Inventory tags are provisional title/abstract classifications. Open a curated evidence profile for findings that have been checked against the source.</p>
@@ -208,7 +241,6 @@
         <div class="library-footer"><span id="fieldLibraryCount" role="status" aria-live="polite"></span><button class="button" id="fieldLibraryMore" type="button" hidden></button><a href="field-literature-summary.md" data-i18n="field_library_summary">Field summary ↗</a><a href="../references/field-classics-apa7.md" data-i18n="field_library_classics">Classics, APA 7 ↗</a><a href="field-full-text-review.md" data-i18n="field_library_full_text">Full-text reviews ↗</a></div>
       </section>
 
-    </div>
     </div>
     </section>
 

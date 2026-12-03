@@ -6780,6 +6780,206 @@
       "schema:sameAs": "https://doi.org/10.1038/s41598-026-54088-w"
     },
     {
+      "@id": "src:fl-nares-strait-benthic-core-fluxes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Hydrographic and sea ice gradients shape benthic ecosystem functioning through sediment characteristics and benthic functional structure in Nares Strait, Canadian Arctic",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1371/journal.pone.0345559",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0345559"
+    },
+    {
+      "@id": "src:fl-kara-autumn-picocyanobacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distribution and Phylogenetic Diversity of Synechococcus-like Cyanobacteria in the Late Autumn Picophytoplankton of the Kara Sea: The Role of Atlantic and Riverine Water Masses",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3390/plants14172614",
+      "schema:sameAs": "https://doi.org/10.3390/plants14172614"
+    },
+    {
+      "@id": "src:fl-white-sea-sponge-associated-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Taxonomically different symbiotic communities of sympatric Arctic sponge species show functional similarity with specialization at species level",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/msystems.01147-25",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.01147-25"
+    },
+    {
+      "@id": "src:fl-arctic-lidar-low-light-productivity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A LiDAR-based reconstruction reveals increasing Arctic phytoplankton production during low-light winter-shoulder period",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1126/sciadv.aej4633",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aej4633"
+    },
+    {
+      "@id": "src:fl-mirai-western-arctic-freshwater-microplankton",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of different freshwater sources on microplankton in the Western Arctic Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmars.2026.1735700",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2026.1735700"
+    },
+    {
+      "@id": "src:fl-hornsund-spring-snow-bacterial-composition",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Vertebrate impact on bacterial community structure of coastal Arctic spring snowpacks",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/bg-23-3023-2026",
+      "schema:sameAs": "https://doi.org/10.5194/bg-23-3023-2026"
+    },
+    {
+      "@id": "src:fl-ross-sea-shallow-seep-discovery",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic seep emergence and discovery in the shallow coastal environment",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-63404-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-63404-3"
+    },
+    {
+      "@id": "src:fl-kattegat-seep-planctomycetota-taxonomy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species Novipirellula methanifontis sp. nov.",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-025-33410-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-025-33410-y"
+    },
+    {
+      "@id": "src:fl-eastern-pacific-seep-tubeworm-symbiont-resolution",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Intra-host symbiont diversity in eastern Pacific cold seep tubeworms identified by the 16S-V6 region, but undetected by the 16S-V4 region",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1371/journal.pone.0227053",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0227053"
+    },
+    {
+      "@id": "src:fl-guaymas-drilling-methane-cycling-archaea",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A PCR-Based Survey of Methane-Cycling Archaea in Methane-Soaked Subsurface Sediments of Guaymas Basin, Gulf of California",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/microorganisms11122956",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms11122956"
+    },
+    {
+      "@id": "src:fl-sicily-monte-palco-sulfur-carbonate-history",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "An Anaerobic Microbial Community Mediates Epigenetic Native Sulfur and Carbonate Formation During Replacement of Messinian Gypsum at Monte Palco, Sicily",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1111/gbi.70015",
+      "schema:sameAs": "https://doi.org/10.1111/gbi.70015"
+    },
+    {
+      "@id": "src:fl-vestnesa-storfjordrenna-carbonate-proxies",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biomarker and Isotopic Composition of Seep Carbonates Record Environmental Conditions in Two Arctic Methane Seeps",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.3389/feart.2020.570742",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2020.570742"
+    },
+    {
+      "@id": "src:fl-haima-gigantidas-gonad-histology",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Proteome and Transcriptome Analysis of Gonads Reveals Intersex in Gigantidas haimaensis",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1186/s12864-022-08407-w",
+      "schema:sameAs": "https://doi.org/10.1186/s12864-022-08407-w"
+    },
+    {
+      "@id": "src:fl-haima-ophiophthalmus-specimen-series",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "﻿Review of Ophioplinthaca Verrill, 1899 (Echinodermata, Ophiuroidea, Ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the Northwest Pacific and the South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3897/zookeys.1099.76479",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1099.76479"
+    },
+    {
+      "@id": "src:fl-haima-phymorhynchus-mitogenome-reference",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The complete mitogenome of Phymorhynchus sp. (Neogastropoda, Conoidea, Raphitomidae) provides insights into the deep‐sea adaptive evolution of Conoidea",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1002/ece3.7582",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.7582"
+    },
+    {
+      "@id": "src:fl-haima-five-station-macrobenthos-baseline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Community Characteristics and Genetic Diversity of Macrobenthos in Haima Cold Seep",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmars.2022.920327",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.920327"
+    },
+    {
+      "@id": "src:fl-formosa-water-column-cyphocaris-vouchers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Two New Species of Cyphocaris (Amphipoda, Amphilochidea, Cyphocarididae) From Water Columns Above a Methane Seep in the South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmars.2022.849449",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.849449"
+    },
+    {
+      "@id": "src:fl-haima-porewater-magnesium-isotope-profiles",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmars.2022.858860",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.858860"
+    },
+    {
+      "@id": "src:fl-qiongdongnan-w07-w09-sediment-mineralogy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Geochemical implications for gas hydrate occurrence and seepage at Sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/feart.2022.1003510",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2022.1003510"
+    },
+    {
+      "@id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deeply Buried Authigenic Carbonates in the Qiongdongnan Basin, South China Sea: Implications for Ancient Cold Seep Activities",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3390/min10121135",
+      "schema:sameAs": "https://doi.org/10.3390/min10121135"
+    },
+    {
+      "@id": "src:fl-haima-plume-d-ocean-bottom-seismometer",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an Ocean Bottom Seismometer (OBS)",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.26464/epp2023073",
+      "schema:sameAs": "https://doi.org/10.26464/epp2023073"
+    },
+    {
+      "@id": "src:fl-haima-two-siboglinid-symbiont-mags",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Comparative metagenomic analysis reveals the adaptive evolutionary traits of siboglinid tubeworm symbionts",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmicb.2025.1533506",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2025.1533506"
+    },
+    {
+      "@id": "src:fl-haima-plastic-associated-community-distributions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity and distribution of potential polyethylene terephthalate and polypropylene plastic-degrading bacteria communities in deep-sea cold-seep ecosystems",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1128/spectrum.01632-26",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.01632-26"
+    },
+    {
+      "@id": "src:fl-utqiagvik-bottom-ice-filter-time-series",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sea‐Ice Microbial Community Succession and the Potential Role of Parasitoids in the Maintenance of Diversity During the Spring Bloom",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1111/1462-2920.70211",
+      "schema:sameAs": "https://doi.org/10.1111/1462-2920.70211"
+    },
+    {
+      "@id": "src:fl-white-johnsons-near-surface-glacier-ice",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bipolar investigation of near-surface glacial ice reveals an active microbial ecosystem driven by photosynthesis and chemolithoautotrophy",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/ismeco/ycag105",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycag105"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -16416,6 +16616,635 @@
         "@id": "src:fl-krishna-godavari-seep-hydrate-interface"
       },
       "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nares-strait-benthic-core-fluxes-sediment-oxygen-demand",
+      "@type": "pkg:Claim",
+      "schema:text": "Mean oxygen demand in the sediment-core incubations spanned 0.7–4.4 mmol O₂ m⁻² d⁻¹, with the lowest station value in Kennedy Channel.",
+      "pkg:subject": {
+        "@id": "src:fl-nares-strait-benthic-core-fluxes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:oxygen"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nares-strait-benthic-core-fluxes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nares-strait-benthic-core-fluxes-infaunal-identifications",
+      "@type": "pkg:Claim",
+      "schema:text": "The incubated cores yielded 2,213 macrofaunal individuals assigned to 66 taxa at mixed taxonomic ranks; station-level richness ranged from 4 to 24 taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-nares-strait-benthic-core-fluxes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nares-strait-benthic-core-fluxes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kara-autumn-picocyanobacteria-kara-upper-water-counts",
+      "@type": "pkg:Claim",
+      "schema:text": "Where detected in the upper 50 m, picocyanobacterial abundance ranged from 2 to 88 cells mL⁻¹. At the five southern stations, the cells were detected at every sampled depth.",
+      "pkg:subject": {
+        "@id": "src:fl-kara-autumn-picocyanobacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kara-autumn-picocyanobacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kara-autumn-picocyanobacteria-kara-petb-subclusters",
+      "@type": "pkg:Claim",
+      "schema:text": "The 17 sequenced samples yielded 100 petB operational taxonomic units. The reported phylogenetic assignment placed 87 in Synechococcus subcluster 5.1 and 13 in subcluster 5.2.",
+      "pkg:subject": {
+        "@id": "src:fl-kara-autumn-picocyanobacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:phylogenetics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kara-autumn-picocyanobacteria"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-white-sea-sponge-associated-bacteria-dominant-white-sea-markers",
+      "@type": "pkg:Claim",
+      "schema:text": "The dominant bacterial marker units averaged 33% of reads in White Sea Halichondria panicea, 30% in H. sitiens, and 57% in Isodictya palmata, respectively. Each of these percentages refers to a different marker unit.",
+      "pkg:subject": {
+        "@id": "src:fl-white-sea-sponge-associated-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:sponge-microbiome"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-white-sea-sponge-associated-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-white-sea-sponge-associated-bacteria-sponge-associated-mags-quality",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors recovered genome bins for the seven marker-defined sponge-associated units in Table 2. The estimated bin completeness exceeded 80% for six of the units and was 63% for OTU23; estimated contamination was below 5%.",
+      "pkg:subject": {
+        "@id": "src:fl-white-sea-sponge-associated-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-white-sea-sponge-associated-bacteria"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-lidar-low-light-productivity-winter-shoulder-productivity-trend",
+      "@type": "pkg:Claim",
+      "schema:text": "The CALIOP-based reconstruction estimated that Arctic October–March net primary production increased by 0.75 Tg C per year of the 2007–2023 time series.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-lidar-low-light-productivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-lidar-low-light-productivity"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mirai-western-arctic-freshwater-microplankton-mirai-diatom-genera",
+      "@type": "pkg:Claim",
+      "schema:text": "Microscopy distinguished 30 diatom genera across the survey, of which 17 were classified as centric and 13 as pennate.",
+      "pkg:subject": {
+        "@id": "src:fl-mirai-western-arctic-freshwater-microplankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:diatoms"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mirai-western-arctic-freshwater-microplankton"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mirai-western-arctic-freshwater-microplankton-mirai-environment-variance",
+      "@type": "pkg:Claim",
+      "schema:text": "The eight predictors retained in distance-based linear modeling explained 19% of the variation in microplankton composition. Dissolved inorganic nitrogen made the largest contribution among that predictor set.",
+      "pkg:subject": {
+        "@id": "src:fl-mirai-western-arctic-freshwater-microplankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mirai-western-arctic-freshwater-microplankton"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hornsund-spring-snow-bacterial-composition-snow-markers-transect-test",
+      "@type": "pkg:Claim",
+      "schema:text": "The final filtered dataset contained 854 bacterial sequence variants. The overall composition test using the four predefined transect lines as groups did not reach the study's significance threshold (PERMANOVA P = 0.089).",
+      "pkg:subject": {
+        "@id": "src:fl-hornsund-spring-snow-bacterial-composition"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hornsund-spring-snow-bacterial-composition"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-sea-shallow-seep-discovery-mcmurdo-chamber-flux",
+      "@type": "pkg:Claim",
+      "schema:text": "The two Cinder Cones sites had reported 2022 net benthic methane fluxes of 0.8 ± 0.3 (n = 6) and 5.0 ± 0.28 (n = 4) mmol m⁻² d⁻¹. The single Turtle Rock chamber yielded 8 mmol m⁻² d⁻¹.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-sea-shallow-seep-discovery"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-interface"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-sea-shallow-seep-discovery"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-sea-shallow-seep-discovery-north-victoria-plume-survey",
+      "@type": "pkg:Claim",
+      "schema:text": "Shipboard surveys recorded more than 28 fluid or bubble plumes at 40–240 m depth in the Northern Victoria Land survey area, with some bubble plumes over small white microbial mats.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-sea-shallow-seep-discovery"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-bottom-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-sea-shallow-seep-discovery"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kattegat-seep-planctomycetota-taxonomy-novipirellula-species-demarcation",
+      "@type": "pkg:Claim",
+      "schema:text": "The 10.5 Mb isolate genome had 77–87% average nucleotide identity with four close relatives, supporting its proposal as a distinct Novipirellula species despite a close 16S rRNA match to one relative.",
+      "pkg:subject": {
+        "@id": "src:fl-kattegat-seep-planctomycetota-taxonomy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:bacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kattegat-seep-planctomycetota-taxonomy"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kattegat-seep-planctomycetota-taxonomy-marker-nondetection",
+      "@type": "pkg:Claim",
+      "schema:text": "Canonical methane monooxygenase and methanol dehydrogenase markers were not detected in SH528ᵀ. The authors distinguish the methane-rich source habitat from inferred physiology.",
+      "pkg:subject": {
+        "@id": "src:fl-kattegat-seep-planctomycetota-taxonomy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kattegat-seep-planctomycetota-taxonomy"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eastern-pacific-seep-tubeworm-symbiont-resolution-marker-and-probe-disagreement",
+      "@type": "pkg:Claim",
+      "schema:text": "The filtered V4 data recovered one shared symbiont OTU, while a V6-targeted tissue probe detected localized additional signals in 6 of 40 tested sections from one L. barhami specimen.",
+      "pkg:subject": {
+        "@id": "src:fl-eastern-pacific-seep-tubeworm-symbiont-resolution"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eastern-pacific-seep-tubeworm-symbiont-resolution"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-guaymas-drilling-methane-cycling-archaea-guaymas-anme-marker-occurrence",
+      "@type": "pkg:Claim",
+      "schema:text": "Seven of eight drilling sites yielded ANME-1-affiliated mcrA sequences. Sequences from cold-seep borehole U1552B grouped in clusters 3, 7 and 9 in the study phylogeny.",
+      "pkg:subject": {
+        "@id": "src:fl-guaymas-drilling-methane-cycling-archaea"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-guaymas-drilling-methane-cycling-archaea"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sicily-monte-palco-sulfur-carbonate-history-secondary-carbonate-methane-source",
+      "@type": "pkg:Claim",
+      "schema:text": "Sulfur-bearing carbonate reached a δ¹³C value of −51.0‰, versus up to 0.2‰ in the reference UG4 marl. Together with enclosed clasts from the younger Trubi Formation, the contrast supports a methane-influenced, post-depositional mineral phase.",
+      "pkg:subject": {
+        "@id": "src:fl-sicily-monte-palco-sulfur-carbonate-history"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sicily-monte-palco-sulfur-carbonate-history"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sicily-monte-palco-sulfur-carbonate-history-archaeal-ancient-biomarker-signal",
+      "@type": "pkg:Claim",
+      "schema:text": "The combination of strongly ¹³C-depleted sn3-hydroxyarchaeol and cyclic tetraether-derived biphytanes was consistent with an ANME-1-like source during mineral formation.",
+      "pkg:subject": {
+        "@id": "src:fl-sicily-monte-palco-sulfur-carbonate-history"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sicily-monte-palco-sulfur-carbonate-history"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vestnesa-storfjordrenna-carbonate-proxies-contrasting-buried-carbonate-mineralogy",
+      "@type": "pkg:Claim",
+      "schema:text": "The five seafloor specimens contained 40–75 wt% aragonite. The buried Storfjordrenna S-3 nodules were dominated by Mg-calcite (60 wt%), whereas buried Vestnesa V-4 contained 77 wt% aragonite.",
+      "pkg:subject": {
+        "@id": "src:fl-vestnesa-storfjordrenna-carbonate-proxies"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vestnesa-storfjordrenna-carbonate-proxies"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-gigantidas-gonad-histology-mixed-germ-cells",
+      "@type": "pkg:Claim",
+      "schema:text": "All six gonads classified as testes among 15 examined contained oogonia; primary oocytes were also observed among spermatogenic cysts.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-gigantidas-gonad-histology"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-gigantidas-gonad-histology"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-ophiophthalmus-specimen-series-voucher-backed-haima-occurrence",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors designated a holotype from 1,378 m and paratypes spanning 1,378–1,408 m at Haima; one diagnostic character was five finely serrated arm spines with blunt tips.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-ophiophthalmus-specimen-series"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-ophiophthalmus-specimen-series"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-phymorhynchus-mitogenome-reference-mitogenome-organization",
+      "@type": "pkg:Claim",
+      "schema:text": "The circular mitochondrial assembly was 16,681 base pairs. Annotation identified 13 protein-coding genes, two ribosomal RNA genes and 22 transfer RNA genes.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-phymorhynchus-mitogenome-reference"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-phymorhynchus-mitogenome-reference"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-five-station-macrobenthos-baseline-observed-macrobenthos",
+      "@type": "pkg:Claim",
+      "schema:text": "The survey identified 12 macrobenthic species across five phyla. H1–H4 yielded 10, 9, 2 and 1 detected species, respectively; no fauna were found at H5 in this survey.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-five-station-macrobenthos-baseline"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-five-station-macrobenthos-baseline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-five-station-macrobenthos-baseline-two-mussel-beds-structure",
+      "@type": "pkg:Claim",
+      "schema:text": "SNP-based population assignment and principal component analysis distinguished the H1 and H2 mussel samples; a sensitivity analysis excluding 475 SNPs associated with outlier regions still showed separation.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-five-station-macrobenthos-baseline"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-five-station-macrobenthos-baseline"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-water-column-cyphocaris-vouchers-two-depth-localized-species",
+      "@type": "pkg:Claim",
+      "schema:text": "Cyphocaris lubrica was described from a male collected at 1,118 m (MBM 286819); C. formosa was described from a male collected at 500–800 m (MBM 286820).",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-water-column-cyphocaris-vouchers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:eukaryota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-water-column-cyphocaris-vouchers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-porewater-magnesium-isotope-profiles-porewater-delta-magnesium-depth-change",
+      "@type": "pkg:Claim",
+      "schema:text": "Porewater δ²⁶Mg spanned −0.87‰ to −0.82‰ at ROV1; the ROV2 and ROV4 profiles increased with depth from −0.88‰ to −0.71‰ and from −0.87‰ to −0.73‰, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-porewater-magnesium-isotope-profiles"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-porewater-magnesium-isotope-profiles"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-porewater-magnesium-isotope-profiles-haima-core-smtz-depths",
+      "@type": "pkg:Claim",
+      "schema:text": "Combining solute-depth profiles, the authors located the approximate sulfate–methane transitions at 1.4, 2.0 and 4.6 m below the seafloor for ROV1, ROV2 and ROV4, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-porewater-magnesium-isotope-profiles"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-porewater-magnesium-isotope-profiles"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-qiongdongnan-w07-w09-sediment-mineralogy-w07-and-w09-mineral-contrasts",
+      "@type": "pkg:Claim",
+      "schema:text": "X-ray diffraction showed a high-Mg calcite feature at 5.50 m below seafloor at W09. Its pyrite peaks were generally more apparent than W07's; at some W07 horizons they were not clearly visible.",
+      "pkg:subject": {
+        "@id": "src:fl-qiongdongnan-w07-w09-sediment-mineralogy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-qiongdongnan-w07-w09-sediment-mineralogy"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-qiongdongnan-w08b-buried-carbonate-chronology-buried-carbonate-delta-thirteen",
+      "@type": "pkg:Claim",
+      "schema:text": "The two deep isotope subsamples had carbonate δ¹³C of −38.1‰ and −38.0‰ VPDB, versus −33.8‰ to −25.6‰ VPDB among the three shallow subsamples.",
+      "pkg:subject": {
+        "@id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-qiongdongnan-w08b-buried-carbonate-chronology-distinct-u-th-age-horizons",
+      "@type": "pkg:Claim",
+      "schema:text": "The calibrated ages were 12.21 ± 2.27 ka for 3 m depth and 136.28 ± 3.61 and 131.14 ± 2.46 ka for 52.1 and 53.6 m depth, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-plume-d-ocean-bottom-seismometer-five-transient-seismic-events",
+      "@type": "pkg:Claim",
+      "schema:text": "Five transients were classified as short-duration events over the monitoring interval. Their waveforms lasted about one second and had spectral peaks around 10 Hz; the fifth also showed a peak near 7 Hz.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-plume-d-ocean-bottom-seismometer"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:marine-geophysics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-plume-d-ocean-bottom-seismometer"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-two-siboglinid-symbiont-mags-haima-symbiont-genome-bin-quality",
+      "@type": "pkg:Claim",
+      "schema:text": "The two Haima assemblies were 4,171,724 bp (Hai6C03) and 2,832,488 bp (SCTW1H), with estimated completeness of 99.33% and 98.38% and estimated contamination of 0.30% and 0.48%, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-two-siboglinid-symbiont-mags"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-two-siboglinid-symbiont-mags"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-plastic-associated-community-distributions-seawater-enrichment-marker-occurrence",
+      "@type": "pkg:Claim",
+      "schema:text": "Markers designated as putative PET- or PP-associated degraders by the enrichment analysis together reached up to 5.6% relative abundance in surveyed Haima seawater communities.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-plastic-associated-community-distributions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-plastic-associated-community-distributions"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-utqiagvik-bottom-ice-filter-time-series-bloom-phase-clusters",
+      "@type": "pkg:Claim",
+      "schema:text": "Community clustering separated the bacterial and archaeal marker series into early-, mid- and post-bloom groups, whereas the eukaryotic series separated into bloom and post-bloom groups.",
+      "pkg:subject": {
+        "@id": "src:fl-utqiagvik-bottom-ice-filter-time-series"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:bottom-sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-utqiagvik-bottom-ice-filter-time-series"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-utqiagvik-bottom-ice-filter-time-series-ice-pigment-peak",
+      "@type": "pkg:Claim",
+      "schema:text": "Bottom-ice chlorophyll a reached its observed maximum of 46.6 mg m⁻² on 8 May 2021.",
+      "pkg:subject": {
+        "@id": "src:fl-utqiagvik-bottom-ice-filter-time-series"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:bottom-sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-utqiagvik-bottom-ice-filter-time-series"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-white-johnsons-near-surface-glacier-ice-genome-recovery",
+      "@type": "pkg:Claim",
+      "schema:text": "Of 30 metagenome-assembled genomes, 13 came from White Glacier and 17 from Johnsons Glacier. Five of the White Glacier genomes were assigned to Cyanobacteriota.",
+      "pkg:subject": {
+        "@id": "src:fl-white-johnsons-near-surface-glacier-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:shotgun-metagenomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-white-johnsons-near-surface-glacier-ice"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-white-johnsons-near-surface-glacier-ice-photosystem-transcripts",
+      "@type": "pkg:Claim",
+      "schema:text": "At White Glacier, transcripts for the two photosystem markers psaA and psbA together accounted for 3.5% of reads in the transcript dataset; the authors assigned nearly all of these to Cyanobacteriota.",
+      "pkg:subject": {
+        "@id": "src:fl-white-johnsons-near-surface-glacier-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:metatranscriptomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-white-johnsons-near-surface-glacier-ice"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

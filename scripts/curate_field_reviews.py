@@ -8,14 +8,13 @@ Builds and reports read no publisher text from the private cache.
 from __future__ import annotations
 
 import argparse
-import gzip
 import json
 import re
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
-from citation_utils import bibliographic_date_parts
+from citation_utils import bibliographic_date_parts, discovery_citation_records
 from export_cold_seep_references import one, reference
 from prepare_public_data import restricted_paths
 from update_field_library import CACHE_ROOT, CONFIG, DATA, OUTPUT, ROOT, load_data, write_inventory, curate_memberships
@@ -62,36 +61,6 @@ def load_batches():
     return packets, {doi: row for doi, row in holds.items() if doi not in packets}
 
 
-def discovery_citation_records(cache_dir, dois):
-    """Reuse the original, dated Crossref deposits, never discovery titles alone."""
-    records = {}
-    for path in sorted(cache_dir.glob("*.json.gz")):
-        if path.name in {"crossref-doi-records.json.gz", "crossref-references.json.gz"}:
-            continue
-        with gzip.open(path, "rt", encoding="utf-8") as stream:
-            envelope = json.load(stream)
-        if not envelope.get("key", "").startswith("crossref|"):
-            continue
-        for work in envelope["payload"]["results"]:
-            doi = work["DOI"].lower()
-            if doi not in dois:
-                continue
-            if work.get("author_count") != len(work.get("author", [])):
-                continue
-            # The cached search also contains abstracts; copy only citation and
-            # publication-version fields into the canonical metadata.
-            fields = {
-                "DOI", "type", "title", "author", "container-title", "issued",
-                "published", "published-print", "published-online", "volume",
-                "issue", "page", "article-number", "update-to", "updated-by",
-            }
-            record = {key: value for key, value in work.items() if key in fields}
-            record["author"] = [{"family": family, "given": given} if family else {"literal": given}
-                                for family, given in work["author"]]
-            records[doi] = record
-    return records
-
-
 def materialize(library, packets):
     from validate import ALLOWED_PREDICATES, EVIDENCE_TYPES
 
@@ -112,11 +81,23 @@ def materialize(library, packets):
         seep_metadata[collection] = load_data(prefix + "_metadata.json", {"records": {}})
         seep_reviews[collection] = load_data(prefix + "_reviews.json", {"reviews": []})
     added = 0
+    metadata_changed = False
     discovery_metadata = None
     for doi, row in packets.items():
         sid = "src:fl-" + row["slug"]
         if doi in source_by_doi:
             require(source_by_doi[doi]["id"] == sid, "DOI already has a different source ID: " + doi)
+            edits = row.get("bibliographic_overrides", {})
+            if edits:
+                for ledger in [metadata, *seep_metadata.values()]:
+                    rec = ledger["records"].get(doi)
+                    if rec and any(rec.get(k) != v for k, v in edits.items()):
+                        rec.update(edits)
+                        metadata_changed = True
+                        changed.update(k for k, v in seep_metadata.items() if v is ledger)
+                if "author" in edits:
+                    candidates[doi]["authors"] = [[a["family"], a["given"]] for a in edits["author"]]
+                    candidates[doi]["author_count"] = len(edits["author"])
             continue
         require(doi in candidates and candidates[doi]["publication_stage"] == "journal_record", "No journal candidate: " + doi)
         require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row["slug"]) and sid not in source_ids, "Invalid or duplicate slug: " + doi)
@@ -228,9 +209,11 @@ def materialize(library, packets):
         metadata["generated_at"] = max(row["reviewed_at"] for row in packets.values())
         for file, obj in (("sources", sources), ("claims", claims), ("metadata", metadata), ("i18n.zh-CN", translations)):
             dump(DATA / (file + ".json"), obj)
-        for f in sorted(changed):
-            dump(DATA / (SEEP_LEDGERS[f] + "_reviews.json"), seep_reviews[f])
-            dump(DATA / (SEEP_LEDGERS[f] + "_metadata.json"), seep_metadata[f])
+    elif metadata_changed:
+        dump(DATA / "metadata.json", metadata)
+    for f in sorted(changed):
+        dump(DATA / (SEEP_LEDGERS[f] + "_reviews.json"), seep_reviews[f])
+        dump(DATA / (SEEP_LEDGERS[f] + "_metadata.json"), seep_metadata[f])
     print(f"{added} newly materialized papers; {len(sources)} atlas sources and {len(claims)} claims.")
 
 

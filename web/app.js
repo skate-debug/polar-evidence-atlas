@@ -10,6 +10,16 @@
   const sourceById = new Map(data.sources.map(item => [item.id, item]));
   const sourceByDoi = new Map(data.sources.map(item => [item.doi.toLowerCase(), item]));
   const sourceScopes = source => source.geographic_scopes || source.poles || [];
+  const fullTextLevels = new Set(["full_text_extracts", "publisher_full_text_extracts"]);
+  const isFullText = source => fullTextLevels.has(source.curation?.access_level);
+  const coverageViews = {
+    arctic: {pole: "Arctic", label: "region_arctic"},
+    antarctic: {pole: "Antarctic", label: "region_antarctic"},
+    scs: {collection: "scs-cold-seeps", label: "region_scs"},
+    global: {collection: "global-cold-seeps", label: "region_global"},
+  };
+  const hasView = (source, view) => (!view.pole || sourceScopes(source).includes(view.pole))
+    && (!view.collection || (source.collections || [source.collection]).includes(view.collection));
   const sourceTags = (source, field) => source.collection_tags?.[els.collectionFilter.value]?.[field] || source[field] || [];
   const taxonomyLabel = (group, id) => {
     const entry = (data.taxonomy?.[group] || []).find(item => item.id === id);
@@ -17,7 +27,10 @@
   };
   const fieldLibrary = data.field_library || {fields: [], facets: {}, papers: [], members: {}};
   const fieldPapers = (fieldLibrary.papers || []).map(row => Object.fromEntries((fieldLibrary.paper_columns || []).map((key, index) => [key, row[index]])));
-  const FIELD_LIBRARY_ROW_LIMIT = 400;
+  const FIELD_LIBRARY_ROW_LIMIT = 80;
+  const PAPER_PAGE_SIZE = 48;
+  const MAX_COMPARE = 3;
+  const comparisonKey = "polar-atlas-comparison";
   const FIELD_TIER_ORDER = ["classic", "recent", "foundation", "baseline"];
   let fieldLibraryLimit = FIELD_LIBRARY_ROW_LIMIT;
   const fieldName = field => isChinese() ? field.zh : field.label;
@@ -31,6 +44,10 @@
   const state = {
     selectedSource: null,
     conceptFocus: null,
+    mode: "papers",
+    fullText: false,
+    paperLimit: PAPER_PAGE_SIZE,
+    pinned: [],
     commandOpen: false,
     commandIndex: 0,
     commandMatches: [],
@@ -38,7 +55,9 @@
   };
 
   const ids = [
-    "statSources", "statClaims", "statFields", "statCandidates", "searchInput", "domainFilter",
+    "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
+    "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
+    "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
     "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "graphScrollHint", "overviewButton", "conceptFocus",
     "detailBody", "freshness", "toast", "explorer", "openSiteSearch", "metaDescription", "activeFilterBar",
@@ -46,13 +65,14 @@
     "commandInput", "commandResults", "commandPreview",
     "libraryCollection", "librarySearch", "libraryCompartment", "libraryTopic", "librarySite", "libraryPriority", "libraryReview", "libraryCount", "libraryRows", "libraryWindow", "libraryTitle", "libraryDownload", "libraryReviewExport", "libraryProfiles", "libraryRefs",
     "fieldLibraryPanel", "fieldLibraryField", "fieldLibrarySearch", "fieldLibraryTier", "fieldLibraryFacet", "fieldLibraryStatus", "fieldLibrarySort", "fieldLibraryRows", "fieldLibraryCount", "fieldLibraryWindow", "fieldLibraryAsOf",
-    "fieldLibraryJump", "fieldLibraryMore",
+    "fieldLibraryMore",
   ];
   const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
   const graphViewport = els.graphSvg.parentElement;
   const updateGraphHint = () => { els.graphScrollHint.hidden = graphViewport.scrollWidth <= graphViewport.clientWidth + 1; };
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
   const languageButtons = [...document.querySelectorAll("[data-language-choice]")];
+  const modeButtons = [...document.querySelectorAll("[data-desk-mode]")];
   const systemPreference = window.matchMedia("(prefers-color-scheme: dark)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let globe;
@@ -67,6 +87,12 @@
   const uniq = values => [...new Set(values.filter(Boolean))];
   const isChinese = () => root.dataset.language === "zh-CN";
   const locale = () => isChinese() ? "zh-CN" : "en";
+  const number = value => value.toLocaleString(locale());
+  const viewDate = day => new Intl.DateTimeFormat(locale(), {dateStyle: "medium", timeZone: "UTC"})
+    .format(new Date(day + "T12:00:00Z"));
+  const reviewDate = source => source?.curation?.last_verified || "";
+  const byReviewDate = (a, b) => reviewDate(b).localeCompare(reviewDate(a)) || b.year - a.year || a.doi.localeCompare(b.doi);
+  const recentFullText = data.sources.filter(isFullText).sort(byReviewDate);
 
   function t(key, values = {}) {
     const language = root.dataset.language || "en";
@@ -185,6 +211,7 @@
     renderStats();
     globe?.localize();
     render();
+    renderLibrary();
     renderFieldLibrary();
     if (state.commandOpen) renderCommand();
   }
@@ -246,6 +273,7 @@
     replaceOptions(els.fieldLibraryTier, [[t("all_tiers"), ""], ...["classic", "foundation", "recent", "baseline"].map(tier => [t("tier_" + tier), tier])]);
     replaceOptions(els.fieldLibraryStatus, [[t("all_review_statuses"), ""], ...["curated", "screened", "awaiting_screening"].map(status => [t("field_status_" + status), status])]);
     replaceOptions(els.fieldLibrarySort, [[t("sort_tier"), "tier"], [t("sort_citations"), "citations"], [t("sort_local"), "local"], [t("sort_newest"), "newest"], [t("sort_oldest"), "oldest"]]);
+    replaceOptions(els.curatedSort, [[t("sort_reviewed"), "reviewed"], [t("sort_recent_papers"), "year"], [t("sort_title_az"), "title"]]);
     replaceOptions(els.domainFilter, [
       [t("all_areas"), ""],
       ...data.domains.map(domain => [mappedLabel("domains", domain), domain]),
@@ -265,13 +293,14 @@
   }
 
   function filteredSources() {
-    const query = els.searchInput.value.trim().toLowerCase();
+    const terms = els.searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const domain = els.domainFilter.value;
     const pole = els.poleFilter.value;
     const year = els.yearFilter.value;
     const evidence = els.evidenceFilter.value;
     return data.sources.filter(source => {
-      if (query && !sourceText(source).includes(query)) return false;
+      if (state.fullText && !isFullText(source)) return false;
+      if (terms.length && !terms.every(term => sourceText(source).includes(term))) return false;
       if (domain && !source.domains.includes(domain)) return false;
       if (pole && !sourceScopes(source).includes(pole)) return false;
       if (els.collectionFilter.value && !(source.collections || [source.collection]).includes(els.collectionFilter.value)) return false;
@@ -282,14 +311,41 @@
       if (evidence && !(claimsBySource.get(source.id) || []).some(claim => claim.evidence_type === evidence)) return false;
       if (state.conceptFocus && !sourceConcepts(source).includes(state.conceptFocus)) return false;
       return true;
-    }).sort((a, b) => b.year - a.year || sourceTitle(a).localeCompare(sourceTitle(b), locale()));
+    }).sort((a, b) => {
+      if (els.curatedSort.value === "reviewed") return byReviewDate(a, b);
+      const title = sourceTitle(a).localeCompare(sourceTitle(b), locale());
+      return els.curatedSort.value === "title" ? title : b.year - a.year || title;
+    });
   }
 
   function renderStats() {
-    els.statSources.textContent = data.sources.length.toLocaleString(locale());
-    els.statClaims.textContent = data.claims.length.toLocaleString(locale());
-    els.statFields.textContent = fieldLibrary.fields.length.toLocaleString(locale());
-    els.statCandidates.textContent = fieldPapers.length.toLocaleString(locale());
+    els.statSources.textContent = number(data.sources.length);
+    els.statClaims.textContent = number(data.claims.length);
+    els.statReviewed.textContent = number(recentFullText.length);
+    els.statCandidates.textContent = number(fieldPapers.length);
+    const latest = reviewDate(recentFullText[0]);
+    els.reviewStamp.textContent = latest ? t("review_stamp", {date: viewDate(latest)}) : "";
+    els.coverageGrid.innerHTML = Object.entries(coverageViews).map(([key, view]) => {
+      const total = data.sources.filter(source => hasView(source, view)).length;
+      const reviewed = recentFullText.filter(source => hasView(source, view)).length;
+      const ratio = total ? reviewed / total : 0;
+      return `<button type="button" class="coverage-card" data-coverage="${key}">
+        <span class="coverage-name">${escapeHTML(t(view.label))}</span>
+        <span class="coverage-quantity">${escapeHTML(total ? t("coverage_total", {count: number(total)}) : t("coverage_no_papers"))}</span>
+        <span class="coverage-bar" aria-hidden="true"><span style="--ratio:${ratio}"></span></span>
+        <span class="coverage-reviewed">${escapeHTML(t("coverage_full_text", {count: number(reviewed)}))}</span>
+      </button>`;
+    }).join("");
+  }
+
+  function reviewLabel(source) {
+    const level = source.curation?.access_level || "";
+    return t(isFullText(source) ? "reviewed_label" : level.includes("abstract") ? "abstract_label"
+      : level === "bibliographic_record" ? "bibliographic_label" : "limited_label");
+  }
+
+  function reviewBadge(source) {
+    return `<span class="review-badge${isFullText(source) ? " is-reviewed" : ""}">${escapeHTML(reviewLabel(source))}</span>`;
   }
 
   function domainClass(domain) {
@@ -305,21 +361,27 @@
       els.sourceList.innerHTML = `<div class="empty">${escapeHTML(t("no_sources"))}</div>`;
       return;
     }
-    els.sourceList.innerHTML = sources.map(source => {
+    const visible = sources.slice(0, state.paperLimit);
+    const remaining = Math.min(PAPER_PAGE_SIZE, sources.length - visible.length);
+    els.sourceList.innerHTML = visible.map(source => {
       const claim = (claimsBySource.get(source.id) || [])[0];
       const original = isChinese() && sourceTitle(source) !== source.title
         ? `<span class="source-original-title" lang="en">${escapeHTML(source.title)}</span>` : "";
       return `<button type="button" class="source-card" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
         <span class="source-title">${escapeHTML(sourceTitle(source))}</span>${original}
         <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}</span>
-        <span class="tags">${source.domains.slice(0, 2).map(domain => `<span class="tag ${domainClass(domain)}">${escapeHTML(mappedLabel("domains", domain))}</span>`).join("")}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}</span>
+        <span class="tags">${reviewBadge(source)}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}</span>
       </button>`;
-    }).join("");
+    }).join("") + (remaining ? `<button class="button paper-more" type="button" data-more-papers>${escapeHTML(t("paper_more", {count: number(remaining)}))}</button>` : "");
     els.sourceList.querySelectorAll("[data-source-id]").forEach(button => button.addEventListener("click", () => {
-      state.selectedSource = button.dataset.sourceId;
-      render();
-      if (window.matchMedia("(max-width: 1120px)").matches) jump(els.detailBody.closest(".detail"));
+      openPaper(button.dataset.sourceId);
     }));
+    els.sourceList.querySelector("[data-more-papers]")?.addEventListener("click", () => {
+      const firstNew = state.paperLimit;
+      state.paperLimit += PAPER_PAGE_SIZE;
+      renderSourceList(sources);
+      els.sourceList.querySelectorAll("[data-source-id]")[firstNew]?.focus();
+    });
   }
 
   function renderActiveFilters() {
@@ -332,6 +394,7 @@
     }
     if (els.yearFilter.value) filters.push({kind: "year", label: els.yearFilter.value});
     if (els.evidenceFilter.value) filters.push({kind: "evidence", label: mappedLabel("evidence", els.evidenceFilter.value)});
+    if (state.fullText) filters.push({kind: "full-text", label: t("full_text_only")});
     if (state.conceptFocus) filters.push({kind: "concept", label: labelFor(state.conceptFocus)});
     els.activeFilterBar.hidden = filters.length === 0;
     els.activeFilterChips.innerHTML = filters.map(filter => `<button class="filter-chip" type="button" data-filter-kind="${filter.kind}" aria-label="${escapeHTML(t("remove_filter", {label: filter.label}))}">${escapeHTML(filter.label)}</button>`).join("");
@@ -346,8 +409,10 @@
       if (kind === "site") els.siteFilter.value = "";
       if (kind === "year") els.yearFilter.value = "";
       if (kind === "evidence") els.evidenceFilter.value = "";
+      if (kind === "full-text") state.fullText = false;
       if (kind === "concept") state.conceptFocus = null;
       state.selectedSource = null;
+      state.paperLimit = PAPER_PAGE_SIZE;
       render();
     }));
   }
@@ -631,6 +696,7 @@
     els.graphNote.textContent = t("source_graph_note");
   }
 
+  const apaPlain = source => (source.bibliographic.apa || "").replaceAll("*", "");
   function citationText(source) {
     const bibliography = source.bibliographic;
     const authors = bibliography.authors.length ? bibliography.authors.join(", ") : source.citation_key;
@@ -638,19 +704,36 @@
   }
 
   const list = items => `<ul>${(items || []).map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>`;
+  const action = (id, key, className = "button") =>
+    `<button class="${className}" type="button" data-desk-action="${id}">${escapeHTML(t(key))}</button>`;
 
-  function renderDetail(source) {
+  function renderPaperDesk(sources) {
+    const reviewed = sources.filter(isFullText).sort(byReviewDate);
+    const featured = (reviewed.length ? reviewed : sources).slice(0, 6);
+    els.detailBody.innerHTML = `<header class="paper-desk-intro">
+      <p class="eyebrow">${escapeHTML(t(reviewed.length ? "review_recent" : "curated_sources"))}</p>
+      <h2>${escapeHTML(t("review_recent_title"))}</h2><p>${escapeHTML(t("review_recent_intro"))}</p>
+    </header>
+    ${featured.length ? `<div class="review-editions">${featured.map(source => {
+      const view = sourceView(source);
+      const claim = (claimsBySource.get(source.id) || [])[0];
+      const date = reviewDate(source);
+      return `<button class="review-edition" type="button" data-desk-action="open" data-paper="${escapeHTML(source.id)}">
+        <span class="edition-status">${reviewBadge(source)}${date ? `<time datetime="${escapeHTML(date)}">${escapeHTML(viewDate(date))}</time>` : ""}</span>
+        <strong>${escapeHTML(view.title)}</strong>
+        <span class="edition-journal">${escapeHTML(source.bibliographic.journal || source.bibliographic.author_short)} · ${source.year}</span>
+        <span class="edition-finding">${escapeHTML(claim ? claimView(claim).statement : view.citeFor[0] || view.studyType)}</span></button>`;
+    }).join("")}</div>` : `<p class="desk-empty">${escapeHTML(t("review_recent_empty"))}</p>`}
+    <div class="desk-legend">
+      <h3>${escapeHTML(t("evidence_classes"))}</h3>
+      <div class="legend">${["reported", "inferred", "modeled", "synthesized"].map(key =>
+        `<div class="legend-row"><span class="dot ${key}" aria-hidden="true"></span><strong>${escapeHTML(t(key))}</strong><span>${escapeHTML(t(key + "_definition"))}</span></div>`).join("")}</div>
+    </div>`;
+  }
+
+  function renderDetail(source, sources) {
     if (!source) {
-      const fieldPointer = fieldPapers.length
-        ? `<p class="overview-help">${escapeHTML(t("field_library_pointer", {count: fieldPapers.length.toLocaleString(locale())}))} <a href="#fieldLibraryPanel">${escapeHTML(t("jump_field_library"))}</a></p>` : "";
-      els.detailBody.innerHTML = `<h3>${escapeHTML(t("how_to_read"))}</h3><p class="overview-help">${escapeHTML(t("how_to_read_body"))}</p>${fieldPointer}
-        <h3>${escapeHTML(t("evidence_classes"))}</h3><div class="legend">
-          <div class="legend-row"><span class="dot reported"></span><strong>${escapeHTML(t("reported"))}</strong><span>${escapeHTML(t("reported_definition"))}</span></div>
-          <div class="legend-row"><span class="dot inferred"></span><strong>${escapeHTML(t("inferred"))}</strong><span>${escapeHTML(t("inferred_definition"))}</span></div>
-          <div class="legend-row"><span class="dot modeled"></span><strong>${escapeHTML(t("modeled"))}</strong><span>${escapeHTML(t("modeled_definition"))}</span></div>
-          <div class="legend-row"><span class="dot synthesized"></span><strong>${escapeHTML(t("synthesized"))}</strong><span>${escapeHTML(t("synthesized_definition"))}</span></div>
-        </div>
-        <h3>${escapeHTML(t("citation_safety"))}</h3><p class="overview-help">${escapeHTML(t("citation_safety_body"))}</p>`;
+      renderPaperDesk(sources);
       return;
     }
     const view = sourceView(source);
@@ -659,12 +742,22 @@
     const originalTitle = isChinese() && view.title !== source.title
       ? `<p class="published-title" lang="en"><strong>${escapeHTML(t("published_title"))}:</strong> ${escapeHTML(source.title)}</p>` : "";
     const translationNote = isChinese() ? `<p class="translation-note">${escapeHTML(t("translation_note"))}</p>` : "";
-    els.detailBody.innerHTML = `<h2 class="detail-title">${escapeHTML(view.title)}</h2>${originalTitle}
-      <p class="citation" lang="en">${escapeHTML(citationText(source))}</p>${translationNote}
+    const pinned = state.pinned.includes(source.id);
+    const citation = escapeHTML(source.bibliographic.apa || citationText(source)).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    const primary = /^https:\/\//.test(source.curation?.evidence_url || "") ? source.curation.evidence_url : null;
+    els.detailBody.innerHTML = `<header class="paper-heading">
+      <div class="paper-nav">${action("overview", "back_to_papers", "text-button")}${reviewBadge(source)}</div>
+      <h2 class="detail-title">${escapeHTML(view.title)}</h2>${originalTitle}
+      <p class="citation" lang="en">${citation}</p>${translationNote}
       <div class="tags">${source.domains.map(domain => `<span class="tag ${domainClass(domain)}">${escapeHTML(mappedLabel("domains", domain))}</span>`).join("")}${source.poles.map(pole => `<span class="tag">${escapeHTML(mappedLabel("poles", pole))}</span>`).join("")}</div>
-      ${source.collection?.includes("cold-seeps") ? `<dl class="definition-list"><dt>${escapeHTML(t("compartment"))}</dt><dd>${sourceTags(source, "compartments").map(id => escapeHTML(taxonomyLabel("compartments", id))).join(" · ")}</dd><dt>${escapeHTML(t("topic"))}</dt><dd>${sourceTags(source, "topics").map(id => escapeHTML(taxonomyLabel("topics", id))).join(" · ")}</dd><dt>${escapeHTML(t("site"))}</dt><dd>${sourceTags(source, "sites").map(id => escapeHTML(taxonomyLabel("sites", id))).join(" · ")}</dd></dl>` : ""}
-      ${source.comparison ? `<h3>${escapeHTML(t("discussion_use"))}</h3><p>${escapeHTML(isChinese() ? source.comparison.reason_zh : source.comparison.reason)}</p>` : ""}
-      <div class="detail-actions"><a class="link-button" href="https://doi.org/${encodeURIComponent(source.doi)}" target="_blank" rel="noopener">${escapeHTML(t("open_doi"))}</a>${source.curation?.correction?.doi ? `<a class="link-button" href="https://doi.org/${escapeHTML(source.curation.correction.doi)}" target="_blank" rel="noopener">${escapeHTML(t("review_linked_notice"))}</a>` : ""}<button class="button" id="copyKey" type="button">${escapeHTML(t("copy_key"))}</button><button class="button" id="copyBib" type="button">${escapeHTML(t("copy_bibtex"))}</button></div>
+      <div class="detail-actions">
+        <button class="button pin-button" type="button" data-desk-action="pin" data-paper="${escapeHTML(source.id)}" aria-pressed="${pinned}"><span aria-hidden="true">${pinned ? "✓" : "+"}</span> ${escapeHTML(t(pinned ? "unpin_paper" : "pin_paper"))}</button>
+        ${source.bibliographic.apa ? action("apa", "copy_apa") : ""}
+        ${action("share", "share_paper")}
+        ${primary ? `<a class="link-button" href="${escapeHTML(primary)}" target="_blank" rel="noopener">${escapeHTML(t("inspected_source"))}</a>` : ""}
+        <a class="link-button" href="${escapeHTML(source.bibliographic.url)}" target="_blank" rel="noopener">${escapeHTML(t("open_doi"))}</a>
+      </div></header>
+      <div class="paper-sections"><div class="paper-main">
       <h3>${escapeHTML(t("study_design"))}</h3><dl class="definition-list">
         <dt>${escapeHTML(t("type"))}</dt><dd>${escapeHTML(view.studyType)}</dd>
         <dt>${escapeHTML(t("space"))}</dt><dd>${escapeHTML(profile.spatial_scope)}</dd>
@@ -673,36 +766,44 @@
         <dt>${escapeHTML(t("methods"))}</dt><dd>${escapeHTML((source.study_profile.methods || []).map(labelFor).join(isChinese() ? "；" : "; "))}</dd>
         <dt>${escapeHTML(t("variables"))}</dt><dd>${escapeHTML((profile.measured_or_derived || []).join(isChinese() ? "；" : "; "))}</dd>
       </dl>
-      <h3>${escapeHTML(t("key_findings"))}</h3>${list(view.findings)}
-      <h3>${escapeHTML(t("cite_for"))}</h3>${list(view.citeFor)}
       <h3>${escapeHTML(t(claims.length === 1 ? "atomic_claim" : "atomic_claims"))}</h3>${claims.map(claim => {
         const claimText = claimView(claim);
         const confidenceText = isChinese()
           ? `${t("confidence")}：${mappedLabel("confidence", claim.confidence)}`
           : `${mappedLabel("confidence", claim.confidence)} ${t("confidence")}`;
-        return `<div class="claim-box"><p>${escapeHTML(claimText.statement)}</p><div class="claim-meta"><strong>${escapeHTML(labelFor(claim.subject))}</strong> → ${escapeHTML(mappedLabel("predicates", claim.predicate))} → <strong>${escapeHTML(labelFor(claim.object))}</strong><br>${escapeHTML(mappedLabel("evidence", claim.evidence_type))} · ${escapeHTML(confidenceText)} · ${escapeHTML(claimText.locator)}<br>${escapeHTML(t("scope"))}: ${escapeHTML(claimText.scope)}<br>${escapeHTML(t("basis"))}: ${escapeHTML(claimText.evidence_basis)}<br>${escapeHTML(t("confidence_reason"))}: ${escapeHTML(claimText.confidence_note)}</div></div>`;
-      }).join("")}
-      <h3>${escapeHTML(t("limitations"))}</h3>${list(view.limitations)}
+        return `<div class="claim-box"><div class="claim-label"><span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span><span>${escapeHTML(confidenceText)}</span></div><p>${escapeHTML(claimText.statement)}</p><div class="claim-locator">${escapeHTML(claimText.locator)}</div>
+          <details class="claim-meta"><summary>${escapeHTML(t("basis"))}</summary>
+          <p>${escapeHTML(claimText.evidence_basis)}</p><p>${escapeHTML(t("scope"))}: ${escapeHTML(claimText.scope)}</p><p>${escapeHTML(t("confidence_reason"))}: ${escapeHTML(claimText.confidence_note)}</p></details></div>`;
+      }).join("") || list(view.findings)}
+      </div><aside class="paper-context" aria-label="${escapeHTML(t("paper_summary"))}">
+      <h3>${escapeHTML(t("cite_for"))}</h3>${list(view.citeFor)}
       <h3>${escapeHTML(t("do_not_overcite"))}</h3><div class="warning-box">${list(view.doNotOvercite)}</div>
+      ${view.limitations.some(item => !view.doNotOvercite.includes(item)) ? `<h3>${escapeHTML(t("limitations"))}</h3>${list(view.limitations.filter(item => !view.doNotOvercite.includes(item)))}` : ""}
+      ${source.collection?.includes("cold-seeps") ? `<dl class="definition-list context-classification"><dt>${escapeHTML(t("compartment"))}</dt><dd>${sourceTags(source, "compartments").map(id => escapeHTML(taxonomyLabel("compartments", id))).join(" · ")}</dd><dt>${escapeHTML(t("topic"))}</dt><dd>${sourceTags(source, "topics").map(id => escapeHTML(taxonomyLabel("topics", id))).join(" · ")}</dd><dt>${escapeHTML(t("site"))}</dt><dd>${sourceTags(source, "sites").map(id => escapeHTML(taxonomyLabel("sites", id))).join(" · ")}</dd></dl>` : ""}
+      ${source.comparison ? `<h3>${escapeHTML(t("discussion_use"))}</h3><p>${escapeHTML(isChinese() ? source.comparison.reason_zh : source.comparison.reason)}</p>` : ""}
       <h3>${escapeHTML(t("data_curation"))}</h3><dl class="definition-list">
         <dt>${escapeHTML(t("accessions"))}</dt><dd>${escapeHTML(source.data_accessions.length ? source.data_accessions.join("; ") : t("none_recorded"))}</dd>
         <dt>${escapeHTML(t("checked"))}</dt><dd>${escapeHTML(source.curation.last_verified)}</dd>
         <dt>${escapeHTML(t("basis"))}</dt><dd>${escapeHTML(view.curationBasis)}</dd>
         <dt>${escapeHTML(t("key"))}</dt><dd><code>${escapeHTML(source.citation_key)}</code></dd>
-      </dl>`;
-    document.getElementById("copyKey").addEventListener("click", () => copyText(source.citation_key, t("citation_key_copied")));
-    document.getElementById("copyBib").addEventListener("click", () => copyText(source.bibtex, t("bibtex_copied")));
+      </dl>
+      <div class="detail-actions">${action("bib", "copy_bibtex")}${action("key", "copy_key")}${source.curation?.correction?.doi ? `<a class="link-button" href="https://doi.org/${escapeHTML(source.curation.correction.doi)}" target="_blank" rel="noopener">${escapeHTML(t("review_linked_notice"))}</a>` : ""}</div>
+      </aside></div>`;
   }
 
   function copyText(value, message) {
     const fallback = () => {
       const area = document.createElement("textarea");
       area.value = value;
+      area.className = "sr-only";
       document.body.appendChild(area);
+      const previous = document.activeElement;
       area.select();
-      document.execCommand("copy");
+      let copied = false;
+      try { copied = document.execCommand("copy"); } catch (_) {}
       area.remove();
-      showToast(message);
+      previous?.focus?.();
+      showToast(copied ? message : t("copy_failed"));
     };
     if (navigator.clipboard?.writeText) navigator.clipboard.writeText(value).then(() => showToast(message)).catch(fallback);
     else fallback();
@@ -731,6 +832,43 @@
     els.freshness.textContent = t("built_status", {built, verified: latestVerified});
   }
 
+  function openPaper(id, clear = false) {
+    if (!sourceById.has(id)) return;
+    if (clear) clearFilters();
+    state.mode = "papers";
+    state.selectedSource = id;
+    render();
+    jump(els.paperPanel, {focus: true});
+  }
+
+  function sharedLink(key, value) {
+    const url = location.protocol === "file:" ? new URL("https://skate-debug.github.io/polar-evidence-atlas/") : new URL(location.href);
+    url.search = "";
+    url.searchParams.set(key, value);
+    url.searchParams.set("lang", root.dataset.language || "en");
+    url.hash = "explorer";
+    return url.href;
+  }
+
+  const plainAPA = s => s.bibliographic.apa.replace(/\*([^*]+)\*/g, "$1");
+  function renderCompare() {
+    const papers = state.pinned.map(id => sourceById.get(id));
+    if (!papers.length) {
+      els.compareBody.innerHTML = '<div class="comparison-empty"><h3>' + escapeHTML(t("comparison_empty")) + '</h3><p>' + escapeHTML(t("comparison_guide")) + '</p>' + action("overview", "back_to_papers") + '</div>';
+      return;
+    }
+    const rows = [
+      ["compare_evidence", s => reviewBadge(s) + "<p>" + escapeHTML(sourceView(s).curationBasis) + "</p>"],
+      ["compare_source_scope", s => list([sourceView(s).profile.spatial_scope, sourceView(s).profile.temporal_scope].filter(Boolean))],
+      ["study_design", s => list([sourceView(s).studyType, sourceView(s).profile.sample_design].filter(Boolean))],
+      ["compare_finding", s => (claimsBySource.get(s.id) || []).map(claimView).map(c => "<p>" + escapeHTML(c.statement) + '<small class="claim-locator">' + escapeHTML(c.locator) + "</small></p>").join("") || escapeHTML(t("compare_unavailable"))],
+      ["cite_for", s => list(sourceView(s).citeFor)],
+      ["do_not_overcite", s => list(uniq([...sourceView(s).doNotOvercite, ...sourceView(s).limitations]))],
+    ];
+    const paperButton = (s, op, key) => '<button type="button" class="text-button" data-desk-action="' + op + '" data-paper="' + escapeHTML(s.id) + '">' + escapeHTML(t(key)) + '</button>';
+    els.compareBody.innerHTML = '<div class="compare-tools">' + action("compare-link", "compare_share") + (papers.every(s => s.bibliographic.apa) ? action("compare-apa", "compare_citations") : "") + '</div><p class="compare-hint">' + escapeHTML(t(papers.length === 1 ? "comparison_add_more" : "compare_scroll")) + '</p><div class="comparison-table-wrap" tabindex="0" role="region" aria-labelledby="compareTitle"><table class="comparison-table"><thead><tr><th scope="col">' + escapeHTML(t("compare_study")) + "</th>" + papers.map(s => '<th scope="col">' + escapeHTML(sourceTitle(s)) + '<div class="compare-actions">' + paperButton(s,"open","compare_open") + paperButton(s,"remove","unpin_paper") + "</div></th>").join("") + "</tr></thead><tbody>" + rows.map(([key, cell]) => '<tr><th scope="row">' + escapeHTML(t(key)) + '</th>' + papers.map(s => "<td>" + cell(s) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+  }
+
   function render() {
     const sources = filteredSources();
     if (state.selectedSource && !sources.some(source => source.id === state.selectedSource)) state.selectedSource = null;
@@ -738,18 +876,28 @@
     renderSourceList(sources);
     renderActiveFilters();
     renderConceptFocus();
-    renderDetail(selected);
     renderFreshness();
-    renderLibrary();
-    if (selected) renderSourceGraph(selected);
-    else renderOverview(sources);
-    updateGraphHint();
+    els.paperPanel.hidden = state.mode !== "papers";
+    els.graphPanel.hidden = state.mode !== "graph";
+    els.comparePanel.hidden = state.mode !== "compare";
+    els.fullTextFilter.setAttribute("aria-pressed", String(state.fullText));
+    els.compareCount.hidden = !state.pinned.length;
+    els.compareCount.textContent = number(state.pinned.length);
+    modeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.deskMode === state.mode)));
+    if (state.mode === "papers") renderDetail(selected, sources);
+    if (state.mode === "compare") renderCompare();
+    if (state.mode === "graph") {
+      if (selected) renderSourceGraph(selected); else renderOverview(sources);
+      updateGraphHint();
+    }
   }
 
   function clearFilters() {
     [els.searchInput, els.domainFilter, els.poleFilter, els.collectionFilter, els.compartmentFilter, els.topicFilter, els.siteFilter, els.yearFilter, els.evidenceFilter].forEach(control => { control.value = ""; });
     state.selectedSource = null;
     state.conceptFocus = null;
+    state.fullText = false;
+    state.paperLimit = PAPER_PAGE_SIZE;
   }
 
   function reset() {
@@ -782,22 +930,18 @@
       const review = paper.review || {status: "awaiting_source_review"};
       const curated = review.status === "curated" ? sourceByDoi.get(paper.doi.toLowerCase()) : null;
       const reason = isChinese() ? review.reason_zh || "" : review.reason || "";
-      const access = curated ? `<div class="library-meta">${escapeHTML(t((review.access_level || curated.curation.access_level || "").includes("full_text") ? "access_full_text_extracts" : "access_abstract"))}</div>` : "";
+      const access = curated ? `<div class="library-meta">${escapeHTML(reviewLabel(curated))}</div>` : "";
       const reviewContent = curated ? `<button class="button" data-library-source="${escapeHTML(curated.id)}">${escapeHTML(t("view_evidence"))}</button>${access}` : `<span class="library-pending">${escapeHTML(t("review_" + review.status))}</span>${reason ? `<div class="library-meta">${escapeHTML(reason)}</div>` : ""}`;
       return `<tr><td>${paper.publication_date || paper.year}${paper.publication_stage === "preprint" ? `<br><span class="tag">${escapeHTML(t("preprint"))}</span>` : ""}</td><td><a href="${escapeHTML(paper.url)}" target="_blank" rel="noopener" lang="en">${escapeHTML(paper.title)}</a><div class="library-meta" lang="en">${escapeHTML(paper.authors[0] || "")} ${paper.authors.length > 1 ? "et al." : ""} · ${escapeHTML(paper.journal)}<br>${escapeHTML(paper.doi)}</div></td><td>${paper.compartments.map(id => escapeHTML(taxonomyLabel("compartments", id))).join("<br>") || "—"}</td><td>${paper.topics.map(id => `<span class="tag">${escapeHTML(taxonomyLabel("topics", id))}</span>`).join(" ")}</td><td>${reviewContent}</td></tr>`;
     }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
     els.libraryRows.querySelectorAll("[data-library-source]").forEach(button => button.addEventListener("click", () => {
-      clearFilters();
-      state.selectedSource = button.dataset.librarySource;
-      render();
-      jump(els.detailBody.closest(".detail"));
+      openPaper(button.dataset.librarySource, true);
     }));
   }
 
   function renderFieldLibrary() {
     if (!fieldLibrary.fields.length) {
       els.fieldLibraryPanel.hidden = true;
-      els.fieldLibraryJump.hidden = true;
       return;
     }
     const field = fieldLibrary.fields.find(item => item.id === els.fieldLibraryField.value) || fieldLibrary.fields[0];
@@ -843,10 +987,7 @@
         + `<td class="numeric">${row.citations ?? "—"}${row.local ? `<div class="library-meta">${escapeHTML(t("field_library_local", {count: row.local}))}</div>` : ""}</td><td>${statusContent}</td></tr>`;
     }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
     els.fieldLibraryRows.querySelectorAll("[data-field-source]").forEach(button => button.addEventListener("click", () => {
-      clearFilters();
-      state.selectedSource = button.dataset.fieldSource;
-      render();
-      jump(els.detailBody.closest(".detail"));
+      openPaper(button.dataset.fieldSource, true);
     }));
   }
 
@@ -945,11 +1086,8 @@
   function selectCommandSource(index) {
     const source = state.commandMatches[index];
     if (!source) return;
-    clearFilters();
-    state.selectedSource = source.id;
     closeCommand();
-    render();
-    jump(els.detailBody.closest(".detail"));
+    openPaper(source.id, true);
   }
 
   applyTheme(root.dataset.theme || "dark", {persist: false});
@@ -960,21 +1098,60 @@
     mask: data.land_mask, translate: t,
     countFor: view => data.sources.filter(source => (!view.pole || sourceScopes(source).includes(view.pole))
       && (!view.collection || (source.collections || [source.collection]).includes(view.collection))).length.toLocaleString(locale()),
-    openView: view => {
+    openView: view => openRegion(view),
+  });
+
+  function openRegion(view, full = false) {
       clearFilters();
+      state.fullText = full;
+      state.mode = "papers";
       els.collectionFilter.value = view.collection || "";
       els.poleFilter.value = view.pole || "";
       if (view.collection) els.libraryCollection.value = view.collection;
       const url = new URL(location.href);
-      for (const param of ["source", "field", "command", "q", "collection", "pole"]) url.searchParams.delete(param);
+      for (const param of ["source", "field", "command", "q", "collection", "pole", "compare", "review"]) url.searchParams.delete(param);
+      if (full) url.searchParams.set("review", "full-text");
       if (view.collection) url.searchParams.set("collection", view.collection);
       if (view.pole) url.searchParams.set("pole", view.pole);
       url.hash = "#explorer";
       history.replaceState(null, "", url);
       render();
+      renderLibrary();
       syncFieldLibrary();
       jump(els.explorer, {focus: true});
-    },
+  }
+
+  modeButtons.forEach(b => b.addEventListener("click", () => { state.mode = b.dataset.deskMode; render(); }));
+  els.fullTextFilter.addEventListener("click", () => { state.fullText = !state.fullText; state.paperLimit = PAPER_PAGE_SIZE; render(); });
+  els.curatedSort.addEventListener("change", () => { state.paperLimit = PAPER_PAGE_SIZE; render(); });
+  [els.startFullText, els.metricFullText].forEach(b => b.addEventListener("click", e => { e.preventDefault(); openRegion({}, true); }));
+  els.coverageGrid.addEventListener("click", e => {
+    const key = e.target.closest("[data-coverage]")?.dataset.coverage;
+    if (coverageViews[key]) { globe.setView(key); openRegion(coverageViews[key]); }
+  });
+  els.deskStage.addEventListener("click", e => {
+    const button = e.target.closest("[data-desk-action]");
+    if (!button) return;
+    const op = button.dataset.deskAction;
+    const id = button.dataset.paper || state.selectedSource;
+    const s = sourceById.get(id);
+    if (op === "open") { openPaper(id, !filteredSources().some(p => p.id === id)); return; }
+    if (op === "overview") { state.mode = "papers"; state.selectedSource = null; render(); els.paperPanel.focus(); return; }
+    if ((op === "pin" || op === "remove") && s) {
+      if (state.pinned.includes(id)) state.pinned = state.pinned.filter(p => p !== id);
+      else if (state.pinned.length < MAX_COMPARE) state.pinned.push(id);
+      else { showToast(t("compare_limit")); return; }
+      try { localStorage.setItem(comparisonKey, JSON.stringify(state.pinned)); } catch (_) {}
+      render();
+      (els.deskStage.querySelector('[data-desk-action="' + op + '"]') || modeButtons.find(b => b.dataset.deskMode === state.mode))?.focus({preventScroll:true});
+    }
+    if (op === "compare-link") copyText(sharedLink("compare", state.pinned.join(",")), t("link_copied"));
+    if (op === "compare-apa") copyText(state.pinned.map(id => plainAPA(sourceById.get(id))).sort((a,b) => a.localeCompare(b,"en")).join("\n\n"), t("apa_copied"));
+    if (!s) return;
+    if (op === "apa") copyText(plainAPA(s), t("apa_copied"));
+    if (op === "key") copyText(s.citation_key, t("citation_key_copied"));
+    if (op === "bib") copyText(s.bibtex, t("bibtex_copied"));
+    if (op === "share") copyText(sharedLink("source", id), t("link_copied"));
   });
 
   themeButtons.forEach(button => button.addEventListener("click", () => applyTheme(button.dataset.themeChoice)));
@@ -985,7 +1162,8 @@
   [els.searchInput, els.domainFilter, els.poleFilter, els.collectionFilter, els.compartmentFilter, els.topicFilter, els.siteFilter, els.yearFilter, els.evidenceFilter].forEach(control => {
     control.addEventListener(control === els.searchInput ? "input" : "change", () => {
       state.selectedSource = null;
-      if (control === els.collectionFilter && ["scs-cold-seeps", "global-cold-seeps"].includes(control.value)) els.libraryCollection.value = control.value;
+      state.paperLimit = PAPER_PAGE_SIZE;
+      if (control === els.collectionFilter && ["scs-cold-seeps", "global-cold-seeps"].includes(control.value)) { els.libraryCollection.value = control.value; renderLibrary(); }
       render();
       if (control === els.collectionFilter || control === els.domainFilter) syncFieldLibrary();
     });
@@ -1038,6 +1216,11 @@
 
   const startupParameters = new URLSearchParams(location.search);
   const startupSource = startupParameters.get("source");
+  state.fullText = !startupSource && startupParameters.get("review") === "full-text";
+  let pins = [];
+  try { pins = JSON.parse(localStorage.getItem(comparisonKey) || "[]"); } catch (_) {}
+  if (startupParameters.has("compare") && !startupSource) { pins = startupParameters.get("compare").split(","); state.mode = "compare"; }
+  state.pinned = Array.isArray(pins) ? uniq(pins.filter(id => sourceById.has(id))).slice(0, MAX_COMPARE) : [];
   const startupCollection = startupParameters.get("collection");
   if ((data.taxonomy?.collections || []).some(item => item.id === startupCollection)) els.collectionFilter.value = startupCollection;
   const startupPole = startupParameters.get("pole");
@@ -1050,12 +1233,13 @@
   const startupFieldEntry = fieldLibrary.fields.find(field => field.id === startupField) || fieldLibrary.fields.find(field => field.collection === startupCollection);
   if (startupFieldEntry) els.fieldLibraryField.value = startupFieldEntry.id;
   render();
+  renderLibrary();
   renderFieldLibrary();
   // Shared links still reach their workbench or library directly, bypassing the intro.
   const anchor = document.getElementById(location.hash.slice(1));
   const destination = state.selectedSource ? els.detailBody.closest(".detail")
     : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
-      : (els.collectionFilter.value || els.poleFilter.value) ? els.explorer : null);
+      : (els.collectionFilter.value || els.poleFilter.value || state.fullText || state.mode === "compare") ? els.explorer : null);
   if (destination) requestAnimationFrame(() => jump(destination, {smooth: false}));
   const nav = [...document.querySelectorAll(".site-nav a")].map(link => [link, document.getElementById(link.hash.slice(1))]);
   let navFrame = 0;

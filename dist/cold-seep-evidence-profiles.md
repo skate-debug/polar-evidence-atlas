@@ -636,6 +636,50 @@ Evidence locator / 证据位置：Abstract; Sampling, DNA extraction, metagenomi
 
 Data accessions / 数据登录号：PRJNA993397
 
+## Diversity and distribution of potential polyethylene terephthalate and polypropylene plastic-degrading bacteria communities in deep-sea cold-seep ecosystems
+
+海马冷泉水体与沉积物中塑料关联候选菌群的分布
+
+Huang, Y., Feng, J., Wu, Q., Zhou, Y., Zhang, S., Tian, B., & Miao, Y. (2026). Diversity and distribution of potential polyethylene terephthalate and polypropylene plastic-degrading bacteria communities in deep-sea cold-seep ecosystems. *Microbiology Spectrum, 14*(11), Article e01632-26. https://doi.org/10.1128/spectrum.01632-26
+
+**Design / 研究设计**: Compare amplicon variation after laboratory enrichment of field-exposed biofilms, then trace the resulting candidate marker variants in un-enriched seawater and sediment datasets alongside site chemistry.
+
+对原位暴露生物膜进行实验室富集后比较扩增子变化，并结合站点化学，在未经富集的海水与沉积物数据中追踪筛得的候选标记变体。
+
+**Sampling scope / 采样范围**: Two Haima stations for polymer-film deployment and five stations, at approximately 1,400 m water depth, for natural sediment and seawater comparisons.
+
+海马冷泉两个站位开展聚合物薄膜布放；约 1,400 米水深的五个站位用于天然沉积物与海水比较。
+
+**Time / 时间**: The polymer deployment began in June 2022 and ran for one year. Laboratory assays were separate from the in situ exposure.
+
+聚合物布放于 2022 年 6 月开始，持续一年；实验室测定与原位暴露为不同环节。
+
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Laboratory incubation
+
+标记基因扩增子测序；孔隙水与水体地球化学；室内培养实验
+
+**Measured or derived / 测量或推导指标**: Sequence-variant matches between the laboratory-selected candidates and environmental 16S profiles; no degradation rate was measured for those seawater communities.
+
+将实验室筛得候选的序列变体与环境 16S 剖面匹配；未实测这些海水群落的降解速率。
+
+**Findings / 发现**: Markers designated as putative PET- or PP-associated degraders by the enrichment analysis together reached up to 5.6% relative abundance in surveyed Haima seawater communities.
+
+富集分析所划定的 PET 或 PP 潜在降解者标记，在海马调查海水群落中的合计相对丰度最高达到 5.6%。
+
+**Citation limits / 引用边界**: Relative marker enrichment does not identify direct degraders; it may include indirect community responders. Laboratory conditions differ from the seep, and the authors did not validate strain-level function or an in situ plastic degradation flux.
+
+标记的相对富集不能鉴别直接降解者，亦可能包括间接响应成员。实验室条件不同于冷泉，作者未验证单菌株功能或原位塑料降解通量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Deployment and recycling of plastics and Environmental geochemical measurements; Results and Discussion, Distribution of identified PET- and PP-degrading bacteria, Fig. 7a.
+
+方法：塑料布放与回收、环境地球化学测量；结果与讨论：所识别 PET 及 PP 潜在降解菌的分布，图 7a。
+
+[Inspected source / 核查来源](https://journals.asm.org/doi/10.1128/spectrum.01632-26) · `src:fl-haima-plastic-associated-community-distributions`
+
+Data accessions / 数据登录号：PRJNA1366089
+
 ## Draft genome sequence of hydrocarbon-utilizing Stenotrophomonas sp. strain WO2 isolated from Haima cold seep sediments in the South China Sea
 
 海马沉积物烃利用菌 Stenotrophomonas WO2 的基因组草图
@@ -2656,6 +2700,50 @@ Evidence locator / 证据位置：Abstract; Sample and Data Collections
 
 Data accessions / 数据登录号：PRJNA1186253, PRJNA707313
 
+## Comparative metagenomic analysis reveals the adaptive evolutionary traits of siboglinid tubeworm symbionts
+
+海马冷泉两种须腕动物管虫的内共生菌宏基因组组装
+
+Liu, J., Zhou, Y., Feng, J., Cai, C., & Zhang, S. (2025). Comparative metagenomic analysis reveals the adaptive evolutionary traits of siboglinid tubeworm symbionts. *Frontiers in Microbiology, 16*, Article 1533506. https://doi.org/10.3389/fmicb.2025.1533506
+
+**Design / 研究设计**: Recover symbiont MAGs from host-associated metagenomes, assess bin quality computationally and place the new assemblies in a comparison with previously deposited genomes.
+
+由宿主关联宏基因组恢复共生菌 MAG，通过计算评估分箱质量，并将新组装纳入既有公开基因组的比较。
+
+**Sampling scope / 采样范围**: Two newly sequenced Haima tubeworm-associated datasets: Paraescarpia echinospica at 1,385 m and Sclerolinum sp. at 1,428 m. The other 24 genomes were previously deposited comparisons from other tubeworms and settings.
+
+海马冷泉新增两套管虫关联测序数据：水深 1,385 米的 Paraescarpia echinospica 和 1,428 米的 Sclerolinum 属未定种；其余 24 个基因组为其他管虫和生境的既有公开对照。
+
+**Time / 时间**: Sclerolinum material collected in July 2022 and P. echinospica in April 2023.
+
+Sclerolinum 样品采于 2022 年 7 月，P. echinospica 样品采于 2023 年 4 月。
+
+**Methods / 方法**: Shotgun metagenomics; Genome-resolved metagenomic analysis; Phylogenetic analysis
+
+鸟枪法宏基因组测序；基因组解析宏基因组分析；系统发育分析
+
+**Measured or derived / 测量或推导指标**: Assembly lengths and CheckM2 estimates, not validation of circular chromosomes or isolate genomes.
+
+组装长度与 CheckM2 估算，未验证完整环状染色体或分离株基因组。
+
+**Findings / 发现**: The two Haima assemblies were 4,171,724 bp (Hai6C03) and 2,832,488 bp (SCTW1H), with estimated completeness of 99.33% and 98.38% and estimated contamination of 0.30% and 0.48%, respectively.
+
+海马两个组装分别为 4,171,724 bp（Hai6C03）和 2,832,488 bp（SCTW1H）；估计完整度分别为 99.33% 与 98.38%，估计污染率分别为 0.30% 与 0.48%。
+
+**Citation limits / 引用边界**: MAG quality estimates and comparative annotations do not verify pathway expression, symbiont nutrient transfer, host benefit, or local population prevalence.
+
+MAG 质量估计和比较注释无法验证通路表达、共生体营养转移、宿主获益或当地种群中普遍性。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods §§2.1, 2.3–2.4; Results §3.1, Fig. 2 and Supplementary Table S2; Data availability.
+
+方法第 2.1、2.3–2.4 节；结果第 3.1 节、图 2、补充表 S2；数据可用性。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1533506/full) · `src:fl-haima-two-siboglinid-symbiont-mags`
+
+Data accessions / 数据登录号：PRJNA1241460
+
 ## Complete genome sequence of Lysinibacillus sp. WB86, a potential antimicrobial lanthipeptides producer
 
 南海冷泉 Lysinibacillus WB86 完整基因组与次级代谢潜力
@@ -3216,7 +3304,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 海马贻贝鳃共生、金属积累与组织响应
 
-Liang, X., Du, M., Qin, Y., Cai, W., Huang, J., Lin, G., & Lu, J. (2025). Functional and microbial insights into the gill symbiosis and metal tolerance of the cold seep mussel Gigantidas haimaensis. *Deep Sea Research Part I: Oceanographic Research Papers, 223*, Article 104545. https://doi.org/10.1016/j.dsr.2025.104545
+Liang, X., Du, M., Qin, Y., Cai, W., Huang, J., Lin, G., & Lu, J. (2025). Functional and microbial insights into the gill symbiosis and metal tolerance of the cold seep mussel *Gigantidas haimaensis*. *Deep Sea Research Part I: Oceanographic Research Papers, 223*, Article 104545. https://doi.org/10.1016/j.dsr.2025.104545
 
 **Design / 研究设计**: Compare host RNA, 16S microbiomes, thirteen metals and biochemical indices across tissues.
 
@@ -3682,7 +3770,7 @@ Sampling；采样点地球化学条件；基于 PhyloFlash 的碳酸盐微生物
 
 多源观测刻画琼东南盆地冷泉系统特征
 
-Wang, X., Wang, W., Jin, J., Zhang, G., Luan, Z., Li, C., Wang, M., Zhang, Z., Liu, B., Li, W., & Li, S. (2025). Multiple observations to delineate the characteristics of cold seep system in the Qiongdongnan basin. *Marine and Petroleum Geology, 181*, Article 107522. https://doi.org/10.1016/j.marpetgeo.2025.107522
+Wang, X., Wang, W., Jin, J., Zhang, G., Luan, Z., Li, C., Wang, M., Zhang, Z., Liu, B., Li, W., & Li, S. (2025). Multiple observations to delineate the characteristics of cold seep system in the Qiongdongnan Basin. *Marine and Petroleum Geology, 181*, Article 107522. https://doi.org/10.1016/j.marpetgeo.2025.107522
 
 **Design / 研究设计**: Bibliographic record only; sampling design and analytical methods were not available in the retrieved metadata.
 
@@ -3724,7 +3812,7 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 琼东南盆地管状冷泉碳酸盐的多期形成与地球化学响应
 
-Zhao, J., Wu, X., Zhang, W., Wan, Z., Dong, Y., Xiao, X., Wu, Y., Wu, X., Feng, J., & Liang, Q. (2025). Multistage formation and geochemical response of pipe-morphology cold seep carbonate in the Qiongdongnan basin, northern South China Sea. *Chemical Geology, 673*, Article 122524. https://doi.org/10.1016/j.chemgeo.2024.122524
+Zhao, J., Wu, X., Zhang, W., Wan, Z., Dong, Y., Xiao, X., Wu, Y., Wu, X., Feng, J., & Liang, Q. (2025). Multistage formation and geochemical response of pipe-morphology cold seep carbonate in the Qiongdongnan Basin, northern South China Sea. *Chemical Geology, 673*, Article 122524. https://doi.org/10.1016/j.chemgeo.2024.122524
 
 **Design / 研究设计**: Bibliographic record only; sampling design and analytical methods were not available in the retrieved metadata.
 
@@ -5548,7 +5636,7 @@ Data accessions / 数据登录号：PRJNA849592
 
 海马冷泉上方营养盐及叶绿素与甲烷的关联
 
-Di, P., Li, N., Chen, L., Feng, J., & Chen, D. (2023). Elevated nutrients and surface chlorophyll-α associated with natural methane seeps in the Haima cold seep area of the Qiongdongnan basin, northern South China Sea. *Marine Pollution Bulletin, 191*, Article 114873. https://doi.org/10.1016/j.marpolbul.2023.114873
+Di, P., Li, N., Chen, L., Feng, J., & Chen, D. (2023). Elevated nutrients and surface chlorophyll-α associated with natural methane seeps in the Haima cold seep area of the Qiongdongnan Basin, northern South China Sea. *Marine Pollution Bulletin, 191*, Article 114873. https://doi.org/10.1016/j.marpolbul.2023.114873
 
 **Design / 研究设计**: Measure methane, nutrients, chlorophyll and hydrography and compare station-level associations.
 
@@ -6220,6 +6308,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36511717) · `src:scs-extinct-haima-metabolism`
 
+## Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an Ocean Bottom Seismometer (OBS)
+
+海马冷泉 D 羽流区的海底地震仪短时事件监测
+
+Liu, B., Huang, J. Y., Jiang, W. B., Wang, W. W., & Yang, L. (2023). Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an ocean bottom seismometer (OBS). *Earth and Planetary Physics, 7*(5), 582–602. https://doi.org/10.26464/epp2023073
+
+**Design / 研究设计**: Inspect simultaneous hydrophone and three geophone records for transient signals, using waveform shape and spectra to separate short events from candidate operational, shipping and earthquake signals.
+
+同时检查水听器和三个检波器的记录，依据波形和频谱，将短时事件与可能的作业噪声、船舶噪声及地震信号区分。
+
+**Sampling scope / 采样范围**: A single ocean-bottom seismometer station at the Plume D locality of the Haima cold seep, near a bubble plume documented on an earlier survey.
+
+海马冷泉 D 羽流点位的单一海底地震仪站，邻近早先航次记录的气泡羽流。
+
+**Time / 时间**: The monitoring interval was 6–19 November 2021; the location's prior bubble-plume survey was in 2016.
+
+监测时间为 2021 年 11 月 6–19 日；该点位早先的气泡羽流调查是在 2016 年。
+
+**Methods / 方法**: Marine geophysical survey; In situ seabed monitoring
+
+海洋地球物理调查；海底原位监测
+
+**Measured or derived / 测量或推导指标**: Manual waveform identification and spectral analysis; attribution to subseafloor fluid migration is tentative.
+
+人工波形识别和频谱分析；对海床下流体运移的归因仍属推断。
+
+**Findings / 发现**: Five transients were classified as short-duration events over the monitoring interval. Their waveforms lasted about one second and had spectral peaks around 10 Hz; the fifth also showed a peak near 7 Hz.
+
+监测期内有五次瞬变被分类为短时事件。波形历时约一秒，谱峰约为 10 Hz；第五次还显示约 7 Hz 的谱峰。
+
+**Citation limits / 引用边界**: Manual event identification at one station over roughly two weeks cannot eliminate alternative origins, infer long-term seep trends or derive a methane emission flux.
+
+约两周的单站人工事件识别不能排除其他来源、推断长期渗漏趋势或得出甲烷排放通量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods §3, especially Data Acquisition; Results §4.4, Figs. 7–8; Discussion §5.1.
+
+方法第 3 节，特别是数据采集；结果第 4.4 节，图 7–8；讨论第 5.1 节。
+
+[Inspected source / 核查来源](https://www.eppcgs.org/en/article/pdf/preview/10.26464/epp2023073.pdf) · `src:fl-haima-plume-d-ocean-bottom-seismometer`
+
 ## The Phylogeny, Metabolic Potentials, and Environmental Adaptation of an Anaerobe, Abyssisolibacter sp. M8S5, Isolated from Cold Seep Sediments of the South China Sea
 
 冷泉厌氧菌 Abyssisolibacter M8S5 的代谢与适应基因
@@ -6648,6 +6778,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36620029) · `src:scs-scs-aom-biogeography`
 
+## Community Characteristics and Genetic Diversity of Macrobenthos in Haima Cold Seep
+
+海马冷泉五个站位的大型底栖动物基线和贻贝遗传结构
+
+Yao, G., Zhang, H., Xiong, P., Jia, H., Shi, Y., & He, M. (2022). Community characteristics and genetic diversity of macrobenthos in Haima cold seep. *Frontiers in Marine Science, 9*, Article 920327. https://doi.org/10.3389/fmars.2022.920327
+
+**Design / 研究设计**: Combine site imagery and specimen collection with morphological and barcode identification, then compare mussel beds using mitochondrial variation and genome-wide RAD-derived SNPs.
+
+结合站点影像与标本采集开展形态和条码鉴定，然后利用线粒体变异和 RAD 测序获得的全基因组单核苷酸多态性比较贻贝床。
+
+**Sampling scope / 采样范围**: Seafloor fauna at five surveyed localities in Haima cold seep; the mussel population-genetic comparison used H1 and H2, the two localities with Gigantidas haimaensis beds.
+
+海马冷泉五个调查点位的海床动物；海马大偏顶蛤群体遗传比较针对有贻贝床的 H1、H2 两处。
+
+**Time / 时间**: ROV Haima on the Haiyang 6 HYDZ6-202005 cruise, 1–6 September 2020.
+
+2020 年 9 月 1–6 日海洋六号 HYDZ6-202005 航次，使用海马号遥控潜水器。
+
+**Methods / 方法**: In situ seabed monitoring; Phylogenetic analysis
+
+海底原位监测；系统发育分析
+
+**Measured or derived / 测量或推导指标**: Station-level presence observations and collection-based identifications; totals share species across stations.; Comparative multilocus structure and sensitivity analyses rather than direct measurements of dispersal.
+
+站位出现记录与采样标本鉴定；站点之间存在共享物种，不能加总为总物种数。；依据多位点群体遗传结构及敏感性分析，并非对扩散的直接测量。
+
+**Findings / 发现**: The survey identified 12 macrobenthic species across five phyla. H1–H4 yielded 10, 9, 2 and 1 detected species, respectively; no fauna were found at H5 in this survey. SNP-based population assignment and principal component analysis distinguished the H1 and H2 mussel samples; a sensitivity analysis excluding 475 SNPs associated with outlier regions still showed separation.
+
+调查鉴定出分属 5 个门的 12 种大型底栖动物；H1–H4 分别检出 10、9、2 和 1 种，本次调查未在 H5 发现动物。 基于单核苷酸多态性的群体归属分析和主成分分析区分了 H1 与 H2 的贻贝样本；剔除异常区段相关的 475 个位点后，仍观察到分异。
+
+**Citation limits / 引用边界**: The ROV survey is local and time-bounded, used different collection or observation modes for some taxa, and does not quantify whole-field richness, temporal responses, microbial diversity or the cause of genetic structure.
+
+遥控潜水器调查仅覆盖特定地点与时间，部分分类群的采集或观察方式不同，不能量化整个冷泉区的物种丰富度、时间响应或微生物多样性，也不能确定遗传结构的成因。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Sample Collection and Species Identification and Species Diversity and Community Structure; Results, Species Diversity and Community Structure, Fig. 2 and Table S1.
+
+方法：样品采集和物种鉴定、物种多样性和群落结构；结果：物种多样性和群落结构，图 2、补充表 S1。
+
+Evidence locator / 证据位置：Methods, RAD-Seq for SNP Calling; Results, Figs. 5–6 and S4.
+
+方法：RAD 测序及 SNP 检测；结果：图 5–6 和补充图 S4。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.920327/full) · `src:fl-haima-five-station-macrobenthos-baseline`
+
 ## Degradation potential of alkanes by diverse oil-degrading bacteria from deep-sea sediments of Haima cold seep areas, South China Sea
 
 海马沉积物可培养石油降解菌及烷烃利用特征
@@ -6731,6 +6907,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35458729) · `src:scs-shenhu-organic-matter-pyrolysis`
+
+## Geochemical implications for gas hydrate occurrence and seepage at Sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea
+
+琼东南盆地 GMGS5-W07 与 W09 沉积矿物和渗漏地球化学对比
+
+Lu, Y., Yang, H., Lu, H., Fang, Y., & Kuang, Z. (2022). Geochemical implications for gas hydrate occurrence and seepage at sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea. *Frontiers in Earth Science, 10*, Article 1003510. https://doi.org/10.3389/feart.2022.1003510
+
+**Design / 研究设计**: Compare grain size, organic carbon, X-ray diffraction and microscopic mineral observations with operational iron fractions and sediment element data.
+
+将粒度、有机碳、X 射线衍射和矿物显微观察与操作性定义的铁组分以及沉积物元素数据比较。
+
+**Sampling scope / 采样范围**: Six W07 horizons (0–122.85 m below seafloor) and eight W09 horizons (0–75.75 m below seafloor), at approximately 1,775 and 1,722 m water depth in the Qiongdongnan Basin.
+
+琼东南盆地 W07 站（水深约 1,775 米）的 6 个层位（海床以下 0–122.85 米）与 W09 站（水深约 1,722 米）的 8 个层位（海床以下 0–75.75 米）。
+
+**Time / 时间**: GMGS5 drilling expedition material; physical and geochemical measurements in the study were compared with earlier published drilling data.
+
+样品来自 GMGS5 钻探航次；本研究物理和地球化学测量与此前发表的钻探数据对照。
+
+**Methods / 方法**: Porewater and water geochemistry; Microscopy and cell imaging
+
+孔隙水与水体地球化学；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Relative XRD signal and phase assignment in discrete sediment samples, not quantitative, time-resolved pyrite precipitation rates.
+
+离散沉积物样品的 X 射线衍射相对信号及物相判定，非具有时间分辨率的黄铁矿沉淀速率定量。
+
+**Findings / 发现**: X-ray diffraction showed a high-Mg calcite feature at 5.50 m below seafloor at W09. Its pyrite peaks were generally more apparent than W07's; at some W07 horizons they were not clearly visible.
+
+X 射线衍射显示，W09 海床以下 5.50 米处具有高镁方解石特征峰。与 W07 相比，W09 的黄铁矿峰通常更明显，而 W07 部分层位的峰不清晰。
+
+**Citation limits / 引用边界**: The sampled horizons are unevenly spaced, and hydration, historical seepage and matrix mineralogy are not independent. Published hydrate estimates and proxy contrasts are not direct seep-flux or microbial process measurements.
+
+采样层位不等距，水合物、历史渗漏和基质矿物学并不独立。已发表的水合物估计及代用指标对照并非渗漏通量或微生物过程的直接测量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Table 1; Methods §3.3; Results §4.3, Mineral composition and microscopic characteristics, Fig. 3.
+
+表 1；方法第 3.3 节；结果第 4.3 节：矿物组成及显微特征，图 3。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.1003510/full) · `src:fl-qiongdongnan-w07-w09-sediment-mineralogy`
 
 ## Horizontal and vertical heterogeneity of sediment microbial community in Site F cold seep, the South China Sea
 
@@ -6900,6 +7118,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2022.831286) · `src:scs-bivalve-lipid-nutrition`
 
+## Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea
+
+海马活跃甲烷冷泉沉积物孔隙水镁同位素剖面
+
+Jin, M., Feng, D., Huang, K., Gong, S., Luo, M., Peckmann, J., Wang, X., Hu, Y., & Chen, D. (2022). Magnesium isotopes in pore water of active methane seeps of the South China Sea. *Frontiers in Marine Science, 9*, Article 858860. https://doi.org/10.3389/fmars.2022.858860
+
+**Design / 研究设计**: Measure dissolved ions and Mg and inorganic-carbon isotopes at multiple depths. Use diffusion–advection–reaction fits to interpret carbonate precipitation and isotope fractionation.
+
+测定多深度层位的溶解离子、镁及无机碳同位素，再采用扩散–平流–反应拟合解释碳酸盐沉淀和同位素分馏。
+
+**Sampling scope / 采样范围**: Three gravity piston cores (ROV1, ROV2 and ROV4) at the Haima seeps, approximately 1,300–1,400 m water depth.
+
+海马冷泉约 1,300–1,400 米水深的三根重力活塞岩芯（ROV1、ROV2 和 ROV4）。
+
+**Time / 时间**: Haiyang-6 cruise in 2020, as reported in the sampling section.
+
+据采样部分记录，样品采自海洋六号 2020 年航次。
+
+**Methods / 方法**: Porewater and water geochemistry; Reactive-transport modeling
+
+孔隙水与水体地球化学；反应输运模拟
+
+**Measured or derived / 测量或推导指标**: Measured Mg isotope ratios relative to the DSM3 reference, not the model-fitted fractionation factors.; Transition inferred from the measured sulfate and DIC concentration and isotope patterns, rather than a directly observed reaction boundary.
+
+经测量并相对于 DSM3 标准表示的镁同位素比值，不是模型拟合的分馏因子。；依据实测硫酸盐、溶解无机碳浓度和同位素分布推断转换带，而非直接观测反应边界。
+
+**Findings / 发现**: Porewater δ²⁶Mg spanned −0.87‰ to −0.82‰ at ROV1; the ROV2 and ROV4 profiles increased with depth from −0.88‰ to −0.71‰ and from −0.87‰ to −0.73‰, respectively. Combining solute-depth profiles, the authors located the approximate sulfate–methane transitions at 1.4, 2.0 and 4.6 m below the seafloor for ROV1, ROV2 and ROV4, respectively.
+
+ROV1 的孔隙水 δ²⁶Mg 为 −0.87‰ 至 −0.82‰；ROV2、ROV4 分别随深度从 −0.88‰ 升至 −0.71‰、从 −0.87‰ 升至 −0.73‰。 综合溶质深度剖面，作者判定 ROV1、ROV2、ROV4 的硫酸盐–甲烷转换带约位于海床以下 1.4、2.0 和 4.6 米。
+
+**Citation limits / 引用边界**: Carbonate mineral contributions and rates are model interpretations of porewater profiles, not directly observed mineral growth or rates of microbial methane oxidation; methane isotope inputs include previously reported observations.
+
+碳酸盐矿物贡献和沉淀速率为孔隙水剖面的模型解释，不是对矿物生长或微生物甲烷氧化速率的直接观测；甲烷同位素约束包含前人数据。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods §§2.1 and 2.3; Results §3.2, Mg Isotopic Composition of Pore Water, Fig. 3.
+
+方法第 2.1、2.3 节；结果第 3.2 节：孔隙水镁同位素组成，图 3。
+
+Evidence locator / 证据位置：Results §3.1, Dissolved Species of Pore Water, Fig. 2; Discussion §4.1.
+
+结果第 3.1 节：孔隙水溶解组分，图 2；讨论第 4.1 节。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.858860/full) · `src:fl-haima-porewater-magnesium-isotope-profiles`
+
 ## Metagenome sequencing and 768 microbial genomes from cold seep in South China Sea
 
 南海冷泉宏基因组测序及 768 个微生物基因组资源
@@ -6948,7 +7212,7 @@ Data accessions / 数据登录号：PRJNA707313
 
 琼东南热成因水合物沉积层的微生物垂向分布
 
-Liu, S., Yu, S., Lu, X., Yang, H., Li, Y., Xu, X., Lu, H., & Fang, Y. (2022). Microbial communities associated with thermogenic gas hydrate-bearing marine sediments in Qiongdongnan basin, South China Sea. *Frontiers in Microbiology, 13*, Article 1032851. https://doi.org/10.3389/fmicb.2022.1032851
+Liu, S., Yu, S., Lu, X., Yang, H., Li, Y., Xu, X., Lu, H., & Fang, Y. (2022). Microbial communities associated with thermogenic gas hydrate-bearing marine sediments in Qiongdongnan Basin, South China Sea. *Frontiers in Microbiology, 13*, Article 1032851. https://doi.org/10.3389/fmicb.2022.1032851
 
 **Design / 研究设计**: Pair 16S amplicons and molecular/geochemical measurements across hydrate occurrences.
 
@@ -7070,6 +7334,50 @@ Evidence locator / 证据位置：Abstract; Metagenomic datasets for deep-sea co
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35985998) · `src:scs-global-seep-diazotroph-genomes`
 
+## Proteome and Transcriptome Analysis of Gonads Reveals Intersex in Gigantidas haimaensis
+
+海马大偏顶蛤的生殖腺组织学与雌雄同体特征
+
+Shi, Y., Yao, G., Zhang, H., Jia, H., Xiong, P., & He, M. (2022). Proteome and transcriptome analysis of gonads reveals intersex in *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 174. https://doi.org/10.1186/s12864-022-08407-w
+
+**Design / 研究设计**: Classify serial gonad sections histologically and compare the molecular profiles of selected histologically classified mussels.
+
+依据连续切片的组织学特征分类生殖腺，并比较部分已分类贻贝的分子谱。
+
+**Sampling scope / 采样范围**: Gigantidas haimaensis from the Haima cold seep at a water depth of 1,446 m. The analyzed tissues were mussel gonads, not environmental microbial samples.
+
+样本为海马冷泉水深 1,446 米处的海马大偏顶蛤（Gigantidas haimaensis）；所分析的是贻贝生殖腺，而非环境微生物样品。
+
+**Time / 时间**: R/V Haiyang 6 cruise HYDZ6-202005, 1–6 September 2020.
+
+海洋六号 HYDZ6-202005 航次，2020 年 9 月 1–6 日。
+
+**Methods / 方法**: Microscopy and cell imaging; Host transcriptomics
+
+显微观察与细胞成像；宿主转录组学
+
+**Measured or derived / 测量或推导指标**: Light microscopy of serial gonad sections; the count is from examined specimens, not a prevalence estimate.
+
+依据生殖腺连续切片的光镜观察；计数仅针对受检标本，并非流行率估算。
+
+**Findings / 发现**: All six gonads classified as testes among 15 examined contained oogonia; primary oocytes were also observed among spermatogenic cysts.
+
+15 个受检生殖腺中，被鉴定为精巢的 6 个均发现卵原细胞；部分生精囊之间也观察到初级卵母细胞。
+
+**Citation limits / 引用边界**: Cross-sectional observations on a small series cannot establish the timing, direction or frequency of individual sex changes, population sex structure, or any microbial cause.
+
+小样本的横断面观察无法确定个体性转换的时间、方向或频率，也不能推断种群性别结构或微生物成因。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Animals and Collection and Histological Procedures; Results, Histological Characteristics, Fig. 1b; Discussion, Determining the Direction of Sex Change.
+
+方法：动物及采集、组织学程序；结果：组织学特征，图 1b；讨论：性转换方向的判定。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8892766/) · `src:fl-haima-gigantidas-gonad-histology`
+
+Data accessions / 数据登录号：10.11922/sciencedb.01146
+
 ## Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern south China sea during long-term incubations
 
 神狐沉积物长期培养中的甲烷转化与群落改变
@@ -7116,7 +7424,7 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 海马贻贝从原位到室内回收后的肌肉转录变化
 
-Zhang, H., Yao, G., & He, M. (2022). Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis. *BMC Genomics, 23*(1), Article 828. https://doi.org/10.1186/s12864-022-09064-9
+Zhang, H., Yao, G., & He, M. (2022). Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 828. https://doi.org/10.1186/s12864-022-09064-9
 
 **Design / 研究设计**: Compare muscle RNA-seq profiles and stress/immune/metabolic pathway enrichment.
 
@@ -7153,6 +7461,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36517756) · `src:scs-mussel-muscle-recovery-transcripts`
+
+## Two New Species of Cyphocaris (Amphipoda, Amphilochidea, Cyphocarididae) From Water Columns Above a Methane Seep in the South China Sea
+
+福尔摩沙脊冷泉上方水柱的两种 Cyphocaris 端足类新种
+
+Wang, Y., Sha, Z., & Ren, X. (2022). Two new species of *Cyphocaris* (Amphipoda, Amphilochidea, Cyphocarididae) from water columns above a methane seep in the South China Sea. *Frontiers in Marine Science, 9*, Article 849449. https://doi.org/10.3389/fmars.2022.849449
+
+**Design / 研究设计**: Examine MultiNet specimens using dissecting microscopy and, for selected material, electron microscopy; compare morphological characters with described congeners.
+
+解剖显微镜检查 MultiNet 分层网采标本，部分材料采用电镜，并与已描述同属物种的形态特征比较。
+
+**Sampling scope / 采样范围**: Zooplankton net collections in the water column above the Formosa Ridge methane seep. Water depth of the collection is distinct from height above the bed.
+
+在福尔摩沙脊甲烷冷泉上方水柱网采浮游动物；采样水深不同于距海床高度。
+
+**Time / 时间**: Kexue expeditions in May 2020 and June 2021.
+
+科学号 2020 年 5 月与 2021 年 6 月航次。
+
+**Methods / 方法**: Microscopy and cell imaging
+
+显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Net depth and diagnostic morphology tied to deposited type specimens.
+
+采网水深及鉴别形态可追溯至馆藏模式标本。
+
+**Findings / 发现**: Cyphocaris lubrica was described from a male collected at 1,118 m (MBM 286819); C. formosa was described from a male collected at 500–800 m (MBM 286820).
+
+Cyphocaris lubrica 依据 1,118 米水深采集的雄性正模（MBM 286819）描述；C. formosa 依据 500–800 米水深采集的雄性正模（MBM 286820）描述。
+
+**Citation limits / 引用边界**: Each description uses a single individual. Without non-seep controls or trophic data, the records do not demonstrate seep affinity, abundance or use of seep-derived carbon.
+
+每个新种描述仅依据一个个体。缺少非冷泉对照及营养来源数据，不能认定其偏好冷泉、丰度高或利用冷泉来源的碳。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Material and Methods; Results, both Type Material entries and Figs. 2–7.
+
+材料与方法；结果：两个新种的模式材料条目，图 2–7。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.849449/full) · `src:fl-formosa-water-column-cyphocaris-vouchers`
 
 ## Verrucosidin Derivatives from the Deep Sea Cold-Seep-Derived Fungus Penicillium polonicum CS-252
 
@@ -7195,6 +7545,50 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35628376) · `src:scs-penicillium-verrucosidins`
+
+## ﻿Review of Ophioplinthaca Verrill, 1899 (Echinodermata, Ophiuroidea, Ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the Northwest Pacific and the South China Sea
+
+基于海马冷泉标本描述蛇尾新种 Ophiophthalmus serratus
+
+Nethupul, H., Stöhr, S., & Zhang, H. (2022). Review of *Ophioplinthaca* Verrill, 1899 (Echinodermata, Ophiuroidea, Ophiacanthidae), description of new species in *Ophioplinthaca* and *Ophiophthalmus*, and new records from the northwest Pacific and the South China Sea. *ZooKeys, 1099*, 155–202. https://doi.org/10.3897/zookeys.1099.76479
+
+**Design / 研究设计**: Compare external morphology and arm skeletal elements, and place the voucher-linked mitochondrial COI sequences in the broader ophiuroid comparison.
+
+比较外部形态和腕部骨片，并以凭证标本的线粒体 COI 序列开展蛇尾类群比较。
+
+**Sampling scope / 采样范围**: The Ophiophthalmus serratus type series came from Haima at 1,378–1,408 m. Other specimens in the same paper came from seamounts and are not evidence of seep occurrence.
+
+Ophiophthalmus serratus 模式标本采自海马冷泉水深 1,378–1,408 米处；同篇论文来自海山的其他标本不作为冷泉出现记录。
+
+**Time / 时间**: Seep type-series collections on 1 May 2018 and 5 and 7 February 2021, using Shenhaiyongshi.
+
+深海勇士号于 2018 年 5 月 1 日及 2021 年 2 月 5 日、7 日采集冷泉模式标本。
+
+**Methods / 方法**: Microscopy and cell imaging; Phylogenetic analysis
+
+显微观察与细胞成像；系统发育分析
+
+**Measured or derived / 测量或推导指标**: Locality- and voucher-linked type material and stereoscopic/scanning-electron morphological characterization.
+
+具有地点和馆藏号的模式标本以及体视显微镜、扫描电镜形态记录。
+
+**Findings / 发现**: The authors designated a holotype from 1,378 m and paratypes spanning 1,378–1,408 m at Haima; one diagnostic character was five finely serrated arm spines with blunt tips.
+
+作者指定了一个采自 1,378 米处的正模及多个来自 1,378–1,408 米处的副模；其鉴别特征之一是五枚末端钝圆、具细锯齿的腕刺。
+
+**Citation limits / 引用边界**: A collection-locality record does not establish seep endemism, chemosynthetic feeding, site-wide abundance, or microbial associations.
+
+采集地点记录不能证明该种为冷泉特有、依赖化能合成食物、具有全站点丰度特征或与微生物存在关联。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Sample collecting and Morphological analysis; Taxonomic account, Ophiophthalmus serratus, Material examined, Diagnosis and Fig. 15.
+
+方法：标本采集及形态分析；分类记录：Ophiophthalmus serratus，检视材料、鉴别特征及图 15。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9848918/) · `src:fl-haima-ophiophthalmus-specimen-series`
+
+Data accessions / 数据登录号：OK043837, OK043838
 
 ## Artificial construction of the biocoenosis of deep‐sea ecosystem via seeping methane
 
@@ -7910,6 +8304,50 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/34878325) · `src:scs-acpsf1-archaeal-marker`
 
+## The complete mitogenome of Phymorhynchus sp. (Neogastropoda, Conoidea, Raphitomidae) provides insights into the deep‐sea adaptive evolution of Conoidea
+
+海马冷泉 Phymorhynchus 属腹足类线粒体参考基因组
+
+Yang, M., Dong, D., & Li, X. (2021). The complete mitogenome of *Phymorhynchus* sp. (Neogastropoda, Conoidea, Raphitomidae) provides insights into the deep‐sea adaptive evolution of Conoidea. *Ecology and Evolution, 11*(12), 7518–7531. https://doi.org/10.1002/ece3.7582
+
+**Design / 研究设计**: Assemble and annotate a mitochondrial genome from specimen DNA, then compare mitochondrial coding genes in reference phylogenies.
+
+利用标本 DNA 组装并注释线粒体基因组，进而以线粒体编码基因构建比较系统发育树。
+
+**Sampling scope / 采样范围**: A Phymorhynchus specimen from the Haima methane seep at 1,380 m, compared to available conoidean mitochondrial sequences.
+
+海马甲烷冷泉水深 1,380 米处采得的一个 Phymorhynchus 属标本，并与已发表的芋螺总科线粒体序列比较。
+
+**Time / 时间**: ROV collection in May 2018.
+
+2018 年 5 月由遥控潜水器采集。
+
+**Methods / 方法**: Phylogenetic analysis
+
+系统发育分析
+
+**Measured or derived / 测量或推导指标**: Single-specimen short-read assembly and mitochondrial gene annotation.
+
+单个标本的短读长测序组装与线粒体基因注释。
+
+**Findings / 发现**: The circular mitochondrial assembly was 16,681 base pairs. Annotation identified 13 protein-coding genes, two ribosomal RNA genes and 22 transfer RNA genes.
+
+环形线粒体组装长度为 16,681 个碱基对，注释得到 13 个蛋白编码基因、2 个核糖体 RNA 基因和 22 个转运 RNA 基因。
+
+**Citation limits / 引用边界**: This single-specimen organelle assembly is not a whole nuclear genome, population survey, proof of adaptation, or seep community metagenome.
+
+单个标本的细胞器基因组组装并非完整核基因组、种群调查、适应性直接证据或冷泉群落宏基因组。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Sampling and DNA extraction; Results, Mitogenome organization, Fig. 1 and Table 1.
+
+方法：采样与 DNA 提取；结果：线粒体基因组结构，图 1 及表 1。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8216942/) · `src:fl-haima-phymorhynchus-mitogenome-reference`
+
+Data accessions / 数据登录号：MN840973
+
 ## A novel bacterial thiosulfate oxidation pathway provides a new clue about the formation of zero-valent sulfur in deep sea
 
 冷泉 Erythrobacter 的硫代硫酸盐氧化与零价硫途径
@@ -8079,6 +8517,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/32273179) · `src:scs-bacillus-n11-polysaccharide-genome`
+
+## Deeply Buried Authigenic Carbonates in the Qiongdongnan Basin, South China Sea: Implications for Ancient Cold Seep Activities
+
+琼东南盆地 W08B 深埋自生碳酸盐的同位素与年代
+
+Wei, J., Wu, T., Zhang, W., Deng, Y., Xie, R., Feng, J., Liang, J., Lai, P., Zhou, J., & Cao, J. (2020). Deeply buried authigenic carbonates in the Qiongdongnan Basin, South China Sea: Implications for ancient cold seep activities. *Minerals, 10*(12), Article 1135. https://doi.org/10.3390/min10121135
+
+**Design / 研究设计**: Analyze mineralogy and rare-earth elements in subsamples of three carbonates, stable isotopes in five subsamples, and U–Th ages for the three carbonate horizons.
+
+对三个碳酸盐样品的子样开展矿物与稀土元素分析，对其中五个子样测定稳定同位素，并对三处碳酸盐层位开展铀–钍测年。
+
+**Sampling scope / 采样范围**: Authigenic carbonates recovered at 3.0, 52.1 and 53.6 m below the seafloor at site W08B, Qiongdongnan Basin, at roughly 1,740 m water depth.
+
+琼东南盆地 W08B 站（水深约 1,740 米）海床以下 3.0、52.1 和 53.6 米处回收的自生碳酸盐。
+
+**Time / 时间**: GMGS drilling in 2018; carbonate formation ages are radiometrically derived and are not the sampling year or modern seep activity.
+
+广州海洋地质调查局 2018 年钻探；碳酸盐形成时代由放射性测年推导，不是采样年份或现代渗漏时间。
+
+**Methods / 方法**: Porewater and water geochemistry; Microscopy and cell imaging
+
+孔隙水与水体地球化学；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Carbonate isotope measurements on five core subsamples.; Published U–Th age estimates with uncertainty, rounded from Table 3; they are not durations of fluid discharge.
+
+对五个钻孔碳酸盐子样的同位素实测。；据表 3 中发表的铀–钍年龄及不确定度取整；并非流体排放持续时间。
+
+**Findings / 发现**: The two deep isotope subsamples had carbonate δ¹³C of −38.1‰ and −38.0‰ VPDB, versus −33.8‰ to −25.6‰ VPDB among the three shallow subsamples. The calibrated ages were 12.21 ± 2.27 ka for 3 m depth and 136.28 ± 3.61 and 131.14 ± 2.46 ka for 52.1 and 53.6 m depth, respectively.
+
+两个深埋同位素子样的碳酸盐 δ¹³C（VPDB）为 −38.1‰ 和 −38.0‰，三个浅埋子样则为 −33.8‰ 至 −25.6‰。 经校正的年龄为：3 米处 12.21 ± 2.27 千年；52.1 米和 53.6 米处分别为 136.28 ± 3.61 和 131.14 ± 2.46 千年。
+
+**Citation limits / 引用边界**: Three horizons cannot establish continuous seepage history, a sea-level cause or the timing of present methane release. Carbonate isotopes and U–Th age calculations do not directly quantify prior AOM rates.
+
+三个层位不能确立连续渗漏历史、海平面因果联系或现今甲烷释放时间；碳酸盐同位素及铀–钍年龄计算也不能直接定量古时期甲烷厌氧氧化速率。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Materials and Methods §3; Results §4.3, Fig. 4.
+
+材料与方法第 3 节；结果第 4.3 节，图 4。
+
+Evidence locator / 证据位置：Methods §3, U–Th dating; Results §4.4 and Table 3.
+
+方法第 3 节：铀–钍测年；结果第 4.4 节及表 3。
+
+[Inspected source / 核查来源](https://www.mdpi.com/2075-163X/10/12/1135) · `src:fl-qiongdongnan-w08b-buried-carbonate-chronology`
 
 ## High-Throughput Sequencing Reveals a Potentially Novel Sulfurovum Species Dominating the Microbial Communities of the Seawater–Sediment Interface of a Deep-Sea Cold Seep in South China Sea
 

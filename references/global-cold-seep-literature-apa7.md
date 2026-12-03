@@ -58,7 +58,7 @@ Bessette, S., Moalic, Y., Gautey, S., Lesongeur, F., Godfroy, A., & Toffin, L. (
 
 Bettencourt, R. (2026). The host–symbiont–pathogen triad in Bathymodiolus azoricus: The multifunctional gill at the deep-sea interface. *Marine Drugs, 24*(9), Article 312. https://doi.org/10.3390/md24090312
 
-Betters, M. J., & Cordes, E. E. (2024). ﻿new records of provanna (gastropoda, provannidae) from the Costa Rica margin and an identification key for the genus. *ZooKeys, 1189*, 1–32. https://doi.org/10.3897/zookeys.1189.109734
+Betters, M. J., & Cordes, E. E. (2024). New records of provanna (gastropoda, provannidae) from the Costa Rica margin and an identification key for the genus. *ZooKeys, 1189*, 1–32. https://doi.org/10.3897/zookeys.1189.109734
 
 Betters, M. J., Cortés, J., & Cordes, E. E. (2024). New species and records of limpets (mollusca, gastropoda) from the Pacific Costa Rica margin. *ZooKeys, 1214*, 281–324. https://doi.org/10.3897/zookeys.1214.128594
 
@@ -658,7 +658,7 @@ Roterman, C. N., McArthur, M., Laverty Baralle, C., Marsh, L., & Copley, J. T. (
 
 Rouse, G. W., & Kupriyanova, E. K. (2021). Laminatubus (serpulidae, Annelida) from eastern Pacific hydrothermal vents and methane seeps, with description of two new species. *Zootaxa, 4915*(1), zootaxa.4915.1.1. https://doi.org/10.11646/zootaxa.4915.1.1
 
-Rouwendaal, S. E., Birgel, D., Natalicchio, M., Dela Pierre, F., Guibourdenche, L., Bauersachs, T., Aloisi, G., Labrado, A. L., Brunner, B., & Peckmann, J. (2025). An anaerobic microbial community mediates epigenetic native sulfur and carbonate formation during replacement of messinian gypsum at monte palco, sicily. *Geobiology, 23*(2), Article e70015. https://doi.org/10.1111/gbi.70015
+Rouwendaal, S. E., Birgel, D., Natalicchio, M., Dela Pierre, F., Guibourdenche, L., Bauersachs, T., Aloisi, G., Labrado, A. L., Brunner, B., & Peckmann, J. (2025). An anaerobic microbial community mediates epigenetic native sulfur and carbonate formation during replacement of Messinian gypsum at Monte Palco, Sicily. *Geobiology, 23*(2), Article e70015. https://doi.org/10.1111/gbi.70015
 
 Ruban, A. S., Rudmin, M. A., Dudarev, O. V., & Semiletov, I. P. (2025). Authigenic pyrite from the Laptev Sea continental slope: The impact of methane seepage activity. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 336*(5), 159–173. https://doi.org/10.18799/24131830/2025/5/5051
 
@@ -772,7 +772,7 @@ Song, Q., Yang, S.-Q., Li, X.-M., Hu, X.-Y., Li, X., & Wang, B.-G. (2022). Aroma
 
 Spatafora, D., Quattrocchi, F., Cattano, C., Badalamenti, F., & Milazzo, M. (2021). Nest guarding behaviour of a temperate wrasse differs between sites off Mediterranean CO2 seeps. *Science of The Total Environment, 799*, Article 149376. https://doi.org/10.1016/j.scitotenv.2021.149376
 
-Staack, M., Haufschild, T., Hammer, J., Kallscheuer, N., Kumar, G., & Jogler, C. (2026). A novel strain isolated from methane seeps in the kattegat belongs to the planctomycetal species novipirellula methanifontis sp. nov. *Scientific Reports, 16*(1), Article 6537. https://doi.org/10.1038/s41598-025-33410-y
+Staack, M., Haufschild, T., Hammer, J., Kallscheuer, N., Kumar, G., & Jogler, C. (2026). A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species *Novipirellula methanifontis* sp. nov. *Scientific Reports, 16*(1), Article 6537. https://doi.org/10.1038/s41598-025-33410-y
 
 Stabbins, A., Goffredi, S., Gasbarro, R., Dawson, K., Magyar, J., Glazier, A., Meinert, K., Orphan, V., & Cordes, E. (2026). Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps. *Scientific Reports, 16*(1), Article 9603. https://doi.org/10.1038/s41598-025-32153-0
 
@@ -888,7 +888,7 @@ Warkhade, Y., Schaerer, L. G., Bigcraft, I., Hazen, T. C., & Techtmann, S. M. (2
 
 Wei, J., Wu, T., Deng, X., Haider, S. W., Kahkashan, S., & Yang, S. (2021). Seafloor methane emission on the makran continental margin. *Science of The Total Environment, 801*, Article 149772. https://doi.org/10.1016/j.scitotenv.2021.149772
 
-Wei, J., Wu, T., Zhang, W., Deng, Y., Xie, R., Feng, J., Liang, J., Lai, P., Zhou, J., & Cao, J. (2020). Deeply buried authigenic carbonates in the Qiongdongnan basin, South China Sea: Implications for ancient cold seep activities. *Minerals, 10*(12), Article 1135. https://doi.org/10.3390/min10121135
+Wei, J., Wu, T., Zhang, W., Deng, Y., Xie, R., Feng, J., Liang, J., Lai, P., Zhou, J., & Cao, J. (2020). Deeply buried authigenic carbonates in the Qiongdongnan Basin, South China Sea: Implications for ancient cold seep activities. *Minerals, 10*(12), Article 1135. https://doi.org/10.3390/min10121135
 
 Weidlich, R., Bialik, O. M., Rüggeberg, A., Grobéty, B., Vennemann, T., Neuman, A., Makovsky, Y., & Foubert, A. (2023). Occurrence and genesis of cold‐seep authigenic carbonates from the south‐eastern Mediterranean sea. *The Depositional Record, 9*(4), 844–870. https://doi.org/10.1002/dep2.239
 

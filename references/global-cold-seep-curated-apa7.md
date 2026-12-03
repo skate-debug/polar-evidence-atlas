@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-158 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 158 篇已核查比较档案，6 篇按 DOI 复用已有来源。
+164 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 164 篇已核查比较档案，6 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -33,6 +33,8 @@ Boetius, A., Ravenschlag, K., Schubert, C. J., Rickert, D., Widdel, F., Gieseke,
 Bolek, A., Beattie, M. N., Norooz Oliaee, J., MacLeod, R., Skeeter, J., Morse, P., Heimann, M., & Göckede, M. (2026). Application of UAV-based methods for quantifying methane point source emissions over an Arctic geological seep. *Atmospheric Measurement Techniques, 19*(12), 3983–3998. https://doi.org/10.5194/amt-19-3983-2026
 
 Boulard, M., Edinger, E., de Moura Neves, B., Normandeau, A., Côté, D., Ostiguy, J., Sherwood, O., Adebayo, O., & Hubert, C. (2026). Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the northeast Saglek bank cold-water coral hotspot, eastern Canadian Arctic. *Arctic Science*, Article as-2026-0033. https://doi.org/10.1139/as-2026-0033
+
+Breusing, C., Franke, M., & Young, C. R. (2020). Intra-host symbiont diversity in eastern Pacific cold seep tubeworms identified by the 16S-V6 region, but undetected by the 16S-V4 region. *PLOS ONE, 15*(1), Article e0227053. https://doi.org/10.1371/journal.pone.0227053
 
 Brussee, M., Holmstrand, H., Wild, B., Kosmach, D., Chernykh, D., Shakhova, N., Kurilenko, A., Semiletov, I., & Gustafsson, Ö. (2026). Triple-isotopic analyses pinpoint microbial methane release from subsea permafrost in the inner Laptev Sea. *Communications Earth & Environment, 7*(1), Article 211. https://doi.org/10.1038/s43247-026-03222-7
 
@@ -101,6 +103,8 @@ Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schival
 Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 Himmler, T., Wagner, D., Sahy, D., Vadakkepuliyambatta, S., Chand, S., Martma, T., Kirsimäe, K., Mattingsdal, R., Panieri, G., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2024). Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by u–th dating of seep carbonates. *Frontiers in Earth Science, 12*, Article 1355621. https://doi.org/10.3389/feart.2024.1355621
+
+Hinkle, J. E., Mara, P., Beaudoin, D. J., Edgcomb, V. P., & Teske, A. P. (2023). A PCR-based survey of methane-cycling archaea in methane-soaked subsurface sediments of Guaymas Basin, Gulf of California. *Microorganisms, 11*(12), Article 2956. https://doi.org/10.3390/microorganisms11122956
 
 Hinrichs, K.-U., Hayes, J. M., Sylva, S. P., Brewer, P. G., & DeLong, E. F. (1999). Methane-consuming archaebacteria in marine sediments. *Nature, 398*(6730), 802–805. https://doi.org/10.1038/19751
 
@@ -202,6 +206,8 @@ Redshaw, E., Oueslati, G., Umoh, U. U., MacAdam, N., Granados, P., Bentley, J. N
 
 Reeburgh, W. S. (2007). Oceanic methane biogeochemistry. *Chemical Reviews, 107*(2), 486–513. https://doi.org/10.1021/cr050362v
 
+Rouwendaal, S. E., Birgel, D., Natalicchio, M., Dela Pierre, F., Guibourdenche, L., Bauersachs, T., Aloisi, G., Labrado, A. L., Brunner, B., & Peckmann, J. (2025). An anaerobic microbial community mediates epigenetic native sulfur and carbonate formation during replacement of Messinian gypsum at Monte Palco, Sicily. *Geobiology, 23*(2), Article e70015. https://doi.org/10.1111/gbi.70015
+
 Ruban, A. S., Rudmin, M. A., Dudarev, O. V., & Semiletov, I. P. (2025). Authigenic pyrite from the Laptev Sea continental slope: The impact of methane seepage activity. *Bulletin of the Tomsk Polytechnic University Geo Assets Engineering, 336*(5), 159–173. https://doi.org/10.18799/24131830/2025/5/5051
 
 Ruban, A., Maksimov, F., Rudmin, M., Yakich, T., Nikolaeva, A., Dudarev, O., & Semiletov, I. (2026). Authigenic carbonates from cold seep sites in the Laptev Sea: 230th/u chronology and insights into fluid sources. *Marine Geoscience and Energy Resources, 188*, Article 207714. https://doi.org/10.1016/j.marger.2026.207714
@@ -227,6 +233,8 @@ Schmidt, C., Geslin, E., Bernhard, J. M., LeKieffre, C., Svenning, M. M., Roberg
 Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, P. T., Jørgensen, S. L., Probst, A. J., Kallmeyer, J., & the PROSPECTOMICS Consortium. (2026). Geochemical variability and microbial metabolic functions in oligotrophic sediments exposed to minor seepage. *Frontiers in Microbiology, 16*, Article 1720187. https://doi.org/10.3389/fmicb.2025.1720187
 
 Schramm, J., Hong, W.-L., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
+
+Seabrook, S., Law, C. S., Thurber, A. R., Ladroit, Y., Cummings, V., Tait, L., Maurice, A., & Hawes, I. (2025). Antarctic seep emergence and discovery in the shallow coastal environment. *Nature Communications, 16*(1), Article 8740. https://doi.org/10.1038/s41467-025-63404-3
 
 Semler, A. C., & Dekas, A. E. (2025). Unexpected scarcity of ANME archaea in hydrocarbon seeps within Monterey Bay. *Biogeosciences, 22*(2), 385–403. https://doi.org/10.5194/bg-22-385-2025
 
@@ -255,6 +263,8 @@ Shi, Y., Schroedl, P., Marlow, J., Cui, D., Weitz, D. A., & Song, Y. (2026). Pro
 Sibuet, M., & Olu, K. (1998). Biogeography, biodiversity and fluid dependence of deep-sea cold-seep communities at active and passive margins. *Deep Sea Research Part II: Topical Studies in Oceanography, 45*(1-3), 517–567. https://doi.org/10.1016/s0967-0645(97)00074-x
 
 Soerensen, A. L., Jacob, D. J., Schartup, A. T., Fisher, J. A., Lehnherr, I., St. Louis, V. L., Heimbürger, L.-E., Sonke, J. E., Krabbenhoft, D. P., & Sunderland, E. M. (2016). A mass budget for mercury and methylmercury in the Arctic Ocean. *Global Biogeochemical Cycles, 30*(4), 560–575. https://doi.org/10.1002/2015gb005280
+
+Staack, M., Haufschild, T., Hammer, J., Kallscheuer, N., Kumar, G., & Jogler, C. (2026). A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species *Novipirellula methanifontis* sp. nov. *Scientific Reports, 16*(1), Article 6537. https://doi.org/10.1038/s41598-025-33410-y
 
 Stabbins, A., Goffredi, S., Gasbarro, R., Dawson, K., Magyar, J., Glazier, A., Meinert, K., Orphan, V., & Cordes, E. (2026). Microbially mediated carbon utilization by a cold-water coral inhabiting methane seeps. *Scientific Reports, 16*(1), Article 9603. https://doi.org/10.1038/s41598-025-32153-0
 
@@ -305,6 +315,8 @@ Yakushev, E., Berezina, A., Shakhova, N., Bruggeman, J., Wallhead, P., Staalstr�
 Yang, S., Lv, Y., Liu, X., Wang, Y., Fan, Q., Yang, Z., Boon, N., Wang, F., Xiao, X., & Zhang, Y. (2020). Genomic and enzymatic evidence of acetogenesis by anaerobic methanotrophic archaea. *Nature Communications, 11*(1), Article 3941. https://doi.org/10.1038/s41467-020-17860-8
 
 Yao, H., Niemann, H., & Panieri, G. (2020). Multi-proxy approach to unravel methane emission history of an Arctic cold seep. *Quaternary Science Reviews, 244*, Article 106490. https://doi.org/10.1016/j.quascirev.2020.106490
+
+Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
 
 Zhang, B., Hu, Y., Peckmann, J., Zhang, D., Chen, L., Feng, D., & Chen, D. (2026). Isotopic signature of organic nitrogen in authigenic carbonates: Implications for dynamic nitrogen cycling at submarine cold seeps. *Journal of Geophysical Research: Oceans, 131*(3), Article e2026JC023988. https://doi.org/10.1029/2026jc023988
 

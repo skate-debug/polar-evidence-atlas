@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-333 inventory DOI records; 214 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+337 inventory DOI records; 225 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 214 |
+| Curated evidence / 已建立证据档案 | 225 |
 | Awaiting source review / 待核查原文 | 0 |
-| Source text needed / 需获取支持性原文 | 41 |
-| Screened context / 已初筛背景文献 | 57 |
+| Source text needed / 需获取支持性原文 | 40 |
+| Screened context / 已初筛背景文献 | 51 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：143 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；57 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：143 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；68 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -50,8 +50,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
 - [Mg/Ca, Ba/Ca, and S/Ca ratios as environmental and growth proxies for bivalve shells from the Haima cold seep, South China Sea](https://doi.org/10.1007/s00343-022-2010-8) (2023). DOI/title verified, but the attempted indexed-source retrieval did not provide a usable abstract or supporting passage. No scientific claim was promoted. DOI 与标题已核查，但本次索引原文获取未得到可用摘要或支持性段落；未提升任何科学论断。
   Next action: Obtain an accessible publisher abstract, authorized full text or author manuscript; record sampling and evidence locators before promotion.
 - [Formation and implication of cold-seep carbonates in the southern South China Sea](https://doi.org/10.1016/j.jseaes.2022.105485) (2023). DOI/title verified, but the attempted indexed-source retrieval did not provide a usable abstract or supporting passage. No scientific claim was promoted. DOI 与标题已核查，但本次索引原文获取未得到可用摘要或支持性段落；未提升任何科学论断。
-  Next action: Obtain an accessible publisher abstract, authorized full text or author manuscript; record sampling and evidence locators before promotion.
-- [Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an Ocean Bottom Seismometer (OBS)](https://doi.org/10.26464/epp2023073) (2023). DOI/title verified, but the attempted indexed-source retrieval did not provide a usable abstract or supporting passage. No scientific claim was promoted. DOI 与标题已核查，但本次索引原文获取未得到可用摘要或支持性段落；未提升任何科学论断。
   Next action: Obtain an accessible publisher abstract, authorized full text or author manuscript; record sampling and evidence locators before promotion.
 - [Phase equilibrium characteristics of natural gas hydrate formation at the deep-water environment of “Haima” cold seep](https://doi.org/10.1016/j.egyr.2022.04.011) (2022). DOI/title verified, but the attempted indexed-source retrieval did not provide a usable abstract or supporting passage. No scientific claim was promoted. DOI 与标题已核查，但本次索引原文获取未得到可用摘要或支持性段落；未提升任何科学论断。
   Next action: Obtain an accessible publisher abstract, authorized full text or author manuscript; record sampling and evidence locators before promotion.
@@ -176,17 +174,9 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [New insights into the archives of redox conditions in seep carbonates from the northern South China Sea](https://doi.org/10.3389/fmars.2022.945908) (2022). Abstract read; retained as a contextual comparison. Finer study-specific findings await a dedicated extraction and evidence locator. 已阅读摘要，保留为背景比较；更细的研究发现待专门提取并记录证据位置。
   Next action: Inspect Methods and relevant results, then curate a context profile if needed.
-- [Community Characteristics and Genetic Diversity of Macrobenthos in Haima Cold Seep](https://doi.org/10.3389/fmars.2022.920327) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Stirring the Deep, Disentangling the Complexity: Report on the Third Species of Thermochiton (Mollusca: Polyplacophora) From Haima Cold Seeps](https://doi.org/10.3389/fmars.2022.889022) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [A preliminary study of macrofaunal communities and their carbon and nitrogen stable isotopes in the Haima cold seeps, South China Sea](https://doi.org/10.1016/j.dsr.2022.103774) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
-- [﻿Review of Ophioplinthaca Verrill, 1899 (Echinodermata, Ophiuroidea, Ophiacanthidae), description of new species in Ophioplinthaca and Ophiophthalmus, and new records from the Northwest Pacific and the South China Sea.](https://doi.org/10.3897/zookeys.1099.76479) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
-- [Two New Species of Cyphocaris (Amphipoda, Amphilochidea, Cyphocarididae) From Water Columns Above a Methane Seep in the South China Sea](https://doi.org/10.3389/fmars.2022.849449) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
-- [Proteome and Transcriptome Analysis of Gonads Reveals Intersex in Gigantidas haimaensis.](https://doi.org/10.1186/s12864-022-08407-w) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Long-Term In-Situ Monitoring and Analysis of Terrain in Gas Hydrate Trial Harvesting Area.](https://doi.org/10.3390/s22041351) (2022). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
@@ -200,11 +190,7 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Focused Fluid Flow, Shallow Gas Hydrate, and Cold Seep in the Qiongdongnan Basin, Northwestern South China Sea](https://doi.org/10.1155/2021/5594980) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [The complete mitogenome of Phymorhynchus sp. (Neogastropoda, Conoidea, Raphitomidae) provides insights into the deep-sea adaptive evolution of Conoidea.](https://doi.org/10.1002/ece3.7582) (2021). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Characterization of gas accumulation at a venting gas hydrate system in the Shenhu area, South China Sea](https://doi.org/10.1190/int-2020-0105.1) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
-  Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [Deeply Buried Authigenic Carbonates in the Qiongdongnan Basin, South China Sea: Implications for Ancient Cold Seep Activities](https://doi.org/10.3390/min10121135) (2020). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae).](https://doi.org/10.1371/journal.pone.0242541) (2020). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.

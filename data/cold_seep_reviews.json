@@ -63,17 +63,27 @@
     },
     {
       "doi": "10.1002/ece3.7582",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1002/ece3.7582",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1002-ece3-7582",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-phymorhynchus-mitogenome-reference",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8216942/",
+      "locator": "Methods, Sampling and DNA extraction; Results, Mitogenome organization, Fig. 1 and Table 1.",
+      "reason": "Cite as a public Haima-associated reference sequence for mitochondrial identification or comparative phylogenetics.",
+      "reason_zh": "可引用其公开的海马冷泉来源参考序列，用于线粒体分类鉴别或系统发育比较。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1002/mlf2.12038",
@@ -3207,6 +3217,34 @@
       "inspected_abstract_sha256": "6ea9555bf57e080cbe66ff5593e81c27854374bf6834e85cee86409c63d197bd"
     },
     {
+      "doi": "10.1128/spectrum.01632-26",
+      "candidate_id": "seep-candidate:10-1128-spectrum-01632-26",
+      "source_id": "src:fl-haima-plastic-associated-community-distributions",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://journals.asm.org/doi/10.1128/spectrum.01632-26",
+      "locator": "Methods, Deployment and recycling of plastics and Environmental geochemical measurements; Results and Discussion, Distribution of identified PET- and PP-degrading bacteria, Fig. 7a.",
+      "reason": "Cite for compartment-resolved occurrence of candidate plastic-associated bacterial markers, not for proven natural rates of polymer breakdown.",
+      "reason_zh": "可引用候选塑料关联细菌标记在不同采样介质中的出现情况，而非经证实的天然聚合物降解速率。",
+      "compartments": [
+        "water-column",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "community",
+        "disturbance",
+        "geochemistry"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1128/spectrum.01978-22",
       "candidate_id": "seep-candidate:10-1128-spectrum-01978-22",
       "source_id": "src:scs-haima-fungal-networks",
@@ -3465,17 +3503,27 @@
     },
     {
       "doi": "10.1186/s12864-022-08407-w",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1186/s12864-022-08407-w",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1186-s12864-022-08407-w",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-gigantidas-gonad-histology",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8892766/",
+      "locator": "Methods, Animals and Collection and Histological Procedures; Results, Histological Characteristics, Fig. 1b; Discussion, Determining the Direction of Sex Change.",
+      "reason": "Cite for tissue-level evidence that reproductive cell types can co-occur in one seep mussel gonad.",
+      "reason_zh": "可用于引用冷泉贻贝同一生殖腺中可共存不同性别生殖细胞的组织学证据。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1186/s12864-022-09064-9",
@@ -3805,17 +3853,29 @@
     },
     {
       "doi": "10.26464/epp2023073",
-      "status": "awaiting_source_text",
-      "access_level": "metadata_only",
-      "metadata_status": "verified",
-      "support_status": "unresolved",
-      "evidence_url": "https://doi.org/10.26464/epp2023073",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "DOI/title verified, but the attempted indexed-source retrieval did not provide a usable abstract or supporting passage. No scientific claim was promoted.",
-      "reason_zh": "DOI 与标题已核查，但本次索引原文获取未得到可用摘要或支持性段落；未提升任何科学论断。",
-      "next_action": "Obtain an accessible publisher abstract, authorized full text or author manuscript; record sampling and evidence locators before promotion.",
       "candidate_id": "seep-candidate:10-26464-epp2023073",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-plume-d-ocean-bottom-seismometer",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.eppcgs.org/en/article/pdf/preview/10.26464/epp2023073.pdf",
+      "locator": "Methods §3, especially Data Acquisition; Results §4.4, Figs. 7–8; Discussion §5.1.",
+      "reason": "Cite as a short, site-specific example of acoustic–seismic monitoring for possible subseafloor fluid activity.",
+      "reason_zh": "可作为短期、单点声学与地震监测的案例，用于讨论可能的海床下流体活动。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "methods",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.31035/cg2025196",
@@ -3832,6 +3892,31 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "1cb7bcfae6b6aff4c1606666c376475647832e6a78835cc530b799d43fdc5f20"
+    },
+    {
+      "doi": "10.3389/feart.2022.1003510",
+      "candidate_id": "seep-candidate:10-3389-feart-2022-1003510",
+      "source_id": "src:fl-qiongdongnan-w07-w09-sediment-mineralogy",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.1003510/full",
+      "locator": "Table 1; Methods §3.3; Results §4.3, Mineral composition and microscopic characteristics, Fig. 3.",
+      "reason": "Cite as a sedimentological and geochemical comparison between two hydrate/seep-associated drill sites, not as a water-column study.",
+      "reason_zh": "可用作两个与水合物和渗漏相关钻探站位的沉积学与地球化学比较，而非水柱研究。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "qiongdongnan"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/feart.2022.1014976",
@@ -3968,17 +4053,53 @@
     },
     {
       "doi": "10.3389/fmars.2022.849449",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3389/fmars.2022.849449",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3389-fmars-2022-849449",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-formosa-water-column-cyphocaris-vouchers",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.849449/full",
+      "locator": "Material and Methods; Results, both Type Material entries and Figs. 2–7.",
+      "reason": "Cite for precise specimen-backed water-column occurrence, distinguishing planktonic records above the seep from the benthic seep community.",
+      "reason_zh": "可用于引用具凭证标本的水柱出现记录，区分冷泉上方的浮游记录与海床冷泉群落。",
+      "compartments": [
+        "water-column"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
+      "doi": "10.3389/fmars.2022.858860",
+      "candidate_id": "seep-candidate:10-3389-fmars-2022-858860",
+      "source_id": "src:fl-haima-porewater-magnesium-isotope-profiles",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.858860/full",
+      "locator": "Methods §§2.1 and 2.3; Results §3.2, Mg Isotopic Composition of Pore Water, Fig. 3.",
+      "reason": "Cite for measured heterogeneity in porewater Mg isotope profiles and the distinction between those measurements and model-derived carbonate behavior.",
+      "reason_zh": "可用于引用孔隙水镁同位素剖面实测非均质性，以及实测指标与模型推导碳酸盐行为的区别。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane",
+        "carbon"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmars.2022.889022",
@@ -3996,17 +4117,28 @@
     },
     {
       "doi": "10.3389/fmars.2022.920327",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3389/fmars.2022.920327",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3389-fmars-2022-920327",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-five-station-macrobenthos-baseline",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.920327/full",
+      "locator": "Methods, Sample Collection and Species Identification and Species Diversity and Community Structure; Results, Species Diversity and Community Structure, Fig. 2 and Table S1.",
+      "reason": "Cite for a documented local macrofaunal baseline and the scale at which mussel genetic differentiation was seen.",
+      "reason_zh": "可用于引用有明确调查范围的大型底栖动物基线及观察到贻贝遗传分异的空间尺度。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmars.2022.945908",
@@ -4395,6 +4527,31 @@
       "support_status": "supported_after_narrowing",
       "reason": "Reviewed source profile retained from the initial SCS release.",
       "reason_zh": "保留南海冷泉首版中已核查的证据档案。"
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1533506",
+      "candidate_id": "seep-candidate:10-3389-fmicb-2025-1533506",
+      "source_id": "src:fl-haima-two-siboglinid-symbiont-mags",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1533506/full",
+      "locator": "Methods §§2.1, 2.3–2.4; Results §3.1, Fig. 2 and Supplementary Table S2; Data availability.",
+      "reason": "Cite the two new, locality-resolved symbiont genome resources, distinguishing new Haima samples from publicly reused comparisons.",
+      "reason_zh": "可用于引用两个有采样地点记录的新增共生菌基因组资源，并区分海马新增样品与已公开的对比数据。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "genomes",
+        "symbioses"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmicb.2025.1687453",
@@ -4818,17 +4975,29 @@
     },
     {
       "doi": "10.3390/min10121135",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3390/min10121135",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted.",
-      "reason_zh": "已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。",
-      "next_action": "Inspect the abstract and relevant Methods/results before adding a context evidence profile.",
       "candidate_id": "seep-candidate:10-3390-min10121135",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-qiongdongnan-w08b-buried-carbonate-chronology",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2075-163X/10/12/1135",
+      "locator": "Materials and Methods §3; Results §4.3, Fig. 4.",
+      "reason": "Cite for a site-specific record of geochemically distinct shallow and deeply buried carbonate horizons with separate formation-age estimates.",
+      "reason_zh": "可用于引用同一站位浅埋与深埋碳酸盐层位的地球化学差异及其各自的形成时代估计。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane",
+        "carbon"
+      ],
+      "sites": [
+        "qiongdongnan"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3390/molecules24030456",
@@ -4924,17 +5093,27 @@
     },
     {
       "doi": "10.3897/zookeys.1099.76479",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3897/zookeys.1099.76479",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3897-zookeys-1099-76479",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-ophiophthalmus-specimen-series",
+      "status": "curated",
+      "reviewed_at": "2026-12-02",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9848918/",
+      "locator": "Methods, Sample collecting and Morphological analysis; Taxonomic account, Ophiophthalmus serratus, Material examined, Diagnosis and Fig. 15.",
+      "reason": "Cite the formal seep occurrence and sequence vouchers, not a quantitative macrofaunal community survey.",
+      "reason_zh": "可引用冷泉正式出现记录及对应序列凭证，不应视作大型底栖动物群落的定量调查。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3897/zookeys.1134.94198",

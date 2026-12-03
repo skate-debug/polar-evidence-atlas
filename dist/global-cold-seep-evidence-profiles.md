@@ -178,6 +178,42 @@ Evidence locator / 证据位置：Publisher abstract: organelle description. Ack
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-026-78965-0) · `src:gcs-shenloong-dracosphera` · Mechanistic precedent / 机制先例
 
+## A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species Novipirellula methanifontis sp. nov.
+
+卡特加特海峡甲烷冷泉浮霉菌 Novipirellula methanifontis 的物种鉴定
+
+Staack, M., Haufschild, T., Hammer, J., Kallscheuer, N., Kumar, G., & Jogler, C. (2026). A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species *Novipirellula methanifontis* sp. nov. *Scientific Reports, 16*(1), Article 6537. https://doi.org/10.1038/s41598-025-33410-y
+
+**Study scope / 研究范围**: Archived SH528ᵀ from a methane seep on the Danish side of the Kattegat Strait, compared against described Novipirellula strains. This Nordic site is outside the Arctic Ocean.
+
+卡特加特海峡丹麦侧甲烷冷泉来源的存档分离株 SH528ᵀ，与已描述的 Novipirellula 菌株比较。此北欧站位不在北冰洋。
+
+**Design / 研究设计**: Compare a complete isolate genome with four close relatives using phylogenetic markers and genome-wide identity; independently describe morphology and phenotype.
+
+用系统发育标记和全基因组相似度比较该分离株的完整基因组与四个近缘株，并独立描述其形态和表型。
+
+**Finding / 发现**: The 10.5 Mb isolate genome had 77–87% average nucleotide identity with four close relatives, supporting its proposal as a distinct Novipirellula species despite a close 16S rRNA match to one relative. Canonical methane monooxygenase and methanol dehydrogenase markers were not detected in SH528ᵀ. The authors distinguish the methane-rich source habitat from inferred physiology.
+
+该分离株基因组长 10.5 Mb，与四个近缘株的平均核苷酸一致性为 77–87%；尽管与其中一个近缘株的 16S rRNA 高度相似，整体证据仍支持将其划为 Novipirellula 的独立物种。 SH528ᵀ 基因组未检出经典甲烷单加氧酶和甲醇脱氢酶标记。作者将富甲烷采样生境与推断的生理特征区分开。
+
+**Citation limits / 引用边界**: A single archived isolate does not characterize field abundance, population variability or rates. Non-detection of canonical methane oxidation markers is not a measurement of in situ metabolism.
+
+单一存档分离株不能表征现场丰度、种群变异或过程速率；未检出经典甲烷氧化标记不等于测得原位代谢。
+
+**Discussion use / 讨论用途**: Use as a Nordic example of seep-associated bacterial diversity that is not evidence of methanotrophy.
+
+可作北欧冷泉细菌多样性的实例，不应当作甲烷氧化的证据。
+
+Sampling time / 采样时间：The specimen record places collection before 1990; the taxonomic description was published in 2026. 样本记录显示采集时间早于 1990 年；分类描述发表于 2026 年。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Results and discussion, Phylogenetic analysis and Genomic and genome-encoded features; Figures 1–2, Table 1.
+
+结果与讨论：系统发育分析及基因组特征；图 1–2，表 1。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-025-33410-y) · `src:fl-kattegat-seep-planctomycetota-taxonomy` · Regional comparison / 区域比较
+
 ## A persistent subtropical dip in the diversity at deep-sea cold-seeps
 
 深海冷泉多样性中持续存在的亚热带低谷
@@ -1661,6 +1697,80 @@ Evidence locator / 证据位置：Abstract: nifH diversity, transcripts and the 
 摘要：nifH 多样性、转录本和铵相关。地理：ENA 项目 PRJEB72160 的标题，不是期刊摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1111/1462-2920.70058) · `src:gcs-atlantic-monterey-nifh-seeps` · Regional comparison / 区域比较
+
+## An Anaerobic Microbial Community Mediates Epigenetic Native Sulfur and Carbonate Formation During Replacement of Messinian Gypsum at Monte Palco, Sicily
+
+西西里 Monte Palco 含硫碳酸盐中的石膏交代与古甲烷氧化示踪
+
+Rouwendaal, S. E., Birgel, D., Natalicchio, M., Dela Pierre, F., Guibourdenche, L., Bauersachs, T., Aloisi, G., Labrado, A. L., Brunner, B., & Peckmann, J. (2025). An anaerobic microbial community mediates epigenetic native sulfur and carbonate formation during replacement of Messinian gypsum at Monte Palco, Sicily. *Geobiology, 23*(2), Article e70015. https://doi.org/10.1111/gbi.70015
+
+**Study scope / 研究范围**: Sulfur-bearing carbonate outcrops and reference beds at Monte Palco, Caltanissetta Basin, Sicily. This is an exposed geological record, not active marine sampling.
+
+西西里卡尔塔尼塞塔盆地 Monte Palco 的含硫碳酸盐露头及对照地层；这是出露的地质记录，不是现代海洋冷泉采样。
+
+**Design / 研究设计**: Compare outcrop relationships, petrographic phases, carbon and sulfur isotopes and lipid biomarkers to test whether sulfur-bearing carbonate replaced earlier Messinian gypsum.
+
+比较露头地层关系、岩相、碳和硫同位素与脂质生物标志物，检验含硫碳酸盐是否在后期交代墨西拿期石膏。
+
+**Finding / 发现**: Sulfur-bearing carbonate reached a δ¹³C value of −51.0‰, versus up to 0.2‰ in the reference UG4 marl. Together with enclosed clasts from the younger Trubi Formation, the contrast supports a methane-influenced, post-depositional mineral phase. The combination of strongly ¹³C-depleted sn3-hydroxyarchaeol and cyclic tetraether-derived biphytanes was consistent with an ANME-1-like source during mineral formation.
+
+含硫碳酸盐 δ¹³C 低至 −51.0‰，而对照 UG4 泥灰岩最高为 0.2‰。同位素差异加上被包裹的较年轻 Trubi 地层岩屑，支持该矿物相受甲烷影响且形成于沉积之后。 强 ¹³C 亏损的 sn3-羟基古菌醇与环状四醚脂衍生双植烷的组合，与成矿期间存在类似 ANME-1 的来源相符。
+
+**Citation limits / 引用边界**: Fossil molecular distributions constrain potential biomarker producers and carbon sources. They do not directly identify living taxa, establish a modern seep flux or date the precise event.
+
+化石分子分布可约束可能的标志物来源和碳源，但不能直接鉴定活体类群、确定现代冷泉通量或给出事件的精确年代。
+
+**Discussion use / 讨论用途**: Use as a geological comparison for disentangling post-depositional carbonate replacement from depositional seep signals.
+
+可作地质对照，用于区分沉积后碳酸盐交代与沉积期冷泉信号。
+
+Sampling time / 采样时间：The carbonate clasts constrain formation to after deposition of the Pliocene Trubi unit; the study does not directly date the mineralization event. 碳酸盐中的岩屑表明成矿晚于上新世 Trubi 地层沉积；研究没有直接测定成矿事件的年龄。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, stable isotope analyses; Discussion §5.1, Figures 2b, 3a and 7.
+
+方法：稳定同位素分析；讨论第 5.1 节，图 2b、3a 和 7。
+
+[Inspected source / 核查来源](https://onlinelibrary.wiley.com/doi/full/10.1111/gbi.70015) · `src:fl-sicily-monte-palco-sulfur-carbonate-history` · Habitat context / 生境背景
+
+## Antarctic seep emergence and discovery in the shallow coastal environment
+
+罗斯海浅水冷泉发现与海床甲烷通量实测
+
+Seabrook, S., Law, C. S., Thurber, A. R., Ladroit, Y., Cummings, V., Tait, L., Maurice, A., & Hawes, I. (2025). Antarctic seep emergence and discovery in the shallow coastal environment. *Nature Communications, 16*(1), Article 8740. https://doi.org/10.1038/s41467-025-63404-3
+
+**Study scope / 研究范围**: McMurdo Sound and the Northern Victoria Land coast, Ross Sea. Chamber measurements were made at selected McMurdo seep sites; separate ship transects detected fluid and bubble plumes offshore Northern Victoria Land at 40–240 m.
+
+罗斯海麦克默多湾和北维多利亚地海岸。通量箱测定针对麦克默多湾的选定冷泉；北维多利亚地另行开展的船载测线在水深 40–240 米处探测到流体羽流和气泡羽流。
+
+**Design / 研究设计**: Measure net seabed methane release with benthic chambers, map shallow seabed features with diver and ROV images, and compare shipborne acoustic plume detections with imagery and water-column properties.
+
+利用底栖通量箱测定海床净甲烷释放，结合潜水和遥控潜水器影像记录浅海海床特征，并将船载声学羽流探测与影像及水体性质对照。
+
+**Finding / 发现**: The two Cinder Cones sites had reported 2022 net benthic methane fluxes of 0.8 ± 0.3 (n = 6) and 5.0 ± 0.28 (n = 4) mmol m⁻² d⁻¹. The single Turtle Rock chamber yielded 8 mmol m⁻² d⁻¹. Shipboard surveys recorded more than 28 fluid or bubble plumes at 40–240 m depth in the Northern Victoria Land survey area, with some bubble plumes over small white microbial mats.
+
+2022 年 Cinder Cones 两站报告的海床净甲烷通量分别为 0.8 ± 0.3（n = 6）和 5.0 ± 0.28（n = 4）mmol m⁻² d⁻¹；Turtle Rock 的单次箱测值为 8 mmol m⁻² d⁻¹。 船载调查在北维多利亚地调查区水深 40–240 米处记录到 28 个以上的流体或气泡羽流；部分气泡羽流下方可见小型白色微生物席。
+
+**Citation limits / 引用边界**: The chamber estimates are local seabed-to-water fluxes, not sea-air fluxes; Turtle Rock has only one chamber observation. Offshore plume chemistry, time of onset, and cryosphere-related causes were not established for the full set of features.
+
+箱测结果为局地海床至水体通量，并非海–气通量；Turtle Rock 仅有一次通量箱观测。并非所有离岸羽流都已确定化学组成、出现时间或与冰冻圈变化的因果联系。
+
+**Discussion use / 讨论用途**: Use as a nearshore Antarctic comparison that distinguishes measured point-source benthic methane flux from acoustic plume discovery.
+
+可作近岸南极对照，区分点源海床甲烷通量实测与声学羽流发现。
+
+Sampling time / 采样时间：Coastal observations since the 2011 Cinder Cones discovery, benthic chamber measurements in 2022, and Northern Victoria Land surveys during Tangaroa voyages TAN2101 and TAN2302 in 2021 and 2023. 沿岸观测始于 2011 年发现 Cinder Cones 冷泉；2022 年开展底栖通量箱测定；Tangaroa 号 TAN2101 和 TAN2302 航次分别于 2021 年和 2023 年开展北维多利亚地调查。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Results, McMurdo Sound; Methods, Sediment geochemistry.
+
+结果：麦克默多湾；方法：沉积物地球化学。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12489121/) · `src:fl-ross-sea-shallow-seep-discovery` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：OSF 3u69v
 
 ## Authigenic pyrite from the Laptev Sea continental slope: the impact of methane seepage activity
 
@@ -3218,6 +3328,42 @@ Evidence locator / 证据位置：Abstract; Materials and methods: Sample collec
 
 [Inspected source / 核查来源](https://link.springer.com/article/10.1007/s00300-024-03316-y) · `src:gcs-av-cape-dyer-water-baseline` · Habitat context / 生境背景
 
+## A PCR-Based Survey of Methane-Cycling Archaea in Methane-Soaked Subsurface Sediments of Guaymas Basin, Gulf of California
+
+瓜伊马斯盆地钻孔沉积物中的甲烷循环古菌标记分布
+
+Hinkle, J. E., Mara, P., Beaudoin, D. J., Edgcomb, V. P., & Teske, A. P. (2023). A PCR-based survey of methane-cycling archaea in methane-soaked subsurface sediments of Guaymas Basin, Gulf of California. *Microorganisms, 11*(12), Article 2956. https://doi.org/10.3390/microorganisms11122956
+
+**Study scope / 研究范围**: Eight Guaymas Basin drilling sites, Gulf of California, including cold-seep sites U1549 and U1552 and distinct axial, hydrothermal and off-axis comparison settings. The assayed horizons span 0.8–142 m below seafloor.
+
+加利福尼亚湾瓜伊马斯盆地八个钻探站，包括 U1549 和 U1552 冷泉以及不同的轴部、热液和离轴对照环境。检测层位覆盖海床以下 0.8–142 米。
+
+**Design / 研究设计**: Use general and ANME-1-targeted mcrA marker surveys to distinguish methanogen and methanotroph-affiliated sequence clusters in drilled horizons, with porewater and thermal profiles as context.
+
+使用通用及 ANME-1 靶向 mcrA 标记调查，识别钻孔层位中与产甲烷和甲烷氧化古菌相关的序列类群，结合孔隙水和温度剖面加以解释。
+
+**Finding / 发现**: Seven of eight drilling sites yielded ANME-1-affiliated mcrA sequences. Sequences from cold-seep borehole U1552B grouped in clusters 3, 7 and 9 in the study phylogeny.
+
+八个钻探站中有七个检出归入 ANME-1 的 mcrA 序列；冷泉钻孔 U1552B 的序列在研究的系统发育树中归入第 3、7 和 9 类群。
+
+**Citation limits / 引用边界**: Marker recovery and read counts are primer-dependent and do not establish cell abundance, viability, activity or process rates. Some samples were PCR-negative.
+
+标记检出和序列数受引物偏好影响，不能确定细胞丰度、存活、活性或过程速率。部分样本未能扩增。
+
+**Discussion use / 讨论用途**: Cite for depth-resolved occurrence of seep-associated methane-cycling markers and distinguish the Guaymas cold-seep boreholes from the separate Ringvent hydrothermal boreholes.
+
+可引作冷泉相关甲烷循环标记的深度分布证据，并区分瓜伊马斯冷泉钻孔与另设的 Ringvent 热液钻孔。
+
+Sampling time / 采样时间：IODP Expedition 385 aboard R/V JOIDES Resolution, 15 September–15 November 2019. JOIDES Resolution 号 IODP 第 385 航次，2019 年 9 月 15 日至 11 月 15 日。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Section 2, Sampling and mcrA gene phylogeny; Section 3, ANME-1 diversity; Table 1 and Figures 5–6.
+
+第 2 节：采样及 mcrA 系统发育；第 3 节：ANME-1 多样性；表 1 和图 5–6。
+
+[Inspected source / 核查来源](https://www.mdpi.com/2076-2607/11/12/2956) · `src:fl-guaymas-drilling-methane-cycling-archaea` · Regional comparison / 区域比较
+
 ## A comprehensive genomic catalog from global cold seeps
 
 全球冷泉 165 份宏基因组的基因与 MAG 目录
@@ -3704,6 +3850,42 @@ Evidence locator / 证据位置：Existing verified claim: Abstract; Metagenomic
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35985998) · `src:scs-global-seep-diazotroph-genomes` · Regional comparison / 区域比较
 
+## Biomarker and Isotopic Composition of Seep Carbonates Record Environmental Conditions in Two Arctic Methane Seeps
+
+Vestnesa 海脊和 Storfjordrenna 冷泉碳酸盐的地球化学指标
+
+Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
+
+**Study scope / 研究范围**: Seven carbonate specimens from seafloor and buried contexts at Vestnesa Ridge (Fram Strait) and the Storfjordrenna gas hydrate mound area (south of Svalbard).
+
+Fram 海峡 Vestnesa 海脊和斯瓦尔巴南侧 Storfjordrenna 水合物丘区海床及埋藏层位的七件碳酸盐标本。
+
+**Design / 研究设计**: Combine X-ray mineralogy and petrography with carbonate carbon and oxygen isotopes and compound-specific lipid isotopes in sampled seafloor crusts and core material.
+
+在海床结壳和岩芯材料中结合 X 射线矿物学、岩相、碳酸盐碳氧同位素及脂质单体同位素分析。
+
+**Finding / 发现**: The five seafloor specimens contained 40–75 wt% aragonite. The buried Storfjordrenna S-3 nodules were dominated by Mg-calcite (60 wt%), whereas buried Vestnesa V-4 contained 77 wt% aragonite.
+
+五件海床标本含 40–75 wt% 文石。埋藏的 Storfjordrenna S-3 结核以镁方解石为主（60 wt%），而 Vestnesa 埋藏标本 V-4 含 77 wt% 文石。
+
+**Citation limits / 引用边界**: Seven selected specimens do not establish uniform mineralogy at either seep. Isotopic and lipid patterns constrain possible formation conditions and carbon sources, not current AOM rates or the abundance of living microbes.
+
+七件选取标本不能说明任一冷泉矿物组成均一。同位素及脂质信号可约束可能的形成条件与碳源，不能测定当前的厌氧甲烷氧化速率或活体微生物丰度。
+
+**Discussion use / 讨论用途**: Use for Arctic comparisons of seafloor versus buried authigenic carbonate mineralogies while retaining sample-level context.
+
+可用于比较北极冷泉海床与埋藏自生碳酸盐的矿物组成，需保留各标本背景。
+
+Sampling time / 采样时间：2016 specimen collection, including G.O. Sars P1606 and Maria S. Merian MSM57; specimens record different formation histories, not simply the sampling year. 标本采自 2016 年，包括 G.O. Sars 号 P1606 和 Maria S. Merian 号 MSM57；标本记录不同的形成历史，并非仅反映采样年份。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Carbonate Sampling and Mineralogy and Petrography; Results, Carbonate Mineralogy, Petrography and Stable Carbon and Oxygen Isotopes; Tables 1–2.
+
+方法：碳酸盐采样及矿物学和岩相；结果：碳酸盐矿物、岩相及稳定碳氧同位素；表 1–2。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2020.570742/full) · `src:fl-vestnesa-storfjordrenna-carbonate-proxies` · Regional comparison / 区域比较
+
 ## Carbonate-hosted microbial communities are prolific and pervasive methane oxidizers at geologically diverse marine methane seep sites
 
 跨地质背景碳酸盐宿主群落的甲烷氧化
@@ -4117,6 +4299,44 @@ Evidence locator / 证据位置：Results: A microbial community fueled solely b
 结果：仅由 AOM 供能的微生物群落；方法：连续高压培养与活性分析。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/32770005) · `src:gcs-cadiz-anme-acetogenesis` · Mechanistic precedent / 机制先例
+
+## Intra-host symbiont diversity in eastern Pacific cold seep tubeworms identified by the 16S-V6 region, but undetected by the 16S-V4 region
+
+东太平洋冷泉管虫内共生体多样性：16S V4 测序与 V6 探针的检出差异
+
+Breusing, C., Franke, M., & Young, C. R. (2020). Intra-host symbiont diversity in eastern Pacific cold seep tubeworms identified by the 16S-V6 region, but undetected by the 16S-V4 region. *PLOS ONE, 15*(1), Article e0227053. https://doi.org/10.1371/journal.pone.0227053
+
+**Study scope / 研究范围**: Trophosomes of Lamellibrachia barhami and Escarpia spicata sampled at eastern Pacific cold seeps in U.S. waters and the Gulf of California.
+
+美国水域及加利福尼亚湾的东太平洋冷泉中，Lamellibrachia barhami 和 Escarpia spicata 管虫的滋养体组织。
+
+**Design / 研究设计**: Compare V4 16S amplicons from 21 L. barhami and 12 E. spicata, then assess the spatial distribution of selected phylotypes using complementary CARD-FISH in trophosome sections from five specimens.
+
+比较 21 只 L. barhami 和 12 只 E. spicata 的 16S V4 扩增子，再以互补的 CARD-FISH 在 5 只标本的滋养体切片中观察选定系统型的空间分布。
+
+**Finding / 发现**: The filtered V4 data recovered one shared symbiont OTU, while a V6-targeted tissue probe detected localized additional signals in 6 of 40 tested sections from one L. barhami specimen.
+
+过滤后的 V4 数据仅检出一个共有共生体 OTU；而 V6 区段靶向组织探针在一只 L. barhami 的 40 张受检切片中有 6 张检出局部附加信号。
+
+**Citation limits / 引用边界**: The V6 signal was localized in one L. barhami individual, not a whole-host prevalence estimate. Amplicon sequencing and CARD-FISH differed in both marker region and measurement mode, so the result is not a controlled comparison of V4 and V6 sequencing performance.
+
+V6 信号局限于一只 L. barhami 个体的局部组织，不能估计宿主层面的检出率。扩增子测序与 CARD-FISH 的标记区段和检测方式均不同，不是对 V4 和 V6 测序性能的控制比较。
+
+**Discussion use / 讨论用途**: Cite when distinguishing a single recovered marker OTU from true absence of within-host symbiont variation.
+
+用于说明单一标记 OTU 的检出不能证明宿主体内不存在共生体变异。
+
+Sampling time / 采样时间：R/V Western Flyer expeditions in 2002 and 2003; E/V Nautilus NA090 in 2017. Western Flyer 号 2002 和 2003 年航次以及 Nautilus 号 2017 年 NA090 航次。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-02.
+
+Evidence locator / 证据位置：Methods, Sample collection and DNA extraction; Results, 16S amplicon sequencing and OTU clustering and CARD-FISH; Figure 3C and Table S2.
+
+方法：采样和 DNA 提取；结果：16S 扩增子测序与 OTU 聚类及 CARD-FISH；图 3C 和表 S2。
+
+[Inspected source / 核查来源](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227053) · `src:fl-eastern-pacific-seep-tubeworm-symbiont-resolution` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA497127, MK047316–MK047348
 
 ## Mass Budget of Methylmercury in the East Siberian Sea: The Importance of Sediment Sources
 

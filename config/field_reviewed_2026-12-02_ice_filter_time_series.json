@@ -1,0 +1,27 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.1111/1462-2920.70211",
+      "slug": "utqiagvik-bottom-ice-filter-time-series",
+      "title_zh": "海冰春季藻华期间的微生物群落演替及寄生生物维持多样性的潜在作用",
+      "fields": ["arctic-prokaryotes", "polar-eukaryotes"],
+      "domains": ["Arctic prokaryotes", "Polar eukaryotes"],
+      "poles": ["Arctic"], "habitats": ["habitat:bottom-sea-ice"],
+      "methods": ["method:amplicon-sequencing", "method:microscopy"], "taxa": ["taxon:diatoms"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.70211",
+      "type": ["Coastal landfast-ice time series", "近岸固定冰时间序列研究"],
+      "scope": ["Bottom 10 cm of landfast ice near Utqiaġvik, Alaska; repeated sampling within approximately 900 m².", "阿拉斯加乌特恰格维克附近的固定冰底部 10 cm，重复采样区约为 900 m²。"],
+      "time": ["21 April–11 June 2021, about three visits per week. Separate microscopy observations were made in April 2022.", "2021 年 4 月 21 日至 6 月 11 日，每周约采样三次；2022 年 4 月另行取样作显微观察。"],
+      "design": ["Compare 16S and 18S rRNA gene amplicons from filters of melted bottom ice with chlorophyll, nutrient and light measurements across the bloom.", "对融化底冰的滤膜进行 16S 和 18S rRNA 基因扩增子测序，并与藻华不同阶段的叶绿素、营养盐和光照观测对照。"],
+      "use": ["Direct precedent for tracking bacterial and microbial eukaryote succession on bottom-ice filters. The joint pigment record helps interpret the sequencing dates.", "可作为利用底冰滤膜追踪细菌与微型真核生物演替的直接先例；同期色素记录有助于判断各测序样品所处的藻华阶段。"],
+      "limit": ["One coastal site and one sequencing season; markers describe relative community structure, not shotgun gene inventories, metabolic rates or all ice layers.", "测序限于一个近岸站点的一个季节。标记基因反映相对群落结构，不等于宏基因组功能基因清单、代谢速率或整层海冰的状况。"],
+      "accessions": ["PRJNA1108783"],
+      "findings": [
+        {"id":"bloom-phase-clusters","object":"habitat:bottom-sea-ice","evidence":"inferred","statement":["Community clustering separated the bacterial and archaeal marker series into early-, mid- and post-bloom groups, whereas the eukaryotic series separated into bloom and post-bloom groups.","根据标记基因群落组成聚类，原核生物样品可分为藻华早期、中期和藻华后三组，真核生物样品则分为藻华期与藻华后两组。"],"basis":["Cluster assignments and ordinations from the two marker datasets; group number is an analytical result, not a universal count of ecological stages.","结论来自两套标记基因数据的聚类与排序；组数是该数据集的分析结果，并不代表普适的生态阶段数。"],"locator":["Methods §§2.1–2.3; Results, Fig. 2a–b and caption.","方法第 2.1–2.3 节；结果图 2a、2b 及图注。"]},
+        {"id":"ice-pigment-peak","object":"habitat:bottom-sea-ice","evidence":"reported","statement":["Bottom-ice chlorophyll a reached its observed maximum of 46.6 mg m⁻² on 8 May 2021.","2021 年 5 月 8 日，底冰叶绿素 a 的实测值达到该时间序列的峰值 46.6 mg m⁻²。"],"basis":["Areal pigment measurements from the biological ice section, not a rate of primary production.","基于生物样品冰段的单位面积色素测量，并非初级生产速率。"],"locator":["Methods §2.1; Results, Fig. 1a and accompanying text.","方法第 2.1 节；结果图 1a 及相应正文。"]}
+      ]
+    }
+  ]
+}

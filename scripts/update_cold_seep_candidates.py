@@ -18,6 +18,8 @@ import urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+from citation_utils import discovery_citation_records
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUTPUT = DATA / "cold_seep_candidates.json"
@@ -168,6 +170,12 @@ def finalize_inventory(payload: dict) -> dict:
             continue
         spec = specs.get(item.get("doi"))
         if spec:
+            corrected = metadata.get(item["doi"], {})
+            if corrected.get("metadata_verification_url") and corrected.get("author") and all(a.get("family") for a in corrected["author"]):
+                item["authors"] = [" ".join(filter(None, (a.get("given"), a["family"]))) for a in corrected["author"]]
+                item["author_records"] = [{"firstName": a.get("given", ""), "lastName": a["family"]} for a in corrected["author"]]
+            if item["doi"] in overrides.get("reviewed_priorities", {}):
+                item["priority"] = overrides["reviewed_priorities"][item["doi"]]
             item["compartments"] = spec["compartments"]
             item["topics"] = spec["topics"]
             item["sites"] = spec["sites"]
@@ -272,6 +280,7 @@ def add_inspected_supplements(payload: dict) -> dict:
     metadata = read_data("cold_seep_metadata.json", {"records": {}, "errors": {}})
     international = read_data("global_cold_seep_metadata.json", {"records": {}})["records"]
     international_candidates = {c["doi"]: c for c in read_data("global_cold_seep_candidates.json", {"candidates": []})["candidates"]}
+    discovery = None
     run_at = datetime.now(timezone.utc).isoformat()
     for doi in dois:
         if doi in known:
@@ -281,9 +290,23 @@ def add_inspected_supplements(payload: dict) -> dict:
         record = cached.get("record") or international_candidates.get(doi, {})
         csl = cached.get("csl") or metadata["records"].get(doi) or international.get(doi)
         if not csl:
+            if discovery is None:
+                fields = read_data("field_library.json", {})
+                candidates = {r["doi"]: r for r in fields.get("records", []) if r.get("crossref_resolved")}
+                requested = (set(dois) - known) & candidates.keys()
+                date_key = date.fromisoformat(fields["as_of"]).isoformat() if fields else ""
+                discovery = discovery_citation_records(ROOT / ".research-cache" / "field-library" / date_key, requested) if requested else {}
+                for key, citation in discovery.items():
+                    citation.update(URL=f"https://doi.org/{key}")
+                # Reuse the stated first publication day, not issue assignment.
+            csl = discovery.get(doi)
+            record = record or candidates.get(doi, {})
+        if not csl:
             req = urllib.request.Request("https://doi.org/" + doi, headers={"Accept": "application/vnd.citationstyles.csl+json", "User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=45) as response:
                 csl = json.load(response)
+        if csl["DOI"].lower() != doi or csl.get("type") != "journal-article" or csl.get("update-to") or csl.get("updated-by"):
+            raise ValueError(f"Unresolved journal version for supplementary DOI: {doi}")
         dates = [value.get("date-parts", [[]])[0] for key, value in csl.items() if key in {"issued", "published", "published-online", "published-print"}]
         parts = min((p for p in dates if p), default=[])
         publication = record.get("firstPublicationDate") or record.get("publication_date") or "-".join(str(part).zfill(2) if i else str(part) for i, part in enumerate(parts))

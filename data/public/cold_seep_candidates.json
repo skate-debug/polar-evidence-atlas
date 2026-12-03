@@ -360,6 +360,84 @@
       "last_seen_at": "2026-10-13T02:52:28.834675+00:00"
     },
     {
+      "id": "seep-candidate:10-1128-spectrum-01632-26",
+      "doi": "10.1128/spectrum.01632-26",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Diversity and distribution of potential polyethylene terephthalate and polypropylene plastic-degrading bacteria communities in deep-sea cold-seep ecosystems",
+      "publication_date": "2026-10-07",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yongji Huang",
+        "Jingchun Feng",
+        "Qixuan Wu",
+        "Yingli Zhou",
+        "Si Zhang",
+        "Bingchuan Tian",
+        "Yechen Miao"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yongji",
+          "lastName": "Huang"
+        },
+        {
+          "firstName": "Jingchun",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Qixuan",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Yingli",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Si",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Bingchuan",
+          "lastName": "Tian"
+        },
+        {
+          "firstName": "Yechen",
+          "lastName": "Miao"
+        }
+      ],
+      "journal": "Microbiology Spectrum",
+      "volume": "14",
+      "issue": "11",
+      "pages": "",
+      "pmid": "42841636",
+      "pmcid": "PMC13729202",
+      "url": "https://doi.org/10.1128/spectrum.01632-26",
+      "compartments": [
+        "water-column",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "community",
+        "disturbance",
+        "geochemistry"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-03T02:21:46.939535+00:00",
+      "last_seen_at": "2026-12-03T02:21:46.939535+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-gca-2026-10-006",
       "doi": "10.1016/j.gca.2026.10.006",
       "collection": "scs-cold-seeps",
@@ -11609,6 +11687,71 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-3389-fmicb-2025-1533506",
+      "doi": "10.3389/fmicb.2025.1533506",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Comparative metagenomic analysis reveals the adaptive evolutionary traits of siboglinid tubeworm symbionts",
+      "publication_date": "2025-04-17",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Jinyi Liu",
+        "Yingli Zhou",
+        "Jingchun Feng",
+        "Chaofeng Cai",
+        "Si Zhang"
+      ],
+      "author_records": [
+        {
+          "firstName": "Jinyi",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Yingli",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Jingchun",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Chaofeng",
+          "lastName": "Cai"
+        },
+        {
+          "firstName": "Si",
+          "lastName": "Zhang"
+        }
+      ],
+      "journal": "Frontiers in Microbiology",
+      "volume": "16",
+      "issue": "",
+      "pages": "",
+      "pmid": "40313410",
+      "pmcid": "PMC12045306",
+      "url": "https://doi.org/10.3389/fmicb.2025.1533506",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "genomes",
+        "symbioses"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-03T02:21:46.939535+00:00",
+      "last_seen_at": "2026-12-03T02:21:46.939535+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-apenergy-2025-125482",
@@ -25425,22 +25568,15 @@
       "title": "Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an Ocean Bottom Seismometer (OBS)",
       "authors": [
         "Bin Liu",
-        "",
         "JianYu Huang",
         "WenBin Jiang",
         "WeiWei Wang",
-        "Li Yang",
-        "",
-        ""
+        "Li Yang"
       ],
       "author_records": [
         {
           "firstName": "Bin",
           "lastName": "Liu"
-        },
-        {
-          "firstName": "",
-          "lastName": ""
         },
         {
           "firstName": "JianYu",
@@ -25457,14 +25593,6 @@
         {
           "firstName": "Li",
           "lastName": "Yang"
-        },
-        {
-          "firstName": "",
-          "lastName": ""
-        },
-        {
-          "firstName": "",
-          "lastName": ""
         }
       ],
       "journal": "Earth and Planetary Physics",
@@ -25478,13 +25606,19 @@
       "pmcid": "",
       "publication_date_precision": "year",
       "url": "https://doi.org/10.26464/epp2023073",
-      "compartments": [],
-      "topics": [],
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "methods",
+        "methane",
+        "geochemistry"
+      ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:Haima cold seep"
       ],
@@ -27409,6 +27543,71 @@
       "last_seen_at": "2026-10-13T04:24:28.324104+00:00"
     },
     {
+      "id": "seep-candidate:10-3389-feart-2022-1003510",
+      "doi": "10.3389/feart.2022.1003510",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Geochemical implications for gas hydrate occurrence and seepage at Sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea",
+      "publication_date": "2022-09-23",
+      "publication_date_precision": "day",
+      "year": 2022,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yinghan Lu",
+        "Hailin Yang",
+        "Hailong Lu",
+        "Yunxin Fang",
+        "Zenggui Kuang"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yinghan",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Hailin",
+          "lastName": "Yang"
+        },
+        {
+          "firstName": "Hailong",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Yunxin",
+          "lastName": "Fang"
+        },
+        {
+          "firstName": "Zenggui",
+          "lastName": "Kuang"
+        }
+      ],
+      "journal": "Frontiers in Earth Science",
+      "volume": "10",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/feart.2022.1003510",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "qiongdongnan"
+      ],
+      "priority": "context",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-03T02:21:46.939535+00:00",
+      "last_seen_at": "2026-12-03T02:21:46.939535+00:00"
+    },
+    {
       "id": "seep-candidate:10-1002-mlf2-12038",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -28362,19 +28561,17 @@
       "pmcid": "",
       "url": "https://doi.org/10.3389/fmars.2022.920327",
       "compartments": [
-        "symbiosis"
+        "interface"
       ],
       "topics": [
         "community",
-        "genomes",
-        "geochemistry",
-        "methods"
+        "genomes"
       ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:Haima cold seep"
       ],
@@ -29080,16 +29277,17 @@
       "pmid": "36761443",
       "pmcid": "PMC9848918",
       "url": "https://doi.org/10.3897/zookeys.1099.76479",
-      "compartments": [],
+      "compartments": [
+        "interface"
+      ],
       "topics": [
-        "cultivation",
-        "methods"
+        "community"
       ],
       "sites": [
-        "regional"
+        "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -29404,21 +29602,105 @@
         "water-column"
       ],
       "topics": [
-        "methane",
-        "cultivation",
-        "geochemistry"
+        "community"
       ],
       "sites": [
         "site-f"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:South China Sea cold seep"
       ],
       "discovery_source": "Crossref publisher-deposited metadata",
       "first_discovered_at": "2026-10-13T02:52:28.834675+00:00",
       "last_seen_at": "2026-10-13T02:52:28.834675+00:00"
+    },
+    {
+      "id": "seep-candidate:10-3389-fmars-2022-858860",
+      "doi": "10.3389/fmars.2022.858860",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea",
+      "publication_date": "2022-03-29",
+      "publication_date_precision": "day",
+      "year": 2022,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Meng Jin",
+        "Dong Feng",
+        "Kangjun Huang",
+        "Shanggui Gong",
+        "Min Luo",
+        "Jörn Peckmann",
+        "Xudong Wang",
+        "Yu Hu",
+        "Duofu Chen"
+      ],
+      "author_records": [
+        {
+          "firstName": "Meng",
+          "lastName": "Jin"
+        },
+        {
+          "firstName": "Dong",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Kangjun",
+          "lastName": "Huang"
+        },
+        {
+          "firstName": "Shanggui",
+          "lastName": "Gong"
+        },
+        {
+          "firstName": "Min",
+          "lastName": "Luo"
+        },
+        {
+          "firstName": "Jörn",
+          "lastName": "Peckmann"
+        },
+        {
+          "firstName": "Xudong",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Yu",
+          "lastName": "Hu"
+        },
+        {
+          "firstName": "Duofu",
+          "lastName": "Chen"
+        }
+      ],
+      "journal": "Frontiers in Marine Science",
+      "volume": "9",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fmars.2022.858860",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane",
+        "carbon"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "context",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-03T02:21:46.939535+00:00",
+      "last_seen_at": "2026-12-03T02:21:46.939535+00:00"
     },
     {
       "id": "seep-candidate:10-3389-fmars-2022-831286",
@@ -29619,17 +29901,16 @@
       "pmcid": "PMC8892766",
       "url": "https://doi.org/10.1186/s12864-022-08407-w",
       "compartments": [
-        "symbiosis"
+        "interface"
       ],
       "topics": [
-        "genomes",
-        "phosphorus"
+        "community"
       ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_haima"
       ],
@@ -33072,17 +33353,17 @@
       "pmid": "34188831",
       "pmcid": "PMC8216942",
       "url": "https://doi.org/10.1002/ece3.7582",
-      "compartments": [],
+      "compartments": [
+        "interface"
+      ],
       "topics": [
-        "genomes",
-        "methane",
-        "phosphorus"
+        "genomes"
       ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_haima"
       ],
@@ -33947,19 +34228,18 @@
       "pmcid": "",
       "url": "https://doi.org/10.3390/min10121135",
       "compartments": [
-        "sediment",
         "carbonate"
       ],
       "topics": [
+        "geochemistry",
         "methane",
-        "sulfur",
-        "geochemistry"
+        "carbon"
       ],
       "sites": [
         "qiongdongnan"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:South China Sea cold seep"
       ],

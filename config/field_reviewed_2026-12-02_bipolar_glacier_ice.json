@@ -1,0 +1,25 @@
+{
+  "reviewed_at": "2026-12-02",
+  "papers": [
+    {
+      "doi": "10.1093/ismeco/ycag105",
+      "slug": "white-johnsons-near-surface-glacier-ice",
+      "title_zh": "两极近表层冰川冰中的微生物生态系统：光合作用与化能无机自养的证据",
+      "fields": ["arctic-prokaryotes", "antarctic-prokaryotes"],
+      "domains": ["Arctic prokaryotes", "Antarctic prokaryotes"], "poles": ["Arctic","Antarctic"],
+      "habitats": ["habitat:glacial-ice"], "methods": ["method:shotgun-metagenomics", "method:metatranscriptomics"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13184969.1/PMC13184969.1.pdf",
+      "type": ["Bipolar comparison of microbial communities inside near-surface glacier ice", "两极近表层冰川冰内部微生物群落比较"],
+      "scope": ["White Glacier, Axel Heiberg Island, Nunavut (0.7–0.9 m subsection), and Johnsons Glacier, Livingston Island, Antarctica (1.0–1.2 m subsection). Neither site is sea ice.", "加拿大努纳武特地区阿克塞尔海伯格岛怀特冰川（0.7–0.9 m 冰段），以及南极利文斯顿岛约翰逊斯冰川（1.0–1.2 m 冰段）。两处均为冰川冰，并非海冰。"],
+      "time": ["White Glacier field visits in July 2022 and July 2023; Johnsons Glacier in February 2023.", "怀特冰川的现场调查在 2022 年及 2023 年 7 月进行，约翰逊斯冰川的调查在 2023 年 2 月进行。"],
+      "design": ["Compare DNA inventories and reconstructed genomes from both glaciers; evaluate transcript evidence separately for White Glacier.", "比较两处冰川的 DNA 序列及重建基因组；怀特冰川另有转录本证据，单独评估。"],
+      "use": ["Cite for comparing genetic potential in glacier ice at both poles and for site-specific evidence of photosystem transcription at White Glacier.", "适用于比较两极冰川冰的遗传功能潜力，以及说明怀特冰川光系统相关基因的转录证据。"],
+      "limit": ["Two near-surface sections do not represent either ice sheet or marine sea ice. Transcript abundance does not measure carbon fixation rates; do not transfer the White Glacier expression result to Johnsons Glacier.", "两个近表层冰段不能代表整个冰盖或海冰。转录本丰度不是碳固定速率；不可将怀特冰川的表达结果套用于约翰逊斯冰川。"],
+      "findings": [
+        {"id":"genome-recovery","object":"method:shotgun-metagenomics","evidence":"reported","statement":["Of 30 metagenome-assembled genomes, 13 came from White Glacier and 17 from Johnsons Glacier. Five of the White Glacier genomes were assigned to Cyanobacteriota.","研究重建了 30 个宏基因组组装基因组，其中怀特冰川 13 个、约翰逊斯冰川 17 个；怀特冰川中有 5 个归入蓝细菌门。"],"basis":["Genome recovery and taxonomic assignment from the two sequenced ice sections; not a census of all resident species.","基于两处冰段的基因组重建与分类，不等于当地全部物种的数量。"],"locator":["Materials and methods, sampling and sequence analysis; Results/discussion, first subsection, Table 1 and Fig. 3.","材料与方法中的采样及序列分析；结果与讨论第一小节，表 1、图 3。"]},
+        {"id":"photosystem-transcripts","object":"method:metatranscriptomics","evidence":"reported","statement":["At White Glacier, transcripts for the two photosystem markers psaA and psbA together accounted for 3.5% of reads in the transcript dataset; the authors assigned nearly all of these to Cyanobacteriota.","在怀特冰川的转录本数据中，光系统标记基因 psaA 与 psbA 合计占读段的 3.5%，作者将其中几乎所有读段归于蓝细菌门。"],"basis":["Site-specific RNA read abundance and taxonomic assignment, distinct from pathway annotations in DNA.","该站点的 RNA 读段丰度和分类归属，不同于基于 DNA 的通路注释。"],"locator":["Results/discussion, photo- and autotrophic metabolisms subsection, Figs. 4–5.","结果与讨论中关于光能代谢与自养代谢的小节，图 4–5。"]}
+      ]
+    }
+  ]
+}

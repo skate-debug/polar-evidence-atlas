@@ -40146,6 +40146,68 @@
       "relation": {},
       "article-number": "e01539-21"
     },
+    "10.1128/spectrum.01632-26": {
+      "DOI": "10.1128/spectrum.01632-26",
+      "title": [
+        "Diversity and distribution of potential polyethylene terephthalate and polypropylene plastic-degrading bacteria communities in deep-sea cold-seep ecosystems"
+      ],
+      "container-title": [
+        "Microbiology Spectrum"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            3
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "11",
+      "article-number": "e01632-26",
+      "author": [
+        {
+          "family": "Huang",
+          "given": "Yongji"
+        },
+        {
+          "family": "Feng",
+          "given": "Jingchun"
+        },
+        {
+          "family": "Wu",
+          "given": "Qixuan"
+        },
+        {
+          "family": "Zhou",
+          "given": "Yingli"
+        },
+        {
+          "family": "Zhang",
+          "given": "Si"
+        },
+        {
+          "family": "Tian",
+          "given": "Bingchuan"
+        },
+        {
+          "family": "Miao",
+          "given": "Yechen"
+        }
+      ],
+      "URL": "https://doi.org/10.1128/spectrum.01632-26"
+    },
     "10.1128/spectrum.01978-22": {
       "publisher": "American Society for Microbiology",
       "issue": "2",
@@ -46404,97 +46466,24 @@
       "volume": "7",
       "author": [
         {
-          "given": "Bin",
           "family": "Liu",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
+          "given": "Bin"
         },
         {
-          "name": "Guangzhou Marine Geological Survey, Guangzhou 511458, China",
-          "sequence": "first",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "given": "JianYu",
           "family": "Huang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
+          "given": "JianYu"
         },
         {
-          "given": "WenBin",
           "family": "Jiang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
+          "given": "WenBin"
         },
         {
-          "given": "WeiWei",
           "family": "Wang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
+          "given": "WeiWei"
         },
         {
-          "given": "Li",
           "family": "Yang",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangzhou 511458, China",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
-        },
-        {
-          "name": "National Engineering Research Center for Gas Hydrate Exploration and Development, Guangzhou 511458, China",
-          "sequence": "additional",
-          "affiliation": [],
-          "role": [
-            {
-              "role": "author",
-              "vocabulary": "crossref"
-            }
-          ]
+          "given": "Li"
         }
       ],
       "container-title": [
@@ -46506,7 +46495,9 @@
             2023
           ]
         ]
-      }
+      },
+      "metadata_verification_url": "https://eppcgs.org/en/article/doi/10.26464/epp2023073",
+      "metadata_verification_basis": "Five-person publisher byline; the three additional organization entries in the DOI deposit are affiliations, not authors. The journal cites J. Y., W. B., and W. W. for the middle three authors."
     },
     "10.31035/cg2025196": {
       "publisher": "China Geology",
@@ -46560,6 +46551,59 @@
       "relation": {},
       "metadata_verification_url": "http://chinageology.cgs.cn/en/article/doi/10.31035/cg2025196",
       "metadata_verification_basis": "Publisher HTML and open-access PDF inspected. Authors are Zheng Su, Yi-fan Wu, and Neng-you Wu; pages are 456-467; available online 25 February 2026. Crossref author and page fields were malformed and are not used."
+    },
+    "10.3389/feart.2022.1003510": {
+      "DOI": "10.3389/feart.2022.1003510",
+      "title": [
+        "Geochemical implications for gas hydrate occurrence and seepage at Sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea"
+      ],
+      "container-title": [
+        "Frontiers in Earth Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            9,
+            23
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            9,
+            23
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "10",
+      "article-number": "1003510",
+      "author": [
+        {
+          "family": "Lu",
+          "given": "Yinghan"
+        },
+        {
+          "family": "Yang",
+          "given": "Hailin"
+        },
+        {
+          "family": "Lu",
+          "given": "Hailong"
+        },
+        {
+          "family": "Fang",
+          "given": "Yunxin"
+        },
+        {
+          "family": "Kuang",
+          "given": "Zenggui"
+        }
+      ],
+      "URL": "https://doi.org/10.3389/feart.2022.1003510"
     },
     "10.3389/feart.2022.1014976": {
       "DOI": "10.3389/feart.2022.1014976",
@@ -47577,6 +47621,75 @@
         ]
       },
       "article-number": "849449"
+    },
+    "10.3389/fmars.2022.858860": {
+      "DOI": "10.3389/fmars.2022.858860",
+      "title": [
+        "Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea"
+      ],
+      "container-title": [
+        "Frontiers in Marine Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            29
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "9",
+      "article-number": "858860",
+      "author": [
+        {
+          "family": "Jin",
+          "given": "Meng"
+        },
+        {
+          "family": "Feng",
+          "given": "Dong"
+        },
+        {
+          "family": "Huang",
+          "given": "Kangjun"
+        },
+        {
+          "family": "Gong",
+          "given": "Shanggui"
+        },
+        {
+          "family": "Luo",
+          "given": "Min"
+        },
+        {
+          "family": "Peckmann",
+          "given": "Jörn"
+        },
+        {
+          "family": "Wang",
+          "given": "Xudong"
+        },
+        {
+          "family": "Hu",
+          "given": "Yu"
+        },
+        {
+          "family": "Chen",
+          "given": "Duofu"
+        }
+      ],
+      "URL": "https://doi.org/10.3389/fmars.2022.858860"
     },
     "10.3389/fmars.2022.889022": {
       "DOI": "10.3389/fmars.2022.889022",
@@ -51165,6 +51278,119 @@
       "URL": "http://dx.doi.org/10.3389/fmicb.2024.1287147",
       "relation": {},
       "article-number": "1287147"
+    },
+    "10.3389/fmicb.2025.1533506": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                17
+              ]
+            ],
+            "date-time": "2025-04-17T00:00:00Z",
+            "timestamp": 1744848000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2025.1533506",
+      "type": "journal-article",
+      "title": [
+        "Comparative metagenomic analysis reveals the adaptive evolutionary traits of siboglinid tubeworm symbionts"
+      ],
+      "volume": "16",
+      "author": [
+        {
+          "given": "Jinyi",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yingli",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jingchun",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaofeng",
+          "family": "Cai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Si",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            17
+          ]
+        ]
+      },
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            17
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/fmicb.2025.1533506",
+      "relation": {},
+      "article-number": "1533506"
     },
     "10.3389/fmicb.2025.1687453": {
       "publisher": "Frontiers Media SA",
