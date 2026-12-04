@@ -53413,6 +53413,179 @@
         ]
       }
     },
+    "10.3390/jmse14201914": {
+      "publisher": "MDPI AG",
+      "issue": "20",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2026-10-14T00:00:00Z",
+            "timestamp": 1791936000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2026-10-14T00:00:00Z",
+            "timestamp": 1791936000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/jmse14201914",
+      "type": "journal-article",
+      "page": "1914",
+      "title": "In Situ Observations Reveal That Internal Solitary Waves Promote Methane Release from the Seabed on the Northern Slope of the South China Sea",
+      "volume": "14",
+      "author": [
+        {
+          "given": "Chunsheng",
+          "family": "Ji",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6262-560X",
+          "authenticated-orcid": false,
+          "given": "Zhuangcai",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yonggang",
+          "family": "Jia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            },
+            {
+              "name": "Shandong Provincial Key Laboratory of Marine Environment and Geological Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tian",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            },
+            {
+              "name": "Shandong Provincial Key Laboratory of Marine Environment and Geological Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2615-5249",
+          "authenticated-orcid": false,
+          "given": "Pibo",
+          "family": "Su",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sheng",
+          "family": "Yuan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ]
+      },
+      "container-title": "Journal of Marine Science and Engineering",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/jmse14201914",
+      "relation": {}
+    },
     "10.3390/jmse14212012": {
       "publisher": "MDPI AG",
       "issue": "21",
@@ -58915,6 +59088,157 @@
       },
       "URL": "http://dx.doi.org/10.59717/j.xinn-geo.2024.100123",
       "relation": {}
+    },
+    "10.59717/j.xinn-geo.2026.100192": {
+      "publisher": "Innovation Press Co., Limited",
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "DOI": "10.59717/j.xinn-geo.2026.100192",
+      "type": "journal-article",
+      "page": "100192",
+      "title": "In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea",
+      "volume": "4",
+      "author": [
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Lian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiangbin",
+          "family": "Ran",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huan",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "The Innovation Geoscience"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.59717/j.xinn-geo.2026.100192",
+      "relation": {},
+      "article-number": "100192"
     },
     "10.6620/zs.2023.62-26": {
       "DOI": "10.6620/ZS.2023.62-26",

@@ -1,0 +1,156 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.59717/j.xinn-geo.2026.100192", "slug": "formosa-ridge-methane-flux-partition",
+      "title_zh": "南海福尔摩沙海脊 F 站活跃冷泉的甲烷浓度与通量分配",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:south-china-sea", "region:site-f-seep"], "compartments": ["bottom-water", "sediment", "interface"],
+      "topics": ["methane", "geochemistry", "methods"], "sites": ["site-f"],
+      "habitats": ["habitat:seep-bottom-water", "habitat:seep-sediment", "habitat:seep-interface"],
+      "methods": ["method:in-situ-monitoring", "method:geochemistry", "method:hydrodynamic-modeling"],
+      "processes": ["process:aerobic-methane-oxidation"],
+      "bibliographic_overrides": {"title": "In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea", "article-number": "100192"},
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.researchgate.net/publication/399695272_iIn_situ_observations_of_methane_dynamics_in_an_active_cold_seep_of_the_Formosa_Ridge_the_South_China_Sea",
+      "first_publication_date": "2026-01-01", "date_evidence_url": "https://doi.org/10.59717/j.xinn-geo.2026.100192",
+      "type": ["Repeated ROV surveys and a site-scale steady-state methane budget", "多航次 ROV 调查及站点尺度稳态甲烷收支模型"],
+      "scope": ["Active vent and surrounding habitats at Site F on the Formosa Ridge, northeastern South China Sea. Water measurements above different habitats and six sediment push cores represent distinct sampling media.", "南海东北部福尔摩沙海脊 F 站活跃喷口及周边生境。不同生境上方的水体观测与六根沉积物短岩芯属于不同采样介质。"],
+      "time": ["Discrete surveys in 2017, 2018 and 2020, not a continuous three-year record.", "2017、2018 和 2020 年的离散航次调查，并非三年连续观测。"],
+      "design": ["Measure near-bottom methane and hydrography, compare sediment porewaters, then partition modeled methane removal among advection, diffusion and oxidation under alternative parameter sets.", "测量近底甲烷及水文，比较沉积物孔隙水，再用不同参数组合模拟平流、扩散与氧化对甲烷去除的贡献。"],
+      "use": ["Cite for separating the direct vent concentration signal from modeled methane export, and for matching water and sediment compartments in cold-seep discussion.", "可引用喷口甲烷浓度实测与模型输运量之间的区别，并用于讨论冷泉水体与沉积物的分区比较。"],
+      "limit": ["The oxidation term depends on assumed rates. These results are for near-seafloor survey conditions and a modeled box, not a measured microbial rate, a continuous seep flux or sea–air emission.", "氧化项依赖设定的速率。结果限于近底观测条件及模型箱体，不是微生物实测速率、连续渗漏通量或海气排放。"],
+      "findings": [
+        {"id": "site-f-active-vent-methane", "object": "habitat:seep-bottom-water", "evidence": "reported",
+         "statement": ["Cruise-specific maxima at the active vent ranged from 6.87 to 55.9 µM dissolved methane. Methane generally decreased away from the vent.", "各航次活跃喷口的溶解甲烷最高值为 6.87—55.9 µM，浓度总体随离开喷口而下降。"],
+         "basis": ["ROV sensor observations at the seep and along spatial transects; the range describes maxima rather than every sampled value.", "ROV 在冷泉及空间断面上的传感器观测；范围指各航次最高值，并非全部样品的范围。"],
+         "locator": ["Materials and methods, in situ measurements; Results, Venting fluids from the active seepage and spatial contrast, Table 1 and Figures 3–4.", "材料与方法：原位测量；结果：活跃冷泉喷口流体及空间对比，表 1 和图 3—4。"]},
+        {"id": "site-f-methane-advection-box", "object": "habitat:seep-interface", "evidence": "modeled",
+         "statement": ["Baseline runs estimated 0.53–3.23 mol CH₄ m⁻² d⁻¹ at the active seep. Horizontal advection was the largest modeled sink from the near-seep box in all three survey years; the modeled aerobic oxidation contribution averaged below 10%.", "基准模型估算活跃冷泉通量为 0.53—3.23 mol CH₄ m⁻² d⁻¹。三个航次年份的箱体模型均显示水平平流是最大去除项；模拟有氧氧化的平均贡献不足 10%。"],
+         "basis": ["Steady-state budget and sensitivity tests constrained by field measurements; advection out of the box is not atmospheric emission.", "由实测数据约束的稳态收支及敏感性检验；平流离开箱体不等于向大气排放。"],
+         "locator": ["Results, Methane emission and flux of the active seep, Table 2 and Figure 5A–B; Discussion, transport and oxidation comparison.", "结果：活跃冷泉甲烷排放与通量，表 2、图 5A—B；讨论：输运与氧化对比。"]}
+      ]
+    },
+    {
+      "doi": "10.3390/jmse14201914", "slug": "shenhu-nearbottom-wave-methane",
+      "title_zh": "南海神狐峡谷内孤立波与近底层溶解甲烷信号",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:south-china-sea", "region:shenhu"], "compartments": ["bottom-water", "sediment", "interface"],
+      "topics": ["methane", "geochemistry", "methods"], "sites": ["shenhu"],
+      "habitats": ["habitat:seep-bottom-water", "habitat:hydrate-bearing-sediment"],
+      "methods": ["method:in-situ-monitoring", "method:geochemistry", "method:hydrodynamic-modeling"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.mdpi.com/2077-1312/14/20/1914",
+      "first_publication_date": "2026-10-14", "date_evidence_url": "https://www.mdpi.com/2077-1312/14/20/1914",
+      "type": ["Hydrate-margin process context: near-bed waves, pressure and methane", "水合物陆缘过程对照：近底波动、压力及甲烷"],
+      "scope": ["Site SH1 on a Shenhu Canyons ridge at about 655 m water depth. Bottom-boundary instruments monitored pressure, currents and dissolved methane, and a shallow core provided porewater context.", "神狐峡谷脊部 SH1 站，水深约 655 米。底边界层仪器监测压力、流速及溶解甲烷，浅层短岩芯提供孔隙水背景。"],
+      "time": ["20 August–3 September 2020, one 14-day deployment.", "2020 年 8 月 20 日至 9 月 3 日，连续布放 14 天。"],
+      "design": ["Identify internal solitary waves in current profiles; compare baseline-removed pressure and methane signals during events, and model sediment pressure responses.", "从流速剖面识别内孤立波，比较事件期间去除背景后的压力与甲烷信号，并模拟沉积物压力响应。"],
+      "use": ["Cite as physical context for sub-daily variability when interpreting water samples at SCS hydrate or seep margins.", "可作为解释南海水合物或冷泉陆缘水样日内波动的物理背景。"],
+      "limit": ["The original unfiltered time series did not have a significant wave correlation. A single station with few episodes cannot separate transport from local release or determine a general methane flux. No community or oxidation assay was conducted.", "未滤波原始序列中未发现显著波动相关；单站少量事件无法区分输运与局地释放，也不能确定普遍甲烷通量。研究未进行群落或氧化速率测定。"],
+      "findings": [
+        {"id": "shenhu-wave-filtered-methane", "object": "habitat:seep-bottom-water", "evidence": "inferred",
+         "statement": ["Across the 11 event windows, bottom pressure perturbations were −80 to −472 Pa and dissolved methane perturbations were +0.01 to +0.22 nmol L⁻¹ after baseline filtering. Methane peaks did not correspond one-to-one with individual waves.", "11 个事件窗口内，去除背景后底层压力扰动为 −80 至 −472 Pa，溶解甲烷扰动为 +0.01 至 +0.22 nmol L⁻¹；甲烷峰与单个波不一一对应。"],
+         "basis": ["Filtered sensor anomalies compared with acoustic-current observations, not an areal methane flux measurement.", "滤波后的传感器异常值与声学流速观测对照，并非单位面积甲烷通量实测。"],
+         "locator": ["Methods, deployment at SH1 and signal processing; Results and Discussion §3.1, Figures 4–6 and Table 2.", "方法：SH1 布放及信号处理；结果与讨论第 3.1 节，图 4—6、表 2。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2023.1068916", "slug": "site-f-mapped-macrofauna",
+      "title_zh": "南海 F 站冷泉底栖大型动物斑块及甲烷利用估算",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep eukaryotes", "Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:south-china-sea", "region:site-f-seep"], "compartments": ["interface", "bottom-water"],
+      "topics": ["community", "methane"], "sites": ["site-f"], "habitats": ["habitat:seep-interface", "habitat:seep-bottom-water"],
+      "methods": ["method:in-situ-monitoring", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1068916/full",
+      "type": ["Image mosaic and physical-grab comparison of cold-seep macrofauna", "冷泉大型动物的图像拼接与抓斗实物对照"],
+      "scope": ["Site F, Formosa Ridge. A 20,000 m² image mosaic and later targeted grabs describe the seep community and local near-bed methane and oxygen.", "福尔摩沙海脊 F 站。以 20,000 平方米海底影像拼图及后续定点抓斗描述冷泉群落，并配合局地近底甲烷与氧观测。"],
+      "time": ["RV Kexue photographic survey in 2016 and targeted grab/environmental observations in 2020.", "科学号 2016 年开展摄影调查，2020 年进行定点抓斗及环境观测。"],
+      "design": ["Map dominant fauna from imagery, cross-check with physical specimens, and estimate methane consumption for dominant animals using body mass and published assumptions.", "从影像绘制优势动物分布，并与实物样品核对，再基于体重与已发表假设估算优势动物甲烷消耗。"],
+      "use": ["Cite for the metre-to-site-scale heterogeneity of fauna in Site F and to separate animal-patch estimates from sediment and water-column measurements.", "可引用 F 站从米尺度到站点尺度的动物斑块差异，并将动物斑块的估算值同沉积物及水柱实测区分。"],
+      "limit": ["Images have taxon-specific visibility, and different-year sampling modes are not a repeated identical census. Methane-consumption values are scaled estimates, not direct oxidation or symbiont assays.", "影像的分类分辨率因类群而异，不同年份的采样方式并不是同样方法的重复普查。甲烷消耗量是尺度外推，并非甲烷氧化或宿主共生体的直接测定。"],
+      "findings": [
+        {"id": "site-f-mosaic-taxa", "object": "habitat:seep-interface", "evidence": "reported",
+         "statement": ["The combined mosaic and grab inventory contained 41 species or higher taxonomic categories; 34 assignments reached species or genus. Mussel Gigantidas platifrons density peaked in northern patches, whereas squat lobster Shinkaia crosnieri peaked in southern patches.", "影像和抓斗合计记录 41 个物种或较高阶元，其中 34 个鉴定到种或属。平顶巨型贻贝 Gigantidas platifrons 密度峰主要在北部斑块，深海铠甲虾 Shinkaia crosnieri 则在南部斑块。"],
+         "basis": ["Counts across two observation modes and spatial density maps for the dominant fauna.", "两种观测方式合并的分类记录及优势动物密度分布图。"],
+         "locator": ["Methods §§2.1–2.2; Results §3.2, Figures 2–4.", "方法第 2.1—2.2 节；结果第 3.2 节，图 2—4。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2023.1147751", "slug": "nw-scs-q6-paleo-seep-sulfur",
+      "title_zh": "南海西北陆坡 Q6 岩芯的浊积层与古甲烷渗漏地球化学",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:south-china-sea"], "compartments": ["sediment"], "topics": ["methane", "sulfur", "geochemistry"], "sites": ["regional"],
+      "habitats": ["habitat:seep-sediment"], "methods": ["method:geochemistry"], "processes": ["process:anaerobic-methane-oxidation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1147751/full",
+      "type": ["Single-core paleo-seep assessment using lithology and sulfur–carbon chemistry", "以岩性和硫—碳地球化学评估单岩芯古冷泉活动"],
+      "scope": ["Core Q6, 2.72 m long, collected at 1,400 m water depth on the northwestern South China Sea slope. Not a modern seep-water time series.", "南海西北陆坡水深 1,400 米处的 Q6 岩芯，长 2.72 米。并非现代冷泉水体时间序列。"],
+      "time": ["Collected in April–May 2019. The dated sediments preserve a late Quaternary record extending from the last glacial maximum.", "2019 年 4—5 月采集；定年层位用于重建末次冰盛期以来的晚第四纪记录。"],
+      "design": ["Combine grain-size and element ratios with total organic carbon, carbonate and chromium-reducible sulfur. Assess candidate methane-affected horizons using the stratigraphic and earlier isotope context.", "综合粒度及元素比值、总有机碳、碳酸盐和铬还原硫指标，结合地层和此前同位素资料识别可能受甲烷影响的层位。"],
+      "use": ["Cite as a sediment-archive comparator for recognizing potential past seepage against a turbidite background.", "可作为沉积档案对照，用于区分浊积背景下可能的古甲烷渗漏层位。"],
+      "limit": ["The geochemical signature and age model do not directly measure historic AOM rate, modern activity, microbial identity or the extent of seepage beyond the core.", "地球化学特征与年代模型不直接测量历史 AOM 速率、现代活性、微生物身份或岩芯以外的渗漏范围。"],
+      "findings": [
+        {"id": "q6-sulfur-methane-proxy", "object": "process:anaerobic-methane-oxidation", "evidence": "inferred",
+         "statement": ["Chromium-reducible sulfur tracked total sulfur (R² = 0.94), and carbonate increased within pyrite-rich intervals. The authors interpreted the combined lithologic and geochemical pattern as evidence for past methane influence.", "铬还原硫与总硫变化一致（R² = 0.94），碳酸盐在富黄铁矿层位升高。作者将综合岩性与地球化学特征解释为古甲烷影响的证据。"],
+         "basis": ["Sediment chemistry and stratigraphic proxy association, not a rate assay.", "沉积化学与地层代理指标的关联，不是速率测定。"],
+         "locator": ["Materials and methods §§2.1, 2.3–2.5; Results and discussion §3.2, Figures 6–7.", "材料与方法第 2.1、2.3—2.5 节；结果与讨论第 3.2 节，图 6—7。"]}
+      ]
+    },
+    {
+      "doi": "10.1186/s12866-025-04547-7", "slug": "ulleung-chimney-smtz-communities",
+      "title_zh": "郁陵盆地气烟囱与非烟囱沉积物的硫酸盐—甲烷转换带",
+      "collection": "global-cold-seeps", "fields": ["global-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:japan-pacific-seeps"], "compartments": ["sediment"], "topics": ["community", "methane", "sulfur", "geochemistry"], "sites": ["japan-seeps"],
+      "habitats": ["habitat:hydrate-bearing-sediment"], "methods": ["method:geochemistry", "method:amplicon-sequencing"],
+      "processes": ["process:anaerobic-methane-oxidation"], "comparison_role": "regional_comparison", "accessions": ["PRJNA1219790"],
+      "bibliographic_overrides": {"issued": {"date-parts": [[2026]]}},
+      "access": "publisher_full_text_extracts", "evidence_url": "https://link.springer.com/article/10.1186/s12866-025-04547-7",
+      "first_publication_date": "2025-11-22", "date_evidence_url": "https://link.springer.com/article/10.1186/s12866-025-04547-7",
+      "type": ["Porewater and marker profiles of two gas chimneys versus a non-chimney site", "两处气烟囱与一处非气烟囱的孔隙水及标记序列剖面对比"],
+      "scope": ["Southern Ulleung Basin off the Korean Peninsula. Three sediment cores: chimney P03 and P04 and non-chimney P01. This compares hydrate-bearing subseafloor environments, not sampled open-water plumes.", "朝鲜半岛外海南郁陵盆地三根沉积物岩芯：气烟囱 P03、P04 与非烟囱 P01。比较含水合物的海底以下环境，未采集上覆水羽流。"],
+      "time": ["07GH Expedition, RV Tamhae II, 2017. First published online in 2025; assigned to journal volume 26 (2026).", "2017 年 Tamhae II 号 07GH 航次。2025 年在线首发，编入期刊第 26 卷（2026）。"],
+      "design": ["Compare sediment porewater and gas chemistry, isotopes, and 16S community composition along core depth; use reciprocal sulfate and methane gradients to place each transition.", "比较不同岩芯深度的孔隙水、气体化学、同位素和 16S 群落组成；依据硫酸盐与甲烷的相反梯度定位转换带。"],
+      "use": ["Cite as a non-SCS complement to Haima sediment records on how the depth of a methane transition varies between geological conduits and reference sediments.", "可作为海马冷泉沉积物的南海外对照，用于讨论甲烷转换层在地质通道与参照沉积物之间的深度差异。"],
+      "limit": ["One core per site does not establish a general chimney effect or an actual methane oxidation rate. Marker-inferred functions and hydrate dissociation interpretations are not direct process-rate measurements.", "每站仅一根岩芯，不能确定普遍的气烟囱效应或实际甲烷氧化速率。标记功能推断和水合物分解解释并非过程速率实测。"],
+      "findings": [
+        {"id": "ulleung-smtz-depths", "object": "habitat:hydrate-bearing-sediment", "evidence": "inferred",
+         "statement": ["The sulfate–methane transition lay near 5.3 m below seafloor in P01 and 2.3 m in P04; it was interpreted to be shallower than 0.5 m in hydrate-bearing P03.", "硫酸盐—甲烷转换带在 P01 约为海底下 5.3 米，在 P04 约为 2.3 米；含水合物的 P03 推断浅于 0.5 米。"],
+         "basis": ["Transition depth inferred from opposing measured sulfate and methane gradients; the shallow P03 boundary was not resolved directly.", "从实测硫酸盐、甲烷的相反梯度推断转换带深度；P03 的浅层界限未直接解析。"],
+         "locator": ["Methods, Sample preparation; Results, Geochemical properties, Figure 2A.", "方法：样品制备；结果：地球化学性质，图 2A。"]},
+        {"id": "ulleung-chimney-p03-community", "object": "process:community-assembly", "evidence": "inferred",
+         "statement": ["The 0.60–3.34 m below-seafloor interval of P03 differed in marker community composition from the other sampled sediment intervals (AMOVA p < .05).", "P03 海底以下 0.60—3.34 米的沉积区间，其标记群落组成不同于其他所采沉积区间（AMOVA，p < .05）。"],
+         "basis": ["16S community differentiation within a three-core observational design; no cross-site replication.", "三根岩芯的观察性 16S 群落差异，站位内无平行岩芯。"],
+         "locator": ["Results, Microbial diversity and community composition, Figure 4A.", "结果：微生物多样性与群落组成，图 4A。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-024-72865-3", "slug": "vestnesa-pockmark-paleo-isotopes",
+      "title_zh": "斯瓦尔巴西北 Vestnesa 海脊麻坑的古甲烷渗漏同位素记录",
+      "collection": "global-cold-seeps", "fields": ["global-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": ["Arctic"],
+      "regions": ["region:svalbard", "region:arctic-nordic-seeps"], "compartments": ["sediment", "carbonate"],
+      "topics": ["methane", "geochemistry"], "sites": ["arctic-seeps"], "habitats": ["habitat:seep-sediment", "habitat:seep-carbonate"],
+      "methods": ["method:geochemistry", "method:compound-specific-isotopes"], "comparison_role": "regional_comparison",
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41598-024-72865-3",
+      "first_publication_date": "2024-09-27", "date_evidence_url": "https://www.nature.com/articles/s41598-024-72865-3",
+      "type": ["Dated Arctic pockmark sediment core and non-seep reference core comparison", "有年代约束的北极麻坑岩芯与非冷泉参照岩芯比较"],
+      "scope": ["Core HH12-940PC at 1,294 m water depth in an inactive pockmark field on Vestnesa Ridge. Comparison to a previously reported non-seep reference core.", "Vestnesa 海脊非活跃麻坑区水深 1,294 米的 HH12-940PC 岩芯，与此前发表的非冷泉参照岩芯比较。"],
+      "time": ["RV Helmer Hanssen, July 2012 coring. The reconstructed record spans approximately 50–6 ka, not the modern survey period.", "2012 年 7 月 Helmer Hanssen 号取芯。重建记录约为距今 50—6 千年，并非现代调查时段。"],
+      "design": ["Construct an age–depth model, infer bottom-water conditions from foraminiferal assemblages and compare carbonate and foraminiferal stable isotopes with the reference core.", "建立年龄—深度模型，以有孔虫群落推断底层水条件，并与参照岩芯对比碳酸盐和有孔虫稳定同位素。"],
+      "use": ["Cite for a dated Arctic seep-sediment isotope record and a temporal contrast with present-day seep surveys, not as present-day cruise microbiology.", "可引用有年代约束的北极渗漏沉积物同位素记录，与现代冷泉调查作时间尺度对照；不能作为现代航次微生物研究。"],
+      "limit": ["The proxies do not measure past methane flux or microbial community composition directly. Glacial age-model, temperature and stratigraphic uncertainties limit extrapolation to present-day seep response.", "代理指标不能直接测量古甲烷通量或微生物群落组成。冰期年代模型、温度估计及地层不确定性限制了向现代渗漏响应的外推。"],
+      "findings": [
+        {"id": "vestnesa-nodule-carbon-isotopes", "object": "habitat:seep-carbonate", "evidence": "reported",
+         "statement": ["Carbonate nodules in core 940 had δ¹³C of −47.2 to −30.6‰ (mean −41‰). The non-seep core comparison reported no comparable nodules or chemosymbiotic mollusks.", "940 号岩芯碳酸盐结核 δ¹³C 为 −47.2 至 −30.6‰（均值 −41‰）；对比的非冷泉岩芯未报告类似结核或化能共生软体动物。"],
+         "basis": ["Measured stable carbon isotopes of carbonate nodules and the reported sediment/faunal occurrence contrast.", "碳酸盐结核稳定碳同位素实测与原文报告的沉积和动物出现对照。"],
+         "locator": ["Methods, Core handling and logging and Stable isotopes; Results, δ¹³C and temperature variability in cores 940 and 1252, Figure 3H and main-text description of Figure S4.", "方法：岩芯处理与测井、稳定同位素；结果：940 和 1252 岩芯 δ¹³C 与温度变化，图 3H 及正文对补图 S4 的说明。"]}
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1016/j.apor.2026.105339",
+      "title": "Porewater composition, microbial diversity and lipid biomarkers in shallow sediments of the Haima cold seeps in the South China Sea",
+      "decision": "needs_full_text",
+      "reason": ["New December 2026 Haima shallow-sediment porewater, microbial and lipid biomarker study. The DOI and publisher listing were verified, but the supporting Methods and Results were not accessible in this pass.", "2026 年 12 月新发表的海马浅层沉积物孔隙水、微生物和脂质生物标志物研究。已核对 DOI 与期刊条目，本轮未取得支撑论断的方法和结果正文。"],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0141118726004207"
+    }
+  ]
+}

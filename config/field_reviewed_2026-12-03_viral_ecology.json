@@ -1,0 +1,48 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1093/ismeco/ycae155", "slug": "lake-a-viral-depth-structure",
+      "title_zh": "高北极 A 湖盐度分层水柱中的巨型病毒与原生生物",
+      "fields": ["arctic-viruses", "polar-eukaryotes"], "domains": ["Arctic viruses", "Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:lake-a"], "habitats": ["habitat:lake"],
+      "methods": ["method:viral-metagenomics", "method:genome-resolved-analysis", "method:geochemistry", "method:size-fractionation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11745019/",
+      "first_publication_date": "2024-12-08", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11745019/",
+      "type": ["Stratified Arctic lake water-column viral and microeukaryote comparison", "北极分层湖泊水柱病毒与微型真核群落对比"],
+      "scope": ["Meromictic Lake A on northern Ellesmere Island, Nunavut. Water samples covered eight depths from 2 to 65 m beneath summer lake ice, from the oxygenated fresh upper layer to deep anoxic saline water.", "努纳武特埃尔斯米尔岛北部永久分层的 A 湖。夏季湖冰下取 2—65 米的八个深度水样，涵盖含氧淡水上层到缺氧盐水深层。"],
+      "time": ["18 July 2017 sampling; first published online December 2024 and assigned to the 2025 volume.", "2017 年 7 月 18 日采样；2024 年 12 月在线首发，编入 2025 年卷。"],
+      "design": ["Map previously assembled environmental giant-virus genomes to depth-resolved metagenomes and compare their distributions with water chemistry and microeukaryotic marker profiles.", "将既有环境巨型病毒组装基因组与各深度宏基因组比对，再与水化学和微型真核生物标记谱比较。"],
+      "use": ["Cite for compartment and sampling-fraction effects on recoverable environmental virus diversity, and as a stratified lake comparator to marine water columns.", "可引用水层与粒级对环境病毒检出多样性的影响，并作为海洋水柱分层的湖泊对照。"],
+      "limit": ["This is lake water beneath ice, not an ice-core virome. Genome recovery and correlations do not show which protists were infected, whether detections were active, or what caused the depth differences.", "所测的是冰下湖水，不是冰芯病毒组。基因组检出和相关性既不能确定感染了哪些原生生物，也不能判定病毒活性或深度差异的原因。"],
+      "findings": [
+        {"id": "lake-a-genome-layer-detection", "object": "region:lake-a", "evidence": "reported",
+         "statement": ["Of 96 giant-virus genome bins, 46 were detected only in the upper sampled layer, 11 only in the chemocline and one only in the deepest habitat. The other bins were detected in at least two habitats.", "96 个巨型病毒基因组分箱中，46 个仅见于所采上层，11 个仅见于化学跃层，1 个仅见于最深生境，其余至少在两类生境中检出。"],
+         "basis": ["Depth-resolved genome detection assigned to three water habitats; counts are genome bins, not virion counts.", "按三类水层汇总病毒基因组检出结果，计数单位为基因组分箱而非病毒颗粒。"],
+         "locator": ["Materials and methods, Data acquisition; Results, Depth distributions and correlations between giant viruses and eukaryotes, Figures 2–3.", "材料与方法：数据获取；结果：巨型病毒与真核生物的深度分布及相关性，图 2—3。"]}
+      ]
+    },
+    {
+      "doi": "10.1111/1462-2920.70031", "slug": "chatham-rise-cyanophage-snapshot",
+      "title_zh": "查塔姆隆起附近亚南极表层水中的蓝藻噬菌体与宿主感染信号",
+      "fields": ["antarctic-viruses", "antarctic-prokaryotes"], "domains": ["Antarctic viruses", "Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean"], "habitats": ["habitat:surface-ocean"],
+      "methods": ["method:flow-cytometry", "method:geochemistry"],
+      "accessions": ["10.1594/PANGAEA.928087", "10.1594/PANGAEA.928088"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11724200/",
+      "first_publication_date": "2025-01-10", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11724200/",
+      "type": ["Field enumeration of cyanophages and infected picocyanobacterial cells", "野外蓝藻噬菌体及受感染微微型蓝藻细胞计数"],
+      "scope": ["Two surface water parcels around 44.5°S off New Zealand near the Chatham Rise, in the subantarctic southwest Pacific. The ship intake sampled water at about 3 m.", "新西兰东侧查塔姆隆起附近约 44.5°S 的两个亚南极西南太平洋表层水团，船舶进水深度约 3 米。"],
+      "time": ["RV Tangaroa TAN1810, 24–29 October and 2–4 November 2018.", "Tangaroa 号 TAN1810 航次，2018 年 10 月 24—29 日和 11 月 2—4 日。"],
+      "design": ["Follow two water parcels and use cell sorting with targeted single-cell infection measurements to compare two marine cyanophage groups.", "跟踪两个水团，通过细胞分选与靶向单细胞感染检测对比两类海洋蓝藻噬菌体。"],
+      "use": ["Cite as a subantarctic open-water comparator where cell-associated infection indicators, rather than genomic host predictions alone, were measured.", "可作为亚南极开阔水体对照，该研究测量了细胞层级的感染指标，而不只是依靠基因组宿主预测。"],
+      "limit": ["Two brief water-parcel observations do not represent Antarctic sea ice or all marine phages. Detection covered selected cyanophage groups and sufficient-density host samples; infection prevalence is not directly measured daily mortality.", "两个水团的短期观测不能代表南极海冰或全部海洋噬菌体。检测仅覆盖指定噬菌体类群及宿主数量足够的样品；感染比例不是日死亡率实测值。"],
+      "findings": [
+        {"id": "chatham-marker-infection-contrast", "object": "process:viral-lysis", "evidence": "reported",
+         "statement": ["In the second water parcel, the T4-like cyanophage signal was detected in 4.8–12% of Synechococcus and 2.5–6.2% of Prochlorococcus cells. The assay detected T7-like clades A and B in under 1% of cells of either genus.", "在第二个水团中，4.8—12% 的聚球藻 Synechococcus 与 2.5—6.2% 的原绿球藻 Prochlorococcus 细胞检出 T4 型噬菌体信号；两属检出的 T7 型 A、B 支系感染比例均低于 1%。"],
+         "basis": ["Targeted single-cell field infection estimates for two marine picocyanobacterial genera.", "对两个海洋微微型蓝藻属开展的靶向单细胞野外感染比例估算。"],
+         "locator": ["Experimental Procedures §§2.1–2.4; Results, cyanophage infection of picocyanobacteria, Figure 4.", "实验方法第 2.1—2.4 节；结果：蓝藻噬菌体感染微微型蓝藻，图 4。"]}
+      ]
+    }
+  ]
+}

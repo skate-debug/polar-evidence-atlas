@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "provider": "DOI content negotiation (CSL-JSON)",
   "public_snapshot_policy": "Bibliographic fields required by the atlas build; abstracts, reference lists, links to content files, and unused provider fields are omitted.",
   "records": {
@@ -4382,6 +4382,63 @@
       "URL": "https://doi.org/10.1007/s00248-023-02212-y",
       "relation": {}
     },
+    "10.1007/s00248-025-02604-2": {
+      "DOI": "10.1007/s00248-025-02604-2",
+      "title": [
+        "Vertical Structure and Functional Diversity of Microbial Communities in the Ross Sea, Antarctica"
+      ],
+      "container-title": [
+        "Microbial Ecology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            30
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            30
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "88",
+      "issue": "1",
+      "article-number": "99",
+      "author": [
+        {
+          "family": "Yeo",
+          "given": "In-Cheol"
+        },
+        {
+          "family": "Shim",
+          "given": "Kyu-Young"
+        },
+        {
+          "family": "Min",
+          "given": "Jun-Oh"
+        },
+        {
+          "family": "Kim",
+          "given": "Jeong-Hoon"
+        },
+        {
+          "family": "Ha",
+          "given": "Sun-Yong"
+        },
+        {
+          "family": "Jeong",
+          "given": "Chang-Bum"
+        }
+      ]
+    },
     "10.1007/s00248-025-02673-3": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -4532,6 +4589,63 @@
       "URL": "http://dx.doi.org/10.1007/s00248-025-02673-3",
       "relation": {},
       "article-number": "26"
+    },
+    "10.1007/s00248-026-02696-4": {
+      "DOI": "10.1007/s00248-026-02696-4",
+      "title": [
+        "Unraveling the Complex Planktonic Microbial Community in the Amundsen Sea, Southern Ocean"
+      ],
+      "container-title": [
+        "Microbial Ecology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "89",
+      "issue": "1",
+      "article-number": "53",
+      "author": [
+        {
+          "family": "Han",
+          "given": "Dukki"
+        },
+        {
+          "family": "Hong",
+          "given": "Hye Won"
+        },
+        {
+          "family": "Kim",
+          "given": "Haryun"
+        },
+        {
+          "family": "Richter-Heitmann",
+          "given": "Tim"
+        },
+        {
+          "family": "Ryu",
+          "given": "Jong-Sik"
+        },
+        {
+          "family": "Yoo",
+          "given": "Kyu-Cheul"
+        }
+      ]
     },
     "10.1007/s00248-026-02722-5": {
       "publisher": "Springer Science and Business Media LLC",
@@ -38335,6 +38449,115 @@
       },
       "article-number": "504"
     },
+    "10.1038/s41467-025-55997-6": {
+      "DOI": "10.1038/s41467-025-55997-6",
+      "title": [
+        "Microbial biogeography along a 2578 km transect on the East Antarctic Plateau"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "1",
+      "article-number": "775",
+      "author": [
+        {
+          "family": "Parro",
+          "given": "Victor"
+        },
+        {
+          "family": "Lezcano",
+          "given": "María Ángeles"
+        },
+        {
+          "family": "Moreno-Paz",
+          "given": "Mercedes"
+        },
+        {
+          "family": "Davila",
+          "given": "Alfonso F."
+        },
+        {
+          "family": "Azua-Bustos",
+          "given": "Armando"
+        },
+        {
+          "family": "García-Villadangos",
+          "given": "Miriam"
+        },
+        {
+          "family": "Wierzchos",
+          "given": "Jacek"
+        },
+        {
+          "family": "Fernández-Martínez",
+          "given": "Miguel Ángel"
+        },
+        {
+          "family": "Larramendi",
+          "given": "Ramón"
+        },
+        {
+          "family": "Moreno",
+          "given": "Hilo"
+        },
+        {
+          "family": "Oficialdegui",
+          "given": "Ignacio"
+        },
+        {
+          "family": "Olivera",
+          "given": "Manuel"
+        },
+        {
+          "family": "Redondo-Nieto",
+          "given": "Miguel"
+        },
+        {
+          "family": "Mustieles-del-Ser",
+          "given": "Pedro"
+        },
+        {
+          "family": "Potocki",
+          "given": "Mariusz"
+        },
+        {
+          "family": "Mayewski",
+          "given": "Paul Andrew"
+        },
+        {
+          "family": "González-Herrero",
+          "given": "Sergi"
+        },
+        {
+          "family": "Justel",
+          "given": "Ana"
+        },
+        {
+          "family": "Quesada",
+          "given": "Antonio"
+        }
+      ]
+    },
     "10.1038/s41467-025-56203-3": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -40310,6 +40533,75 @@
       "URL": "https://doi.org/10.1038/s41467-025-65285-y",
       "relation": {},
       "article-number": "10331"
+    },
+    "10.1038/s41467-025-66275-w": {
+      "DOI": "10.1038/s41467-025-66275-w",
+      "title": [
+        "Underestimated accelerated Antarctic phytoplankton net primary production in winter over past decade from spaceborne LiDAR"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            12
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "1",
+      "article-number": "11430",
+      "author": [
+        {
+          "family": "Chen",
+          "given": "Peng"
+        },
+        {
+          "family": "Zhang",
+          "given": "Zhenhua"
+        },
+        {
+          "family": "Bisson",
+          "given": "Kelsey"
+        },
+        {
+          "family": "Jamet",
+          "given": "Cédric"
+        },
+        {
+          "family": "Di Girolamo",
+          "given": "Paolo"
+        },
+        {
+          "family": "Dionisi",
+          "given": "Davide"
+        },
+        {
+          "family": "Hu",
+          "given": "Yongxiang"
+        },
+        {
+          "family": "Zhang",
+          "given": "Siqi"
+        },
+        {
+          "family": "Pan",
+          "given": "Delu"
+        }
+      ]
     },
     "10.1038/s41467-025-66734-4": {
       "publisher": "Springer Science and Business Media LLC",
@@ -43888,6 +44180,91 @@
           }
         ]
       }
+    },
+    "10.1038/s41561-026-02054-6": {
+      "DOI": "10.1038/s41561-026-02054-6",
+      "title": [
+        "Molecular evidence for a relict marine community in an Antarctic Dry Valleys subglacial brine-fed system"
+      ],
+      "container-title": [
+        "Nature Geoscience"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "19",
+      "issue": "9",
+      "page": "1105-1114",
+      "author": [
+        {
+          "family": "Zoumplis",
+          "given": "Angela"
+        },
+        {
+          "family": "Füssy",
+          "given": "Zoltan"
+        },
+        {
+          "family": "Kaul",
+          "given": "Drishti"
+        },
+        {
+          "family": "Schulte",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Zheng",
+          "given": "Hong"
+        },
+        {
+          "family": "Lampe",
+          "given": "Robert H."
+        },
+        {
+          "family": "Brylka",
+          "given": "Karolina"
+        },
+        {
+          "family": "Venepally",
+          "given": "Pratap"
+        },
+        {
+          "family": "Mikucki",
+          "given": "Jill A."
+        },
+        {
+          "family": "McKnight",
+          "given": "Diane M."
+        },
+        {
+          "family": "Allen",
+          "given": "Andrew E."
+        }
+      ]
     },
     "10.1038/s41561-026-02060-8": {
       "publisher": "Springer Science and Business Media LLC",
@@ -47801,6 +48178,190 @@
       "URL": "http://dx.doi.org/10.1038/s41598-024-69471-8",
       "relation": {},
       "article-number": "18607"
+    },
+    "10.1038/s41598-024-72865-3": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2024-09-27T00:00:00Z",
+            "timestamp": 1727395200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                27
+              ]
+            ],
+            "date-time": "2024-09-27T00:00:00Z",
+            "timestamp": 1727395200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41598-024-72865-3",
+      "type": "journal-article",
+      "title": [
+        "Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin"
+      ],
+      "volume": "14",
+      "author": [
+        {
+          "given": "Tine L.",
+          "family": "Rasmussen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Naima",
+          "family": "El bani Altuna",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Erik",
+          "family": "Thomsen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            27
+          ]
+        ]
+      },
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            27
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1038/s41598-024-72865-3",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.21203/rs.3.rs-4149143/v1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "article-number": "22184"
+    },
+    "10.1038/s41598-024-77821-9": {
+      "DOI": "10.1038/s41598-024-77821-9",
+      "title": [
+        "Vulnerability of Arctic Ocean microbial eukaryotes to sea ice loss"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            21
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            21
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "1",
+      "article-number": "28896",
+      "author": [
+        {
+          "family": "Jackson",
+          "given": "Victoria L. N."
+        },
+        {
+          "family": "Grevesse",
+          "given": "Thomas"
+        },
+        {
+          "family": "Kilias",
+          "given": "Estelle S."
+        },
+        {
+          "family": "Onda",
+          "given": "Deo F. L."
+        },
+        {
+          "family": "Young",
+          "given": "Kirsten F."
+        },
+        {
+          "family": "Allen",
+          "given": "Michael J."
+        },
+        {
+          "family": "Walsh",
+          "given": "David A."
+        },
+        {
+          "family": "Lovejoy",
+          "given": "Connie"
+        },
+        {
+          "family": "Monier",
+          "given": "Adam"
+        }
+      ]
     },
     "10.1038/s41598-024-83942-y": {
       "publisher": "Springer Science and Business Media LLC",
@@ -59072,6 +59633,80 @@
       "relation": {},
       "article-number": "ycad004"
     },
+    "10.1093/ismeco/ycae027": {
+      "DOI": "10.1093/ismeco/ycae027",
+      "title": [
+        "Sea-ice melt determines seasonal phytoplankton dynamics and delimits the habitat of temperate Atlantic taxa as the Arctic Ocean atlantifies"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            27
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            8
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "4",
+      "issue": "1",
+      "article-number": "ycae027",
+      "author": [
+        {
+          "family": "Oldenburg",
+          "given": "Ellen"
+        },
+        {
+          "family": "Popa",
+          "given": "Ovidiu"
+        },
+        {
+          "family": "Wietz",
+          "given": "Matthias"
+        },
+        {
+          "family": "von Appen",
+          "given": "Wilken-Jon"
+        },
+        {
+          "family": "Torres-Valdes",
+          "given": "Sinhue"
+        },
+        {
+          "family": "Bienhold",
+          "given": "Christina"
+        },
+        {
+          "family": "Ebenhöh",
+          "given": "Oliver"
+        },
+        {
+          "family": "Metfies",
+          "given": "Katja"
+        }
+      ]
+    },
     "10.1093/ismeco/ycae048": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "1",
@@ -59253,6 +59888,80 @@
       "URL": "http://dx.doi.org/10.1093/ismeco/ycae048",
       "relation": {},
       "article-number": "ycae048"
+    },
+    "10.1093/ismeco/ycae155": {
+      "DOI": "10.1093/ismeco/ycae155",
+      "title": [
+        "Viral niche-partitioning: comparative genomics of giant viruses across environmental gradients in a high Arctic freshwater-saltwater lake"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            8
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "5",
+      "issue": "1",
+      "article-number": "ycae155",
+      "author": [
+        {
+          "family": "Pitot",
+          "given": "Thomas M"
+        },
+        {
+          "family": "Girard",
+          "given": "Catherine"
+        },
+        {
+          "family": "Rapp",
+          "given": "Josephine Z"
+        },
+        {
+          "family": "Somerville",
+          "given": "Vincent"
+        },
+        {
+          "family": "Culley",
+          "given": "Alexander I"
+        },
+        {
+          "family": "Vincent",
+          "given": "Warwick F"
+        },
+        {
+          "family": "Moineau",
+          "given": "Sylvain"
+        },
+        {
+          "family": "Roux",
+          "given": "Simon"
+        }
+      ]
     },
     "10.1093/ismeco/ycaf002": {
       "publisher": "Oxford University Press (OUP)",
@@ -60744,6 +61453,67 @@
         }
       ]
     },
+    "10.1093/ismeco/ycag212": {
+      "DOI": "10.1093/ismeco/ycag212",
+      "title": [
+        "Seasonal connectivity of microbes and carbohydrates between ocean, atmosphere, and cryosphere in Kongsfjorden (Svalbard, Arctic Ocean)"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            19
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            14
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "6",
+      "issue": "1",
+      "article-number": "ycag212",
+      "author": [
+        {
+          "family": "Wietz",
+          "given": "Matthias"
+        },
+        {
+          "family": "van Pinxteren",
+          "given": "Manuela"
+        },
+        {
+          "family": "Freese",
+          "given": "Heike M"
+        },
+        {
+          "family": "Spröer",
+          "given": "Cathrin"
+        },
+        {
+          "family": "Zeppenfeld",
+          "given": "Sebastian"
+        }
+      ]
+    },
     "10.1093/ismeco/ycag252": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "1",
@@ -61101,6 +61871,87 @@
       "URL": "https://doi.org/10.1093/ismejo/wrae170",
       "relation": {},
       "article-number": "wrae170"
+    },
+    "10.1093/ismejo/wraf098": {
+      "DOI": "10.1093/ismejo/wraf098",
+      "title": [
+        "Dynamics of diazotroph particle colonization in the Arctic Ocean"
+      ],
+      "container-title": [
+        "The ISME Journal"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            20
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            2
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "19",
+      "issue": "1",
+      "article-number": "wraf098",
+      "author": [
+        {
+          "family": "Coët",
+          "given": "Arthur"
+        },
+        {
+          "family": "Carpaneto Bastos",
+          "given": "Cécile"
+        },
+        {
+          "family": "Lechelon",
+          "given": "Mathias"
+        },
+        {
+          "family": "Hawley",
+          "given": "Ruth"
+        },
+        {
+          "family": "Flanagan",
+          "given": "Oliver"
+        },
+        {
+          "family": "Lohan",
+          "given": "Maeve C."
+        },
+        {
+          "family": "Ronceray",
+          "given": "Pierre"
+        },
+        {
+          "family": "Hopkins",
+          "given": "Joanne E."
+        },
+        {
+          "family": "Mahaffey",
+          "given": "Claire"
+        },
+        {
+          "family": "Benavides",
+          "given": "Mar"
+        }
+      ]
     },
     "10.1093/ismejo/wraf153": {
       "publisher": "Oxford University Press (OUP)",
@@ -64947,6 +65798,74 @@
       },
       "URL": "http://dx.doi.org/10.1111/1462-2920.15796",
       "relation": {}
+    },
+    "10.1111/1462-2920.70031": {
+      "DOI": "10.1111/1462-2920.70031",
+      "title": [
+        "Cold Surface Waters of the Sub‐Antarctic Pacific Ocean Support High Cyanophage Abundances and Infection Levels"
+      ],
+      "container-title": [
+        "Environmental Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "27",
+      "issue": "1",
+      "article-number": "e70031",
+      "author": [
+        {
+          "family": "Shopen Gochev",
+          "given": "Camelia"
+        },
+        {
+          "family": "Demory",
+          "given": "David"
+        },
+        {
+          "family": "Lopes dos Santos",
+          "given": "Adriana"
+        },
+        {
+          "family": "Carlson",
+          "given": "Michael C. G."
+        },
+        {
+          "family": "Gutiérrez‐Rodríguez",
+          "given": "Andrés"
+        },
+        {
+          "family": "Weitz",
+          "given": "Joshua S."
+        },
+        {
+          "family": "Lindell",
+          "given": "Debbie"
+        }
+      ]
     },
     "10.1111/1462-2920.70058": {
       "publisher": "Wiley",
@@ -82850,6 +83769,131 @@
       "relation": {},
       "article-number": "828"
     },
+    "10.1186/s12866-025-04547-7": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                22
+              ]
+            ],
+            "date-time": "2025-11-22T00:00:00Z",
+            "timestamp": 1763769600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                6
+              ]
+            ],
+            "date-time": "2026-01-06T00:00:00Z",
+            "timestamp": 1767657600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 45,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1186/s12866-025-04547-7",
+      "type": "journal-article",
+      "title": "Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung basin",
+      "volume": "26",
+      "author": [
+        {
+          "given": "Dukki",
+          "family": "Han",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jiyoung",
+          "family": "Choi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Kwangchul",
+          "family": "Jang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Bo-Yeon",
+          "family": "Yi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ji-Hoon",
+          "family": "Kim",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            22
+          ]
+        ]
+      },
+      "container-title": "BMC Microbiology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1186/s12866-025-04547-7",
+      "relation": {},
+      "article-number": "8"
+    },
     "10.1186/s12866-026-04821-2": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -85165,6 +86209,67 @@
         ]
       },
       "article-number": "16"
+    },
+    "10.1186/s40168-025-02293-6": {
+      "DOI": "10.1186/s40168-025-02293-6",
+      "title": [
+        "Microbial membrane transporters reveal trace metal niche adaptation in distinct water masses of the Southern Ocean"
+      ],
+      "container-title": [
+        "Microbiome"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "1",
+      "article-number": "88",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Rui"
+        },
+        {
+          "family": "Debeljak",
+          "given": "Pavla"
+        },
+        {
+          "family": "Gadegaonkar",
+          "given": "Sharvari Sunil"
+        },
+        {
+          "family": "Baudet",
+          "given": "Corentin"
+        },
+        {
+          "family": "Ringard",
+          "given": "Antoine"
+        },
+        {
+          "family": "Blain",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Obernosterer",
+          "given": "Ingrid"
+        }
+      ]
     },
     "10.1186/s40793-024-00585-2": {
       "publisher": "Springer Science and Business Media LLC",
@@ -89967,6 +91072,110 @@
       },
       "article-number": "957762"
     },
+    "10.3389/fmars.2023.1068916": {
+      "DOI": "10.3389/fmars.2023.1068916",
+      "type": "journal-article",
+      "title": [
+        "Macrofauna community of the cold seep area at Site F, South China Sea"
+      ],
+      "volume": "10",
+      "author": [
+        {
+          "given": "Haining",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaocheng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhendong",
+          "family": "Luan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            23
+          ]
+        ]
+      },
+      "container-title": [
+        "Frontiers in Marine Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            23
+          ]
+        ]
+      },
+      "article-number": "1068916"
+    },
     "10.3389/fmars.2023.1111133": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -90063,6 +91272,134 @@
       "URL": "http://dx.doi.org/10.3389/fmars.2023.1111133",
       "relation": {},
       "article-number": "1111133"
+    },
+    "10.3389/fmars.2023.1147751": {
+      "DOI": "10.3389/fmars.2023.1147751",
+      "type": "journal-article",
+      "title": [
+        "Pulsed turbidite and methane seep records in the north western South China Sea since the last glacial maximum"
+      ],
+      "volume": "10",
+      "author": [
+        {
+          "given": "Jingrui",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xiaoming",
+          "family": "Miao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xiuli",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Rui",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Mengwei",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xiaopeng",
+          "family": "Dan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Qianwen",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jiangong",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Frontiers in Marine Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            3
+          ]
+        ]
+      },
+      "article-number": "1147751"
     },
     "10.3389/fmars.2023.1243952": {
       "DOI": "10.3389/fmars.2023.1243952",
@@ -94573,6 +95910,111 @@
       "relation": {},
       "article-number": "1473822"
     },
+    "10.3389/fmicb.2024.1481702": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                11,
+                5
+              ]
+            ],
+            "date-time": "2024-11-05T00:00:00Z",
+            "timestamp": 1730764800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2024.1481702",
+      "type": "journal-article",
+      "title": "Specialized Bacteroidetes dominate the Arctic Ocean during marine spring blooms",
+      "volume": "15",
+      "author": [
+        {
+          "given": "Álvaro",
+          "family": "Redondo-Río",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christopher J.",
+          "family": "Mundy",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Javier",
+          "family": "Tamames",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Carlos",
+          "family": "Pedrós-Alió",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            5
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            5
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2024.1481702",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.1101/2023.09.26.559482",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "article-number": "1481702"
+    },
     "10.3389/fmicb.2025.1533506": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -94685,6 +96127,66 @@
       "URL": "https://doi.org/10.3389/fmicb.2025.1533506",
       "relation": {},
       "article-number": "1533506"
+    },
+    "10.3389/fmicb.2025.1591986": {
+      "DOI": "10.3389/fmicb.2025.1591986",
+      "title": [
+        "Dynamics of microbial communities in Western Antarctic Peninsula waters shaped primarily by the biological interactions"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            25
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            25
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "article-number": "1591986",
+      "author": [
+        {
+          "family": "Pavlovska",
+          "given": "Mariia"
+        },
+        {
+          "family": "Zotov",
+          "given": "Andrii"
+        },
+        {
+          "family": "Prekrasna-Kviatkovska",
+          "given": "Yevheniia"
+        },
+        {
+          "family": "Sidhu",
+          "given": "Chandni"
+        },
+        {
+          "family": "Dzhulai",
+          "given": "Artem"
+        },
+        {
+          "family": "Dzyndra",
+          "given": "Marta"
+        },
+        {
+          "family": "Dykyi",
+          "given": "Evgen"
+        }
+      ]
     },
     "10.3389/fmicb.2025.1687453": {
       "publisher": "Frontiers Media SA",
@@ -95131,6 +96633,58 @@
         {
           "family": "Papale",
           "given": "Maria"
+        }
+      ]
+    },
+    "10.3389/fmicb.2025.1726848": {
+      "DOI": "10.3389/fmicb.2025.1726848",
+      "title": [
+        "Diversity of DNA viruses in the atmosphere of sub-Antarctic South Georgia"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "article-number": "1726848",
+      "author": [
+        {
+          "family": "Das",
+          "given": "Ritam"
+        },
+        {
+          "family": "Malard",
+          "given": "Lucie"
+        },
+        {
+          "family": "Pearce",
+          "given": "David A."
+        },
+        {
+          "family": "Convey",
+          "given": "Peter"
+        },
+        {
+          "family": "Rahlff",
+          "given": "Janina"
         }
       ]
     },
@@ -95810,6 +97364,70 @@
       "URL": "http://dx.doi.org/10.3389/fmicb.2026.1748960",
       "relation": {},
       "article-number": "1748960"
+    },
+    "10.3389/fmicb.2026.1755917": {
+      "DOI": "10.3389/fmicb.2026.1755917",
+      "title": [
+        "Comparative genomics of an Antarctic sea-ice diatom (Nitzschia sp.) provides insights into potential polar adaptation"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            23
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            23
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "17",
+      "article-number": "1755917",
+      "author": [
+        {
+          "family": "Zhai",
+          "given": "Chuan"
+        },
+        {
+          "family": "Kennedy",
+          "given": "Fraser"
+        },
+        {
+          "family": "Han",
+          "given": "Meiaoxue"
+        },
+        {
+          "family": "Yu",
+          "given": "Hao"
+        },
+        {
+          "family": "Sun",
+          "given": "Jianhua"
+        },
+        {
+          "family": "Liang",
+          "given": "Yantao"
+        },
+        {
+          "family": "Wang",
+          "given": "Min"
+        },
+        {
+          "family": "McMinn",
+          "given": "Andrew"
+        }
+      ]
     },
     "10.3389/fmicb.2026.1786397": {
       "publisher": "Frontiers Media SA",
@@ -98272,6 +99890,179 @@
           ]
         ]
       }
+    },
+    "10.3390/jmse14201914": {
+      "publisher": "MDPI AG",
+      "issue": "20",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2026-10-14T00:00:00Z",
+            "timestamp": 1791936000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                14
+              ]
+            ],
+            "date-time": "2026-10-14T00:00:00Z",
+            "timestamp": 1791936000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/jmse14201914",
+      "type": "journal-article",
+      "page": "1914",
+      "title": "In Situ Observations Reveal That Internal Solitary Waves Promote Methane Release from the Seabed on the Northern Slope of the South China Sea",
+      "volume": "14",
+      "author": [
+        {
+          "given": "Chunsheng",
+          "family": "Ji",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6262-560X",
+          "authenticated-orcid": false,
+          "given": "Zhuangcai",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yonggang",
+          "family": "Jia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            },
+            {
+              "name": "Shandong Provincial Key Laboratory of Marine Environment and Geological Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tian",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering, Ocean University of China, Qingdao 266100, China"
+            },
+            {
+              "name": "Shandong Provincial Key Laboratory of Marine Environment and Geological Engineering, Ocean University of China, Qingdao 266100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2615-5249",
+          "authenticated-orcid": false,
+          "given": "Pibo",
+          "family": "Su",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sheng",
+          "family": "Yuan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Sanya Institute of South China Sea Geology, Guangzhou Marine Geological Survey, China Geological Survey, Sanya 572024, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ]
+      },
+      "container-title": "Journal of Marine Science and Engineering",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            14
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/jmse14201914",
+      "relation": {}
     },
     "10.3390/jmse14212012": {
       "publisher": "MDPI AG",
@@ -107319,6 +109110,157 @@
       },
       "URL": "http://dx.doi.org/10.59717/j.xinn-geo.2024.100123",
       "relation": {}
+    },
+    "10.59717/j.xinn-geo.2026.100192": {
+      "publisher": "Innovation Press Co., Limited",
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "DOI": "10.59717/j.xinn-geo.2026.100192",
+      "type": "journal-article",
+      "page": "100192",
+      "title": "In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea",
+      "volume": "4",
+      "author": [
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Lian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiangbin",
+          "family": "Ran",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huan",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "The Innovation Geoscience"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.59717/j.xinn-geo.2026.100192",
+      "relation": {},
+      "article-number": "100192"
     },
     "10.7717/peerj.15119": {
       "publisher": "PeerJ",

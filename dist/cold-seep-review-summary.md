@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-337 inventory DOI records; 225 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+339 inventory DOI records; 229 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 225 |
+| Curated evidence / 已建立证据档案 | 229 |
 | Awaiting source review / 待核查原文 | 0 |
 | Source text needed / 需获取支持性原文 | 40 |
-| Screened context / 已初筛背景文献 | 51 |
+| Screened context / 已初筛背景文献 | 49 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：143 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；68 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：142 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；73 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -152,12 +152,8 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Microplastic sink that cannot be ignored in chemosynthetic organisms.](https://doi.org/10.1016/j.marpolbul.2023.114815) (2023). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [Pulsed turbidite and methane seep records in the north western South China Sea since the last glacial maximum](https://doi.org/10.3389/fmars.2023.1147751) (2023). Abstract read; retained as a contextual comparison. Finer study-specific findings await a dedicated extraction and evidence locator. 已阅读摘要，保留为背景比较；更细的研究发现待专门提取并记录证据位置。
-  Next action: Inspect Methods and relevant results, then curate a context profile if needed.
 - [A New Method for Training CycleGAN to Enhance Images of Cold Seeps in the Qiongdongnan Sea.](https://doi.org/10.3390/s23031741) (2023). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [Macrofauna community of the cold seep area at Site F, South China Sea](https://doi.org/10.3389/fmars.2023.1068916) (2023). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Same (sea) bed different dreams: Biological community structure of the Haima seep reveals distinct biogeographic affinities](https://doi.org/10.59717/j.xinn-geo.2023.100019) (2023). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [First record of microplastics in the Gigantidas platifrons (Mytilidae: Bathymodiolus) and Shinkaia crosnieri (Munidopsidae: Shinkaia) from cold-seep in the South China Sea.](https://doi.org/10.1016/j.marpolbul.2022.114523) (2022). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。

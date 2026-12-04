@@ -67,8 +67,9 @@ For the SCS queue, use `config/cold_seep_reviewed.json` for explicitly inspected
 bilingual evidence packets and `config/cold_seep_review_decisions.json` for
 unpromoted decisions. Run `scripts/curate_cold_seep_reviews.py` to materialize
 them, then `scripts/update_cold_seep_candidates.py --reclassify`. Use the former
-script's `--refresh` only to intentionally revise existing packet-derived
-profiles. Retrieval scripts require a local source cache; public builds use the
+script's `--refresh --doi <DOI>` to intentionally revise specific existing
+packet-derived profiles. Update the packet's `reviewed_at` when passages are
+rechecked. Retrieval scripts require a local source cache; public builds use the
 abstract-free snapshots and do not perform editorial review.
 
 Record abstract-only access honestly. For full-text excerpts, name the sections
@@ -156,7 +157,10 @@ example. Assign fields by sampled system and analysis, separating direct
 measures from inferred or modeled findings. Record one DOI and one source ID
 even when it belongs in several fields. A non-SCS comparison and a local SCS
 sample are distinct; add verified regional supplements to the relevant
-inventory before materializing a new regional record. The packet stores only
+inventory before materializing a new regional record. A regional supplement
+missed by the broad field search must name its precise first-publication date
+and primary date evidence; the same date must appear in the regional inventory.
+The packet stores only
 bilingual paraphrases, claim locators, and limits, never full text. Held and
 preprint records stay out of evidence counts. For the reviewed DOI, the atlas
 uses the approved fields and keeps rejected discovery tags in audit

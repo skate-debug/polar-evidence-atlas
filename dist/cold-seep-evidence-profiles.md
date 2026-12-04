@@ -1106,41 +1106,41 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Gong, Y., Liang, J., Tian, D., Li, X., Yang, S., Deng, W., Fang, Y., & Feng, J. (2026). Haima cold seeps: Direct evidence for the occurrence of gas hydrates—a case study from the Qiongdongnan sea area, South China Sea. *Journal of Marine Science and Engineering, 14*(20), Article 1881. https://doi.org/10.3390/jmse14201881
 
-**Design / 研究设计**: Integrate 3D seismic, sub-bottom profiles, bathymetry and ROV observations/sampling.
+**Design / 研究设计**: Interpret 3D seismic reflectors and conduits together with bathymetry and sub-bottom profiles, then compare those indicators with seafloor imagery and physical hydrate recovery.
 
-整合三维地震、浅地层剖面、地形及 ROV 观测／采样。
+解释三维地震反射与通道，结合同区地形及浅地层剖面，再与海底影像和实物水合物回收对照。
 
-**Sampling scope / 采样范围**: Approximately 400 km² of southern Qiongdongnan Basin and Haima observations.
+**Sampling scope / 采样范围**: A 400 km² 3D seismic survey in the southern Qiongdongnan Basin and geological ground-truthing at Haima; the regional footprint is not a 400 km² microbiological survey.
 
-琼东南盆地南部约 400 km² 及海马观测。
+琼东南盆地南部 400 平方公里三维地震区及海马冷泉地质实地验证，覆盖范围并非 400 平方公里的微生物调查。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: The paper compiles seismic and ROV/coring observations; as described in §5 the hydrate recovery followed seep identification. A single synchronized cruise is not stated for all inputs.
 
-所核查摘要未说明采样日期。
+论文汇总地震、ROV 和取芯观测；据第 5 节，先识别冷泉，再回收水合物。各类数据未被描述为同次同步航次获取。
 
-**Methods / 方法**: Multibeam bathymetric mapping; Porewater and water geochemistry
+**Methods / 方法**: Multibeam bathymetric mapping; Marine geophysical survey; In situ seabed monitoring
 
-多波束测深测绘；孔隙水与水体地球化学
+多波束测深测绘；海洋地球物理调查；海底原位监测
 
-**Measured or derived / 测量或推导指标**: seismic fluid features and hydrate observations
+**Measured or derived / 测量或推导指标**: seismic indicators, ROV imagery and recovered hydrate specimens
 
-地震流体特征与水合物观测
+地震指标、ROV 影像及回收的水合物样品
 
-**Findings / 发现**: Gas chimneys, reflectors, pockmarks and ROV hydrate observations supported a connected deep-fluid and shallow seep/hydrate system.
+**Findings / 发现**: The survey identified bottom-simulating reflectors, gas chimneys and seabed pockmarks. At the Haima site the paper reports physical recovery of visible massive gas hydrate following ROV reconnaissance, rather than assigning hydrate solely from seismic indicators.
 
-气烟囱、反射层、麻坑及 ROV 水合物观测支持深层流体与浅部冷泉／水合物系统的联系。
+调查识别出似海底反射、气烟囱和海底麻坑。论文记录了 ROV 检查海马冷泉后取得可见块状天然气水合物的实物证据，并非只靠地震指标判定水合物赋存。
 
-**Citation limits / 引用边界**: Seismic conduits and hydrate occurrence do not quantify microbial communities or methane oxidation efficiency.
+**Citation limits / 引用边界**: Recovered hydrate verifies local occurrence, not hydrate abundance or active methane flux across the seismic footprint. No microbial taxa, biomass or oxidation rates were directly measured by this study.
 
-地震通道与水合物赋存不能量化微生物群落或甲烷氧化效率。
+回收水合物验证局部赋存，不能推定整个地震区的水合物量或活跃甲烷通量。研究未直接测定微生物类群、生物量或氧化速率。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Sections 2 (Data and Materials), 4 (Identification) and 5 (Sampling and Discovery), Figures 4–6.
 
-摘要：研究设计与主要结果。
+第 2 节数据与材料、第 4 节识别及第 5 节采样与发现，图 4—6。
 
-[Inspected source / 核查来源](https://doi.org/10.3390/jmse14201881) · `src:scs-haima-hydrate-geophysics-2026`
+[Inspected source / 核查来源](https://www.mdpi.com/2077-1312/14/20/1881) · `src:scs-haima-hydrate-geophysics-2026`
 
 ## Heavy hydrocarbons buffering by subsurface gas hydrate in cold seep systems
 
@@ -1226,6 +1226,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42425006) · `src:scs-pressure-hydrocarbon-consortia`
 
+## In Situ Observations Reveal That Internal Solitary Waves Promote Methane Release from the Seabed on the Northern Slope of the South China Sea
+
+南海神狐峡谷内孤立波与近底层溶解甲烷信号
+
+Ji, C., Tian, Z., Jia, Y., Chen, T., Su, P., & Yuan, S. (2026). In situ observations reveal that internal solitary waves promote methane release from the seabed on the northern slope of the South China Sea. *Journal of Marine Science and Engineering, 14*(20), Article 1914. https://doi.org/10.3390/jmse14201914
+
+**Design / 研究设计**: Identify internal solitary waves in current profiles; compare baseline-removed pressure and methane signals during events, and model sediment pressure responses.
+
+从流速剖面识别内孤立波，比较事件期间去除背景后的压力与甲烷信号，并模拟沉积物压力响应。
+
+**Sampling scope / 采样范围**: Site SH1 on a Shenhu Canyons ridge at about 655 m water depth. Bottom-boundary instruments monitored pressure, currents and dissolved methane, and a shallow core provided porewater context.
+
+神狐峡谷脊部 SH1 站，水深约 655 米。底边界层仪器监测压力、流速及溶解甲烷，浅层短岩芯提供孔隙水背景。
+
+**Time / 时间**: 20 August–3 September 2020, one 14-day deployment.
+
+2020 年 8 月 20 日至 9 月 3 日，连续布放 14 天。
+
+**Methods / 方法**: In situ seabed monitoring; Porewater and water geochemistry; Hydrodynamic transport modeling
+
+海底原位监测；孔隙水与水体地球化学；水动力输运模拟
+
+**Measured or derived / 测量或推导指标**: Filtered sensor anomalies compared with acoustic-current observations, not an areal methane flux measurement.
+
+滤波后的传感器异常值与声学流速观测对照，并非单位面积甲烷通量实测。
+
+**Findings / 发现**: Across the 11 event windows, bottom pressure perturbations were −80 to −472 Pa and dissolved methane perturbations were +0.01 to +0.22 nmol L⁻¹ after baseline filtering. Methane peaks did not correspond one-to-one with individual waves.
+
+11 个事件窗口内，去除背景后底层压力扰动为 −80 至 −472 Pa，溶解甲烷扰动为 +0.01 至 +0.22 nmol L⁻¹；甲烷峰与单个波不一一对应。
+
+**Citation limits / 引用边界**: The original unfiltered time series did not have a significant wave correlation. A single station with few episodes cannot separate transport from local release or determine a general methane flux. No community or oxidation assay was conducted.
+
+未滤波原始序列中未发现显著波动相关；单站少量事件无法区分输运与局地释放，也不能确定普遍甲烷通量。研究未进行群落或氧化速率测定。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, deployment at SH1 and signal processing; Results and Discussion §3.1, Figures 4–6 and Table 2.
+
+方法：SH1 布放及信号处理；结果与讨论第 3.1 节，图 4—6、表 2。
+
+[Inspected source / 核查来源](https://www.mdpi.com/2077-1312/14/20/1914) · `src:fl-shenhu-nearbottom-wave-methane`
+
 ## In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling
 
 原位深海表面增强拉曼传感器显示氰化物参与冷泉氮循环
@@ -1309,6 +1351,52 @@ Evidence locator / 证据位置：Abstract
 摘要
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aed8728) · `src:scs-haima-clam-sulfide-2026`
+
+## In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea
+
+南海福尔摩沙海脊 F 站活跃冷泉的甲烷浓度与通量分配
+
+Cao, L., Lian, C., Ran, X., Zhang, H., Wang, H., Zhou, L., Chen, H., Zhong, Z., Wang, M., & Li, C. (2026). In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea. *The Innovation Geoscience, 4*(1), Article 100192. https://doi.org/10.59717/j.xinn-geo.2026.100192
+
+**Design / 研究设计**: Measure near-bottom methane and hydrography, compare sediment porewaters, then partition modeled methane removal among advection, diffusion and oxidation under alternative parameter sets.
+
+测量近底甲烷及水文，比较沉积物孔隙水，再用不同参数组合模拟平流、扩散与氧化对甲烷去除的贡献。
+
+**Sampling scope / 采样范围**: Active vent and surrounding habitats at Site F on the Formosa Ridge, northeastern South China Sea. Water measurements above different habitats and six sediment push cores represent distinct sampling media.
+
+南海东北部福尔摩沙海脊 F 站活跃喷口及周边生境。不同生境上方的水体观测与六根沉积物短岩芯属于不同采样介质。
+
+**Time / 时间**: Discrete surveys in 2017, 2018 and 2020, not a continuous three-year record.
+
+2017、2018 和 2020 年的离散航次调查，并非三年连续观测。
+
+**Methods / 方法**: In situ seabed monitoring; Porewater and water geochemistry; Hydrodynamic transport modeling
+
+海底原位监测；孔隙水与水体地球化学；水动力输运模拟
+
+**Measured or derived / 测量或推导指标**: ROV sensor observations at the seep and along spatial transects; the range describes maxima rather than every sampled value.; Steady-state budget and sensitivity tests constrained by field measurements; advection out of the box is not atmospheric emission.
+
+ROV 在冷泉及空间断面上的传感器观测；范围指各航次最高值，并非全部样品的范围。；由实测数据约束的稳态收支及敏感性检验；平流离开箱体不等于向大气排放。
+
+**Findings / 发现**: Cruise-specific maxima at the active vent ranged from 6.87 to 55.9 µM dissolved methane. Methane generally decreased away from the vent. Baseline runs estimated 0.53–3.23 mol CH₄ m⁻² d⁻¹ at the active seep. Horizontal advection was the largest modeled sink from the near-seep box in all three survey years; the modeled aerobic oxidation contribution averaged below 10%.
+
+各航次活跃喷口的溶解甲烷最高值为 6.87—55.9 µM，浓度总体随离开喷口而下降。 基准模型估算活跃冷泉通量为 0.53—3.23 mol CH₄ m⁻² d⁻¹。三个航次年份的箱体模型均显示水平平流是最大去除项；模拟有氧氧化的平均贡献不足 10%。
+
+**Citation limits / 引用边界**: The oxidation term depends on assumed rates. These results are for near-seafloor survey conditions and a modeled box, not a measured microbial rate, a continuous seep flux or sea–air emission.
+
+氧化项依赖设定的速率。结果限于近底观测条件及模型箱体，不是微生物实测速率、连续渗漏通量或海气排放。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and methods, in situ measurements; Results, Venting fluids from the active seepage and spatial contrast, Table 1 and Figures 3–4.
+
+材料与方法：原位测量；结果：活跃冷泉喷口流体及空间对比，表 1 和图 3—4。
+
+Evidence locator / 证据位置：Results, Methane emission and flux of the active seep, Table 2 and Figure 5A–B; Discussion, transport and oxidation comparison.
+
+结果：活跃冷泉甲烷排放与通量，表 2、图 5A—B；讨论：输运与氧化对比。
+
+[Inspected source / 核查来源](https://www.researchgate.net/publication/399695272_iIn_situ_observations_of_methane_dynamics_in_an_active_cold_seep_of_the_Formosa_Ridge_the_South_China_Sea) · `src:fl-formosa-ridge-methane-flux-partition`
 
 ## Methane Solubility in a Gas Hydrate Environment at the Shenhu Trial Production Area, Northern South China Sea
 
@@ -4276,7 +4364,7 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 福尔摩沙海脊潮汐与甲烷释放的长期原位观测
 
-Zhang, X., Luan, Z., Du, Z., Li, L., Xi, S., Lian, C., & Zhang, X. (2025). Tidal modulation and temporal dynamics of methane emissions at the Formosa ridge: Insights from in-situ observations. *Frontiers in Marine Science, 12*, Article 1633033. https://doi.org/10.3389/fmars.2025.1633033
+Zhang, X., Luan, Z., Du, Z., Li, L., Xi, S., Lian, C., & Zhang, X. (2025). Tidal modulation and temporal dynamics of methane emissions at the Formosa Ridge: Insights from in-situ observations. *Frontiers in Marine Science, 12*, Article 1633033. https://doi.org/10.3389/fmars.2025.1633033
 
 **Design / 研究设计**: Monitor gas-emission intensity with ADCP, CTD and current instruments and compare bottom-pressure cycles.
 
@@ -6010,6 +6098,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37687050) · `src:scs-trichoderma-lipids-terpenoids`
 
+## Macrofauna community of the cold seep area at Site F, South China Sea
+
+南海 F 站冷泉底栖大型动物斑块及甲烷利用估算
+
+Wang, H., Wang, X., Cao, L., Zhong, Z., Luan, Z., & Li, C. (2023). Macrofauna community of the cold seep area at Site F, South China Sea. *Frontiers in Marine Science, 10*, Article 1068916. https://doi.org/10.3389/fmars.2023.1068916
+
+**Design / 研究设计**: Map dominant fauna from imagery, cross-check with physical specimens, and estimate methane consumption for dominant animals using body mass and published assumptions.
+
+从影像绘制优势动物分布，并与实物样品核对，再基于体重与已发表假设估算优势动物甲烷消耗。
+
+**Sampling scope / 采样范围**: Site F, Formosa Ridge. A 20,000 m² image mosaic and later targeted grabs describe the seep community and local near-bed methane and oxygen.
+
+福尔摩沙海脊 F 站。以 20,000 平方米海底影像拼图及后续定点抓斗描述冷泉群落，并配合局地近底甲烷与氧观测。
+
+**Time / 时间**: RV Kexue photographic survey in 2016 and targeted grab/environmental observations in 2020.
+
+科学号 2016 年开展摄影调查，2020 年进行定点抓斗及环境观测。
+
+**Methods / 方法**: In situ seabed monitoring; Porewater and water geochemistry
+
+海底原位监测；孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Counts across two observation modes and spatial density maps for the dominant fauna.
+
+两种观测方式合并的分类记录及优势动物密度分布图。
+
+**Findings / 发现**: The combined mosaic and grab inventory contained 41 species or higher taxonomic categories; 34 assignments reached species or genus. Mussel Gigantidas platifrons density peaked in northern patches, whereas squat lobster Shinkaia crosnieri peaked in southern patches.
+
+影像和抓斗合计记录 41 个物种或较高阶元，其中 34 个鉴定到种或属。平顶巨型贻贝 Gigantidas platifrons 密度峰主要在北部斑块，深海铠甲虾 Shinkaia crosnieri 则在南部斑块。
+
+**Citation limits / 引用边界**: Images have taxon-specific visibility, and different-year sampling modes are not a repeated identical census. Methane-consumption values are scaled estimates, not direct oxidation or symbiont assays.
+
+影像的分类分辨率因类群而异，不同年份的采样方式并不是同样方法的重复普查。甲烷消耗量是尺度外推，并非甲烷氧化或宿主共生体的直接测定。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods §§2.1–2.2; Results §3.2, Figures 2–4.
+
+方法第 2.1—2.2 节；结果第 3.2 节，图 2—4。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1068916/full) · `src:fl-site-f-mapped-macrofauna`
+
 ## Metal-Driven Anaerobic Oxidation of Methane as an Important Methane Sink in Methanic Cold Seep Sediments
 
 金属驱动的厌氧甲烷氧化：冷泉产甲烷带沉积物中的补充甲烷汇
@@ -6265,6 +6395,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38102689) · `src:scs-remirge-functional-phylogeny`
+
+## Pulsed turbidite and methane seep records in the north western South China Sea since the last glacial maximum
+
+南海西北陆坡 Q6 岩芯的浊积层与古甲烷渗漏地球化学
+
+Li, J., Miao, X., Feng, X., Jiang, R., Zhao, M., Dan, X., Xiao, Q., & Wei, J. (2023). Pulsed turbidite and methane seep records in the north western South China Sea since the last glacial maximum. *Frontiers in Marine Science, 10*, Article 1147751. https://doi.org/10.3389/fmars.2023.1147751
+
+**Design / 研究设计**: Combine grain-size and element ratios with total organic carbon, carbonate and chromium-reducible sulfur. Assess candidate methane-affected horizons using the stratigraphic and earlier isotope context.
+
+综合粒度及元素比值、总有机碳、碳酸盐和铬还原硫指标，结合地层和此前同位素资料识别可能受甲烷影响的层位。
+
+**Sampling scope / 采样范围**: Core Q6, 2.72 m long, collected at 1,400 m water depth on the northwestern South China Sea slope. Not a modern seep-water time series.
+
+南海西北陆坡水深 1,400 米处的 Q6 岩芯，长 2.72 米。并非现代冷泉水体时间序列。
+
+**Time / 时间**: Collected in April–May 2019. The dated sediments preserve a late Quaternary record extending from the last glacial maximum.
+
+2019 年 4—5 月采集；定年层位用于重建末次冰盛期以来的晚第四纪记录。
+
+**Methods / 方法**: Porewater and water geochemistry
+
+孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Sediment chemistry and stratigraphic proxy association, not a rate assay.
+
+沉积化学与地层代理指标的关联，不是速率测定。
+
+**Findings / 发现**: Chromium-reducible sulfur tracked total sulfur (R² = 0.94), and carbonate increased within pyrite-rich intervals. The authors interpreted the combined lithologic and geochemical pattern as evidence for past methane influence.
+
+铬还原硫与总硫变化一致（R² = 0.94），碳酸盐在富黄铁矿层位升高。作者将综合岩性与地球化学特征解释为古甲烷影响的证据。
+
+**Citation limits / 引用边界**: The geochemical signature and age model do not directly measure historic AOM rate, modern activity, microbial identity or the extent of seepage beyond the core.
+
+地球化学特征与年代模型不直接测量历史 AOM 速率、现代活性、微生物身份或岩芯以外的渗漏范围。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and methods §§2.1, 2.3–2.5; Results and discussion §3.2, Figures 6–7.
+
+材料与方法第 2.1、2.3—2.5 节；结果与讨论第 3.2 节，图 6—7。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1147751/full) · `src:fl-nw-scs-q6-paleo-seep-sulfur`
 
 ## Riddles of Lost City: Chemotrophic Prokaryotes Drives Carbon, Sulfur, and Nitrogen Cycling at an Extinct Cold Seep, South China Sea
 

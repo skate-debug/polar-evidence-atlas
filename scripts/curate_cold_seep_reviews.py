@@ -43,9 +43,16 @@ def write(path, value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true", help="replace only the explicit reviewed packet IDs")
+    parser.add_argument("--doi", action="append", default=[], help="review only these packet DOIs")
     args = parser.parse_args()
     packets = read(ROOT / "config/cold_seep_reviewed.json", [])
     decisions = read(ROOT / "config/cold_seep_review_decisions.json", [])
+    if args.doi:
+        requested = {value.lower() for value in args.doi}
+        if requested - {packet["doi"] for packet in packets}:
+            raise SystemExit("Requested DOI has no explicit South China Sea review packet")
+        packets = [packet for packet in packets if packet["doi"] in requested]
+        decisions = []
     sources, claims = read(DATA / "sources.json"), read(DATA / "claims.json")
     inventory = read(DATA / "cold_seep_candidates.json", read(DATA / "public/cold_seep_candidates.json"))
     candidates = {item["doi"]: item for item in inventory["candidates"]}
@@ -145,7 +152,7 @@ def main():
                 "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
                 "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
                 "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims." if access == "abstract" else "Extend with additional section- or figure-specific claims as needed.",
-                "inspected_abstract_sha256": hashlib.sha256(str(abstract).encode()).hexdigest() if abstract else None}
+                "inspected_abstract_sha256": hashlib.sha256(str(abstract).encode()).hexdigest() if abstract else reviews.get(doi, {}).get("inspected_abstract_sha256")}
     for item in decisions:
         if item["doi"] in by_doi:
             raise SystemExit(f"Non-curated decision overlaps curated source: {item['doi']}")
@@ -164,7 +171,8 @@ def main():
     write(DATA / "concepts.json", concepts)
     write(DATA / "metadata.json", metadata)
     write(DATA / "i18n.zh-CN.json", translations)
-    write(DATA / "cold_seep_reviews.json", {"schema_version": "1.0", "updated_at": CHECKED,
+    write(DATA / "cold_seep_reviews.json", {"schema_version": "1.0", "updated_at": max(
+        [ledger.get("updated_at", CHECKED), CHECKED] + [row["reviewed_at"] for row in reviews.values() if row.get("reviewed_at")]),
         "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
         "reviews": sorted(reviews.values(), key=lambda item: item["doi"])})
     print(f"Materialized {len(packets)} reviewed packets; {len(sources)} total sources, {len(claims)} claims, {len(reviews)} queue decisions.")

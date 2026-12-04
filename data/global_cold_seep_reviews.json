@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -2861,15 +2861,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s41467-021-26549-5",
       "source_id": "src:gcs-arctic-methane-states",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/34728618",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Compare SCS seepage-stage effects using methane transport state rather than geographic labels alone.",
-      "reason_zh": "比较南海渗漏阶段效应时，采用甲烷输运状态并保留地域与动力差异。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-021-26549-5",
+      "locator": "Methods, field operations and gene quantification; Results, Non-steady-state sites showing increasing methane flux and Active methane seepage, Figures 4B–C and 5B–C.",
+      "reason": "Use the core-resolved marker and porewater contrast as a comparison with SCS seepage-stage sediment studies, not as a rate calibration.",
+      "reason_zh": "可将岩芯分辨的标记序列与孔隙水对照用于比较南海不同渗漏阶段的沉积物研究，不用于速率校准。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -2882,7 +2882,7 @@
         "arctic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "cf9caf73fdc0fabf67f4943ec24fb71054e60fa0dc168d58c00897a2c678d5a9"
     },
     {
       "doi": "10.1038/s41467-022-28129-7",
@@ -3570,6 +3570,33 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.1038/s41598-024-72865-3",
+      "candidate_id": "global-seep-candidate:10-1038-s41598-024-72865-3",
+      "source_id": "src:fl-vestnesa-pockmark-paleo-isotopes",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-024-72865-3",
+      "locator": "Methods, Core handling and logging and Stable isotopes; Results, δ¹³C and temperature variability in cores 940 and 1252, Figure 3H and main-text description of Figure S4.",
+      "reason": "Cite for a dated Arctic seep-sediment isotope record and a temporal contrast with present-day seep surveys, not as present-day cruise microbiology.",
+      "reason_zh": "可引用有年代约束的北极渗漏沉积物同位素记录，与现代冷泉调查作时间尺度对照；不能作为现代航次微生物研究。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41598-025-32153-0",
@@ -6276,6 +6303,34 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.1186/s12866-025-04547-7",
+      "candidate_id": "global-seep-candidate:10-1186-s12866-025-04547-7",
+      "source_id": "src:fl-ulleung-chimney-smtz-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s12866-025-04547-7",
+      "locator": "Methods, Sample preparation; Results, Geochemical properties, Figure 2A.",
+      "reason": "Cite as a non-SCS complement to Haima sediment records on how the depth of a methane transition varies between geological conduits and reference sediments.",
+      "reason_zh": "可作为海马冷泉沉积物的南海外对照，用于讨论甲烷转换层在地质通道与参照沉积物之间的深度差异。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1186/s12915-020-00921-1",
       "candidate_id": "global-seep-candidate:10-1186-s12915-020-00921-1",
       "status": "awaiting_source_review",
@@ -7072,15 +7127,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2024-1328357",
       "source_id": "src:gcs-svalbard-sw-slope-seeps",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2024.1328357",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Extend mapped active seepage southwest of Svalbard beyond Storfjordrenna.",
-      "reason_zh": "把已测绘的活跃渗漏扩展到 Storfjordrenna 以外的斯瓦尔巴西南侧。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1328357/full",
+      "locator": "Data and methods §3; Results §§4.1–4.2 and §4.4, Figures 2–4 and Table 1.",
+      "reason": "Use to distinguish camera, acoustics and carbonate proxies when comparing detection of seep activity with SCS sites.",
+      "reason_zh": "比较南海与北极冷泉活动时，可用此例区分影像、声学及碳酸盐指标。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "carbonate",
         "sediment",
@@ -8319,15 +8374,15 @@
       "candidate_id": "global-seep-candidate:10-5194-bg-23-3139-2026",
       "source_id": "src:gcs-vesteralen-coral-aom",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.5194/bg-23-3139-2026",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Use for Nordic-margin seep–coral coupling and a shallow ANME-1b biofilm.",
-      "reason_zh": "用于北欧陆缘冷泉与冷水珊瑚的耦合，以及浅层 ANME-1b 生物膜。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://bg.copernicus.org/articles/23/3139/2026/",
+      "locator": "Methods §§3.1–3.6; Results §§4.2–4.5, Figures 4–5; Discussion §§5.1–5.2, including the distinction between bulk sediment and isolated biofilm.",
+      "reason": "Use as a Nordic-margin contrast in centimetre-scale sediment methane gradients, keeping porewater transitions, biofilm horizons and coral distribution separate.",
+      "reason_zh": "可用作北欧陆缘厘米尺度甲烷梯度对照，并区分孔隙水转换带、生物膜层位和珊瑚分布。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment",
         "carbonate"

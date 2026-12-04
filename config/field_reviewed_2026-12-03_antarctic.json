@@ -1,0 +1,162 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1007/s00248-025-02604-2", "slug": "araon-ross-sea-vertical-bacteria",
+      "title_zh": "南极罗斯海细菌群落的垂向结构与功能推断",
+      "fields": ["antarctic-prokaryotes", "polar-earth-system"], "domains": ["Antarctic prokaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:ross-sea"], "habitats": ["habitat:marine-water-column", "habitat:deep-ocean"],
+      "methods": ["method:amplicon-sequencing", "method:geochemistry"], "accessions": ["PRJNA1266853"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://link.springer.com/article/10.1007/s00248-025-02604-2",
+      "type": ["Vertical Ross Sea bacterial profiles with water-mass and particle measurements", "罗斯海细菌垂向剖面及水团与颗粒物测定"],
+      "scope": ["Five Ross Sea stations sampled at surface, deep chlorophyll maximum, mesopelagic or near-bottom depths.", "罗斯海五个站位，涵盖表层、深层叶绿素最大值、半深海层或近底层。"],
+      "time": ["January 2023, RVIB Araon cruise.", "2023 年 1 月 Araon 号破冰科考航次。"],
+      "design": ["Compare 16S bacterial profiles by depth alongside hydrography, dissolved nutrients and particulate carbon/nitrogen; infer metabolic pathways separately from the marker profiles.", "将不同深度的细菌 16S 群落谱与水文、溶解营养盐及颗粒态碳氮对照，并另行以标记谱推断代谢通路。"],
+      "use": ["Cite for a recent Ross Sea depth contrast in marker diversity and particulate organic carbon.", "可引用罗斯海近期水柱调查中标记序列多样性和颗粒有机碳的深度对比。"],
+      "limit": ["DNA detection at two depths does not demonstrate downward transport. Archaeal reads were removed; predicted pathways are not measured metagenomes, activity or flux.", "两个深度检出相同 DNA 不等于证实向下输运。分析剔除了古菌读段；预测通路并非实测宏基因组、代谢活性或通量。"],
+      "findings": [
+        {"id": "ross-vertical-bacterial-diversity", "object": "habitat:marine-water-column", "evidence": "reported",
+         "statement": ["The study retained 924 ASVs. Observed ASV richness, Shannon, Chao1 and Simpson metrics increased with depth in the sampled profiles.", "研究保留 924 个扩增子序列变体；在所采剖面中，观测 ASV 丰富度以及 Shannon、Chao1 和 Simpson 指标随深度增加。"],
+         "basis": ["Bacterial marker amplicons after quality filtering, compared across the sampled depth layers.", "对质控后细菌标记扩增子数据按采样深度层比较。"],
+         "locator": ["Materials and Methods, Sampling Site and Sample Collection and Bioinformatics; Results, Distribution of Microbial Diversity, Figures 2–3.", "材料与方法：采样站位与样品采集、生物信息学；结果：微生物多样性分布，图 2—3。"]},
+        {"id": "ross-particulate-carbon-depth", "object": "nutrient:organic-carbon", "evidence": "reported",
+         "statement": ["Reported particulate organic carbon concentrations ranged from 13.23 to 43.65 µM at the surface and 6.64 to 14.58 µM in bottom waters.", "报告的颗粒有机碳浓度在表层为 13.23—43.65 µM，在底层水为 6.64—14.58 µM。"],
+         "basis": ["Volumetric particulate carbon measurements, not sediment-trap fluxes.", "按体积计的颗粒态碳测量值，并非沉积物捕集器测得的通量。"],
+         "locator": ["Results, Physicochemical Characteristics of Seawater, Table 1.", "结果：海水理化性质，表 1。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1591986", "slug": "galindez-plankton-and-bacteria",
+      "title_zh": "南极半岛西部加林德斯岛海域浮游细菌与浮游植物的季节变化",
+      "fields": ["antarctic-prokaryotes", "polar-eukaryotes"], "domains": ["Antarctic prokaryotes", "Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula"], "habitats": ["habitat:surface-ocean"],
+      "methods": ["method:amplicon-sequencing", "method:microscopy", "method:geochemistry"], "processes": ["process:microbial-seasonality"],
+      "accessions": ["PRJNA1234644"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1591986/full",
+      "type": ["Multi-season coastal time series pairing phytoplankton microscopy and bacterial 16S profiles", "沿岸多季节时间序列，结合浮游植物镜检与细菌 16S 群落谱"],
+      "scope": ["Surface water near Galindez Island in the Wilhelm Archipelago; the campaign collected 280 water samples. Spring and early summer coverage was concentrated at Station 3.", "威廉群岛加林德斯岛附近表层海水，调查共采集 280 份海水样品；春季和初夏的采样主要集中在 3 号站。"],
+      "time": ["Three consecutive Ukrainian Antarctic expeditions spanning 2019–2021. Sampling was concentrated from February through April, with additional October–January coverage.", "2019—2021 年乌克兰连续三次南极考察。采样集中于 2—4 月，并补充了 10 月至次年 1 月的观测。"],
+      "design": ["Track phytoplankton biomass with microscopy and bacterial composition with 16S amplicons. Compare observed variation with hydrochemistry and distinguish it from marker-based functional predictions.", "以显微镜追踪浮游植物生物量，用 16S 扩增子比较细菌组成，结合水化学解释观测变化并区分标记谱推断功能。"],
+      "use": ["Cite for contrasting taxonomic succession in overlapping phytoplankton and bacterial coastal time series.", "可引用沿岸浮游植物与细菌时间序列的类群演替对比。"],
+      "limit": ["Uneven coverage and missing hydrochemistry in some months preclude a uniform year-round comparison. Co-variation is not a direct host–microbe interaction, and pathway predictions are not activities.", "采样覆盖不均，个别月份缺测水化学，不能开展均衡的全年比较。共同变化并非直接互作的证据，通路推断也不等于代谢活性。"],
+      "findings": [
+        {"id": "galindez-2021-relative-succession", "object": "process:microbial-seasonality", "evidence": "reported",
+         "statement": ["Between January and April 2021, Polaribacter declined from 14.5% to 2.8% of reads while SAR11 clade Ia increased from 2% to 18.3%.", "2021 年 1—4 月，Polaribacter 的读段比例由 14.5% 降至 2.8%，SAR11 Ia 支系则由 2% 升至 18.3%。"],
+         "basis": ["Time-specific relative bacterial 16S abundance; not absolute biomass.", "不同时点的细菌 16S 相对丰度，不代表绝对生物量。"],
+         "locator": ["Methods, Bacterioplankton and phytoplankton sampling; Results, Phytoplankton dynamics and bacterioplankton community structure, Figure 3E.", "方法：浮游细菌和浮游植物采样；结果：浮游植物动态与浮游细菌群落结构，图 3E。"]},
+        {"id": "galindez-phytoplankton-2019-bloom", "object": "process:phytoplankton-bloom-phenology", "evidence": "reported",
+         "statement": ["In 2019 the study observed a coccolithophore biomass peak of 221.7 mg m⁻³ on 7 February and a later diatom peak of 360.8 mg m⁻³ on 7 March.", "2019 年，研究在 2 月 7 日观测到颗石藻生物量峰值 221.7 mg m⁻³，随后在 3 月 7 日观测到硅藻峰值 360.8 mg m⁻³。"],
+         "basis": ["Separate microscopy-based phytoplankton biomass estimates, not bacterial or carbon fixation measurements.", "根据独立显微镜观测估算的浮游植物生物量，并未测定细菌量或固碳速率。"],
+         "locator": ["Results, Phytoplankton dynamics and bacterioplankton community structure, Figure 2A.", "结果：浮游植物动态与浮游细菌群落结构，图 2A。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1755917", "slug": "cape-evans-bottom-ice-diatom",
+      "title_zh": "南极埃文斯角固定海冰底部的菱形藻基因组",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:ross-sea"], "habitats": ["habitat:bottom-sea-ice"],
+      "methods": ["method:shotgun-metagenomics", "method:genome-resolved-analysis", "method:microscopy"], "accessions": ["PRJNA1454863"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1755917/full",
+      "type": ["Bottom landfast-ice diatom genome assembled from environmental metagenomes", "从固定海冰底部环境宏基因组重建硅藻基因组"],
+      "scope": ["The bottom 300 mm of 1.8-m landfast sea ice at Cape Evans, McMurdo Sound. The study centers on one Nitzschia genome.", "麦克默多湾埃文斯角 1.8 米厚固定海冰的底部 300 毫米；文章重点分析一套菱形藻基因组。"],
+      "time": ["November 2022 austral spring sampling.", "2022 年 11 月南半球春季采样。"],
+      "design": ["Recover a diatom metagenome-assembled genome, use microscopy and phylogenies for placement, and compare predicted gene families with other diatom genomes.", "重建硅藻宏基因组组装基因组，利用镜检和系统发育分析分类位置，并将预测基因家族与其他硅藻基因组比较。"],
+      "use": ["Cite for the feasibility of recovering a eukaryotic genome from bottom sea ice and for gene-family hypotheses to test against independent ice and water samples.", "可用于说明从底层海冰重建真核基因组的可行性，以及需用独立海冰与海水样品检验的基因家族假设。"],
+      "limit": ["A single draft genome does not describe whole-community diversity or prove cold-adaptation phenotypes. The species-level placement is tentative, and comparative absences depend on assembly, annotation and sampled reference taxa.", "单套草图基因组无法描述整个群落的多样性或证明低温适应表型。物种归属仍属初步判断，比较所得的缺失受组装、注释与参照物种选择影响。"],
+      "findings": [
+        {"id": "nitzschia-bottom-ice-mag", "object": "habitat:bottom-sea-ice", "evidence": "reported",
+         "statement": ["The bottom-ice metagenome yielded a 50.9 Mb diatom assembly with 95% BUSCO completeness; the genome phylogeny placed it within Nitzschia.", "从底冰宏基因组重建了 50.9 Mb 的硅藻基因组，BUSCO 完整度为 95%；系统发育分析将其归入菱形藻属 Nitzschia。"],
+         "basis": ["Draft-genome size and completeness estimate together with phylogenetic placement.", "基因组草图长度、完整度估计及系统发育定位。"],
+         "locator": ["Methods §§2.1–2.2; Results §3.1, Figures 1–2.", "方法第 2.1—2.2 节；结果第 3.1 节，图 1—2。"]},
+        {"id": "polar-diatom-family-overlap", "object": "process:cold-adaptation", "evidence": "inferred",
+         "statement": ["The focal Nitzschia and Fragilariopsis cylindrus shared 104 predicted gene families not found in the six non-polar diatom genomes included in this comparison.", "目标菱形藻与柱状脆杆藻 Fragilariopsis cylindrus 共享 104 个预测基因家族，这些家族在对比所用的六套非极地硅藻基因组中未检出。"],
+         "basis": ["Ortholog clustering within the eight-genome comparison, not a genome-wide survey of all diatoms.", "八套基因组中的直系同源分群，并非对所有硅藻的基因组普查。"],
+         "locator": ["Results §3.2, Comparative genomic analysis, Figure 3B.", "结果第 3.2 节：比较基因组分析，图 3B。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1726848", "slug": "south-georgia-aerosol-viral-ecology",
+      "title_zh": "亚南极南乔治亚岛空气与降水的 DNA 病毒多样性",
+      "fields": ["antarctic-viruses"], "domains": ["Antarctic viruses"], "poles": ["Antarctic"],
+      "regions": ["region:south-georgia"], "habitats": ["habitat:coastal-aerosol"],
+      "methods": ["method:viral-metagenomics", "method:phylogenetics"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1726848/full",
+      "type": ["Subantarctic coastal and inland air/rain virome comparison", "亚南极沿岸与岛内空气及雨水病毒组对照"],
+      "scope": ["King Edward Point on the coast and Deadman's Cairn inland on South Georgia. This is a subantarctic atmospheric comparison, not seawater, Antarctic mainland or sea-ice sampling.", "南乔治亚岛沿岸爱德华国王角及岛内 Deadman's Cairn，属亚南极大气对照，不是海水、南极大陆或海冰采样。"],
+      "time": ["15–21 October 2021.", "2021 年 10 月 15—21 日。"],
+      "design": ["Compare sequencing-derived viral units in air and rain, examine assembly and read-mapping results, and place selected units against reference viral proteomes.", "比较空气与雨水中由测序识别的病毒单元，核对组装及读段比对结果，并参照病毒蛋白组判断部分单元的亲缘关系。"],
+      "use": ["Cite as a subantarctic environmental virome baseline illustrating that water, rain and air are distinct sample compartments.", "可作为亚南极环境病毒组的基线，提醒读者区分海水、雨水和空气样品。"],
+      "limit": ["Low biomass, a brief campaign and collection differences constrain comparisons between sites and sample types. Sequence similarity does not identify an actual host, viable particles or a transport direction.", "低生物量、短期观测和采样差异限制了站位及样品类型的比较。序列相似性不能确定实际宿主、颗粒活性或输运方向。"],
+      "findings": [
+        {"id": "south-georgia-viral-sequence-units", "object": "habitat:coastal-aerosol", "evidence": "reported",
+         "statement": ["The study recovered 60 viral sequence units longer than 3 kb from its combined air and rain collections. Relative diversity at the two sites did not show a simple site contrast across collection types.", "空气与雨水样品共获得 60 个长于 3 kb 的病毒序列单元。跨采样类型比较时，两站的相对多样性没有呈现单一的站位差异。"],
+         "basis": ["Assembled DNA sequence units and Shannon diversity; not counts of infectious particles.", "基于组装 DNA 序列单元与 Shannon 多样性分析，不是有感染性的颗粒计数。"],
+         "locator": ["Methods §§2.1, 2.3–2.4; Results §3.1, Figures 2–3.", "方法第 2.1、2.3—2.4 节；结果第 3.1 节，图 2—3。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41561-026-02054-6", "slug": "blood-falls-relict-diatom-assemblage",
+      "title_zh": "南极泰勒冰川血瀑布冰下卤水出流区的海洋微型真核生物信号",
+      "fields": ["polar-eukaryotes", "antarctic-prokaryotes"], "domains": ["Polar eukaryotes", "Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:mcmurdo-dry-valleys", "region:east-antarctica"], "habitats": ["habitat:subglacial-brine-outflow", "habitat:glacial-ice"],
+      "methods": ["method:amplicon-sequencing", "method:metatranscriptomics", "method:phylogenetics"], "accessions": ["PRJNA1268596", "10.5281/zenodo.17291394"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41561-026-02054-6",
+      "type": ["Brine-influenced habitat comparison using rRNA profiles and metatranscriptomes", "基于 rRNA 群落谱和宏转录组的卤水影响生境对比"],
+      "scope": ["Taylor Glacier terminus at Blood Falls, with brine-stained ice, mud and sediment among the 18 local samples, compared with 109 Dry Valleys aquatic, 14 aeolian, and 26 McMurdo Sound samples.", "泰勒冰川血瀑布末端 18 份样品含受卤水染色的冰、泥与沉积物；并与干谷 109 份水生样品、14 份风成样品及麦克默多湾 26 份样品比较。"],
+      "time": ["Combined survey and reused reference data. Marine reference amplicons were collected in 2015; aeolian data span deployments in 2013–2014 and 2018–2019.", "结合本次调查和再利用的参照数据。海洋参照扩增子样品采集于 2015 年；风成样品采集装置布放于 2013—2014 年和 2018—2019 年。"],
+      "design": ["Use targeted rRNA profiles to measure sequence overlap, compare diatom haplotypes and use RNA expression data from a subset to test for transcribed functions.", "用靶向 rRNA 标记比较序列重叠，分析硅藻单倍型，并利用部分样品的 RNA 表达数据检查转录功能。"],
+      "use": ["Cite for the enrichment of marine diatom signatures in a glacier-brine-influenced setting and the contrast between eukaryotic and prokaryotic signals.", "可引用冰川卤水影响环境中海洋硅藻信号富集，以及真核与原核信号的差异。"],
+      "limit": ["Samples were taken at the brine-influenced terminus, not directly from the isolated subglacial reservoir. Shared ASVs do not by themselves date isolation, while transcription does not establish productivity or growth rate.", "样品采自受卤水影响的冰川末端，而不是直接取自隔绝的冰下库。共享 ASV 本身不能确定隔离年代，转录信号也不能确定生产力或生长速度。"],
+      "findings": [
+        {"id": "taylor-marine-diatom-overlap", "object": "habitat:subglacial-brine-outflow", "evidence": "reported",
+         "statement": ["Diatom ASVs shared with the McMurdo Sound marine reference accounted for 20.4% of Taylor Glacier terminus diatom ASVs versus 1.5% in the Dry Valleys aquatic collections. The study found no analogous enrichment of marine prokaryote ASVs at the terminus.", "与麦克默多湾海洋参照共享的硅藻 ASV，占泰勒冰川末端全部硅藻 ASV 的 20.4%，而在干谷水生样品中只占 1.5%。冰川末端未发现类似的海洋原核 ASV 富集。"],
+         "basis": ["Cross-habitat overlap of marker-defined taxa relative to their corresponding ASV inventories.", "按各生境的 ASV 目录计算标记类群跨生境重叠。"],
+         "locator": ["Methods, Sample collection; Results, ASV overlap and indicator analyses, Figures 2–4.", "方法：样品采集；结果：ASV 重叠和指示类群分析，图 2—4。"]},
+        {"id": "taylor-diatom-transcript-contrast", "object": "realm:eukaryota", "evidence": "reported",
+         "statement": ["Blood Falls diatom RNA profiles showed higher representation of photosynthesis and Calvin cycle functions than Dry Valleys aquatic profiles; relative to the marine reference the contrasts instead included ion transport and DNA repair.", "相较干谷水生硅藻，血瀑布硅藻 RNA 中光合作用和卡尔文循环功能的相对代表性较高；相较海洋参照，差异则包括离子转运和 DNA 修复。"],
+         "basis": ["Taxon-assigned transcript comparisons of selected functional orthologues across three biotopes.", "比较三类生境中分配给硅藻的部分功能直系同源基因转录本。"],
+         "locator": ["Methods, Metatranscriptomics; Results, metatranscriptomic comparison, Figure 6.", "方法：宏转录组；结果：宏转录组对比，图 6。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-55997-6", "slug": "windsled-air-and-firn-transect",
+      "title_zh": "东南极高原风帆雪橇断面的空气与雪冰细菌生物地理",
+      "fields": ["antarctic-prokaryotes", "polar-earth-system"], "domains": ["Antarctic prokaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"], "habitats": ["habitat:firn"],
+      "methods": ["method:amplicon-sequencing", "method:flow-cytometry", "method:geochemistry"], "accessions": ["PRJNA1042783"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41467-025-55997-6",
+      "type": ["WindSled transect with paired low-biomass air and shallow snow/ice cores", "风帆雪橇断面配对采集低生物量空气和浅层雪冰岩芯"],
+      "scope": ["A 2,578 km traverse on the East Antarctic Plateau. Air and snow/ice were compared at three sites, with microbiological cores divided into depth intervals to 4 m.", "东南极高原 2,578 公里穿越断面；三个点位用于空气与雪冰对比，微生物用雪冰岩芯按深度分段至 4 米。"],
+      "time": ["2018–2019 austral summer WindSled field campaign.", "2018—2019 年南半球夏季风帆雪橇调查。"],
+      "design": ["Compare paired air and snow/ice 16S profiles, measured chemistry and atmospheric conditions. The study also assessed cellular evidence separately from DNA detection.", "比较成对采集的空气和雪冰 16S 群落谱、实测化学及大气条件，并将细胞实验的证据与 DNA 检出分开。"],
+      "use": ["Cite as a low-biomass control comparison for airborne versus interior continental snow and firn communities, not as a sea-ice benchmark.", "可作为低生物量对照，比较空气与大陆内陆雪和粒雪群落，不作为海冰基准。"],
+      "limit": ["Three paired sites and a single traverse cannot estimate continental microbial deposition flux or in situ growth. Relative read fractions can differ with matrix, collection and biomass.", "三个配对站位和一次断面调查不能估算全大陆微生物沉降通量或原位生长。相对读段比例可能随样品基质、采集方法和生物量改变。"],
+      "findings": [
+        {"id": "windsled-air-ice-shared-asvs", "object": "habitat:firn", "evidence": "reported",
+         "statement": ["Fourteen bacterial ASVs were shared by air and snow/ice cores. They represented 23% of air reads but 0.8% of core reads.", "空气与雪冰岩芯共享 14 个细菌 ASV，分别占空气读段的 23% 和雪冰岩芯读段的 0.8%。"],
+         "basis": ["Shared ASVs and their separate within-matrix read fractions.", "共享序列变体以及它们在各自样品基质中的读段比例。"],
+         "locator": ["Methods, Snow/Ice and Air Sampling; Results, bacterial diversity profiles, Figure 4B–C.", "方法：雪冰与空气采样；结果：细菌多样性剖面，图 4B—C。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-66275-w", "slug": "antarctic-winter-lidar-production",
+      "title_zh": "星载激光雷达约束的南大洋冬季浮游植物净初级生产力",
+      "fields": ["polar-earth-system", "polar-eukaryotes"], "domains": ["Polar Earth system", "Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean", "region:ross-sea"], "habitats": ["habitat:surface-ocean", "habitat:marine-water-column"],
+      "methods": ["method:remote-sensing", "method:ocean-biogeochemical-model", "method:machine-learning"], "processes": ["process:carbon-fixation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.nature.com/articles/s41467-025-66275-w",
+      "type": ["Satellite-based phytoplankton production reconstruction with float comparisons", "结合浮标验证的卫星浮游植物生产力重建"],
+      "scope": ["Antarctic-sector surface ocean and seasonal sea-ice zone. The principal time series compares winter (June–August) CALIOP- and MODIS-derived net primary production estimates.", "南极周边表层海洋及季节性海冰区。主要时间序列比较 CALIOP 和 MODIS 推算的冬季（6—8 月）净初级生产力。"],
+      "time": ["Optical input years include 2006–2023. Figure 1 compares annual winter estimates for 2007–2022 and reports a late-period fit for 2012–2022.", "光学输入包括 2006—2023 年数据。图 1 比较 2007—2022 年逐年冬季估计，并给出 2012—2022 年后段的拟合。"],
+      "design": ["Reconstruct optical inputs using satellite LiDAR, apply a carbon-based productivity model, and compare with optical-satellite estimates, alternative production algorithms and BGC-Argo profiles.", "基于卫星激光雷达重建光学输入，应用基于碳的生产力模型，并与被动光学卫星估计、其他生产力算法及生物地球化学 Argo 剖面比较。"],
+      "use": ["Cite for sensitivity of winter Southern Ocean production estimates to observation coverage and algorithm, not for measured production inside sea ice.", "可引用南大洋冬季生产力估计对观测覆盖及算法的敏感性，不用于引用海冰内部生产力实测。"],
+      "limit": ["The production estimates depend on an optical reconstruction partly trained on MODIS and a productivity model. They do not measure under-ice or ice-algal production directly, and covariation does not establish a causal driver.", "生产力估计依赖部分由 MODIS 训练的光学重建和生产力模型。结果不是冰下或冰藻生产力的直接实测，共变也不能确立因果驱动。"],
+      "findings": [
+        {"id": "winter-npp-estimate-contrast", "object": "process:carbon-fixation", "evidence": "modeled",
+         "statement": ["For 2007–2022 the reported mean Antarctic winter production was 54.5 ± 8.9 Tg C with CALIOP-derived inputs and 8.5 ± 1.4 Tg C with MODIS-derived inputs. The CALIOP late-period trend (2012–2022) increased by 2.24 Tg C per year of the time series (R = 0.84, p < .01).", "2007—2022 年，基于 CALIOP 输入的南极海域冬季平均生产力为 54.5 ± 8.9 Tg C，基于 MODIS 输入为 8.5 ± 1.4 Tg C。CALIOP 序列的 2012—2022 年后段，冬季总量每年增加 2.24 Tg C（R = 0.84，p < .01）。"],
+         "basis": ["Modeled seasonal carbon totals and an estimated interannual trend; ± values are reproduced as reported.", "模型估算的季节碳总量和年际变化趋势；± 值按原文报告。"],
+         "locator": ["Methods, Antarctic phytoplankton NPP derived from CALIOP; Results and discussion, Underestimated substantial increase in Antarctic winter NPP, Figure 1E.", "方法：基于 CALIOP 的南极浮游植物净初级生产力；结果与讨论：被低估的南极冬季净初级生产力升幅，图 1E。"]}
+      ]
+    }
+  ]
+}

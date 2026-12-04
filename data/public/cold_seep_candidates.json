@@ -278,6 +278,79 @@
       "last_seen_at": "2026-11-05T06:05:55.556307+00:00"
     },
     {
+      "id": "seep-candidate:10-3390-jmse14201914",
+      "doi": "10.3390/jmse14201914",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "In Situ Observations Reveal That Internal Solitary Waves Promote Methane Release from the Seabed on the Northern Slope of the South China Sea",
+      "publication_date": "2026-10-14",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Chunsheng Ji",
+        "Zhuangcai Tian",
+        "Yonggang Jia",
+        "Tian Chen",
+        "Pibo Su",
+        "Sheng Yuan"
+      ],
+      "author_records": [
+        {
+          "firstName": "Chunsheng",
+          "lastName": "Ji"
+        },
+        {
+          "firstName": "Zhuangcai",
+          "lastName": "Tian"
+        },
+        {
+          "firstName": "Yonggang",
+          "lastName": "Jia"
+        },
+        {
+          "firstName": "Tian",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Pibo",
+          "lastName": "Su"
+        },
+        {
+          "firstName": "Sheng",
+          "lastName": "Yuan"
+        }
+      ],
+      "journal": "Journal of Marine Science and Engineering",
+      "volume": "14",
+      "issue": "20",
+      "pages": "1914",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3390/jmse14201914",
+      "compartments": [
+        "bottom-water",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "shenhu"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T03:43:28.381003+00:00",
+      "last_seen_at": "2026-12-04T03:43:28.381003+00:00"
+    },
+    {
       "id": "seep-candidate:10-3390-jmse14201881",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -6660,6 +6733,99 @@
       "first_discovered_at": "2026-10-13T02:15:00.408059+00:00",
       "last_seen_at": "2026-10-13T02:15:00.408059+00:00",
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-59717-j-xinn-geo-2026-100192",
+      "doi": "10.59717/j.xinn-geo.2026.100192",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Lei Cao",
+        "Chao Lian",
+        "Xiangbin Ran",
+        "Huan Zhang",
+        "Hao Wang",
+        "Li Zhou",
+        "Hao Chen",
+        "Zhaoshan Zhong",
+        "Minxiao Wang",
+        "Chaolun Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Lei",
+          "lastName": "Cao"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lian"
+        },
+        {
+          "firstName": "Xiangbin",
+          "lastName": "Ran"
+        },
+        {
+          "firstName": "Huan",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "The Innovation Geoscience",
+      "volume": "4",
+      "issue": "1",
+      "pages": "100192",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.59717/j.xinn-geo.2026.100192",
+      "compartments": [
+        "bottom-water",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T03:43:28.381003+00:00",
+      "last_seen_at": "2026-12-04T03:43:28.381003+00:00"
     },
     {
       "id": "seep-candidate:10-1121-10-0042232",
@@ -24316,22 +24482,18 @@
       "pmcid": "",
       "url": "https://doi.org/10.3389/fmars.2023.1147751",
       "compartments": [
-        "bottom-water",
         "sediment"
       ],
       "topics": [
-        "genomes",
         "methane",
         "sulfur",
-        "phosphorus",
-        "carbon",
         "geochemistry"
       ],
       "sites": [
         "regional"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:South China Sea cold seep"
       ],
@@ -25280,18 +25442,19 @@
       "pmid": "",
       "pmcid": "",
       "url": "https://doi.org/10.3389/fmars.2023.1068916",
-      "compartments": [],
+      "compartments": [
+        "interface",
+        "bottom-water"
+      ],
       "topics": [
         "community",
-        "methane",
-        "phosphorus",
-        "geochemistry"
+        "methane"
       ],
       "sites": [
         "site-f"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:South China Sea cold seep"
       ],

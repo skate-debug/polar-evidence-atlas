@@ -141,7 +141,10 @@ def main():
             claims.append(claim)
             translations["claims"][cid] = {"statement": finding[1], "scope": scope[1], "evidence_basis": design[1], "locator": locator[1], "confidence_note": limit[1], "_source_hash": digest(claim_payload(claim))}
         metadata["records"][doi] = record
-        if old_reviews.get(doi, {}).get("status") == "curated":
+        previous_review = old_reviews.get(doi, {})
+        explicit_recheck = (args.refresh and not packet.get("existing_source_id")
+                            and packet.get("reviewed_at") and review_date >= previous_review.get("reviewed_at", ""))
+        if previous_review.get("status") == "curated" and not explicit_recheck:
             continue
         old_reviews[doi] = {"doi": doi, "candidate_id": candidate["id"], "source_id": sid, "status": "curated", "reviewed_at": review_date,
             "metadata_status": "verified", "support_status": "supported_after_narrowing", "access_level": access, "evidence_url": source_url, "locator": locator[0],

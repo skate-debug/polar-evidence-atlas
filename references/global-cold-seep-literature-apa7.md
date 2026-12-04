@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 514 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 516 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -265,6 +265,8 @@ Hahn, C. J., Laso-Pérez, R., Vulcano, F., Vaziourakis, K.-M., Stokke, R., Steen
 Hahn, C. J., Laso-Pérez, R., Vulcano, F., Vaziourakis, K.-M., Stokke, R., Steen, I. H., Teske, A., Boetius, A., Liebeke, M., Amann, R., Knittel, K., & Wegener, G. (2020). “ *Candidatus* ethanoperedens,” a thermophilic genus of *Archaea* mediating the anaerobic oxidation of ethane. *mBio, 11*(2), Article e00600-20. https://doi.org/10.1128/mbio.00600-20
 
 Hahn, K. E., & Turner, E. C. (2017). Composition and history of giant carbonate seep mounds, mesoproterozoic borden basin, Arctic canada. *Precambrian Research, 293*, 150–173. https://doi.org/10.1016/j.precamres.2017.03.009
+
+Han, D., Choi, J., Jang, K., Yi, B.-Y., & Kim, J.-H. (2026). Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung Basin. *BMC Microbiology, 26*(1), Article 8. https://doi.org/10.1186/s12866-025-04547-7
 
 Han, Y., Deng, Z., Peng, Y., Peng, J., Cao, L., Xu, Y., Yang, Y., Zhou, H., Zhang, C., Zhang, D., Wang, M., Zhang, C., Greening, C., & Dong, X. (2025). Evidence of microbial reductive dehalogenation in deep-sea cold seeps and its implications for biogeochemical cycles. *Microbiome, 13*(1), Article 156. https://doi.org/10.1186/s40168-025-02147-1
 
@@ -629,6 +631,8 @@ Ramey-Balci, P. A., Raineault, N., & Ürkmez, D. (2018). *Biodiversity in soft-s
 Rasheed, M. A., Lakshmi, M., Kalpana, M. S., Patil, D. J., & Dayal, A. M. (2017). Recognition of hydrocarbon microseepage using microbial and adsorbed soil gas indicators in the petroliferous region of Krishna-Godavari basin, india. *Current Science, 112*(03), 560. https://doi.org/10.18520/cs/v112/i03/560-568
 
 Rasmussen, T. L., & Nielsen, T. (2024). Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin. *Frontiers in Earth Science, 12*, Article 1356341. https://doi.org/10.3389/feart.2024.1356341
+
+Rasmussen, T. L., El bani Altuna, N., & Thomsen, E. (2024). Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin. *Scientific Reports, 14*(1), Article 22184. https://doi.org/10.1038/s41598-024-72865-3
 
 Rasmussen, T. L., Nielsen, T., Ofstad, S., Åström, E., El bani Altuna, N., Laier, T., Sen, A., Chitkara, C., Frolova, A., & Mamadzhanian, A. (2022). CAGE-18-3 cruise to the Barents Sea, storfjorden trough, east Greenland ridge (leg 1, 2), Arctic Ocean Vestnesa Ridge, and PKF, (leg 3). *CAGE – Centre for Arctic Gas Hydrate, Environment and Climate Report Series, 6*. https://doi.org/10.7557/cage.6849
 

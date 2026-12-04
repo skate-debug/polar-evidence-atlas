@@ -2340,5 +2340,23 @@
     "type": "Expedition",
     "label": "Nunataryuk Qikiqtaruk field campaign, 2022",
     "description": "Documented sampling campaign or explicitly named multi-cruise program. Not a claim of a Sanya departure."
+  },
+  {
+    "id": "region:mcmurdo-dry-valleys",
+    "type": "Region",
+    "label": "McMurdo Dry Valleys",
+    "description": "Antarctic valley system including Taylor Glacier and the Blood Falls outflow."
+  },
+  {
+    "id": "habitat:subglacial-brine-outflow",
+    "type": "Habitat",
+    "label": "Glacier brine outflow",
+    "description": "Ice, mud or sediment influenced by brine discharged at a glacier terminus; not sampling inside the subglacial reservoir."
+  },
+  {
+    "id": "habitat:coastal-aerosol",
+    "type": "Habitat",
+    "label": "Coastal aerosol and precipitation",
+    "description": "Coastal or adjacent inland atmospheric samples and associated precipitation, separate from marine water samples."
   }
 ]

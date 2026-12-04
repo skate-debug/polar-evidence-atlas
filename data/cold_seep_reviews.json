@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
@@ -4172,17 +4172,29 @@
     },
     {
       "doi": "10.3389/fmars.2023.1068916",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3389/fmars.2023.1068916",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-3389-fmars-2023-1068916",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-site-f-mapped-macrofauna",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1068916/full",
+      "locator": "Methods §§2.1–2.2; Results §3.2, Figures 2–4.",
+      "reason": "Cite for the metre-to-site-scale heterogeneity of fauna in Site F and to separate animal-patch estimates from sediment and water-column measurements.",
+      "reason_zh": "可引用 F 站从米尺度到站点尺度的动物斑块差异，并将动物斑块的估算值同沉积物及水柱实测区分。",
+      "compartments": [
+        "interface",
+        "bottom-water"
+      ],
+      "topics": [
+        "community",
+        "methane"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmars.2023.1111133",
@@ -4213,17 +4225,29 @@
     },
     {
       "doi": "10.3389/fmars.2023.1147751",
-      "status": "screened_context",
-      "access_level": "abstract",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.3389/fmars.2023.1147751",
-      "locator": "Abstract: study scope and headline results.",
-      "reason": "Abstract read; retained as a contextual comparison. Finer study-specific findings await a dedicated extraction and evidence locator.",
-      "reason_zh": "已阅读摘要，保留为背景比较；更细的研究发现待专门提取并记录证据位置。",
-      "next_action": "Inspect Methods and relevant results, then curate a context profile if needed.",
       "candidate_id": "seep-candidate:10-3389-fmars-2023-1147751",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-nw-scs-q6-paleo-seep-sulfur",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1147751/full",
+      "locator": "Materials and methods §§2.1, 2.3–2.5; Results and discussion §3.2, Figures 6–7.",
+      "reason": "Cite as a sediment-archive comparator for recognizing potential past seepage against a turbidite background.",
+      "reason_zh": "可作为沉积档案对照，用于区分浊积背景下可能的古甲烷渗漏层位。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmars.2023.1243952",
@@ -4732,17 +4756,45 @@
       "doi": "10.3390/jmse14201881",
       "candidate_id": "seep-candidate:10-3390-jmse14201881",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "source_id": "src:scs-haima-hydrate-geophysics-2026",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3390/jmse14201881",
-      "locator": "Abstract: study design and principal results.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2077-1312/14/20/1881",
+      "locator": "Sections 2 (Data and Materials), 4 (Identification) and 5 (Sampling and Discovery), Figures 4–6.",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
       "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "next_action": "Extend with additional section- or figure-specific claims as needed.",
       "inspected_abstract_sha256": "b25f0dcea343524db277b294575f6cf4c142ffaebe6c888a0ee53f873609144a"
+    },
+    {
+      "doi": "10.3390/jmse14201914",
+      "candidate_id": "seep-candidate:10-3390-jmse14201914",
+      "source_id": "src:fl-shenhu-nearbottom-wave-methane",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2077-1312/14/20/1914",
+      "locator": "Methods, deployment at SH1 and signal processing; Results and Discussion §3.1, Figures 4–6 and Table 2.",
+      "reason": "Cite as physical context for sub-daily variability when interpreting water samples at SCS hydrate or seep margins.",
+      "reason_zh": "可作为解释南海水合物或冷泉陆缘水样日内波动的物理背景。",
+      "compartments": [
+        "bottom-water",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "shenhu"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3390/jmse14212012",
@@ -5297,6 +5349,34 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "cf3c3db1ebfb1b72da5bbd174d9468cb35f8c0176851433f15779304797a7f37"
+    },
+    {
+      "doi": "10.59717/j.xinn-geo.2026.100192",
+      "candidate_id": "seep-candidate:10-59717-j-xinn-geo-2026-100192",
+      "source_id": "src:fl-formosa-ridge-methane-flux-partition",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.researchgate.net/publication/399695272_iIn_situ_observations_of_methane_dynamics_in_an_active_cold_seep_of_the_Formosa_Ridge_the_South_China_Sea",
+      "locator": "Materials and methods, in situ measurements; Results, Venting fluids from the active seepage and spatial contrast, Table 1 and Figures 3–4.",
+      "reason": "Cite for separating the direct vent concentration signal from modeled methane export, and for matching water and sediment compartments in cold-seep discussion.",
+      "reason_zh": "可引用喷口甲烷浓度实测与模型输运量之间的区别，并用于讨论冷泉水体与沉积物的分区比较。",
+      "compartments": [
+        "bottom-water",
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.6620/zs.2023.62-26",

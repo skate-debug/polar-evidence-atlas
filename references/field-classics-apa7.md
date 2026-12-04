@@ -4791,7 +4791,7 @@ Roberts, H. H., Feng, D., & Joye, S. B. (2010). Cold-seep carbonates of the midd
 
 Ruff, S. E., Biddle, J. F., Teske, A. P., Knittel, K., Boetius, A., & Ramette, A. (2015). Global dispersion and local diversification of the methane seep microbiome. *Proceedings of the National Academy of Sciences, 112*(13), 4015–4020. https://doi.org/10.1073/pnas.1421865112 [Foundation]
 
-Ryu, B.-J., Collett, T. S., Riedel, M., Kim, G. Y., Chun, J.-H., Bahk, J.-J., Lee, J. Y., Kim, J.-H., & Yoo, D.-G. (2013). Scientific results of the second gas hydrate drilling expedition in the ulleung basin (UBGH2). *Marine and Petroleum Geology, 47*, 1–20. https://doi.org/10.1016/j.marpetgeo.2013.07.007 [Foundation]
+Ryu, B.-J., Collett, T. S., Riedel, M., Kim, G. Y., Chun, J.-H., Bahk, J.-J., Lee, J. Y., Kim, J.-H., & Yoo, D.-G. (2013). Scientific results of the second gas hydrate drilling expedition in the Ulleung Basin (UBGH2). *Marine and Petroleum Geology, 47*, 1–20. https://doi.org/10.1016/j.marpetgeo.2013.07.007 [Foundation]
 
 Sassen, R., Roberts, H. H., Carney, R., Milkov, A. V., DeFreitas, D. A., Lanoil, B., & Zhang, C. (2004). Free hydrocarbon gas, gas hydrate, and authigenic minerals in chemosynthetic communities of the northern Gulf of Mexico continental slope: Relation to microbial processes. *Chemical Geology, 205*(3-4), 195–217. https://doi.org/10.1016/j.chemgeo.2003.12.032 [Foundation]
 
@@ -5903,7 +5903,7 @@ Ruff, S. E., Biddle, J. F., Teske, A. P., Knittel, K., Boetius, A., & Ramette, A
 
 Ruppel, C., Dickens, G. R., Castellini, D. G., Gilhooly, W., & Lizarralde, D. (2005). Heat and salt inhibition of gas hydrate formation in the northern Gulf of Mexico. *Geophysical Research Letters, 32*(4), Article 2004GL021909. https://doi.org/10.1029/2004gl021909
 
-Ryu, B.-J., Collett, T. S., Riedel, M., Kim, G. Y., Chun, J.-H., Bahk, J.-J., Lee, J. Y., Kim, J.-H., & Yoo, D.-G. (2013). Scientific results of the second gas hydrate drilling expedition in the ulleung basin (UBGH2). *Marine and Petroleum Geology, 47*, 1–20. https://doi.org/10.1016/j.marpetgeo.2013.07.007
+Ryu, B.-J., Collett, T. S., Riedel, M., Kim, G. Y., Chun, J.-H., Bahk, J.-J., Lee, J. Y., Kim, J.-H., & Yoo, D.-G. (2013). Scientific results of the second gas hydrate drilling expedition in the Ulleung Basin (UBGH2). *Marine and Petroleum Geology, 47*, 1–20. https://doi.org/10.1016/j.marpetgeo.2013.07.007
 
 Römer, M., Sahling, H., Pape, T., Bahr, A., Feseker, T., Wintersteller, P., & Bohrmann, G. (2012). Geological control and magnitude of methane ebullition from a high-flux seep area in the Black Sea—the Kerch seep area. *Marine Geology, 319-322*, 57–74. https://doi.org/10.1016/j.margeo.2012.07.005
 

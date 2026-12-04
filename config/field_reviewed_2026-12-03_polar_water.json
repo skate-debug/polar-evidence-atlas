@@ -1,0 +1,181 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1093/ismeco/ycag212", "slug": "kongsfjorden-microbial-seasonality",
+      "title_zh": "斯瓦尔巴群岛孔斯峡湾海水、气溶胶与积雪微生物的季节联系",
+      "fields": ["arctic-prokaryotes", "polar-eukaryotes"], "domains": ["Arctic prokaryotes", "Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:svalbard", "region:ny-alesund"], "habitats": ["habitat:fjord", "habitat:surface-microlayer", "habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing", "method:geochemistry", "method:climate-reanalysis"],
+      "processes": ["process:microbial-seasonality", "process:microbial-dispersal"], "accessions": ["PRJEB91661", "PRJEB91655", "10.1594/PANGAEA.982606", "10.1594/PANGAEA.982703"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518058/",
+      "first_publication_date": "2026-07-19", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518058/",
+      "type": ["Paired fjord seawater and coastal aerosol survey with spring snow samples", "峡湾海水与沿岸气溶胶的配对调查，并采集春季积雪"],
+      "scope": ["Kongsfjorden near Ny-Ålesund. The study sampled seawater surface microlayer and underlying seawater at five autumn and six spring stations, coastal aerosols and, in spring only, snow at two inland sites.", "新奥勒松附近的孔斯峡湾。秋季 5 站、春季 6 站采集海表微层及下方海水，同时采集沿岸气溶胶；仅春季在两个陆上站位采集积雪。"],
+      "time": ["BELUGA campaign, September–October 2021 and April–May 2022.", "BELUGA 调查，2021 年 9—10 月和 2022 年 4—5 月。"],
+      "design": ["Profile bacterial and microeukaryotic marker sequences in matched environments, measure carbohydrate composition, and compare bacterial overlap with air-mass histories and source-tracking estimates.", "分析对应环境中细菌和微型真核生物的标记序列，测定糖类组成，结合气团后向轨迹与来源追踪估算比较细菌群落重叠。"],
+      "use": ["Cite for parallel water and aerosol observations showing why sampling season and atmospheric transport matter when interpreting marine–cryospheric community overlap.", "可引用该水体与气溶胶配对观测，说明解释海洋与冰冻圈群落重叠时需考虑采样季节和大气输运。"],
+      "limit": ["Overlap and source-tracking estimates do not measure fluxes or demonstrate survival after transfer. The spring snow samples were not sea-ice cores; autumn snow was not sampled.", "群落重叠和来源追踪估算不是输运通量或转移后存活的实测。春季陆地积雪并非海冰岩芯；秋季未采集积雪。"],
+      "findings": [
+        {"id": "fjord-water-seasonality", "object": "process:microbial-seasonality", "evidence": "inferred",
+         "statement": ["The surface microlayer and underlying water showed parallel spring–autumn separation for bacterial and microeukaryotic communities (PERMANOVA R² about 0.2, p < .001).", "海表微层及下方海水中的细菌和微型真核群落均表现出相近的春秋分异（PERMANOVA R² 约为 0.2，p < .001）。"],
+         "basis": ["Bray–Curtis community comparisons of marker sequence profiles, not biomass measurements.", "基于标记序列组成的 Bray–Curtis 群落比较，并非生物量测量。"],
+         "locator": ["Materials and methods, Seasonal sampling and Statistical evaluation; Results and discussion, Overall microbiome structure, Figure 2 and Supplementary Figure S1 as described in the text.", "材料与方法：季节采样、统计评估；结果与讨论：整体微生物组结构，图 2 及正文说明的补图 S1。"]},
+        {"id": "shared-air-water-asvs", "object": "habitat:surface-microlayer", "evidence": "reported",
+         "statement": ["Bacterial sequence variants found in both water layers accounted for about 58% of aerosol bacterial relative abundance on average. About 1,300 aerosol-only variants accounted for only about 8%.", "两层海水中均检出的细菌序列变体平均约占气溶胶细菌相对丰度的 58%；约 1,300 个仅在气溶胶中检出的变体则只占约 8%。"],
+         "basis": ["Presence–absence overlap combined with relative amplicon abundance within aerosol samples.", "基于序列变体的有无重叠以及在气溶胶样品中的扩增子相对丰度。"],
+         "locator": ["Results and discussion, Bacterial distribution and traits across environments, Figure 4.", "结果与讨论：跨环境的细菌分布与性状，图 4。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/ismejo/wraf098", "slug": "barents-diazotroph-particle-colonization",
+      "title_zh": "巴伦支海固氮微生物在颗粒上的定殖动态",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean", "region:svalbard"], "habitats": ["habitat:surface-ocean", "habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing", "method:laboratory-incubation"], "processes": ["process:nitrogen-fixation", "process:community-assembly"],
+      "accessions": ["PRJNA1188574", "PRJNA1189317"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202154/",
+      "first_publication_date": "2025-05-20", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202154/",
+      "bibliographic_overrides": {"author": [
+        {"family": "Coët", "given": "Arthur"}, {"family": "Carpaneto Bastos", "given": "Cécile"},
+        {"family": "Lechelon", "given": "Mathias"}, {"family": "Hawley", "given": "Ruth"},
+        {"family": "Flanagan", "given": "Oliver"}, {"family": "Lohan", "given": "Maeve C."},
+        {"family": "Ronceray", "given": "Pierre"}, {"family": "Hopkins", "given": "Joanne E."},
+        {"family": "Mahaffey", "given": "Claire"}, {"family": "Benavides", "given": "Mar"}
+      ]},
+      "type": ["Shipboard particle colonization comparison with 16S and nifH profiles", "基于 16S 和 nifH 标记的船载颗粒定殖对比"],
+      "scope": ["Four stations spanning the deep Norwegian Basin, Spitsbergen Bank, seasonal meltwater east of Svalbard and northern Storfjorden; experiments used surface water.", "四个站位分别位于挪威海盆深水区、斯匹次卑尔根浅滩、斯瓦尔巴东侧季节性融水区和斯托尔峡湾北部；实验使用表层海水。"],
+      "time": ["RRS Discovery cruise; particle experiments compared 0, 2, 36 and 72 hours.", "在发现号科考航次开展颗粒实验，对比 0、2、36 和 72 小时。"],
+      "design": ["Compare alginate and agarose particles with inorganic-particle and free-living controls. Compare prokaryotic 16S and potential diazotroph nifH amplicon profiles over time.", "比较海藻酸盐与琼脂糖颗粒，并设置无机颗粒和自由生活对照；分析原核生物 16S 与潜在固氮微生物 nifH 扩增子组成随时间的变化。"],
+      "use": ["Cite for contrasting colonization patterns on defined artificial particles across Arctic gateway water masses.", "可引用不同北极门户水团中微生物对成分明确的人工颗粒所呈现的差异定殖模式。"],
+      "limit": ["Relative nifH reads are not cell counts or nitrogen-fixation rates. The artificial materials, short assay, and failed amplifications limit transfer to natural sinking particles or basin-wide fluxes.", "nifH 读段相对丰度不是细胞数量或固氮速率。人工基质、短期实验及部分样品扩增失败，限制其向自然下沉颗粒或全海盆通量的外推。"],
+      "findings": [
+        {"id": "barents-alginate-nifh", "object": "process:community-assembly", "evidence": "reported",
+         "statement": ["At station N01, Gammaproteobacteria reached 48% of the nifH profile on alginate and were more represented there than on agarose (Mann–Whitney p < .05); the alginate preference did not hold at N16.", "在 N01 站，海藻酸盐颗粒上 γ-变形菌纲占 nifH 群落谱的 48%，高于琼脂糖颗粒（Mann–Whitney 检验，p < .05）；N16 站未呈现同样的海藻酸盐偏好。"],
+         "basis": ["Station-level comparison of relative marker abundance on contrasting particle substrates.", "同一站位不同颗粒基质上标记序列相对丰度的对比。"],
+         "locator": ["Materials and methods, Chemotaxis assay; Results, Carbon source preferences, Figure 4.", "材料与方法：趋化实验；结果：碳源偏好，图 4。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-024-77821-9", "slug": "beaufort-underice-protist-jois",
+      "title_zh": "波弗特海冰下与开阔水域微型真核群落差异",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:canada-basin", "region:utqiagvik"], "expedition_ids": ["expedition:jois-2017-2023"],
+      "habitats": ["habitat:surface-ocean", "habitat:marine-water-column"], "methods": ["method:amplicon-sequencing", "method:phylogenetics"],
+      "accessions": ["PRJNA931954", "10.5281/zenodo.7612768"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582671/",
+      "type": ["Four-habitat surface-water transect with RNA-based protist profiling", "基于 RNA 标记的四类表层生境微型真核生物断面调查"],
+      "scope": ["Twenty-four Beaufort Sea stations: three Canada Basin stations sampled water just beneath ice, nine sampled nearby open water, four were in the Mackenzie Trough and eight were off Utqiaġvik.", "波弗特海 24 站：加拿大海盆冰下紧贴冰面的海水 3 站、邻近开阔水域 9 站、麦肯齐海槽 4 站和乌特恰格维克外海 8 站。"],
+      "time": ["Joint Ocean Ice Studies, 12–29 September 2018, aboard CCGS Louis S. St-Laurent.", "海洋—海冰联合研究计划（JOIS），2018 年 9 月 12—29 日，由加拿大路易·圣洛朗号破冰船执行。"],
+      "design": ["Compare filter-captured 18S rRNA community profiles using phylogenetic and compositional dissimilarity, including a check of sensitivity to the dissimilarity metric.", "以滤膜截留的 18S rRNA 群落谱进行系统发育与群落组成差异比较，并检验结果是否受相异度指标选择影响。"],
+      "use": ["Cite for a direct contrast of water immediately under Arctic sea ice with nearby open-water and shelf communities; useful as a companion design to paired ice-core filters.", "可引用冰下紧贴冰面的海水与邻近开阔水域、陆架水体群落的直接对比，可作为海冰岩芯滤膜配对采样的参考。"],
+      "limit": ["Three under-ice stations in one September survey do not measure an ice-loss trajectory. The samples were water, not ice; rRNA composition is not absolute biomass or a metagenome.", "单次 9 月调查的 3 个冰下站位并未观测海冰消失的长期过程。样品是海水而非海冰；rRNA 群落组成不是绝对生物量，也不是宏基因组。"],
+      "findings": [
+        {"id": "beaufort-18s-habitat-contrast", "object": "realm:eukaryota", "evidence": "inferred",
+         "statement": ["Across the four habitats, the study retained 1,449 microeukaryote ASVs and found a composition difference (PERMANOVA R² = 0.713, p < .001). Weighted UniFrac separated the under-ice stations from the open Canada Basin; the four clusters were less distinct with unweighted UniFrac.", "四类生境共保留 1,449 个微型真核生物扩增子序列变体，群落组成有差异（PERMANOVA R² = 0.713，p < .001）。加权 UniFrac 将冰下与加拿大海盆开阔水域站位分开，不加权时四组区分较弱。"],
+         "basis": ["Phylogenetic analysis of 18S rRNA profiles; separation depends in part on abundance weighting.", "对 18S rRNA 群落谱进行系统发育比较；组间分离程度部分取决于丰度加权。"],
+         "locator": ["Methods, Sampling area and Phylogenetic community analyses; Results, Phylogenetic biogeography and diversity, Figure 2 and the text's comparison with Figure S4.", "方法：采样区与系统发育群落分析；结果：系统发育生物地理与多样性，图 2 及正文与补图 S4 的对比。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/ismeco/ycae027", "slug": "fram-mooring-phytoplankton-meltwater",
+      "title_zh": "弗拉姆海峡融冰与混合水体下的浮游植物季节演替",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:fram-strait", "region:west-spitsbergen-current"], "habitats": ["habitat:marine-water-column"],
+      "expedition_ids": ["expedition:hausgarten-2000-2018"], "methods": ["method:amplicon-sequencing", "method:in-situ-monitoring", "method:remote-sensing"],
+      "processes": ["process:phytoplankton-bloom-phenology", "process:atlantification"], "accessions": ["PRJEB43905"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955684/",
+      "first_publication_date": "2024-02-27", "date_evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10955684/",
+      "type": ["Two-year paired-mooring 18S time series with sea-ice and hydrographic observations", "结合海冰、水文观测的双潜标两年 18S 时间序列"],
+      "scope": ["Eastern Fram Strait at about 79°N: mooring HG-IV, seasonally influenced by ice and polar water, and Atlantic-influenced reference mooring F4. Water was sampled at approximately 23–29 m across the moorings.", "弗拉姆海峡东部约 79°N：受海冰和极地水季节性影响的 HG-IV 潜标，以及大西洋水影响下的对照站 F4。两站取水深度合计约为 23–29 米。"],
+      "time": ["The analysis covers January 2017 to December 2018 from the HAUSGARTEN/FRAM moorings.", "分析 HAUSGARTEN/FRAM 潜标 2017 年 1 月至 2018 年 12 月的记录。"],
+      "design": ["Compare recurrent 18S-based phytoplankton assemblages against sea-ice cover, hydrography and light at two automated sampling sites across years with contrasting ice influence.", "比较两处自动采样站不同冰情年份的 18S 浮游植物群落变化，并结合海冰覆盖、水文和光照记录。"],
+      "use": ["Cite as a seasonal baseline for contrasting ice-influenced and Atlantic-influenced water-column communities in the eastern Arctic gateway.", "可作为北极东部门户受海冰和大西洋水影响的水柱群落的季节对照基线。"],
+      "limit": ["Moorings sampled seawater rather than sea ice. This two-year observational contrast cannot isolate meltwater from all other differences, and relative 18S reads are not growth rates.", "潜标采集海水而非海冰。两年的观察比较无法排除融水以外的所有因素，相对 18S 读段不等于生长速率。"],
+      "findings": [
+        {"id": "fram-core-mooring-asvs", "object": "region:fram-strait", "evidence": "reported",
+         "statement": ["Of the ASVs considered, 583 (about half) were shared by the moorings; 254 occurred only at F4 and 320 only at HG-IV.", "纳入比较的序列变体中，583 个（约一半）在两个潜标均检出；F4 特有 254 个，HG-IV 特有 320 个。"],
+         "basis": ["Detected 18S amplicon sequence variants from paired time series.", "双潜标时间序列中检出的 18S 扩增子序列变体。"],
+         "locator": ["Results and discussion, Preference of eukaryotic microbes for the different water regimes.", "结果与讨论：微型真核生物对不同水体状态的偏好。"]},
+        {"id": "fram-ice-diatom-late-season", "object": "process:phytoplankton-bloom-phenology", "evidence": "inferred",
+         "statement": ["The integrated high-light-season abundance of HG-IV cluster H-08 was about 1.5 times higher in ice-influenced 2017 than in 2018. This cluster included ice-associated diatoms such as Melosira arctica.", "在受冰影响的 2017 年，HG-IV 站高光照季 H-08 群落簇的时间积分丰度约为 2018 年的 1.5 倍；该簇包括北极丝状硅藻 Melosira arctica 等冰相关硅藻。"],
+         "basis": ["Area under the curve for a marker-defined seasonal cluster, not a direct count of diatom production.", "根据标记序列划分的季节群落簇计算曲线下面积，并非直接测定硅藻生产量。"],
+         "locator": ["Results and discussion, High-light period and Impact of sea-ice melt on seasonal phytoplankton dynamics, Table 1.", "结果与讨论：高光照期、海冰消融对季节性浮游植物动态的影响，表 1。"]}
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-025-02293-6", "slug": "swings-trace-metal-transporters",
+      "title_zh": "南大洋印度洋扇区不同水团微生物的微量金属转运基因",
+      "fields": ["antarctic-prokaryotes", "polar-earth-system"], "domains": ["Antarctic prokaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean"], "habitats": ["habitat:marine-water-column", "habitat:surface-ocean", "habitat:deep-ocean"],
+      "methods": ["method:shotgun-metagenomics", "method:genome-resolved-analysis", "method:size-fractionation"], "processes": ["process:trace-metal-cycling"], "accessions": ["PRJEB75506"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12990642/",
+      "type": ["Water-mass-stratified metagenomes and transporter gene profiles", "分水团的宏基因组及转运基因组成分析"],
+      "scope": ["Indian sector of the Southern Ocean, along the SWINGS GEOTRACES GS02 transect from subtropical to Antarctic surface waters and across intermediate and deep water masses. The analysis used 42 metagenomes (23 free-living and 19 particle-associated fractions).", "南大洋印度洋扇区 SWINGS／GEOTRACES GS02 断面，覆盖亚热带至南极表层及中深层水团。分析了 42 套宏基因组（自由生活粒级 23 套、颗粒附着粒级 19 套）。"],
+      "time": ["10 January–8 March 2021, SWINGS cruise.", "SWINGS 航次，2021 年 1 月 10 日至 3 月 8 日。"],
+      "design": ["Contrast normalized trace-metal transporter gene abundances between size fractions, hydrographic zones and water masses; use assembled genomes to examine taxonomic contributions.", "比较不同粒级、水文区和水团的微量金属转运基因标准化丰度，利用组装基因组分析不同类群的贡献。"],
+      "use": ["Cite for a depth- and water-mass-specific contrast in microbial iron-acquisition potential.", "可用于引用微生物铁获取潜力随深度和水团变化的对比。"],
+      "limit": ["Transporter genes indicate potential rather than transcript abundance, metal uptake or nutrient limitation. A size fraction is an operational proxy for attached or free-living cells.", "转运基因提示功能潜力，不代表转录丰度、金属摄取或营养限制。粒级是区分附着与自由生活细胞的操作性指标。"],
+      "findings": [
+        {"id": "iron-transport-depth", "object": "nutrient:iron", "predicate": "encodes_potential_for", "evidence": "inferred",
+         "statement": ["In the free-living fraction, ferrous-iron transport and iron efflux genes were enriched at depth, whereas most ferric-iron, heme and siderophore uptake genes were similar to or less abundant than the surface reference.", "在自由生活粒级中，与作为参照的表层水相比，深水中亚铁转运和铁外排基因较富集，而多数三价铁、血红素和铁载体摄取基因丰度相近或较低。"],
+         "basis": ["Normalized gene-abundance ratios relative to the mean of subantarctic, polar-frontal and Antarctic surface waters; no transport rate was measured.", "将基因标准化丰度与亚南极、极锋和南极表层水的平均值比较，并未测定转运速率。"],
+         "locator": ["Materials and methods, Sample collection and Metagenome assembly and functional profiling; Results and discussion, Figures 2–3.", "材料与方法：采样、宏基因组组装与功能分析；结果与讨论，图 2—3。"]}
+      ]
+    },
+    {
+      "doi": "10.1007/s00248-026-02696-4", "slug": "araon-amundsen-plankton-zones",
+      "title_zh": "阿蒙森海开阔水域、冰间湖和海冰区水柱微生物群落",
+      "fields": ["antarctic-prokaryotes", "polar-eukaryotes"], "domains": ["Antarctic prokaryotes", "Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:amundsen-sea", "region:west-antarctica"], "habitats": ["habitat:marine-water-column", "habitat:coastal-polynya"],
+      "methods": ["method:amplicon-sequencing", "method:q-pcr", "method:geochemistry"], "processes": ["process:dmsp-cycling", "process:denitrification"],
+      "accessions": ["PRJNA1171737"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12909479/",
+      "type": ["Cruise survey integrating bacterial and eukaryotic metabarcoding with functional-gene qPCR", "船载细菌与真核生物条形码调查，结合功能基因定量 PCR"],
+      "scope": ["Nineteen stations in the Amundsen Sea, including ice-free ocean (AW1–4), the polynya near the Dotson and Getz ice shelves (AW5–12), and sea-ice-zone seawater (AW13–19).", "阿蒙森海 19 站：无冰海域 AW1—4、道森及盖茨冰架附近冰间湖 AW5—12、海冰区海水 AW13—19。"],
+      "time": ["IBRV Araon, January–February 2022.", "韩国 Araon 号破冰科考船，2022 年 1—2 月。"],
+      "design": ["Measure hydrographic and nutrient variables, compare 16S and 18S profiles, and use targeted qPCR to complement 16S-based functional predictions.", "测定水文与营养盐，比较 16S 和 18S 群落谱，再用靶向定量 PCR 补充基于 16S 推断的功能。"],
+      "use": ["Cite for a three-zone comparison linking bacterial and eukaryotic plankton composition with independently assayed gene abundances.", "可引用三个水域分区中浮游细菌、真核生物组成及独立测定的功能基因丰度对照。"],
+      "limit": ["The sea-ice-zone samples are seawater, not ice. The qPCR and predicted pathways do not establish in situ nitrogen or DMSP turnover or isolate nutrient effects from ice and hydrography.", "海冰区样品是海水而非海冰。定量 PCR 与通路推断不能确定原位氮或 DMSP 周转，也无法从冰情和水文影响中单独识别营养盐作用。"],
+      "findings": [
+        {"id": "amundsen-three-zone-community", "object": "habitat:coastal-polynya", "evidence": "inferred",
+         "statement": ["Both bacterial 16S and eukaryotic 18S community profiles separated among the three station groups in Bray–Curtis ordinations (AMOVA p < .05).", "基于 Bray–Curtis 相异度的排序显示，细菌 16S 与真核生物 18S 群落谱均随三类站位分异（AMOVA，p < .05）。"],
+         "basis": ["Habitat-group tests of community composition using marker reads.", "依据标记读段组成，检验不同生境组的群落差异。"],
+         "locator": ["Materials and Methods, Description of the Research Field and Sample Collection; Results, ASV Diversity and Biomarker Analyses, Figure 5C–D.", "材料与方法：调查区与样品采集；结果：ASV 多样性与指示类群，图 5C—D。"]},
+        {"id": "amundsen-nirk-dmda", "object": "process:dmsp-cycling", "evidence": "reported",
+         "statement": ["The sea-ice-zone water had elevated nirK and dmdA gene copies, consistent with the direction of the denitrification and DMSP-demethylation pathway predictions.", "海冰区海水中 nirK 与 dmdA 基因拷贝数较高，方向与反硝化和 DMSP 去甲基化的通路推断一致。"],
+         "basis": ["Targeted DNA qPCR cross-checks for selected inferred pathways, not expression or process rates.", "以靶向 DNA 定量 PCR 交叉核对部分推断通路，不代表基因表达或过程速率。"],
+         "locator": ["Results, Bacterial Pathway Prediction and qPCR Analysis, Figure 8A–C.", "结果：细菌代谢通路推断与定量 PCR，图 8A—C。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1481702", "slug": "dease-strait-bacteroidetes-bloom",
+      "title_zh": "北极迪斯海峡海冰消融季浮游拟杆菌的组成与多糖利用潜力",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:marine-water-column", "habitat:surface-ocean"],
+      "expedition_ids": ["expedition:ice-camps-2014"], "methods": ["method:shotgun-metagenomics"],
+      "processes": ["process:organic-matter-degradation", "process:phytoplankton-bloom-phenology"], "accessions": ["PRJNA803814"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1481702/full",
+      "correction": {
+        "doi": "10.3389/fmicb.2025.1534826", "published": "2025-01-28",
+        "note": ["The publisher restored an omitted funding acknowledgment and updated the article. The notice does not amend Methods or Results and is not counted as another study.", "出版社补充了遗漏的资助信息并更新原文，未更改方法或结果；勘误不另计为一项研究。"]
+      },
+      "type": ["Near-surface seawater metagenome series through an Arctic spring bloom", "覆盖北极春季藻华的近表层海水宏基因组时间序列"],
+      "scope": ["Dease Strait, Nunavut, 2.5 m below the sea surface. Spring water was sampled through sea ice; July open-water samples were taken from a boat. The sampled material was seawater.", "努纳武特迪斯海峡海表以下 2.5 米。春季通过海冰取水，7 月无冰时从船上取水；所采介质均为海水。"],
+      "time": ["ICE-CAMPS time series from March to July 2014, spanning late winter and the spring-to-summer bloom transition.", "ICE-CAMPS 调查时间序列，2014 年 3—7 月，跨越冬末与春夏藻华过渡。"],
+      "design": ["Compare the fractions of metagenomic reads assigned to bacterial groups across time, and estimate constituent carbohydrate-active gene families by normalization to single-copy marker genes.", "比较不同时间点归属于不同细菌类群的宏基因组读段比例，以单拷贝标记基因为参照估算各类糖类活性酶基因。"],
+      "use": ["Cite for a western Canadian Arctic seawater microbiome comparator spanning pre-bloom and early bloom sampling, with gene potential kept separate from demonstrated polysaccharide breakdown.", "可作为加拿大北极西部藻华前与藻华初期海水微生物组的对照，区分基因潜力与实证多糖降解。"],
+      "limit": ["One season and location do not establish a pan-Arctic pattern. Relative reads and normalized gene copies are not cell counts, transcript abundance or carbohydrate turnover; no ice-core community was measured.", "单季、单地调查不能确定全北极规律。相对读段及标准化基因拷贝不是细胞绝对数量、转录丰度或糖类周转量；研究未测定海冰岩芯群落。"],
+      "findings": [
+        {"id": "dease-bacteroidetes-bloom-reads", "object": "process:microbial-seasonality", "evidence": "reported",
+         "statement": ["The Bacteroidetes share increased from just over 6% of classified reads at the start of the series to over 17% in May and over 26% in June.", "拟杆菌门占已分类读段的比例由时间序列初期略高于 6%，上升至 5 月超过 17%、6 月超过 26%。"],
+         "basis": ["Taxonomically classified relative metagenomic reads over time.", "宏基因组读段分类后的相对丰度时间变化。"],
+         "locator": ["Methods §§2.1–2.3; Results §3.1, Figure 1A–B.", "方法第 2.1—2.3 节；结果第 3.1 节，图 1A—B。"]},
+        {"id": "dease-bacteroidetes-hydrolase-potential", "object": "process:organic-matter-degradation", "predicate": "encodes_potential_for", "evidence": "inferred",
+         "statement": ["The normalized estimate of glycoside hydrolase genes in Bacteroidetes increased from around 30 to more than 40 copies per genome by June.", "拟杆菌门中糖苷水解酶基因的标准化估计值由约 30 个拷贝／基因组，至 6 月增至 40 个以上。"],
+         "basis": ["Annotated gene counts normalized by genome-equivalent markers, not measured hydrolysis.", "按基因组当量标记标准化后的基因注释计数，不是水解实测。"],
+         "locator": ["Methods §2.4, Function copy-number calculation; Results §3.4, CAZymes in time.", "方法第 2.4 节：功能基因拷贝数估计；结果第 3.4 节：糖类活性酶的时间变化。"]}
+      ]
+    }
+  ]
+}

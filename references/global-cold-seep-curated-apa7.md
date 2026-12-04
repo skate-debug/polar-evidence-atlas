@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-164 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 164 篇已核查比较档案，6 篇按 DOI 复用已有来源。
+166 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 166 篇已核查比较档案，6 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -93,6 +93,8 @@ Gründger, F., Probandt, D., Knittel, K., Carrier, V., Kalenitchenko, D., Silyak
 Guan, H., Liu, L., Birgel, D., Peckmann, J., Feng, D., & Li, S. (2024). Hydroxylated GDGTs-0 in marine methane seep environments: A putative indicator for archaeal methanogenesis. *Organic Geochemistry, 198*, Article 104862. https://doi.org/10.1016/j.orggeochem.2024.104862
 
 Guo, Y., Utter, D. R., Murali, R., & Orphan, V. J. (2026). Carbon monoxide oxidation expands the known metabolic capacity in anaerobic methanotrophic consortia. *Nature Communications, 17*(1), Article 3461. https://doi.org/10.1038/s41467-026-71433-9
+
+Han, D., Choi, J., Jang, K., Yi, B.-Y., & Kim, J.-H. (2026). Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung Basin. *BMC Microbiology, 26*(1), Article 8. https://doi.org/10.1186/s12866-025-04547-7
 
 Han, Y., Liao, J., Li, C., Xing, F., Peng, J., Liu, X., Xie, W., Wu, F., Jian, H., Cheng, R., & Dong, X. (2026). Co-occurrence of diverse defense systems shapes complex microbe-virus relationships in deep-sea cold seeps. *Nature Communications, 17*(1), Article 1427. https://doi.org/10.1038/s41467-025-68174-6
 
@@ -201,6 +203,8 @@ Purgina, D., Moiseeva, Y., Wild, B., Guseva, N., Gershelis, E., Gustafsson, O., 
 Raj, V. B. S., Lal, M. A. S., Ramesh, S., Ramesh, N. R., Gullapalli, S., Peketi, A., Gowri, R. S., Deepak, V., Vadivelan, A., & Ramakrishnan, B. (2026). Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal. *Scientific Reports, 16*(1), Article 24593. https://doi.org/10.1038/s41598-026-54088-w
 
 Rasmussen, T. L., & Nielsen, T. (2024). Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin. *Frontiers in Earth Science, 12*, Article 1356341. https://doi.org/10.3389/feart.2024.1356341
+
+Rasmussen, T. L., El bani Altuna, N., & Thomsen, E. (2024). Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin. *Scientific Reports, 14*(1), Article 22184. https://doi.org/10.1038/s41598-024-72865-3
 
 Redshaw, E., Oueslati, G., Umoh, U. U., MacAdam, N., Granados, P., Bentley, J. N., Ahangarian, N., Bennett, R., Baghalabadi, V., Fowler, M. G., MacDonald, A., Hubert, C. R. J., & Ventura, G. T. (2026). Microbial and geochemical architecture of an active Scotian Slope cold seep. *Frontiers in Microbiology, 17*, Article 1709097. https://doi.org/10.3389/fmicb.2026.1709097
 

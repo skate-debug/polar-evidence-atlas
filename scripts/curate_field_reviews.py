@@ -17,7 +17,7 @@ from pathlib import Path
 from citation_utils import bibliographic_date_parts, discovery_citation_records
 from export_cold_seep_references import one, reference
 from prepare_public_data import restricted_paths
-from update_field_library import CACHE_ROOT, CONFIG, DATA, OUTPUT, ROOT, load_data, write_inventory, curate_memberships
+from update_field_library import CACHE_ROOT, CONFIG, DATA, OUTPUT, ROOT, date_class, load_data, write_inventory, curate_memberships
 from update_zh_translations import claim_payload, digest, source_payload
 
 FULL_TEXT = {"full_text_extracts", "publisher_full_text_extracts"}
@@ -61,11 +61,37 @@ def load_batches():
     return packets, {doi: row for doi, row in holds.items() if doi not in packets}
 
 
+def regional_followup(doi, row, record, candidate, library_fields):
+    """Admit an inspected regional supplement missed by the broad field search."""
+    first = row.get("first_publication_date")
+    require(candidate and candidate["publication_stage"] == "journal_record"
+            and first and candidate["publication_date"] == first
+            and row.get("date_evidence_url", "").startswith("https://"), "No checked regional candidate or date: " + doi)
+    fields = {}
+    for fid in row["fields"]:
+        window = library_fields[fid]
+        when = date_class(first, date.fromisoformat(window["since"]), date.fromisoformat(window["until"]))
+        require(when == "recent", "Supplement is outside the library window: " + doi)
+        fields[fid] = {"tier": "recent", "basis": "editorial", "queries": [], "facets": [],
+                       "provenance": ["explicit supplement", "regional inventory"]}
+    authors = [[a.get("family", ""), a.get("given") or a.get("literal", "")] for a in record["author"]]
+    return {"doi": doi, "title": one(record["title"]), "year": int(bibliographic_date_parts(record)[0]),
+            "publication_date": first, "publication_date_precision": "day",
+            "type": "journal-article", "publication_stage": "journal_record",
+            "authors": authors, "author_count": len(authors), "journal": one(record.get("container-title")),
+            "volume": record.get("volume", ""), "issue": record.get("issue", ""),
+            "pages": record.get("page", ""), "article_number": record.get("article-number", ""),
+            "citations": {"crossref": None, "europe_pmc": None}, "pmid": candidate.get("pmid", ""), "pmcid": candidate.get("pmcid", ""),
+            "crossref_resolved": True, "fields": fields, "status": "awaiting_screening", "source_id": "", "ledgers": {},
+            "first_discovered_at": row["reviewed_at"], "last_seen_at": row["reviewed_at"]}
+
+
 def materialize(library, packets):
     from validate import ALLOWED_PREDICATES, EVIDENCE_TYPES
 
     candidates = {row["doi"]: row for row in library["records"]}
     fields = {f["id"]: f for f in json.loads(CONFIG.read_text())["fields"]}
+    library_fields = {f["id"]: f for f in library["fields"]}
     taxonomy = json.loads((ROOT / "config/collections.json").read_text())
     concepts = {c["id"] for c in load_data("concepts.json", [])}
     sources, claims = (load_data(name + ".json", []) for name in ("sources", "claims"))
@@ -99,7 +125,9 @@ def materialize(library, packets):
                     candidates[doi]["authors"] = [[a["family"], a["given"]] for a in edits["author"]]
                     candidates[doi]["author_count"] = len(edits["author"])
             continue
-        require(doi in candidates and candidates[doi]["publication_stage"] == "journal_record", "No journal candidate: " + doi)
+        regional = seep_candidates.get(row.get("collection"), {}).get(doi)
+        journal = candidates.get(doi) or regional
+        require(journal and journal["publication_stage"] == "journal_record", "No journal candidate: " + doi)
         require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row["slug"]) and sid not in source_ids, "Invalid or duplicate slug: " + doi)
         require(all(pair(row.get(k)) for k in PAIR_FIELDS), "Need bilingual scope, design and limits: " + doi)
         require(row["access"] in FULL_TEXT and row["evidence_url"].startswith("https://"), "Need inspected primary full-text passages: " + doi)
@@ -113,18 +141,26 @@ def materialize(library, packets):
         if not record:
             # This fallback is reserved for a dated publisher-text review of a
             # journal DOI previously resolved in the field discovery run.
-            require(row["access"] == "publisher_full_text_extracts" and candidates[doi].get("crossref_resolved"),
+            require(row["access"] == "publisher_full_text_extracts" and journal.get("crossref_resolved"),
                     "Resolve journal metadata first: " + doi)
             if discovery_metadata is None:
                 snapshot_date = date.fromisoformat(library["as_of"]).isoformat()
                 discovery_metadata = discovery_citation_records(CACHE_ROOT / snapshot_date, set(packets) - set(source_by_doi))
             record = discovery_metadata.get(doi, {})
         require(str(record.get("DOI", "")).lower() == doi and record.get("author") and record.get("type") == "journal-article", "Resolve journal metadata first: " + doi)
-        require(not record.get("update-to") and not record.get("updated-by") and cache.get("record", {}).get("isRetracted") != "Y"
+        correction = row.get("correction")
+        updates = record.get("updated-by") or []
+        if correction:
+            require(len(updates) == 1 and updates[0].get("DOI", "").lower() == correction["doi"]
+                    and updates[0].get("type", "").lower() in {"correction", "corrigendum"}
+                    and pair(correction.get("note")), "Verify the linked non-result corrigendum: " + doi)
+            date.fromisoformat(correction["published"])
+        require(not record.get("update-to") and (not updates or correction) and cache.get("record", {}).get("isRetracted") != "Y"
                 and not re.match(r"^(withdrawn|retracted|correction to|corrigendum)", one(record["title"]), re.I),
                 "Inspect publication update/version separately: " + doi)
         if row["access"] == "full_text_extracts":
             require(len(cache.get("sections", [])) > 1, "No inspected body sections in source cache: " + doi)
+        record = {**record, **row.get("bibliographic_overrides", {})}
         require(bool(bibliographic_date_parts(record)), "No citation year: " + doi)
         if row.get("first_publication_date"):
             date.fromisoformat(row["first_publication_date"])
@@ -136,6 +172,8 @@ def materialize(library, packets):
         expected = {f["id"] for f in fields.values() if collection == "polar" and set(f.get("curated_domains", [])) & set(row["domains"])}
         expected |= set(joined)
         require(expected and expected == set(row["fields"]), "Reviewed field classification does not match domains/collection: " + doi)
+        if doi not in candidates:
+            candidates[doi] = regional_followup(doi, row, record, regional, library_fields)
         tags = {k: row[k] for k in ("compartments", "topics", "sites")} if joined else {}
         for k, values in tags.items():
             require(values and set(values) <= {x["id"] for x in taxonomy[k]}, f"Invalid {k}: {doi}")
@@ -162,10 +200,11 @@ def materialize(library, packets):
         }
         if row.get("first_publication_date"):
             source["curation"].update(first_publication_date=row["first_publication_date"], date_evidence_url=row["date_evidence_url"])
+        if correction:
+            source["curation"]["correction"] = correction
         sources.append(source)
         source_ids.add(sid)
         keys.add(key)
-        record = {**record, **row.get("bibliographic_overrides", {})}
         metadata["records"][doi] = record
         metadata.get("errors", {}).pop(doi, None)
         translations["sources"][sid] = {"title": row["title_zh"], "study_type": row["type"][1],
@@ -206,6 +245,7 @@ def materialize(library, packets):
         added += 1
     # Resumable with no duplicate sources or claims; existing profiles are not overwritten.
     if added:
+        library["records"] = sorted(candidates.values(), key=lambda item: item["doi"])
         metadata["generated_at"] = max(row["reviewed_at"] for row in packets.values())
         for file, obj in (("sources", sources), ("claims", claims), ("metadata", metadata), ("i18n.zh-CN", translations)):
             dump(DATA / (file + ".json"), obj)
@@ -250,12 +290,14 @@ def report(library, packets, holds):
             require(claim["source_id"] == source["id"] and claim["statement"] == f["statement"][0]
                     and claim["locator"] == f["locator"][0] and claim["evidence_type"] == f["evidence"], "Claim differs from packet: " + claim["id"])
     totals = Counter(review_status(r, holds) for r in records.values())
+    latest = max((row["reviewed_at"] for row in verified.values()), default="—")
     lines = ["# Field full-text review / 领域全文核查", "",
-             f"Discovery snapshot: {library['as_of']}. {len(records):,} unique DOI records; {len(sources):,} atlas profiles. "
+             f"Discovery cutoff: {library['as_of']}; latest field review: {latest}. "
+             f"{len(records):,} unique DOI records including later editorial supplements; {len(sources):,} atlas profiles. "
              f"{len(verified)} papers received full-text profiles through this workflow, supporting {sum(len(row['findings']) for row in verified.values())} located claims. "
              "An older atlas profile is not necessarily full-text reviewed.", "",
              "提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。"
-             "旧档案的证据层级保持不变；候选记录及已获取全文均不自动算作已核查。", "",
+             "旧档案不会因关联检索记录而自动升级；候选记录及已获取全文均不自动算作已核查。", "",
              "| DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |", "|---|---:|"]
     names = {"atlas_profile": "Linked atlas profile / 已关联图谱档案",
              "preprint_version_review": "Preprint awaiting version review / 预印本待版本核查",
@@ -277,6 +319,9 @@ def report(library, packets, holds):
                       "**Verified classification / 核实归属**: " + "; ".join(f"{fields[f]['label']} / {fields[f]['zh']}" for f in row["fields"]), ""])
         if omitted := records[doi].get("unconfirmed_discovery_fields", {}):
             lines.extend(["Discovery tags not retained / 未沿用的检索标签: " + "; ".join(fields[f]["label"] for f in omitted if f in fields), ""])
+        if correction := row.get("correction"):
+            lines.extend([f"[Publisher correction / 出版社勘误](https://doi.org/{correction['doi']}) "
+                          f"({correction['published']}): {correction['note'][0]} {correction['note'][1]}", ""])
         for kind, label in (("compartments", "Sample compartments / 样品介质"), ("topics", "Topics / 主题"), ("sites", "Sites / 站点")):
             if row.get(kind):
                 lines.extend([f"**{label}**: " + "; ".join(labels[kind][v] for v in row[kind]), ""])
@@ -292,7 +337,7 @@ def report(library, packets, holds):
     if holds:
         lines.extend(["## Deferred or excluded / 暂缓或排除", ""])
         for doi, row in sorted(holds.items()):
-            title = records.get(doi, {}).get("title", doi)
+            title = records.get(doi, {}).get("title") or row.get("title") or doi
             lines.extend([f"- [{title}](https://doi.org/{doi}) — {names[row['decision']]}; {row['reason'][0]} {row['reason'][1]} "
                           f"[Checked material / 核查材料]({row['evidence_url']})"])
         lines.append("")

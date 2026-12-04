@@ -1268,6 +1268,44 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1002/ece3.74597) · `src:gcs-svalbard-fjord-sgd-macrofauna` · Habitat context / 生境背景
 
+## Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung basin
+
+郁陵盆地气烟囱与非烟囱沉积物的硫酸盐—甲烷转换带
+
+Han, D., Choi, J., Jang, K., Yi, B.-Y., & Kim, J.-H. (2026). Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung Basin. *BMC Microbiology, 26*(1), Article 8. https://doi.org/10.1186/s12866-025-04547-7
+
+**Study scope / 研究范围**: Southern Ulleung Basin off the Korean Peninsula. Three sediment cores: chimney P03 and P04 and non-chimney P01. This compares hydrate-bearing subseafloor environments, not sampled open-water plumes.
+
+朝鲜半岛外海南郁陵盆地三根沉积物岩芯：气烟囱 P03、P04 与非烟囱 P01。比较含水合物的海底以下环境，未采集上覆水羽流。
+
+**Design / 研究设计**: Compare sediment porewater and gas chemistry, isotopes, and 16S community composition along core depth; use reciprocal sulfate and methane gradients to place each transition.
+
+比较不同岩芯深度的孔隙水、气体化学、同位素和 16S 群落组成；依据硫酸盐与甲烷的相反梯度定位转换带。
+
+**Finding / 发现**: The sulfate–methane transition lay near 5.3 m below seafloor in P01 and 2.3 m in P04; it was interpreted to be shallower than 0.5 m in hydrate-bearing P03. The 0.60–3.34 m below-seafloor interval of P03 differed in marker community composition from the other sampled sediment intervals (AMOVA p < .05).
+
+硫酸盐—甲烷转换带在 P01 约为海底下 5.3 米，在 P04 约为 2.3 米；含水合物的 P03 推断浅于 0.5 米。 P03 海底以下 0.60—3.34 米的沉积区间，其标记群落组成不同于其他所采沉积区间（AMOVA，p < .05）。
+
+**Citation limits / 引用边界**: One core per site does not establish a general chimney effect or an actual methane oxidation rate. Marker-inferred functions and hydrate dissociation interpretations are not direct process-rate measurements.
+
+每站仅一根岩芯，不能确定普遍的气烟囱效应或实际甲烷氧化速率。标记功能推断和水合物分解解释并非过程速率实测。
+
+**Discussion use / 讨论用途**: Cite as a non-SCS complement to Haima sediment records on how the depth of a methane transition varies between geological conduits and reference sediments.
+
+可作为海马冷泉沉积物的南海外对照，用于讨论甲烷转换层在地质通道与参照沉积物之间的深度差异。
+
+Sampling time / 采样时间：07GH Expedition, RV Tamhae II, 2017. First published online in 2025; assigned to journal volume 26 (2026). 2017 年 Tamhae II 号 07GH 航次。2025 年在线首发，编入期刊第 26 卷（2026）。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, Sample preparation; Results, Geochemical properties, Figure 2A.
+
+方法：样品制备；结果：地球化学性质，图 2A。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1186/s12866-025-04547-7) · `src:fl-ulleung-chimney-smtz-communities` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA1219790
+
 ## Methanotrophic community structure and metabolic potential in the sulfate–methane transition zone of the ARAON mounds, Arctic Chukchi Sea
 
 北极楚科奇海 ARAON 丘硫酸盐–甲烷过渡带的甲烷氧化群落及代谢潜力
@@ -1456,33 +1494,35 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 Argentino, C., Fallati, L., Petters, S., Bernstein, H. C., Barrenechea Angeles, I., Corrales-Guerrero, J., Savini, A., Ferré, B., & Panieri, G. (2026). Seafloor chemosynthetic habitats and AOM-influenced sediment microbiome at a cold-water coral site off the Vesterålen coast, northern Norway. *Biogeosciences, 23*(9), 3139–3157. https://doi.org/10.5194/bg-23-3139-2026
 
-**Study scope / 研究范围**: A cold-water coral site with seeps off the Vesterålen coast, northern Norway.
+**Study scope / 研究范围**: Two coral-mound surroundings on the Vesterålen margin, northern Norway; three ROV mapping areas and sediment cores, with 16S profiling restricted to the upper 10 cm of PusC-08.
 
-挪威北部 Vesterålen 沿岸兼有冷泉的冷水珊瑚区。
+挪威北部 Vesterålen 陆缘两处珊瑚丘周边；包括三个 ROV 测绘区及沉积物岩芯，16S 剖面仅来自 PusC-08 上部 10 厘米。
 
-**Design / 研究设计**: Sediment and pore-fluid geochemistry, foraminifera, seafloor habitat maps, and 16S rRNA profiles of the upper 10 cm.
+**Design / 研究设计**: Compare mapped coral, carbonate and microbial-mat habitats, pore-fluid and bulk sediment chemistry, benthic foraminifera and the single depth-resolved 16S core.
 
-沉积物与孔隙水地球化学、有孔虫、海底生境图，以及上部 10 cm 的 16S rRNA 剖面。
+比较珊瑚、碳酸盐和微生物席生境图、孔隙水和整体沉积物化学、底栖有孔虫，以及单根岩芯的分层 16S 群落谱。
 
-**Finding / 发现**: Microbial mats along carbonate edges coincided with sulfate–methane transitions as shallow as 5 cm and 13C-depleted DIC. A white biofilm interval reached δ13C as low as −43.4‰ and shifted toward Halobacterota ASVs assigned to ANME-1b.
+**Finding / 发现**: Porewater profiles placed sulfate–methane transitions at about 5 cm in PusC-01 and PusC-04, but about 25 cm in PusC-08 and two other cores. At a different horizon within PusC-08, the 10 cm white biofilm interval had bulk sediment δ¹³Corg down to −43.4‰; marker profiles below 7 cm included anaerobic methane-oxidizing archaea.
 
-碳酸盐边缘的微生物席对应浅至 5 cm 的硫酸盐–甲烷转换带和贫 13C 的溶解无机碳。白色生物膜层 δ13C 低至 −43.4‰，群落转向被归为 ANME-1b 的 Halobacterota ASV。
+孔隙水剖面将 PusC-01、PusC-04 的硫酸盐—甲烷转换带定位于约 5 厘米，而 PusC-08 和另外两根岩芯约为 25 厘米。PusC-08 的 10 厘米白色生物膜位于另一层位，该层位的整体沉积物 δ¹³Corg 低至 −43.4‰；7 厘米以下标记群落谱检出厌氧甲烷氧化古菌。
 
-**Citation limits / 引用边界**: Marker and isotope patterns support ongoing AOM in the sampled core. They do not show that seepage caused the coral distribution.
+**Citation limits / 引用边界**: The −43.4‰ value is bulk organic carbon from the biofilm-bearing sediment, not an isotope measurement on separated biofilm or on DIC. Single-core sequencing and spatial associations cannot establish a causal effect on corals.
 
-标记与同位素模式支持所采岩芯中正在进行 AOM，但不能说明渗漏造成了珊瑚分布。
+−43.4‰ 是含生物膜层位整体沉积物的有机碳同位素值，而非分离生物膜或溶解无机碳的同位素值。单根岩芯测序及空间共现不能证明对珊瑚的因果作用。
 
-**Discussion use / 讨论用途**: Use for Nordic-margin seep–coral coupling and a shallow ANME-1b biofilm.
+**Discussion use / 讨论用途**: Use as a Nordic-margin contrast in centimetre-scale sediment methane gradients, keeping porewater transitions, biofilm horizons and coral distribution separate.
 
-用于北欧陆缘冷泉与冷水珊瑚的耦合，以及浅层 ANME-1b 生物膜。
+可用作北欧陆缘厘米尺度甲烷梯度对照，并区分孔隙水转换带、生物膜层位和珊瑚分布。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：CAGE22-3 expedition seafloor mapping and coring, 2022. 2022 年 CAGE22-3 航次海底测绘与取芯。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods §§3.1–3.6; Results §§4.2–4.5, Figures 4–5; Discussion §§5.1–5.2, including the distinction between bulk sediment and isolated biofilm.
 
-[Inspected source / 核查来源](https://doi.org/10.5194/bg-23-3139-2026) · `src:gcs-vesteralen-coral-aom` · Regional comparison / 区域比较
+方法第 3.1—3.6 节；结果第 4.2—4.5 节，图 4—5；讨论第 5.1—5.2 节，含整体沉积物和单独生物膜的区分。
+
+[Inspected source / 核查来源](https://bg.copernicus.org/articles/23/3139/2026/) · `src:gcs-vesteralen-coral-aom` · Regional comparison / 区域比较
 
 ## Seafloor‐image analysis techniques to highlight the role of substrate as a driver of benthic community structure in Arctic cold seep areas
 
@@ -3092,33 +3132,35 @@ Evidence locator / 证据位置：Abstract; Methods 2.1–2.4: site sampling, se
 
 Bellec, V. K., Chand, S., Knies, J., Bjarnadóttir, L. R., Lepland, A., Sen, A., & Thorsnes, T. (2024). New cold seep sites on the continental slope southwest to Svalbard. *Frontiers in Earth Science, 12*, Article 1328357. https://doi.org/10.3389/feart.2024.1328357
 
-**Study scope / 研究范围**: Continental slope southwest of Svalbard, at about 800 m, between the Storfjorden and Hornsund trough-mouth fans.
+**Study scope / 研究范围**: Two structures at about 810–820 m water depth near the boundary of the Hornsund and Storfjorden trough-mouth fans, southwest of Svalbard.
 
-斯瓦尔巴西南陆坡约 800 m 处，位于 Storfjorden 与 Hornsund 槽口扇之间。
+斯瓦尔巴西南部 Hornsund 和 Storfjorden 槽口扇边界附近，水深约 810—820 米的两处地貌构造。
 
-**Design / 研究设计**: Seafloor mapping of mats, carbonates, mounds and gas bubbles on two slope-parallel structures.
+**Design / 研究设计**: Integrate multibeam and seismic mapping, seafloor video, and mineral and isotope measurements of eight subsamples from one carbonate crust.
 
-在两条与陆坡平行的构造上测绘微生物席、碳酸盐、丘体和气泡。
+结合多波束与地震资料、海底视频，以及一块碳酸盐壳的八个子样的矿物和同位素测定。
 
-**Finding / 发现**: Bacterial mats, carbonate crusts, siboglinids and free-gas bubbles marked active methane seepage. Thick crusts were taken as evidence of a long seepage history, with likely Miocene or Paleocene sources.
+**Finding / 发现**: Video recorded bubbles at structure A and seep-associated mats, crusts and fauna. The multibeam water-column survey did not detect an acoustic flare above either structure. Eight subsamples of a crust from structure A had δ¹³C of −52.7 to −48.4‰ VPDB.
 
-细菌席、碳酸盐壳、西伯加虫和游离气泡标示活跃甲烷渗漏。厚碳酸盐壳被当作长期渗漏的证据，气源可能为中新世或古新世。
+视频在 A 构造记录到气泡及冷泉相关的微生物席、碳酸盐壳和动物。多波束水体资料未在两处构造上方检出声学羽流。A 构造一块碳酸盐壳的八个子样 δ¹³C 为 −52.7 至 −48.4‰ VPDB。
 
-**Citation limits / 引用边界**: Source-rock ages are interpretations. Bubble observations do not quantify flux.
+**Citation limits / 引用边界**: A video bubble observation and an acoustic non-detection at another survey support caution about detectability, not a continuous flux or absence diagnosis. The isotope range is from one crust; microbial community structure was not assayed.
 
-烃源岩时代是解释。气泡观测不能量化通量。
+视频检出气泡而声学调查未检出，说明应考虑检出能力，不能用来确定连续通量或判定无渗漏。同位素范围来自一块碳酸盐壳，未测定微生物群落结构。
 
-**Discussion use / 讨论用途**: Extend mapped active seepage southwest of Svalbard beyond Storfjordrenna.
+**Discussion use / 讨论用途**: Use to distinguish camera, acoustics and carbonate proxies when comparing detection of seep activity with SCS sites.
 
-把已测绘的活跃渗漏扩展到 Storfjordrenna 以外的斯瓦尔巴西南侧。
+比较南海与北极冷泉活动时，可用此例区分影像、声学及碳酸盐指标。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：MAREANO mapping in 2017, followed by video in 2019 and ROV video and sampling in 2022. MAREANO 计划 2017 年测绘，2019 年视频观测，2022 年 ROV 视频调查及采样。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Data and methods §3; Results §§4.1–4.2 and §4.4, Figures 2–4 and Table 1.
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1328357) · `src:gcs-svalbard-sw-slope-seeps` · Regional comparison / 区域比较
+数据与方法第 3 节；结果第 4.1—4.2、4.4 节，图 2—4 及表 1。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1328357/full) · `src:gcs-svalbard-sw-slope-seeps` · Regional comparison / 区域比较
 
 ## Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments
 
@@ -3291,6 +3333,42 @@ Evidence locator / 证据位置：Publisher-deposited Abstract in the DOI/Crossr
 DOI／Crossref 记录中出版方提交的摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s43247-024-01483-8) · `src:gcs-north-sea-tides-seasonality` · Regional comparison / 区域比较
+
+## Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin
+
+斯瓦尔巴西北 Vestnesa 海脊麻坑的古甲烷渗漏同位素记录
+
+Rasmussen, T. L., El bani Altuna, N., & Thomsen, E. (2024). Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin. *Scientific Reports, 14*(1), Article 22184. https://doi.org/10.1038/s41598-024-72865-3
+
+**Study scope / 研究范围**: Core HH12-940PC at 1,294 m water depth in an inactive pockmark field on Vestnesa Ridge. Comparison to a previously reported non-seep reference core.
+
+Vestnesa 海脊非活跃麻坑区水深 1,294 米的 HH12-940PC 岩芯，与此前发表的非冷泉参照岩芯比较。
+
+**Design / 研究设计**: Construct an age–depth model, infer bottom-water conditions from foraminiferal assemblages and compare carbonate and foraminiferal stable isotopes with the reference core.
+
+建立年龄—深度模型，以有孔虫群落推断底层水条件，并与参照岩芯对比碳酸盐和有孔虫稳定同位素。
+
+**Finding / 发现**: Carbonate nodules in core 940 had δ¹³C of −47.2 to −30.6‰ (mean −41‰). The non-seep core comparison reported no comparable nodules or chemosymbiotic mollusks.
+
+940 号岩芯碳酸盐结核 δ¹³C 为 −47.2 至 −30.6‰（均值 −41‰）；对比的非冷泉岩芯未报告类似结核或化能共生软体动物。
+
+**Citation limits / 引用边界**: The proxies do not measure past methane flux or microbial community composition directly. Glacial age-model, temperature and stratigraphic uncertainties limit extrapolation to present-day seep response.
+
+代理指标不能直接测量古甲烷通量或微生物群落组成。冰期年代模型、温度估计及地层不确定性限制了向现代渗漏响应的外推。
+
+**Discussion use / 讨论用途**: Cite for a dated Arctic seep-sediment isotope record and a temporal contrast with present-day seep surveys, not as present-day cruise microbiology.
+
+可引用有年代约束的北极渗漏沉积物同位素记录，与现代冷泉调查作时间尺度对照；不能作为现代航次微生物研究。
+
+Sampling time / 采样时间：RV Helmer Hanssen, July 2012 coring. The reconstructed record spans approximately 50–6 ka, not the modern survey period. 2012 年 7 月 Helmer Hanssen 号取芯。重建记录约为距今 50—6 千年，并非现代调查时段。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, Core handling and logging and Stable isotopes; Results, δ¹³C and temperature variability in cores 940 and 1252, Figure 3H and main-text description of Figure S4.
+
+方法：岩芯处理与测井、稳定同位素；结果：940 和 1252 岩芯 δ¹³C 与温度变化，图 3H 及正文对补图 S4 的说明。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-024-72865-3) · `src:fl-vestnesa-pockmark-paleo-isotopes` · Regional comparison / 区域比较
 
 ## Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut
 
@@ -4030,33 +4108,37 @@ Evidence locator / 证据位置：Abstract; Methods: Collection of metagenomic d
 
 Klasek, S. A., Hong, W.-L., Torres, M. E., Ross, S., Hostetler, K., Portnov, A., Gründger, F., & Colwell, F. S. (2021). Distinct methane-dependent biogeochemical states in Arctic seafloor gas hydrate mounds. *Nature Communications, 12*(1), Article 6296. https://doi.org/10.1038/s41467-021-26549-5
 
-**Study scope / 研究范围**: Gas-hydrate mounds at Storfjordrenna offshore Svalbard.
+**Study scope / 研究范围**: Storfjordrenna gas-hydrate mounds offshore Svalbard. The comparison includes gravity cores assigned to two modeled transport states and a push core from an actively bubbling, tubeworm-covered site.
 
-斯瓦尔巴外海 Storfjordrenna 水合物丘。
+斯瓦尔巴外海 Storfjordrenna 水合物丘。比较对象包括归于两种模型输运状态的重力岩芯，以及来自活跃冒泡且有管栖蠕虫覆盖站点的一根短岩芯。
 
-**Design / 研究设计**: Compare methane/porewater profiles and microbial communities across steady, increasing-flux and actively seeping sediments.
+**Design / 研究设计**: Combine methane and sulfate profiles with 16S community composition and digital PCR marker counts. Use transport modeling to interpret methane-supply history independently of the observed gene counts.
 
-跨稳定、通量增加及活跃渗漏沉积物，比较甲烷／孔隙水剖面与微生物群落。
+结合甲烷和硫酸盐剖面、16S 群落组成及数字 PCR 标记基因计数。甲烷供应历史由输运模型解释，与实测基因计数区分。
 
-**Finding / 发现**: Methane states differed in ANME/SRB abundance and community diversity; modeled responses broadly tracked methane penetration into shallower sediment.
+**Finding / 发现**: The non-steady-state cores GC1045 and GC1081 reached about 10⁷ mcrA copies per gram near their sulfate–methane transitions. The actively seeping PC1029 core exceeded 10⁸ copies per gram of bulk sediment and had ANME-2 dominant among ANME sequences at 1–3 cm, with ANME-1b predominant at lower-sulfate depths.
 
-不同甲烷状态的 ANME／SRB 丰度及群落多样性不同，模型响应大体随甲烷进入较浅沉积物而变化。
+非稳态岩芯 GC1045 和 GC1081 的硫酸盐—甲烷转换带附近约为 10⁷ 个 mcrA 拷贝／克。活跃渗漏岩芯 PC1029 超过 10⁸ 个拷贝／克整体沉积物；在 1—3 厘米层位的 ANME 序列中以 ANME-2 为主，在硫酸盐较低的层位则以 ANME-1b 为主。
 
-**Citation limits / 引用边界**: Response and doubling-time estimates depend on transport assumptions and do not establish a universal succession timescale.
+**Citation limits / 引用边界**: Gene copies and marker-read shares do not measure AOM rates or ANME cell counts directly. Transport states and doubling times are model-dependent, and push and gravity cores do not span identical depths.
 
-响应及倍增时间估计依赖输运假设，不能确定普遍演替时间尺度。
+基因拷贝与读段比例不能直接测量 AOM 速率或 ANME 细胞数。输运状态和倍增时间依赖模型，短岩芯与重力岩芯的深度覆盖也不相同。
 
-**Discussion use / 讨论用途**: Compare SCS seepage-stage effects using methane transport state rather than geographic labels alone.
+**Discussion use / 讨论用途**: Use the core-resolved marker and porewater contrast as a comparison with SCS seepage-stage sediment studies, not as a rate calibration.
 
-比较南海渗漏阶段效应时，采用甲烷输运状态并保留地域与动力差异。
+可将岩芯分辨的标记序列与孔隙水对照用于比较南海不同渗漏阶段的沉积物研究，不用于速率校准。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：RV Helmer Hanssen CAGE16-5, 16 June–4 July 2016. Published 2 November 2021; retained as a foundational Arctic comparison. Helmer Hanssen 号 CAGE16-5 航次，2016 年 6 月 16 日至 7 月 4 日。2021 年 11 月 2 日发表，作为北极基础对照保留。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods, field operations and gene quantification; Results, Non-steady-state sites showing increasing methane flux and Active methane seepage, Figures 4B–C and 5B–C.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/34728618) · `src:gcs-arctic-methane-states` · Regional comparison / 区域比较
+方法：野外调查与基因定量；结果：甲烷通量增加的非稳态点位、活跃甲烷渗漏，图 4B—C 和 5B—C。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-021-26549-5) · `src:gcs-arctic-methane-states` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA533183
 
 ## Dynamic and history of methane seepage in the SW Barents Sea: new insights from Leirdjupet Fault Complex
 
