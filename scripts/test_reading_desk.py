@@ -4,11 +4,113 @@ Serve the checkout with make serve, then run this module with its local URL.
 No publisher access or real browser profile is required.
 """
 import argparse
+from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 from playwright.sync_api import sync_playwright
 
 
-def run(browser, url):
+def check_print(page, panel, content):
+    page.emulate_media(media="print")
+    assert page.locator(panel).is_visible() and page.locator(content).first.is_visible()
+    assert not any(page.locator(s).is_visible() for s in
+                   (".site-header", "#intro", "#coverage", ".catalog-rail", "#discovery", "#project"))
+    assert not page.locator(f"{panel} [data-desk-action=print]").is_visible()
+    page.emulate_media(media="screen")
+
+
+def check_guide(browser, url, captures):
+    """Test the built page, not copies of the HTML or a mocked atlas payload."""
+    context = browser.new_context(viewport={"width": 1440, "height": 960},
+                                  color_scheme="light", reduced_motion="reduce")
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(url + "?lang=en#intro")
+    assert page.locator("html").get_attribute("data-scheme") == "light"
+    assert page.locator("meta[name=atlas-interface]").get_attribute("content") == "field-guide"
+    assert page.locator("#fieldPlate svg .plate-target").count() == 3
+    if captures:
+        page.screenshot(path=captures / "desktop-en.png")
+    page.locator("[data-habitat-hotspot=seafloor]").click()
+    assert page.locator("[data-habitat-choice=seafloor]").get_attribute("aria-pressed") == "true"
+    habitats = {"ice": "fl-utqiagvik-bottom-ice-filter-time-series",
+                "water": "fl-mirai-western-arctic-freshwater-microplankton",
+                "seafloor": "fl-jiaolong-f3-vertical-methane-cycling"}
+    for key, slug in habitats.items():
+        button = page.locator(f"[data-habitat-choice={key}]")
+        button.focus()
+        button.press("Space")
+        assert page.locator("#fieldPlate").get_attribute("data-habitat") == key
+        assert page.locator("[data-habitat-choice][aria-pressed=true]").count() == 1
+        assert button.get_attribute("aria-pressed") == "true"
+        link = page.locator("#plateStudyLink")
+        assert parse_qs(urlparse(link.get_attribute("href")).query)["source"] == ["src:" + slug]
+        link.click()
+        page.locator(".paper-nav .review-badge.is-reviewed").wait_for(timeout=10000)
+        page.wait_for_function("""() => {
+          const y = document.querySelector('#paperPanel').getBoundingClientRect().top;
+          const h = document.querySelector('.site-header').clientHeight;
+          return y >= h-2 && y <= h+75;
+        }""", timeout=5000)
+        assert page.locator(".claim-locator").first.is_visible()
+        assert "doi.org/" in page.locator(".paper-heading .citation").inner_text()
+        details = page.locator(".claim-meta")
+        assert details.count() and not details.first.evaluate("n => n.open")
+        page.evaluate("dispatchEvent(new Event('beforeprint'))")
+        assert page.locator(".claim-meta[open]").count() == details.count()
+        check_print(page, "#paperPanel", ".paper-main .claim-locator")
+        page.evaluate("dispatchEvent(new Event('afterprint'))")
+        assert not details.first.evaluate("n => n.open")
+        page.go_back()
+    for key in ("arctic", "antarctic", "scs", "global"):
+        page.locator(f"[data-atlas-region={key}]").click()
+        row = page.locator(f".register-row[data-coverage={key}]")
+        assert "in-map" in row.get_attribute("class")
+        total, reviewed = (int(x.replace(",", "")) for x in row.locator(".register-value").all_inner_texts())
+        share = float(row.locator(".register-bar i").evaluate("e => e.style.getPropertyValue('--share')"))
+        assert 0 <= reviewed <= total and abs(share - reviewed / total) < .00001
+    if captures:
+        page.locator("#coverage").screenshot(path=captures / "regions.png")
+    page.locator(".workspace-links [href='#seepLibraryPanel']").click()
+    assert page.locator("#seepLibraryPanel").is_visible() and not page.locator("#fieldLibraryPanel").is_visible()
+    page.reload()
+    assert page.locator("[data-index=seepLibraryPanel]").get_attribute("aria-pressed") == "true"
+    page.locator("[data-index=fieldLibraryPanel]").click()
+    assert page.url.endswith("#fieldLibraryPanel") and page.locator("#fieldLibraryPanel").is_visible()
+    assert page.locator("#fieldLibraryRows tr").count() and not page.locator("#seepLibraryPanel").is_visible()
+    page.locator("[data-language-choice='zh-CN']").click()
+    assert page.locator("#fieldLibraryPanel").is_visible()
+    for width in (320, 375, 768, 1024, 1440):
+        page.set_viewport_size({"width": width, "height": 900})
+        for selector in (".site-header-inner > *", ".field-plate", "#atlasTitle", ".register-row", ".atlas-metric",
+                         ".desk-modes", ".index-choices", ".panel:not([hidden])"):
+            assert page.locator(selector).evaluate_all(
+                "ns => ns.every(n => {const r=n.getBoundingClientRect();return r.left >= -1 && r.right <= innerWidth+1})"
+            ), (width, selector)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+    page.set_viewport_size({"width": 375, "height": 812})
+    page.locator("[data-theme-choice=dark]").click()
+    page.locator(".brand").click()
+    assert page.locator("html").get_attribute("data-scheme") == "dark"
+    assert "冷泉" in page.locator("#atlasTitle").inner_text()
+    page.locator("[data-habitat-choice=water]").click()
+    assert "微型浮游生物" in page.locator("#plateStudyLink").inner_text()
+    assert "lang=zh-CN" in page.locator("#plateStudyLink").get_attribute("href")
+    if captures:
+        page.locator(".brand").click()
+        page.screenshot(path=captures / "mobile-zh-dark.png")
+    page.goto(url + "?source=src:fl-utqiagvik-bottom-ice-filter-time-series#explorer")
+    page.wait_for_function("""() => {
+      const y = document.querySelector('#paperPanel').getBoundingClientRect().top;
+      const h = document.querySelector('.site-header').clientHeight;
+      return location.hash === '#paperPanel' && y >= h-2 && y <= h+75;
+    }""", timeout=5000)
+    assert not errors, errors
+    context.close()
+    print("Field guide passed: keyboard habitat links, review scope, print, regional shares, index routes, translation, themes and five viewport widths.")
+
+
+def run(browser, url, captures=None):
     context = browser.new_context(viewport={"width": 1440, "height": 960}, reduced_motion="reduce")
     page = context.new_page()
     errors = []
@@ -33,6 +135,12 @@ def run(browser, url):
     assert page.locator("#graphPanel").is_visible() and page.locator("#graphSvg g").count()
     page.locator("[data-desk-mode=compare]").click()
     assert page.locator(".comparison-table thead th").count() == 4
+    assert page.locator(".compare-doi").count() == 3
+    check_print(page, "#comparePanel", ".compare-doi")
+    if captures:
+        page.locator("#comparePanel").evaluate("e => e.scrollIntoView({block:'start', behavior:'instant'})")
+        page.wait_for_function("document.querySelector('.site-nav [aria-current]').hash === '#explorer'")
+        page.screenshot(path=captures / "comparison.png")
     page.locator("[data-desk-action=compare-apa]").click()
     assert page.evaluate("window.testCopy").count("https://doi.org/") == 3
     page.locator("[data-desk-action=compare-link]").click()
@@ -71,10 +179,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("local_url")
     parser.add_argument("--executable")
+    parser.add_argument("--captures", type=Path, help="Optional existing directory for local QA screenshots")
     args = parser.parse_args()
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=args.executable)
         try:
-            run(browser, args.local_url)
+            check_guide(browser, args.local_url, args.captures)
+            run(browser, args.local_url, args.captures)
         finally:
             browser.close()

@@ -12,6 +12,13 @@
   const sourceScopes = source => source.geographic_scopes || source.poles || [];
   const fullTextLevels = new Set(["full_text_extracts", "publisher_full_text_extracts"]);
   const isFullText = source => fullTextLevels.has(source.curation?.access_level);
+  // Editorial entry points, not new scientific records. Titles, years and
+  // access levels still come from the canonical profile on every rebuild.
+  const plateSources = {
+    ice: "src:fl-utqiagvik-bottom-ice-filter-time-series",
+    water: "src:fl-mirai-western-arctic-freshwater-microplankton",
+    seafloor: "src:fl-jiaolong-f3-vertical-methane-cycling",
+  };
   const coverageViews = {
     arctic: {pole: "Arctic", label: "region_arctic"},
     antarctic: {pole: "Antarctic", label: "region_antarctic"},
@@ -48,6 +55,7 @@
     fullText: false,
     paperLimit: PAPER_PAGE_SIZE,
     pinned: [],
+    habitat: "ice",
     commandOpen: false,
     commandIndex: 0,
     commandMatches: [],
@@ -55,6 +63,7 @@
   };
 
   const ids = [
+    "fieldPlate", "plateStudyMeta", "plateStudyLink", "seepLibraryPanel",
     "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
     "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
     "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount",
@@ -73,6 +82,8 @@
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
   const languageButtons = [...document.querySelectorAll("[data-language-choice]")];
   const modeButtons = [...document.querySelectorAll("[data-desk-mode]")];
+  const habitatButtons = [...document.querySelectorAll("[data-habitat-choice]")];
+  const indexButtons = [...document.querySelectorAll("[data-index]")];
   const systemPreference = window.matchMedia("(prefers-color-scheme: dark)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let globe;
@@ -329,13 +340,53 @@
       const total = data.sources.filter(source => hasView(source, view)).length;
       const reviewed = recentFullText.filter(source => hasView(source, view)).length;
       const ratio = total ? reviewed / total : 0;
-      return `<button type="button" class="coverage-card" data-coverage="${key}">
-        <span class="coverage-name">${escapeHTML(t(view.label))}</span>
-        <span class="coverage-quantity">${escapeHTML(total ? t("coverage_total", {count: number(total)}) : t("coverage_no_papers"))}</span>
-        <span class="coverage-bar" aria-hidden="true"><span style="--ratio:${ratio}"></span></span>
-        <span class="coverage-reviewed">${escapeHTML(t("coverage_full_text", {count: number(reviewed)}))}</span>
+      const label = t("register_open", {region: t(view.label), total: number(total), reviewed: number(reviewed)});
+      return `<button type="button" class="register-row" data-coverage="${key}" aria-label="${escapeHTML(label)}">
+        <span class="register-region"><span>${escapeHTML(t(view.label))}</span>
+        <span class="register-bar" aria-hidden="true"><i style="--share:${ratio}"></i></span></span>
+        <span class="register-value">${number(total)}</span><span class="register-value checked">${number(reviewed)}</span>
       </button>`;
     }).join("");
+    renderPlate();
+  }
+
+  function renderPlate() {
+    const available = Object.keys(plateSources).filter(h => {
+      const s = sourceById.get(plateSources[h]);
+      return s && isFullText(s);
+    });
+    if (!available.includes(state.habitat)) state.habitat = available[0] || "";
+    const habitat = state.habitat;
+    els.fieldPlate.dataset.habitat = habitat;
+    habitatButtons.forEach(b => {
+      b.disabled = !available.includes(b.dataset.habitatChoice);
+      b.setAttribute("aria-pressed", String(b.dataset.habitatChoice === habitat));
+    });
+    els.fieldPlate.querySelectorAll("[data-habitat-hotspot]").forEach(mark => {
+      mark.style.display = available.includes(mark.dataset.habitatHotspot) ? "" : "none";
+    });
+    const paper = sourceById.get(plateSources[habitat]);
+    const link = els.plateStudyLink;
+    link.hidden = !paper;
+    if (!paper) { els.plateStudyMeta.textContent = t("plate_unavailable"); return; }
+    els.plateStudyMeta.textContent = t("plate_reference", {year: paper.year});
+    link.textContent = t("plate_study_" + habitat);
+    link.title = sourceTitle(paper);
+    link.setAttribute("aria-label", t("plate_read", {sample: link.textContent, title: sourceTitle(paper)}));
+    // A real relative link works offline, with modifier keys and browser Back.
+    const params = new URLSearchParams({source: paper.id, lang: root.lang});
+    link.href = "?" + params + "#paperPanel";
+  }
+
+  function showIndex(id) {
+    if (id !== "seepLibraryPanel" && id !== "fieldLibraryPanel") return false;
+    if (!fieldLibrary.fields.length) id = "seepLibraryPanel";
+    indexButtons.forEach(b => {
+      b.hidden = b.dataset.index === "fieldLibraryPanel" && !fieldLibrary.fields.length;
+      b.setAttribute("aria-pressed", String(b.dataset.index === id));
+      els[b.dataset.index].hidden = b.dataset.index !== id;
+    });
+    return true;
   }
 
   function reviewLabel(source) {
@@ -473,7 +524,7 @@
       group.setAttribute("role", "button");
       group.setAttribute("tabindex", "0");
     }
-    addSvg(group, "rect", {width, height, rx: 9});
+    addSvg(group, "rect", {width, height, rx: 2});
     const labelY = (height - (options.count ? 14 : 0) - (lines.length - 1) * 16) / 2 + 4;
     const text = addSvg(group, "text", {x: width / 2, y: labelY, "text-anchor": "middle"});
     lines.forEach((line, index) => {
@@ -753,7 +804,7 @@
       <div class="detail-actions">
         <button class="button pin-button" type="button" data-desk-action="pin" data-paper="${escapeHTML(source.id)}" aria-pressed="${pinned}"><span aria-hidden="true">${pinned ? "✓" : "+"}</span> ${escapeHTML(t(pinned ? "unpin_paper" : "pin_paper"))}</button>
         ${source.bibliographic.apa ? action("apa", "copy_apa") : ""}
-        ${action("share", "share_paper")}
+        ${action("share", "share_paper")}${action("print", "print_profile")}
         ${primary ? `<a class="link-button" href="${escapeHTML(primary)}" target="_blank" rel="noopener">${escapeHTML(t("inspected_source"))}</a>` : ""}
         <a class="link-button" href="${escapeHTML(source.bibliographic.url)}" target="_blank" rel="noopener">${escapeHTML(t("open_doi"))}</a>
       </div></header>
@@ -846,7 +897,7 @@
     url.search = "";
     url.searchParams.set(key, value);
     url.searchParams.set("lang", root.dataset.language || "en");
-    url.hash = "explorer";
+    url.hash = key === "compare" ? "comparePanel" : "paperPanel";
     return url.href;
   }
 
@@ -866,7 +917,7 @@
       ["do_not_overcite", s => list(uniq([...sourceView(s).doNotOvercite, ...sourceView(s).limitations]))],
     ];
     const paperButton = (s, op, key) => '<button type="button" class="text-button" data-desk-action="' + op + '" data-paper="' + escapeHTML(s.id) + '">' + escapeHTML(t(key)) + '</button>';
-    els.compareBody.innerHTML = '<div class="compare-tools">' + action("compare-link", "compare_share") + (papers.every(s => s.bibliographic.apa) ? action("compare-apa", "compare_citations") : "") + '</div><p class="compare-hint">' + escapeHTML(t(papers.length === 1 ? "comparison_add_more" : "compare_scroll")) + '</p><div class="comparison-table-wrap" tabindex="0" role="region" aria-labelledby="compareTitle"><table class="comparison-table"><thead><tr><th scope="col">' + escapeHTML(t("compare_study")) + "</th>" + papers.map(s => '<th scope="col">' + escapeHTML(sourceTitle(s)) + '<div class="compare-actions">' + paperButton(s,"open","compare_open") + paperButton(s,"remove","unpin_paper") + "</div></th>").join("") + "</tr></thead><tbody>" + rows.map(([key, cell]) => '<tr><th scope="row">' + escapeHTML(t(key)) + '</th>' + papers.map(s => "<td>" + cell(s) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
+    els.compareBody.innerHTML = '<div class="compare-tools">' + action("print", "print_comparison") + action("compare-link", "compare_share") + (papers.every(s => s.bibliographic.apa) ? action("compare-apa", "compare_citations") : "") + '</div><p class="compare-hint">' + escapeHTML(t(papers.length === 1 ? "comparison_add_more" : "compare_scroll")) + '</p><div class="comparison-table-wrap" tabindex="0" role="region" aria-labelledby="compareTitle"><table class="comparison-table"><thead><tr><th scope="col">' + escapeHTML(t("compare_study")) + "</th>" + papers.map(s => '<th scope="col">' + escapeHTML(sourceTitle(s)) + '<small class="compare-doi" lang="en">' + escapeHTML(s.doi) + '</small><div class="compare-actions">' + paperButton(s,"open","compare_open") + paperButton(s,"remove","unpin_paper") + "</div></th>").join("") + "</tr></thead><tbody>" + rows.map(([key, cell]) => '<tr><th scope="row">' + escapeHTML(t(key)) + '</th>' + papers.map(s => "<td>" + cell(s) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
   }
 
   function render() {
@@ -1090,7 +1141,7 @@
     openPaper(source.id, true);
   }
 
-  applyTheme(root.dataset.theme || "dark", {persist: false});
+  applyTheme(root.dataset.theme || "system", {persist: false});
   applyStaticTranslations();
   populateControls();
   renderStats();
@@ -1099,6 +1150,11 @@
     countFor: view => data.sources.filter(source => (!view.pole || sourceScopes(source).includes(view.pole))
       && (!view.collection || (source.collections || [source.collection]).includes(view.collection))).length.toLocaleString(locale()),
     openView: view => openRegion(view),
+    viewChanged: key => {
+      els.coverageGrid.querySelectorAll("[data-coverage]").forEach(b => {
+        b.classList.toggle("in-map", b.dataset.coverage === key);
+      });
+    },
   });
 
   function openRegion(view, full = false) {
@@ -1122,6 +1178,38 @@
   }
 
   modeButtons.forEach(b => b.addEventListener("click", () => { state.mode = b.dataset.deskMode; render(); }));
+  habitatButtons.forEach(b => b.addEventListener("click", () => { state.habitat = b.dataset.habitatChoice; renderPlate(); }));
+  // The drawing is a pointer shortcut to the same accessible keyboard controls.
+  els.fieldPlate.addEventListener("click", e => {
+    const mark = e.target.closest("[data-habitat-hotspot]");
+    if (mark) habitatButtons.find(b => b.dataset.habitatChoice === mark.dataset.habitatHotspot)?.click();
+  });
+  indexButtons.forEach(b => b.addEventListener("click", () => {
+    showIndex(b.dataset.index);
+    // Keep a direct link to the visible inventory, without jumping past its switch.
+    if (location.hash !== "#" + b.dataset.index) history.replaceState(null, "", "#" + b.dataset.index);
+  }));
+  // Reveal a hidden target before the browser follows an existing in-page link.
+  document.querySelectorAll('a[href="#seepLibraryPanel"], a[href="#fieldLibraryPanel"]').forEach(a => {
+    a.addEventListener("click", e => {
+      if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) showIndex(a.hash.slice(1));
+    });
+  });
+  addEventListener("hashchange", () => {
+    const id = location.hash.slice(1);
+    if (showIndex(id)) jump(els[id], {smooth: false});
+  });
+  // Include evidence basis, scope and confidence in print without changing the reader's saved view.
+  let printDisclosures = [];
+  addEventListener("beforeprint", () => {
+    if (printDisclosures.length || els.paperPanel.hidden) return;
+    printDisclosures = [...els.paperPanel.querySelectorAll("details.claim-meta:not([open])")];
+    printDisclosures.forEach(node => { node.open = true; });
+  });
+  addEventListener("afterprint", () => {
+    printDisclosures.forEach(node => { node.open = false; });
+    printDisclosures = [];
+  });
   els.fullTextFilter.addEventListener("click", () => { state.fullText = !state.fullText; state.paperLimit = PAPER_PAGE_SIZE; render(); });
   els.curatedSort.addEventListener("change", () => { state.paperLimit = PAPER_PAGE_SIZE; render(); });
   [els.startFullText, els.metricFullText].forEach(b => b.addEventListener("click", e => { e.preventDefault(); openRegion({}, true); }));
@@ -1133,6 +1221,7 @@
     const button = e.target.closest("[data-desk-action]");
     if (!button) return;
     const op = button.dataset.deskAction;
+    if (op === "print") { window.print(); return; }
     const id = button.dataset.paper || state.selectedSource;
     const s = sourceById.get(id);
     if (op === "open") { openPaper(id, !filteredSources().some(p => p.id === id)); return; }
@@ -1236,22 +1325,34 @@
   renderLibrary();
   renderFieldLibrary();
   // Shared links still reach their workbench or library directly, bypassing the intro.
+  showIndex(location.hash === "#seepLibraryPanel" ? "seepLibraryPanel" : "fieldLibraryPanel");
   const anchor = document.getElementById(location.hash.slice(1));
-  const destination = state.selectedSource ? els.detailBody.closest(".detail")
+  const sharedPanel = state.selectedSource ? els.paperPanel : state.mode === "compare" ? els.comparePanel : null;
+  const destination = sharedPanel && (!anchor || anchor === els.explorer) ? sharedPanel
     : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
-      : (els.collectionFilter.value || els.poleFilter.value || state.fullText || state.mode === "compare") ? els.explorer : null);
-  if (destination) requestAnimationFrame(() => jump(destination, {smooth: false}));
+      : (els.collectionFilter.value || els.poleFilter.value || state.fullText) ? els.explorer : null);
+  if (destination) {
+    // Older share links end in #explorer. Let the native fragment and the final
+    // scroll agree so a late fragment jump cannot leave a phone at the filter rail.
+    if (sharedPanel && anchor === els.explorer) history.replaceState(history.state, "", "#" + sharedPanel.id);
+    const arrive = () => requestAnimationFrame(() => jump(destination, {smooth: false, focus: destination === sharedPanel}));
+    if (document.readyState === "complete") arrive();
+    else addEventListener("pageshow", arrive, {once: true});
+  }
   const nav = [...document.querySelectorAll(".site-nav a")].map(link => [link, document.getElementById(link.hash.slice(1))]);
   let navFrame = 0;
   const markChapter = () => {
     navFrame = 0;
+    if (matchMedia("print").matches) return;
     const limit = document.querySelector(".site-header").clientHeight + 82;
-    const active = nav.filter(([, section]) => section.getBoundingClientRect().top <= limit).at(-1) || nav[0];
+    const active = nav.filter(([, section]) => section.getClientRects().length && section.getBoundingClientRect().top <= limit).at(-1) || nav[0];
     nav.forEach(([link]) => { if (link === active[0]) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current"); });
   };
   const scheduleChapter = () => { if (!navFrame) navFrame = requestAnimationFrame(markChapter); };
   addEventListener("scroll", scheduleChapter, {passive: true});
   addEventListener("resize", scheduleChapter, {passive: true});
+  addEventListener("afterprint", scheduleChapter);
+  matchMedia("print").addEventListener("change", scheduleChapter);
   if (typeof ResizeObserver === "function") new ResizeObserver(updateGraphHint).observe(graphViewport);
   else addEventListener("resize", updateGraphHint);
   scheduleChapter();

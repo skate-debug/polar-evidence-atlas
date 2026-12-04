@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 368" focusable="false" aria-hidden="true">
+  <!-- An original composite cutaway, not a transect, station, or depth profile. -->
+  <defs>
+    <pattern id="habitat-ice-grain" width="16" height="14" patternUnits="userSpaceOnUse">
+      <path d="m2 11 2-2m7-4 1-1" stroke="#5c8289" stroke-width=".85" fill="none"/>
+    </pattern>
+    <pattern id="habitat-sand" width="22" height="18" patternUnits="userSpaceOnUse">
+      <path d="m2 7 3-1m10 7 1.5-.6" stroke="#a8b8a1" opacity=".55" fill="none"/>
+      <circle cx="15" cy="4" r=".7" fill="#c6ba99" opacity=".55"/>
+    </pattern>
+    <pattern id="habitat-sky-grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M1 2h1m3 3h.6" stroke="#a8c7c8" opacity=".32" stroke-width=".7"/>
+    </pattern>
+    <path id="habitat-floe" d="M-8 81 22 77 44 78 57 73 103 71 119 65 146 64 157 60 175 62 201 58 233 61 261 58 284 63 315 64 342 74 371 77 397 84 409 86 391 89 374 95 356 95 342 106 324 105 310 114 291 117 275 130 257 128 242 136 221 132 205 142 185 134 169 135 153 127 138 132 118 122 99 124 75 110 54 112 32 102 8 103-8 100Z"/>
+    <path id="habitat-bed" d="M-5 250C47 232 79 235 128 251s70 36 110 43c49 9 89-8 130-10s71 13 110-1c31-12 58-40 86-45 25-5 42 12 65 16 36 7 65-2 96-9v129H-5Z"/>
+    <clipPath id="habitat-iceclip"><use href="#habitat-floe"/></clipPath>
+    <clipPath id="habitat-bedclip"><use href="#habitat-bed"/></clipPath>
+    <g id="habitat-diatom" fill="none" stroke="currentColor" stroke-width=".9">
+      <path d="M-13 0c5-4 17-4 26 0-6 4-20 4-26 0ZM-10 0H9m-13-2v4m3-4v4m3-4v4m3-4v4"/>
+    </g>
+    <g id="habitat-pin" fill="none" stroke="#ffad78">
+      <circle r="10.5" stroke-width="1.6"/><circle r="3" fill="#ffb67d" stroke="none"/>
+      <path d="M0-15v6M0 9v6m-15-15h6M9 0h6" stroke-width="1"/>
+    </g>
+  </defs>
+  <path fill="#284858" d="M0 0h720v368H0z"/>
+  <path fill="#557985" d="M0 0h720v88H0z"/>
+  <path fill="#78979d" d="M0 55c119-8 173 3 252-3 84-7 167-13 246-8s140 3 222-3v46H0Z"/>
+  <path fill="#a3b9b8" d="M0 70c101-5 177 3 263-1s197-11 291-8c69 3 111-1 166-3v29H0Z"/>
+  <path fill="url(#habitat-sky-grain)" d="M0 0h720v85H0z"/>
+  <g fill="none" stroke="#c9d6c8" stroke-width=".85" opacity=".64">
+    <path d="M-6 44c72 0 105-11 163-8m35-1c38 0 65 0 107-4m59-5c58-8 97-6 150-6m22 8c68-2 96-6 143-5M46 51c29-1 60-4 98-4m252-11c38-3 68-2 94-2"/>
+  </g>
+  <path fill="#b5c8c7" d="m398 81 27-2 16-3 14 1 27-5 24 3 13-1 17 4 23 3h29l18 2H398ZM558 82l27-3 7-3 11 1 9-3 13 1 5-2 12 4 21 1 10 3 47 2v3H558Z"/>
+  <path fill="#315567" d="M0 86c109-2 171 5 257 1s165 3 248-2 139-3 215 0v145H0Z"/>
+  <path fill="#244759" d="M0 146c66 5 125 20 214 18s162-24 261-27c97-2 170 4 245 0v118H0Z"/>
+  <path fill="#1a3849" d="M0 204c101 1 135 27 236 28 119 1 160-34 263-37 77-2 143 16 221 7v120H0Z"/>
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#afc5c5" stroke-width="1" opacity=".7">
+      <path d="M380 86c29 4 40-1 59 0m16 2c17 1 30 1 47-1m24-1c18-2 34-1 51 0m45 1 32-1 21 1m15-1 35 1M4 89l20-1"/>
+    </g>
+    <g stroke="#658b99" stroke-width=".95" opacity=".8">
+      <path d="M-8 135c64-6 108 13 163 20s104 7 144-2m16-3c45-11 101-19 148-21s94 2 129-3m23 0c34-1 68-7 116-7"/>
+      <path d="M-9 150c59-3 98 11 149 21m20 3c68 14 156-1 212-14s93-17 153-15 123 3 201-8"/>
+      <path d="M-5 168c97 4 148 35 229 38 68 2 114-8 157-19m20-5c88-25 145-16 222-16 26 0 52-3 101-8"/>
+      <path d="M-8 185c67 6 106 16 152 31m24 6c72 20 150 14 221-7s117-28 163-26m28 2c56 5 92 3 150-5"/>
+    </g>
+    <g stroke="#61808a" stroke-width=".8" opacity=".68">
+      <path d="M-9 212c97-3 141 37 234 41 102 4 161-30 218-38m26-3c97-9 145 19 258 3"/>
+      <path d="M-6 228c71-2 128 29 186 43s124 11 199-10 155-40 220-28m23 4c39 6 68 7 108 0"/>
+      <path d="M125 231c42 12 74 23 106 24m106-8c26-5 49-13 70-19m214-89c24-1 49-5 76-6"/>
+    </g>
+  </g>
+  <use href="#habitat-floe" fill="#c9dcda" stroke="#e1e8da" stroke-width="1.2"/>
+  <g clip-path="url(#habitat-iceclip)">
+    <path fill="#a5c4c7" d="m-8 87 55-2 28-5 31 1 29-8 42 2 32-4 34 3 27-3 35 4 32 1 31 9 57 2-21 39-152 26-225-23Z"/>
+    <path fill="#729aa6" d="m-10 98 34-8 36 5 11-7 24 12 24-4 23 11 20-3 22 13 24-8 17 6 32-12 17 3 23-14 17 3 18-8 43 2 44-9-39 56-141 37-195-34Z"/>
+    <path fill="url(#habitat-ice-grain)" d="M0 69h414v78H0z"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path stroke="#eaf0e3" stroke-width="2.2" d="m-3 83 53-2 39-6 29 1 29-7 32 1 20-4 32 1 30-4 23 6 32-1 26 8 44 7"/>
+      <path stroke="#547984" stroke-width="1.3" d="m48 82 10 6-2 7 13 6 8 15m51-42-5 9 9 7-1 12 8 9-1 16m57-54-8 10 4 12-7 12 7 7-4 21m42-61 6 8-2 8 12 11-3 12 8 5m54-44-4 9 7 7-10 10 2 7m38-29-4 6 6 3-8 12"/>
+      <path stroke="#c9d8d0" stroke-width="1" d="m10 91 11-3 17 5m47-9 14 6 12-2m44-5 12 3 12-2m32 1 8 6 3 13m36-24 9 4 13-3m37 2 12 4 10-3"/>
+    </g>
+  </g>
+  <g color="#d3d8ad" opacity=".86">
+    <use href="#habitat-diatom" transform="translate(330 182) rotate(27) scale(.68)"/>
+    <use href="#habitat-diatom" transform="translate(360 178) rotate(-21) scale(.46)"/>
+    <use href="#habitat-diatom" transform="translate(348 198) rotate(46) scale(.55)"/>
+    <use href="#habitat-diatom" transform="translate(391 188) rotate(8) scale(.65)"/>
+    <use href="#habitat-diatom" transform="translate(305 198) rotate(-32) scale(.44)"/>
+    <use href="#habitat-diatom" transform="translate(407 166) rotate(-40) scale(.4)"/>
+  </g>
+  <use href="#habitat-bed" fill="#4e6260"/>
+  <g clip-path="url(#habitat-bedclip)">
+    <path fill="#394f53" d="M0 258c85-22 123 16 199 41 47 16 98 15 143 6 63-13 92 12 143-4 32-10 60-44 86-46 34-2 56 28 97 26 24-1 34-5 55-7v98H0Z"/>
+    <path fill="#2b4148" d="M-4 283c91-16 133 20 198 41s114 10 156 7c59-5 88 10 140-2 42-10 62-42 87-44 35-3 62 23 95 23l52-6v74H-4Z"/>
+    <path fill="url(#habitat-sand)" d="M-4 232h730v142H-4z"/>
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#a8afa0" stroke-width="1.1" opacity=".83">
+        <path d="M-2 252c56-15 83-11 126 6 57 23 85 41 138 41 39 0 74-13 101-12s70 14 108 1c45-14 70-48 101-46 32 3 50 23 82 22 31-1 46-7 72-11"/>
+        <path d="M-3 267c57-12 96-5 145 17s85 41 139 35 64-15 111-11c51 5 68 6 104-9s56-43 78-42 57 25 92 25l63-8"/>
+        <path d="M-5 292c82-14 137 27 193 44s103 8 153 2c67-8 97 10 155-7 41-12 54-39 82-40s60 22 91 21c27 0 38-5 57-5"/>
+      </g>
+      <g stroke="#8d9d94" stroke-width=".7" opacity=".72">
+        <path d="M-4 258c40-13 87-10 121 5m28 12c60 29 92 36 136 30s68-13 93-11m30 4c43 6 67 3 101-16m17-10c29-21 43-29 66-20m10 5c35 17 67 21 126 5"/>
+        <path d="M-3 278c95-15 150 34 215 48 55 13 96-4 150-5s80 10 124-5m23-10c35-23 51-42 74-39s50 24 88 24c24 0 37-6 55-6"/>
+        <path d="M-4 306c69-7 98 12 141 30m19 8c84 35 132 16 206 11s88 12 142-10c36-15 53-40 80-39s51 22 95 21l47-7"/>
+        <path d="M-2 319c59-3 103 17 155 40m267 4c38 4 74-4 104-25s45-28 71-21m25 9c37 13 72 13 104 4"/>
+      </g>
+      <path d="m521 370 15-19-1-13 12-8 4-26 9-13-1-15 8-11-2-13 7-14" stroke="#b8a689" stroke-width="2.4"/>
+      <path d="m539 368 9-17 1-16 9-8 1-20 8-13-1-16 6-11" stroke="#9b9987" stroke-width=".9"/>
+    </g>
+  </g>
+  <path d="M-5 250C47 232 79 235 128 251s70 36 110 43c49 9 89-8 130-10s71 13 110-1c31-12 58-40 86-45 25-5 42 12 65 16 36 7 65-2 96-9" fill="none" stroke="#bbc2af" stroke-width="1.8"/>
+  <g stroke="#a6c9bf" fill="none" opacity=".88">
+    <circle cx="568" cy="230" r="2.7"/><circle cx="573" cy="221" r="1.4"/><circle cx="565" cy="213" r="3.3"/>
+    <circle cx="572" cy="201" r="2.1"/><circle cx="561" cy="189" r="3"/><circle cx="550" cy="177" r="2"/>
+    <circle cx="556" cy="168" r="1.5"/><circle cx="541" cy="156" r="2.6"/><circle cx="535" cy="144" r="1.1"/>
+  </g>
+  <!-- Numbered leaders correspond to the language-neutral choices below the plate. -->
+  <g font-family="ui-monospace, monospace" font-size="12" font-weight="600" text-anchor="middle">
+    <g class="plate-target target-ice" data-habitat-hotspot="ice"><rect x="74" y="99" width="145" height="59" fill="transparent"/><use href="#habitat-pin" x="199" y="120"/><path fill="none" stroke="#ffad78" d="m187 122-30 18h-44"/><rect x="83" y="129" width="31" height="21" rx="2" fill="#193240" stroke="#ffad78"/><text x="98.5" y="144" fill="#ffd1ac">01</text></g>
+    <g class="plate-target target-water" data-habitat-hotspot="water"><rect x="345" y="150" width="129" height="64" fill="transparent"/><use href="#habitat-pin" x="366" y="193"/><path fill="none" stroke="#ffad78" d="m378 189 27-18h29"/><rect x="434" y="160" width="31" height="21" rx="2" fill="#193240" stroke="#ffad78"/><text x="449.5" y="175" fill="#ffd1ac">02</text></g>
+    <g class="plate-target target-seafloor" data-habitat-hotspot="seafloor"><rect x="537" y="244" width="130" height="59" fill="transparent"/><use href="#habitat-pin" x="558" y="265"/><path fill="none" stroke="#ffad78" d="m570 267 21 18h36"/><rect x="627" y="274" width="31" height="21" rx="2" fill="#193240" stroke="#ffad78"/><text x="642.5" y="289" fill="#ffd1ac">03</text></g>
+  </g>
+</svg>

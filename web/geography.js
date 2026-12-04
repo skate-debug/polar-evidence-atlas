@@ -31,7 +31,7 @@
     return points;
   }
 
-  window.mountAtlasGlobe = function mountAtlasGlobe({mask, translate, countFor, openView}) {
+  window.mountAtlasGlobe = function mountAtlasGlobe({mask, translate, countFor, openView, viewChanged}) {
     const globe = document.getElementById("atlasGlobe");
     const canvas = document.getElementById("atlasGlobeCanvas");
     const buttons = [...globe.querySelectorAll("[data-atlas-region]")];
@@ -60,42 +60,30 @@
         return [x + size * (vx * cLon - vz * sLon), y - size * (vy * cLat - back * sLat), vy * sLat + back * cLat];
       };
       ctx.clearRect(0, 0, width, height);
-      const haze = ctx.createRadialGradient(x, y, size * .64, x, y, size * 1.4);
-      haze.addColorStop(0, "#558cff27");
-      haze.addColorStop(.56, "#65bcff22");
-      haze.addColorStop(1, "#269aff00");
-      ctx.fillStyle = haze;
-      ctx.fillRect(0, 0, width, height);
-
-      // Faint, stationary framing gives the globe depth without a loading video.
-      ctx.strokeStyle = "#a3ceff28";
+      // A horizon and four registration ticks frame the globe like a printed plate.
+      ctx.strokeStyle = "#718f952e";
       ctx.lineWidth = 1;
       ctx.beginPath();
-      ctx.ellipse(x, y, size * 1.11, size * 1.11, 0, 0, tau);
+      ctx.moveTo(width * .06, y); ctx.lineTo(width * .94, y);
+      ctx.arc(x, y, size * 1.075, 0, tau);
       ctx.stroke();
-      ctx.strokeStyle = "#a3ceff14";
       ctx.beginPath();
-      ctx.ellipse(x, y, size * 1.21, size * 1.21, 0, 0, tau);
-      ctx.stroke();
-      for (let i = 0; i < 78; i++) {
-        const px = width * ((i * .618033 + .071) % 1);
-        const py = height * ((i * .754877 + .43) % 1);
-        if (Math.hypot(px - x, py - y) < size * 1.04) continue;
-        ctx.fillStyle = i % 7 === 0 ? "#cfe5ff6b" : "#bdd9ff24";
-        ctx.fillRect(px, py, i % 7 === 0 ? 1.8 : 1, i % 7 === 0 ? 1.8 : 1);
+      for (let i = 0; i < 4; i++) {
+        const a = i * tau / 4;
+        for (const [r, first] of [[1.05, true], [1.10, false]]) {
+          const px = x + Math.cos(a) * size * r, py = y + Math.sin(a) * size * r;
+          if (first) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        }
       }
+      ctx.stroke();
 
       ctx.save();
       ctx.beginPath();
       ctx.arc(x, y, size, 0, tau);
       ctx.clip();
-      const water = ctx.createRadialGradient(x - size * .42, y - size * .48, 0, x + size * .22, y + size * .16, size * 1.32);
-      water.addColorStop(0, "#285377");
-      water.addColorStop(.53, "#102b45");
-      water.addColorStop(1, "#071524");
-      ctx.fillStyle = water;
+      ctx.fillStyle = "#1d3947";
       ctx.fillRect(x - size, y - size, size * 2, size * 2);
-      ctx.strokeStyle = "#9acefe22";
+      ctx.strokeStyle = "#adc0bf36";
       ctx.lineWidth = .75;
       ctx.beginPath();
       grid.forEach(line => {
@@ -120,7 +108,7 @@
         layers[Math.floor(light * layers.length)].push([a, b]);
       });
       layers.forEach((layer, i) => {
-        ctx.fillStyle = ["#5996c074", "#64b5e390", "#74cee5b6", "#9adeeaca", "#aef2eadd"][i];
+        ctx.fillStyle = ["#79999a", "#88a9a8", "#99b5b0", "#b0c7bd", "#d0dcd0"][i];
         const half = Math.max(.5, size / 255) * (.72 + i * .145);
         ctx.beginPath();
         layer.forEach(([a, b]) => {
@@ -129,12 +117,6 @@
         });
         ctx.fill();
       });
-      const limb = ctx.createRadialGradient(x, y, size * .82, x, y, size);
-      limb.addColorStop(0, "#7fcaff00");
-      limb.addColorStop(.85, "#7fcaff25");
-      limb.addColorStop(1, "#97d6ffc2");
-      ctx.fillStyle = limb;
-      ctx.fillRect(x - size, y - size, size * 2, size * 2);
       ctx.restore();
 
       ctx.strokeStyle = "#b7e5ff8a";
@@ -167,8 +149,7 @@
         ctx.fillStyle = "#08192bec";
         ctx.strokeStyle = color + "68";
         ctx.beginPath();
-        if (ctx.roundRect) ctx.roundRect(labelX, labelY, labelWidth, 24, 6);
-        else ctx.rect(labelX, labelY, labelWidth, 24);
+        ctx.rect(labelX, labelY, labelWidth, 24);
         ctx.fill();
         ctx.stroke();
         ctx.textBaseline = "middle";
@@ -191,6 +172,7 @@
     }
 
     function localize() {
+      viewChanged?.(selected);
       const view = views[selected];
       name.textContent = translate("region_" + selected);
       caption.textContent = translate("globe_scope", {count: countFor(view)});

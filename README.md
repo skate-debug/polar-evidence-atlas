@@ -35,7 +35,7 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `data/public/candidate_archive.json` — abstract-free public archive of retired candidates, preserved for provenance and stable review-ledger joins.
 - `data/i18n.zh-CN.json` — coverage-tracked Simplified-Chinese reading translations for the interface, concepts, evidence profiles, and atomic claims. English source records remain canonical for citation.
 - `article/polar-earth-systems-introduction.md` — a citation-keyed article opening on polar geography, geology, geochemistry, nutrients, and circulation.
-- `dist/earth-ocean-evidence-atlas.html` — the single portable bilingual site, with an interactive globe, evidence pathways, source profiles, and the literature libraries. Download this file to open the explorer offline. `dist/polar-knowledge-graph.html` is a small compatibility redirect.
+- `dist/earth-ocean-evidence-atlas.html` — the portable bilingual field guide, with an illustrated habitat index, regional globe, evidence profiles and discovery inventories. Download this file to use the explorer offline. `dist/polar-knowledge-graph.html` is a small compatibility redirect.
 - `dist/nodes.csv`, `dist/edges.csv`, `dist/graph.graphml`, and `dist/kg.jsonld` — interoperable exports for Gephi, Cytoscape, Neo4j import workflows, and linked-data tools.
 - `references/polar-kg.bib` — BibTeX generated from DOI metadata and curated fallbacks.
 - `config/collections.json` — bilingual collection, compartment, topic, and site taxonomy.
@@ -133,11 +133,13 @@ make serve
 
 Only Python's standard library is required for the build. `make build` packages existing evidence and discovery snapshots; it does not retrieve, review, or add papers. Run `make all public-check translation-check` for the complete offline build and checks.
 
-The globe provides regional orientation, not cruise tracks or station coordinates. Regional coverage cards show both curated and full-text counts. At the bilingual workbench, choose **Papers / 论文** to inspect the design, evidence locators and citation limits, **Connections / 关联图** to explore the graph, or **Compare / 对比** to put up to three papers side by side. Comparison selections stay in this browser unless you copy a share link. The original English APA references remain available in either language. The separate discovery index is not a list of full-text reviews.
+Start with a habitat or a region. The illustrated cross-section links **sea ice**, **water column**, and **seafloor** to a full-text-reviewed paper each. These examples come from different expeditions and sites; the drawing is not a single sampling transect. The globe orients readers by region, not cruise track or station coordinate. The accompanying regional index gives exact curated and full-text counts and the proportion reviewed in full text. Regions may overlap.
+
+At the bilingual workbench, choose **Papers / 论文** to inspect methods, evidence locators and citation limits, **Connections / 关联图** to explore the graph, or **Compare / 对比** to put up to three papers side by side. Profiles and comparisons have print views for paper or PDF. Comparison selections stay in this browser unless you copy a share link. English APA references remain available in either language. The separate **Discovery / 检索** section switches between the all-fields and cold-seep inventories; a discovery DOI is not evidence of full-text review.
 
 ### Where to make changes
 
-- `web/`: HTML template, shared stylesheet, evidence interactions and the geographic scene. `scripts/build.py` inlines these with the public data into one portable page.
+- `web/`: HTML template, reading desk, geographic scene, original habitat plate (`habitat-plate.svg`) and its screen/print styling (`field-guide.css`). `scripts/build.py` inlines these with the public data into one portable page. Habitat destinations are stable source IDs in `web/app.js`; the site only offers an example when its full-text review is recorded.
 - `data/`, `config/` and `schema/`: canonical study records, classification and validation rules. The generated interface strings in `data/i18n.zh-CN.json` come from `scripts/update_zh_translations.py`.
 - `article/`, `references/` and `dist/`: reading guides, citation exports and generated site/graph artifacts. Edit source files, not the generated HTML.
 

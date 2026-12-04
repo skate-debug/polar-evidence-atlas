@@ -20,6 +20,8 @@ REFERENCES = ROOT / "references"
 TEMPLATE = ROOT / "web" / "template.html"
 APP = ROOT / "web" / "app.js"
 STYLES = ROOT / "web" / "atlas.css"
+FIELD_GUIDE = ROOT / "web" / "field-guide.css"
+HABITAT_PLATE = ROOT / "web" / "habitat-plate.svg"
 GEOGRAPHY = ROOT / "web" / "geography.js"
 LAND_MASK = ROOT / "web" / "land-mask.json"
 ARTICLE = ROOT / "article" / "polar-earth-systems-introduction.md"
@@ -480,7 +482,8 @@ def main() -> int:
     browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library))
     compact = json.dumps(browser_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     replacements = {
-        "/*__ATLAS_STYLES__*/": STYLES.read_text(encoding="utf-8"),
+        "<!--__HABITAT_PLATE__-->": HABITAT_PLATE.read_text(encoding="utf-8").strip(),
+        "/*__ATLAS_STYLES__*/": "\n".join(p.read_text(encoding="utf-8") for p in (STYLES, FIELD_GUIDE)),
         "/*__POLAR_KG_DATA__*/": f"window.POLAR_KG_DATA={compact};",
         "/*__ATLAS_GEOGRAPHY__*/": GEOGRAPHY.read_text(encoding="utf-8"),
         "/*__POLAR_KG_APP__*/": APP.read_text(encoding="utf-8"),

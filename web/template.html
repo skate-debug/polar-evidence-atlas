@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="atlas-interface" content="field-guide">
   <meta id="metaDescription" name="description" content="Explore polar systems and South China Sea cold seeps through microbial evidence, study profiles, and a searchable literature library.">
   <title>Earth &amp; Ocean Evidence Atlas</title>
   <script>
     (() => {
       const root = document.documentElement;
       const allowed = new Set(["light", "dark", "system"]);
-      let mode = "dark";
+      let mode = "system";
       try {
         const saved = localStorage.getItem("polar-atlas-theme");
         if (allowed.has(saved)) mode = saved;
@@ -38,15 +39,16 @@
   <header class="site-header">
     <div class="site-header-inner">
         <a class="brand" href="#intro" aria-label="Earth and Ocean Evidence Atlas home" data-i18n-aria="brand_home">
-          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <defs><linearGradient id="polarMark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--arctic)"/><stop offset="1" stop-color="var(--antarctic)"/></linearGradient></defs>
-            <circle cx="16" cy="16" r="13.5" fill="none" stroke="url(#polarMark)" stroke-width="1.5"/>
-            <path d="M5.3 13.2c4.1 2.8 7.8 2.9 11.2.5 3.7-2.7 6.8-2.5 10.2-.2M5.7 19c3.8-2.5 7.2-2.5 10.5 0 3.7 2.7 7 2.7 10.1.2" fill="none" stroke="url(#polarMark)" stroke-width="2" stroke-linecap="round"/>
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M3 17c6 .5 8-5 14-5 5 0 8 5 13 4 4 0 5-2 6-2M3 23c4 1 7-2 11-4 7-4 9 4 17 2l6-2M5 29c5 1 9-6 14-6 4 0 7 4 12 3l5-2" fill="none" stroke="currentColor" stroke-width="1.45"/>
+            <circle cx="28" cy="9.5" r="2.5" fill="var(--signal)"/>
           </svg>
-          <span class="brand-name" data-i18n="brand_name">Earth &amp; Ocean Evidence Atlas</span>
+          <span class="brand-name"><strong data-i18n="mark_name">Earth &amp; Ocean</strong><small data-i18n="mark_kind">Evidence Atlas</small></span>
         </a>
         <nav class="site-nav" aria-label="Atlas sections" data-i18n-aria="site_nav">
           <a href="#intro" data-i18n="nav_intro">Overview</a>
+          <a href="#coverage" data-i18n="nav_regions">Regions</a>
           <a href="#explorer" data-i18n="nav_evidence">Evidence</a>
           <a href="#discovery" data-i18n="nav_literature">Discovery</a>
           <a href="#project" data-i18n="nav_project">Project</a>
@@ -54,35 +56,63 @@
         <div class="site-controls">
           <button class="site-search" type="button" id="openSiteSearch" aria-label="Search evidence" data-i18n-aria="open_command_search">
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="m12.8 12.8 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span data-i18n="header_search">Search</span>
           </button>
           <div class="language-switch" role="group" aria-label="Language" data-i18n-aria="language">
             <button class="language-button" type="button" data-language-choice="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
-            <button class="language-button" type="button" data-language-choice="zh-CN" aria-pressed="false" aria-label="Chinese" lang="zh-CN">中</button>
+            <button class="language-button" type="button" data-language-choice="zh-CN" aria-pressed="false" aria-label="Chinese" lang="zh-CN">中文</button>
           </div>
         </div>
     </div>
   </header>
 
   <main>
-    <section class="atlas-hero" id="intro" aria-labelledby="atlasTitle">
-      <div class="atlas-hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow hero-kicker" data-i18n="intro_kicker">A research atlas for polar science and cold seeps</p>
-          <h1 id="atlasTitle"><span data-i18n="intro_title_a">Trace the</span>
-            <span data-i18n="intro_title_b">evidence.</span></h1>
-          <p class="hero-summary" data-i18n="intro_summary">From polar ice to the deep seafloor, find the studies behind a claim, inspect how the evidence was collected, and compare what the results support.</p>
-          <div class="hero-actions">
-            <button class="hero-action hero-primary" id="startFullText" type="button" data-i18n="intro_explore">Explore full-text papers</button>
-            <a class="hero-action hero-secondary" href="#explorer" data-i18n="intro_library">Open research desk</a>
+    <section class="field-opening" id="intro" aria-labelledby="atlasTitle">
+      <div class="folio-spread">
+        <div class="folio-copy">
+          <p class="eyebrow imprint" data-i18n="intro_kicker">A field guide to polar science and cold seeps</p>
+          <h1 id="atlasTitle"><span data-i18n="intro_title_a">From sea ice</span>
+            <em data-i18n="intro_title_b">to cold seeps.</em></h1>
+          <p class="folio-summary" data-i18n="intro_summary">What lives in the ice, moves with the water, or persists beneath the seafloor? Follow the samples back to the studies and see what the evidence supports.</p>
+          <div class="folio-actions">
+            <button class="folio-primary" id="startFullText" type="button" data-i18n="intro_explore">Browse full-text papers</button>
+            <a class="folio-link" href="#coverage" data-i18n="intro_regions">Explore by region</a>
           </div>
-          <p class="hero-review-stamp" id="reviewStamp"></p>
+          <p class="folio-stamp" id="reviewStamp"></p>
         </div>
+        <figure class="field-plate" id="fieldPlate" data-habitat="ice" aria-labelledby="plateTitle">
+          <figcaption class="plate-cap"><strong id="plateTitle" data-i18n="plate_title">Habitat cross-section</strong><span data-i18n="plate_schematic">Different sites · not to scale</span></figcaption>
+          <div class="plate-image" aria-hidden="true"><!--__HABITAT_PLATE__--></div>
+          <div class="plate-tabs" role="group" aria-label="Choose a sample habitat" data-i18n-aria="plate_controls">
+            <button type="button" data-habitat-choice="ice" aria-pressed="true" aria-controls="plateStudy"><small aria-hidden="true">01</small><span data-i18n="plate_ice">Sea ice</span></button>
+            <button type="button" data-habitat-choice="water" aria-pressed="false" aria-controls="plateStudy"><small aria-hidden="true">02</small><span data-i18n="plate_water">Water column</span></button>
+            <button type="button" data-habitat-choice="seafloor" aria-pressed="false" aria-controls="plateStudy"><small aria-hidden="true">03</small><span data-i18n="plate_seafloor">Seafloor</span></button>
+          </div>
+          <div class="plate-study" id="plateStudy" aria-live="polite" aria-atomic="true">
+            <div><p id="plateStudyMeta"></p><a id="plateStudyLink" href="#explorer"></a></div>
+            <svg aria-hidden="true" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.35"><path d="M3 5.5c3.7-.6 7 .3 10 2.5 3-2.2 6.3-3.1 10-2.5v15c-3.5-.6-6.9.2-10 2.3-3.1-2.1-6.5-2.9-10-2.3zM13 8v14"/></svg>
+          </div>
+        </figure>
+      </div>
+      <section class="atlas-metrics" aria-label="Atlas totals" data-i18n-aria="graph_totals">
+        <div class="atlas-metrics-inner">
+          <div class="atlas-metric"><strong id="statSources">–</strong><span data-i18n="stat_sources">Curated papers</span></div>
+          <button class="atlas-metric metric-button" id="metricFullText" type="button"><strong id="statReviewed">–</strong><span data-i18n="stat_full_text">Full-text reviewed</span></button>
+          <div class="atlas-metric"><strong id="statClaims">–</strong><span data-i18n="intro_claims">Evidence claims</span></div>
+          <a class="atlas-metric" href="#fieldLibraryPanel"><strong id="statCandidates">–</strong><span data-i18n="intro_discovery">Discovery records</span></a>
+        </div>
+      </section>
+    </section>
 
+    <section class="coverage" id="coverage" aria-labelledby="coverageTitle">
+      <header class="coverage-heading">
+        <div><p class="eyebrow" data-i18n="coverage_kicker">Geographic index</p><h2 id="coverageTitle" data-i18n="coverage_title">Where the studies are.</h2></div>
+        <p data-i18n="coverage_summary">Choose a region to read its papers. Bars show the share reviewed in full text. One study can appear in several regions.</p>
+      </header>
+      <div class="regional-spread">
         <figure class="atlas-globe" id="atlasGlobe" data-region="world" aria-labelledby="globeRegionName">
           <div class="globe-stage">
             <canvas id="atlasGlobeCanvas" aria-hidden="true"></canvas>
-            <span class="globe-kicker" data-i18n="globe_kicker">Geographic index</span>
-            <span class="globe-coordinate" aria-hidden="true">90° N · 90° S</span>
           </div>
           <div class="globe-console">
             <div class="globe-tabs" role="group" aria-label="Geographic views" data-i18n-aria="globe_views">
@@ -99,23 +129,12 @@
           </div>
           <figcaption class="globe-note" data-i18n="globe_note">Regional orientation; markers do not show sampling stations.</figcaption>
         </figure>
-      </div>
-      <section class="atlas-metrics" aria-label="Atlas totals" data-i18n-aria="graph_totals">
-        <div class="atlas-metrics-inner">
-          <div class="atlas-metric"><strong id="statSources">–</strong><span data-i18n="stat_sources">Curated papers</span></div>
-          <button class="atlas-metric metric-button" id="metricFullText" type="button"><strong id="statReviewed">–</strong><span data-i18n="stat_full_text">Full-text reviewed</span></button>
-          <div class="atlas-metric"><strong id="statClaims">–</strong><span data-i18n="intro_claims">Evidence claims</span></div>
-          <a class="atlas-metric" href="#fieldLibraryPanel"><strong id="statCandidates">–</strong><span data-i18n="intro_discovery">Field-library DOIs</span></a>
+        <div class="regional-register">
+          <div class="register-head" aria-hidden="true"><span data-i18n="register_region">Region</span><span data-i18n="register_curated">Curated</span><span data-i18n="register_checked">Full text</span></div>
+          <div id="coverageGrid"></div>
+          <p class="register-key"><i aria-hidden="true"></i><span data-i18n="register_key">Full-text reviews are a subset of curated papers.</span></p>
         </div>
-      </section>
-    </section>
-
-    <section class="coverage" id="coverage" aria-labelledby="coverageTitle">
-      <header class="coverage-heading">
-        <div><p class="eyebrow" data-i18n="coverage_kicker">Research coverage</p><h2 id="coverageTitle" data-i18n="coverage_title">Start with a region.</h2></div>
-        <p data-i18n="coverage_summary">Each view shows its curated papers and the subset with inspected full-text evidence. A paper may appear in more than one view.</p>
-      </header>
-      <div class="coverage-grid" id="coverageGrid"></div>
+      </div>
     </section>
 
     <section class="workspace" id="explorer" tabindex="-1" aria-labelledby="explorerTitle">
@@ -189,14 +208,14 @@
             <p class="sr-only" id="graphDescription" data-i18n="graph_description">Interactive links between regions, research areas, and study concepts.</p>
           </div>
           <p class="graph-scroll-hint" id="graphScrollHint" data-i18n="graph_scroll_hint" hidden>Scroll sideways to see all columns.</p>
-          <div class="graph-note" id="graphNote">Node width and edge thickness reflect the number of matching sources. Select an area, pole, or facet to narrow the corpus.</div>
+          <div class="graph-note" id="graphNote">The graph shows leading links; wider lines mean more matching papers. Select a node to filter.</div>
         </section>
 
         <article class="panel detail" id="paperPanel" tabindex="-1" aria-label="Source evidence profile" data-i18n-aria="evidence_profile">
           <div class="detail-body" id="detailBody"></div>
         </article>
 
-        <section class="panel comparison-panel" id="comparePanel" aria-labelledby="compareTitle" hidden>
+        <section class="panel comparison-panel" id="comparePanel" tabindex="-1" aria-labelledby="compareTitle" hidden>
           <header class="panel-header">
             <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="compareTitle" data-i18n="comparison_title">Compare evidence</h2></div>
           </header>
@@ -206,11 +225,17 @@
     </div>
     </div>
 
-    <div class="discovery-zone" id="discovery">
+    </section>
+    <section class="discovery-zone" id="discovery" aria-labelledby="discoveryTitle">
+      <div class="discovery-inner">
       <header class="workspace-heading discovery-heading">
-        <div><p class="eyebrow" data-i18n="discovery_kicker">Discovery index</p><h2 data-i18n="discovery_title">Find the next paper.</h2><p data-i18n="discovery_summary">Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed.</p></div>
+        <div><p class="eyebrow" data-i18n="discovery_kicker">Literature discovery</p><h2 id="discoveryTitle" data-i18n="discovery_title">The discovery index.</h2><p data-i18n="discovery_summary">Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed.</p></div>
       </header>
-      <section class="panel library-panel" id="seepLibraryPanel" tabindex="-1" aria-labelledby="libraryTitle">
+      <div class="index-choices" role="group" aria-label="Choose a discovery index" data-i18n-aria="index_controls">
+        <button type="button" data-index="fieldLibraryPanel" aria-controls="fieldLibraryPanel" aria-pressed="true" data-i18n="index_fields">All research fields</button>
+        <button type="button" data-index="seepLibraryPanel" aria-controls="seepLibraryPanel" aria-pressed="false" data-i18n="index_seeps">Cold-seep inventories</button>
+      </div>
+      <section class="panel library-panel" id="seepLibraryPanel" tabindex="-1" aria-labelledby="libraryTitle" hidden>
         <div class="panel-header"><div><h2 id="libraryTitle" data-i18n="library_title">Cold-seep literature</h2><p><span data-i18n="library_window">Publication window</span> · <span id="libraryWindow"></span></p></div><a id="libraryDownload" class="link-button" href="cold-seep-literature.csv" download data-i18n="download_inventory">Download inventory ↓</a></div>
         <p class="library-intro" data-i18n="library_note">Discover studies by sampled compartment, topic, and site. Inventory tags are provisional title/abstract classifications. Open a curated evidence profile for findings that have been checked against the source.</p>
         <div class="library-controls">
