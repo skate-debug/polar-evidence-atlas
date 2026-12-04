@@ -1,0 +1,170 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1007/s00300-026-03462-5",
+      "slug": "nansen-barents-under-ice-hyperspectral-algae",
+      "title_zh": "南森遗产航次巴伦支海冰底藻类的高光谱成像",
+      "fields": ["polar-eukaryotes"],
+      "domains": ["Polar eukaryotes"],
+      "poles": ["Arctic"],
+      "regions": ["region:svalbard"],
+      "habitats": ["habitat:bottom-sea-ice"],
+      "methods": ["method:remote-sensing","method:pigment-analysis","method:microscopy"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00300-026-03462-5",
+      "type": ["Under-ice optical transect paired with direct sampling","结合直接采样的冰下光学断面"],
+      "scope": ["A first-year ice floe south of Kvitøya in the northern Barents Sea; divers and the remotely operated vehicle sampled the same floe.","巴伦支海北部、白岛以南的一块一年生浮冰；潜水员与遥控潜水器在同一冰块开展观测。"],
+      "time": ["May 2021 station P4 of the Nansen Legacy Q2 cruise.","2021 年 5 月南森遗产计划 Q2 航次 P4 站。"],
+      "design": ["Combined upward-looking hyperspectral imagery on a roughly 20 m transect with diver-collected ice algae, pigment characterization and microscopy.","将约 20 米断面上朝上拍摄的高光谱影像，与潜水员采集的冰藻及其色素和显微观测结合。"],
+      "use": ["Use to justify accounting for meter-scale ice-bottom patchiness when comparing diver-collected material and point ice cores.","可用于说明比较潜水冰样与定点冰芯时应考虑米尺度的冰底斑块性。"],
+      "limit": ["A selected transect on one floe; optical indices are relative signals, not absolute biomass or a census of microbial taxa.","仅分析单块浮冰的一条选定断面；光学指数为相对信号，并非绝对生物量或微生物分类普查。"],
+      "expedition_ids": ["expedition:nansen-legacy-seasonal-2019-2021"],
+      "taxa": ["taxon:ice-algae"],
+      "findings": [
+        {"id":"recessed-patch-biomass","object":"taxon:ice-algae","evidence":"inferred","statement":["The relative chlorophyll-a index revealed patchy algal cover and stronger signals in some thinner, recessed ice features along the transect.","相对叶绿素 a 指数显示藻类呈斑块状分布，断面上部分较薄的冰底凹陷区信号较强。"],"basis":["Hyperspectral pigment absorption calibrated to an optical index within the transect.","由断面上的高光谱色素吸收构建相对光学指数。"],"locator":["Materials and methods, Study site, UHI data collection and Relative algal biomass using spectral signatures of pigments; Results, Pigment ratios and biomass, Figure 8.","材料与方法：研究地点、水下高光谱数据采集及色素光谱估算相对生物量；结果：色素比值与生物量，图 8。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-026-03574-0",
+      "slug": "pan-arctic-satellite-bloom-timing",
+      "title_zh": "北极卫星记录中的浮游植物藻华物候",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"],
+      "habitats": ["habitat:surface-ocean"],
+      "methods": ["method:remote-sensing","method:climate-reanalysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03574-0",
+      "type": ["Satellite time-series analysis of bloom timing","浮游植物藻华物候的卫星时间序列分析"],
+      "scope": ["Surface observations through ice-free water and leads north of the Arctic Circle, aggregated across ten subregions.","北极圈内无冰水域和冰间水道的表层遥感观测，按十个子区汇总。"],
+      "time": ["2007–2023 satellite record.","2007—2023 年卫星记录。"],
+      "design": ["Retrieved near-surface chlorophyll from spaceborne LiDAR and derived seasonal phenology metrics with regional trend analysis.","利用星载激光雷达反演近表层叶绿素，计算季节物候指标并分析区域趋势。"],
+      "use": ["Use as open-water and lead context for interpreting sea-ice microbiome sampling seasonality, not as evidence for in-ice or under-ice bloom timing.","可用于解释海冰微生物组采样季节的开阔水域与冰间水道背景，不能代表冰内或冰下藻华物候。"],
+      "limit": ["No retrieval beneath intact ice; chlorophyll depends on biomass and physiological state, and regional associations do not establish causes.","不能反演完整冰盖下的水体；叶绿素受生物量和生理状态共同影响，区域关联不能证明因果。"],
+      "findings": [
+        {"id":"open-water-bloom-timing","object":"habitat:surface-ocean","evidence":"inferred","statement":["The pan-Arctic satellite-derived spring bloom onset advanced by 8 days per decade and peak timing by 10 days per decade; the Chukchi and Beaufort Sea onset trends pointed in opposite directions.","卫星反演的泛北极春季藻华开始与峰值时间分别每十年提前 8 天和 10 天；楚科奇海和波弗特海的开始时间趋势方向相反。"],"basis":["Trend fits to satellite-derived chlorophyll phenology in leads and ice-free observations.","对冰间水道和无冰水域卫星反演的叶绿素物候进行趋势拟合。"],"locator":["Methods, LiDAR-based chlorophyll retrieval and Derivation of bloom phenology metrics; Results, Widespread phenological shifts and Regional divergence, Figures 1–2.","方法：激光雷达叶绿素反演与藻华物候指标推导；结果：广泛物候变化与区域分化，图 1—2。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-025-03092-5",
+      "slug": "south-georgia-glacial-iron-bioavailability",
+      "title_zh": "南乔治亚岛冰川融水及其他近岸铁源的生物可利用性",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:south-georgia","region:southern-ocean"],
+      "habitats": ["habitat:surface-ocean","habitat:glacier-fed-freshwater"],
+      "methods": ["method:trace-metal-analysis","method:iron-addition-incubation"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-025-03092-5",
+      "type": ["Iron uptake assays with contrasting natural sources","对比不同天然铁源的铁吸收实验"],
+      "scope": ["South Georgia proglacial and shoreline waters and Southern Ocean phytoplankton from two offshore stations.","南乔治亚岛冰前及岸边水体，以及两个外海站取得的南大洋浮游植物。"],
+      "time": ["November–December 2022 GEOTRACES Island Impact cruise PS133/2.","2022 年 11—12 月 GEOTRACES 岛屿效应研究航次 PS133/2。"],
+      "design": ["Paired trace-metal and ligand measurements with phytoplankton iron uptake assays testing natural iron sources and comparison treatments.","将微量金属和配体测量与浮游植物铁吸收实验结合，比较天然铁源与对照处理。"],
+      "use": ["Use to distinguish a measured iron concentration or chemical fraction from uptake by a receiving phytoplankton community.","可用于区分铁的实测浓度或化学级分与受体浮游植物群落的实际铁吸收。"],
+      "limit": ["Natural sources and incubations cover one island and a few waters; similar uptake among sources is not evidence of equivalent in situ iron supply rates.","天然来源及培养覆盖单一岛屿和少量水体；吸收相似不意味着原位供铁速率相同。"],
+      "findings": [
+        {"id":"natural-iron-sources-bioavailability","object":"nutrient:iron","evidence":"reported","statement":["Three of four natural additions (two glacial meltwaters and one estuarine sample) provided similarly bioavailable iron to the low-chlorophyll phytoplankton assemblage despite contrasting geochemistry; none of the natural sources reached the FeCl₃ control.","四种天然添加源中，两种冰川融水和一个河口样品地球化学性质不同，但对低叶绿素水体浮游植物群落的铁生物可利用性相近；天然来源均未达到三氯化铁对照水平。"],"basis":["Comparative iron uptake assays using the same low-chlorophyll assemblage across natural sources.","采用同一低叶绿素浮游植物群落比较不同天然来源的铁吸收。"],"locator":["Methods, Experimental design and Fe speciation; Results, Bioavailability of Fe from different sources cannot be predicted from geochemical characteristics, Figure 4 and Table 2.","方法：实验设计与铁形态；结果：不能仅由地球化学特征预测不同铁源生物可利用性，图 4 与表 2。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/ismeco/ycag100",
+      "slug": "signy-island-snow-and-glacier-algae",
+      "title_zh": "南奥克尼群岛锡格尼岛的雪藻及冰川藻多样性",
+      "fields": ["polar-eukaryotes"],
+      "domains": ["Polar eukaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:antarctica"],
+      "habitats": ["habitat:ice-cap-surface","habitat:glacial-ice"],
+      "methods": ["method:amplicon-sequencing","method:microscopy"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196586/",
+      "type": ["Multi-habitat survey of snow and glacier algae","雪藻与冰川藻的多生境调查"],
+      "scope": ["Snowpacks and glacier surfaces on Signy Island, South Orkney Islands.","南奥克尼群岛锡格尼岛的积雪与冰川表面。"],
+      "time": ["Field sampling from February to April 2024.","2024 年 2—4 月野外采样。"],
+      "design": ["Compared environmental 18S and ITS2 sequences, cell counts and microscopy across colored blooms and substrates.","对比不同颜色藻华及基质的环境 18S、ITS2 序列、细胞计数和显微形态。"],
+      "use": ["Use for marker- and habitat-dependent comparisons of maritime Antarctic algal diversity.","可用于海洋性南极藻类多样性的生境与标记依赖性比较。"],
+      "limit": ["Bloom-targeted one-island survey; marker variants are not necessarily species, and database non-matches are not proof of endemism.","在单一岛屿定向采集藻华；标记变体不一定等于物种，与数据库不匹配不证明地方性。"],
+      "taxa": ["taxon:snow-algae"],
+      "findings": [
+        {"id":"snow-versus-glacier-algal-composition","object":"taxon:snow-algae","evidence":"inferred","statement":["Snowpack and glacial-ice assemblages differed, and glacier-associated Ancylonema was represented by seven 18S and 39 ITS2 sequence variants across the survey.","积雪与冰川冰藻类群落有差异；本调查检出与冰川相关的 Ancylonema 的 7 个 18S 和 39 个 ITS2 序列变体。"],"basis":["Marker assignments, reference comparisons and microscopy; the two marker tallies are not additive species counts.","依据分子标记归属、参考序列比对和显微观察；两种标记的变体数不能相加作为物种数。"],"locator":["Materials and methods, Field site and sampling locations and Sample processing; Results, Novel Southern Hemisphere snow and glacier algal diversity, Figures 2–4 and Figure S1.","材料与方法：野外站点与采样、样品处理；结果：南半球雪藻与冰川藻多样性，图 2—4 及补图 S1。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/sumbio/qvag023",
+      "slug": "antarctic-terrestrial-snow-algal-thermal-variation",
+      "title_zh": "南极陆地雪藻分离株的温度响应差异",
+      "fields": ["polar-eukaryotes"],
+      "domains": ["Polar eukaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:antarctic-peninsula"],
+      "habitats": ["habitat:ice-cap-surface"],
+      "methods": ["method:cultivation","method:metabolomics"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375370/",
+      "type": ["Comparative snow-algal isolate physiology","雪藻分离株生理对比"],
+      "scope": ["Three Antarctic terrestrial green snow-algal strains from the same coastal locality, compared against a temperate strain.","来自同一南极沿海地点的三株陆生绿雪藻，并设温带藻株对照。"],
+      "time": ["Laboratory growth and short heat-exposure experiments; not a multiseason field survey.","实验室生长及短期热暴露实验，并非跨季节野外调查。"],
+      "design": ["Compared growth, photosynthetic responses and metabolite profiles across temperatures for cultured isolates.","比较培养分离株在不同温度下的生长、光合响应及代谢物图谱。"],
+      "use": ["Use to qualify projections that assume snow algae respond uniformly to warming.","可用于限定假设雪藻对变暖呈统一响应的预测。"],
+      "limit": ["Isolate-specific laboratory physiology is not a direct estimate of field bloom abundance or carbon fixation.","分离株实验室生理不能直接估计野外藻华丰度或碳固定量。"],
+      "taxa": ["taxon:snow-algae"],
+      "findings": [
+        {"id":"isolate-specific-warming-response","object":"driver:temperature","evidence":"reported","statement":["In the three-strain growth comparison, Micractinium sp. was the only Antarctic isolate that grew at 20 °C; Chlorominima sp. did not grow at that temperature, and Limnomonas sp. showed weaker growth with warming.","在三株生长对比中，Micractinium sp. 是唯一能在 20 °C 下生长的南极分离株；Chlorominima sp. 在该温度下不生长，而 Limnomonas sp. 随升温生长减弱。"],"basis":["Optical-density growth trajectories, with visible growth comparisons, under the assay conditions.","实验条件下的光密度生长轨迹，并进行可视生长对照。"],"locator":["Materials and methods, Strain selection and growth; Results, Temperature-dependent growth responses, Figures 2–3.","材料与方法：藻株筛选与生长；结果：依赖温度的生长响应，图 2—3。"]}
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-023-01719-3",
+      "slug": "antarctic-soil-bacterial-regional-synthesis",
+      "title_zh": "南极土壤细菌群落的跨区生物地理综合",
+      "fields": ["antarctic-prokaryotes"],
+      "domains": ["Antarctic prokaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:antarctica"],
+      "habitats": ["habitat:polar-soil"],
+      "methods": ["method:amplicon-sequencing"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10785390/",
+      "type": ["Cross-dataset biogeography analysis","跨数据集的生物地理分析"],
+      "scope": ["1,164 shallow soil samples, generally 0–10 cm, compiled from 17 Antarctic 16S rRNA gene datasets.","综合 17 个南极 16S rRNA 基因数据集的 1,164 份浅表土壤（一般为 0—10 厘米）。"],
+      "time": ["Multiple sampling periods; climate covariates are 1981–2010 climatologies, not all dates of sampling.","来自不同采样时期；气候协变量为 1981—2010 年气候平均值，并非统一采样时间。"],
+      "design": ["Harmonized several 16S variable regions at genus resolution and tested bacterial community structure across conservation biogeographic regions.","在属级整合不同 16S 可变区的数据，检验南极保护生物地理区间的细菌群落结构。"],
+      "use": ["Use for continental and maritime Antarctic soil baselines and for distinguishing taxonomic turnover from stronger mechanistic claims.","可用作南极大陆与海洋性南极的土壤比较基线，并区分分类组成变化和机制证据。"],
+      "limit": ["Sampling coverage and marker regions differ among datasets; relative-read composition and climate associations do not measure metabolic rates.","不同数据集采样覆盖度和标记区不同；相对序列组成及气候关联并非代谢速率测量。"],
+      "findings": [
+        {"id":"regional-compositional-differentiation","object":"driver:environmental-filtering","evidence":"inferred","statement":["With substantial overlap, biogeographic regions still differed in Bray–Curtis bacterial composition (PERMANOVA R² = .19, p < .01); the constrained analysis explained 12.0% of variance after adjustment.","虽然存在显著重叠，生物地理区间细菌组成的 Bray–Curtis 距离仍存在差异（PERMANOVA R² = .19，p < .01）；约束分析的校正解释率为 12.0%。"],"basis":["Multivariate tests on compiled genus-level relative-read profiles.","基于综合数据中属级相对序列组成的多变量检验。"],"locator":["Materials and methods, Dataset creation and Sample classification; Results, ACBR clustering, Figures 3–4.","材料与方法：数据集构建及样品分区；结果：生物地理区聚类，图 3—4。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-026-03486-z",
+      "slug": "mosaic-fort-ridge-polar-night-microbial-food-web",
+      "title_zh": "MOSAiC 航次冰脊下极夜的微生物食物网",
+      "fields": ["arctic-prokaryotes","polar-eukaryotes","polar-earth-system"],
+      "domains": ["Arctic prokaryotes","Polar eukaryotes","Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:central-arctic"],
+      "habitats": ["habitat:sea-ice-ridge","habitat:marine-water-column"],
+      "methods": ["method:microscopy","method:ocean-biogeochemical-model"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03486-z",
+      "type": ["Winter observations and food-web plausibility models","越冬观测与食物网机制的可行性模型"],
+      "scope": ["Ice-ridge-associated and under-ice environments at the MOSAiC Fort Ridge site in the central Arctic.","北冰洋中部 MOSAiC Fort Ridge 站的冰脊相关及冰下环境。"],
+      "time": ["MOSAiC leg 2, December 2019 to February 2020, during the polar night.","MOSAiC 第 2 航段，2019 年 12 月至 2020 年 2 月极夜期间。"],
+      "design": ["Paired ridge surveys and remotely operated vehicle water sampling with microbial observations and models testing plausible carbon support for the winter food web.","将冰脊调查、遥控潜水器水样与微生物观测结合，并通过模型检验支持极夜食物网的潜在碳来源。"],
+      "use": ["Use for direct polar-night under-ice observations; use the ridge-formation carbon pathway as a testable hypothesis. Check overlap with other papers from Fort Ridge before counting it as independent evidence.","可引用极夜冰下的直接观测；成脊释碳通路应视为可检验假说。与其他 Fort Ridge 研究综合时应先核对数据重叠。"],
+      "limit": ["Ridge-mediated carbon release was not directly quantified during formation; modeled sufficiency is not a measured carbon budget.","没有在冰脊形成时直接定量释碳；模型的碳供给可行性不是实测碳收支。"],
+      "publisher_supplement": true,
+      "first_publication_date": "2026-04-10",
+      "date_evidence_url": "https://www.nature.com/articles/s43247-026-03486-z",
+      "expedition_ids": ["expedition:mosaic-2019-2020"],
+      "accessions": ["PRJEB90852","PRJNA895866"],
+      "findings": [
+        {"id":"fort-ridge-under-ice-food-web","object":"habitat:marine-water-column","evidence":"reported","statement":["For under-ice water, the study reports the tintinnid Ptychocylis obtusa at 14.7 ± 2.7 cells L⁻¹ and bacterial production of 49 ± 1.5 ng C L⁻¹ d⁻¹.","研究报告冰下水中砂壳纤毛虫 Ptychocylis obtusa 丰度为 14.7 ± 2.7 个细胞 L⁻¹，细菌生产为 49 ± 1.5 ng C L⁻¹ d⁻¹。"],"basis":["Winter under-ice observations tabulated alongside estimated protist carbon demand.","极夜冰下观测与估算的原生生物碳需求同时列于表中。"],"locator":["Methods, Study area and Water sampling with the ROV; Results, Did bacterial production sustain protist grazers in the polar night?, Table 2.","方法：研究区与遥控潜水器采水；结果：极夜细菌生产是否足以支持原生生物摄食，表 2。"]},
+        {"id":"ridge-formation-carbon-plausibility","object":"nutrient:organic-carbon","evidence":"modeled","statement":["The model showed that organic carbon redistributed during ridge formation could plausibly support winter bacterial production under the stated assumptions, not that carbon release was observed.","在给定假设下，模型表明成脊过程中重新分配的有机碳可能支持冬季细菌生产，并未直接观测到这一释碳过程。"],"basis":["Scenario-based stock and food-web calculations with assumed carbon availability.","按假设碳可利用性开展的情景库存与食物网计算。"],"locator":["Results, Plausibility of a winter food web supported by ridge formation, Figures 6–7.","结果：冰脊形成支持冬季食物网的可行性，图 6—7。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

@@ -5275,7 +5275,7 @@ German, C. R., Ramirez-Llodra, E., Baker, M. C., Tyler, P. A., & and the ChEss S
 
 Gieskes, J., Mahn, C., Day, S., Martin, J. B., Greinert, J., Rathburn, T., & McAdoo, B. (2005). A study of the chemistry of pore fluids and authigenic carbonates in methane seep environments: Kodiak trench, Hydrate Ridge, Monterey Bay, and eel river basin. *Chemical Geology, 220*(3-4), 329–345. https://doi.org/10.1016/j.chemgeo.2005.04.002
 
-Ginsburg, G. D., Milkov, A. V., Soloviev, V. A., Egorov, A. V., Cherkashev, G. A., Vogt, P. R., Crane, K., Lorenson, T. D., & Khutorskoy, M. D. (1999). Gas hydrate accumulation at the håkon mosby mud volcano. *Geo-Marine Letters, 19*(1-2), 57–67. https://doi.org/10.1007/s003670050093
+Ginsburg, G. D., Milkov, A. V., Soloviev, V. A., Egorov, A. V., Cherkashev, G. A., Vogt, P. R., Crane, K., Lorenson, T. D., & Khutorskoy, M. D. (1999). Gas hydrate accumulation at the Håkon Mosby Mud Volcano. *Geo-Marine Letters, 19*(1-2), 57–67. https://doi.org/10.1007/s003670050093
 
 Girguis, P. R., Cozen, A. E., & DeLong, E. F. (2005). Growth and population dynamics of anaerobic methane-oxidizing archaea and sulfate-reducing bacteria in a continuous-flow bioreactor. *Applied and Environmental Microbiology, 71*(7), 3725–3733. https://doi.org/10.1128/aem.71.7.3725-3733.2005
 

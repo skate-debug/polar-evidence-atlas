@@ -1,0 +1,143 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1038/s41586-026-10630-4",
+      "slug": "fram-strait-iceberg-dropstones-benthic-fauna",
+      "title_zh": "弗拉姆海峡冰山落石与底栖动物群",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:fram-strait"],
+      "habitats": ["habitat:benthos","habitat:marine-sediment"],
+      "methods": ["method:in-situ-monitoring","method:remote-sensing"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41586-026-10630-4",
+      "type": ["Expedition-based seabed imagery plus iceberg and drift observations","基于航次的海底影像、冰山及漂移观测"],
+      "scope": ["HAUSGARTEN station EG-IV, about 2,500 m depth, east Greenland margin; iceberg observations in Fram Strait.","格陵兰东部边缘 HAUSGARTEN EG-IV 站，水深约 2,500 米；冰山观测位于弗拉姆海峡。"],
+      "time": ["Repeat seabed transect in 2015 and 2017; additional iceberg and seafloor observations through 2021.","2015、2017 年重复海底断面；另有截至 2021 年的冰山及海底观测。"],
+      "design": ["Combined repeat seafloor camera imagery and dropstone-associated animal counts with local iceberg sampling and longer-term iceberg observations.","结合重复海底摄像断面、落石附着动物计数、本地冰山采样与较长期冰山观测。"],
+      "use": ["Use for a physical mechanism by which ice-derived hard substrata change benthic habitat availability or as a non-seep comparator for hard substrates.","可引用冰源硬基质改变底栖生境可用性的物理机制，或用作非冷泉硬基质对照。"],
+      "limit": ["The direct repeat comparison is one seabed transect, not a basin-wide census of biodiversity or microbial composition.","直接重复对比仅有一条海底断面，并非海盆尺度的生物多样性或微生物组成普查。"],
+      "expedition_ids": ["expedition:hausgarten-2000-2018"],
+      "findings": [
+        {"id":"primary-comparison","object":"habitat:benthos","evidence":"reported","statement":["Dropstone density rose from 1.59 to 1.93 stones m⁻² between the 2015 and 2017 repeat surveys. Dropstone-associated fauna were also denser and richer in 2017 within the compared imagery.","在 2015 至 2017 年两次重复调查间，落石密度由 1.59 增至 1.93 块 m⁻²；所比对影像中 2017 年落石相关动物的密度及丰富度也更高。"],"basis":["Image-derived counts and richness compared on the repeated transect, excluding exceptionally dense stone images as described.","对重复断面的影像计数与丰富度进行比较，按原文剔除异常高密度落石影像。"],"locator":["Methods, Seafloor observations; Main, Dropstones shape benthic biodiversity, Figure 2B–C.","方法：海底观测；正文：落石塑造底栖生物多样性，图 2B—C。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-77004-2",
+      "slug": "amundsen-iodp379-clay-diatom-provenance",
+      "title_zh": "阿蒙森海 IODP 379 航次的黏土矿物与硅藻古环境记录",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:amundsen-sea"],
+      "habitats": ["habitat:marine-sediment"],
+      "methods": ["method:geochemistry","method:microscopy"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-77004-2",
+      "type": ["Marine sediment archive and source-proxy reconstruction","海洋沉积记录与物源指标重建"],
+      "scope": ["IODP Sites U1532 and U1533 at Resolution Drift on the eastern Amundsen Sea continental rise.","阿蒙森海东部陆隆 Resolution Drift 沉积漂积体的 IODP U1532 与 U1533 站。"],
+      "time": ["Cored in 2019 on IODP Expedition 379; archive spans approximately the last 773,000 years at the two sites.","2019 年 IODP 379 航次取芯；两个站位记录覆盖约最近 77.3 万年。"],
+      "design": ["Used clay mineralogy, smectite composition, diatom indicators and age models to infer changes in sediment sources and ocean forcing across glacial–interglacial intervals.","结合黏土矿物、蒙脱石成分、硅藻指标和年代模型，推断冰期—间冰期沉积物源和海洋强迫变化。"],
+      "use": ["Use for Antarctic introduction or discussion of geologic sediment provenance and potential past deep-water influence, before comparing with modern biological surveys.","可用于引言或讨论中的地质沉积物源和古深层水潜在影响，再与现代生物调查作对比。"],
+      "limit": ["Mineral and diatom records are proxies. West Antarctic ice geometry and water-mass influence are inferred, not observed directly.","矿物与硅藻记录属于代用指标；南极西部冰盖几何形态及水团作用为推断，并非直接观测。"],
+      "taxa": ["taxon:diatoms"],
+      "findings": [
+        {"id":"primary-comparison","object":"water:circumpolar-deep-water","evidence":"inferred","statement":["U1533 interglacial layers contained less than 5% kaolinite, unlike nearby modern sediments. The authors interpret the provenance shifts and interglacial smectite patterns as evidence of retreat and recurring enhanced deep-water influence.","U1533 间冰期沉积层的高岭石含量低于 5%，不同于邻近现代沉积物；作者将物源变化及间冰期蒙脱石特征解释为冰盖退缩及深层水影响反复增强的证据。"],"basis":["Two dated sediment archives interpreted against regional modern sediment fingerprints and diatom records.","将两个定年沉积记录与区域现代沉积物指纹及硅藻记录对照解释。"],"locator":["Methods, IODP Expedition 379 drill cores and age models; Results, Late Pleistocene variability; Discussion, Interglacial clay mineral assemblages, Figures 2–4.","方法：IODP 379 钻芯及年代模型；结果：晚更新世变化；讨论：间冰期黏土矿物组合，图 2—4。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-59992-9",
+      "slug": "barents-atlantic-water-return-flow-ice",
+      "title_zh": "巴伦支海开口大西洋水回流与冬季海冰",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:barents-sea-opening"],
+      "habitats": ["habitat:marine-water-column","habitat:sea-ice"],
+      "methods": ["method:hydrodynamic-modeling","method:climate-reanalysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-59992-9",
+      "type": ["Cruise hydrography and coupled ocean–ice hindcast","航次水文与海洋—海冰耦合后报"],
+      "scope": ["Barents Sea Opening between Norway and Bear Island and downstream Barents Sea.","挪威与熊岛之间的巴伦支海开口和下游巴伦支海。"],
+      "time": ["1979–2019 analyzed hindcast; long-running hydrography and moorings provided observational context.","分析 1979—2019 年后报；长期水文剖面及锚系提供观测背景。"],
+      "design": ["Separated eastward inflow from the westward northern return branch and compared modeled transport anomalies with annual maximum ice area.","拆分东向入流与北部西向回流，比较模拟输运异常和年度最大海冰面积。"],
+      "use": ["Use to describe why a gateway's recirculation can matter when interpreting ice and water-mass differences along Arctic expedition paths.","可用于解释为何在比较北极航线各站的海冰与水团差异时需考虑门户区回流。"],
+      "limit": ["Hindcast co-variability does not estimate biological responses or exclude the influence of other transport pathways and atmospheric forcing.","后报协变不估计生物响应，也不能排除其他输运路径和大气强迫。"],
+      "findings": [
+        {"id":"primary-comparison","object":"water:atlantic-water","evidence":"modeled","statement":["Anomalies in winter westward return transport covaried with the Barents Sea maximum ice area (r = .71) in the analysis.","在本分析中，冬季西向回流输运异常与巴伦支海最大海冰面积协变（r = .71）。"],"basis":["Correlation between hindcast transport components and sea-ice variability, with observational comparisons described separately.","比较后报输运分量与海冰变率，观测对照另述。"],"locator":["Methods, Ocean and sea ice model and Volume transport calculation; Results, A link between the Atlantic Water return-flow and sea ice area, Figure 2.","方法：海洋—海冰模型及体积输运计算；结果：大西洋水回流与海冰面积的联系，图 2。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-026-03720-8",
+      "slug": "arctic-shelf-sediment-organic-carbon-hotspots",
+      "title_zh": "北极与亚北极海底沉积物有机碳热点",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"],
+      "habitats": ["habitat:marine-sediment"],
+      "methods": ["method:machine-learning","method:geochemistry"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03720-8",
+      "type": ["Observation-constrained sediment carbon upscaling","观测约束的沉积物碳空间外推"],
+      "scope": ["Marine sediments at 50–90°N, including the Arctic shelves and neighboring subarctic seas; top 10 cm for concentration mapping.","北纬 50—90° 的海洋沉积物，涵盖北极陆架和邻近亚北极海域；浓度制图对应顶层 10 厘米。"],
+      "time": ["Compiled records from multiple campaigns; accumulation analysis uses modeled post-industrial sediment mass accumulation.","综合多个航次记录；累积量分析使用工业化以来的沉积物质量累积模型。"],
+      "design": ["Fitted quantile regression forests to surface sediment organic carbon and paired predicted concentrations with modeled mass accumulation.","用分位数回归森林拟合表层沉积物有机碳，并将浓度预测与模拟质量累积相结合。"],
+      "use": ["Use for shelf-scale organic carbon context and for identifying regions where uncertainty merits targeted sampling.","可引用陆架尺度有机碳背景，并识别因不确定性而值得加密采样的区域。"],
+      "limit": ["Model-grid predictions and uncertainty are not direct station values; concentration hotspots and accumulation hotspots are different quantities.","网格预测及其不确定性并非站位实测值；浓度热点与累积速率热点不是同一量。"],
+      "findings": [
+        {"id":"primary-comparison","object":"nutrient:organic-carbon","evidence":"modeled","statement":["Using the study's upper 5% threshold of median predictions (>1.43 wt.%), modeled concentrations in the upper 10 cm were generally greatest on coastal shelves, with extensive hotspots in the Baltic region.","按研究采用的中位数预测最高 5% 阈值（>1.43 wt.%），上层 10 厘米模型有机碳浓度总体在近岸陆架较高，波罗的海区热点范围较广。"],"basis":["Mapped conditional median from quantile regression forest; reported concentration threshold is study-defined.","分位数回归森林的条件中位数制图，浓度阈值由该研究定义。"],"locator":["Methods, Surface sediment OC quantile regression forest modelling and Hotspot and coldspot identification; Results, Organic carbon concentration hotspots, Figures 1–2.","方法：表层有机碳分位数回归森林建模及热点与冷点识别；结果：有机碳浓度热点，图 1—2。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-65714-y",
+      "slug": "east-antarctic-nunatak-iron-sediments",
+      "title_zh": "东南极冰面孤峰及冰川沉积物的可提取铁",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"],
+      "habitats": ["habitat:ice-cap-surface","habitat:glacial-ice"],
+      "methods": ["method:trace-metal-analysis","method:geochemistry"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-65714-y",
+      "type": ["Glacial sediment geochemistry with transport scenarios","冰川沉积物地球化学与输运情景"],
+      "scope": ["Weathered nunatak debris, moraine material, debris bands and ice-surface sediment around Gunnestad Glacier, East Antarctica.","东南极 Gunnestad 冰川附近的冰面孤峰风化碎屑、冰碛物、碎屑带及冰面沉积物。"],
+      "time": ["Field samples described by substrate and position, compared with particle-tracking scenarios.","按基质和位置描述野外样品，并与颗粒追踪情景比较。"],
+      "design": ["Characterized chemically extractable iron pools across 27 sediment samples and evaluated possible particle export pathways.","测定 27 份沉积物样品中的可化学提取铁库，并评估潜在颗粒输出路径。"],
+      "use": ["Use for potential glacial nutrient-source context, separating chemically extractable pools from direct phytoplankton uptake.","可用于潜在冰川营养源背景，注意将化学可提取量与浮游植物直接吸收区分。"],
+      "limit": ["Analytical fractions are operational definitions; they do not by themselves quantify in situ iron uptake or carbon fixation.","分析级分为操作性定义，不能单独定量原位铁吸收或碳固定。"],
+      "findings": [
+        {"id":"primary-comparison","object":"nutrient:iron","evidence":"reported","statement":["Mean ascorbate-extractable iron was 0.016, 0.019 and 0.012 wt.% for nunatak, moraine and ice-surface samples, respectively; iron pools defined by other extractions differed.","冰面孤峰、冰碛物与冰面样的抗坏血酸可提取铁平均质量分数分别为 0.016%、0.019% 和 0.012%；采用其他提取方式定义的铁库不同。"],"basis":["Comparison of operational iron fractions in three sediment groups.","三组沉积物操作性铁级分比较。"],"locator":["Methods, Sediment collection and Chemical extractions and sediment analysis; Results, Figure 2 and Table 1.","方法：沉积物采集及化学提取与分析；结果：图 2 与表 1。"]}
+      ]
+    },
+    {
+      "doi": "10.1002/pmic.70109",
+      "bibliographic_overrides": {"title": "Deep Proteomic Profiles of the Antarctic Diatom Fragilariopsis cylindrus Under Varying Iron and Manganese Conditions"},
+      "slug": "fragilariopsis-diatom-iron-manganese-proteome",
+      "title_zh": "南极硅藻 Fragilariopsis cylindrus 的铁锰响应蛋白质组",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean"],
+      "habitats": ["habitat:surface-ocean"],
+      "methods": ["method:cultivation","method:laboratory-incubation"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106929/",
+      "type": ["Single-strain diatom proteomics and physiology dataset","单株硅藻蛋白质组及生理数据集"],
+      "scope": ["Cultures of Antarctic diatom Fragilariopsis cylindrus NCMA 1102 under Southern Ocean-inspired trace metal regimes.","南极硅藻 Fragilariopsis cylindrus NCMA 1102 培养物，设置参照南大洋的微量金属条件。"],
+      "time": ["Laboratory experiments with biological triplicates; some material is from an earlier experiment explicitly identified in the paper.","三次生物重复的实验室试验，部分样品来自正文明确标注的既往试验。"],
+      "design": ["Measured physiological responses and profiled proteins across four iron-and-manganese treatments.","在四种铁锰处理下测量生理响应并获得蛋白质图谱。"],
+      "use": ["Use when contrasting single-isolate trace metal responses with environmental transcript or community protein evidence.","适用于对比单一分离株的微量金属响应与环境转录本或群落蛋白证据。"],
+      "limit": ["One strain and these nutrient regimes only; dataset is not a bloom-community profile or an independent repeat of previously reused cultures.","仅涉及单一藻株及所设营养条件；数据集不是藻华群落图谱，也不构成对重用培养样的独立重复。"],
+      "taxa": ["taxon:diatoms"],
+      "accessions": ["PXD067269"],
+      "findings": [
+        {"id":"primary-comparison","object":"driver:trace-metal-availability","evidence":"reported","statement":["The dataset reported 8,252 unique proteins across the four treatments. Low and intermediate iron and low manganese treatments had lower growth and photosystem II efficiency than the replete condition.","四种处理共报告 8,252 种独特蛋白；低铁、中等铁及低锰处理的生长和光系统 II 效率均低于营养充足处理。"],"basis":["Measured culture phenotypes and identification of proteins in the same experimental comparison.","同一试验对比中的实测培养表型与蛋白鉴定。"],"locator":["Main Text, culture setup and physiological comparisons, Figures 1B–E and 2; Data Availability Statement.","正文：培养设置及生理比较，图 1B—E 与图 2；数据可用性声明。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

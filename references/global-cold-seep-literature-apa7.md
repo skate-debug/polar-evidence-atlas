@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 517 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 518 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -206,6 +206,8 @@ Eitel, E. M., Utter, D., Connon, S., Orphan, V. J., & Murali, R. (2024). *CABO-1
 
 Eriksson, A., Wild, B., Hong, W.-L., Holmstrand, H., Nascimento, F. J. A., Bonaglia, S., Kosmach, D., Semiletov, I., Shakhova, N., & Gustafsson, Ö. (2026). Enhanced methane cycling across the Laptev Sea signaled by time-integrated biomarkers of aerobic methane oxidation. *Biogeosciences, 23*(4), 1459–1475. https://doi.org/10.5194/bg-23-1459-2026
 
+Fallati, L., Panieri, G., Argentino, C., Varzi, A. G., Bünz, S., & Savini, A. (2023). Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry. *Frontiers in Marine Science, 10*, Article 1269197. https://doi.org/10.3389/fmars.2023.1269197
+
 Feenstra, E. J., Birgel, D., Heindel, K., Wehrmann, L. M., Jaramillo‐Vogel, D., Grobéty, B., Frank, N., Hancock, L. G., Van Rooij, D., Peckmann, J., & Foubert, A. (2020). Constraining the formation of authigenic carbonates in a seepage‐affected cold‐water coral mound by lipid biomarkers. *Geobiology, 18*(2), 185–206. https://doi.org/10.1111/gbi.12373
 
 Felder, D. L., & Robles, R. (2020). A new mud shrimp of the genus pugnatrypaea from outer continental shelf waters of the northern Gulf of Mexico, commonly associated with hydrocarbon seeps (Crustacea: Decapoda: Callianassidae). *Zootaxa, 4732*(4), zootaxa.4732.4.3. https://doi.org/10.11646/zootaxa.4732.4.3
@@ -392,7 +394,7 @@ Kong, X., Li, Y., & Zhang, H. (2020). Adaptation evolution and bioactivity of ga
 
 Kong, X., Liu, H., Li, Y., & Zhang, H. (2018). Two novel short peptidoglycan recognition proteins (pgrps) from the deep sea vesicomyidae clam Archivesica packardana: Identification, recombinant expression and bioactivity. *Frontiers in Physiology, 9*, Article 1476. https://doi.org/10.3389/fphys.2018.01476
 
-Kong, X., Wang, W., Chen, S., Song, M., Zhi, Y., Cai, Y., Zhang, H., & Shen, X. (2024). Comparative study of lysine acetylation in vesicomyidae clam *Archivesica marissinica* and the manila clam ruditapes philippinarum: Adaptation mechanisms in cold seep environments. *BMC Genomics, 25*(1), Article 1006. https://doi.org/10.1186/s12864-024-10916-9
+Kong, X., Wang, W., Chen, S., Song, M., Zhi, Y., Cai, Y., Zhang, H., & Shen, X. (2024). Comparative study of lysine acetylation in vesicomyidae clam *Archivesica marissinica* and the manila clam Ruditapes philippinarum: Adaptation mechanisms in cold seep environments. *BMC Genomics, 25*(1), Article 1006. https://doi.org/10.1186/s12864-024-10916-9
 
 Kong, X., Wang, W., Xia, S., Zhi, Y., Cai, Y., Zhang, H., & Shen, X. (2025). Molecular and functional characterization of short peptidoglycan recognition proteins in vesicomyidae clam. *Developmental & Comparative Immunology, 162*, Article 105284. https://doi.org/10.1016/j.dci.2024.105284
 
@@ -900,7 +902,7 @@ Wieman, S. T., & Guo, W. (2026). Global high rates of anaerobic methane oxidatio
 
 Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
 
-Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at håkon mosby mud volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
 
 Wu, W., Zheng, L., Holmstrand, H., Tarbier, B., Wild, B., Shakhova, N., Kosmach, D., Semiletov, I., Brüchert, V., Xu, Y., & Gustafsson, Ö. (2026). Intensive methane seep region on the outer East Siberian Arctic shelf shows biomarker evidence for aerobic oxidation of methane. *Organic Geochemistry, 215*, Article 105171. https://doi.org/10.1016/j.orggeochem.2026.105171
 

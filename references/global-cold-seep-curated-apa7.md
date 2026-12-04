@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-166 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 166 篇已核查比较档案，6 篇按 DOI 复用已有来源。
+168 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 168 篇已核查比较档案，6 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -81,6 +81,8 @@ Dong, X., Zhang, C., Peng, Y., Zhang, H.-X., Shi, L.-D., Wei, G., Hubert, C. R. 
 Eilertsen, M. H., Klemetsdal, M. L. B., Kongsrud, J. A., Tandberg, A. H. S., Alvestad, T., Esteban Vazquez, B. L., Savini, A., Argentino, C., & Panieri, G. (2025). Faunal communities of Arctic deep-water methane seeps are specialised with links to hydrothermal vents. *Deep Sea Research Part I: Oceanographic Research Papers, 225*, Article 104594. https://doi.org/10.1016/j.dsr.2025.104594
 
 Eriksson, A., Wild, B., Hong, W.-L., Holmstrand, H., Nascimento, F. J. A., Bonaglia, S., Kosmach, D., Semiletov, I., Shakhova, N., & Gustafsson, Ö. (2026). Enhanced methane cycling across the Laptev Sea signaled by time-integrated biomarkers of aerobic methane oxidation. *Biogeosciences, 23*(4), 1459–1475. https://doi.org/10.5194/bg-23-1459-2026
+
+Fallati, L., Panieri, G., Argentino, C., Varzi, A. G., Bünz, S., & Savini, A. (2023). Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry. *Frontiers in Marine Science, 10*, Article 1269197. https://doi.org/10.3389/fmars.2023.1269197
 
 Ferré, B., Jansson, P. G., Moser, M., Serov, P., Portnov, A., Graves, C. A., Panieri, G., Gründger, F., Berndt, C., Lehmann, M. F., & Niemann, H. (2020). Reduced methane seepage from Arctic sediments during cold bottom-water conditions. *Nature Geoscience, 13*(2), 144–148. https://doi.org/10.1038/s41561-019-0515-3
 
@@ -308,7 +310,7 @@ Westbrook, G. K., Thatcher, K. E., Rohling, E. J., Piotrowski, A. M., Pälike, H
 
 Wieman, S. T., & Guo, W. (2026). Global high rates of anaerobic methane oxidation at marine cold seeps recorded by isotope bonding in seep carbonates. *Proceedings of the National Academy of Sciences, 123*(44), Article e2533639123. https://doi.org/10.1073/pnas.2533639123
 
-Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at håkon mosby mud volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
 
 Wu, W., Zheng, L., Holmstrand, H., Tarbier, B., Wild, B., Shakhova, N., Kosmach, D., Semiletov, I., Brüchert, V., Xu, Y., & Gustafsson, Ö. (2026). Intensive methane seep region on the outer East Siberian Arctic shelf shows biomarker evidence for aerobic oxidation of methane. *Organic Geochemistry, 215*, Article 105171. https://doi.org/10.1016/j.orggeochem.2026.105171
 
@@ -323,6 +325,8 @@ Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomark
 Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025). Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia. *Science Advances, 11*(34), Article eadw4289. https://doi.org/10.1126/sciadv.adw4289
 
 Zhang, B., Hu, Y., Peckmann, J., Zhang, D., Chen, L., Feng, D., & Chen, D. (2026). Isotopic signature of organic nitrogen in authigenic carbonates: Implications for dynamic nitrogen cycling at submarine cold seeps. *Journal of Geophysical Research: Oceans, 131*(3), Article e2026JC023988. https://doi.org/10.1029/2026jc023988
+
+Zhang, C., Liu, X., Shi, L.-D., Li, J., Xiao, X., Shao, Z., & Dong, X. (2023). Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments. *npj Biofilms and Microbiomes, 9*(1), Article 13. https://doi.org/10.1038/s41522-023-00382-8
 
 Zhang, Z.-F., Jiang, Y., & Mao, J. (2025). Global distribution patterns of dark matter fungi in cold seep: A metagenomic meta-analysis. *Journal of Fungi, 11*(12), Article 878. https://doi.org/10.3390/jof11120878
 

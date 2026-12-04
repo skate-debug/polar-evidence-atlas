@@ -2,7 +2,7 @@
 
 Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-03.
 
-343 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 343 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+345 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 345 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -211,6 +211,10 @@ Jing, H., Wang, R., Jiang, Q., Zhang, Y., & Peng, X. (2020). Anaerobic methane o
 Ke, Z., Huang, H., Chen, D., & Tan, Y. (2024). Trophic relationship between mussels and scale worms under various seepage intensities in the Haima cold seep: Insights from stable isotopes (δ13c and δ15n) and c:n:p stoichiometry. *Deep Sea Research Part I: Oceanographic Research Papers, 206*, Article 104264. https://doi.org/10.1016/j.dsr.2024.104264
 
 Ke, Z., Li, R., Chen, Y., Chen, D., Chen, Z., Lian, X., & Tan, Y. (2022). A preliminary study of macrofaunal communities and their carbon and nitrogen stable isotopes in the Haima cold seeps, South China Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 184*, Article 103774. https://doi.org/10.1016/j.dsr.2022.103774
+
+Kong, J., Feng, J., Sun, L., & Zhang, S. (2023). Evaluating the reproducibility of amplicon sequencing data derived from deep-sea cold seep sediment-associated microbiota. *Microbiology Spectrum, 11*(3), Article e04048-22. https://doi.org/10.1128/spectrum.04048-22
+
+Kong, X., Wang, W., Chen, S., Mao, N., Cai, Y., Li, Y., Xia, S., Zhang, H., & Shen, X. (2024). Comparative proteomic analysis of cold seep clam *Archivesica marissinica* and shallow water shellfish *Ruditapes philippinarum* provides insights into the adaptation mechanisms of deep-sea mollusks. *Frontiers in Marine Science, 10*, Article 1294736. https://doi.org/10.3389/fmars.2023.1294736
 
 Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern South China Sea during long-term incubations. *Frontiers in Earth Science, 10*, Article 1014976. https://doi.org/10.3389/feart.2022.1014976
 

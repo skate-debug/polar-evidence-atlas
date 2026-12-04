@@ -1170,35 +1170,35 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 Sen, A., Sevin, B., Kotliarov, A., Hong, W. L., Szymczycha, B., Diak, M., Lepland, A., & Knies, J. (2026). Life on the edge: Distinctive and diverse communities in the chemotone peripheral to Arctic seeps. *Marine Biology, 173*(7), Article 113. https://doi.org/10.1007/s00227-026-04853-2
 
-**Study scope / 研究范围**: Epifaunal megabenthos at the periphery of a submarine-groundwater-discharge seep off northern Norway.
+**Study scope / 研究范围**: Two Lofoten–Vesterålen canyons off northern Norway: three active seep mosaics and two peripheral mosaics, including older active-site imagery.
 
-挪威北部一处由海底地下水排放形成的冷泉外围的表栖大型底栖生物。
+挪威北部罗弗敦—韦斯特龙外海两处峡谷：三处活跃冷泉及两处外围影像拼图，含既往活跃站影像。
 
-**Design / 研究设计**: Compare seep, peripheral chemotone, and background communities, and use stable isotopes to test for chemosynthetic carbon beyond the seep. Crossref had no abstract; the same abstract was read from OpenAlex and the Springer record.
+**Design / 研究设计**: Enumerated visually distinguishable animals and substrate features on georeferenced ROV photomosaics to contrast active and peripheral areas.
 
-比较冷泉、外围化学过渡带和背景群落，并用稳定同位素检验冷泉之外是否有化能合成碳。Crossref 没有摘要；OpenAlex 和 Springer 记录中的同一摘要已核对。
+在地理配准的遥控潜水器影像拼图上记录可辨动物和基质特征，对比活跃区与外围区。
 
-**Finding / 发现**: Peripheral communities were about an order of magnitude more diverse and species-rich than the seep interior. The abstract reports no specialist fauna in either habitat, chemosynthetically derived carbon in peripheral animals, and abundant suspension feeders, including thousands of colonial anemones.
+**Finding / 发现**: The five mosaics contained 22 enumerated morphotaxa in total, and observed richness was more than twice as high at the sampled periphery as at the active sites.
 
-外围群落的多样性和物种丰富度大约比冷泉内部高一个数量级。摘要报道两处生境都没有专性动物，外围动物含有化能合成来源的碳，悬食动物很多，其中包括数以千计的群体海葵。
+五处影像拼图共计数 22 个形态分类单元，所采冷泉外围的观测丰富度超过活跃区的两倍。
 
-**Citation limits / 引用边界**: The abstract does not name the station or list the species, and it does not show that every Arctic seep has a richer edge. The anemone count is an example, not a regional census.
+**Citation limits / 引用边界**: The imagery targets visible fauna and shows incomplete and unequal sampling among sites and years; this is not microbial diversity or a measured seep-to-background boundary.
 
-摘要没有给出站位名称和物种名录，也不能说明每个北极冷泉的边缘都更丰富。海葵数量是一个例子，不是区域普查。
+影像针对可见动物，各站与年份采样不齐且不均，不能据此得出微生物多样性或实测冷泉到背景的边界。
 
-**Discussion use / 讨论用途**: Use for seep-edge chemotone fauna at a groundwater-fed Arctic seep, not as a count of obligate seep species.
+**Discussion use / 讨论用途**: Use for sampling the periphery as its own habitat when comparing seep and nonseep faunal diversity.
 
-用于地下水补给的北极冷泉边缘化学过渡带生物，而不是专性冷泉物种计数。
+对比冷泉及非冷泉动物多样性时，可用于说明应单独采样渗漏外围生境。
 
-Sampling time / 采样时间：Published online 28 May 2026. The inspected abstract does not give sampling dates. 2026 年 5 月 28 日在线发表。所查摘要未给出采样日期。
+Sampling time / 采样时间：New imagery in 2019 and 2021, combined with two previously studied active sites. 2019 和 2021 年新增影像，并纳入先前研究的两个活跃站。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract read from OpenAlex and the Springer record. Crossref deposited no abstract.
+Evidence locator / 证据位置：Methods, ROV imagery and mosaic enumeration; Results, Tables 1–2 and Figure 1.
 
-摘要来自 OpenAlex 和 Springer 记录。Crossref 未存入摘要。
+方法：遥控潜水器成像及拼图计数；结果：表 1—2 与图 1。
 
-[Inspected source / 核查来源](https://doi.org/10.1007/s00227-026-04853-2) · `src:gcs-arctic-seep-chemotone` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://link.springer.com/article/10.1007/s00227-026-04853-2) · `src:gcs-arctic-seep-chemotone` · Regional comparison / 区域比较
 
 ## Linking biogeochemical signatures to archaeal community structure at active methane seeps in the Tatar trough, far eastern Russia
 
@@ -2306,33 +2306,35 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 Dal Bó, B., Guo, Y., Mayr, M. J., Pereira, O. S., Levin, L. A., Orphan, V. J., & Goffredi, S. K. (2025). Methane-powered sea spiders: Diverse, epibiotic methanotrophs serve as a source of nutrition for deep-sea methane seep *Sericosura*. *Proceedings of the National Academy of Sciences, 122*(26), Article e2501422122. https://doi.org/10.1073/pnas.2501422122
 
-**Study scope / 研究范围**: Sericosura sea spiders from eastern Pacific methane seeps between California and Alaska.
+**Study scope / 研究范围**: Sericosura sea spiders from northeast Pacific methane seeps; shipboard isotope experiments primarily used animals from the Del Mar seep at 1,018 m.
 
-加州至阿拉斯加之间东太平洋甲烷冷泉的 Sericosura 海蜘蛛。
+东北太平洋甲烷冷泉的 Sericosura 海蜘蛛；船上同位素实验主要使用水深 1,018 米的 Del Mar 冷泉样品。
 
-**Design / 研究设计**: Combine metagenomes, 16S profiles, microscopy and methane/methanol isotope-labeling of live animals.
+**Design / 研究设计**: Paired epibiont characterization and microscopy with labeled substrate incubations and bulk-tissue and NanoSIMS carbon measurements.
 
-结合宏基因组、16S、显微观察及活体动物甲烷／甲醇同位素标记。
+将表生共生菌分析、显微观察与标记底物培养及组织整体和 NanoSIMS 碳测量结合。
 
-**Finding / 发现**: Methane- and methanol-derived carbon entered sea-spider tissues, alongside abundant methane/methanol-oxidizing surface bacteria.
+**Finding / 发现**: Del Mar sea spiders with intact epibiotic communities showed significant tissue ^13C enrichment after labeled methane and methanol exposures (mean δ^13C +448‰ and +247‰, respectively), support for transfer of substrate-derived carbon in the assay.
 
-甲烷与甲醇来源碳进入海蜘蛛组织，其体表同时存在丰富甲烷／甲醇氧化细菌。
+保有表生菌群的 Del Mar 海蜘蛛在接受标记甲烷、甲醇后组织 ^13C 显著富集（δ^13C 平均分别为 +448‰ 与 +247‰），支持该试验中发生底物来源碳转移。
 
-**Citation limits / 引用边界**: Isotope incorporation supports nutritional linkage; microbial farming and vertical transmission remain proposed interpretations.
+**Citation limits / 引用边界**: Shipboard tracer incorporation supports transfer under assay conditions, not a field estimate of the long-term proportion of host carbon from methane or methanol.
 
-同位素掺入支持营养联系；微生物培育与垂直传播仍是所提出的解释。
+船上示踪结果支持实验条件下的碳转移，不能估计野外宿主碳长期来自甲烷或甲醇的比例。
 
-**Discussion use / 讨论用途**: Broaden host-associated comparisons beyond SCS mussels while preserving the isotope-supported nutritional result.
+**Discussion use / 讨论用途**: Use as a strong experimental contrast to seep symbioses supported only by co-occurrence or marker genes.
 
-将宿主相关比较拓展至南海贻贝之外，并保留同位素支持的营养结论。
+可对比仅由共现或标记基因支持的冷泉共生关系，作为直接示踪实验的证据。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：2021 and 2023 Del Mar sampling, including R/V Western Flyer and Atlantis expeditions. 2021、2023 年 Del Mar 采样，涉及 Western Flyer 号与 Atlantis 号航次。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods, Sampling of Specimens and stable isotope labeling methods; Results, Isotopic Evidence of Active Methane and Methanol Incorporation, Figures 4–5.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/40523202) · `src:gcs-pacific-sea-spider-nutrition` · Regional comparison / 区域比较
+方法：样品采集及稳定同位素标记；结果：甲烷与甲醇同化的同位素证据，图 4—5。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232434/) · `src:gcs-pacific-sea-spider-nutrition` · Regional comparison / 区域比较
 
 ## Model based analysis of the methane seeping influence on the acidification in the East Siberian Arctic Shelf waters
 
@@ -2928,7 +2930,7 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 哈肯莫斯比泥火山水合物沉积物中的非蒸发成因石膏
 
-Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at håkon mosby mud volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
 
 **Study scope / 研究范围**: Hydrate-bearing seep sediments at Håkon Mosby Mud Volcano, SW Barents Sea.
 
@@ -3174,33 +3176,35 @@ Evidence locator / 证据位置：Data and methods §3; Results §§4.1–4.2 an
 
 Chen, Y., Dong, X., Sun, Z., Xu, C., Zhang, X., Qin, S., Geng, W., Cao, H., Zhai, B., Li, X., & Wu, N. (2024). Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments. *Microbiology Spectrum, 12*(6), Article e03490-23. https://doi.org/10.1128/spectrum.03490-23
 
-**Study scope / 研究范围**: Okinawa Trough cold-seep sediment profiles.
+**Study scope / 研究范围**: Sediment core G02 at an active seep in the middle Okinawa Trough; analyzed downcore intervals across a sulfate–methane transition.
 
-冲绳海槽冷泉沉积物剖面。
+冲绳海槽中部活跃冷泉的 G02 沉积物岩芯；沿深度分析跨越硫酸盐—甲烷过渡带的多个层段。
 
-**Design / 研究设计**: Compare depth-dependent pathway genes, correlations and reconstructed genomes.
+**Design / 研究设计**: Compared metagenomic read profiles and draft microbial genomes with existing porewater and sediment geochemistry.
 
-比较深度相关途径基因、相关性与重建基因组。
+将宏基因组序列图谱及微生物基因组草图与已有孔隙水、沉积物地球化学相比较。
 
-**Finding / 发现**: Nitrogen/sulfur genes often peaked near the surface, while mcr, nif and sulfur-disproportionation genes were enriched in the SMTZ.
+**Finding / 发现**: The authors recovered 255 draft genomes (170 bacterial and 85 archaeal), providing depth-resolved candidates for methane, nitrogen and sulfur pathway comparisons across the core.
 
-氮／硫基因多在近表层较高，mcr、nif 及硫歧化基因在 SMTZ 富集。
+作者回收了 255 个基因组草图（细菌 170 个、古菌 85 个），为沿岩芯深度比较甲烷、氮和硫途径提供候选谱系。
 
-**Citation limits / 引用边界**: Gene correlations and genome annotations imply possible coupling, without measuring linked reaction rates or proving exchange among partners.
+**Citation limits / 引用边界**: One core and inferred metabolic repertoires. Gene co-occurrence does not establish coupling or flux in situ.
 
-基因相关与基因组注释提示可能耦合，未测定耦合反应速率或证明伙伴间交换。
+仅一根岩芯，代谢途径为推断；基因共现不能证明原位过程耦合或通量。
 
-**Discussion use / 讨论用途**: Offer a northwest Pacific genomic comparison for SCS depth profiles of methane, nitrogen and sulfur cycling.
+**Discussion use / 讨论用途**: Use for a northwest Pacific comparison of depth-stratified functional potential, with flux evidence considered separately.
 
-为南海甲烷、氮与硫循环深度剖面提供西北太平洋基因组比较。
+可作为西北太平洋沉积物分层功能潜力的对照；通量证据须另行引用。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：July–August 2020 Haiyang Dizhi 9 expedition. 2020 年 7—8 月海洋地质九号航次。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Materials and Methods, Sampling site description and Metagenome sequencing; Results, Genomic capability of coupling methane, nitrogen, and sulphur cycling processes, Figure 3 and Table S2.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/38690913) · `src:gcs-okinawa-c-n-s-potential` · Regional comparison / 区域比较
+材料与方法：站位与宏基因组测序；结果：甲烷、氮和硫循环耦合的基因组能力，图 3 与补表 S2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11237511/) · `src:gcs-okinawa-c-n-s-potential` · Regional comparison / 区域比较
 
 ## Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by U–Th dating of seep carbonates
 
@@ -3242,33 +3246,35 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 Patil, S. K., Islam, T., Tveit, A., Hodson, A., & Øvreås, L. (2024). Targeting methanotrophs and isolation of a novel psychrophilic Methylobacter species from a terrestrial Arctic alkaline methane seep in lagoon pingo, central Spitsbergen (78° n). *Antonie van Leeuwenhoek, 117*(1), Article 60. https://doi.org/10.1007/s10482-024-01953-1
 
-**Study scope / 研究范围**: Terrestrial Lagoon Pingo methane-seep sediments in central Spitsbergen.
+**Study scope / 研究范围**: Mini source and still pond at an open terrestrial pingo near Adventdalen, Svalbard, not a submerged marine seep.
 
-斯匹次卑尔根中部陆地 Lagoon Pingo 甲烷渗漏沉积物。
+斯瓦尔巴 Adventdalen 附近陆地开放系统冰丘的微型涌源与静水池，并非海底冷泉。
 
-**Design / 研究设计**: Pair community amplicons with methane-fed enrichment, isolate physiology and genome comparison.
+**Design / 研究设计**: Compared 16S profiles of two sediments and characterized a methane-oxidizing isolate using phylogeny, physiology and genome annotation.
 
-结合群落扩增子、甲烷供给富集、分离株生理及基因组比较。
+对比两个沉积物的 16S 图谱，并用系统发育、生理及基因组注释分析一种甲烷氧化菌分离株。
 
-**Finding / 发现**: A psychrophilic methane oxidizer, Methylobacter svalbardensis LS7-T4A, was isolated, with optimum growth at 13 °C and pH 8.0.
+**Finding / 发现**: The Lagoon Pingo isolate LS7-T4Aᵀ was assigned to Methylobacter and had a reported optimum growth temperature of 13 °C and maximum of 22 °C in the physiological assay.
 
-分离嗜冷甲烷氧化菌 Methylobacter svalbardensis LS7-T4A，其最适生长温度为 13 °C、最适 pH 为 8.0。
+Lagoon Pingo 分离株 LS7-T4Aᵀ 被归入 Methylobacter，生理测定报告其最适生长温度为 13 °C、最高温度为 22 °C。
 
-**Citation limits / 引用边界**: Isolate growth demonstrates a cultured phenotype, without quantifying its field methane removal or seawater adaptation.
+**Citation limits / 引用边界**: Selected-isolate physiology does not quantify natural oxidation flux, and this terrestrial pingo is not a marine cold-seep analogue.
 
-分离株生长证明培养表型，不能量化其现场甲烷去除或海水适应。
+选定分离株生理不确定天然氧化通量；此陆地冰丘也不能当作海底冷泉直接对照。
 
-**Discussion use / 讨论用途**: Supply a cultivation-based comparison for cold-adapted aerobic methanotrophy, with the terrestrial origin stated.
+**Discussion use / 讨论用途**: Use for a terrestrial Arctic methane-oxidizer trait comparison only.
 
-为耐冷有氧甲烷氧化提供培养实证比较，并注明陆地来源。
+仅用作陆地北极甲烷氧化菌的性状对照。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：Early August 2019 sampling, followed by isolate characterization. 2019 年 8 月上旬采样，随后分析分离株。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Materials and Methods, Site description and sample collection and Physiology and TEM characterization; Results, Enrichment, isolation, and classification and Physiological and TEM features; species description.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/38517574) · `src:gcs-svalbard-methylobacter-isolate` · Habitat context / 生境背景
+材料与方法：站点和采样、生理与透射电镜；结果：富集分离及分类、生理和电镜特征；物种描述。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1007/s10482-024-01953-1) · `src:gcs-svalbard-methylobacter-isolate` · Habitat context / 生境背景
 
 ## Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications
 
@@ -3312,33 +3318,35 @@ Evidence locator / 证据位置：Results, Distribution of Thaumarchaeota and am
 
 de Groot, T. R., Menoud, M., van Bleijswijk, J., van Leeuwen, S. M., van der Molen, J., Hernando-Morales, V., Czerski, H., Maazallahi, H., Walter, S., Rush, D., Röckmann, T., & Niemann, H. (2024). Tidal and seasonal influence on cold seep activity and methanotroph efficiency in the North Sea. *Communications Earth & Environment, 5*(1), Article 368. https://doi.org/10.1038/s43247-024-01483-8
 
-**Study scope / 研究范围**: Doggerbank cold seep in the North Sea, sampled in summer and autumn.
+**Study scope / 研究范围**: Darci’s site, a methane-emitting cluster in the Dutch North Sea Dogger Bank region, at 41 m water depth.
 
-北海 Doggerbank 冷泉，夏季与秋季采样。
+北海荷兰海域 Dogger Bank 区的 Darci’s 甲烷渗漏站，水深 41 米。
 
-**Design / 研究设计**: Measure whole-column methane inventories and methanotrophic activity at two-hour intervals.
+**Design / 研究设计**: Repeated water-column profiles approximately every two hours during contrasting hydrographic states, with methane measurements and tracer-based oxidation rate assays.
 
-以两小时间隔测量全水柱甲烷储量与甲烷氧化活性。
+在不同水文状态下约每两小时重复获取水柱剖面，结合甲烷测量及示踪氧化速率测定。
 
-**Finding / 发现**: Methane inventories and oxidation varied with tide; autumn mixing coincided with weaker methanotrophic activity and higher sea–air emissions.
+**Finding / 发现**: During the stratified campaign, methane oxidation was higher around low tide than around high tide (p ≤ .02); mean depth-integrated rates were similar above and below the pycnocline (8.5 and 9.1 µmol m⁻² d⁻¹).
 
-甲烷储量与氧化随潮汐变化；秋季混合伴随较弱甲烷氧化活性及较高海气排放。
+在出现分层的航次中，低潮附近的甲烷氧化速率高于高潮附近（p ≤ .02）；密度跃层上、下的深度积分平均值相近（分别为 8.5 与 9.1 µmol m⁻² d⁻¹）。
 
-**Citation limits / 引用边界**: A single shelf seep and two seasons do not establish universal tidal effects or directly quantify deep-water SCS air–sea coupling.
+**Citation limits / 引用边界**: Two short campaigns at one shallow site. Seasonal hydrography, transport and tides differ; these numbers cannot be extrapolated quantitatively to deep South China Sea water columns.
 
-单个陆架冷泉及两个季节不能确定普遍潮汐效应或直接量化深水南海海气耦合。
+仅在一个浅水站开展两次短时航次；季节水文、输运和潮汐均不同，数值不能定量外推至南海深水水柱。
 
-**Discussion use / 讨论用途**: Use when evaluating tide, season and water-column mixing as sampling controls on SCS microbial methane filters.
+**Discussion use / 讨论用途**: Use as a measured water-column comparison for tidal timing, stratification and sampling depth, not as a direct deep-seep analogue.
 
-评价潮汐、季节与水柱混合对南海微生物甲烷过滤器的采样影响时使用。
+可作潮汐时相、分层及采样深度的水柱实测对照，但不是深海冷泉的直接类比。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：R/V Pelagia cruises PE-439 (June 2018) and PE-462 (October 2019). Pelagia 号 PE-439（2018 年 6 月）与 PE-462（2019 年 10 月）航次。
 
-Evidence locator / 证据位置：Publisher-deposited Abstract in the DOI/Crossref record.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-DOI／Crossref 记录中出版方提交的摘要。
+Evidence locator / 证据位置：Methods, Site description and sampling and Methane oxidation rate measurements; Results, Aerobic methane oxidation, Figure 2I–J and Table 1.
 
-[Inspected source / 核查来源](https://doi.org/10.1038/s43247-024-01483-8) · `src:gcs-north-sea-tides-seasonality` · Regional comparison / 区域比较
+方法：站位说明与采样、甲烷氧化速率测量；结果：甲烷好氧氧化，图 2I—J 与表 1。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s43247-024-01483-8) · `src:gcs-north-sea-tides-seasonality` · Regional comparison / 区域比较
 
 ## Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin
 
@@ -3552,6 +3560,42 @@ Evidence locator / 证据位置：Methods 2.1 Field Study and Sampling; Results 
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36838215) · `src:gcs-laptev-sediment-rate-profiles` · Regional comparison / 区域比较
 
+## Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry
+
+北极哈康莫斯比泥火山的遥控潜水器微地形与摄影测量
+
+Fallati, L., Panieri, G., Argentino, C., Varzi, A. G., Bünz, S., & Savini, A. (2023). Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry. *Frontiers in Marine Science, 10*, Article 1269197. https://doi.org/10.3389/fmars.2023.1269197
+
+**Study scope / 研究范围**: Central crater and sectors of the peripheral rim and moat of Håkon Mosby Mud Volcano, southwest Barents Sea margin.
+
+巴伦支海西南边缘哈康莫斯比泥火山的中央凹坑及外围丘状环带和环沟的部分区域。
+
+**Design / 研究设计**: Paired ROV acoustic bathymetry at 0.6 m grid resolution with millimeter-scale reconstructions from two selected video tracks.
+
+将 0.6 米网格的遥控潜水器声学地形与两条选定影像测线的毫米尺度重建相结合。
+
+**Finding / 发现**: The 0.6 m mapping distinguished a largely flat central crater, a hummocky rim and a partly mapped outer moat; the two high-resolution photogrammetric reconstructions covered 940 m² combined.
+
+0.6 米网格制图区分了较平坦的中央凹坑、丘状环带与部分覆盖的外围环沟；两处高分辨率摄影测量模型共覆盖 940 平方米。
+
+**Citation limits / 引用边界**: The video reconstructions represent two selected patches; surface texture and imagery do not independently determine methane flux or identify mat organisms.
+
+影像重建仅代表两处选定斑块；仅凭表面纹理与影像无法确定甲烷通量或鉴定微生物席的生物。
+
+**Discussion use / 讨论用途**: Use to compare seep morphology and imaging scale when designing paired seep-center, rim and reference observations.
+
+设计成对冷泉中心、边缘与参考点观测时，可比较渗漏地貌及成像尺度。
+
+Sampling time / 采样时间：22 May–9 June 2021, CAGE21-1 expedition on R/V Kronprins Håkon. 2021 年 5 月 22 日至 6 月 9 日，Kronprins Håkon 号 CAGE21-1 航次。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and Methods, ROV data collection; Results, HMMV microbathymetry and Ultra-high-resolution 2D and 3D models, Figures 4–7 and Table 2.
+
+材料与方法：遥控潜水器数据采集；结果：微地形与超高分辨率二维、三维模型，图 4—7 及表 2。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1269197/full) · `src:gcs-av-hakon-mosby-rov-microtopography` · Regional comparison / 区域比较
+
 ## Elevated methane alters dissolved organic matter composition in the Arctic Ocean cold seeps
 
 添加甲烷改变北斯瓦尔巴冷泉海水 DOM 组成
@@ -3724,6 +3768,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37210404) · `src:gcs-mediterranean-mussel-handoffs` · Regional comparison / 区域比较
 
+## Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments
+
+全球深海冷泉沉积物砷循环标记的宏基因组深度差异
+
+Zhang, C., Liu, X., Shi, L.-D., Li, J., Xiao, X., Shao, Z., & Dong, X. (2023). Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments. *npj Biofilms and Microbiomes, 9*(1), Article 13. https://doi.org/10.1038/s41522-023-00382-8
+
+**Study scope / 研究范围**: Thirteen cold-seep sites from multiple oceans, sampled across sediment depths and seep types.
+
+多个大洋的 13 个冷泉站位，涵盖不同沉积深度及渗漏类型。
+
+**Design / 研究设计**: Analyzed 87 sediment metagenomes and 33 metatranscriptomes; evaluated sequence-based distributions of putative arsenic-cycling markers by depth and seep type.
+
+分析 87 个沉积物宏基因组与 33 个宏转录组，比较推定砷循环标记的序列分布随深度及冷泉类型的变化。
+
+**Finding / 发现**: For 87 metagenomes, arsenic-associated marker profiles varied with depth class (PERMANOVA R² = .103, p = .001); surface samples were more similar to shallow than to deep samples in the reported ordination.
+
+87 个宏基因组中，砷相关标记谱随深度类别变化（PERMANOVA R² = .103，p = .001）；排序分析中表层样本更接近浅层而非深层样本。
+
+**Citation limits / 引用边界**: Depth and seep type can covary. Normalized sequence markers cannot establish in situ arsenic transformation rates or net flux.
+
+深度与冷泉类型可能共变。标准化后的序列标记不能确立原位砷转化速率或净通量。
+
+**Discussion use / 讨论用途**: Use for sediment-depth stratification when comparing trace-element biogeochemistry between South China Sea and other seep systems.
+
+用于比较南海与其他冷泉微量元素生物地球化学时的沉积物深度分层。
+
+Sampling time / 采样时间：The assembled source datasets span multiple campaigns; individual sampling information is listed in Supplementary Data 1. 汇编数据来自不同航次；各样本采集信息见补充数据 1。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, Metagenomic and metatranscriptomic data sets and Abundance calculations; Results, As cycling genes are widespread and active across global cold seeps, Figure 2B.
+
+方法：宏基因组与宏转录组数据集及丰度计算；结果：全球冷泉砷循环基因的分布，图 2B。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41522-023-00382-8) · `src:gcs-global-seep-sediment-metagenomic-arsenic-gradients` · Regional comparison / 区域比较
+
 ## Variations and gradients between methane seep and off-seep microbial communities in a submarine canyon system in the Northeast Pacific
 
 东北太平洋冷泉至非冷泉群落的生态过渡带
@@ -3798,35 +3878,35 @@ Crossref 摘要：斯瓦尔巴–巴伦支海冷泉须腕动物与消费者的 �
 
 Schmidt, C., Geslin, E., Bernhard, J. M., LeKieffre, C., Svenning, M. M., Roberge, H., Schweizer, M., & Panieri, G. (2022). Deposit-feeding of *Nonionellina labradorica* (foraminifera) from an Arctic methane seep site and possible association with a methanotroph. *Biogeosciences, 19*(16), 3897–3909. https://doi.org/10.5194/bg-19-3897-2022
 
-**Study scope / 研究范围**: Nonionellina labradorica from active Storfjordrenna methane seep, Barents Sea.
+**Study scope / 研究范围**: Gas Hydrate Pingo 3 in Storfjordrenna, about 50 km south of Svalbard, at 382 m water depth.
 
-来自巴伦支海 Storfjordrenna 活跃甲烷冷泉的 Nonionellina labradorica。
+斯瓦尔巴群岛以南约 50 公里的 Storfjordrenna 天然气水合物丘 3 号，水深 382 米。
 
-**Design / 研究设计**: Offer Methyloprofundus sedimenti and inspect degradation vacuoles/aperture by TEM.
+**Design / 研究设计**: Used transmission electron microscopy to inspect degradation vacuoles and apertures of seep foraminifera exposed to candidate methanotroph prey.
 
-提供 Methyloprofundus sedimenti，以 TEM 检查消化泡及壳口。
+用透射电子显微镜检查接触候选甲烷氧化菌猎物后冷泉有孔虫的消化液泡和口孔。
 
-**Finding / 发现**: Sediment ingestion was evident; bacteria in some degradation vacuoles could not be confirmed as the offered methanotroph, and no bacterial endobionts were observed.
+**Finding / 发现**: Four of 17 foraminifera contained bacteria alongside sediment in degradation vacuoles; three putative methanotrophs were seen near the apertures of two specimens, not identified as ingested prey.
 
-沉积物摄食明显；部分消化泡内细菌不能确认为所投甲烷氧化菌，未观察到细菌内共生体。
+17 个有孔虫中 4 个的消化液泡内同时见细菌与沉积物；两个个体口孔附近观察到三个推定甲烷氧化菌，但不能确认它们被摄食。
 
-**Citation limits / 引用边界**: Possible untargeted grazing is not confirmed methanotroph-specific feeding or a demonstrated chemosynthetic endosymbiosis.
+**Citation limits / 引用边界**: Morphology of bacteria near an aperture is not proof of ingestion, assimilation, or a quantitatively important methane-supported diet.
 
-可能的非定向摄食不等于已证实专门摄食甲烷氧化菌，也不是确证化能内共生。
+口孔附近的细菌形态不能证明摄食、同化或甲烷来源食物具有重要定量贡献。
 
-**Discussion use / 讨论用途**: Important negative/limited-evidence comparator for assigning microbial–protist interactions from co-occurrence.
+**Discussion use / 讨论用途**: Use as a bounded negative or inconclusive test of prey identity, and as evidence for nonspecific deposit feeding.
 
-为从共现推断微生物、原生生物互作提供重要阴性或有限证据比较。
+可用于引用猎物身份未确认的有限检验，以及非特异性沉积取食的证据。
 
-Sampling time / 采样时间：20-hour laboratory feeding assay; field cruise/date not extracted from the inspected abstract. 20 小时实验室取食实验；所核查摘要未提取现场航次、日期。
+Sampling time / 采样时间：October 2018 CAGE18-05 cruise on R/V Kronprins Håkon; time points in a subsequent short feeding comparison. 2018 年 10 月 Kronprins Håkon 号 CAGE18-05 航次，随后进行短期多时间点取食对比。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-09.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: feeding assay, TEM findings and unconfirmed methanotroph identity.
+Evidence locator / 证据位置：Methods §§2.1, 2.4–2.5; Results §§3.3.2–3.3.3, Figures 4–6 and Table 1.
 
-摘要：取食实验、TEM 结果及未确证的甲烷氧化菌身份。
+方法第 2.1、2.4—2.5 节；结果第 3.3.2—3.3.3 节，图 4—6 与表 1。
 
-[Inspected source / 核查来源](https://doi.org/10.5194/bg-19-3897-2022) · `src:gcs-av-storfjord-foraminifer-feeding-test` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://bg.copernicus.org/articles/19/3897/2022/) · `src:gcs-av-storfjord-foraminifer-feeding-test` · Regional comparison / 区域比较
 
 ## Diversity of Anaerobic Methane Oxidizers in the Cold Seep Sediments of the Okinawa Trough
 

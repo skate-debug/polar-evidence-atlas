@@ -3923,6 +3923,151 @@
         }
       ]
     },
+    "10.1002/pmic.70109": {
+      "publisher": "Wiley",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                13
+              ]
+            ],
+            "date-time": "2026-02-13T00:00:00Z",
+            "timestamp": 1770940800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                13
+              ]
+            ],
+            "date-time": "2026-02-13T00:00:00Z",
+            "timestamp": 1770940800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "DOI": "10.1002/pmic.70109",
+      "type": "journal-article",
+      "page": "112-119",
+      "title": "Deep Proteomic Profiles of the Antarctic Diatom Fragilariopsis cylindrus Under Varying Iron and Manganese Conditions",
+      "volume": "26",
+      "author": [
+        {
+          "given": "Loay J.",
+          "family": "Jabre",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biology Dalhousie University  Halifax Nova Scotia Canada"
+            },
+            {
+              "name": "Department of Biology Mount Allison Univesity  Sackville New Brunswick Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elden",
+          "family": "Rowland",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Dalhousie University  Halifax Nova Scotia Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "J. Scott P.",
+          "family": "McCain",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Massachusetts Institute of Technology  Cambridge Massachusetts USA"
+            },
+            {
+              "name": "Department of Earth, Atmospheric, and Planetary Science Massachusetts Institute of Technology  Cambridge Massachusetts USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Erin M.",
+          "family": "Bertrand",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Dalhousie University  Halifax Nova Scotia Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            13
+          ]
+        ]
+      },
+      "container-title": "PROTEOMICS",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            13
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1002/pmic.70109",
+      "relation": {}
+    },
     "10.1007/s00203-021-02401-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "7",
@@ -4381,6 +4526,63 @@
       },
       "URL": "https://doi.org/10.1007/s00248-023-02212-y",
       "relation": {}
+    },
+    "10.1007/s00248-025-02583-4": {
+      "DOI": "10.1007/s00248-025-02583-4",
+      "title": [
+        "Temperature-Sensitive Lipids Reveal Intraspecific Diversity in Bacteria Isolated from an Ancient Antarctic Microbial Mat"
+      ],
+      "container-title": [
+        "Microbial Ecology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            31
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            31
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "88",
+      "issue": "1",
+      "article-number": "84",
+      "author": [
+        {
+          "family": "Lezcano",
+          "given": "María Ángeles"
+        },
+        {
+          "family": "Carrizo",
+          "given": "Daniel"
+        },
+        {
+          "family": "Lominchar",
+          "given": "Miguel Ángel"
+        },
+        {
+          "family": "Sánchez-García",
+          "given": "Laura"
+        },
+        {
+          "family": "Quesada",
+          "given": "Antonio"
+        },
+        {
+          "family": "Parro",
+          "given": "Víctor"
+        }
+      ]
     },
     "10.1007/s00248-025-02604-2": {
       "DOI": "10.1007/s00248-025-02604-2",
@@ -5113,6 +5315,71 @@
       "URL": "https://doi.org/10.1007/s00300-024-03320-2",
       "relation": {},
       "article-number": "12"
+    },
+    "10.1007/s00300-026-03462-5": {
+      "DOI": "10.1007/s00300-026-03462-5",
+      "title": [
+        "Assessing Arctic under sea-ice light regimes and ice algal bio-optical properties using ROV-based hyperspectral imaging"
+      ],
+      "container-title": [
+        "Polar Biology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            19
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            19
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "49",
+      "issue": "1",
+      "article-number": "23",
+      "author": [
+        {
+          "family": "Summers",
+          "given": "Natalie"
+        },
+        {
+          "family": "Bremnes",
+          "given": "Jens Einar"
+        },
+        {
+          "family": "Liu",
+          "given": "Hongbo"
+        },
+        {
+          "family": "Løvås",
+          "given": "Håvard Snefjellå"
+        },
+        {
+          "family": "Fragoso",
+          "given": "Glaucia Moreira"
+        },
+        {
+          "family": "Johnsen",
+          "given": "Geir"
+        }
+      ]
     },
     "10.1007/s00792-018-1012-0": {
       "publisher": "Springer Science and Business Media LLC",
@@ -39580,6 +39847,141 @@
         }
       ]
     },
+    "10.1038/s41467-025-59992-9": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2025-06-19T00:00:00Z",
+            "timestamp": 1750291200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2025-06-19T00:00:00Z",
+            "timestamp": 1750291200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-025-59992-9",
+      "type": "journal-article",
+      "title": "Atlantic water recirculation in the northern Barents Sea affects winter sea ice extent",
+      "volume": "16",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-2079-4827",
+          "authenticated-orcid": false,
+          "given": "Finn Ole",
+          "family": "Heukamp",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9985-0950",
+          "authenticated-orcid": false,
+          "given": "Claudia",
+          "family": "Wekerle",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5786-3435",
+          "authenticated-orcid": false,
+          "given": "Torsten",
+          "family": "Kanzow",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4449-6701",
+          "authenticated-orcid": false,
+          "given": "Rebecca",
+          "family": "McPherson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Till M.",
+          "family": "Baumann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            19
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            19
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-025-59992-9",
+      "relation": {},
+      "article-number": "5148"
+    },
     "10.1038/s41467-025-60142-4": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -40854,6 +41256,179 @@
       "URL": "https://doi.org/10.1038/s41467-025-65285-y",
       "relation": {},
       "article-number": "10331"
+    },
+    "10.1038/s41467-025-65714-y": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2025-11-24T00:00:00Z",
+            "timestamp": 1763942400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2025-11-24T00:00:00Z",
+            "timestamp": 1763942400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-025-65714-y",
+      "type": "journal-article",
+      "title": "Thinning Antarctic glaciers expose high-altitude nunataks delivering more bioavailable iron to the Southern Ocean",
+      "volume": "16",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-2389-8637",
+          "authenticated-orcid": false,
+          "given": "Kate",
+          "family": "Winter",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4980-4080",
+          "authenticated-orcid": false,
+          "given": "John",
+          "family": "Woodward",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Stuart A.",
+          "family": "Dunning",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8117-1976",
+          "authenticated-orcid": false,
+          "given": "James R.",
+          "family": "Jordan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Joseph A.",
+          "family": "Graly",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2070-5580",
+          "authenticated-orcid": false,
+          "given": "Matthew J.",
+          "family": "Westoby",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1221-1983",
+          "authenticated-orcid": false,
+          "given": "Sian F.",
+          "family": "Henley",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Robert",
+          "family": "Raiswell",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            24
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-025-65714-y",
+      "relation": {},
+      "article-number": "9994"
     },
     "10.1038/s41467-025-66275-w": {
       "DOI": "10.1038/s41467-025-66275-w",
@@ -42872,6 +43447,573 @@
       "relation": {},
       "article-number": "8417"
     },
+    "10.1038/s41467-026-77004-2": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                9
+              ]
+            ],
+            "date-time": "2026-11-09T00:00:00Z",
+            "timestamp": 1794182400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                9
+              ]
+            ],
+            "date-time": "2026-11-09T00:00:00Z",
+            "timestamp": 1794182400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-026-77004-2",
+      "type": "journal-article",
+      "title": "Repeated loss of the West Antarctic Ice Sheet’s Amundsen Sea sector during late Pleistocene interglacials",
+      "volume": "17",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-0240-7317",
+          "authenticated-orcid": false,
+          "given": "Claus-Dieter",
+          "family": "Hillenbrand",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Werner",
+          "family": "Ehrmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Young Kyu",
+          "family": "Park",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jinwook",
+          "family": "Kim",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Steve M.",
+          "family": "Bohaty",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3764-4478",
+          "authenticated-orcid": false,
+          "given": "Reed P.",
+          "family": "Scherer",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-0159-764X",
+          "authenticated-orcid": false,
+          "given": "Joseph A.",
+          "family": "Ruggiero",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6807-8635",
+          "authenticated-orcid": false,
+          "given": "Julia S.",
+          "family": "Wellner",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9558-2116",
+          "authenticated-orcid": false,
+          "given": "Karsten",
+          "family": "Gohl",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8227-2848",
+          "authenticated-orcid": false,
+          "given": "Rebecca L.",
+          "family": "Totten",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8414-7389",
+          "authenticated-orcid": false,
+          "given": "Robert D.",
+          "family": "Larter",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mariana",
+          "family": "Esteves",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0968-1183",
+          "authenticated-orcid": false,
+          "given": "Johann P.",
+          "family": "Klages",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "James A.",
+          "family": "Smith",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas",
+          "family": "Frederichs",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0337-0413",
+          "authenticated-orcid": false,
+          "given": "Keiji",
+          "family": "Horikawa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7204-7025",
+          "authenticated-orcid": false,
+          "given": "Sandra",
+          "family": "Passchier",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Joseph R.",
+          "family": "Mastro",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4858-9443",
+          "authenticated-orcid": false,
+          "given": "Thorsten",
+          "family": "Bauersachs",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Becky A.",
+          "family": "Hopkins",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chuang",
+          "family": "Xuan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Colm",
+          "family": "Ó Cofaigh",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5487-3160",
+          "authenticated-orcid": false,
+          "given": "Rachel W.",
+          "family": "Clark",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2057-4012",
+          "authenticated-orcid": false,
+          "given": "James W.",
+          "family": "Marschalek",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3705-0322",
+          "authenticated-orcid": false,
+          "given": "Patric",
+          "family": "Simões Pereira",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3409-6747",
+          "authenticated-orcid": false,
+          "given": "Benedict T. I.",
+          "family": "Reinardy",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2582-7074",
+          "authenticated-orcid": false,
+          "given": "Anna Ruth W.",
+          "family": "Halberstadt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6512-5769",
+          "authenticated-orcid": false,
+          "given": "Ellen A.",
+          "family": "Cowan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0478-6138",
+          "authenticated-orcid": false,
+          "given": "Christine S.",
+          "family": "Siddoway",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Delaney E.",
+          "family": "Robinson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7489-1262",
+          "authenticated-orcid": false,
+          "given": "Masao",
+          "family": "Iwai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Liang",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8117-2303",
+          "authenticated-orcid": false,
+          "given": "Sidney R.",
+          "family": "Hemming",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michelle L.",
+          "family": "Penkrot",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Theresa M.",
+          "family": "King",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0542-6732",
+          "authenticated-orcid": false,
+          "given": "Jeremy M.",
+          "family": "Lloyd",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2156-6383",
+          "authenticated-orcid": false,
+          "given": "Denise K.",
+          "family": "Kulhanek",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            9
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-026-77004-2",
+      "relation": {},
+      "article-number": "10450"
+    },
     "10.1038/s41467-026-77384-5": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -43685,6 +44827,165 @@
       "URL": "http://dx.doi.org/10.1038/s41467-026-79632-0",
       "relation": {},
       "article-number": "11875"
+    },
+    "10.1038/s41522-023-00382-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                29
+              ]
+            ],
+            "date-time": "2023-03-29T00:00:00Z",
+            "timestamp": 1680048000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                29
+              ]
+            ],
+            "date-time": "2023-03-29T00:00:00Z",
+            "timestamp": 1680048000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41522-023-00382-8",
+      "type": "journal-article",
+      "title": [
+        "Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments"
+      ],
+      "volume": "9",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8727-1089",
+          "authenticated-orcid": false,
+          "given": "Chuwen",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xinyue",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ling-Dong",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiwei",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xi",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zongze",
+          "family": "Shao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9224-5923",
+          "authenticated-orcid": false,
+          "given": "Xiyang",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            29
+          ]
+        ]
+      },
+      "container-title": [
+        "npj Biofilms and Microbiomes"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            29
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1038/s41522-023-00382-8",
+      "relation": {},
+      "article-number": "13"
     },
     "10.1038/s41558-024-02233-6": {
       "publisher": "Springer Science and Business Media LLC",
@@ -45683,6 +46984,218 @@
           }
         ]
       }
+    },
+    "10.1038/s41586-026-10630-4": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "8120",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                10
+              ]
+            ],
+            "date-time": "2026-06-10T00:00:00Z",
+            "timestamp": 1781049600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                10
+              ]
+            ],
+            "date-time": "2026-06-10T00:00:00Z",
+            "timestamp": 1781049600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            25
+          ]
+        ]
+      },
+      "DOI": "10.1038/s41586-026-10630-4",
+      "type": "journal-article",
+      "page": "963-970",
+      "title": "Amplified Arctic iceberg traffic reshapes benthic biodiversity",
+      "volume": "654",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6234-8756",
+          "authenticated-orcid": false,
+          "given": "Thomas",
+          "family": "Krumpen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2219-6086",
+          "authenticated-orcid": false,
+          "given": "Kirstin S.",
+          "family": "Meyer-Kaiser",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9985-0950",
+          "authenticated-orcid": false,
+          "given": "Claudia",
+          "family": "Wekerle",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6643-0714",
+          "authenticated-orcid": false,
+          "given": "Lars",
+          "family": "Ackermann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Deonie",
+          "family": "Castle",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5212-9808",
+          "authenticated-orcid": false,
+          "given": "Melanie",
+          "family": "Bergmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mario",
+          "family": "Hoppmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2689-8563",
+          "authenticated-orcid": false,
+          "given": "Shfaqat A.",
+          "family": "Khan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5427-0151",
+          "authenticated-orcid": false,
+          "given": "Autun",
+          "family": "Purser",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5776-6777",
+          "authenticated-orcid": false,
+          "given": "Holger",
+          "family": "Schmithüsen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            10
+          ]
+        ]
+      },
+      "container-title": "Nature",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            10
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41586-026-10630-4",
+      "relation": {}
     },
     "10.1038/s41597-022-01586-x": {
       "publisher": "Springer Science and Business Media LLC",
@@ -49154,6 +50667,55 @@
       "URL": "http://dx.doi.org/10.1038/s41598-024-83942-y",
       "relation": {},
       "article-number": "2368"
+    },
+    "10.1038/s41598-025-10591-0": {
+      "DOI": "10.1038/s41598-025-10591-0",
+      "title": [
+        "Temperature and CO2 alter trophic structure of Arctic plankton assemblages"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            20
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            20
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "15",
+      "issue": "1",
+      "article-number": "28582",
+      "author": [
+        {
+          "family": "Sugie",
+          "given": "Koji"
+        },
+        {
+          "family": "Chen",
+          "given": "Bingzhang"
+        },
+        {
+          "family": "Nishino",
+          "given": "Shigeto"
+        },
+        {
+          "family": "Hirawake",
+          "given": "Toru"
+        }
+      ]
     },
     "10.1038/s41598-025-32153-0": {
       "publisher": "Springer Science and Business Media LLC",
@@ -53568,6 +55130,87 @@
       "relation": {},
       "article-number": "868"
     },
+    "10.1038/s43247-025-03092-5": {
+      "DOI": "10.1038/s43247-025-03092-5",
+      "title": [
+        "Glacially derived iron is more bioavailable to Antarctic phytoplankton than other sources"
+      ],
+      "container-title": [
+        "Communications Earth &amp; Environment"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            28
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "7",
+      "issue": "1",
+      "article-number": "89",
+      "author": [
+        {
+          "family": "Stimpfle",
+          "given": "Jasmin"
+        },
+        {
+          "family": "Koch",
+          "given": "Florian"
+        },
+        {
+          "family": "Ebner",
+          "given": "Berenice"
+        },
+        {
+          "family": "Völkner",
+          "given": "Christian"
+        },
+        {
+          "family": "Zitoun",
+          "given": "Rebecca"
+        },
+        {
+          "family": "Sukekava",
+          "given": "Camila F."
+        },
+        {
+          "family": "Sander",
+          "given": "Sylvia G."
+        },
+        {
+          "family": "Henkel",
+          "given": "Susann"
+        },
+        {
+          "family": "Bundy",
+          "given": "Randelle M."
+        },
+        {
+          "family": "Ruacho",
+          "given": "Angel"
+        },
+        {
+          "family": "Kasten",
+          "given": "Sabine"
+        },
+        {
+          "family": "Trimborn",
+          "given": "Scarlett"
+        }
+      ]
+    },
     "10.1038/s43247-026-03222-7": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -54427,6 +56070,343 @@
       "relation": {},
       "article-number": "413"
     },
+    "10.1038/s43247-026-03486-z": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                10
+              ]
+            ],
+            "date-time": "2026-04-10T00:00:00Z",
+            "timestamp": 1775779200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                15
+              ]
+            ],
+            "date-time": "2026-06-15T00:00:00Z",
+            "timestamp": 1781481600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 66,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s43247-026-03486-z",
+      "type": "journal-article",
+      "title": "Sea-ice ridge formation fuels Arctic pelagic food webs during the polar night",
+      "volume": "7",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-1328-2687",
+          "authenticated-orcid": false,
+          "given": "Lasse Mork",
+          "family": "Olsen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8383-7815",
+          "authenticated-orcid": false,
+          "given": "Evgenii",
+          "family": "Salganik",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5405-052X",
+          "authenticated-orcid": false,
+          "given": "Oliver",
+          "family": "Müller",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6768-0368",
+          "authenticated-orcid": false,
+          "given": "Luisa",
+          "family": "von Albedyll",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8241-7541",
+          "authenticated-orcid": false,
+          "given": "Philipp",
+          "family": "Assmy",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5035-4347",
+          "authenticated-orcid": false,
+          "given": "Mats A.",
+          "family": "Granskog",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2509-0546",
+          "authenticated-orcid": false,
+          "given": "Clara J. M.",
+          "family": "Hoppe",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3710-9750",
+          "authenticated-orcid": false,
+          "given": "Robert G.",
+          "family": "Campbell",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6927-5537",
+          "authenticated-orcid": false,
+          "given": "Aud",
+          "family": "Larsen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5328-3396",
+          "authenticated-orcid": false,
+          "given": "Eva",
+          "family": "Leu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6035-3957",
+          "authenticated-orcid": false,
+          "given": "Rolf",
+          "family": "Gradinger",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jessie",
+          "family": "Gardner",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nicole",
+          "family": "Aberle",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0548-6698",
+          "authenticated-orcid": false,
+          "given": "Dmitry V.",
+          "family": "Divine",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Knut V.",
+          "family": "Høyland",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2422-0414",
+          "authenticated-orcid": false,
+          "given": "Christian",
+          "family": "Katlein",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Benjamin A.",
+          "family": "Lange",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1467-6362",
+          "authenticated-orcid": false,
+          "given": "Agnieszka",
+          "family": "Tatarek",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jozef",
+          "family": "Wiktor",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8388-4945",
+          "authenticated-orcid": false,
+          "given": "Gunnar",
+          "family": "Bratbak",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            10
+          ]
+        ]
+      },
+      "container-title": "Communications Earth &amp; Environment",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            10
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s43247-026-03486-z",
+      "relation": {},
+      "article-number": "509"
+    },
     "10.1038/s43247-026-03569-x": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -54587,6 +56567,232 @@
       "URL": "http://dx.doi.org/10.1038/s43247-026-03569-x",
       "relation": {},
       "article-number": "442"
+    },
+    "10.1038/s43247-026-03574-0": {
+      "DOI": "10.1038/s43247-026-03574-0",
+      "title": [
+        "Arctic phytoplankton bloom timing and intensity linked to sea ice and winter persistence"
+      ],
+      "container-title": [
+        "Communications Earth &amp; Environment"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            29
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "7",
+      "issue": "1",
+      "article-number": "576",
+      "author": [
+        {
+          "family": "Chen",
+          "given": "Peng"
+        },
+        {
+          "family": "Zhang",
+          "given": "Zhenhua"
+        },
+        {
+          "family": "Jamet",
+          "given": "Cedric"
+        },
+        {
+          "family": "Zhang",
+          "given": "Siqi"
+        },
+        {
+          "family": "Shi",
+          "given": "Kun"
+        },
+        {
+          "family": "Pan",
+          "given": "Delu"
+        }
+      ]
+    },
+    "10.1038/s43247-026-03720-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2026-06-19T00:00:00Z",
+            "timestamp": 1781827200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                19
+              ]
+            ],
+            "date-time": "2026-06-19T00:00:00Z",
+            "timestamp": 1781827200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s43247-026-03720-8",
+      "type": "journal-article",
+      "title": [
+        "Hotspots of Arctic and sub-Arctic marine sediment organic carbon are dominated by the Baltic, Barents and Chukchi Seas"
+      ],
+      "volume": "7",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-2927-8108",
+          "authenticated-orcid": false,
+          "given": "B.",
+          "family": "Langley",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3909-2235",
+          "authenticated-orcid": false,
+          "given": "H. L.",
+          "family": "Burdett",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4658-4913",
+          "authenticated-orcid": false,
+          "given": "K.",
+          "family": "Cameron",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4249-0752",
+          "authenticated-orcid": false,
+          "given": "T.",
+          "family": "Juul-Pedersen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5778-6620",
+          "authenticated-orcid": false,
+          "given": "A.",
+          "family": "Rouillard",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4970-6736",
+          "authenticated-orcid": false,
+          "given": "C.",
+          "family": "Slaymark",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3434-0807",
+          "authenticated-orcid": false,
+          "given": "N. A.",
+          "family": "Kamenos",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            19
+          ]
+        ]
+      },
+      "container-title": [
+        "Communications Earth &amp; Environment"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            19
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1038/s43247-026-03720-8",
+      "relation": {},
+      "article-number": "529"
     },
     "10.1038/s43705-023-00254-4": {
       "publisher": "Oxford University Press (OUP)",
@@ -57789,6 +59995,138 @@
       "relation": {},
       "article-number": "fiad122"
     },
+    "10.1093/femsec/fiae059": {
+      "DOI": "10.1093/femsec/fiae059",
+      "title": [
+        "Interaction between phytoplankton and heterotrophic bacteria in Arctic fjords during the glacial melting season as revealed by eDNA metabarcoding"
+      ],
+      "container-title": [
+        "FEMS Microbiology Ecology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            15
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            10
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "100",
+      "issue": "5",
+      "article-number": "fiae059",
+      "author": [
+        {
+          "family": "Han",
+          "given": "Dukki"
+        },
+        {
+          "family": "Park",
+          "given": "Ki-Tae"
+        },
+        {
+          "family": "Kim",
+          "given": "Haryun"
+        },
+        {
+          "family": "Kim",
+          "given": "Tae-Hoon"
+        },
+        {
+          "family": "Jeong",
+          "given": "Man-Ki"
+        },
+        {
+          "family": "Nam",
+          "given": "Seung-Il"
+        }
+      ]
+    },
+    "10.1093/femsec/fiae158": {
+      "DOI": "10.1093/femsec/fiae158",
+      "title": [
+        "Temperature-induced changes in the relevance of viral lysis and microzooplankton grazing of Antarctic phytoplankton indicates future alterations in seasonal carbon flow"
+      ],
+      "container-title": [
+        "FEMS Microbiology Ecology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            17
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            20
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "101",
+      "issue": "3",
+      "article-number": "fiae158",
+      "author": [
+        {
+          "family": "Biggs",
+          "given": "Tristan E G"
+        },
+        {
+          "family": "Piedade",
+          "given": "Gonçalo J"
+        },
+        {
+          "family": "Wesdorp",
+          "given": "Ella M"
+        },
+        {
+          "family": "Meredith",
+          "given": "Michael P"
+        },
+        {
+          "family": "Evans",
+          "given": "Claire"
+        },
+        {
+          "family": "Brussaard",
+          "given": "Corina P D"
+        }
+      ]
+    },
     "10.1093/femsec/fiag053": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "6",
@@ -60292,6 +62630,80 @@
       "relation": {},
       "article-number": "ycad004"
     },
+    "10.1093/ismeco/ycad010": {
+      "DOI": "10.1093/ismeco/ycad010",
+      "title": [
+        "Biomolecular profiles of Arctic sea-ice diatoms highlight the role of under-ice light in cellular energy allocation"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            8
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "4",
+      "issue": "1",
+      "article-number": "ycad010",
+      "author": [
+        {
+          "family": "Duncan",
+          "given": "Rebecca J"
+        },
+        {
+          "family": "Nielsen",
+          "given": "Daniel"
+        },
+        {
+          "family": "Søreide",
+          "given": "Janne E"
+        },
+        {
+          "family": "Varpe",
+          "given": "Øystein"
+        },
+        {
+          "family": "Tobin",
+          "given": "Mark J"
+        },
+        {
+          "family": "Pitusi",
+          "given": "Vanessa"
+        },
+        {
+          "family": "Heraud",
+          "given": "Philip"
+        },
+        {
+          "family": "Petrou",
+          "given": "Katherina"
+        }
+      ]
+    },
     "10.1093/ismeco/ycae027": {
       "DOI": "10.1093/ismeco/ycae027",
       "title": [
@@ -62127,6 +64539,75 @@
         ]
       },
       "article-number": "ycag072"
+    },
+    "10.1093/ismeco/ycag100": {
+      "DOI": "10.1093/ismeco/ycag100",
+      "title": [
+        "Remote Antarctic Island reveals unique algal dynamics in snow and ice"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            22
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            14
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "6",
+      "issue": "1",
+      "article-number": "ycag100",
+      "author": [
+        {
+          "family": "Broadwell",
+          "given": "Emily L M"
+        },
+        {
+          "family": "Bowles",
+          "given": "Alexander M C"
+        },
+        {
+          "family": "Cifuentes-Uribe",
+          "given": "Paulina"
+        },
+        {
+          "family": "Millar",
+          "given": "Jasmin L"
+        },
+        {
+          "family": "Remias",
+          "given": "Daniel"
+        },
+        {
+          "family": "Convey",
+          "given": "Peter"
+        },
+        {
+          "family": "Williamson",
+          "given": "Christopher J"
+        }
+      ]
     },
     "10.1093/ismeco/ycag105": {
       "DOI": "10.1093/ismeco/ycag105",
@@ -64150,6 +66631,90 @@
       "URL": "http://dx.doi.org/10.1093/plankt/fbag064",
       "relation": {},
       "article-number": "fbag064"
+    },
+    "10.1093/sumbio/qvag023": {
+      "DOI": "10.1093/sumbio/qvag023",
+      "title": [
+        "Antarctic snow algal responses to temperature - potential implications of climate change"
+      ],
+      "container-title": [
+        "Sustainable Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            3
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "3",
+      "issue": "2",
+      "article-number": "qvag023",
+      "author": [
+        {
+          "family": "Gonzalez",
+          "given": "Carla Ruiz"
+        },
+        {
+          "family": "Grigg",
+          "given": "Vaila"
+        },
+        {
+          "family": "Thomas",
+          "given": "Naomi"
+        },
+        {
+          "family": "Thomson",
+          "given": "Alex Innes"
+        },
+        {
+          "family": "MacPherson",
+          "given": "Ewan"
+        },
+        {
+          "family": "Dillon",
+          "given": "Lara"
+        },
+        {
+          "family": "Gober",
+          "given": "Emilie"
+        },
+        {
+          "family": "Smith",
+          "given": "Alison G"
+        },
+        {
+          "family": "Cockell",
+          "given": "Charles"
+        },
+        {
+          "family": "Convey",
+          "given": "Peter"
+        },
+        {
+          "family": "Davey",
+          "given": "Matthew P"
+        }
+      ]
     },
     "10.1098/rsbl.2026.0095": {
       "publisher": "The Royal Society",
@@ -83486,6 +86051,141 @@
       "relation": {},
       "article-number": "e03490-23"
     },
+    "10.1128/spectrum.04048-22": {
+      "publisher": "American Society for Microbiology",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                15
+              ]
+            ],
+            "date-time": "2023-06-15T00:00:00Z",
+            "timestamp": 1686787200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                15
+              ]
+            ],
+            "date-time": "2023-06-15T00:00:00Z",
+            "timestamp": 1686787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            15
+          ]
+        ]
+      },
+      "DOI": "10.1128/spectrum.04048-22",
+      "type": "journal-article",
+      "title": [
+        "Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota"
+      ],
+      "volume": "11",
+      "author": [
+        {
+          "given": "Jie",
+          "family": "Kong",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangdong, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jingchun",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangdong University of Technology, Guangzhou, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Liwei",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangdong University of Technology, Guangzhou, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Si",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangdong, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Microbiology Spectrum"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            15
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1128/spectrum.04048-22",
+      "relation": {},
+      "article-number": "e04048-22"
+    },
     "10.1128/spectrum.05337-22": {
       "publisher": "American Society for Microbiology",
       "issue": "2",
@@ -86364,6 +89064,111 @@
         ]
       },
       "article-number": "37"
+    },
+    "10.1186/s40168-023-01719-3": {
+      "DOI": "10.1186/s40168-023-01719-3",
+      "title": [
+        "Biogeographic survey of soil bacterial communities across Antarctica"
+      ],
+      "container-title": [
+        "Microbiome"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            12
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "1",
+      "article-number": "9",
+      "author": [
+        {
+          "family": "Varliero",
+          "given": "Gilda"
+        },
+        {
+          "family": "Lebre",
+          "given": "Pedro H."
+        },
+        {
+          "family": "Adams",
+          "given": "Byron"
+        },
+        {
+          "family": "Chown",
+          "given": "Steven L."
+        },
+        {
+          "family": "Convey",
+          "given": "Peter"
+        },
+        {
+          "family": "Dennis",
+          "given": "Paul G."
+        },
+        {
+          "family": "Fan",
+          "given": "Dandan"
+        },
+        {
+          "family": "Ferrari",
+          "given": "Belinda"
+        },
+        {
+          "family": "Frey",
+          "given": "Beat"
+        },
+        {
+          "family": "Hogg",
+          "given": "Ian D."
+        },
+        {
+          "family": "Hopkins",
+          "given": "David W."
+        },
+        {
+          "family": "Kong",
+          "given": "Weidong"
+        },
+        {
+          "family": "Makhalanyane",
+          "given": "Thulani"
+        },
+        {
+          "family": "Matcher",
+          "given": "Gwynneth"
+        },
+        {
+          "family": "Newsham",
+          "given": "Kevin K."
+        },
+        {
+          "family": "Stevens",
+          "given": "Mark I."
+        },
+        {
+          "family": "Weigh",
+          "given": "Katherine V."
+        },
+        {
+          "family": "Cowan",
+          "given": "Don A."
+        }
+      ]
     },
     "10.1186/s40168-023-01723-7": {
       "publisher": "Springer Science and Business Media LLC",
@@ -93249,6 +96054,284 @@
         ]
       },
       "article-number": "1254450"
+    },
+    "10.3389/fmars.2023.1269197": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                10,
+                31
+              ]
+            ],
+            "date-time": "2023-10-31T00:00:00Z",
+            "timestamp": 1698710400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2023.1269197",
+      "type": "journal-article",
+      "title": "Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Luca",
+          "family": "Fallati",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Giuliana",
+          "family": "Panieri",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Claudio",
+          "family": "Argentino",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrea Giulia",
+          "family": "Varzi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stefan",
+          "family": "Bünz",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alessandra",
+          "family": "Savini",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            31
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            31
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2023.1269197",
+      "relation": {},
+      "article-number": "1269197"
+    },
+    "10.3389/fmars.2023.1294736": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                9
+              ]
+            ],
+            "date-time": "2024-01-09T00:00:00Z",
+            "timestamp": 1704758400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2023.1294736",
+      "type": "journal-article",
+      "title": "Comparative proteomic analysis of cold seep clam Archivesica marissinica and shallow water shellfish Ruditapes philippinarum provides insights into the adaptation mechanisms of deep-sea mollusks",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Xue",
+          "family": "Kong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sunan",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ning",
+          "family": "Mao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuefeng",
+          "family": "Cai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanan",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sunan",
+          "family": "Xia",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haibin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Shen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            9
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2023.1294736",
+      "relation": {},
+      "article-number": "1294736"
     },
     "10.3389/fmars.2024.1451624": {
       "publisher": "Frontiers Media SA",
@@ -108913,8 +111996,6 @@
           ]
         },
         {
-          "ORCID": "https://orcid.org/0000-0001-5115-1616",
-          "authenticated-orcid": false,
           "given": "Magali",
           "family": "Schweizer",
           "sequence": "additional",

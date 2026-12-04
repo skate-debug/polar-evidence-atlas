@@ -382,15 +382,15 @@
       "candidate_id": "global-seep-candidate:10-1007-s00227-026-04853-2",
       "source_id": "src:gcs-arctic-seep-chemotone",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1007/s00227-026-04853-2",
-      "locator": "Abstract read from OpenAlex and the Springer record. Crossref deposited no abstract.",
-      "reason": "Use for seep-edge chemotone fauna at a groundwater-fed Arctic seep, not as a count of obligate seep species.",
-      "reason_zh": "用于地下水补给的北极冷泉边缘化学过渡带生物，而不是专性冷泉物种计数。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00227-026-04853-2",
+      "locator": "Methods, ROV imagery and mosaic enumeration; Results, Tables 1–2 and Figure 1.",
+      "reason": "Use for sampling the periphery as its own habitat when comparing seep and nonseep faunal diversity.",
+      "reason_zh": "对比冷泉及非冷泉动物多样性时，可用于说明应单独采样渗漏外围生境。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "interface"
       ],
@@ -550,15 +550,15 @@
       "candidate_id": "global-seep-candidate:10-1007-s10482-024-01953-1",
       "source_id": "src:gcs-svalbard-methylobacter-isolate",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/38517574",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Supply a cultivation-based comparison for cold-adapted aerobic methanotrophy, with the terrestrial origin stated.",
-      "reason_zh": "为耐冷有氧甲烷氧化提供培养实证比较，并注明陆地来源。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s10482-024-01953-1",
+      "locator": "Materials and Methods, Site description and sample collection and Physiology and TEM characterization; Results, Enrichment, isolation, and classification and Physiological and TEM features; species description.",
+      "reason": "Use for a terrestrial Arctic methane-oxidizer trait comparison only.",
+      "reason_zh": "仅用作陆地北极甲烷氧化菌的性状对照。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "terrestrial-seep"
       ],
@@ -571,7 +571,7 @@
         "arctic-seeps"
       ],
       "comparison_role": "contextual_habitat",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "c96cd4622789986f7de7fe55456b21b32f8ff89fed0e0fb553382f68f284d7e4"
     },
     {
       "doi": "10.1007/s11001-018-9374-3",
@@ -3234,13 +3234,30 @@
     {
       "doi": "10.1038/s41522-023-00382-8",
       "candidate_id": "global-seep-candidate:10-1038-s41522-023-00382-8",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:gcs-global-seep-sediment-metagenomic-arsenic-gradients",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41522-023-00382-8",
+      "locator": "Methods, Metagenomic and metatranscriptomic data sets and Abundance calculations; Results, As cycling genes are widespread and active across global cold seeps, Figure 2B.",
+      "reason": "Use for sediment-depth stratification when comparing trace-element biogeochemistry between South China Sea and other seep systems.",
+      "reason_zh": "用于比较南海与其他冷泉微量元素生物地球化学时的沉积物深度分层。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "comparison_role": "regional_comparison",
+      "inspected_abstract_sha256": "c5287b09509f91fd44b8e056c310f9eb3a4b40e5dc5a3bdfce1947cc8c947085"
     },
     {
       "doi": "10.1038/s41561-019-0515-3",
@@ -3712,15 +3729,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s43247-024-01483-8",
       "source_id": "src:gcs-north-sea-tides-seasonality",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1038/s43247-024-01483-8",
-      "locator": "Publisher-deposited Abstract in the DOI/Crossref record.",
-      "reason": "Use when evaluating tide, season and water-column mixing as sampling controls on SCS microbial methane filters.",
-      "reason_zh": "评价潮汐、季节与水柱混合对南海微生物甲烷过滤器的采样影响时使用。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-024-01483-8",
+      "locator": "Methods, Site description and sampling and Methane oxidation rate measurements; Results, Aerobic methane oxidation, Figure 2I–J and Table 1.",
+      "reason": "Use as a measured water-column comparison for tidal timing, stratification and sampling depth, not as a direct deep-seep analogue.",
+      "reason_zh": "可作潮汐时相、分层及采样深度的水柱实测对照，但不是深海冷泉的直接类比。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "water-column",
         "bottom-water"
@@ -3734,7 +3751,7 @@
         "north-sea"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "4171d6b53aa07c920db6377c9b29b284f31befe5a4759b67a8ea19e446c9ccc5"
     },
     {
       "doi": "10.1038/s43247-026-03222-7",
@@ -3979,15 +3996,15 @@
       "candidate_id": "global-seep-candidate:10-1073-pnas-2501422122",
       "source_id": "src:gcs-pacific-sea-spider-nutrition",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/40523202",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Broaden host-associated comparisons beyond SCS mussels while preserving the isotope-supported nutritional result.",
-      "reason_zh": "将宿主相关比较拓展至南海贻贝之外，并保留同位素支持的营养结论。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232434/",
+      "locator": "Methods, Sampling of Specimens and stable isotope labeling methods; Results, Isotopic Evidence of Active Methane and Methanol Incorporation, Figures 4–5.",
+      "reason": "Use as a strong experimental contrast to seep symbioses supported only by co-occurrence or marker genes.",
+      "reason_zh": "可对比仅由共现或标记基因支持的冷泉共生关系，作为直接示踪实验的证据。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "symbiosis"
       ],
@@ -4000,7 +4017,7 @@
         "northeast-pacific"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "af9f09e27fdde43c386a9c6505cd6503a5c1bf6ab18a7fef77eb7394859c9e0b"
     },
     {
       "doi": "10.1073/pnas.2526201123",
@@ -5918,15 +5935,15 @@
       "candidate_id": "global-seep-candidate:10-1128-spectrum-03490-23",
       "source_id": "src:gcs-okinawa-c-n-s-potential",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/38690913",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Offer a northwest Pacific genomic comparison for SCS depth profiles of methane, nitrogen and sulfur cycling.",
-      "reason_zh": "为南海甲烷、氮与硫循环深度剖面提供西北太平洋基因组比较。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237511/",
+      "locator": "Materials and Methods, Sampling site description and Metagenome sequencing; Results, Genomic capability of coupling methane, nitrogen, and sulphur cycling processes, Figure 3 and Table S2.",
+      "reason": "Use for a northwest Pacific comparison of depth-stratified functional potential, with flux evidence considered separately.",
+      "reason_zh": "可作为西北太平洋沉积物分层功能潜力的对照；通量证据须另行引用。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -5940,18 +5957,22 @@
         "japan-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "6dcf5926a06f1065a31845557c2f27c67ea0140f13d3aeef40703b6b841725c5"
     },
     {
       "doi": "10.1128/spectrum.04048-22",
       "candidate_id": "global-seep-candidate:10-1128-spectrum-04048-22",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:scs-haima-amplicon-replicate-diversity",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10269476/",
+      "locator": "Materials and Methods, Collection and processing of deep-sea sediments and Statistical analyses; Results, Occurrence-based and abundance-based overlaps, Figure 1A and Table S5.",
+      "reason": "Methods document five core stations within Haima. Use this full-text profile in the South China Sea collection, not as an independent external comparison.",
+      "reason_zh": "方法表明五个取芯站均在海马冷泉。该全文档案归入南海馆藏，不作为独立外部对照。",
+      "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison."
     },
     {
       "doi": "10.1130/g49620.1",
@@ -7392,6 +7413,32 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.3389/fmars.2023.1269197",
+      "candidate_id": "global-seep-candidate:10-3389-fmars-2023-1269197",
+      "source_id": "src:gcs-av-hakon-mosby-rov-microtopography",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1269197/full",
+      "locator": "Materials and Methods, ROV data collection; Results, HMMV microbathymetry and Ultra-high-resolution 2D and 3D models, Figures 4–7 and Table 2.",
+      "reason": "Use to compare seep morphology and imaging scale when designing paired seep-center, rim and reference observations.",
+      "reason_zh": "设计成对冷泉中心、边缘与参考点观测时，可比较渗漏地貌及成像尺度。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "methods"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "comparison_role": "regional_comparison",
+      "inspected_abstract_sha256": "3d9f1b21cdc8c6f77bb3c828c3014da9a7b720dd374159a7d28f933ca793e963"
+    },
+    {
       "doi": "10.3389/fmars.2024.1463328",
       "candidate_id": "global-seep-candidate:10-3389-fmars-2024-1463328",
       "source_id": "src:gcs-seep-carbonate-magnesium",
@@ -8307,17 +8354,16 @@
       "candidate_id": "global-seep-candidate:10-5194-bg-19-3897-2022",
       "source_id": "src:gcs-av-storfjord-foraminifer-feeding-test",
       "status": "curated",
-      "reviewed_at": "2026-11-09",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.5194/bg-19-3897-2022",
-      "locator": "Abstract: feeding assay, TEM findings and unconfirmed methanotroph identity.",
-      "reason": "Important negative/limited-evidence comparator for assigning microbial–protist interactions from co-occurrence.",
-      "reason_zh": "为从共现推断微生物、原生生物互作提供重要阴性或有限证据比较。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://bg.copernicus.org/articles/19/3897/2022/",
+      "locator": "Methods §§2.1, 2.4–2.5; Results §§3.3.2–3.3.3, Figures 4–6 and Table 1.",
+      "reason": "Use as a bounded negative or inconclusive test of prey identity, and as evidence for nonspecific deposit feeding.",
+      "reason_zh": "可用于引用猎物身份未确认的有限检验，以及非特异性沉积取食的证据。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
-        "symbiosis",
         "sediment"
       ],
       "topics": [

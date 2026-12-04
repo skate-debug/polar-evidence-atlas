@@ -1,16 +1,16 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 517 active DOI records; 166 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 518 active DOI records; 168 persistent curated comparisons; 22 archived records.
 
-Access: 95 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 56 inspected full-text passages. / 核查材料：95 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，56 篇已核查相关全文段落。
+Access: 89 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 64 inspected full-text passages. / 核查材料：89 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，64 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 309 |
-| curated | 146 |
-| excluded | 7 |
+| awaiting_source_review | 307 |
+| curated | 148 |
+| excluded | 8 |
 | version_check | 55 |
 
 ## Remaining candidates / 待核查候选
@@ -313,8 +313,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Uncovering the temporal carbon isotope (δ13C) heterogeneity in seep carbonates: a case study from Green Canyon, northern Gulf of Mexico](https://doi.org/10.3389/fmars.2023.1187594) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota.](https://doi.org/10.1128/spectrum.04048-22) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota.](https://doi.org/10.1128/spectrum.04048-22) (2023; excluded). Methods document five core stations within Haima. Use this full-text profile in the South China Sea collection, not as an independent external comparison. 方法表明五个取芯站均在海马冷泉。该全文档案归入南海馆藏，不作为独立外部对照。
+  Next action: Use the same full-text profile in the South China Sea collection; not an external comparison.
 - [Seeing the light brings more food in the deep sea.](https://doi.org/10.15252/embj.2023114091) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Revealing the response of microbial communities to polyethylene micro(nano)plastics exposure in cold seep sediment.](https://doi.org/10.1016/j.scitotenv.2023.163366) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -328,8 +328,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Sulfur, sterol and trehalose metabolism in the deep-sea hydrocarbon seep tubeworm Lamellibrachia luymesi.](https://doi.org/10.1186/s12864-023-09267-8) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Volcanic-associated ecosystems of the Mediterranean Sea: a systematic map and an interactive tool to support their conservation.](https://doi.org/10.7717/peerj.15162) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments.](https://doi.org/10.1038/s41522-023-00382-8) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Antibacterial Indole Diketopiperazine Alkaloids from the Deep-Sea Cold Seep-Derived Fungus Aspergillus chevalieri.](https://doi.org/10.3390/md21030195) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

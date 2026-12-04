@@ -21,6 +21,7 @@ DATA = ROOT / "data"
 CHECKED = "2026-10-13"
 HABITATS.update({"unspecified": "habitat:cold-seep", "organic-substrate": "habitat:seep-organic-substrate"})
 EXTRA_CONCEPTS = [
+    ["method:host-proteomics", "Method", "Host proteomics", "宿主蛋白质组学", "Protein identification and abundance comparison in animal tissue; distinct from community metaproteomics.", "鉴定并比较动物组织蛋白质的丰度，与群落宏蛋白质组学区分。"],
     ["method:isolate-genome-sequencing", "Method", "Isolate genome sequencing", "分离株基因组测序", "Genome sequencing of a cultured microbial isolate.", "对培养分离的微生物进行基因组测序。"],
     ["method:host-transcriptomics", "Method", "Host transcriptomics", "宿主转录组学", "RNA profiling of the animal host; distinct from environmental metatranscriptomics.", "动物宿主 RNA 分析，与环境宏转录组相区分。"],
     ["method:natural-product-analysis", "Method", "Natural-product structural analysis", "天然产物结构分析", "Isolation and chemical characterization of microbial metabolites.", "微生物代谢物的分离及化学结构鉴定。"],
@@ -143,7 +144,9 @@ def main():
             "curation": {"status": "curated", "basis": basis, "last_verified": review_date, "access_level": access,
                 "evidence_url": source_url, "review_packet": "config/cold_seep_reviewed.json"},
         }
-        if identity:
+        if packet.get("verify_field_scope") and access not in {"full_text_extracts", "publisher_full_text_extracts"}:
+            raise SystemExit(f"Verified SCS placement needs supporting full text: {doi}")
+        if identity or packet.get("verify_field_scope"):
             source["curation"]["verified_fields"] = ["scs-cold-seeps"]
         claim = {"id": cid, "source_id": sid, "subject": sid,
             "predicate": packet.get("predicate", "associated_with"), "object": packet["object"],

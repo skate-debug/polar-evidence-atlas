@@ -4756,6 +4756,48 @@ Evidence locator / 证据位置：Abstract
 
 Data accessions / 数据登录号：PRJNA944722
 
+## Comparative proteomic analysis of cold seep clam Archivesica marissinica and shallow water shellfish Ruditapes philippinarum provides insights into the adaptation mechanisms of deep-sea mollusks
+
+海马冷泉蛤组织及浅海对照蛤鳃的定量蛋白质组
+
+Kong, X., Wang, W., Chen, S., Mao, N., Cai, Y., Li, Y., Xia, S., Zhang, H., & Shen, X. (2024). Comparative proteomic analysis of cold seep clam *Archivesica marissinica* and shallow water shellfish *Ruditapes philippinarum* provides insights into the adaptation mechanisms of deep-sea mollusks. *Frontiers in Marine Science, 10*, Article 1294736. https://doi.org/10.3389/fmars.2023.1294736
+
+**Design / 研究设计**: Compared LC–MS-derived host tissue proteins among four tissues and between the two species' gills, using the A. marissinica peptide database.
+
+以 A. marissinica 肽段数据库进行液相色谱–质谱分析，对比四类组织及两个物种的鳃蛋白。
+
+**Sampling scope / 采样范围**: Gill, mantle, adductor muscle and foot from Archivesica marissinica collected at 1,361 m at Haima, and gills of shallow-water Ruditapes philippinarum from Haizhou Bay.
+
+取自水深 1,361 米海马冷泉的 Archivesica marissinica 鳃、外套膜、闭壳肌及足，与海州湾浅水 Ruditapes philippinarum 的鳃。
+
+**Time / 时间**: Field collections described by site; sampling dates were not specified in the sample collection passage.
+
+采集段按地点描述野外样本，未注明采样日期。
+
+**Methods / 方法**: Host proteomics
+
+宿主蛋白质组学
+
+**Measured or derived / 测量或推导指标**: Relative host tissue protein abundance
+
+宿主组织蛋白的相对丰度
+
+**Findings / 发现**: The dataset quantified 4,576 proteins across groups. The comparison between the two species' gill samples reported 1,795 differentially abundant proteins under the study's thresholds.
+
+各组共定量 4,576 种蛋白；在研究设定的阈值下，两物种鳃样对比报告 1,795 种差异丰度蛋白。
+
+**Citation limits / 引用边界**: Species, site and depth differ across the gill comparison; it cannot isolate effects of pressure, seep exposure or symbiosis. Host protein abundance is not microbial gene expression or a process rate.
+
+鳃样对比中的物种、地点和水深均不同，不能单独识别压力、冷泉暴露或共生效应；宿主蛋白丰度并非微生物基因表达或过程速率。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and methods, Sample collection and LC–MS methods; Results, Overview of the proteome data and Gills’ differential regulated proteins, Tables 1–2.
+
+材料与方法：样品采集与液相色谱–质谱方法；结果：蛋白质组数据概要及鳃差异蛋白，表 1—2。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1294736/full) · `src:scs-haima-clam-tissue-quantitative-proteome`
+
 ## Deep sea cold seeps are a sink for mercury and source for methylmercury
 
 深海冷泉可作为汞汇与甲基汞来源
@@ -4846,17 +4888,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Su, L., Marshall, I. P. G., Teske, A. P., Yao, H., & Li, J. (2024). Genomic characterization of the bacterial phylum *Candidatus* Effluviviacota, a cosmopolitan member of the global seep microbiome. *mBio, 15*(8), Article e00992-24. https://doi.org/10.1128/mbio.00992-24
 
-**Design / 研究设计**: Use phylogenomics and metabolic reconstruction to characterize a candidate phylum and its genera.
+**Design / 研究设计**: Recovered genomes from sediments and used publicly available genomes, marker phylogenies and annotated genes to map the distribution of candidate Effluviviacota lineages.
 
-采用系统基因组与代谢重建分析候选门及其属级类群。
+从沉积物回收基因组，结合公开基因组、标记系统发育及基因注释，追踪候选 Effluviviacota 谱系的分布。
 
-**Sampling scope / 采样范围**: Thirty MAGs from SCS and other seeps plus Guaymas hydrothermal sediments.
+**Sampling scope / 采样范围**: Haima (South China Sea), Makran (Arabian Sea) and Guaymas Basin hydrothermal sediments, with additional genomes from public datasets.
 
-来自南海等冷泉及 Guaymas 热液沉积物的三十个 MAG。
+海马（南海）、马克兰（阿拉伯海）和瓜伊马斯盆地热液沉积物，并纳入公开数据中的其他基因组。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Multiple sampling datasets; see Methods and Supplementary Tables S1–S2 for study-specific provenance.
 
-所核查摘要未说明采样日期。
+多个采样数据集；各数据的来源见方法和补表 S1—S2。
 
 **Methods / 方法**: Genome-resolved metagenomic analysis; Phylogenetic analysis
 
@@ -4866,21 +4908,23 @@ Su, L., Marshall, I. P. G., Teske, A. P., Yao, H., & Li, J. (2024). Genomic char
 
 MAG 系统发育与途径目录
 
-**Findings / 发现**: Effluviviacota genomes encoded fermentative carbohydrate/peptide use and candidate extracellular electron-transfer systems, with differences among genera.
+**Findings / 发现**: Among 14 newly reconstructed draft genomes assigned to the VGIX01 lineage, ten came from Haima, three from Makran and one from Guaymas Basin; 16 additional public genomes broadened the comparison.
 
-Effluviviacota 基因组编码碳水化合物／肽发酵利用及候选胞外电子传递系统，不同属间存在差异。
+新重建且归于 VGIX01 谱系的 14 个基因组草图中，10 个来自海马、3 个来自马克兰、1 个来自瓜伊马斯盆地；另纳入 16 个公开基因组作比较。
 
-**Citation limits / 引用边界**: Incomplete MAGs and annotation cannot establish growth substrates, electron acceptors or actual in situ reaction rates.
+**Citation limits / 引用边界**: Draft genomes and database searches are subject to completeness and sampling bias; inferred metabolic potential does not demonstrate in situ fermentation, hydrogen turnover or methane conversion.
 
-不完整 MAG 与功能注释不能确定实际生长底物、电子受体或原位反应速率。
+基因组草图与数据库检索受完整度和采样偏差影响；代谢潜力推断不等于证实原位发酵、氢周转或甲烷转化。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sediment collection and Metagenomic processing; Results, Genomic reconstruction and collection of VGIX01, Table S2 and Figure S2.
 
-摘要：研究设计与主要结果。
+材料与方法：沉积物采集与宏基因组处理；结果：VGIX01 基因组重建与汇集，补表 S2 与补图 S2。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/38980039) · `src:scs-effluviviacota-seep-genomes`
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11323493/) · `src:scs-effluviviacota-seep-genomes`
+
+Data accessions / 数据登录号：PRJNA1050653
 
 ## Hwangdonia lutea sp. nov., isolated from the Haima cold seep, South China Sea
 
@@ -6028,6 +6072,50 @@ Evidence locator / 证据位置：Materials and methods, Sample collection, Figu
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1199853/full) · `src:scs-haima-faunal-cs-cycling`
 
+## Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota
+
+海马冷泉沉积物扩增子测序技术重复对多样性估计的影响
+
+Kong, J., Feng, J., Sun, L., & Zhang, S. (2023). Evaluating the reproducibility of amplicon sequencing data derived from deep-sea cold seep sediment-associated microbiota. *Microbiology Spectrum, 11*(3), Article e04048-22. https://doi.org/10.1128/spectrum.04048-22
+
+**Design / 研究设计**: Used parallel DNA extraction and 16S sequencing replicates, then compared occurrence, abundance and diversity metrics across OTU and ASV workflows.
+
+用平行 DNA 提取与 16S 测序技术重复，比对 OTU 和 ASV 工作流程中的出现、丰度及多样性指标。
+
+**Sampling scope / 采样范围**: Five sediment cores from five Haima stations, northern South China Sea, at 1,366–1,483 m water depth.
+
+南海北部海马冷泉五个站位的五根沉积物岩芯，水深 1,366—1,483 米。
+
+**Time / 时间**: 20–21 May 2021 sediment core collection.
+
+2021 年 5 月 20—21 日采集沉积物岩芯。
+
+**Methods / 方法**: Marker-gene amplicon sequencing
+
+标记基因扩增子测序
+
+**Measured or derived / 测量或推导指标**: Occurrence-weighted and abundance-weighted OTU and ASV overlap
+
+基于出现与基于丰度的 OTU 和 ASV 重叠率
+
+**Findings / 发现**: For pairs of technical replicates, mean OTU overlap was 35.98% by occurrence but 84.88% when taking sequence abundance into account. The study shows why low-abundance detection can be less reproducible than dominant composition.
+
+两份技术重复间的 OTU 平均重叠率按出现记录为 35.98%，纳入序列丰度则为 84.88%。这说明低丰度类群的检出可能比优势组成更难复现。
+
+**Citation limits / 引用边界**: Technical repeats do not increase the number of independent sites or cores, and 16S reads do not measure cell numbers or activity.
+
+技术重复并不增加独立站位或岩芯数量；16S 序列也不能测定细胞数或活性。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and Methods, Collection and processing of deep-sea sediments and Statistical analyses; Results, Occurrence-based and abundance-based overlaps, Figure 1A and Table S5.
+
+材料与方法：深海沉积物采集处理、统计分析；结果：基于出现与丰度的重叠，图 1A 及补表 S5。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10269476/) · `src:scs-haima-amplicon-replicate-diversity`
+
+Data accessions / 数据登录号：PRJNA845826
+
 ## Evolutionary ecology of microbial populations inhabiting deep sea sediments associated with cold seeps
 
 冷泉相关深海沉积物中微生物种群的进化生态
@@ -6202,17 +6290,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Zhang, T., He, W., Liang, Q., Zheng, F., Xiao, X., Zeng, Z., Zhou, J., Yao, W., Chen, H., Zhu, Y., Zhao, J., Zheng, Y., & Zhang, C. (2023). Lipidomic diversity and proxy implications of archaea from cold seep sediments of the South China Sea. *Frontiers in Microbiology, 14*, Article 1241958. https://doi.org/10.3389/fmicb.2023.1241958
 
-**Design / 研究设计**: Pair 16S profiles with 55 core/intact-polar lipid types and porewater carbon chemistry.
+**Design / 研究设计**: Paired sediment chemistry and 16S archaeal profiles with core and intact polar lipid measurements across depth intervals.
 
-结合 16S 组成、55 种核心／完整极性脂质及孔隙水碳化学。
+沿深度区间将沉积物地球化学、16S 古菌图谱与核心脂质、完整极性脂质测定相结合。
 
-**Sampling scope / 采样范围**: SCS sediments differing in methane supply.
+**Sampling scope / 采样范围**: Three sediment cores from contrasting seepage settings in the northern Qiongdongnan Basin, with sediment profiles ROV01–ROV03.
 
-甲烷供应不同的南海沉积物。
+南海琼东南盆地北部不同渗漏背景下的三根沉积物岩芯，剖面 ROV01—ROV03。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: 2020 cruises HYDZ6-202002 and HYDZ6-202005.
 
-所核查摘要未说明采样日期。
+2020 年 HYDZ6-202002 与 HYDZ6-202005 航次。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
@@ -6222,21 +6310,23 @@ Zhang, T., He, W., Liang, Q., Zheng, F., Xiao, X., Zeng, Z., Zhou, J., Yao, W., 
 
 古菌脂质与甲烷指数
 
-**Findings / 发现**: Lipid inventories and archaeal communities differed with seepage; intact-polar lipid indices correlated with ANME distributions and methane-related geochemistry.
+**Findings / 发现**: In ROV01, the intact-polar-lipid methane index stayed above 0.85 and peaked at 30–40 cm below seafloor; the maximum ANME sequence proportion in that core was 97.57%.
 
-脂质组成和古菌群落随渗漏条件变化；完整极性脂质指数与 ANME 分布及甲烷相关地球化学有关。
+在 ROV01 岩芯中，完整极性脂质甲烷指数高于 0.85，在海底下 30—40 厘米处达到峰值；该岩芯 ANME 序列的最高比例为 97.57%。
 
-**Citation limits / 引用边界**: Lipid preservation and multiple producers complicate attribution; proxy indices are not direct ANME activity measurements.
+**Citation limits / 引用边界**: A three-core biomarker comparison. Neither lipid ratios nor archaeal read proportions are methane oxidation rates, and lipid source attribution remains conditional.
 
-脂质保存及多来源生产增加归因难度；代理指数并非 ANME 活性的直接测量。
+这是三根岩芯的生物标志物比较；脂质比值和古菌序列比例均不是甲烷氧化速率，脂质来源归属仍有所限定。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods, Sample collection and physicochemical analyses and Lipid extraction and UPLC-MS analyses; Results, Figures 5D and 6A and Tables S4–S5.
 
-摘要：研究设计与主要结果。
+方法：样品采集与理化分析、脂质提取与 UPLC–MS；结果：图 5D、6A 及补表 S4—S5。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/37954235) · `src:scs-archaeal-lipidome-seeps`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1241958/full) · `src:scs-archaeal-lipidome-seeps`
+
+Data accessions / 数据登录号：PRJNA985914
 
 ## Lipids and Terpenoids from the Deep-Sea Fungus Trichoderma lixii R22 and Their Antagonism against Two Wheat Pathogens
 
@@ -6414,17 +6504,17 @@ Evidence locator / 证据位置：Abstract
 
 Liang, J., Feng, J.-C., Kong, J., Huang, Y., Zhang, H., Zhong, S., Tang, L., & Zhang, S. (2023). Microbial communities and mineral assemblages in sediments from various habitats at the Haima cold seep, South China Sea. *Frontiers in Marine Science, 10*, Article 1254450. https://doi.org/10.3389/fmars.2023.1254450
 
-**Design / 研究设计**: Compare mineral assemblages, bacterial/archaeal profiles and sediment chemistry.
+**Design / 研究设计**: Compared 16S community profiles, sediment geochemistry and minerals across observed habitat types; tested genus-level associations using redundancy analysis.
 
-比较矿物组合、细菌／古菌组成及沉积物化学。
+比较不同实地生境的 16S 群落图谱、沉积物地球化学及矿物，并用冗余分析检验属级关联。
 
-**Sampling scope / 采样范围**: Haima methane-seep, faunal and control sediment habitats.
+**Sampling scope / 采样范围**: Five Haima surface-sediment stations, 1,347–1,420 m water depth, spanning bubble-emitting, non-bubbling faunal and comparison habitats.
 
-海马甲烷渗漏、动物聚集及对照沉积物生境。
+海马冷泉五个表层沉积物站位，水深 1,347—1,420 米，涵盖冒泡渗漏、无冒泡动物群及参考生境。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2020 Haima expedition.
 
-所核查摘要未说明采样日期。
+2020 年 9 月海马冷泉航次。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
@@ -6434,21 +6524,23 @@ Liang, J., Feng, J.-C., Kong, J., Huang, Y., Zhang, H., Zhong, S., Tang, L., & Z
 
 矿物组合与微生物组成
 
-**Findings / 发现**: Seep sediments contained abundant calcite and distinct microbial assemblages; sulfate, calcium and magnesium covaried with minerals and bacteria.
+**Findings / 发现**: Total organic carbon was a significant archaeal-community covariate in the reported permutation analysis (p < .05). Calcium, sulfate, magnesium and calcite were associated with bacterial composition (p < .01).
 
-渗漏沉积物含丰富方解石及不同的微生物组合；硫酸盐、钙、镁与矿物及细菌组成共变。
+在报告的置换分析中，总有机碳是古菌群落的显著协变量（p < .05）；钙、硫酸盐、镁及方解石与细菌组成相关（p < .01）。
 
-**Citation limits / 引用边界**: Mineral–community correlations do not measure mineral precipitation rates or prove a specific microbial precipitation mechanism.
+**Citation limits / 引用边界**: Five spatial samples from one expedition cannot separate geochemistry, habitat and site history; covariation does not establish microbial causation of carbonate formation.
 
-矿物–群落相关性不能测量矿物沉淀速率或证明特定微生物沉淀机制。
+一次航次的五份空间样品不能区分地球化学、生境与站位历史效应；协变不能证明微生物导致碳酸盐形成。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods §§2.1–2.5; Results §3.3, Figure 6 and Supplementary Table 1.
 
-摘要：研究设计与主要结果。
+方法第 2.1—2.5 节；结果第 3.3 节，图 6 与补表 1。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2023.1254450) · `src:scs-haima-minerals-microbes`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1254450/full) · `src:scs-haima-minerals-microbes`
+
+Data accessions / 数据登录号：PRJNA973956
 
 ## Molecular evidence for the production of labile, sulfur-bearing dissolved organic matter in the seep sediments of the South China Sea
 
@@ -6626,17 +6718,17 @@ Evidence locator / 证据位置：Materials and methods §§2.1, 2.3–2.5; Resu
 
 Chen, Y., Lyu, Y., Zhang, J., Li, Q., Lyu, L., Zhou, Y., Kong, J., Zeng, X., Zhang, S., & Li, J. (2023). Riddles of lost city: Chemotrophic prokaryotes drives carbon, sulfur, and nitrogen cycling at an extinct cold seep, South China Sea. *Microbiology Spectrum, 11*(1), Article e03338-22. https://doi.org/10.1128/spectrum.03338-22
 
-**Design / 研究设计**: Compare prokaryotic diversity, association networks and inferred metabolic pathways.
+**Design / 研究设计**: Compared full-length bacterial and archaeal 16S profiles and selected sediment metagenomes across seep habitat states.
 
-比较原核多样性、关联网络及推断代谢途径。
+对比不同渗漏状态下的细菌与古菌全长 16S 图谱，并分析部分沉积物宏基因组。
 
-**Sampling scope / 采样范围**: Extinct Haima sediment with active-seep and non-seep comparisons.
+**Sampling scope / 采样范围**: Haima active, visually extinct and nonseep sites, with sediment push cores and a bottom-water methane comparison.
 
-海马衰亡冷泉沉积物，并与活跃冷泉及非冷泉比较。
+海马的活跃、目视判为停止渗漏和非渗漏站，采集插管沉积物岩芯并对比底层水甲烷。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2020 Haima ROV sampling.
 
-所核查摘要未说明采样日期。
+2020 年 9 月海马号遥控潜水器采样。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics; Ecological network analysis
 
@@ -6646,21 +6738,23 @@ Chen, Y., Lyu, Y., Zhang, J., Li, Q., Lyu, L., Zhou, Y., Kong, J., Zeng, X., Zha
 
 原核多样性与代谢目录
 
-**Findings / 发现**: The extinct seep retained distinctive bacterial assemblages and diverse carbon, nitrogen and sulfur metabolic potential despite cessation of visible seep activity.
+**Findings / 发现**: Archaeal profiles from four extinct-site subsamples were strongly dominated by Methanomicrobia (84.29–98.63% of reads), while two other subsamples clustered closer to nonseep material.
 
-可见渗漏活动停止后，衰亡冷泉仍保留独特细菌组合及多种碳、氮、硫代谢潜力。
+停止渗漏站的四个亚样由 Methanomicrobia 占优势（占序列的 84.29%—98.63%），另两个亚样则聚类至更接近非渗漏材料。
 
-**Citation limits / 引用边界**: Cross-site comparisons do not follow ecosystem decline through time; pathway inventories cannot measure continuing primary production.
+**Citation limits / 引用边界**: One spatial comparison with uneven core structure, not a time series of seep cessation. DNA detection and metabolic annotations do not establish present activity.
 
-跨站位比较未连续追踪生态衰退；途径目录不能测量持续的初级生产。
+这是取芯结构不均衡的空间对比，并非渗漏停止过程的时间序列；DNA 检出与代谢注释不代表当前活性。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sample collection and Prokaryotic diversity analysis; Results, Composition and diversity of archaea and bacteria, Figures 1–2 and Table S1.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集及原核多样性分析；结果：古菌与细菌的组成和多样性，图 1—2 和补表 S1。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/36511717) · `src:scs-extinct-haima-metabolism`
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9927161/) · `src:scs-extinct-haima-metabolism`
+
+Data accessions / 数据登录号：PRJNA846870, PRJNA847028
 
 ## Seismic monitoring of sub-seafloor fluid processes in the Haima cold seep area using an Ocean Bottom Seismometer (OBS)
 
@@ -7096,17 +7190,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Jiang, Q., Jing, H., Liu, H., & Du, M. (2022). Biogeographic distributions of microbial communities associated with anaerobic methane oxidation in the surface sediments of deep-sea cold seeps in the South China Sea. *Frontiers in Microbiology, 13*, Article 1060206. https://doi.org/10.3389/fmicb.2022.1060206
 
-**Design / 研究设计**: Compare 16S profiles, methane/sulfate-cycle marker abundance and phylogeny with geochemistry.
+**Design / 研究设计**: Combined geochemistry with 16S and functional-gene profiles from push-core sediments, comparing methane- and sulfur-cycling marker assemblages among regions.
 
-结合地球化学比较 16S 组成、甲烷／硫酸盐循环标记丰度及系统发育。
+将插管沉积物地球化学与 16S 及功能基因图谱结合，比较甲烷和硫循环标记群落的区域差异。
 
-**Sampling scope / 采样范围**: 0–4 cm surface sediments at Site F, Haima and the Xisha trough.
+**Sampling scope / 采样范围**: Nine surface-sediment stations (approximately 0–4 cm) at Haima, Site F and Xisha Trough; the trough is the comparison, not a third seep in this design.
 
-F 站位、海马与西沙海槽 0–4 cm 表层沉积物。
+海马、F 站及西沙海槽九个表层沉积物站（约 0—4 厘米）；该设计中海槽是对比区，而非第三处冷泉。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: June 2018, R/V Tan Suo Yi Hao cruise TS07, with the crewed submersible Shenhai Yongshi.
 
-所核查摘要未说明采样日期。
+2018 年 6 月探索一号 TS07 航次，由深海勇士号载人潜水器协助采样。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Phylogenetic analysis; Porewater and water geochemistry
 
@@ -7116,21 +7210,23 @@ F 站位、海马与西沙海槽 0–4 cm 表层沉积物。
 
 功能标记拷贝数与基因型
 
-**Findings / 发现**: Sites formed distinct microbial clusters; cold-seep sediments had more functional-marker copies, while NC10 relative abundance was higher in the trough.
+**Findings / 发现**: ANME-2d accounted for 23.3% of mcrA reads at Haima and 42.4% at Site F, compared with 4.1% in Xisha Trough in the reported regional comparison.
 
-站位形成不同微生物簇；冷泉沉积物功能标记拷贝较多，而海槽 NC10 相对丰度较高。
+在报告的区域对比中，ANME-2d 占海马 mcrA 序列的 23.3%、F 站的 42.4%，西沙海槽则为 4.1%。
 
-**Citation limits / 引用边界**: Marker similarity to known DAMO organisms cannot quantify nitrate/nitrite-dependent methane oxidation or identify its actual contribution.
+**Citation limits / 引用边界**: Marker proportions describe the amplified genes and are not cell counts, activity or anaerobic methane oxidation rates.
 
-与已知 DAMO 生物的标记相似性不能量化硝酸盐／亚硝酸盐依赖甲烷氧化或其实际贡献。
+标记比例描述扩增得到的基因，不是细胞计数、活性或甲烷厌氧氧化速率。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods §§2.1 and 2.3–2.5; Results §3.5, Figure 4A and Table S2.
 
-摘要：研究设计与主要结果。
+方法第 2.1、2.3—2.5 节；结果第 3.5 节，图 4A 和补表 S2。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/36620029) · `src:scs-scs-aom-biogeography`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.1060206/full) · `src:scs-scs-aom-biogeography`
+
+Data accessions / 数据登录号：PRJNA855055, PRJNA855057, PRJNA855285, PRJNA855280
 
 ## Community Characteristics and Genetic Diversity of Macrobenthos in Haima Cold Seep
 
@@ -7568,41 +7664,43 @@ Data accessions / 数据登录号：PRJNA707313
 
 Liu, S., Yu, S., Lu, X., Yang, H., Li, Y., Xu, X., Lu, H., & Fang, Y. (2022). Microbial communities associated with thermogenic gas hydrate-bearing marine sediments in Qiongdongnan Basin, South China Sea. *Frontiers in Microbiology, 13*, Article 1032851. https://doi.org/10.3389/fmicb.2022.1032851
 
-**Design / 研究设计**: Pair 16S amplicons and molecular/geochemical measurements across hydrate occurrences.
+**Design / 研究设计**: Combined 16S community profiles and quantitative gene measurements with carbonate isotopes, sediment properties and hydrate zonation.
 
-结合 16S 扩增子及分子／地球化学测量，比较不同水合物赋存层。
+将 16S 群落和基因定量与碳酸盐同位素、沉积物性质及水合物分带相结合。
 
-**Sampling scope / 采样范围**: Qiongdongnan core spanning hydrate-bearing and hydrate-free layers.
+**Sampling scope / 采样范围**: One borehole, W01, above a gas chimney in the Qiongdongnan Basin; sediment intervals span hydrate-bearing and deeper hydrate-free layers.
 
-琼东南包含含水合物及无水合物层的岩芯。
+琼东南盆地气烟囱上方的 W01 单孔；沉积区间包括含水合物层段和更深的无水合物层段。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: GMGS6 drilling expedition, 2019.
 
-所核查摘要未说明采样日期。
+2019 年 GMGS6 钻探航次。
 
-**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
+**Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Quantitative PCR
 
-标记基因扩增子测序；孔隙水与水体地球化学
+标记基因扩增子测序；孔隙水与水体地球化学；定量 PCR
 
 **Measured or derived / 测量或推导指标**: microbial abundance and hydrate zonation
 
 微生物丰度与水合物分层
 
-**Findings / 发现**: Hydrate-bearing layers had higher microbial abundance but lower diversity, and archaeal composition changed sharply along the core.
+**Findings / 发现**: Bathyarchaeota represented 72.4% and 55.8% of archaeal reads at 19 and 20 m below seafloor in two organic-rich, hydrate-associated samples, whereas the deeper hydrate-free samples were dominated by Thaumarchaeota.
 
-含水合物层微生物丰度较高而多样性较低，古菌组成沿岩芯明显变化。
+在海底下 19 和 20 米两个有机质丰富的含水合物样品中，Bathyarchaeota 分别占古菌序列的 72.4% 和 55.8%；更深的无水合物样品以 Thaumarchaeota 为主。
 
-**Citation limits / 引用边界**: Hydrate occurrence covaries with sediment properties; functional roles inferred from taxonomy require direct tests.
+**Citation limits / 引用边界**: Depth, organic matter, texture and hydrate occurrence covary within one core; taxonomic changes do not demonstrate hydrate-driven metabolism or in situ rates.
 
-水合物赋存与沉积物性质共同变化；从分类推断的功能需直接检验。
+在单根岩芯中，深度、有机质、沉积物质地和水合物赋存共变；分类组成变化不能证实水合物驱动代谢或确定原位速率。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Site description and sample collection; Results, Archaeal community, Figure 4A right panel.
 
-摘要：研究设计与主要结果。
+材料与方法：站点说明及采样；结果：古菌群落，图 4A 右图。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/36386663) · `src:scs-qiongdongnan-thermogenic-hydrates`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.1032851/full) · `src:scs-qiongdongnan-thermogenic-hydrates`
+
+Data accessions / 数据登录号：PRJCA011124
 
 ## New Cytochalasin Derivatives from Deep‐Sea Cold Seep‐Derived Endozoic Fungus Curvularia verruculosa CS‐129
 
@@ -8160,17 +8258,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Wang, Y., Li, W., Li, Q., Zhou, Y., Gao, Z., & Feng, D. (2021). Deep-sea carbonates are a reservoir of fossil microbes previously inhabiting cold seeps. *Frontiers in Marine Science, 8*, Article 698945. https://doi.org/10.3389/fmars.2021.698945
 
-**Design / 研究设计**: Extract carbonate metagenomes, reconstruct marker profiles and recover ten dominant prokaryotic genomes.
+**Design / 研究设计**: Compared 16S gene reads and shotgun metagenomes from carbonate samples; compared community composition with existing sediment data.
 
-提取碳酸盐宏基因组，重建标记组成并获得十个优势原核基因组。
+比较碳酸盐样品的 16S 基因序列及鸟枪法宏基因组，并与已有沉积物数据对比群落组成。
 
-**Sampling scope / 采样范围**: SCS and Gulf of Mexico seep carbonates.
+**Sampling scope / 采样范围**: Seep carbonate from Site F in the northern South China Sea and from Green Canyon and Alaminos Canyon in the Gulf of Mexico; previously published Site F sediments used for comparison.
 
-南海与墨西哥湾冷泉碳酸盐。
+比较南海北部 F 站及墨西哥湾 Green Canyon、Alaminos Canyon 的冷泉碳酸盐，并以既往发表的 F 站沉积物作对照。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Site F carbonates collected by Jiaolong in June 2013; Gulf of Mexico samples were collected during separate earlier surveys.
 
-所核查摘要未说明采样日期。
+F 站碳酸盐于 2013 年 6 月由蛟龙号采集；墨西哥湾样品来自更早的独立调查。
 
 **Methods / 方法**: Shotgun metagenomics; Genome-resolved metagenomic analysis
 
@@ -8180,21 +8278,23 @@ Wang, Y., Li, W., Li, Q., Zhou, Y., Gao, Z., & Feng, D. (2021). Deep-sea carbona
 
 碳酸盐 DNA 组成与重建基因组
 
-**Findings / 发现**: Carbonates preserved ANME and aerobic ammonia-oxidizer signals with community composition distinct from sediment; degradation differed among samples.
+**Findings / 发现**: At genus level the previously sampled active Site F sediment clustered separately from the carbonate samples in the Bray–Curtis ordination. Carbonate profiles included abundant Firmicutes, Proteobacteria and Euryarchaeota.
 
-碳酸盐保存了 ANME 及好氧氨氧化古菌信号，群落组成不同于沉积物，样品间降解程度不同。
+在属级 Bray–Curtis 排序中，先前采集的 F 站活跃渗漏沉积物与碳酸盐样品分离；碳酸盐序列中厚壁菌门、变形菌门和广古菌门较丰富。
 
-**Citation limits / 引用边界**: Preserved DNA and genomes do not establish viable cells or current microbial activity in the carbonate.
+**Citation limits / 引用边界**: Carbonate ages are substrate ages, not ages of detected DNA or cells. Distinct sample types and campaigns prevent a direct causal or contemporaneous comparison.
 
-保存的 DNA 和基因组不能证明碳酸盐中存在活细胞或当前微生物活性。
+碳酸盐年龄是基质年龄，而非检出 DNA 或细胞的年龄；样品类型及航次不同，不能作因果或同期比较。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sampling and DNA Extraction; Results and Discussion, Figures 2–3 and Metagenome-Centric Analysis.
 
-摘要：研究设计与主要结果。
+材料与方法：采样及 DNA 提取；结果与讨论：图 2—3 及以宏基因组为中心的分析。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2021.698945) · `src:scs-carbonate-fossil-microbial-genomes`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.698945/full) · `src:scs-carbonate-fossil-microbial-genomes`
+
+Data accessions / 数据登录号：PRJNA723199
 
 ## Depth profiles of geochemical features, geochemical activities and biodiversity of microbial communities in marine sediments from the Shenhu area, the northern South China Sea
 

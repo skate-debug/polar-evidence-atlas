@@ -61,19 +61,30 @@ def load_batches():
     return packets, {doi: row for doi, row in holds.items() if doi not in packets}
 
 
-def regional_followup(doi, row, record, candidate, library_fields):
-    """Admit an inspected regional supplement missed by the broad field search."""
+def editorial_followup(doi, row, record, candidate, library_fields):
+    """Admit a source-reviewed supplement missed by the broad field search."""
     first = row.get("first_publication_date")
-    require(candidate and candidate["publication_stage"] == "journal_record"
-            and first and candidate["publication_date"] == first
-            and row.get("date_evidence_url", "").startswith("https://"), "No checked regional candidate or date: " + doi)
+    require(first and row.get("date_evidence_url", "").startswith("https://"),
+            "An editorial supplement needs a checked publisher date: " + doi)
+    if candidate:
+        require(candidate["publication_stage"] == "journal_record" and candidate["publication_date"] == first,
+                "No matching date in the regional inventory: " + doi)
+        provenance = "regional inventory"
+    else:
+        online = (record.get("published-online") or record.get("published") or {}).get("date-parts", [[]])[0]
+        published = date.fromisoformat(first)
+        require(row.get("publisher_supplement") is True and row.get("collection", "polar") == "polar"
+                and online == [published.year, published.month, published.day],
+                "Publisher supplement lacks matching, day-precise DOI metadata: " + doi)
+        candidate = {}
+        provenance = "publisher and DOI record"
     fields = {}
     for fid in row["fields"]:
         window = library_fields[fid]
         when = date_class(first, date.fromisoformat(window["since"]), date.fromisoformat(window["until"]))
         require(when == "recent", "Supplement is outside the library window: " + doi)
         fields[fid] = {"tier": "recent", "basis": "editorial", "queries": [], "facets": [],
-                       "provenance": ["explicit supplement", "regional inventory"]}
+                       "provenance": ["explicit supplement", provenance]}
     authors = [[a.get("family", ""), a.get("given") or a.get("literal", "")] for a in record["author"]]
     return {"doi": doi, "title": one(record["title"]), "year": int(bibliographic_date_parts(record)[0]),
             "publication_date": first, "publication_date_precision": "day",
@@ -136,7 +147,9 @@ def materialize(library, packets):
             continue
         regional = seep_candidates.get(row.get("collection"), {}).get(doi)
         journal = candidates.get(doi) or regional
-        require(journal and journal["publication_stage"] == "journal_record", "No journal candidate: " + doi)
+        require((journal and journal["publication_stage"] == "journal_record")
+                or (not journal and row.get("publisher_supplement") is True and row.get("collection", "polar") == "polar"),
+                "No journal candidate or explicit polar publisher supplement: " + doi)
         require(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", row["slug"]) and sid not in source_ids, "Invalid or duplicate slug: " + doi)
         require(all(pair(row.get(k)) for k in PAIR_FIELDS), "Need bilingual scope, design and limits: " + doi)
         require(row["access"] in FULL_TEXT and row["evidence_url"].startswith("https://"), "Need inspected primary full-text passages: " + doi)
@@ -150,7 +163,7 @@ def materialize(library, packets):
         if not record:
             # This fallback is reserved for a dated publisher-text review of a
             # journal DOI previously resolved in the field discovery run.
-            require(row["access"] == "publisher_full_text_extracts" and journal.get("crossref_resolved"),
+            require(row["access"] == "publisher_full_text_extracts" and journal and journal.get("crossref_resolved"),
                     "Resolve journal metadata first: " + doi)
             if discovery_metadata is None:
                 snapshot_date = date.fromisoformat(library["as_of"]).isoformat()
@@ -182,7 +195,7 @@ def materialize(library, packets):
         expected |= set(joined)
         require(expected and expected == set(row["fields"]), "Reviewed field classification does not match domains/collection: " + doi)
         if doi not in candidates:
-            candidates[doi] = regional_followup(doi, row, record, regional, library_fields)
+            candidates[doi] = editorial_followup(doi, row, record, regional, library_fields)
         tags = {k: row[k] for k in ("compartments", "topics", "sites")} if joined else {}
         for k, values in tags.items():
             require(values and set(values) <= {x["id"] for x in taxonomy[k]}, f"Invalid {k}: {doi}")

@@ -41504,6 +41504,141 @@
       "relation": {},
       "article-number": "e03338-22"
     },
+    "10.1128/spectrum.04048-22": {
+      "publisher": "American Society for Microbiology",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                15
+              ]
+            ],
+            "date-time": "2023-06-15T00:00:00Z",
+            "timestamp": 1686787200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                15
+              ]
+            ],
+            "date-time": "2023-06-15T00:00:00Z",
+            "timestamp": 1686787200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            15
+          ]
+        ]
+      },
+      "DOI": "10.1128/spectrum.04048-22",
+      "type": "journal-article",
+      "title": [
+        "Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota"
+      ],
+      "volume": "11",
+      "author": [
+        {
+          "given": "Jie",
+          "family": "Kong",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangdong, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jingchun",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangdong University of Technology, Guangzhou, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Liwei",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Guangdong University of Technology, Guangzhou, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Si",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Guangdong, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Microbiology Spectrum"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            15
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1128/spectrum.04048-22",
+      "relation": {},
+      "article-number": "e04048-22"
+    },
     "10.1128/spectrum.05337-22": {
       "publisher": "American Society for Microbiology",
       "issue": "2",
@@ -49284,6 +49419,163 @@
         ]
       },
       "article-number": "1254450"
+    },
+    "10.3389/fmars.2023.1294736": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                9
+              ]
+            ],
+            "date-time": "2024-01-09T00:00:00Z",
+            "timestamp": 1704758400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2023.1294736",
+      "type": "journal-article",
+      "title": "Comparative proteomic analysis of cold seep clam Archivesica marissinica and shallow water shellfish Ruditapes philippinarum provides insights into the adaptation mechanisms of deep-sea mollusks",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Xue",
+          "family": "Kong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sunan",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ning",
+          "family": "Mao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuefeng",
+          "family": "Cai",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanan",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sunan",
+          "family": "Xia",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haibin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Shen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            9
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2023.1294736",
+      "relation": {},
+      "article-number": "1294736"
     },
     "10.3389/fmars.2024.1451624": {
       "publisher": "Frontiers Media SA",

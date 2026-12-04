@@ -167,6 +167,11 @@ sample are distinct; add verified regional supplements to the relevant
 inventory before materializing a new regional record. A regional supplement
 missed by the broad field search must name its precise first-publication date
 and primary date evidence; the same date must appear in the regional inventory.
+For a fully inspected polar paper missed by the search, set
+`publisher_supplement: true` and provide its day-precise first-publication date
+and publisher link. The independent DOI record must confirm that date; use
+`scripts/inspect_cold_seep_sources.py --metadata <DOI>` to cache the citation
+before materializing. The review, not the DOI deposit, supports the findings.
 The packet stores only
 bilingual paraphrases, claim locators, and limits, never full text. Held and
 preprint records stay out of evidence counts. For the reviewed DOI, the atlas

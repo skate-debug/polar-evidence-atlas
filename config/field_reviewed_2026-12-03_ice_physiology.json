@@ -1,0 +1,119 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1093/ismeco/ycad010",
+      "slug": "svalbard-bottom-ice-diatom-light-molecules",
+      "title_zh": "斯瓦尔巴底层海冰硅藻的单细胞生化组成与透射光",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:svalbard"],
+      "habitats": ["habitat:sea-ice","habitat:bottom-sea-ice"],
+      "methods": ["method:microscopy","method:metabolomics"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10848308/",
+      "type": ["Landfast ice cores along a natural light gradient","沿自然光梯度采集的固定冰冰芯"],
+      "scope": ["The bottom 3 cm of six landfast-ice coring sites: five in Van Mijenfjorden and one in Tempelfjorden, Svalbard.","斯瓦尔巴 Van Mijenfjorden 五个站和 Tempelfjorden 一个站的固定冰冰芯底部 3 厘米。"],
+      "time": ["30 April 2021 at Tempelfjorden and 4–5 May 2021 at Van Mijenfjorden.","Tempelfjorden 于 2021 年 4 月 30 日调查，Van Mijenfjorden 于同年 5 月 4—5 日调查。"],
+      "design": ["Compared infrared microspectroscopy of five diatom groups from melted core bottoms with light transmitted through the overlying snow and ice. Core pairs were pooled within sites.","将融化冰芯底部五类硅藻的红外显微光谱与上覆雪冰的透射光对照；站内两两合并冰芯。"],
+      "use": ["Use for cell-level variation along a directly sampled bottom-ice light gradient, as distinct from under-ice seawater surveys.","可用于引用直接采样底冰的光梯度及单细胞差异；与冰下海水调查区分。"],
+      "limit": ["A field gradient is not a controlled manipulation of light, and spectral bands estimate relative composition, not compound fluxes or a universal light threshold.","野外梯度不是控光实验；光谱峰反映相对组成，不是化合物通量或普遍的光照阈值。"],
+      "taxa": ["taxon:diatoms"],
+      "accessions": ["10.6084/m9.figshare.24629718"],
+      "findings": [
+        {"id":"storage-compounds-light","object":"taxon:diatoms","evidence":"reported","statement":["Lipid and carbohydrate bands generally rose as transmitted photosynthetically active radiation increased to about 15% of surface irradiance. At the brighter site responses flattened or declined except in Navicula spp.","随透射光合有效辐射升至表面辐照约 15%，脂类和碳水化合物谱带通常增强。更明亮的站位中，除舟形藻属外响应趋平或降低。"],"basis":["Normalized single-cell spectral peaks from five diatom groups at sites with naturally different snow and ice cover.","不同天然雪冰覆盖站位中五类硅藻的归一化单细胞光谱峰。"],"locator":["Methods, Study area and Sample collection; Results, Species-specific biomolecular composition, Figure 4.","方法：研究区及样品采集；结果：类群特异的生化组成，图 4。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiae059",
+      "slug": "svalbard-fjord-marker-depth-contrast",
+      "title_zh": "斯瓦尔巴四个峡湾滤膜标记群落的水层差异",
+      "fields": ["arctic-prokaryotes","polar-eukaryotes"],
+      "domains": ["Arctic prokaryotes","Polar eukaryotes"],
+      "poles": ["Arctic"],
+      "regions": ["region:svalbard"],
+      "habitats": ["habitat:fjord","habitat:marine-water-column"],
+      "methods": ["method:edna-metabarcoding","method:network-analysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11067963/",
+      "type": ["Depth-resolved summer fjord survey","夏季峡湾水层分辨调查"],
+      "scope": ["Twenty-one discrete seawater samples in Van Mijenfjorden, Van Keulenfjorden, Hornsund and Storfjorden.","在 Van Mijenfjorden、Van Keulenfjorden、Hornsund 和 Storfjorden 采集 21 个离散水深海水样。"],
+      "time": ["August 2019, RV Helmer Hanssen.","2019 年 8 月，Helmer Hanssen 号。"],
+      "design": ["Compared 16S and 18S marker profiles from membrane-filtered seawater with CTD data. The 16S data were reused from the earlier survey deposit.","比较滤膜截留海水的 16S、18S 标记图谱与 CTD 数据；16S 数据复用自早先调查的存档。"],
+      "use": ["An Arctic seawater comparator for depth-stratified membrane samples and for documenting shared raw data among papers.","用于比较北极海水分层滤膜样品，并追踪论文之间共享的原始数据。"],
+      "limit": ["Single summer cruise with uneven depth and fjord replication. Marker proportions and inferred associations are not cell abundance, food transfer or process rates.","仅一次夏季航次，水深与峡湾的重复数不均。标记比例及推断关联不是细胞丰度、食物转移或过程速率。"],
+      "findings": [
+        {"id":"surface-subsurface-ordination","object":"process:community-assembly","evidence":"inferred","statement":["Both the 16S and 18S profiles separated between surface water at 10 m or shallower and subsurface water deeper than 10 m in the authors’ AMOVA (p < .01).","作者的分子方差分析表明，水深不超过 10 米的表层水与超过 10 米的次表层水在 16S 和 18S 图谱上均可区分（p < .01）。"],"basis":["Ordination and permutation-based comparison across depth classes, not an experimental depth effect.","依据水层分组的排序和置换比较，并非深度效应控制试验。"],"locator":["Methods, Description of sample preparation and datasets; Results, Diversity and community composition of 16S and 18S rRNA gene sequences, Figure 2 and main-text discussion of Table S1.","方法：样品准备及数据集；结果：16S 和 18S 序列多样性与群落组成，图 2 及正文对补表 S1 的说明。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-025-10591-0",
+      "slug": "pacific-gateway-plankton-size-response",
+      "title_zh": "北太平洋至北极门户浮游植物粒级对温度和二氧化碳的响应",
+      "fields": ["polar-eukaryotes"],
+      "domains": ["Polar eukaryotes"],
+      "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean","region:northern-bering-sea"],
+      "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:primary-production-assay","method:pigment-analysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365226/",
+      "type": ["Shipboard plankton dilution experiment","船上浮游生物稀释培养试验"],
+      "scope": ["Natural seawater plankton from the northern Bering and Chukchi seas, not melted sea ice.","白令海北部与楚科奇海天然海水浮游生物，并非融冰。"],
+      "time": ["August–September 2017 aboard Mirai and July 2018 aboard Oshoro-Maru.","2017 年 8—9 月 Mirai 号及 2018 年 7 月 Oshoro-Maru 号航次。"],
+      "design": ["Two-point dilution assays tested combinations of temperature and CO₂ while estimating size-specific phytoplankton growth and grazing mortality.","二点稀释培养比较温度和 CO₂ 的不同组合，同时估算粒级特异的浮游植物生长和摄食死亡。"],
+      "use": ["Cite for contrasting responses of operational plankton size classes at the Pacific Arctic gateway.","可引用太平洋北极门户区操作性浮游植物粒级的响应差异。"],
+      "limit": ["A short shipboard experiment under controlled assay conditions; the response depends on the starting assemblage and does not project whole-ocean standing stocks.","短期船上控制条件培养；响应取决于初始群落，不代表全海盆现存量的预测。"],
+      "findings": [
+        {"id":"temperature-by-size","object":"driver:temperature","evidence":"inferred","statement":["At control CO₂, the mean growth-rate sensitivities were 0.123 and 0.097 d⁻¹ °C⁻¹ for larger and smaller fractions, respectively. Higher CO₂ shifted the sensitivities in opposite directions, down for larger and up for smaller phytoplankton.","在对照 CO₂ 下，大、小粒级生长速率的平均温度敏感度分别为 0.123、0.097 d⁻¹ °C⁻¹；较高 CO₂ 使大粒级敏感度降低，小粒级升高。"],"basis":["Growth estimates derived from diluted incubation samples, not a field trend.","基于稀释培养样的生长估计，而非野外趋势。"],"locator":["Materials & methods, treatment and sampling paragraphs; Results & discussion, opening comparisons and Figure 2A.","材料与方法：处理及采样段；结果与讨论开头及图 2A。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiae158",
+      "slug": "rothera-summer-lysis-versus-grazing",
+      "title_zh": "罗瑟拉站不同夏季浮游植物裂解与摄食损失的比较",
+      "fields": ["antarctic-viruses","polar-eukaryotes"],
+      "domains": ["Antarctic viruses","Polar eukaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula","region:rothera-time-series"],
+      "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:flow-cytometry","method:pigment-analysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11879551/",
+      "type": ["Seasonal field comparison with phytoplankton loss assays","季节性现场对比与浮游植物损失测定"],
+      "scope": ["Seawater collected at 15 m at the Rothera Time Series site in Ryder Bay.","莱德湾罗瑟拉时间序列站水深 15 米的海水。"],
+      "time": ["November–February of 2012–2013, 2013–2014 and 2018–2019.","2012—2013、2013—2014 和 2018—2019 年各南半球夏季 11 月至 2 月。"],
+      "design": ["Used size-fraction dilution comparisons and flow-cytometric populations to estimate natural phytoplankton losses assigned to grazing or viral lysis.","以粒级稀释比较及流式细胞术识别的群体估算天然浮游植物中归于摄食或病毒裂解的损失。"],
+      "use": ["Use to compare the relative ecological importance of grazing and modeled or assay-inferred viral losses across sampled summer conditions.","用于比较所采夏季条件下摄食及模型或试验推断的病毒裂解损失的相对重要性。"],
+      "limit": ["Warmer and cooler campaigns differed in community composition and other conditions. Rate partitioning does not identify viruses or isolate temperature causation.","较暖和较冷航季的群落组成与其他条件不同。速率拆分不鉴定病毒，也不能单独归因于温度。"],
+      "processes": ["process:viral-lysis"],
+      "findings": [
+        {"id":"seasonal-loss-partition","object":"process:viral-lysis","evidence":"inferred","statement":["Mean inferred grazing was higher in the warm-period season (0.31 d⁻¹) than in the two cold-period seasons (0.18 and 0.16 d⁻¹); inferred viral lysis did not differ significantly among the seasons.","较暖航季的平均推断摄食速率（0.31 d⁻¹）高于两个较冷航季（0.18 与 0.16 d⁻¹），而推断病毒裂解率在航季间无显著差异。"],"basis":["Incubation-derived loss partition across phytoplankton groups in three summers.","对三个夏季不同浮游植物群体的培养结果拆分损失。"],"locator":["Methods, Study location and sampling and Phytoplankton abundance, growth, and losses; Results, Temperature related trends in viral lysis and grazing rates, Figure 5.","方法：研究站与采样、浮游植物丰度、生长和损失；结果：病毒裂解与摄食速率的温度相关趋势，图 5。"]}
+      ]
+    },
+    {
+      "doi": "10.1007/s00248-025-02583-4",
+      "slug": "mcmurdo-mat-isolate-lipid-variation",
+      "title_zh": "麦克默多冰架干燥微生物席细菌分离株的脂质差异",
+      "fields": ["antarctic-prokaryotes"],
+      "domains": ["Antarctic prokaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:ross-ice-shelf"],
+      "habitats": ["habitat:benthic-microbial-mat"],
+      "methods": ["method:cultivation","method:lipid-biomarker-analysis"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12313772/",
+      "type": ["Laboratory comparison of four mat-derived isolates","四株微生物席来源分离株的实验室对比"],
+      "scope": ["Naturally desiccated mat material collected on the McMurdo Ice Shelf; lipid assays involved four selected isolates.","取自麦克默多冰架的自然干燥微生物席，脂质测定涉及四株选定分离株。"],
+      "time": ["Mat collected in the 1996 austral summer and examined after storage; radiocarbon age refers to the mat material.","1996 年南半球夏季采集微生物席，保存后分析；放射性碳年龄指微生物席材料。"],
+      "design": ["Compared growth and lipid composition of cultured Paenisporosarcina and Arthrobacter isolates under distinct temperatures.","对比 Paenisporosarcina 与 Arthrobacter 培养分离株在不同温度下的生长及脂质组成。"],
+      "use": ["Use for isolate-level variability in Antarctic bacterial lipid signatures and to qualify functional interpretations of community surveys.","可引用南极细菌脂质信号的分离株差异，并对群落调查的功能推断加以限定。"],
+      "limit": ["Four cultured strains do not represent the in situ mat. Dating the organic material does not date the recovered cells or establish uninterrupted survival.","四株培养分离株不代表原位微生物席；有机物定年不能给回收细胞定年，也不能证明连续存活。"],
+      "findings": [
+        {"id":"taxon-and-temperature-lipid-profiles","object":"driver:temperature","evidence":"inferred","statement":["In the lipid profiles of the four isolates, the reported PERMANOVA association was larger for taxonomy (R² = .5259) than for incubation temperature (R² = .1759).","在四株分离株的脂质图谱中，PERMANOVA 报告的分类因素关联量（R² = .5259）高于培养温度（R² = .1759）。"],"basis":["Comparisons of lipid-resolved laboratory samples with uneven tested temperatures across strains.","各菌株测试温度不完全一致的实验室脂质样品对比。"],"locator":["Materials and Methods, Sample Description and Bacterial Isolation and lipid analyses; Results, Bacterial Lipid Composition and Concentration at Different Temperatures, Figure 6 and described Table S3.","材料与方法：样品描述、分离及脂质分析；结果：不同温度的细菌脂质组成与浓度，图 6 及正文所述补表 S3。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

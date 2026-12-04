@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-233 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 233 篇证据档案，核查材料及引用边界见各档案。
+235 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 235 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -141,6 +141,10 @@ Jin, M., Feng, D., Huang, K., Gong, S., Luo, M., Peckmann, J., Wang, X., Hu, Y.,
 Jing, H., Wang, R., Jiang, Q., Zhang, Y., & Peng, X. (2020). Anaerobic methane oxidation coupled to denitrification is an important potential methane sink in deep-sea cold seeps. *Science of The Total Environment, 748*, Article 142459. https://doi.org/10.1016/j.scitotenv.2020.142459
 
 Ke, Z., Huang, H., Chen, D., & Tan, Y. (2024). Trophic relationship between mussels and scale worms under various seepage intensities in the Haima cold seep: Insights from stable isotopes (δ13c and δ15n) and c:n:p stoichiometry. *Deep Sea Research Part I: Oceanographic Research Papers, 206*, Article 104264. https://doi.org/10.1016/j.dsr.2024.104264
+
+Kong, J., Feng, J., Sun, L., & Zhang, S. (2023). Evaluating the reproducibility of amplicon sequencing data derived from deep-sea cold seep sediment-associated microbiota. *Microbiology Spectrum, 11*(3), Article e04048-22. https://doi.org/10.1128/spectrum.04048-22
+
+Kong, X., Wang, W., Chen, S., Mao, N., Cai, Y., Li, Y., Xia, S., Zhang, H., & Shen, X. (2024). Comparative proteomic analysis of cold seep clam *Archivesica marissinica* and shallow water shellfish *Ruditapes philippinarum* provides insights into the adaptation mechanisms of deep-sea mollusks. *Frontiers in Marine Science, 10*, Article 1294736. https://doi.org/10.3389/fmars.2023.1294736
 
 Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern South China Sea during long-term incubations. *Frontiers in Earth Science, 10*, Article 1014976. https://doi.org/10.3389/feart.2022.1014976
 

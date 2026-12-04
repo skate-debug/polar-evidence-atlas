@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:04:34.028029+00:00",
+  "generated_at": "2026-12-04T07:42:48.873699+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -11411,22 +11411,19 @@
       "url": "https://doi.org/10.1126/sciadv.adw4289",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment",
-        "symbiosis",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
         "methane",
         "sulfur",
-        "symbioses",
-        "cultivation",
-        "geochemistry"
+        "cultivation"
       ],
       "sites": [
-        "global-unspecified"
+        "northeast-pacific",
+        "mediterranean"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -21161,14 +21158,13 @@
       "topics": [
         "community",
         "methane",
-        "sulfur",
         "geochemistry"
       ],
       "sites": [
         "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "38946067",
       "pmcid": "",
       "volume": "22",
@@ -25772,6 +25768,45 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-3389-fmars-2023-1269197",
+      "doi": "10.3389/fmars.2023.1269197",
+      "title": "Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry",
+      "publication_date": "2023-10-31",
+      "year": 2023,
+      "authors": [
+        "Luca Fallati",
+        "Giuliana Panieri",
+        "Claudio Argentino",
+        "Andrea Giulia Varzi",
+        "Stefan Bünz",
+        "Alessandra Savini"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmars.2023.1269197",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "methods"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-04T07:42:48.873699+00:00",
+      "last_seen_at": "2026-12-04T07:42:48.873699+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-3389-fmars-2023-1197338",
       "doi": "10.3389/fmars.2023.1197338",
       "title": "Integration of Untargeted Metabolomics and Microbial Community Analyses to Characterize Distinct Deep-Sea Methane Seeps.",
@@ -29976,17 +30011,15 @@
         "sediment"
       ],
       "topics": [
-        "community",
         "genomes",
-        "nitrogen",
-        "carbon",
+        "community",
         "geochemistry"
       ],
       "sites": [
-        "global-comparison"
+        "global-unspecified"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "36991068",
       "pmcid": "PMC10060404",
       "volume": "9",
@@ -33913,7 +33946,6 @@
       "url": "https://doi.org/10.5194/bg-19-3897-2022",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis",
         "sediment"
       ],
       "topics": [

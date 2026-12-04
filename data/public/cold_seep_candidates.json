@@ -17432,6 +17432,7 @@
         "phosphorus"
       ],
       "sites": [
+        "haima",
         "regional",
         "comparative"
       ],
@@ -19946,6 +19947,91 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-3389-fmars-2023-1294736",
+      "doi": "10.3389/fmars.2023.1294736",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Comparative proteomic analysis of cold seep clam Archivesica marissinica and shallow water shellfish Ruditapes philippinarum provides insights into the adaptation mechanisms of deep-sea mollusks",
+      "publication_date": "2024-01-09",
+      "publication_date_precision": "day",
+      "year": 2024,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Xue Kong",
+        "Wei Wang",
+        "Sunan Chen",
+        "Ning Mao",
+        "Yuefeng Cai",
+        "Yanan Li",
+        "Sunan Xia",
+        "Haibin Zhang",
+        "Xin Shen"
+      ],
+      "author_records": [
+        {
+          "firstName": "Xue",
+          "lastName": "Kong"
+        },
+        {
+          "firstName": "Wei",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Sunan",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Ning",
+          "lastName": "Mao"
+        },
+        {
+          "firstName": "Yuefeng",
+          "lastName": "Cai"
+        },
+        {
+          "firstName": "Yanan",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Sunan",
+          "lastName": "Xia"
+        },
+        {
+          "firstName": "Haibin",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Xin",
+          "lastName": "Shen"
+        }
+      ],
+      "journal": "Frontiers in Marine Science",
+      "volume": "10",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fmars.2023.1294736",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methods"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T07:42:48.701594+00:00",
+      "last_seen_at": "2026-12-04T07:42:48.701594+00:00"
+    },
+    {
       "id": "seep-candidate:10-1099-ijsem-0-006256",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -21306,8 +21392,7 @@
       "pmcid": "",
       "url": "https://doi.org/10.3389/fmars.2023.1254450",
       "compartments": [
-        "sediment",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
         "community",
@@ -21572,6 +21657,7 @@
         "phosphorus"
       ],
       "sites": [
+        "qiongdongnan",
         "regional"
       ],
       "priority": "microbial",
@@ -23301,6 +23387,66 @@
       "discovery_source": "Crossref publisher-deposited metadata",
       "first_discovered_at": "2026-10-13T02:55:54.512669+00:00",
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
+    },
+    {
+      "id": "seep-candidate:10-1128-spectrum-04048-22",
+      "doi": "10.1128/spectrum.04048-22",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Evaluating the Reproducibility of Amplicon Sequencing Data Derived from Deep-Sea Cold Seep Sediment-Associated Microbiota",
+      "publication_date": "2023-04-19",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Jie Kong",
+        "Jingchun Feng",
+        "Liwei Sun",
+        "Si Zhang"
+      ],
+      "author_records": [
+        {
+          "firstName": "Jie",
+          "lastName": "Kong"
+        },
+        {
+          "firstName": "Jingchun",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Liwei",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Si",
+          "lastName": "Zhang"
+        }
+      ],
+      "journal": "Microbiology Spectrum",
+      "volume": "11",
+      "issue": "3",
+      "pages": "",
+      "pmid": "37074190",
+      "pmcid": "PMC10269476",
+      "url": "https://doi.org/10.1128/spectrum.04048-22",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methods",
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T07:42:48.701594+00:00",
+      "last_seen_at": "2026-12-04T07:42:48.701594+00:00"
     },
     {
       "id": "seep-candidate:10-1021-acs-est-3c01276",
@@ -33385,6 +33531,7 @@
         "geochemistry"
       ],
       "sites": [
+        "site-f",
         "regional",
         "comparative"
       ],

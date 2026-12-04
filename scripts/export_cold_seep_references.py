@@ -60,7 +60,7 @@ def protected_pattern(term):
 def _sentence_case(raw):
     italic_terms = [one(term) for term in re.findall(r"<(?:i|em)>(.*?)</(?:i|em)>", str(raw or ""), re.S)]
     title = one(raw).lstrip("\ufeff").lstrip()
-    for genus in [*GENERA, "Nitzschia"]:
+    for genus in [*GENERA, "Nitzschia", "Fragilariopsis", "Ruditapes"]:
         # Source-reported binomials and a genus followed by "sp." retain italics.
         italic_terms += re.findall(r"\b" + genus + r" [a-z]{3,}\b(?=\s|[,.]|$)", title)
         if re.search(r"\b" + genus + r"\s+sp\.", title):
@@ -99,6 +99,7 @@ def _sentence_case(raw):
     protected += ["Formosa Ridge", "Ulleung Basin", "South Georgia", "Ross Sea", "Amundsen Sea",
                   "East Antarctic Plateau", "Dry Valleys", "LiDAR", "Bacteroidetes", "Nitzschia"]
     protected += ["Bratina Island", "Disko Bay", "West Antarctic Peninsula", "Transpolar Drift", "Siberian", "Pacific Arctic"]
+    protected += ["Håkon Mosby Mud Volcano", "Ruditapes", "Fragilariopsis"]
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = protected_pattern(term)

@@ -2358,5 +2358,11 @@
     "type": "Habitat",
     "label": "Coastal aerosol and precipitation",
     "description": "Coastal or adjacent inland atmospheric samples and associated precipitation, separate from marine water samples."
+  },
+  {
+    "id": "method:host-proteomics",
+    "type": "Method",
+    "label": "Host proteomics",
+    "description": "Protein identification and abundance comparison in animal tissue; distinct from community metaproteomics."
   }
 ]
