@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 516 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 517 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -388,7 +388,7 @@ Kokarev, V., Zalota, A. K., Zuev, A., Tiunov, A., Kuznetsov, P., Konovalova, O.,
 
 Kong, J., Feng, J., Sun, L., & Zhang, S. (2023). Evaluating the reproducibility of amplicon sequencing data derived from deep-sea cold seep sediment-associated microbiota. *Microbiology Spectrum, 11*(3), Article e04048-22. https://doi.org/10.1128/spectrum.04048-22
 
-Kong, X., Li, Y., & Zhang, H. (2020). Adaptation evolution and bioactivity of galectin from the deep sea vesicomyidae clam Archivesica packardana. *Fish & Shellfish Immunology, 97*, 483–492. https://doi.org/10.1016/j.fsi.2019.12.064
+Kong, X., Li, Y., & Zhang, H. (2020). Adaptation evolution and bioactivity of galectin from the deep sea vesicomyidae clam *Archivesica packardana*. *Fish & Shellfish Immunology, 97*, 483–492. https://doi.org/10.1016/j.fsi.2019.12.064
 
 Kong, X., Liu, H., Li, Y., & Zhang, H. (2018). Two novel short peptidoglycan recognition proteins (pgrps) from the deep sea vesicomyidae clam Archivesica packardana: Identification, recombinant expression and bioactivity. *Frontiers in Physiology, 9*, Article 1476. https://doi.org/10.3389/fphys.2018.01476
 
@@ -442,7 +442,7 @@ Li, J., Feng, J., Wang, P., Zhu, M., Huang, Y., Wu, Y., Fan, J., Hu, J., Dong, X
 
 Li, M., Chen, H., Wang, M., Zhong, Z., Wang, H., Zhou, L., Zhang, H., & Li, C. (2021). A toll-like receptor identified in *Gigantidas platifrons* and its potential role in the immune recognition of endosymbiotic methane oxidation bacteria. *PeerJ, 9*, Article e11282. https://doi.org/10.7717/peerj.11282
 
-Li, M., Chen, H., Wang, M., Zhong, Z., Zhou, L., & Li, C. (2020). Identification and characterization of endosymbiosis-related immune genes in deep-sea mussels Gigantidas platifrons. *Journal of Oceanology and Limnology, 38*(4), 1292–1303. https://doi.org/10.1007/s00343-020-0040-7
+Li, M., Chen, H., Wang, M., Zhong, Z., Zhou, L., & Li, C. (2020). Identification and characterization of endosymbiosis-related immune genes in deep-sea mussels *Gigantidas platifrons*. *Journal of Oceanology and Limnology, 38*(4), 1292–1303. https://doi.org/10.1007/s00343-020-0040-7
 
 Li, Y., Chen, C., Liu, X., Li, M., Yan, G., Zhou, H., Wang, H., Zheng, X., He, X., Liu, S., Qiu, J.-W., Qian, P.-Y., & Sun, J. (2026). A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment. *Nature Communications*. https://doi.org/10.1038/s41467-026-78965-0
 
@@ -488,7 +488,7 @@ Liu, W.-W., Pan, P., & Zhou, N.-Y. (2023). The presence of benzene ring activati
 
 Liu, X., Guo, X., Xue, L., Lu, Z., Wang, J., Liao, J., Liu, L., Chen, Y., Peng, Y., Han, Y., Wu, F., Cheng, R., & Dong, X. (2025). *A global atlas of deep-sea cold seep viruses uncovers extensive genomic novelty and biotechnological potential*. [Preprint]. Preprint server. https://doi.org/10.64898/2025.12.10.692286
 
-Liu, Y.-P., Fang, S.-T., Shi, Z.-Z., Wang, B.-G., Li, X.-N., & Ji, N.-Y. (2020). Phenylhydrazone and quinazoline derivatives from the cold-seep-derived fungus Penicillium oxalicum. *Marine Drugs, 19*(1), Article 9. https://doi.org/10.3390/md19010009
+Liu, Y.-P., Fang, S.-T., Shi, Z.-Z., Wang, B.-G., Li, X.-N., & Ji, N.-Y. (2020). Phenylhydrazone and quinazoline derivatives from the cold-seep-derived fungus *Penicillium oxalicum*. *Marine Drugs, 19*(1), Article 9. https://doi.org/10.3390/md19010009
 
 Liu, Z., Li, M., Yi, Q., Wang, L., & Song, L. (2018). The neuroendocrine-immune regulation in response to environmental stress in marine bivalves. *Frontiers in Physiology, 9*, Article 1456. https://doi.org/10.3389/fphys.2018.01456
 
@@ -512,7 +512,7 @@ MacInnis, J., De Silva, A. O., Lehnherr, I., Muir, D. C. G., St. Pierre, K. A., 
 
 Malakhova, T. V., Budnikov, A. A., Ivanova, I. N., Khurchak, A. I., Khurchak, A. P., & Krasnova, E. A. (2024). Passive acoustic monitoring for seabed bubble flows: Case of shallow methane seeps at laspi bay (Black Sea). *The Journal of the Acoustical Society of America, 156*(6), 4202–4216. https://doi.org/10.1121/10.0034605
 
-Mammone, M., Courcot, L., Hilário, A., & Gaudron, S. M. (2020). Brooding strategy of the Arctic cold seep polychaete Oligobrachia haakonmosbiensis. *Marine Biology, 167*(4), Article 42. https://doi.org/10.1007/s00227-020-3656-4
+Mammone, M., Courcot, L., Hilário, A., & Gaudron, S. M. (2020). Brooding strategy of the Arctic cold seep polychaete *Oligobrachia haakonmosbiensis*. *Marine Biology, 167*(4), Article 42. https://doi.org/10.1007/s00227-020-3656-4
 
 Marlow, J. J., Hoer, D., Jungbluth, S. P., Reynard, L. M., Gartman, A., Chavez, M. S., El-Naggar, M. Y., Tuross, N., Orphan, V. J., & Girguis, P. R. (2021). Carbonate-hosted microbial communities are prolific and pervasive methane oxidizers at geologically diverse marine methane seep sites. *Proceedings of the National Academy of Sciences, 118*(25), Article e2006857118. https://doi.org/10.1073/pnas.2006857118
 
@@ -740,7 +740,7 @@ Sen, A., Duperron, S., Hourdez, S., Piquet, B., Léger, N., Gebruk, A., Le Port,
 
 Sen, A., Sevin, B., Kotliarov, A., Hong, W. L., Szymczycha, B., Diak, M., Lepland, A., & Knies, J. (2026). Life on the edge: Distinctive and diverse communities in the chemotone peripheral to Arctic seeps. *Marine Biology, 173*(7), Article 113. https://doi.org/10.1007/s00227-026-04853-2
 
-Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
+Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep *Oligobrachia siboglinids*. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
 
 Sen, A., Åström, E. K. L., Hong, W.-L., Portnov, A., Waage, M., Serov, P., Carroll, M. L., & Carroll, J. (2018). Geophysical and geochemical controls on the megafaunal community of a High Arctic cold seep. *Biogeosciences, 15*(14), 4533–4559. https://doi.org/10.5194/bg-15-4533-2018
 
@@ -804,7 +804,7 @@ Sun, Y., Sun, J., Yang, Y., Lan, Y., Ip, J. C.-H., Wong, W. C., Kwan, Y. H., Zha
 
 Sun, Y., Wang, M., Cao, L., Seim, I., Zhou, L., Chen, J., Wang, H., Zhong, Z., Chen, H., Fu, L., Li, M., Li, C., & Sun, S. (2023). MOSAiC environment-driven evolution of the deep-sea mussel *Gigantidas platifrons* bacterial endosymbiont. *Microbiome, 11*(1), Article 253. https://doi.org/10.1186/s40168-023-01695-8
 
-Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, Gigantidas platifrons. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
+Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, *Gigantidas platifrons*. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
 
 Sztybor, K., & Rasmussen, T. L. (2017). Late glacial and deglacial palaeoceanographic changes at Vestnesa Ridge, Fram Strait: Methane seep versus non-seep environments. *Palaeogeography, Palaeoclimatology, Palaeoecology, 476*, 77–89. https://doi.org/10.1016/j.palaeo.2017.04.001
 
@@ -874,7 +874,7 @@ Wang, C., Zheng, R., & Sun, C. (2024). Multi-omics analyses provide insights int
 
 Wang, C., Zheng, R., & Sun, C. (2025). *Characterization of deep-sea viruses reveals their unexpected diversity and role in facilitating host metabolism of complex organic matter*. [Preprint]. Preprint server. https://doi.org/10.1101/2025.03.21.644689
 
-Wang, H., Zhang, H., Zhong, Z., Sun, Y., Wang, M., Chen, H., Zhou, L., Cao, L., Lian, C., & Li, C. (2021). Molecular analyses of the gill symbiosis of the bathymodiolin mussel Gigantidas platifrons. *iScience, 24*(1), Article 101894. https://doi.org/10.1016/j.isci.2020.101894
+Wang, H., Zhang, H., Zhong, Z., Sun, Y., Wang, M., Chen, H., Zhou, L., Cao, L., Lian, C., & Li, C. (2021). Molecular analyses of the gill symbiosis of the bathymodiolin mussel *Gigantidas platifrons*. *iScience, 24*(1), Article 101894. https://doi.org/10.1016/j.isci.2020.101894
 
 Wang, Q., Wei, M., Zhang, J., Yue, Y., Wu, N., Geng, L., Sun, C., Zhang, Q., & Wang, J. (2021). Structural characteristics and immune-enhancing activity of an extracellular polysaccharide produced by marine halomonas sp. 2e1. *International Journal of Biological Macromolecules, 183*, 1660–1668. https://doi.org/10.1016/j.ijbiomac.2021.05.143
 
@@ -920,7 +920,7 @@ Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu,
 
 Yakushev, E., Berezina, A., Shakhova, N., Bruggeman, J., Wallhead, P., Staalstrøm, A., Novikov, M., Yakubov, S., Zagovenkova, A., Ardelan, M. V., Bellerby, R., Gustafsson, Ö., & Semiletov, I. (2025). Model based analysis of the methane seeping influence on the acidification in the East Siberian Arctic shelf waters. *Frontiers in Marine Science, 12*, Article 1497616. https://doi.org/10.3389/fmars.2025.1497616
 
-Yan, L.-H., Du, F.-Y., Li, X.-M., Yang, S.-Q., Wang, B.-G., & Li, X. (2023). Antibacterial indole diketopiperazine alkaloids from the deep-sea cold seep-derived fungus Aspergillus chevalieri. *Marine Drugs, 21*(3), Article 195. https://doi.org/10.3390/md21030195
+Yan, L.-H., Du, F.-Y., Li, X.-M., Yang, S.-Q., Wang, B.-G., & Li, X. (2023). Antibacterial indole diketopiperazine alkaloids from the deep-sea cold seep-derived fungus *Aspergillus chevalieri*. *Marine Drugs, 21*(3), Article 195. https://doi.org/10.3390/md21030195
 
 Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 
@@ -941,6 +941,8 @@ Yin, Z., Zheng, R., Li, L., Xi, S., Luan, Z., Sun, C., & Zhang, X. (2023). In si
 Yu, H., Speth, D. R., Connon, S. A., Goudeau, D., Malmstrom, R. R., Woyke, T., & Orphan, V. J. (2022). Community structure and microbial associations in sediment-free methanotrophic enrichment cultures from a marine methane seep. *Applied and Environmental Microbiology, 88*(11), Article e02109-21. https://doi.org/10.1128/aem.02109-21
 
 Yu, H., Susanti, D., McGlynn, S. E., Skennerton, C. T., Chourey, K., Iyer, R., Scheller, S., Tavormina, P. L., Hettich, R. L., Mukhopadhyay, B., & Orphan, V. J. (2018). Comparative genomics and proteomic analysis of assimilatory sulfate reduction pathways in anaerobic methanotrophic archaea. *Frontiers in Microbiology, 9*, Article 2917. https://doi.org/10.3389/fmicb.2018.02917
+
+Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025). Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia. *Science Advances, 11*(34), Article eadw4289. https://doi.org/10.1126/sciadv.adw4289
 
 Yu, J., Wang, M., Liu, B., Yue, X., & Li, C. (2019). Gill symbionts of the cold-seep mussel Bathymodiolus platifrons: Composition, environmental dependency and immune control. *Fish & Shellfish Immunology, 86*, 246–252. https://doi.org/10.1016/j.fsi.2018.11.041
 

@@ -5,7 +5,7 @@ import csv
 import json
 from collections import Counter
 from pathlib import Path
-from curate_field_reviews import load_batches
+from curate_field_reviews import FULL_TEXT, load_batches
 from export_cold_seep_references import reference
 from update_global_cold_seep_candidates import load, export_inventory
 
@@ -17,7 +17,8 @@ def main():
     archive = load("global_cold_seep_archive.json", {"candidates": []})
     metadata = load("global_cold_seep_metadata.json", {"records": {}})["records"]
     reviews = {item["doi"]: item for item in load("global_cold_seep_reviews.json", {"reviews": []})["reviews"]}
-    packets = json.loads((ROOT / "config/global_cold_seep_reviewed.json").read_text())
+    packets = [packet for packet in json.loads((ROOT / "config/global_cold_seep_reviewed.json").read_text())
+               if not packet.get("transferred_to_scs")]
     sources = {item["doi"]: item for item in load("sources.json", [])}
     # Field reviews are original evidence packets too; retain their one DOI
     # source and include them in the international view and APA set.
@@ -47,14 +48,16 @@ def main():
     counts = Counter(reviews.get(item["doi"], {}).get("status", "awaiting_source_review") for item in inventory["candidates"])
     def access_bucket(packet):
         access = packet.get("access", "abstract")
-        if "full_text" in access:
+        if access in FULL_TEXT:
             return "full_text_extracts"
+        if access == "full_text_opening":
+            return "full_text_opening"
         if access == "bibliographic_record":
             return "bibliographic_record"
         return "abstract"
     access = Counter(access_bucket(packet) for packet in packets)
     summary = ["# International seep review queue / 国际冷泉核查队列", "", f"Window: {inventory['since']}–{inventory['until']}. {active_count} active DOI records; {len(packets)} persistent curated comparisons; {len(archive['candidates'])} archived records.", "",
-        f"Access: {access['abstract']} abstract-scoped, {access['bibliographic_record']} bibliographic-record only, {access['full_text_extracts']} inspected full-text passages. / 核查材料：{access['abstract']} 篇限于摘要，{access['bibliographic_record']} 篇仅有经核验书目记录，{access['full_text_extracts']} 篇已核查相关全文段落。", "",
+        f"Access: {access['abstract']} abstract-scoped, {access['bibliographic_record']} bibliographic-record only, {access['full_text_opening']} opening-only, {access['full_text_extracts']} inspected full-text passages. / 核查材料：{access['abstract']} 篇限于摘要，{access['bibliographic_record']} 篇仅有经核验书目记录，{access['full_text_opening']} 篇仅检查开放的正文开头，{access['full_text_extracts']} 篇已核查相关全文段落。", "",
         "Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。", "",
         "| Status / 状态 | Records / 记录数 |", "|---|---:|"]
     summary += [f"| {status} | {count} |" for status, count in sorted(counts.items())]

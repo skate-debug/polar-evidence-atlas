@@ -42,8 +42,6 @@ Brzechffa, C., & Goffredi, S. K. (2021). Contrasting influences on bacterial sym
 
 Carrier, V., Svenning, M. M., Gründger, F., Niemann, H., Dessandier, P.-A., Panieri, G., & Kalenitchenko, D. (2020). The impact of methane on microbial communities at marine Arctic gas hydrate bearing sediment. *Frontiers in Microbiology, 11*, Article 1932. https://doi.org/10.3389/fmicb.2020.01932
 
-Chen, J., Deng, L., Wang, X., Zhong, C., Xia, X., & Liu, H. (2024). Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters. *mSystems, 9*(9), Article e00176-24. https://doi.org/10.1128/msystems.00176-24
-
 Chen, J., Li, Y., Zhong, C., Xu, Z., Lu, G., Jing, H., & Liu, H. (2023). Genomic insights into niche partitioning across sediment depth among anaerobic methane-oxidizing archaea in global methane seeps. *mSystems, 8*(2), Article e01179-22. https://doi.org/10.1128/msystems.01179-22
 
 Chen, Y., Dong, X., Sun, Z., Xu, C., Zhang, X., Qin, S., Geng, W., Cao, H., Zhai, B., Li, X., & Wu, N. (2024). Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments. *Microbiology Spectrum, 12*(6), Article e03490-23. https://doi.org/10.1128/spectrum.03490-23
@@ -238,6 +236,8 @@ Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, 
 
 Schramm, J., Hong, W.-L., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
 
+Schroedl, P., Silverstein, M., DiGregorio, D., Blättler, C. L., Loyd, S., Bradbury, H. J., Edwards, R. L., & Marlow, J. (2024). Carbonate chimneys at the highly productive Point Dume methane seep: Fine‐scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long‐lived methane‐metabolizing habitats. *Geobiology, 22*(4), Article e12608. https://doi.org/10.1111/gbi.12608
+
 Seabrook, S., Law, C. S., Thurber, A. R., Ladroit, Y., Cummings, V., Tait, L., Maurice, A., & Hawes, I. (2025). Antarctic seep emergence and discovery in the shallow coastal environment. *Nature Communications, 16*(1), Article 8740. https://doi.org/10.1038/s41467-025-63404-3
 
 Semler, A. C., & Dekas, A. E. (2025). Unexpected scarcity of ANME archaea in hydrocarbon seeps within Monterey Bay. *Biogeosciences, 22*(2), 385–403. https://doi.org/10.5194/bg-22-385-2025
@@ -248,7 +248,7 @@ Sen, A., Caudan, C., Rodés, N., Chand, S., Hong, W. L., ten Hietbrink, S., Szym
 
 Sen, A., Sevin, B., Kotliarov, A., Hong, W. L., Szymczycha, B., Diak, M., Lepland, A., & Knies, J. (2026). Life on the edge: Distinctive and diverse communities in the chemotone peripheral to Arctic seeps. *Marine Biology, 173*(7), Article 113. https://doi.org/10.1007/s00227-026-04853-2
 
-Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
+Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep *Oligobrachia siboglinids*. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
 
 Serov, P., Andreassen, K., Winsborrow, M., Mattingsdal, R., & Patton, H. (2024). Geological and glaciological controls of 21,700 active methane seeps in the northern Norwegian Barents Sea. *Frontiers in Earth Science, 12*, Article 1404027. https://doi.org/10.3389/feart.2024.1404027
 
@@ -302,8 +302,6 @@ Wallmann, K., Riedel, M., Hong, W. L., Patton, H., Hubbard, A., Pape, T., Hsu, C
 
 Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z., Zhang, Z., Li, B., Chen, L., & Zhang, X. (2026). In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling. *Science Advances, 12*(33), Article eaef5836. https://doi.org/10.1126/sciadv.aef5836
 
-Wang, Y., Gong, L., Dong, D., & Li, X. (2025). Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground. *Environmental Microbiome, 20*(1), Article 122. https://doi.org/10.1186/s40793-025-00777-4
-
 Warkhade, Y., Schaerer, L. G., Bigcraft, I., Hazen, T. C., & Techtmann, S. M. (2025). Diversity and distribution of hydrocarbon-degrading genes in the cold seeps from the Mediterranean and Caspian seas. *Microorganisms, 13*(2), Article 222. https://doi.org/10.3390/microorganisms13020222
 
 Westbrook, G. K., Thatcher, K. E., Rohling, E. J., Piotrowski, A. M., Pälike, H., Osborne, A. H., Nisbet, E. G., Minshull, T. A., Lanoisellé, M., James, R. H., Hühnerbach, V., Green, D., Fisher, R. E., Crocker, A. J., Chabert, A., Bolton, C., Beszczynska‐Möller, A., Berndt, C., & Aquilina, A. (2009). Escape of methane gas from the seabed along the West Spitsbergen continental margin. *Geophysical Research Letters, 36*(15), Article 2009GL039191. https://doi.org/10.1029/2009gl039191
@@ -321,6 +319,8 @@ Yang, S., Lv, Y., Liu, X., Wang, Y., Fan, Q., Yang, Z., Boon, N., Wang, F., Xiao
 Yao, H., Niemann, H., & Panieri, G. (2020). Multi-proxy approach to unravel methane emission history of an Arctic cold seep. *Quaternary Science Reviews, 244*, Article 106490. https://doi.org/10.1016/j.quascirev.2020.106490
 
 Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
+
+Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025). Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia. *Science Advances, 11*(34), Article eadw4289. https://doi.org/10.1126/sciadv.adw4289
 
 Zhang, B., Hu, Y., Peckmann, J., Zhang, D., Chen, L., Feng, D., & Chen, D. (2026). Isotopic signature of organic nitrogen in authigenic carbonates: Implications for dynamic nitrogen cycling at submarine cold seeps. *Journal of Geophysical Research: Oceans, 131*(3), Article e2026JC023988. https://doi.org/10.1029/2026jc023988
 

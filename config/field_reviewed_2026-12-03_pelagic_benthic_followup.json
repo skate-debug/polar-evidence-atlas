@@ -1,0 +1,126 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1186/s40793-025-00663-z", "slug": "palmer-rothera-filter-fractions",
+      "title_zh": "南极半岛西侧帕默与罗瑟拉站滤膜粒级的季节性微生物变化",
+      "fields": ["antarctic-prokaryotes", "polar-eukaryotes"], "domains": ["Antarctic prokaryotes", "Polar eukaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula", "region:rothera-time-series"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing"], "access": "publisher_full_text_extracts", "evidence_url": "https://link.springer.com/article/10.1186/s40793-025-00663-z",
+      "type": ["Two-site seasonal comparison of sequential membrane fractions", "两个站点串联滤膜粒级的季节对比"],
+      "scope": ["Rothera Time Series in Ryder Bay at 15 m and Palmer Station intake at 6 m, on the western Antarctic Peninsula.", "南极半岛西侧：莱德湾罗瑟拉时间序列站水深 15 米，以及帕默站 6 米取水口。"],
+      "time": ["July 2013–April 2014, with uneven sampling frequency across seasons and two sites.", "2013 年 7 月至 2014 年 4 月；两点及不同季节采样频率不一。"],
+      "design": ["Sequences from 32 Rothera and 75 Palmer seawater samples, each separated into sequential 3.0 and 0.2 µm retained fractions; compared bacterial and eukaryotic markers and modeled associations.", "对 32 个罗瑟拉与 75 个帕默海水样品的 3.0 和 0.2 µm 串联截留组分测序，对比细菌与真核标记并估计模型关联。"],
+      "use": ["Cite when explaining why season, station and sequential filter fraction must be recorded before comparing polar seawater samples.", "可用于说明极地海水样品对比前须记录季节、站点与串联滤膜粒级。"],
+      "limit": ["Intake and discrete water samples differ in depth and handling. Statistical network directions are not experimental proof of ecological interactions.", "取水口与分层采水的深度和处理不同；统计网络的方向性不能作为生态互作的实验证明。"],
+      "accessions": ["SRP091049", "PRJNA1128025"],
+      "findings": [
+        {"id": "site-season-diversity", "object": "process:community-assembly", "evidence": "reported",
+         "statement": ["Bacterial and eukaryotic ASV richness was lower in summer across both sites and retention fractions, while ordination showed season- and site-related community differences.", "在两个站点和两类截留组分中，夏季细菌及真核 ASV 丰富度均较低；排序分析显示与季节和站点有关的群落差异。"],
+         "basis": ["Within-study marker richness and ordination, not absolute species or cell counts.", "研究内标记丰富度及排序，不是绝对物种数或细胞数。"],
+         "locator": ["Methods, Study sites, contextual data, sample collection and processing; Results and discussion, Diversity and biogeography of PAL-RATS bacteria and eukaryotes, Figure 3 and discussion of Figure S3.", "方法：研究点、背景数据、采样与处理；结果与讨论：PAL-RATS 细菌和真核生物多样性及生物地理，图 3 及正文对补图 S3 的说明。"]}
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-025-02262-z", "slug": "chile-bay-sponge-metagenome-comparison",
+      "title_zh": "南设得兰群岛海绵与邻近海水宏基因组资源及冷适应比较",
+      "fields": ["antarctic-prokaryotes"], "domains": ["Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:antarctic-peninsula"], "habitats": ["habitat:sponge-holobiont", "habitat:marine-water-column"],
+      "methods": ["method:shotgun-metagenomics", "method:genome-resolved-analysis"], "taxa": ["taxon:sponge-microbiome"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12659273/",
+      "type": ["Diver-collected sponge microbiomes with local water and external comparators", "潜水采集海绵微生物组与邻近海水及外部样品对比"],
+      "scope": ["Chile Bay, Greenwich Island, South Shetland Islands, at 11–17 m; nine adult sponges and four nearby seawater samples. The broad comparison also used published nonpolar sponge libraries.", "南设得兰群岛格林尼治岛智利湾水深 11—17 米处的九个成体海绵及四个附近海水样品；广域比较另纳入已发表的非极地海绵文库。"],
+      "time": ["Three Antarctic expeditions between 2018 and 2021.", "2018—2021 年的三次南极航次。"],
+      "design": ["Compared functional annotations across sponge and local water metagenomes and reconstructed genomes within the Antarctic sample subset.", "比较海绵及邻近海水宏基因组功能注释，并对南极样品子集进行基因组重建。"],
+      "use": ["A diver-sampled Antarctic host-versus-water metagenome precedent and genome resource, not an ice-core microbiome study.", "可引用潜水采集南极宿主并与海水配对的宏基因组先例及基因组资源；并非冰芯微生物组研究。"],
+      "limit": ["Host species, depth and region vary among external libraries. Genome recovery and predicted cold-response functions are not estimates of abundance, expression or tolerance in the field.", "外部文库的宿主物种、深度与区域不一。回收的基因组及预测冷响应功能不能视为野外丰度、表达或耐受性的测定。"],
+      "accessions": ["PRJNA1263899"],
+      "findings": [
+        {"id": "antarctic-mag-recovery", "object": "taxon:sponge-microbiome", "evidence": "reported",
+         "statement": ["The Antarctic genome-resolved analysis recovered 64 high-quality MAGs from eight sponges and 35 from nearby seawater.", "南极基因组分辨分析从八个海绵样品回收 64 个高质量 MAG，从附近海水样品回收 35 个。"],
+         "basis": ["Reported genome recovery for the restricted Antarctic subset; counts reflect assembly and bin quality, not species richness.", "南极样品子集的基因组回收数，反映组装与分箱质量，不是物种丰富度。"],
+         "locator": ["Methods, Antarctic sample collection and sample processing; Results, HGT has a high contribution to acquiring functions for cold adaptation in dominant Antarctic sponge symbionts, Figure 3; Data availability.", "方法：南极样品采集与处理；结果：南极海绵主要共生体冷适应相关功能小节，图 3；数据可用性。"]}
+      ]
+    },
+    {
+      "doi": "10.1111/1462-2920.70410", "slug": "antarctic-peninsula-siderophore-incubations",
+      "title_zh": "南大洋浮游植物培养中不同铁条件下的铁载体产量",
+      "fields": ["antarctic-prokaryotes", "polar-earth-system"], "domains": ["Antarctic prokaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:antarctic-peninsula", "region:southern-ocean"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:iron-addition-incubation", "method:amplicon-sequencing", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542465/",
+      "type": ["Shipboard trace-metal incubation comparison", "船上痕量金属培养对照"],
+      "scope": ["Southern Ocean waters near the Antarctic Peninsula in two shipboard experiments (experiments 1 and 3).", "南极半岛附近南大洋海水，船上开展第 1 和第 3 两组试验。"],
+      "time": ["7 September–14 October 2016 aboard Nathaniel B. Palmer.", "2016 年 9 月 7 日至 10 月 14 日，Nathaniel B. Palmer 号。"],
+      "design": ["Compared lower- and higher-iron treatments as phytoplankton grew; paired dissolved ligand and siderophore chemistry with chlorophyll and bacterial profiles.", "对比浮游植物生长期间低铁与高铁处理，结合溶解配体和铁载体化学、叶绿素及细菌图谱。"],
+      "use": ["Cite for experimental constraints on organic iron chemistry under different nutrient and bloom conditions, not as a sea-ice microbiome study.", "可引用不同营养盐及藻华条件下有机铁化学的实验约束，不宜作为海冰微生物组研究。"],
+      "limit": ["A variable response in two bottle experiments. Chemistry and community markers cannot identify the producing taxon or quantify natural seawater production rates.", "仅两组瓶内实验，响应有差异；化学及群落标记不能确定生产类群或量化自然海水的产率。"],
+      "findings": [
+        {"id": "experiment-one-ligands", "object": "nutrient:iron", "evidence": "reported",
+         "statement": ["At the end of experiment 1, some control bottles exceeded 150 pM total dissolved siderophores, while the other iron-addition treatments were approximately 10–15 pM.", "第 1 组实验结束时，部分对照瓶的总溶解铁载体超过 150 pM，其他加铁处理约为 10—15 pM。"],
+         "basis": ["Compound measurements in the first incubation only; the second incubation had a smaller, less certain treatment contrast.", "仅为第一组培养的化合物测定；第二组处理差异更小且不确定性较高。"],
+         "locator": ["Methods §§2.1 and 2.5; Results §3.2, Figure 5A–B.", "方法第 2.1、2.5 节；结果第 3.2 节，图 5A—B。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1407888", "slug": "disko-surface-protists-winter-spring",
+      "title_zh": "格陵兰迪斯科湾表层水的冬春原生生物转变",
+      "fields": ["polar-eukaryotes"], "domains": ["Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:greenland", "region:qeqertarsuaq"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:microscopy", "method:pigment-analysis"], "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2024.1407888/full",
+      "type": ["Coastal winter-to-spring surface-water series", "近岸表层海水的冬春转换序列"],
+      "scope": ["Near Arctic Station in Disko Bay, western Greenland; the station moved about 2.5 km when the first site became inaccessible.", "格陵兰西部迪斯科湾北极站附近；原站点因海冰无法进入后转移约 2.5 千米。"],
+      "time": ["10 February–23 April 2018.", "2018 年 2 月 10 日至 4 月 23 日。"],
+      "design": ["Repeated near-surface sampling with pigment and microscopy-based protist assessments, interpreted alongside changing ice, irradiance and hydrography.", "重复采集近表层海水，以色素和显微镜评估原生生物，并结合海冰、辐照及水文变化解释。"],
+      "use": ["A winter-to-spring coastal Arctic comparison for protist composition and pigment while distinguishing surface water from the sea-ice microbiome.", "为比较北极近岸冬春原生生物组成与色素提供资料，同时区分表层水与海冰微生物组。"],
+      "limit": ["One seasonal transition with a mid-series station change. Chlorophyll is not cell production and inferred trophic categories are not direct feeding measurements.", "仅覆盖一次季节转换且中途换站；叶绿素不是生产速率，推定的营养方式并非直接摄食测定。"],
+      "findings": [
+        {"id": "spring-pigment-rise", "object": "process:phytoplankton-bloom-phenology", "evidence": "reported",
+         "statement": ["Surface-water chlorophyll a rose from 0.01 µg L⁻¹ on 21 February to 1.26 µg L⁻¹ on 19 April during the sampled winter–spring transition.", "所采冬春转换期间，表层水叶绿素 a 由 2 月 21 日的 0.01 µg L⁻¹ 升至 4 月 19 日的 1.26 µg L⁻¹。"],
+         "basis": ["Repeated pigment observations, not a controlled test of the effect of ice.", "色素的重复观测，不是检验海冰效应的控制试验。"],
+         "locator": ["Materials and methods §§2.1 and 2.3; Results §3.2, Figure 2A.", "材料与方法第 2.1、2.3 节；结果第 3.2 节，图 2A。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-59981-y", "slug": "wap-glacier-particles-iron-carbon",
+      "title_zh": "南极半岛西侧冰川湾颗粒铁价态与有机碳共定位",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula", "region:king-george-island"], "habitats": ["habitat:marine-water-column"],
+      "methods": ["method:geochemistry", "method:microscopy"], "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12125279/",
+      "type": ["Glaciogenic particle spectroscopy and shelf tracer survey", "冰川来源颗粒光谱及陆架示踪调查"],
+      "scope": ["Surface waters in Marian Cove, Börgen Bay and Sheldon Cove; distinct Palmer LTER offshore observations for broader particle export context.", "玛丽安湾、Börgen 湾和谢尔登湾表层水；另用帕默 LTER 离岸观测提供颗粒输出背景。"],
+      "time": ["JR19002 in 2019–2020 for coastal particles; LMG15-01 in 2014–2015 for the shelf comparison.", "2019—2020 年 JR19002 近岸颗粒；2014—2015 年 LMG15-01 陆架对照。"],
+      "design": ["Mapped iron oxidation state and co-location with carbon using scanning X-ray microscopy and compared shelf particulate iron with water tracers separately.", "用扫描 X 射线显微技术辨识铁价态并测量铁与碳共定位；另对比陆架颗粒铁与水团示踪物。"],
+      "use": ["Cite for an Antarctic glacial micronutrient context and subparticle evidence of iron–carbon co-location, not for a measured algal response.", "可引用南极冰川微量营养元素背景及颗粒内铁、碳共定位证据，不宜作为藻类响应实测。"],
+      "limit": ["Study particles were selected for spectroscopy. Co-location and cross-shelf correlations do not establish organism uptake, a turnover rate or biological causation.", "光谱分析针对选取的颗粒，共定位与跨陆架关联不能证明生物摄取、周转速率或生物学因果关系。"],
+      "findings": [
+        {"id": "iron-carbon-colocation", "object": "nutrient:iron", "evidence": "reported",
+         "statement": ["Carbon was detected in 19 of 30 imaged iron-containing areas, and was statistically co-located with iron in 15 of the 30 at the study's threshold.", "30 个含铁成像区域中有 19 个检出碳，其中 15 个达到论文给定的铁碳共定位统计阈值。"],
+         "basis": ["Scanning X-ray microscopy with within-image correlations; this is not a particle population fraction for the Southern Ocean.", "扫描 X 射线显微成像及图内相关分析，不代表整个南大洋的颗粒群体比例。"],
+         "locator": ["Methods, Sample source regions and Scanning X-ray microscopy; Results and discussion, Organic carbon stabilizes pFe(II) at the WAP, Figure 3.", "方法：样品来源区域及扫描 X 射线显微技术；结果与讨论：南极半岛西侧有机碳对颗粒二价铁的稳定作用，图 3。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-79272-4", "slug": "barents-spring-production-nitrate",
+      "title_zh": "巴伦支海冰区春季初级生产变化与硝酸盐补给",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:marine-water-column", "habitat:sea-ice"],
+      "methods": ["method:remote-sensing", "method:ocean-biogeochemical-model"], "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796883/",
+      "type": ["Ocean-colour trend and nutrient-replenishment analysis", "海色趋势与营养盐补给分析"],
+      "scope": ["Barents Sea seasonal ice zone, with a focused 38–52° E, 69–78° N area for April–May trends.", "巴伦支海季节性冰区，4—5 月趋势重点分析 38—52° E、69—78° N 范围。"],
+      "time": ["1998–2023 for ocean-colour production trends; other in situ, satellite and modeled data have their own periods.", "海色生产力趋势采用 1998—2023 年数据；其他原位、遥感与模拟资料各有覆盖时段。"],
+      "design": ["Compared ocean-colour-based primary production with chlorophyll series and examined nitrate replenishment and circulation across observational and modeled products.", "将海色推算的初级生产力与叶绿素序列对比，结合观测及模拟资料分析硝酸盐补给与环流。"],
+      "use": ["Regional context for seasonally varying nutrient and food-web constraints near the ice edge, not an estimate of production inside ice.", "为冰缘附近季节性营养盐与食物网约束提供区域背景，不是海冰内部生产力估计。"],
+      "limit": ["Satellite algorithms estimate production where optical retrieval is possible; nutrient budget attribution uses models. Unit-area spring trends cannot be treated as annual or basin-integrated export.", "卫星算法在可反演海色的范围内估计生产力；营养盐收支归因依赖模型。春季单位面积趋势不等同于全年或海盆积分输出。"],
+      "findings": [
+        {"id": "april-may-production-trend", "object": "process:phytoplankton-bloom-phenology", "evidence": "modeled",
+         "statement": ["The ocean-colour estimate of April–May primary production declined by 90.43 mg C m⁻² d⁻¹ per decade in the study area (p < .05); chlorophyll series also declined.", "重点区 4—5 月海色推算的初级生产力每十年下降 90.43 mg C m⁻² d⁻¹（p < .05），叶绿素序列也呈下降。"],
+         "basis": ["Per-unit-area production algorithm applied to observations, corroborated in direction by measured and satellite chlorophyll; not in situ fixation rates.", "使用观测资料的单位面积生产力算法；实测与卫星叶绿素支持相同变化方向，并非原位固碳速率。"],
+         "locator": ["Methods, Primary production and chlorophyll-a data; Results, Declining spring production in the Barents Sea ice zone under climate warming, Figure 1.", "方法：初级生产力与叶绿素 a 数据；结果：气候变暖下巴伦支海冰区春季生产力下降，图 1。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

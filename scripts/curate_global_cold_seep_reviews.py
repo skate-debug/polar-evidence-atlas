@@ -74,8 +74,8 @@ def main():
         translations["concepts"][terrestrial["id"]] = {"label": "陆地甲烷渗漏水与冰", "description": "陆地甲烷渗漏地下水或冰，作为海洋冷泉的背景比较。", "_source_hash": digest(concept_payload(terrestrial))}
     HABITATS["terrestrial-seep"] = terrestrial["id"]
     if args.refresh:
-        new_source_ids = {"src:gcs-" + packet["slug"] for packet in packets if not packet.get("existing_source_id")}
-        new_claim_ids = {"claim:gcs-" + packet["slug"] for packet in packets}
+        new_source_ids = {"src:gcs-" + packet["slug"] for packet in packets if not packet.get("existing_source_id") and not packet.get("transferred_to_scs")}
+        new_claim_ids = {"claim:gcs-" + packet["slug"] for packet in packets if not packet.get("transferred_to_scs")}
         sources = [item for item in sources if item["id"] not in new_source_ids]
         claims = [item for item in claims if item["id"] not in new_claim_ids]
     by_doi = {source["doi"]: source for source in sources}
@@ -87,6 +87,21 @@ def main():
         if doi not in candidates or doi not in checked:
             raise SystemExit(f"Missing international inventory or independent DOI metadata: {doi}")
         candidate, record = candidates[doi], checked[doi]
+        if packet.get("transferred_to_scs"):
+            source = by_doi.get(doi, {})
+            if (source.get("id") != packet["transferred_to_scs"] or source.get("collection") != "scs-cold-seeps"
+                    or source.get("curation", {}).get("access_level") not in {"full_text_extracts", "publisher_full_text_extracts"}):
+                raise SystemExit(f"Materialize the full-text SCS reclassification first: {doi}")
+            old_reviews[doi] = {
+                "doi": doi, "candidate_id": candidate["id"], "source_id": source["id"],
+                "status": "excluded", "access_level": source["curation"]["access_level"], "reviewed_at": review_date,
+                "metadata_status": "verified", "support_status": "supported_after_narrowing",
+                "evidence_url": source["curation"]["evidence_url"],
+                "locator": next(c["locator"] for c in claims if c["source_id"] == source["id"]),
+                "reason": packet["reason"][0], "reason_zh": packet["reason"][1],
+                "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison.",
+            }
+            continue
         cache_path = ROOT / ".research-cache" / (re.sub(r"[^a-z0-9]+", "-", doi) + ".json")
         cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
         abstract = cache.get("record", {}).get("abstractText") or cache.get("csl", {}).get("abstract") or candidate.get("abstract") or record.get("abstract")

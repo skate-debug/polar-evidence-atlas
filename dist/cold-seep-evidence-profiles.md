@@ -980,9 +980,9 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Li, H., Lei, Y., Jin, H., Yang, Z., Shi, J., & Yu, F. (2026). Foraminiferal eDNA reveals ecological dynamics of a deep-sea cold seep ecosystem: Evidence from the “Haima” seep, South China Sea. *Journal of Sea Research, 212*, Article 102725. https://doi.org/10.1016/j.seares.2026.102725
 
-**Design / 研究设计**: Foraminiferal eDNA metabarcoding of surface sediments and a Holocene core, with bacterial functional annotation.
+**Design / 研究设计**: Compared surface-sediment foraminiferal eDNA markers across four stations and examined a separate radiocarbon-dated core. The inspected publisher PDF is a journal pre-proof.
 
-对表层沉积物和一根全新世岩芯做有孔虫 eDNA 宏条形码，并注释细菌功能。
+比较四个表层沉积站的有孔虫环境 DNA，并研究独立放射性碳定年岩芯。核查的出版商 PDF 为期刊预校样。
 
 **Sampling scope / 采样范围**: Surface sediments along a Haima seepage gradient and radiocarbon-dated core SY186-3.
 
@@ -1000,21 +1000,21 @@ Li, H., Lei, Y., Jin, H., Yang, Z., Shi, J., & Yu, F. (2026). Foraminiferal eDNA
 
 有孔虫 eDNA 多样性与硫代谢细菌
 
-**Findings / 发现**: Read abundance declined toward the seep center while Shannon and Margalef diversity increased. Sulfur-metabolizing bacteria were enriched near the seep, and the core showed an early rise in foraminifera followed by millennial-scale swings.
+**Findings / 发现**: Surface-sediment foraminiferal marker composition differed by station (Adonis R² = .61, p = .001); total reads and Shannon diversity were not significantly different among the four stations.
 
-读段丰度向冷泉中心降低，而香农和 Margalef 多样性升高。冷泉附近硫代谢细菌富集；岩芯显示有孔虫早期增加，之后出现千年尺度波动。
+表层沉积物有孔虫标记群落组成随站位变化（Adonis，R² = .61，p = .001）；四个站的总读段和 Shannon 多样性并无显著差异。
 
-**Citation limits / 引用边界**: eDNA read abundance is not a census of living tests, and bacterial functions are annotations rather than measured sulfur fluxes.
+**Citation limits / 引用边界**: The gradient is observational and eDNA read counts are not living cell counts. The claim is scoped to the inspected journal pre-proof; check the final version before using precise values in a manuscript.
 
-eDNA 读段丰度不是活体壳体普查，细菌功能是注释而不是实测硫通量。
+梯度为观察性设计，环境 DNA 读段不是活细胞计数。本论断限于核查的期刊预校样，手稿引用精确数值前应核对最终版。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Publisher journal pre-proof, Methods §2 and Results §3.2.1, Figures 2–3 and the reported Adonis test.
 
-摘要：研究设计与主要发现。
+出版商期刊预校样：方法第 2 节、结果第 3.2.1 节，图 2—3 及正文的 Adonis 检验。
 
-[Inspected source / 核查来源](https://doi.org/10.1016/j.seares.2026.102725) · `src:scs-haima-foraminifera-edna`
+[Inspected source / 核查来源](https://www.sciencedirect.com/science/article/pii/S1385110126000596/pdf) · `src:scs-haima-foraminifera-edna`
 
 ## Functional Characterization of Fad Genes from Two Chemosymbiotic Bivalves Inhabiting the Haima Cold Seep
 
@@ -2450,6 +2450,50 @@ Evidence locator / 证据位置：Methods §2.1; Results §3.2.2, Material exami
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12651276/) · `src:fl-lingshui-macellicephaloides-vouchers`
 
+## A single-cell plume transcriptome atlas of the cold-seep tubeworm Paraescarpia echinospica
+
+海马冷泉管虫 Paraescarpia echinospica 羽冠的单细胞转录组图谱
+
+Zhang, Y., Zhang, X., Zhang, N., Chen, H., Ma, J., Cui, Z., Ji, Q., Dong, X., Xiao, Y., Zhang, Z., Fan, G., Zhang, W., Liu, S., Zhang, H., & Meng, L. (2025). A single-cell plume transcriptome atlas of the cold-seep tubeworm *Paraescarpia echinospica*. *Scientific Data, 12*(1), Article 1020. https://doi.org/10.1038/s41597-025-05392-z
+
+**Design / 研究设计**: Generated a host plume single-cell dataset and long-read transcript resource, validated by mapping to the host reference and examining cluster markers.
+
+生成宿主羽冠单细胞数据及长读长转录本资源，以宿主参考基因组比对及聚类标记作核验。
+
+**Sampling scope / 采样范围**: Paraescarpia echinospica from Haima at about 1,387 m water depth. The single-cell observations concern one animal's exposed plume.
+
+海马约 1,387 米水深的 Paraescarpia echinospica；单细胞观测针对一个动物个体的外露羽冠。
+
+**Time / 时间**: February 2023 collection via Shenhai Yongshi.
+
+2023 年 2 月，深海勇士号采集。
+
+**Methods / 方法**: Host transcriptomics
+
+宿主转录组学
+
+**Measured or derived / 测量或推导指标**: Published cell counts and quality-control statistics; cells are not independently collected animals.
+
+已发表细胞计数和质控统计；细胞并非独立采集的动物个体。
+
+**Findings / 发现**: The published single-cell landscape contained 10,689 quality-filtered host plume cells; seven libraries and their quality summaries were reported separately.
+
+已发表单细胞图谱包括 10,689 个质控后的宿主羽冠细胞，并单列七个文库及其质控摘要。
+
+**Citation limits / 引用边界**: Seven libraries represent one specimen, not seven biological replicates. The plume resource does not measure trophosome symbionts, sediment community diversity or methane oxidation.
+
+七个文库来自一个标本而非七个生物学重复。羽冠资源未测营养体共生菌、沉积物群落多样性或甲烷氧化。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, Sample collection and scRNA-Seq Data Processing and cell clustering; Technical Validation, Table 2 and Figures 2–3; Data Records.
+
+方法：采样、单细胞 RNA 测序处理与聚类；技术核验：表 2、图 2—3；数据记录。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12174347/) · `src:fl-haima-tubeworm-plume-cell-atlas`
+
+Data accessions / 数据登录号：CNP0005607, GSE281931, GSE283331
+
 ## Adaptive Feeding Strategies Facilitate Resilience of Deep‐Sea Cold Seep Molluscs Confronting Climate Change
 
 深海冷泉软体动物的取食适应与甲烷泄漏下的能量响应
@@ -2915,6 +2959,52 @@ Evidence locator / 证据位置：Abstract; Sampling collection and measurement 
 摘要；环境因素的采样和测量
 
 [Inspected source / 核查来源](https://doi.org/10.1093/ismeco/ycaf002) · `src:scs-haima-microeukaryote-dna-rna`
+
+## Cryptic Carbon Cycle at Methane‐Seeps of the South China Sea: Evidence From Porewaters
+
+南海海马冷泉孔隙水同位素与逆向厌氧甲烷氧化模型
+
+Zhu, J., Miao, X., Guan, H., Nan, H., Zhang, Y., Zhang, Y., Wu, N., & Li, S. (2025). Cryptic carbon cycle at methane‐seeps of the South China Sea: Evidence from porewaters. *Geophysical Research Letters, 52*(23), Article e2025GL117494. https://doi.org/10.1029/2025gl117494
+
+**Design / 研究设计**: Measured dissolved species and methane/DIC isotopes in depth profiles; evaluated reversible anaerobic methane oxidation (AOM) in a one-dimensional steady-state reaction–transport model.
+
+实测深度剖面的溶解组分、甲烷和溶解无机碳同位素，以一维稳态反应输运模型评估可逆厌氧甲烷氧化。
+
+**Sampling scope / 采样范围**: Haima cores PC1, ROV2 and PC3; 1,378–1,470 m water depth and core lengths 5.5–8.5 m.
+
+海马 PC1、ROV2 和 PC3 岩芯，水深 1,378—1,470 米，岩芯长 5.5—8.5 米。
+
+**Time / 时间**: June 2021 and May 2022 aboard Haiyang-6.
+
+2021 年 6 月和 2022 年 5 月，海洋六号。
+
+**Methods / 方法**: Porewater and water geochemistry; Reactive-transport modeling
+
+孔隙水与水体地球化学；反应输运模拟
+
+**Measured or derived / 测量或推导指标**: Transition boundaries inferred from depth-resolved porewater observations.; Scenario contrast conditional on the model's reaction and fractionation terms.
+
+根据分深度孔隙水观测推断的转换带界限。；取决于所设反应与分馏项的模型情景对比。
+
+**Findings / 发现**: The profiles indicated sulfate–methane transition depths of 3.8 m below seafloor at PC3, 4.5 m at ROV2 and 8.4 m at PC1. In the model sensitivity run, setting reverse AOM to zero removed the pronounced negative methane carbon-isotope excursion within the transition zone.
+
+剖面指示 PC3、ROV2 与 PC1 的硫酸盐—甲烷转换带分别位于海底以下 3.8、4.5 和 8.4 米。 模型敏感性试验中，将逆向厌氧甲烷氧化设为零后，转换带内甲烷碳同位素的显著负偏移消失。
+
+**Citation limits / 引用边界**: The suggested reversibility and sulfate thresholds are site-dependent model estimates, not tracer-confirmed rates or proportions of microbial taxa.
+
+推定的可逆程度和硫酸盐阈值是随站位变化的模型估计，不是示踪确证速率或微生物类群比例。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods §2.1; Results §3.1, Figure 1B.
+
+方法第 2.1 节；结果第 3.1 节，图 1B。
+
+Evidence locator / 证据位置：Methods §2.2; Results §3.2; Discussion §4.2, Figure 2E.
+
+方法第 2.2 节；结果第 3.2 节；讨论第 4.2 节，图 2E。
+
+[Inspected source / 核查来源](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL117494) · `src:fl-haima-porewater-reverse-aom`
 
 ## Deep-Sea Cold Seep Campylobacterota: Diversity, Growth, Metabolic Characteristics, and Nutrient Production
 
@@ -3476,7 +3566,7 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 ## Heterogeneity of the horizontal environment drives community assemblages and species coexistence of prokaryotic communities in cold seep sediments
 
-海马冷泉水平生境异质性与原核群落构建及共现模式
+海马冷泉水平生境异质性与原核群落组装及共现模式
 
 Wu, Q., Feng, J., Huang, Y., Zhong, S., Li, C., & Zhang, S. (2025). Heterogeneity of the horizontal environment drives community assemblages and species coexistence of prokaryotic communities in cold seep sediments. *Frontiers in Microbiology, 16*, Article 1687453. https://doi.org/10.3389/fmicb.2025.1687453
 
@@ -3484,13 +3574,13 @@ Wu, Q., Feng, J., Huang, Y., Zhong, S., Li, C., & Zhang, S. (2025). Heterogeneit
 
 测量沉积物地球化学与 16S 群落组成，估计组装过程和共现模式。
 
-**Sampling scope / 采样范围**: Haima seepage and faunal sediment habitats.
+**Sampling scope / 采样范围**: 28 intervals from 0–35 cm at four Haima sediment sites, one strong seepage site and three weak-seepage faunal habitats.
 
-海马渗漏区及大型动物相关沉积物生境。
+海马四个沉积站位 0—35 厘米的 28 个层段，包括一处强渗漏和三处弱渗漏动物生境。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: May 2023.
 
-所核查摘要未说明采样日期。
+2023 年 5 月。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry; Ecological network analysis
 
@@ -3500,21 +3590,23 @@ Wu, Q., Feng, J., Huang, Y., Zhong, S., Li, C., & Zhang, S. (2025). Heterogeneit
 
 16S 多样性与组装估计；甲烷及沉积物化学
 
-**Findings / 发现**: The seepage habitat had lower alpha diversity and distinct archaeal composition; modeled bacterial and archaeal assembly differed across habitats.
+**Findings / 发现**: Archaeal and bacterial marker alpha diversity were lowest at the strong-seepage station ROV1; the null model attributed 85.7% of the archaeal comparisons at ROV1 to homogeneous selection.
 
-渗漏生境的 α 多样性较低，古菌组成不同；模型估计的细菌和古菌组装过程随生境变化。
+强渗漏站 ROV1 古菌和细菌标记 α 多样性最低；零模型将 ROV1 的 85.7% 古菌群落比较划归同质选择。
 
-**Citation limits / 引用边界**: Assembly models and co-occurrence edges describe statistical patterns, not demonstrated microbial interactions or causal environmental controls.
+**Citation limits / 引用边界**: The observed contrasts are across four specific stations and nested depth intervals. Null-model categories and shared marker occurrences do not establish controlling mechanisms or interactions.
 
-组装模型与共现边表示统计模式，并非已证实的微生物相互作用或环境因果控制。
+对比限于四个站位与嵌套深度层段；零模型类别与标记共现不能证明控制机制或互作。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Collection of sediment samples and geochemical analysis; Results, Differences in prokaryotic community diversity of horizontal sediments and Different community assembly processes of prokaryotic communities, Figures 2, 3 and 5.
 
-摘要：研究设计与主要结果。
+材料与方法：沉积物采集与地球化学分析；结果：原核多样性差异与不同群落组装过程，图 2、3、5。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/41356487) · `src:scs-haima-horizontal-assembly`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2025.1687453/full) · `src:scs-haima-horizontal-assembly`
+
+Data accessions / 数据登录号：PRJNA1230284
 
 ## Integrated optical and acoustic monitoring of deep-sea bubble plume – A case study in Haima cold seep
 
@@ -3641,6 +3733,50 @@ Evidence locator / 证据位置：Abstract; Metagenomic and metatranscriptomic d
 摘要； 宏基因组和宏转录组数据集和处理
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-025-60142-4) · `src:scs-phosphorus-lucapcycle`
+
+## Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground
+
+福尔摩沙海脊冷泉海绵的硫氧化和甲烷氧化菌基因组
+
+Wang, Y., Gong, L., Dong, D., & Li, X. (2025). Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground. *Environmental Microbiome, 20*(1), Article 122. https://doi.org/10.1186/s40793-025-00777-4
+
+**Design / 研究设计**: Mapped host metagenomic reads to genome bins and compared PS1 sulfur-oxidizer and Methylococcales methane-oxidizer genotypes among hosts.
+
+将宿主宏基因组读段回贴至基因组分箱，对比不同宿主中的 PS1 硫氧化菌和甲基球菌目甲烷氧化菌基因型。
+
+**Sampling scope / 采样范围**: 16 specimens of six sponge species from 1,128–1,208 m on Formosa Ridge (Site F), South China Sea.
+
+南海福尔摩沙海脊 F 站位在 1,128—1,208 米水深下采集的六种海绵共 16 个标本。
+
+**Time / 时间**: 2021 collection.
+
+2021 年采集。
+
+**Methods / 方法**: Shotgun metagenomics; Genome-resolved metagenomic analysis
+
+鸟枪法宏基因组测序；基因组解析宏基因组分析
+
+**Measured or derived / 测量或推导指标**: relative genome-bin coverage, taxonomy and genomic similarity
+
+基因组分箱相对覆盖度、分类及基因组相似性
+
+**Findings / 发现**: A single PS1-related bin accounted for 58.61–96.16% of the sulfur-oxidizer bin abundance within individual sponges; the dominant strain-level bins differed across host species. Dominance of methane-oxidizer bins was not uniform across all hosts.
+
+各海绵个体的一个 PS1 相关分箱占硫氧化菌分箱丰度的 58.61%—96.16%，优势菌株级分箱在宿主物种之间不同；甲烷氧化菌分箱并非在所有宿主中均占优势。
+
+**Citation limits / 引用边界**: Inference from relative genome-bin coverage in one seep sponge ground. It does not measure sulfur or methane oxidation rates or demonstrate host selection causally.
+
+结论来自一处冷泉海绵场的基因组分箱相对覆盖度，不测量硫或甲烷氧化速率，也不能因果证明宿主选择。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Methods, Sample collection and taxonomic identification and MAGs construction and abundance calculation; Results, Metabolism-related microorganisms and Specificity of the sponge-SOB and sponge-MOB association, Figures 3B–4.
+
+方法：采样与分类鉴定、MAG 构建与丰度计算；结果：代谢相关微生物及海绵与硫氧化、甲烷氧化菌的特异关联，图 3B—4。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1186/s40793-025-00777-4) · `src:gcs-seep-sponge-oxidizer-mags`
+
+Data accessions / 数据登录号：PRJNA1186253
 
 ## Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration
 
@@ -4074,13 +4210,13 @@ Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & R
 
 比较古菌、细菌和真核标记剖面、基因拷贝数及生态组装估计。
 
-**Sampling scope / 采样范围**: Seepage and non-seepage sediment profiles at Haima.
+**Sampling scope / 采样范围**: Two Haima piston cores: 6.45 m from seepage (ROV5) and 8.25 m from non-seepage (ROV3).
 
-海马渗漏区与非渗漏区沉积物剖面。
+海马两根活塞岩芯：渗漏区 ROV5 长 6.45 米，非渗漏区 ROV3 长 8.25 米。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2020.
 
-所核查摘要未说明采样日期。
+2020 年 9 月。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Quantitative PCR; Ecological network analysis
 
@@ -4090,21 +4226,23 @@ Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & R
 
 标记基因拷贝数与深度分布；组装过程估计
 
-**Findings / 发现**: Seepage profiles had more archaeal/bacterial gene copies and depth-specific lineages; assembly models indicated stronger homogeneous selection for prokaryotes and drift-dominated eukaryotic assembly.
+**Findings / 发现**: The null-model partition assigned homogeneous selection a stronger role for archaeal and bacterial profiles in the seepage core; the corresponding eukaryotic partition was dominated by drift/other processes.
 
-渗漏剖面的古菌／细菌基因拷贝数及深度特异类群较多；模型指示原核群落受较强同质选择，真核群落更受漂变影响。
+零模型划分显示，渗漏岩芯古菌及细菌群落的同质选择更强；真核群落则主要归于漂变及其他过程。
 
-**Citation limits / 引用边界**: Model-assigned processes are not directly observed dispersal or selection; ANME–SRB co-occurrence does not prove partner-specific AOM.
+**Citation limits / 引用边界**: One core per condition, with depths nested within cores. Model assignments and marker co-occurrence are not direct measures of selection or partner-specific AOM.
 
-模型分配的过程不是直接观测的扩散或选择；ANME–SRB 共现不能证明特定伙伴间的 AOM。
+每种条件仅一根岩芯，深度嵌套在岩芯内；模型划分和标记共现不是选择或特定伙伴厌氧甲烷氧化的实测。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Study area, sample collection and environment factor analyses; Results, Microbial community assembly processes in seepage and non-seepage areas of the cold seep, Figure 6.
 
-摘要：研究设计与主要结果。
+材料与方法：研究区、样品采集及环境因素分析；结果：渗漏区与非渗漏区微生物群落组装过程，图 6。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/40492763) · `src:scs-haima-depth-assembly`
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12210922/) · `src:scs-haima-depth-assembly`
+
+Data accessions / 数据登录号：PRJNA1131966, PRJNA1133151
 
 ## Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights
 
@@ -4370,13 +4508,13 @@ Zhang, X., Luan, Z., Du, Z., Li, L., Xi, S., Lian, C., & Zhang, X. (2025). Tidal
 
 利用 ADCP、CTD 与海流仪监测气体释放强度，并与底压周期比较。
 
-**Sampling scope / 采样范围**: Formosa Ridge/Site F seep southwest of Taiwan.
+**Sampling scope / 采样范围**: Two lander deployments at about 1,174 and 1,133 m water depth near the Site F summit; instruments were positioned roughly 20 m apart.
 
-台湾西南福尔摩沙海脊／F 站位冷泉。
+在 F 站位峰顶附近水深约 1,174 与 1,133 米两次布放，相隔约 20 米。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: 2–18 July 2016 and 13–19 May 2022.
 
-所核查摘要未说明采样日期。
+2016 年 7 月 2—18 日；2022 年 5 月 13—19 日。
 
 **Methods / 方法**: In situ seabed monitoring
 
@@ -4386,21 +4524,21 @@ Zhang, X., Luan, Z., Du, Z., Li, L., Xi, S., Lian, C., & Zhang, X. (2025). Tidal
 
 气体释放强度与底压
 
-**Findings / 发现**: Gas emissions varied through time and closely tracked tidal bottom-pressure fluctuations.
+**Findings / 发现**: Of 49 acoustically detected emission events in the 2016 deployment, 34 occurred at low tide. Of 18 during the 2022 deployment, 14 occurred at high tide.
 
-气体释放随时间变化，并与潮汐底压波动密切对应。
+2016 年布放的 49 次声学检出逸气事件中，34 次发生在低潮；2022 年布放的 18 次中，14 次发生在高潮。
 
-**Citation limits / 引用边界**: A tidal correlation supports a pressure-modulation model but does not prove hydraulic fracturing or uniform behavior across seeps.
+**Citation limits / 引用边界**: Acoustic event detection is sensitive to currents deflecting bubbles from the beam. Unequal deployment periods and positions preclude a single fixed tidal rule or flux estimate.
 
-潮汐相关性支持压力调制模型，但不能证明水力破裂或各冷泉均具有相同行为。
+声学事件识别受海流使气泡偏离波束影响；布放时段和位置不同，不宜据此提出统一潮汐规律或估算通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods §§3.1–3.3; Results §§4.1–4.2; Discussion, Figure 6 event counts.
 
-摘要：研究设计与主要结果。
+材料与方法第 3.1—3.3 节；结果第 4.1—4.2 节；讨论图 6 逸气事件计数。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2025.1633033) · `src:scs-formosa-tidal-methane-monitoring`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1633033/full) · `src:scs-formosa-tidal-methane-monitoring`
 
 ## Unveiling the dynamic viral landscape across developmental stages of cold seep ecosystems: Implications for global marine biogeochemistry
 
@@ -4529,6 +4667,50 @@ Evidence locator / 证据位置：Methods, Species delimitation; Results, Type s
 方法：物种界定；结果：模式标本、模式产地及物种界定，图 5。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11176815/) · `src:fl-haima-yoldiella-species-delimitation`
+
+## Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters
+
+南海海马冷泉底层水中的化能自养固氮菌
+
+Chen, J., Deng, L., Wang, X., Zhong, C., Xia, X., & Liu, H. (2024). Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters. *mSystems, 9*(9), Article e00176-24. https://doi.org/10.1128/msystems.00176-24
+
+**Design / 研究设计**: ROV bottom-water sampling and CTD profiles, with porewater chemistry kept separate, water metagenomes across depths and bottom-water RNA recruitment to a Sagittula-affiliated MAG.
+
+ROV 底层水及 CTD 水柱采样，将孔隙水化学单列；比较各深度水样宏基因组，并将底层水 RNA 回贴至与 Sagittula 相关的 MAG。
+
+**Sampling scope / 采样范围**: Haima cold seep, South China Sea, with bottom water near 1,400 m at three seep intensities and non-seep and shallower water comparators.
+
+南海海马冷泉约 1,400 米的底层水，覆盖三种渗漏强度，并与非渗漏底层水和较浅水层对照。
+
+**Time / 时间**: May 2022 aboard Haiyangdizhi VI.
+
+2022 年 5 月，海洋地质六号。
+
+**Methods / 方法**: Shotgun metagenomics; Metatranscriptomics; Genome-resolved metagenomic analysis
+
+鸟枪法宏基因组测序；宏转录组学；基因组解析宏基因组分析
+
+**Measured or derived / 测量或推导指标**: nifH read representation and gene-level transcript mapping
+
+nifH 读段占比与基因级转录本回贴
+
+**Findings / 发现**: The sampled seep bottom waters had higher relative nifH representation than the examined shallower layers and non-seep bottom water. A Sagittula-affiliated bottom-water genome recruited transcripts of the nitrogenase marker nifH.
+
+所采冷泉底层水的 nifH 相对占比高于研究对照的较浅水层和非渗漏底层水。底层水一个与 Sagittula 相关的基因组检出固氮酶标记 nifH 的转录本。
+
+**Citation limits / 引用边界**: Library-normalized marker reads are not cell density or N₂ fixation rates. The RNA signal does not establish that one lineage accounts for all benthic nitrogen fixation.
+
+文库归一化的标记读段不是细胞密度或固氮速率；RNA 信号不能说明一个谱系承担全部底栖固氮。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and Methods, Sample collection and geochemical analysis; Results and Discussion, Diazotroph relative abundance and community in cold-seep bottom waters and Transcriptional activity of Seep-BW-D1, Figures 1C and 4.
+
+材料与方法：采样与地球化学分析；结果与讨论：冷泉底层水固氮菌相对丰度与群落及 Seep-BW-D1 转录活性，图 1C、4。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11406894/) · `src:gcs-seep-bottom-water-diazotrophs`
+
+Data accessions / 数据登录号：PRJNA1073185, PRJNA1073186, OEP005056
 
 ## Cold seep nitrogen fixation and its potential relationship with sulfur cycling
 
@@ -5814,13 +5996,13 @@ Chen, Y., Dai, T., Li, N., Li, Q., Lyu, Y., Di, P., Lyu, L., Zhang, S., & Li, J.
 
 结合沉积物地球化学、组学及微生物关联网络。
 
-**Sampling scope / 采样范围**: Four faunal-aggregate habitats at Haima.
+**Sampling scope / 采样范围**: One non-seep seafloor, one clam-bed habitat, and two distinct mussel habitats at Haima; five push cores in total.
 
-海马四类动物聚集生境。
+海马一处非渗漏海底、一处蛤床和两种贻贝生境，共五根推管岩芯。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2020.
 
-所核查摘要未说明采样日期。
+2020 年 9 月。
 
 **Methods / 方法**: Integrated multi-omics; Porewater and water geochemistry; Ecological network analysis
 
@@ -5830,21 +6012,21 @@ Chen, Y., Dai, T., Li, N., Li, Q., Lyu, Y., Di, P., Lyu, L., Zhang, S., & Li, J.
 
 群落网络与沉积物化学
 
-**Findings / 发现**: ANME, sulfate reducers and sulfur oxidizers differed across aggregates, with aggregate-specific network patterns and sulfate/calcium associations.
+**Findings / 发现**: Among ASVs retained in the network analysis, most networked ANME-1b variants occurred in the clam bed; two ANME-2b variants were prominent at the gas-venting mussel habitat.
 
-ANME、硫酸盐还原菌及硫氧化菌在聚集区间不同，网络模式及硫酸盐／钙关联具有生境特异性。
+在进入网络分析的 ASV 中，多数 ANME-1b 变体出现在蛤床，两个 ANME-2b 变体在有气体逸出的贻贝生境较突出。
 
-**Citation limits / 引用边界**: Correlated communities and chemistry cannot separate fluid supply, animal effects and microbial feedbacks causally.
+**Citation limits / 引用边界**: Unequal and weak core replication, including one core at three habitats. A spatial habitat sequence is not a temporal succession experiment, and marker associations do not demonstrate activity.
 
-群落与化学相关性不能因果区分流体供应、动物影响及微生物反馈。
+岩芯重复少且不均，三个生境各仅一根；空间生境序列并非时间演替试验，标记关联也不能证明活性。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Sample collection, Figure 1; Results, Aggregate-specific distribution of carbon and sulfur cycles associated species, Figure 4.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集，图 1；结果：碳硫循环相关类群在聚集区的分布，图 4。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/37502402) · `src:scs-haima-faunal-cs-cycling`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1199853/full) · `src:scs-haima-faunal-cs-cycling`
 
 ## Evolutionary ecology of microbial populations inhabiting deep sea sediments associated with cold seeps
 
@@ -6786,7 +6968,7 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 贻贝宿主、内共生菌与表生菌的硫化物胁迫响应
 
-Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, Gigantidas platifrons. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
+Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, *Gigantidas platifrons*. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
 
 **Design / 研究设计**: Compare 16S and host/microbial transcription, then test mussel responses to Na2S exposure.
 
@@ -7136,9 +7318,9 @@ Zhai, X., Shi, X., Cheng, H., Yao, P., Zhao, B., Chen, L., Liu, J., Cao, L., Wan
 
 F 站位南部／北部还原沉积物与两个对照的 0–24 cm 岩芯。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: June 2021, RV Kexue.
 
-所核查摘要未说明采样日期。
+2021 年 6 月，科学号。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Porewater and water geochemistry
 
@@ -7148,21 +7330,21 @@ F 站位南部／北部还原沉积物与两个对照的 0–24 cm 岩芯。
 
 深度特异类群与沉积物化学
 
-**Findings / 发现**: Southern and northern reduced sediments differed in ANME clades and sulfate-reducer assemblages, with proposed transition zones near 8 and 10 cm, respectively.
+**Findings / 发现**: ANME reads were more represented in both reduced-sediment sites than in either control; ANME-1b was prominent in the southern reduced sediments, while ANME-2 lineages were more prominent in northern reduced sediments.
 
-南北还原沉积物的 ANME 分支及硫酸盐还原菌组合不同，推定转换带分别约为 8 和 10 cm。
+两个还原沉积站的 ANME 读段比例均高于两个对照；南部还原沉积物以 ANME-1b 较突出，北部则以 ANME-2 类群较突出。
 
-**Citation limits / 引用边界**: Proposed transition depths and co-occurrence are source-specific; marker data do not determine AOM rates or prove syntrophy.
+**Citation limits / 引用边界**: 16S proportions are not cell counts or rates. Transition depths at 8 and 10 cm were inferred for specific profiles, and co-occurrence is not a test of syntrophy.
 
-推定转换深度与共现模式限于该研究；标记数据不能确定 AOM 速率或证明互营。
+16S 比例不是细胞数或速率；8 与 10 厘米转换深度仅为特定剖面的推断，共现不是互营的检验。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Sample collection and environmental characterization; Results, Horizontal and vertical microbial community compositions, Figure 4A; Discussion, Vertical investigations of microbes revealed the SMTZs of two cold seep sites.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集与环境表征；结果：水平与垂向微生物群落组成，图 4A；讨论：冷泉沉积物垂向转换带。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2022.957762) · `src:scs-sitef-horizontal-vertical-sediment`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.957762/full) · `src:scs-sitef-horizontal-vertical-sediment`
 
 ## Insights into carbon-fixation pathways through metagonomics in the sediments of deep-sea cold seeps
 
@@ -8234,13 +8416,13 @@ Zhang, Y., Huang, N., Wang, M., Liu, H., & Jing, H. (2021). Microbial eukaryotes
 
 利用 18S 扩增子与网络分析比较微型真核组成。
 
-**Sampling scope / 采样范围**: Two northern SCS cold seeps and one trough.
+**Sampling scope / 采样范围**: Shallow push-core sections (0–6 cm) at Haima and Site F cold seeps and at Xisha Trough.
 
-南海北部两个冷泉与一个海槽。
+海马冷泉、F 站位冷泉及西沙海槽推管岩芯 0—6 厘米浅部层段。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: June 2018, Tan Suo Yi Hao cruise TS07 with Shenhai Yongshi.
 
-所核查摘要未说明采样日期。
+2018 年 6 月，探索一号 TS07 航次，深海勇士号载人潜水器。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Ecological network analysis
 
@@ -8250,21 +8432,23 @@ Zhang, Y., Huang, N., Wang, M., Liu, H., & Jing, H. (2021). Microbial eukaryotes
 
 18S 多样性与网络关联
 
-**Findings / 发现**: SAR lineages dominated; seep communities differed from the trough and contained many lineages related to parasitic or symbiotic taxa.
+**Findings / 发现**: Stramenopiles, Alveolata and Rhizaria together dominated nonmetazoan 18S reads across all three areas. Seep samples separated from trough samples in the ordination without clear clustering by sediment depth.
 
-SAR 类群占优势；冷泉群落不同于海槽，并包含许多与寄生或共生类群相关的谱系。
+三处区域的非后生动物 18S 读段均以不等鞭毛类、囊泡虫类与根足类群组成的 SAR 超类群为主。排序中冷泉样品区别于海槽样品，未见明确按层深聚类。
 
 **Citation limits / 引用边界**: Sequence affiliation and network correlations cannot identify actual trophic relationships or distinguish living cells from deposited DNA.
 
 序列归属及网络相关性不能识别实际营养关系，也不能区分活细胞与沉积 DNA。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sample Collection and Nutrient Analysis, Figure 1; Results, Community Composition of the Microbial Eukaryotes and Community Similarity, Figures 3–4.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集与营养盐分析，图 1；结果：微型真核群落组成和群落相似性，图 3—4。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/35003010) · `src:scs-scs-microeukaryote-biogeography`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.782004/full) · `src:scs-scs-microeukaryote-biogeography`
+
+Data accessions / 数据登录号：PRJNA742151
 
 ## Microbial ecology of sulfur cycling near the sulfate–methane transition of deep‐sea cold seep sediments
 

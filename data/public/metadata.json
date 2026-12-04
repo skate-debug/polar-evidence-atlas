@@ -12835,6 +12835,70 @@
       "relation": {},
       "article-number": "102451"
     },
+    "10.1016/j.isci.2025.112417": {
+      "DOI": "10.1016/j.isci.2025.112417",
+      "title": [
+        "A glimpse into the future: How the timing of sea ice formation influences associated microalgal communities"
+      ],
+      "container-title": [
+        "iScience"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            5
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            5
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "28",
+      "issue": "5",
+      "page": "112417",
+      "article-number": "112417",
+      "author": [
+        {
+          "family": "Stuart",
+          "given": "Jacqui"
+        },
+        {
+          "family": "Robinson",
+          "given": "Natalie"
+        },
+        {
+          "family": "Stewart",
+          "given": "Craig"
+        },
+        {
+          "family": "Smith",
+          "given": "Kirsty F."
+        },
+        {
+          "family": "Pearman",
+          "given": "John K."
+        },
+        {
+          "family": "Halfter",
+          "given": "Svenja"
+        },
+        {
+          "family": "Leonard",
+          "given": "Greg"
+        },
+        {
+          "family": "Ryan",
+          "given": "Ken G."
+        }
+      ]
+    },
     "10.1016/j.isci.2026.116441": {
       "publisher": "Elsevier BV",
       "issue": "7",
@@ -30133,6 +30197,81 @@
       "relation": {},
       "article-number": "e2025GL115957"
     },
+    "10.1029/2025gl117494": {
+      "DOI": "10.1029/2025gl117494",
+      "title": [
+        "Cryptic Carbon Cycle at Methane‐Seeps of the South China Sea: Evidence From Porewaters"
+      ],
+      "container-title": [
+        "Geophysical Research Letters"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            29
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            16
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "52",
+      "issue": "23",
+      "article-number": "e2025GL117494",
+      "author": [
+        {
+          "family": "Zhu",
+          "given": "Jinyu"
+        },
+        {
+          "family": "Miao",
+          "given": "Xiaoming"
+        },
+        {
+          "family": "Guan",
+          "given": "Hongxiang"
+        },
+        {
+          "family": "Nan",
+          "given": "Hangyu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Yiwei"
+        },
+        {
+          "family": "Zhang",
+          "given": "Yuqian"
+        },
+        {
+          "family": "Wu",
+          "given": "Nengyou"
+        },
+        {
+          "family": "Li",
+          "given": "Sanzhong"
+        }
+      ],
+      "URL": "https://doi.org/10.1029/2025gl117494"
+    },
     "10.1029/2025jg008888": {
       "issue": "8",
       "published-print": {
@@ -39259,6 +39398,188 @@
       "relation": {},
       "article-number": "2647"
     },
+    "10.1038/s41467-025-57881-9": {
+      "DOI": "10.1038/s41467-025-57881-9",
+      "title": [
+        "Dynamic ice–ocean pathways along the Transpolar Drift amplify the dispersal of Siberian matter"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            14
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            14
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "1",
+      "article-number": "3172",
+      "author": [
+        {
+          "family": "Laukert",
+          "given": "Georgi"
+        },
+        {
+          "family": "Bauch",
+          "given": "Dorothea"
+        },
+        {
+          "family": "Rabe",
+          "given": "Benjamin"
+        },
+        {
+          "family": "Krumpen",
+          "given": "Thomas"
+        },
+        {
+          "family": "Damm",
+          "given": "Ellen"
+        },
+        {
+          "family": "Kienast",
+          "given": "Markus"
+        },
+        {
+          "family": "Hathorne",
+          "given": "Ed"
+        },
+        {
+          "family": "Vredenborg",
+          "given": "Myriel"
+        },
+        {
+          "family": "Tippenhauer",
+          "given": "Sandra"
+        },
+        {
+          "family": "Andersen",
+          "given": "Nils"
+        },
+        {
+          "family": "Meyer",
+          "given": "Hanno"
+        },
+        {
+          "family": "Mellat",
+          "given": "Moein"
+        },
+        {
+          "family": "D’Angelo",
+          "given": "Alessandra"
+        },
+        {
+          "family": "Simões Pereira",
+          "given": "Patric"
+        },
+        {
+          "family": "Nomura",
+          "given": "Daiki"
+        },
+        {
+          "family": "Horner",
+          "given": "Tristan J."
+        },
+        {
+          "family": "Hendry",
+          "given": "Katharine"
+        },
+        {
+          "family": "Kienast",
+          "given": "Stephanie S."
+        }
+      ]
+    },
+    "10.1038/s41467-025-59981-y": {
+      "DOI": "10.1038/s41467-025-59981-y",
+      "title": [
+        "Antarctic glaciers export carbon-stabilised iron(II)-rich particles to the surface Southern Ocean"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            30
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            30
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "1",
+      "article-number": "5015",
+      "author": [
+        {
+          "family": "Jones",
+          "given": "Rhiannon L."
+        },
+        {
+          "family": "Hawkings",
+          "given": "Jon R."
+        },
+        {
+          "family": "Meredith",
+          "given": "Michael P."
+        },
+        {
+          "family": "Lohan",
+          "given": "Maeve C."
+        },
+        {
+          "family": "Moore",
+          "given": "Oliver W."
+        },
+        {
+          "family": "Sherrell",
+          "given": "Robert M."
+        },
+        {
+          "family": "Fitzsimmons",
+          "given": "Jessica N."
+        },
+        {
+          "family": "Kazemian",
+          "given": "Majid"
+        },
+        {
+          "family": "Araki",
+          "given": "Tohru"
+        },
+        {
+          "family": "Kaulich",
+          "given": "Burkhard"
+        },
+        {
+          "family": "Annett",
+          "given": "Amber L."
+        }
+      ]
+    },
     "10.1038/s41467-025-60142-4": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -43042,6 +43363,59 @@
       },
       "URL": "https://doi.org/10.1038/s41467-026-78965-0",
       "relation": {}
+    },
+    "10.1038/s41467-026-79272-4": {
+      "DOI": "10.1038/s41467-026-79272-4",
+      "title": [
+        "Declining spring production in the Barents Sea ice zone under climate forcing"
+      ],
+      "container-title": [
+        "Nature Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            26
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            26
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "17",
+      "issue": "1",
+      "article-number": "11984",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Chao"
+        },
+        {
+          "family": "Duan",
+          "given": "Anmin"
+        },
+        {
+          "family": "Liang",
+          "given": "Mingqiang"
+        },
+        {
+          "family": "Fu",
+          "given": "Guanqi"
+        },
+        {
+          "family": "Achterberg",
+          "given": "Eric P."
+        }
+      ]
     },
     "10.1038/s41467-026-79632-0": {
       "publisher": "Springer Science and Business Media LLC",
@@ -46856,6 +47230,165 @@
       },
       "article-number": "204"
     },
+    "10.1038/s41597-025-05223-1": {
+      "DOI": "10.1038/s41597-025-05223-1",
+      "title": [
+        "Under-ice environment observations from a remotely operated vehicle during the MOSAiC expedition"
+      ],
+      "container-title": [
+        "Scientific Data"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            5
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            5
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "1",
+      "article-number": "944",
+      "author": [
+        {
+          "family": "Anhaus",
+          "given": "Philipp"
+        },
+        {
+          "family": "Katlein",
+          "given": "Christian"
+        },
+        {
+          "family": "Arndt",
+          "given": "Stefanie"
+        },
+        {
+          "family": "Krampe",
+          "given": "Daniela"
+        },
+        {
+          "family": "Lange",
+          "given": "Benjamin A."
+        },
+        {
+          "family": "Matero",
+          "given": "Ilkka"
+        },
+        {
+          "family": "Salganik",
+          "given": "Evgenii"
+        },
+        {
+          "family": "Nicolaus",
+          "given": "Marcel"
+        }
+      ]
+    },
+    "10.1038/s41597-025-05392-z": {
+      "DOI": "10.1038/s41597-025-05392-z",
+      "title": [
+        "A single-cell plume transcriptome atlas of the cold-seep tubeworm Paraescarpia echinospica"
+      ],
+      "container-title": [
+        "Scientific Data"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "1",
+      "article-number": "1020",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Yingying"
+        },
+        {
+          "family": "Zhang",
+          "given": "Xianghui"
+        },
+        {
+          "family": "Zhang",
+          "given": "Nannan"
+        },
+        {
+          "family": "Chen",
+          "given": "Hongxi"
+        },
+        {
+          "family": "Ma",
+          "given": "Jie"
+        },
+        {
+          "family": "Cui",
+          "given": "Zhen"
+        },
+        {
+          "family": "Ji",
+          "given": "Qianyue"
+        },
+        {
+          "family": "Dong",
+          "given": "Ximeng"
+        },
+        {
+          "family": "Xiao",
+          "given": "Yunlu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Zhe"
+        },
+        {
+          "family": "Fan",
+          "given": "Guangyi"
+        },
+        {
+          "family": "Zhang",
+          "given": "Weijia"
+        },
+        {
+          "family": "Liu",
+          "given": "Shanshan"
+        },
+        {
+          "family": "Zhang",
+          "given": "Haibin"
+        },
+        {
+          "family": "Meng",
+          "given": "Liang"
+        }
+      ],
+      "URL": "https://doi.org/10.1038/s41597-025-05392-z"
+    },
     "10.1038/s41597-026-07848-2": {
       "publisher": "Springer Science and Business Media LLC",
       "license": [
@@ -49188,6 +49721,59 @@
         ]
       },
       "article-number": "15161"
+    },
+    "10.1038/s41598-026-39719-6": {
+      "DOI": "10.1038/s41598-026-39719-6",
+      "title": [
+        "Neglecting organic alkalinity introduces greater error than assuming boron to salinity ratios in Arctic sea ice brine carbonate system calculations"
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "1",
+      "article-number": "9393",
+      "author": [
+        {
+          "family": "Rush",
+          "given": "Samantha"
+        },
+        {
+          "family": "Lee",
+          "given": "Chang-Ho"
+        },
+        {
+          "family": "Lee",
+          "given": "Kitack"
+        },
+        {
+          "family": "Yoon",
+          "given": "Seog-Hyeon"
+        },
+        {
+          "family": "Vlahos",
+          "given": "Penny"
+        }
+      ]
     },
     "10.1038/s41598-026-41468-5": {
       "DOI": "10.1038/s41598-026-41468-5",
@@ -52321,6 +52907,79 @@
       "URL": "http://dx.doi.org/10.1038/s43247-024-01782-0",
       "relation": {},
       "article-number": "643"
+    },
+    "10.1038/s43247-025-02435-6": {
+      "DOI": "10.1038/s43247-025-02435-6",
+      "title": [
+        "Impact of glacial meltwater on phytoplankton biomass along the Western Antarctic Peninsula"
+      ],
+      "container-title": [
+        "Communications Earth &amp; Environment"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            12
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "6",
+      "issue": "1",
+      "article-number": "456",
+      "author": [
+        {
+          "family": "Jack Pan",
+          "given": "B."
+        },
+        {
+          "family": "Gierach",
+          "given": "Michelle M."
+        },
+        {
+          "family": "Stammerjohn",
+          "given": "Sharon"
+        },
+        {
+          "family": "Schofield",
+          "given": "Oscar"
+        },
+        {
+          "family": "Meredith",
+          "given": "Michael P."
+        },
+        {
+          "family": "Reynolds",
+          "given": "Rick A."
+        },
+        {
+          "family": "Vernet",
+          "given": "Maria"
+        },
+        {
+          "family": "Haumann",
+          "given": "F. Alexander"
+        },
+        {
+          "family": "Orona",
+          "given": "Alexander J."
+        },
+        {
+          "family": "Miller",
+          "given": "Charles E."
+        }
+      ]
     },
     "10.1038/s43247-025-02445-4": {
       "publisher": "Springer Science and Business Media LLC",
@@ -60835,6 +61494,87 @@
       "relation": {},
       "article-number": "ycaf075"
     },
+    "10.1093/ismeco/ycaf161": {
+      "DOI": "10.1093/ismeco/ycaf161",
+      "title": [
+        "Seasonal and stable heterotrophic guilds drive Arctic benthic microbiome functioning across polar day and night"
+      ],
+      "container-title": [
+        "ISME Communications"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            19
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "5",
+      "issue": "1",
+      "article-number": "ycaf161",
+      "author": [
+        {
+          "family": "Moncada",
+          "given": "Chyrene"
+        },
+        {
+          "family": "Arnosti",
+          "given": "Carol"
+        },
+        {
+          "family": "Brüwer",
+          "given": "Jan D"
+        },
+        {
+          "family": "de Beer",
+          "given": "Dirk"
+        },
+        {
+          "family": "Wegener",
+          "given": "Gunter"
+        },
+        {
+          "family": "Stief",
+          "given": "Peter"
+        },
+        {
+          "family": "van Erk",
+          "given": "Marit R"
+        },
+        {
+          "family": "Titschack",
+          "given": "Jürgen"
+        },
+        {
+          "family": "Amann",
+          "given": "Rudolf"
+        },
+        {
+          "family": "Knittel",
+          "given": "Katrin"
+        }
+      ]
+    },
     "10.1093/ismeco/ycaf232": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "1",
@@ -66897,6 +67637,86 @@
       "relation": {},
       "article-number": "e70366"
     },
+    "10.1111/1462-2920.70410": {
+      "DOI": "10.1111/1462-2920.70410",
+      "title": [
+        "Differences in Siderophore Production During the Growth of Phytoplankton in Southern Ocean Incubation Experiments Under High‐ and Low‐Iron Conditions"
+      ],
+      "container-title": [
+        "Environmental Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "28",
+      "issue": "9",
+      "article-number": "e70410",
+      "author": [
+        {
+          "family": "Bundy",
+          "given": "Randelle M."
+        },
+        {
+          "family": "Buck",
+          "given": "Kristen N."
+        },
+        {
+          "family": "Jenkins",
+          "given": "Bethany D."
+        },
+        {
+          "family": "Chappell",
+          "given": "P. Dreux"
+        },
+        {
+          "family": "Repeta",
+          "given": "Daniel J."
+        },
+        {
+          "family": "Sterling",
+          "given": "Alexa"
+        },
+        {
+          "family": "Yang",
+          "given": "Shannon M."
+        },
+        {
+          "family": "Holland",
+          "given": "Laura"
+        },
+        {
+          "family": "Mahieu",
+          "given": "Léo"
+        },
+        {
+          "family": "Moore",
+          "given": "Laura E."
+        }
+      ]
+    },
     "10.1111/1749-4877.12954": {
       "publisher": "Wiley",
       "issue": "2",
@@ -68021,6 +68841,217 @@
       "relation": {},
       "article-number": "e70372"
     },
+    "10.1111/gbi.12608": {
+      "publisher": "Wiley",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2025-06-30T00:00:00Z",
+            "timestamp": 1751241600000
+          },
+          "content-version": "am",
+          "delay-in-days": 365,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#am"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                6,
+                30
+              ]
+            ],
+            "date-time": "2024-06-30T00:00:00Z",
+            "timestamp": 1719705600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            7
+          ]
+        ]
+      },
+      "DOI": "10.1111/gbi.12608",
+      "type": "journal-article",
+      "title": [
+        "Carbonate chimneys at the highly productive point Dume methane seep: Fine‐scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long‐lived methane‐metabolizing habitats"
+      ],
+      "volume": "22",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9874-3800",
+          "authenticated-orcid": false,
+          "given": "Peter",
+          "family": "Schroedl",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biology Boston University  Boston Massachusetts USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michael",
+          "family": "Silverstein",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Bioinformatics Program Boston University  Boston Massachusetts USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Daisy",
+          "family": "DiGregorio",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Boston University  Boston Massachusetts USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Clara L.",
+          "family": "Blättler",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of the Geophysical Sciences University of Chicago  Chicago Illinois USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sean",
+          "family": "Loyd",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Geological Sciences California State University Fullerton  Fullerton California USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6937-9755",
+          "authenticated-orcid": false,
+          "given": "Harold J.",
+          "family": "Bradbury",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth, Ocean and Atmospheric Sciences University of British Columbia  Vancouver British Columbia Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R. Lawrence",
+          "family": "Edwards",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth and Environmental Science University of Minnesota  Minneapolis Minnesota USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeffrey",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Boston University  Boston Massachusetts USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            30
+          ]
+        ]
+      },
+      "container-title": [
+        "Geobiology"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            30
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1111/gbi.12608",
+      "relation": {},
+      "article-number": "e12608"
+    },
     "10.1111/gbi.12618": {
       "publisher": "Wiley",
       "issue": "5",
@@ -68372,6 +69403,70 @@
       "relation": {},
       "article-number": "e70015"
     },
+    "10.1111/gcb.70910": {
+      "DOI": "10.1111/gcb.70910",
+      "title": [
+        "Enhancing Role of Nitrogen Fixation in Biogeochemical Cycles of the Pacific Arctic"
+      ],
+      "container-title": [
+        "Global Change Biology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            15
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "32",
+      "issue": "5",
+      "article-number": "e70910",
+      "author": [
+        {
+          "family": "Shiozaki",
+          "given": "Takuhei"
+        },
+        {
+          "family": "Fujiwara",
+          "given": "Amane"
+        },
+        {
+          "family": "Watanabe",
+          "given": "Eiji"
+        },
+        {
+          "family": "Nishino",
+          "given": "Shigeto"
+        },
+        {
+          "family": "Harada",
+          "given": "Naomi"
+        },
+        {
+          "family": "Makabe",
+          "given": "Akiko"
+        }
+      ]
+    },
     "10.1111/j.1462-2920.2008.01712.x": {
       "publisher": "Wiley",
       "issue": "12",
@@ -68665,6 +69760,115 @@
       "URL": "http://dx.doi.org/10.1111/jeu.70018",
       "relation": {},
       "article-number": "e70018"
+    },
+    "10.1111/jeu.70133": {
+      "DOI": "10.1111/jeu.70133",
+      "title": [
+        "Spatial Diversity of Marine Protists Along the Northern Norway Fjords During the Sub‐Arctic Summer"
+      ],
+      "container-title": [
+        "Journal of Eukaryotic Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "73",
+      "issue": "6",
+      "article-number": "e70133",
+      "author": [
+        {
+          "family": "Gran‐Stadniczeñko",
+          "given": "Sandra"
+        },
+        {
+          "family": "Anestis",
+          "given": "Konstantinos"
+        },
+        {
+          "family": "Bunse",
+          "given": "Carina"
+        },
+        {
+          "family": "Edvardsen",
+          "given": "Bente"
+        },
+        {
+          "family": "Egbers",
+          "given": "Philipp"
+        },
+        {
+          "family": "Henkel",
+          "given": "Rohan"
+        },
+        {
+          "family": "Hörstmann",
+          "given": "Cora"
+        },
+        {
+          "family": "Klemm",
+          "given": "Kerstin"
+        },
+        {
+          "family": "Kühne",
+          "given": "Nancy"
+        },
+        {
+          "family": "Moritz",
+          "given": "Franco"
+        },
+        {
+          "family": "Neuhaus",
+          "given": "Stefan"
+        },
+        {
+          "family": "Šupraha",
+          "given": "Luka"
+        },
+        {
+          "family": "Tebben",
+          "given": "Jan"
+        },
+        {
+          "family": "Voss",
+          "given": "Daniela"
+        },
+        {
+          "family": "Wilms",
+          "given": "Sabrina N."
+        },
+        {
+          "family": "Wohlrab",
+          "given": "Sylke"
+        },
+        {
+          "family": "John",
+          "given": "Uwe"
+        }
+      ]
     },
     "10.1111/mec.16786": {
       "publisher": "Wiley",
@@ -69493,6 +70697,175 @@
       "URL": "https://doi.org/10.1111/mec.70476",
       "relation": {},
       "article-number": "e70476"
+    },
+    "10.1126/sciadv.adw4289": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "34",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2025-08-22T00:00:00Z",
+            "timestamp": 1755820800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.science.org/content/page/science-licenses-journal-article-reuse"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.adw4289",
+      "type": "journal-article",
+      "title": [
+        "Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia"
+      ],
+      "volume": "11",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7600-1582",
+          "authenticated-orcid": true,
+          "given": "Hang",
+          "family": "Yu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Urban and Environmental Sciences, Peking University, Beijing 100871, China."
+            },
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8849-7506",
+          "authenticated-orcid": true,
+          "given": "Shuai",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2779-9049",
+          "authenticated-orcid": true,
+          "given": "Yamini",
+          "family": "Jangir",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6819-373X",
+          "authenticated-orcid": true,
+          "given": "Gunter",
+          "family": "Wegener",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MARUM, Center for Marine Environmental Sciences, University of Bremen, Bremen 28359, Germany."
+            },
+            {
+              "name": "Max Planck Institute for Marine Microbiology, Bremen 28359, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5374-6178",
+          "authenticated-orcid": true,
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5599-6309",
+          "authenticated-orcid": true,
+          "given": "Mohamed Y.",
+          "family": "El-Naggar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Science Advances"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1126/sciadv.adw4289",
+      "relation": {},
+      "article-number": "eadw4289"
     },
     "10.1126/sciadv.aed1936": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
@@ -74064,6 +75437,63 @@
       "relation": {},
       "article-number": "e00117-23"
     },
+    "10.1128/mbio.00749-25": {
+      "DOI": "10.1128/mbio.00749-25",
+      "title": [
+        "Nitrogen cycling during an Arctic bloom: from chemolithotrophy to nitrogen assimilation"
+      ],
+      "container-title": [
+        "mBio"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            11
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "6",
+      "article-number": "e00749-25",
+      "author": [
+        {
+          "family": "Laso-Pérez",
+          "given": "Rafael"
+        },
+        {
+          "family": "Rivas-Santisteban",
+          "given": "Juan"
+        },
+        {
+          "family": "Fernandez-Gonzalez",
+          "given": "Nuria"
+        },
+        {
+          "family": "Mundy",
+          "given": "Christopher J."
+        },
+        {
+          "family": "Tamames",
+          "given": "Javier"
+        },
+        {
+          "family": "Pedrós-Alió",
+          "given": "Carlos"
+        }
+      ]
+    },
     "10.1128/mbio.00992-24": {
       "publisher": "American Society for Microbiology",
       "issue": "8",
@@ -75857,6 +77287,55 @@
       "URL": "https://doi.org/10.1128/mra.00638-26",
       "relation": {},
       "article-number": "e00638-26"
+    },
+    "10.1128/mra.01298-24": {
+      "DOI": "10.1128/mra.01298-24",
+      "title": [
+        "High-quality metagenomic-assembled genomes from sea ice and seawater of the Southern Ocean"
+      ],
+      "container-title": [
+        "Microbiology Resource Announcements"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            10
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "7",
+      "article-number": "e01298-24",
+      "author": [
+        {
+          "family": "Buthelezi",
+          "given": "Z. M."
+        },
+        {
+          "family": "Pierneef",
+          "given": "R. E."
+        },
+        {
+          "family": "Bezuidt",
+          "given": "O. K. I."
+        },
+        {
+          "family": "Makhalanyane",
+          "given": "T. P."
+        }
+      ]
     },
     "10.1128/mra.01346-25": {
       "publisher": "American Society for Microbiology",
@@ -85991,6 +87470,55 @@
       "relation": {},
       "article-number": "247"
     },
+    "10.1186/s40168-025-02262-z": {
+      "DOI": "10.1186/s40168-025-02262-z",
+      "title": [
+        "Cold adaptation and horizontal gene transfer shape Antarctic sponge microbiomes"
+      ],
+      "container-title": [
+        "Microbiome"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            26
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            26
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "1",
+      "article-number": "243",
+      "author": [
+        {
+          "family": "Manrique-de-la-Cuba",
+          "given": "Maria F."
+        },
+        {
+          "family": "López-Rodríguez",
+          "given": "Marileyxis"
+        },
+        {
+          "family": "Abades",
+          "given": "Sebastián"
+        },
+        {
+          "family": "Trefault",
+          "given": "Nicole"
+        }
+      ]
+    },
     "10.1186/s40168-025-02280-x": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -86421,6 +87949,83 @@
       "URL": "http://dx.doi.org/10.1186/s40793-024-00585-2",
       "relation": {},
       "article-number": "43"
+    },
+    "10.1186/s40793-025-00663-z": {
+      "DOI": "10.1186/s40793-025-00663-z",
+      "title": [
+        "Spatial and temporal variation of Antarctic microbial interactions: a study around the west Antarctic Peninsula"
+      ],
+      "container-title": [
+        "Environmental Microbiome"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            8
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            8
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "20",
+      "issue": "1",
+      "article-number": "21",
+      "author": [
+        {
+          "family": "Sow",
+          "given": "Swan L. S."
+        },
+        {
+          "family": "van de Poll",
+          "given": "Willem H."
+        },
+        {
+          "family": "Eveleth",
+          "given": "Rachel"
+        },
+        {
+          "family": "Rich",
+          "given": "Jeremy J."
+        },
+        {
+          "family": "Ducklow",
+          "given": "Hugh W."
+        },
+        {
+          "family": "Rozema",
+          "given": "Patrick D."
+        },
+        {
+          "family": "Luria",
+          "given": "Catherine M."
+        },
+        {
+          "family": "Bolhuis",
+          "given": "Henk"
+        },
+        {
+          "family": "Meredith",
+          "given": "Michael P."
+        },
+        {
+          "family": "Amaral-Zettler",
+          "given": "Linda A."
+        },
+        {
+          "family": "Engelmann",
+          "given": "Julia C."
+        }
+      ]
     },
     "10.1186/s40793-025-00777-4": {
       "publisher": "Springer Science and Business Media LLC",
@@ -95619,6 +97224,58 @@
       "relation": {},
       "article-number": "1287147"
     },
+    "10.3389/fmicb.2024.1407888": {
+      "DOI": "10.3389/fmicb.2024.1407888",
+      "title": [
+        "Transition from a mixotrophic/heterotrophic protist community during the dark winter to a photoautotrophic spring community in surface waters of Disko Bay, Greenland"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            3
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "15",
+      "article-number": "1407888",
+      "author": [
+        {
+          "family": "Bruhn",
+          "given": "Claudia Sabine"
+        },
+        {
+          "family": "Lundholm",
+          "given": "Nina"
+        },
+        {
+          "family": "Hansen",
+          "given": "Per Juel"
+        },
+        {
+          "family": "Wohlrab",
+          "given": "Sylke"
+        },
+        {
+          "family": "John",
+          "given": "Uwe"
+        }
+      ]
+    },
     "10.3389/fmicb.2024.1422941": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -96312,6 +97969,58 @@
       "URL": "https://doi.org/10.3389/fmicb.2025.1687453",
       "relation": {},
       "article-number": "1687453"
+    },
+    "10.3389/fmicb.2025.1707790": {
+      "DOI": "10.3389/fmicb.2025.1707790",
+      "title": [
+        "Bacterioplankton dynamics during winter freezing in a meltwater pond near Bratina Island, Antarctica"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            14
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            14
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "16",
+      "article-number": "1707790",
+      "author": [
+        {
+          "family": "Noell",
+          "given": "Stephen E."
+        },
+        {
+          "family": "Archer",
+          "given": "Stephen D. J."
+        },
+        {
+          "family": "Hawes",
+          "given": "Ian"
+        },
+        {
+          "family": "Cary",
+          "given": "S. Craig"
+        },
+        {
+          "family": "McDonald",
+          "given": "Ian R."
+        }
+      ]
     },
     "10.3389/fmicb.2025.1720187": {
       "publisher": "Frontiers Media SA",
@@ -97633,6 +99342,62 @@
       "URL": "https://doi.org/10.3389/fmicb.2026.1786397",
       "relation": {},
       "article-number": "1786397"
+    },
+    "10.3389/fmicb.2026.1835163": {
+      "DOI": "10.3389/fmicb.2026.1835163",
+      "title": [
+        "Ecological differentiation at the polar frontier: metabolic strategies of endemic and cosmopolitan bacteria in Antarctic microbial mats"
+      ],
+      "container-title": [
+        "Frontiers in Microbiology"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            24
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            24
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "17",
+      "article-number": "1835163",
+      "author": [
+        {
+          "family": "Górniak",
+          "given": "Dorota"
+        },
+        {
+          "family": "Świątecki",
+          "given": "Aleksander"
+        },
+        {
+          "family": "Kowalik",
+          "given": "Jakub"
+        },
+        {
+          "family": "Grzesiak",
+          "given": "Jakub"
+        },
+        {
+          "family": "Możejko-Ciesielska",
+          "given": "Justyna"
+        },
+        {
+          "family": "Zdanowski",
+          "given": "Marek K."
+        }
+      ]
     },
     "10.3390/biology12101310": {
       "publisher": "MDPI AG",

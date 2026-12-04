@@ -7184,6 +7184,87 @@
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
     },
     {
+      "id": "seep-candidate:10-1029-2025gl117494",
+      "doi": "10.1029/2025gl117494",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Cryptic Carbon Cycle at Methane‐Seeps of the South China Sea: Evidence From Porewaters",
+      "publication_date": "2025-11-29",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Jinyu Zhu",
+        "Xiaoming Miao",
+        "Hongxiang Guan",
+        "Hangyu Nan",
+        "Yiwei Zhang",
+        "Yuqian Zhang",
+        "Nengyou Wu",
+        "Sanzhong Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Jinyu",
+          "lastName": "Zhu"
+        },
+        {
+          "firstName": "Xiaoming",
+          "lastName": "Miao"
+        },
+        {
+          "firstName": "Hongxiang",
+          "lastName": "Guan"
+        },
+        {
+          "firstName": "Hangyu",
+          "lastName": "Nan"
+        },
+        {
+          "firstName": "Yiwei",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Yuqian",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Nengyou",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Sanzhong",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "Geophysical Research Letters",
+      "volume": "52",
+      "issue": "23",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1029/2025gl117494",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T04:33:30.108605+00:00",
+      "last_seen_at": "2026-12-04T04:33:30.108605+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-bioorg-2025-109304",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -8453,6 +8534,68 @@
       "discovery_source": "Primary-source citation and Methods follow-up",
       "first_discovered_at": "2026-11-05T18:50:35.617460+00:00",
       "last_seen_at": "2026-11-05T18:50:35.617460+00:00"
+    },
+    {
+      "id": "seep-candidate:10-1186-s40793-025-00777-4",
+      "doi": "10.1186/s40793-025-00777-4",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground",
+      "publication_date": "2025-09-29",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yan Wang",
+        "Lin Gong",
+        "Dong Dong",
+        "Xinzheng Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yan",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Lin",
+          "lastName": "Gong"
+        },
+        {
+          "firstName": "Dong",
+          "lastName": "Dong"
+        },
+        {
+          "firstName": "Xinzheng",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "Environmental Microbiome",
+      "volume": "20",
+      "issue": "1",
+      "pages": "",
+      "pmid": "41024212",
+      "pmcid": "PMC12481749",
+      "url": "https://doi.org/10.1186/s40793-025-00777-4",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane",
+        "sulfur",
+        "genomes"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T04:33:30.108605+00:00",
+      "last_seen_at": "2026-12-04T04:33:30.108605+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-marpolbul-2025-118763",
@@ -10226,6 +10369,121 @@
       "discovery_source": "Primary-source citation and Methods follow-up",
       "first_discovered_at": "2026-10-13T06:50:45.935841+00:00",
       "last_seen_at": "2026-10-13T06:50:45.935841+00:00"
+    },
+    {
+      "id": "seep-candidate:10-1038-s41597-025-05392-z",
+      "doi": "10.1038/s41597-025-05392-z",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "A single-cell plume transcriptome atlas of the cold-seep tubeworm Paraescarpia echinospica",
+      "publication_date": "2025-06-17",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yingying Zhang",
+        "Xianghui Zhang",
+        "Nannan Zhang",
+        "Hongxi Chen",
+        "Jie Ma",
+        "Zhen Cui",
+        "Qianyue Ji",
+        "Ximeng Dong",
+        "Yunlu Xiao",
+        "Zhe Zhang",
+        "Guangyi Fan",
+        "Weijia Zhang",
+        "Shanshan Liu",
+        "Haibin Zhang",
+        "Liang Meng"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yingying",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Xianghui",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Nannan",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Hongxi",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Jie",
+          "lastName": "Ma"
+        },
+        {
+          "firstName": "Zhen",
+          "lastName": "Cui"
+        },
+        {
+          "firstName": "Qianyue",
+          "lastName": "Ji"
+        },
+        {
+          "firstName": "Ximeng",
+          "lastName": "Dong"
+        },
+        {
+          "firstName": "Yunlu",
+          "lastName": "Xiao"
+        },
+        {
+          "firstName": "Zhe",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Guangyi",
+          "lastName": "Fan"
+        },
+        {
+          "firstName": "Weijia",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Shanshan",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Haibin",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Liang",
+          "lastName": "Meng"
+        }
+      ],
+      "journal": "Scientific Data",
+      "volume": "12",
+      "issue": "1",
+      "pages": "",
+      "pmid": "40527908",
+      "pmcid": "PMC12174347",
+      "url": "https://doi.org/10.1038/s41597-025-05392-z",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methods"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T04:33:30.108605+00:00",
+      "last_seen_at": "2026-12-04T04:33:30.108605+00:00"
     },
     {
       "id": "seep-candidate:10-3897-zookeys-1241-128991",
@@ -16711,6 +16969,78 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1128-msystems-00176-24",
+      "doi": "10.1128/msystems.00176-24",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters",
+      "publication_date": "2024-08-06",
+      "publication_date_precision": "day",
+      "year": 2024,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Jiawei Chen",
+        "Lixia Deng",
+        "Xiao Wang",
+        "Cheng Zhong",
+        "Xiaomin Xia",
+        "Hongbin Liu"
+      ],
+      "author_records": [
+        {
+          "firstName": "Jiawei",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Lixia",
+          "lastName": "Deng"
+        },
+        {
+          "firstName": "Xiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Cheng",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Xiaomin",
+          "lastName": "Xia"
+        },
+        {
+          "firstName": "Hongbin",
+          "lastName": "Liu"
+        }
+      ],
+      "journal": "mSystems",
+      "volume": "9",
+      "issue": "9",
+      "pages": "",
+      "pmid": "39105582",
+      "pmcid": "PMC11406894",
+      "url": "https://doi.org/10.1128/msystems.00176-24",
+      "compartments": [
+        "bottom-water",
+        "water-column"
+      ],
+      "topics": [
+        "nitrogen",
+        "methane",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-04T04:33:30.108605+00:00",
+      "last_seen_at": "2026-12-04T04:33:30.108605+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-jgsce-2024-205362",
@@ -30971,6 +31301,8 @@
         "community"
       ],
       "sites": [
+        "haima",
+        "site-f",
         "regional"
       ],
       "priority": "microbial",

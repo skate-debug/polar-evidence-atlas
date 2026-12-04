@@ -895,15 +895,15 @@
       "candidate_id": "global-seep-candidate:10-1016-j-dsr2-2026-105620",
       "source_id": "src:gcs-vestnesa-hoenir-seep-field",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1016/j.dsr2.2026.105620",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://oulurepo.oulu.fi/bitstream/handle/10024/61722/nbnfioulu-202604132571.pdf?isAllowed=y&sequence=1",
+      "locator": "Material and methods §2.1 and Table 1; Results, biological image analysis, Table 2 and Figure 4; Discussion.",
       "reason": "Use to extend Fram Strait seep geography beyond the classic eastern pockmarks.",
       "reason_zh": "用于把弗拉姆海峡冷泉地理扩展到经典东翼麻坑之外。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment",
         "interface"
@@ -5147,13 +5147,29 @@
     {
       "doi": "10.1111/gbi.12608",
       "candidate_id": "global-seep-candidate:10-1111-gbi-12608",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-point-dume-carbonate-microhabitats",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://open.bu.edu/server/api/core/bitstreams/6e5dd5bd-2ea1-4993-a7d4-bfbe8e6907ab/content",
+      "locator": "Materials & Methods, Site Characterization and Sample Collection and Microbial Community Analysis; Results and Discussion, Sample 1b.",
+      "reason": "A Northeast Pacific carbonate comparator for discussing within-structure patchiness and separating dated mineral growth from contemporary microbial signals.",
+      "reason_zh": "作为东北太平洋碳酸盐对照，讨论结构内部斑块性，并区分有年代约束的矿物生长与现存微生物信号。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1111/gbi.12618",
@@ -5324,6 +5340,34 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.1126/sciadv.adw4289",
+      "candidate_id": "global-seep-candidate:10-1126-sciadv-adw4289",
+      "source_id": "src:fl-anme-srb-redox-conduction-comparison",
+      "status": "curated",
+      "reviewed_at": "2026-12-03",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372872/",
+      "locator": "Materials and Methods, Sample collection and enrichment cultivation of ANME/SRB consortia and Electrochemical measurements; Results, generator–collector analysis, Figure 3.",
+      "reason": "A direct mechanistic precedent in a separate system, stronger than co-occurrence alone when discussing possible electron transfer in seep samples.",
+      "reason_zh": "作为独立体系的直接机制先例，用于讨论冷泉样品潜在的电子传递，证据强于单纯共现。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "cultivation"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1126/sciadv.aef5836",
@@ -5724,29 +5768,16 @@
       "doi": "10.1128/msystems.00176-24",
       "candidate_id": "global-seep-candidate:10-1128-msystems-00176-24",
       "source_id": "src:gcs-seep-bottom-water-diazotrophs",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/39105582",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Use for chemosynthetic diazotrophy in seep bottom water when the sampling region is left unspecified.",
-      "reason_zh": "在采样海域未说明时，用于冷泉底层水的化能固氮。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
-      "compartments": [
-        "bottom-water"
-      ],
-      "topics": [
-        "nitrogen",
-        "methane",
-        "genomes"
-      ],
-      "sites": [
-        "global-unspecified"
-      ],
-      "comparison_role": "mechanistic_context",
-      "inspected_abstract_sha256": "a8190878caabfbb424ab6f5aad55bc45b3b9d7b21db4e69825e53cc0367689a3"
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11406894/",
+      "locator": "Materials and Methods, Sample collection and geochemical analysis; Results and Discussion, Diazotroph relative abundance and community in cold-seep bottom waters and Transcriptional activity of Seep-BW-D1, Figures 1C and 4.",
+      "reason": "Full-text Methods identify Haima in the South China Sea as the sampled seep. Reclassified as direct regional evidence under the existing source ID.",
+      "reason_zh": "全文方法确认采样冷泉为南海海马。保留原有来源 ID，改归南海直接证据。",
+      "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison."
     },
     {
       "doi": "10.1128/msystems.00184-16",
@@ -6466,30 +6497,16 @@
       "doi": "10.1186/s40793-025-00777-4",
       "candidate_id": "global-seep-candidate:10-1186-s40793-025-00777-4",
       "source_id": "src:gcs-seep-sponge-oxidizer-mags",
-      "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/41024212",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Use for host-specific selection within shared chemosynthetic symbiont groups.",
-      "reason_zh": "用于共享化能共生类群内部的宿主特异选择。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
-      "compartments": [
-        "symbiosis"
-      ],
-      "topics": [
-        "symbioses",
-        "methane",
-        "sulfur",
-        "genomes"
-      ],
-      "sites": [
-        "global-unspecified"
-      ],
-      "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": "4046eda89d5db3ea4e4670c97c9e9eded92298ea1939f156ee4a2141f0409f48"
+      "evidence_url": "https://link.springer.com/article/10.1186/s40793-025-00777-4",
+      "locator": "Methods, Sample collection and taxonomic identification and MAGs construction and abundance calculation; Results, Metabolism-related microorganisms and Specificity of the sponge-SOB and sponge-MOB association, Figures 3B–4.",
+      "reason": "Full-text Methods identify Formosa Ridge in the South China Sea. The host metagenomes are regional evidence, not an external comparison.",
+      "reason_zh": "全文方法确认采样站位为南海福尔摩沙海脊。宿主宏基因组是南海证据，并非外部对照。",
+      "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison."
     },
     {
       "doi": "10.1186/s40793-026-00968-7",
@@ -7464,15 +7481,15 @@
       "candidate_id": "global-seep-candidate:10-3389-fmars-2026-1900674",
       "source_id": "src:gcs-costa-rica-mound12-disturbance",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/fmars.2026.1900674",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1900674/full",
+      "locator": "Methods §§2.1, 2.4–2.5; Results §3.3.1 and Table 2; Discussion §4.3.",
       "reason": "Use as a Costa Rica example of tectonic disturbance changing seepage and symbiotic species distributions.",
       "reason_zh": "作为构造扰动改变渗漏和共生生物分布的哥斯达黎加实例。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "symbiosis"
       ],
@@ -8347,15 +8364,15 @@
       "candidate_id": "global-seep-candidate:10-5194-bg-23-1459-2026",
       "source_id": "src:gcs-laptev-hopanoid-methane",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-03",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.5194/bg-23-1459-2026",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://bg.copernicus.org/articles/23/1459/2026/",
+      "locator": "Methods §§2.1–2.4; Results §§3.2.3 and 3.3, Figures 3–5; Discussion §§4.2.2–4.2.3.",
       "reason": "Use for time-integrated aerobic methane oxidation where Laptev seawater methane is patchy.",
       "reason_zh": "用于海水甲烷分布不均时，拉普捷夫有氧甲烷氧化的时间积分证据。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],

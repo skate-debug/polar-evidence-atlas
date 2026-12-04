@@ -1,16 +1,16 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 516 active DOI records; 166 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 517 active DOI records; 166 persistent curated comparisons; 22 archived records.
 
-Access: 100 abstract-scoped, 14 bibliographic-record only, 52 inspected full-text passages. / 核查材料：100 篇限于摘要，14 篇仅有经核验书目记录，52 篇已核查相关全文段落。
+Access: 95 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 56 inspected full-text passages. / 核查材料：95 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，56 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 310 |
+| awaiting_source_review | 309 |
 | curated | 146 |
-| excluded | 5 |
+| excluded | 7 |
 | version_check | 55 |
 
 ## Remaining candidates / 待核查候选
@@ -99,6 +99,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Genomic and metatranscriptomic analyses reveal an active microbial hydrocarbon cycle in the photic zone](https://doi.org/10.1101/2025.10.24.684404) (2025; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
+- [Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground.](https://doi.org/10.1186/s40793-025-00777-4) (2025; excluded). Full-text Methods identify Formosa Ridge in the South China Sea. The host metagenomes are regional evidence, not an external comparison. 全文方法确认采样站位为南海福尔摩沙海脊。宿主宏基因组是南海证据，并非外部对照。
+  Next action: Use the same full-text profile in the South China Sea collection; not an external comparison.
 - [Very-long-range dynamic triggering of mud volcano unrest and silent magnitude-6 fault slip.](https://doi.org/10.1126/science.adv8438) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Survival strategies for the microbiome in a vent-dwelling glass sponge from the middle Okinawa Trough.](https://doi.org/10.3389/fmicb.2025.1636046) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -197,6 +199,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Gigantidas niobengalensis sp. nov. (Bivalvia: Mytiloidea) from a methane seep in the Krishna–Godavari Basin, Bay of Bengal](https://doi.org/10.61733/jconch/4521) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters.](https://doi.org/10.1128/msystems.00176-24) (2024; excluded). Full-text Methods identify Haima in the South China Sea as the sampled seep. Reclassified as direct regional evidence under the existing source ID. 全文方法确认采样冷泉为南海海马。保留原有来源 ID，改归南海直接证据。
+  Next action: Use the same full-text profile in the South China Sea collection; not an external comparison.
 - [Discovery of deep-sea acoels from a chemosynthesis-based ecosystem.](https://doi.org/10.1098/rsbl.2023.0573) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Abundance, identity, and potential diazotrophic activity of nifH -containing organisms at marine cold seeps](https://doi.org/10.1101/2024.07.31.606060) (2024; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
@@ -208,8 +212,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Promethearchaeum syntrophicum gen. nov., sp. nov., an anaerobic, obligately syntrophic archaeon, the first isolate of the lineage 'Asgard' archaea, and proposal of the new archaeal phylum Promethearchaeota phyl. nov. and kingdom Promethearchaeati regn. nov.](https://doi.org/10.1099/ijsem.0.006435) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Global Marine Cold Seep Metagenomes Reveal Diversity of Taxonomy, Metabolic Function, and Natural Products.](https://doi.org/10.1093/gpbjnl/qzad006) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Carbonate chimneys at the highly productive point Dume methane seep: Fine-scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long-lived methane-metabolizing habitats.](https://doi.org/10.1111/gbi.12608) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Metagenomic insights into Heimdallarchaeia clades from the deep-sea cold seep and hydrothermal vent.](https://doi.org/10.1186/s40793-024-00585-2) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

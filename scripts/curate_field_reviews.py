@@ -108,6 +108,7 @@ def materialize(library, packets):
         seep_reviews[collection] = load_data(prefix + "_reviews.json", {"reviews": []})
     added = 0
     metadata_changed = False
+    source_title_changed = False
     discovery_metadata = None
     for doi, row in packets.items():
         sid = "src:fl-" + row["slug"]
@@ -124,6 +125,14 @@ def materialize(library, packets):
                 if "author" in edits:
                     candidates[doi]["authors"] = [[a["family"], a["given"]] for a in edits["author"]]
                     candidates[doi]["author_count"] = len(edits["author"])
+                if "title" in edits:
+                    title = one(edits["title"])
+                    candidates[doi]["title"] = title
+                    source = source_by_doi[doi]
+                    if source["title"] != title:
+                        source["title"] = title
+                        translations["sources"][sid]["_source_hash"] = digest(source_payload(source))
+                        source_title_changed = True
             continue
         regional = seep_candidates.get(row.get("collection"), {}).get(doi)
         journal = candidates.get(doi) or regional
@@ -244,7 +253,7 @@ def materialize(library, packets):
             changed.add(field)
         added += 1
     # Resumable with no duplicate sources or claims; existing profiles are not overwritten.
-    if added:
+    if added or source_title_changed:
         library["records"] = sorted(candidates.values(), key=lambda item: item["doi"])
         metadata["generated_at"] = max(row["reviewed_at"] for row in packets.values())
         for file, obj in (("sources", sources), ("claims", claims), ("metadata", metadata), ("i18n.zh-CN", translations)):

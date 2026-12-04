@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:32:13.580288+00:00",
+  "generated_at": "2026-12-04T07:04:34.028029+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {

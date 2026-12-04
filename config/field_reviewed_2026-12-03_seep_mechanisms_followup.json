@@ -1,0 +1,105 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1029/2025gl117494", "slug": "haima-porewater-reverse-aom",
+      "title_zh": "南海海马冷泉孔隙水同位素与逆向厌氧甲烷氧化模型",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:south-china-sea", "region:haima-seep"], "compartments": ["sediment"], "topics": ["methane", "carbon", "geochemistry"], "sites": ["haima"],
+      "habitats": ["habitat:seep-sediment"], "methods": ["method:geochemistry", "method:reactive-transport-model"], "processes": ["process:anaerobic-methane-oxidation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL117494",
+      "type": ["Three sediment cores with porewater and isotope modeling", "三根沉积物岩芯的孔隙水与同位素模拟"],
+      "scope": ["Haima cores PC1, ROV2 and PC3; 1,378–1,470 m water depth and core lengths 5.5–8.5 m.", "海马 PC1、ROV2 和 PC3 岩芯，水深 1,378—1,470 米，岩芯长 5.5—8.5 米。"],
+      "time": ["June 2021 and May 2022 aboard Haiyang-6.", "2021 年 6 月和 2022 年 5 月，海洋六号。"],
+      "design": ["Measured dissolved species and methane/DIC isotopes in depth profiles; evaluated reversible anaerobic methane oxidation (AOM) in a one-dimensional steady-state reaction–transport model.", "实测深度剖面的溶解组分、甲烷和溶解无机碳同位素，以一维稳态反应输运模型评估可逆厌氧甲烷氧化。"],
+      "use": ["Cite for Haima sediment boundaries and the sensitivity of a methane-isotope interpretation to incorporating reverse AOM.", "可引用海马沉积物转换带及甲烷同位素解释对纳入逆向厌氧甲烷氧化的敏感性。"],
+      "limit": ["The suggested reversibility and sulfate thresholds are site-dependent model estimates, not tracer-confirmed rates or proportions of microbial taxa.", "推定的可逆程度和硫酸盐阈值是随站位变化的模型估计，不是示踪确证速率或微生物类群比例。"],
+      "findings": [
+        {"id": "site-transition-depths", "object": "habitat:seep-sediment", "evidence": "inferred",
+         "statement": ["The profiles indicated sulfate–methane transition depths of 3.8 m below seafloor at PC3, 4.5 m at ROV2 and 8.4 m at PC1.", "剖面指示 PC3、ROV2 与 PC1 的硫酸盐—甲烷转换带分别位于海底以下 3.8、4.5 和 8.4 米。"],
+         "basis": ["Transition boundaries inferred from depth-resolved porewater observations.", "根据分深度孔隙水观测推断的转换带界限。"],
+         "locator": ["Methods §2.1; Results §3.1, Figure 1B.", "方法第 2.1 节；结果第 3.1 节，图 1B。"]},
+        {"id": "reverse-aom-sensitivity", "object": "process:anaerobic-methane-oxidation", "evidence": "modeled",
+         "statement": ["In the model sensitivity run, setting reverse AOM to zero removed the pronounced negative methane carbon-isotope excursion within the transition zone.", "模型敏感性试验中，将逆向厌氧甲烷氧化设为零后，转换带内甲烷碳同位素的显著负偏移消失。"],
+         "basis": ["Scenario contrast conditional on the model's reaction and fractionation terms.", "取决于所设反应与分馏项的模型情景对比。"],
+         "locator": ["Methods §2.2; Results §3.2; Discussion §4.2, Figure 2E.", "方法第 2.2 节；结果第 3.2 节；讨论第 4.2 节，图 2E。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-025-05392-z", "slug": "haima-tubeworm-plume-cell-atlas",
+      "title_zh": "海马冷泉管虫 Paraescarpia echinospica 羽冠的单细胞转录组图谱",
+      "collection": "scs-cold-seeps", "fields": ["scs-cold-seeps"], "domains": ["Cold-seep eukaryotes", "Cold-seep symbioses"], "poles": [],
+      "regions": ["region:south-china-sea", "region:haima-seep"], "compartments": ["symbiosis"], "topics": ["symbioses", "methods"], "sites": ["haima"],
+      "habitats": ["habitat:seep-symbiosis"], "methods": ["method:host-transcriptomics"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12174347/",
+      "type": ["Single-animal host tissue transcriptome resource", "单个动物宿主组织的转录组资源"],
+      "scope": ["Paraescarpia echinospica from Haima at about 1,387 m water depth. The single-cell observations concern one animal's exposed plume.", "海马约 1,387 米水深的 Paraescarpia echinospica；单细胞观测针对一个动物个体的外露羽冠。"],
+      "time": ["February 2023 collection via Shenhai Yongshi.", "2023 年 2 月，深海勇士号采集。"],
+      "design": ["Generated a host plume single-cell dataset and long-read transcript resource, validated by mapping to the host reference and examining cluster markers.", "生成宿主羽冠单细胞数据及长读长转录本资源，以宿主参考基因组比对及聚类标记作核验。"],
+      "use": ["Host-tissue context and a publicly available dataset for discussing tubeworm physiology alongside distinct symbiont or sediment studies.", "作为管虫宿主组织资料和开放数据资源，与独立的共生体或沉积物研究配合讨论生理。"],
+      "limit": ["Seven libraries represent one specimen, not seven biological replicates. The plume resource does not measure trophosome symbionts, sediment community diversity or methane oxidation.", "七个文库来自一个标本而非七个生物学重复。羽冠资源未测营养体共生菌、沉积物群落多样性或甲烷氧化。"],
+      "accessions": ["CNP0005607", "GSE281931", "GSE283331"],
+      "findings": [
+        {"id": "quality-controlled-plume-cells", "object": "method:host-transcriptomics", "evidence": "reported",
+         "statement": ["The published single-cell landscape contained 10,689 quality-filtered host plume cells; seven libraries and their quality summaries were reported separately.", "已发表单细胞图谱包括 10,689 个质控后的宿主羽冠细胞，并单列七个文库及其质控摘要。"],
+         "basis": ["Published cell counts and quality-control statistics; cells are not independently collected animals.", "已发表细胞计数和质控统计；细胞并非独立采集的动物个体。"],
+         "locator": ["Methods, Sample collection and scRNA-Seq Data Processing and cell clustering; Technical Validation, Table 2 and Figures 2–3; Data Records.", "方法：采样、单细胞 RNA 测序处理与聚类；技术核验：表 2、图 2—3；数据记录。"]}
+      ]
+    },
+    {
+      "doi": "10.1111/gbi.12608", "slug": "point-dume-carbonate-microhabitats",
+      "title_zh": "加利福尼亚杜姆角甲烷冷泉碳酸盐烟囱的微生境异质性",
+      "collection": "global-cold-seeps", "fields": ["global-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:northeast-pacific-seeps"], "compartments": ["carbonate"], "topics": ["community", "methane", "geochemistry"], "sites": ["northeast-pacific"],
+      "habitats": ["habitat:seep-carbonate"], "methods": ["method:geochemistry", "method:amplicon-sequencing"], "taxa": ["taxon:anme"],
+      "comparison_role": "regional_comparison", "access": "publisher_full_text_extracts",
+      "evidence_url": "https://open.bu.edu/server/api/core/bitstreams/6e5dd5bd-2ea1-4993-a7d4-bfbe8e6907ab/content",
+      "type": ["Fine-scale carbonate transects across sampled chimneys", "冷泉烟囱内部的细尺度碳酸盐样带"],
+      "scope": ["Point Dume seep near Malibu, California, at about 720–730 m; carbonate microhabitats across three sampled chemoherms.", "加利福尼亚马利布附近杜姆角水深约 720—730 米，分析三处化学成因丘体的碳酸盐微生境。"],
+      "time": ["Nautilus NA084 (August 2017) and Falkor FK181005 (October 2018).", "Nautilus 号 NA084（2017 年 8 月）与 Falkor 号 FK181005（2018 年 10 月）。"],
+      "design": ["Aligned mineralogy, U–Th dates and 16S markers along selected carbonate sections, rather than pooling whole structures.", "在选定碳酸盐横断面中对齐矿物组成、铀系年龄与 16S 标记，而非将整个结构混合。"],
+      "use": ["A Northeast Pacific carbonate comparator for discussing within-structure patchiness and separating dated mineral growth from contemporary microbial signals.", "作为东北太平洋碳酸盐对照，讨论结构内部斑块性，并区分有年代约束的矿物生长与现存微生物信号。"],
+      "limit": ["Subsamples are nested in a few recovered structures. Marker representation and carbonate age do not prove coeval colonization or measure contemporary methane turnover. The inspected text is the institutional repository copy.", "子样嵌套在少数回收结构内。标记比例与碳酸盐年龄不能证明同期定殖或测量当前甲烷周转。核查文本来自机构存档。"],
+      "findings": [
+        {"id": "chemoherm-one-b-community", "object": "habitat:seep-carbonate", "evidence": "reported",
+         "statement": ["In transect 1b, Desulfobacteraceae represented 32.1 ± 4.9% of reads on average; the detected ANME subgroups had lower relative representation and peaked in the middle subsection.", "样带 1b 中，Desulfobacteraceae 读段平均占 32.1 ± 4.9%；检出的 ANME 亚群相对比例较低且在中段最高。"],
+         "basis": ["Reported 16S read representation in the specified carbonate transect.", "指定碳酸盐样带内的 16S 读段比例。"],
+         "locator": ["Materials & Methods, Site Characterization and Sample Collection and Microbial Community Analysis; Results and Discussion, Sample 1b.", "材料与方法：站位表征和采样、微生物群落分析；结果与讨论：样品 1b。"]},
+        {"id": "cap-dates", "object": "habitat:seep-carbonate", "evidence": "reported",
+         "statement": ["For sample 1c, the interior and exterior U–Th ages were 1,099 ± 363 and 447 ± 163 years, respectively.", "样品 1c 内部和外部的铀系年龄分别为 1,099 ± 363 年和 447 ± 163 年。"],
+         "basis": ["U–Th dates of two subsamples of a carbonate cap, not the age of microbes inhabiting it.", "碳酸盐顶部两个子样的铀系年龄，不是其中微生物的年龄。"],
+         "locator": ["Results and Discussion, Sample 1c, Figure 5 and cited Table S4.", "结果与讨论：样品 1c，图 5 及其所引补表 S4。"]}
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adw4289", "slug": "anme-srb-redox-conduction-comparison",
+      "title_zh": "甲烷氧化古菌与硫酸盐还原菌联合体的微尺度氧化还原传导",
+      "collection": "global-cold-seeps", "fields": ["global-cold-seeps"], "domains": ["Cold-seep prokaryotes", "Cold-seep biogeochemistry"], "poles": [],
+      "regions": ["region:northeast-pacific-seeps", "region:mediterranean-seeps"], "compartments": ["sediment"], "topics": ["methane", "sulfur", "cultivation"],
+      "sites": ["northeast-pacific", "mediterranean"], "habitats": ["habitat:seep-sediment"], "methods": ["method:cultivation", "method:biochemical-assay"],
+      "taxa": ["taxon:anme"], "processes": ["process:anaerobic-methane-oxidation"], "comparison_role": "mechanistic_context",
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372872/",
+      "type": ["Electrochemical measurements on marine sediment-derived consortia", "海洋沉积物来源联合体的电化学测定"],
+      "scope": ["Enrichments from Santa Monica Basin cold-seep sediment, Caldera Mud Volcano in the Mediterranean and hydrothermally influenced Guaymas Basin sediment; only the first is a California cold-seep field sample.", "富集联合体来源包括圣莫尼卡盆地冷泉、地中海 Caldera 泥火山和受热液影响的瓜伊马斯湾沉积物；仅第一项为加州冷泉来源。"],
+      "time": ["Laboratory assays of established enrichments; not a simultaneous field survey.", "对已有富集物开展实验室测定，并非同期现场调查。"],
+      "design": ["Compared electrochemical signals in intact anaerobic consortia and background controls, including paired electrodes to test conduction over cell-scale distances.", "比较完整厌氧联合体与背景对照的电化学信号，利用成对电极检验细胞尺度的电荷传导。"],
+      "use": ["A direct mechanistic precedent in a separate system, stronger than co-occurrence alone when discussing possible electron transfer in seep samples.", "作为独立体系的直接机制先例，用于讨论冷泉样品潜在的电子传递，证据强于单纯共现。"],
+      "limit": ["The measurements concern enrichment organisms on electrodes. They do not identify the exact conducting protein conclusively or quantify in situ electron flux at Haima or an Arctic seep.", "测量对象是电极上的富集联合体，未最终确定传导蛋白，也不量化海马或北极冷泉的原位电子通量。"],
+      "findings": [
+        {"id": "live-consortia-electrode-transport", "object": "process:anaerobic-methane-oxidation", "evidence": "reported",
+         "statement": ["All three live ANME/sulfate-reducer enrichments showed a redox-linked collector signal across a 5 µm electrode gap; the measurement supports micrometre-scale electron transport in the consortia.", "三种活体 ANME／硫酸盐还原菌富集物在 5 µm 电极间隙上均有氧化还原相关的收集电极信号，支持联合体内微米尺度的电子传递。"],
+         "basis": ["Direct electrochemical signal in laboratory samples with controls, not an in situ methane oxidation rate.", "有对照的实验室样品电化学实测，并非原位甲烷氧化速率。"],
+         "locator": ["Materials and Methods, Sample collection and enrichment cultivation of ANME/SRB consortia and Electrochemical measurements; Results, generator–collector analysis, Figure 3.", "材料与方法：联合体采集与富集及电化学测定；结果：发生—收集电极分析，图 3。"]}
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1038/s42003-026-11347-w",
+      "title": "Strain-resolved HiFi assemblies reveal seep microbiome adaptive divergence and interactions with viruses",
+      "decision": "version_check",
+      "reason": ["The publisher provides an early accepted version. Wait for the final version and verify sampled geography before classifying the evidence.", "目前出版方提供提前上线的已接收稿；等待最终版并核对采样地理范围后再分类建档。"],
+      "evidence_url": "https://www.nature.com/articles/s42003-026-11347-w"
+    }
+  ]
+}

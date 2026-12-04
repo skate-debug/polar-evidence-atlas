@@ -87,6 +87,13 @@ Supply `--review-date YYYY-MM-DD` for newly inspected packets; existing dates
 are preserved unless the packet explicitly updates `reviewed_at` after a new
 evidence check.
 
+If inspected Methods move an international profile to the SCS collection,
+retain its source ID, claim ID and citation key in the SCS packet's
+`previous_identity`. Join verified DOI metadata to the SCS inventory first,
+refresh only the affected SCS DOIs, then refresh the international ledger with
+the matching `transferred_to_scs` records. The international inventory retains
+the discovery history but excludes these reports from external comparisons.
+
 南海冷泉证据包须同时填写准确的中英文提取内容，注明实际核查材料与证据位置。
 仅阅读摘要时应明确标注；核查相关全文段落不代表已检查全部图表或补充材料。
 未建档记录须保留处理原因和下一步工作，勘误及待核查的预印本版本也应可追溯。

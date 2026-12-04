@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:43:28.522349+00:00",
+  "generated_at": "2026-12-04T07:04:34.028029+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -11390,6 +11390,51 @@
         "crossref:Krishna Godavari Cauvery Mannar cold seep microbial"
       ],
       "discovery_source": "Crossref publisher-deposited metadata",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1126-sciadv-adw4289",
+      "doi": "10.1126/sciadv.adw4289",
+      "title": "Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia",
+      "publication_date": "2025-08-22",
+      "year": 2025,
+      "authors": [
+        "Hang Yu",
+        "Shuai Xu",
+        "Yamini Jangir",
+        "Gunter Wegener",
+        "Victoria J. Orphan",
+        "Mohamed Y. El-Naggar"
+      ],
+      "journal": "Science Advances",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1126/sciadv.adw4289",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "symbiosis",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "symbioses",
+        "cultivation",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-04T07:04:34.028029+00:00",
+      "last_seen_at": "2026-12-04T07:04:34.028029+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {

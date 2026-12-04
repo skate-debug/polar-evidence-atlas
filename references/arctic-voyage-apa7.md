@@ -144,7 +144,7 @@ Schnabel, E., Vuillemin, A., Esser, S., Griesdorn, L., Soares, A. R., Mørkved, 
 
 Scilipoti, S., & Molari, M. (2024). High-quality draft genome of gammaproteobacterial SUP05 cluster from non-buoyant hydrothermal plumes of ultraslow spreading Gakkel Ridge (central Arctic Ocean). *Microbiology Resource Announcements, 13*(4), Article e00121-24. https://doi.org/10.1128/mra.00121-24
 
-Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
+Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep *Oligobrachia siboglinids*. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
 
 Sert, M. F., Niemann, H., Reeves, E. P., Granskog, M. A., Hand, K. P., Kekäläinen, T., Jänis, J., Rossel, P. E., Ferré, B., Silyakova, A., & Gründger, F. (2022). Compositions of dissolved organic matter in the ice-covered waters above the Aurora hydrothermal vent system, Gakkel Ridge, Arctic Ocean. *Biogeosciences, 19*(8), 2101–2120. https://doi.org/10.5194/bg-19-2101-2022
 

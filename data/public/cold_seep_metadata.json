@@ -26054,6 +26054,81 @@
       "relation": {},
       "article-number": "e2025GL115957"
     },
+    "10.1029/2025gl117494": {
+      "DOI": "10.1029/2025gl117494",
+      "title": [
+        "Cryptic Carbon Cycle at Methane‐Seeps of the South China Sea: Evidence From Porewaters"
+      ],
+      "container-title": [
+        "Geophysical Research Letters"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            29
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            16
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "52",
+      "issue": "23",
+      "article-number": "e2025GL117494",
+      "author": [
+        {
+          "family": "Zhu",
+          "given": "Jinyu"
+        },
+        {
+          "family": "Miao",
+          "given": "Xiaoming"
+        },
+        {
+          "family": "Guan",
+          "given": "Hongxiang"
+        },
+        {
+          "family": "Nan",
+          "given": "Hangyu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Yiwei"
+        },
+        {
+          "family": "Zhang",
+          "given": "Yuqian"
+        },
+        {
+          "family": "Wu",
+          "given": "Nengyou"
+        },
+        {
+          "family": "Li",
+          "given": "Sanzhong"
+        }
+      ],
+      "URL": "https://doi.org/10.1029/2025gl117494"
+    },
     "10.1029/2025jg008888": {
       "issue": "8",
       "published-print": {
@@ -28680,6 +28755,100 @@
         ]
       },
       "article-number": "480"
+    },
+    "10.1038/s41597-025-05392-z": {
+      "DOI": "10.1038/s41597-025-05392-z",
+      "title": [
+        "A single-cell plume transcriptome atlas of the cold-seep tubeworm Paraescarpia echinospica"
+      ],
+      "container-title": [
+        "Scientific Data"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            17
+          ]
+        ]
+      },
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "1",
+      "article-number": "1020",
+      "author": [
+        {
+          "family": "Zhang",
+          "given": "Yingying"
+        },
+        {
+          "family": "Zhang",
+          "given": "Xianghui"
+        },
+        {
+          "family": "Zhang",
+          "given": "Nannan"
+        },
+        {
+          "family": "Chen",
+          "given": "Hongxi"
+        },
+        {
+          "family": "Ma",
+          "given": "Jie"
+        },
+        {
+          "family": "Cui",
+          "given": "Zhen"
+        },
+        {
+          "family": "Ji",
+          "given": "Qianyue"
+        },
+        {
+          "family": "Dong",
+          "given": "Ximeng"
+        },
+        {
+          "family": "Xiao",
+          "given": "Yunlu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Zhe"
+        },
+        {
+          "family": "Fan",
+          "given": "Guangyi"
+        },
+        {
+          "family": "Zhang",
+          "given": "Weijia"
+        },
+        {
+          "family": "Liu",
+          "given": "Shanshan"
+        },
+        {
+          "family": "Zhang",
+          "given": "Haibin"
+        },
+        {
+          "family": "Meng",
+          "given": "Liang"
+        }
+      ],
+      "URL": "https://doi.org/10.1038/s41597-025-05392-z"
     },
     "10.1038/s41598-024-61272-3": {
       "publisher": "Springer Science and Business Media LLC",
@@ -39265,6 +39434,191 @@
       "relation": {},
       "article-number": "e00770-24"
     },
+    "10.1128/msystems.00176-24": {
+      "publisher": "American Society for Microbiology",
+      "issue": "9",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                17
+              ]
+            ],
+            "date-time": "2024-09-17T00:00:00Z",
+            "timestamp": 1726531200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                17
+              ]
+            ],
+            "date-time": "2024-09-17T00:00:00Z",
+            "timestamp": 1726531200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            17
+          ]
+        ]
+      },
+      "DOI": "10.1128/msystems.00176-24",
+      "type": "journal-article",
+      "title": [
+        "Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters"
+      ],
+      "volume": "9",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-4874-3474",
+          "authenticated-orcid": false,
+          "given": "Jiawei",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0441-2507",
+          "authenticated-orcid": false,
+          "given": "Lixia",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5028-3668",
+          "authenticated-orcid": true,
+          "given": "Xiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8709-7444",
+          "authenticated-orcid": false,
+          "given": "Cheng",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Chemistry and Chemical Engineering, Southwest Petroleum University, Chengdu, Sichuan, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5397-1674",
+          "authenticated-orcid": true,
+          "given": "Xiaomin",
+          "family": "Xia",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Tropical Marine Bio-resources and Ecology, South China Sea Institute of Oceanology, Chinese Academy of Sciences, Guangzhou, China"
+            },
+            {
+              "name": "Innovation Research Center for Carbon Neutralization, Fujian Key Laboratory of Marine Carbon Sequestration, Xiamen University, Xiamen, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3184-2898",
+          "authenticated-orcid": true,
+          "given": "Hongbin",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong, China"
+            },
+            {
+              "name": "Hong Kong Branch of Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Hong Kong, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "mSystems"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            17
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1128/msystems.00176-24",
+      "relation": {},
+      "article-number": "e00176-24"
+    },
     "10.1128/msystems.00703-21": {
       "publisher": "American Society for Microbiology",
       "issue": "5",
@@ -44645,6 +44999,125 @@
       "URL": "http://dx.doi.org/10.1186/s40793-024-00585-2",
       "relation": {},
       "article-number": "43"
+    },
+    "10.1186/s40793-025-00777-4": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                29
+              ]
+            ],
+            "date-time": "2025-09-29T00:00:00Z",
+            "timestamp": 1759104000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                9,
+                29
+              ]
+            ],
+            "date-time": "2025-09-29T00:00:00Z",
+            "timestamp": 1759104000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1186/s40793-025-00777-4",
+      "type": "journal-article",
+      "title": [
+        "Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground"
+      ],
+      "volume": "20",
+      "author": [
+        {
+          "given": "Yan",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Lin",
+          "family": "Gong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Dong",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xinzheng",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            29
+          ]
+        ]
+      },
+      "container-title": [
+        "Environmental Microbiome"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            29
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1186/s40793-025-00777-4",
+      "relation": {},
+      "article-number": "122"
     },
     "10.1190/int-2020-0105.1": {
       "issue": "2",

@@ -334,31 +334,31 @@ Cowell, E. J., Stabbins, A. L., Cortés, J., Perez, R. C., & Cordes, E. E. (2026
 
 太平洋哥斯达黎加陆缘的 Mound 12 甲烷冷泉。
 
-**Design / 研究设计**: Spatial mapping and maximum-entropy models of abiotic conditions and symbiotic species distributions before and after the earthquake.
+**Design / 研究设计**: Repeated AUV photo and environmental transects, MaxEnt distribution models and analyses restricted to the surveyed overlap.
 
-用空间制图和最大熵模型比较地震前后的非生物条件和共生生物分布。
+重复开展 AUV 影像与环境样带调查，进行 MaxEnt 分布建模和重合区域的限定分析。
 
-**Finding / 发现**: Seepage activity changed substantially across Mound 12, including where dense foundation-species aggregations occurred. Vesicomyid clams showed pioneer-species behavior and appeared to relocate as seepage changed.
+**Finding / 发现**: In overlapping survey coverage, mussels, vestimentiferan tubeworms and clams occurred farther from mapped seepage hotspots in 2018 than in 2017. Distance to hotspots also contributed less to the study's 2018 habitat models.
 
-Mound 12 的渗漏活动发生了明显变化，包括密集基础物种聚集体所在的区域。白蛤类表现出先锋物种特征，并似乎随渗漏变化而重新分布。
+在重合调查区，2018 年贻贝、管虫与蛤类的出现位置比 2017 年距识别的渗漏热点更远；热点距离在 2018 年生境模型中的贡献也较低。
 
-**Citation limits / 引用边界**: Relocation is inferred from before-and-after maps and maximum-entropy models. The abstract gives no distance, animal count or methane flux, and one earthquake at Mound 12 is not a general resilience rate.
+**Citation limits / 引用边界**: Single surveys before and after the event at different seasons cannot isolate earthquake causation. Distances describe distributions rather than tracking individuals or their symbiont activity.
 
-重新分布是根据前后分布图和最大熵模型推断的。摘要没有给出距离、动物数量或甲烷通量，Mound 12 的一次地震也不是普遍的恢复力速率。
+地震前后各一次且季节不同的调查无法独立归因于地震；距离描述分布，不是追踪个体或共生体活动。
 
 **Discussion use / 讨论用途**: Use as a Costa Rica example of tectonic disturbance changing seepage and symbiotic species distributions.
 
 作为构造扰动改变渗漏和共生生物分布的哥斯达黎加实例。
 
-Sampling time / 采样时间：A magnitude 6.5 earthquake in November 2017; paper published 26 August 2026. 2017 年 11 月一次 6.5 级地震；论文于 2026 年 8 月 26 日发表。
+Sampling time / 采样时间：Atlantis AT37-13 (May–June 2017) and AT42-03 (October–November 2018), bracketing the November 2017 earthquake. Atlantis 号 AT37-13（2017 年 5—6 月）与 AT42-03（2018 年 10—11 月），位于 2017 年 11 月地震之前和之后。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Methods §§2.1, 2.4–2.5; Results §3.3.1 and Table 2; Discussion §4.3.
 
-摘要：研究设计与主要发现。
+方法第 2.1、2.4—2.5 节；结果第 3.3.1 节及表 2；讨论第 4.3 节。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2026.1900674) · `src:gcs-costa-rica-mound12-disturbance` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1900674/full) · `src:gcs-costa-rica-mound12-disturbance` · Regional comparison / 区域比较
 
 ## Application of UAV-based methods for quantifying methane point source emissions over an Arctic geological seep
 
@@ -718,31 +718,31 @@ Linse, K., Boehringer, L., Brix, S., Dannheim, J., Hagemann, J., Hemmateenejad, 
 
 弗拉姆海峡 Vestnesa 海脊西北侧、水深 1,200–1,375 m 的 Hœnir 冷泉场。
 
-**Design / 研究设计**: Camera, ROV and trawl surveys after MSM95 in 2020, with in-situ images and COI barcodes of selected fauna.
+**Design / 研究设计**: Bathymetry and towed imagery across the surveyed seep, complemented by ROV and sledge samples and targeted faunal COI barcodes.
 
-2020 年 MSM95 之后的摄像、ROV 与拖网调查，结合原位影像及部分生物的 COI 条形码。
+渗漏区的水深测量与拖曳影像，辅以 ROV 和底栖拖橇标本及目标动物 COI 条形码。
 
-**Finding / 发现**: The active field had 47 megafaunal taxa. Obligate seep taxa marked active seepage, while Ophiocten reached about 80 individuals per square metre in inactive areas and was absent within a few metres of mats or tubeworms.
+**Finding / 发现**: Images from three follow-up transects recorded 47 megafaunal taxa, 19 present in all three. Ophiuroids reached about 80 individuals m⁻² in some inactive areas; the authors reported their absence close to mat and tubeworm patches.
 
-该活跃冷泉场有 47 个大型底栖类群。专性冷泉类群指示活跃渗漏；Ophiocten 在不活跃区可达约每平方米 80 只，而在微生物席或管虫林数米内缺失。
+三条后续影像样带记录 47 个大型底栖动物分类单元，其中 19 个在三条样带均出现。个别非活跃区蛇尾约达 80 个体 m⁻²；作者报告毗邻菌席及管虫斑块未见蛇尾。
 
-**Citation limits / 引用边界**: Image counts and barcodes describe the surveyed field. They do not measure methane flux or prove that shared taxa with the eastern flank are genetically connected.
+**Citation limits / 引用边界**: Image morphotaxa and visibility constrain richness estimates. Mats or tubeworm distributions are seep habitat proxies, not microbial sequencing data or measured methane oxidation rates. These are not Sanya-voyage samples.
 
-影像计数和条形码描述的是受测冷泉场，不能测量甲烷通量，也不能证明与东翼共有类群存在遗传连通。
+影像形态分类与可见度约束丰富度估计；菌席与管虫分布是冷泉生境代理，不是微生物测序或甲烷氧化实测速率，也非三亚航次样品。
 
 **Discussion use / 讨论用途**: Use to extend Fram Strait seep geography beyond the classic eastern pockmarks.
 
 用于把弗拉姆海峡冷泉地理扩展到经典东翼麻坑之外。
 
-Sampling time / 采样时间：MSM95 in 2020, followed by PS136, MSM108 and PS143/1. 2020 年 MSM95，随后为 PS136、MSM108 与 PS143/1。
+Sampling time / 采样时间：Discovery on MSM95 (2020); follow-up on MSM108 (2022), PS136 (2023) and PS143/1 (2024). MSM95（2020 年）初次发现；后续为 MSM108（2022 年）、PS136（2023 年）、PS143/1（2024 年）。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Material and methods §2.1 and Table 1; Results, biological image analysis, Table 2 and Figure 4; Discussion.
 
-摘要：研究设计与主要发现。
+材料与方法第 2.1 节及表 1；结果：生物影像分析，表 2、图 4；讨论。
 
-[Inspected source / 核查来源](https://doi.org/10.1016/j.dsr2.2026.105620) · `src:gcs-vestnesa-hoenir-seep-field` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://oulurepo.oulu.fi/bitstream/handle/10024/61722/nbnfioulu-202604132571.pdf?isAllowed=y&sequence=1) · `src:gcs-vestnesa-hoenir-seep-field` · Regional comparison / 区域比较
 
 ## Enhanced methane cycling across the Laptev Sea signaled by time-integrated biomarkers of aerobic methane oxidation
 
@@ -754,29 +754,31 @@ Eriksson, A., Wild, B., Hong, W.-L., Holmstrand, H., Nascimento, F. J. A., Bonag
 
 拉普捷夫海陆架表层沉积物，包括外陆架、中陆架和勒拿河三角洲附近。
 
-**Design / 研究设计**: δ13C of C30 hopanoids in surface sediments, interpreted with 16S rRNA profiles.
+**Design / 研究设计**: Compare dissolved methane observations with surface-sediment hopanoid isotopes and 16S marker profiles. These integrate different time windows.
 
-表层沉积物中 C30 藿烷的 δ13C，并结合 16S rRNA 剖面解释。
+将水柱溶解甲烷观测与表层沉积物藿烷同位素及 16S 图谱对比，各证据的时间积分尺度不同。
 
-**Finding / 发现**: δ13C of C30 hopenes from −57.5‰ to −37.1‰ (n = 23) indicated aerobic methane oxidation across the Laptev shelf, including the mid-shelf. Near the Lena delta the signal was heavier and harder to attribute.
+**Finding / 发现**: Mean δ¹³C of measured C₃₀ hopenes was −47.8 ± 7.2‰ (n = 23), with the outer shelf mean (−52.9‰) lower than the middle (−42.0‰) and inner shelf (−39.4‰) means; the mid-shelf signal is consistent with a methane contribution to hopanoids.
 
-23 个样品的 C30 藿烯 δ13C 为 −57.5‰ 至 −37.1‰，指示包括中陆架在内的拉普捷夫陆架存在有氧甲烷氧化。勒拿河三角洲附近信号偏重，归因更困难。
+实测 C₃₀ 藿烯的平均 δ¹³C 为 −47.8 ± 7.2‰（n = 23）；外陆架均值 −52.9‰，低于中部 −42.0‰ 和内陆架 −39.4‰；中陆架信号与藿烯含甲烷来源碳相符。
 
-**Citation limits / 引用边界**: Hopanoid isotopes are time-integrated proxies. They do not equal a seawater methane concentration or an oxidation rate.
+**Citation limits / 引用边界**: Time-integrated lipid signals and mixed hopanoid sources do not give modern methane oxidation rates or demonstrate oxidation at every station. Inner-shelf material has more ambiguous provenance.
 
-藿烷同位素是时间积分代用指标，不等于海水甲烷浓度或氧化速率。
+时间积分脂质信号及藿烷混合来源不能给出当前甲烷氧化速率，也不能证明每个站位发生氧化；内陆架来源更不确定。
 
 **Discussion use / 讨论用途**: Use for time-integrated aerobic methane oxidation where Laptev seawater methane is patchy.
 
 用于海水甲烷分布不均时，拉普捷夫有氧甲烷氧化的时间积分证据。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：International Siberian Shelf Study (ISSS-2020) expedition. 2020 年国际西伯利亚陆架调查（ISSS-2020）航次。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods §§2.1–2.4; Results §§3.2.3 and 3.3, Figures 3–5; Discussion §§4.2.2–4.2.3.
 
-[Inspected source / 核查来源](https://doi.org/10.5194/bg-23-1459-2026) · `src:gcs-laptev-hopanoid-methane` · Regional comparison / 区域比较
+方法第 2.1—2.4 节；结果第 3.2.3、3.3 节，图 3—5；讨论第 4.2.2—4.2.3 节。
+
+[Inspected source / 核查来源](https://bg.copernicus.org/articles/23/1459/2026/) · `src:gcs-laptev-hopanoid-methane` · Regional comparison / 区域比较
 
 ## Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the Northeast Saglek Bank cold-water coral hotspot, Eastern Canadian Arctic
 
@@ -2298,40 +2300,6 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41327581) · `src:gcs-anme-lipid-inorganic-carbon` · Mechanistic precedent / 机制先例
 
-## Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground
-
-冷泉海绵场硫氧化与甲烷氧化细菌的宏基因组分箱
-
-Wang, Y., Gong, L., Dong, D., & Li, X. (2025). Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground. *Environmental Microbiome, 20*(1), Article 122. https://doi.org/10.1186/s40793-025-00777-4
-
-**Study scope / 研究范围**: Six sponge species from one cold seep. The inspected abstract does not name the site.
-
-同一冷泉的六种海绵。所查摘要没有给出站位名称。
-
-**Design / 研究设计**: Metagenomic binning of sponge-associated sulfur- and methane-oxidizing bacteria.
-
-对海绵相关的硫氧化和甲烷氧化细菌做宏基因组分箱。
-
-**Finding / 发现**: Proteobacterial sulfur oxidizers, especially order PS1, and Methylococcales dominated across host classes and diets, while MAG phylogeny and abundance still showed host-specific strain selection.
-
-变形菌门硫氧化菌，尤其是 PS1 目，以及甲基球菌目在不同宿主纲和食性中占优势；MAG 系统发育和丰度仍显示宿主特异的菌株选择。
-
-**Citation limits / 引用边界**: Functional similarity is not evidence that every sponge oxidizes methane or sulfide at the same rate, and the site is not identified.
-
-功能相似不能说明每种海绵都以相同速率氧化甲烷或硫化物，站位也没有被确定。
-
-**Discussion use / 讨论用途**: Use for host-specific selection within shared chemosynthetic symbiont groups.
-
-用于共享化能共生类群内部的宿主特异选择。
-
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
-
-Evidence locator / 证据位置：Abstract: design and primary findings.
-
-摘要：研究设计与主要发现。
-
-[Inspected source / 核查来源](https://europepmc.org/article/MED/41024212) · `src:gcs-seep-sponge-oxidizer-mags` · Regional comparison / 区域比较
-
 ## Methane-powered sea spiders: Diverse, epibiotic methanotrophs serve as a source of nutrition for deep-sea methane seep Sericosura
 
 东太平洋冷泉海蜘蛛的甲烷来源营养与体表共生菌
@@ -2433,6 +2401,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40833080) · `src:gcs-cross-basin-microbial-prediction` · Regional comparison / 区域比较
+
+## Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia
+
+甲烷氧化古菌与硫酸盐还原菌联合体的微尺度氧化还原传导
+
+Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025). Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia. *Science Advances, 11*(34), Article eadw4289. https://doi.org/10.1126/sciadv.adw4289
+
+**Study scope / 研究范围**: Enrichments from Santa Monica Basin cold-seep sediment, Caldera Mud Volcano in the Mediterranean and hydrothermally influenced Guaymas Basin sediment; only the first is a California cold-seep field sample.
+
+富集联合体来源包括圣莫尼卡盆地冷泉、地中海 Caldera 泥火山和受热液影响的瓜伊马斯湾沉积物；仅第一项为加州冷泉来源。
+
+**Design / 研究设计**: Compared electrochemical signals in intact anaerobic consortia and background controls, including paired electrodes to test conduction over cell-scale distances.
+
+比较完整厌氧联合体与背景对照的电化学信号，利用成对电极检验细胞尺度的电荷传导。
+
+**Finding / 发现**: All three live ANME/sulfate-reducer enrichments showed a redox-linked collector signal across a 5 µm electrode gap; the measurement supports micrometre-scale electron transport in the consortia.
+
+三种活体 ANME／硫酸盐还原菌富集物在 5 µm 电极间隙上均有氧化还原相关的收集电极信号，支持联合体内微米尺度的电子传递。
+
+**Citation limits / 引用边界**: The measurements concern enrichment organisms on electrodes. They do not identify the exact conducting protein conclusively or quantify in situ electron flux at Haima or an Arctic seep.
+
+测量对象是电极上的富集联合体，未最终确定传导蛋白，也不量化海马或北极冷泉的原位电子通量。
+
+**Discussion use / 讨论用途**: A direct mechanistic precedent in a separate system, stronger than co-occurrence alone when discussing possible electron transfer in seep samples.
+
+作为独立体系的直接机制先例，用于讨论冷泉样品潜在的电子传递，证据强于单纯共现。
+
+Sampling time / 采样时间：Laboratory assays of established enrichments; not a simultaneous field survey. 对已有富集物开展实验室测定，并非同期现场调查。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials and Methods, Sample collection and enrichment cultivation of ANME/SRB consortia and Electrochemical measurements; Results, generator–collector analysis, Figure 3.
+
+材料与方法：联合体采集与富集及电化学测定；结果：发生—收集电极分析，图 3。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12372872/) · `src:fl-anme-srb-redox-conduction-comparison` · Mechanistic precedent / 机制先例
 
 ## Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano
 
@@ -2710,6 +2714,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.marpetgeo.2024.106761) · `src:gcs-svyatogor-ridge-methane` · Regional comparison / 区域比较
 
+## Carbonate chimneys at the highly productive point Dume methane seep: Fine‐scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long‐lived methane‐metabolizing habitats
+
+加利福尼亚杜姆角甲烷冷泉碳酸盐烟囱的微生境异质性
+
+Schroedl, P., Silverstein, M., DiGregorio, D., Blättler, C. L., Loyd, S., Bradbury, H. J., Edwards, R. L., & Marlow, J. (2024). Carbonate chimneys at the highly productive Point Dume methane seep: Fine‐scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long‐lived methane‐metabolizing habitats. *Geobiology, 22*(4), Article e12608. https://doi.org/10.1111/gbi.12608
+
+**Study scope / 研究范围**: Point Dume seep near Malibu, California, at about 720–730 m; carbonate microhabitats across three sampled chemoherms.
+
+加利福尼亚马利布附近杜姆角水深约 720—730 米，分析三处化学成因丘体的碳酸盐微生境。
+
+**Design / 研究设计**: Aligned mineralogy, U–Th dates and 16S markers along selected carbonate sections, rather than pooling whole structures.
+
+在选定碳酸盐横断面中对齐矿物组成、铀系年龄与 16S 标记，而非将整个结构混合。
+
+**Finding / 发现**: In transect 1b, Desulfobacteraceae represented 32.1 ± 4.9% of reads on average; the detected ANME subgroups had lower relative representation and peaked in the middle subsection. For sample 1c, the interior and exterior U–Th ages were 1,099 ± 363 and 447 ± 163 years, respectively.
+
+样带 1b 中，Desulfobacteraceae 读段平均占 32.1 ± 4.9%；检出的 ANME 亚群相对比例较低且在中段最高。 样品 1c 内部和外部的铀系年龄分别为 1,099 ± 363 年和 447 ± 163 年。
+
+**Citation limits / 引用边界**: Subsamples are nested in a few recovered structures. Marker representation and carbonate age do not prove coeval colonization or measure contemporary methane turnover. The inspected text is the institutional repository copy.
+
+子样嵌套在少数回收结构内。标记比例与碳酸盐年龄不能证明同期定殖或测量当前甲烷周转。核查文本来自机构存档。
+
+**Discussion use / 讨论用途**: A Northeast Pacific carbonate comparator for discussing within-structure patchiness and separating dated mineral growth from contemporary microbial signals.
+
+作为东北太平洋碳酸盐对照，讨论结构内部斑块性，并区分有年代约束的矿物生长与现存微生物信号。
+
+Sampling time / 采样时间：Nautilus NA084 (August 2017) and Falkor FK181005 (October 2018). Nautilus 号 NA084（2017 年 8 月）与 Falkor 号 FK181005（2018 年 10 月）。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-03.
+
+Evidence locator / 证据位置：Materials & Methods, Site Characterization and Sample Collection and Microbial Community Analysis; Results and Discussion, Sample 1b.
+
+材料与方法：站位表征和采样、微生物群落分析；结果与讨论：样品 1b。
+
+[Inspected source / 核查来源](https://open.bu.edu/server/api/core/bitstreams/6e5dd5bd-2ea1-4993-a7d4-bfbe8e6907ab/content) · `src:fl-point-dume-carbonate-microhabitats` · Regional comparison / 区域比较
+
 ## Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep
 
 斯瓦尔巴陆地甲烷渗漏冰水界面的化能自养微生物
@@ -2743,40 +2783,6 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/39269636) · `src:gcs-svalbard-terrestrial-ice-interface` · Habitat context / 生境背景
-
-## Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters
-
-深海冷泉底层水中的化能自养固氮菌
-
-Chen, J., Deng, L., Wang, X., Zhong, C., Xia, X., & Liu, H. (2024). Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters. *mSystems, 9*(9), Article e00176-24. https://doi.org/10.1128/msystems.00176-24
-
-**Study scope / 研究范围**: Deep-sea cold-seep bottom water compared with upper seep water and non-seep bottom water. The inspected abstract does not name the ocean.
-
-深海冷泉底层水，并与冷泉上层水和非冷泉底层水比较。所查摘要没有给出海域名称。
-
-**Design / 研究设计**: Multi-omics of diazotrophs, including a metagenome-assembled genome and in-situ transcripts.
-
-对固氮菌做多组学分析，包括一个宏基因组组装基因组和原位转录本。
-
-**Finding / 发现**: Diazotrophs were relatively most abundant in cold-seep bottom water, and more than 98 percent of diazotroph metatranscriptomic reads there mapped to Sagittula. Its genome Seep-BW-D1 encoded nifHDK, transcribed nifH, and pathways for C1 compounds and thiosulfate.
-
-固氮菌相对丰度在冷泉底层水最高，那里超过 98% 的固氮菌宏转录组读段比对到 Sagittula。其基因组 Seep-BW-D1 编码 nifHDK、转录 nifH，并具有一碳化合物和硫代硫酸盐途径。
-
-**Citation limits / 引用边界**: Genome potential and transcripts do not measure a nitrogen-fixation rate, and the unnamed site should not be treated as Haima or an Arctic seep.
-
-基因组潜力和转录本不能测量固氮速率，未点名的站位也不应当成海马或北极冷泉。
-
-**Discussion use / 讨论用途**: Use for chemosynthetic diazotrophy in seep bottom water when the sampling region is left unspecified.
-
-在采样海域未说明时，用于冷泉底层水的化能固氮。
-
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
-
-Evidence locator / 证据位置：Abstract: design and primary findings.
-
-摘要：研究设计与主要发现。
-
-[Inspected source / 核查来源](https://europepmc.org/article/MED/39105582) · `src:gcs-seep-bottom-water-diazotrophs` · Mechanistic precedent / 机制先例
 
 ## Cross-shelf processes of terrigenous organic matter drive mercury speciation on the east siberian shelf in the Arctic Ocean
 
@@ -3480,7 +3486,7 @@ Evidence locator / 证据位置：Methods: Collection of metagenomes; Usage Note
 
 北极 Oligobrachia 管虫共生菌的硫氧化证据
 
-Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
+Sen, A., Tanguy, G., Galand, P. E., Andersen, A. C., & Hourdez, S. (2023). Bacterial symbiont diversity in Arctic seep *Oligobrachia siboglinids*. *Animal Microbiome, 5*(1), Article 30. https://doi.org/10.1186/s42523-023-00251-x
 
 **Study scope / 研究范围**: Two Oligobrachia species from four Arctic and northern Atlantic seep sites.
 

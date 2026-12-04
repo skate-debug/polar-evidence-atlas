@@ -3045,7 +3045,7 @@ Reading set updated 2026-12-02. These profiles are reused without counting a pap
 | Source / 来源 | Previous verification / 原核查日期 | Scope / 范围 |
 |---|---|---|
 | [Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea](https://doi.org/10.1038/s41467-025-67165-x) | 2026-11-05 | Molloy Ridge, Greenland Sea, at 3,640 m. |
-| [Discovery of a bathyal methane seep field at the north-western Vestnesa Ridge, Fram Strait](https://doi.org/10.1016/j.dsr2.2026.105620) | 2026-11-05 | North-western Vestnesa Ridge, Fram Strait, at 1,200–1,375 m, the Hœnir seep field. |
+| [Discovery of a bathyal methane seep field at the north-western Vestnesa Ridge, Fram Strait](https://doi.org/10.1016/j.dsr2.2026.105620) | 2026-12-03 | North-western Vestnesa Ridge, Fram Strait, at 1,200–1,375 m, the Hœnir seep field. |
 | [Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano](https://doi.org/10.1038/s41467-024-55712-x) | 2026-11-05 | Borealis mud volcano in the Polar North Atlantic. |
 | [Distinct methane-dependent biogeochemical states in Arctic seafloor gas hydrate mounds](https://doi.org/10.1038/s41467-021-26549-5) | 2026-12-03 | Storfjordrenna gas-hydrate mounds offshore Svalbard. The comparison includes gravity cores assigned to two modeled transport states and a push core from an actively bubbling, tubeworm-covered site. |
 | [Biogeochemical Activity of Methane-Related Microbial Communities in Bottom Sediments of Cold Seeps of the Laptev Sea](https://doi.org/10.3390/microorganisms11020250) | 2026-10-13 | Two seep stations and one reference station on the Laptev shelf, with six to seven horizons to 20–30 cm sediment depth. |

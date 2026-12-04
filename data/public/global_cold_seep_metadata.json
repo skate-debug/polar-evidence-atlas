@@ -60768,6 +60768,175 @@
       "relation": {},
       "article-number": "eadl2281"
     },
+    "10.1126/sciadv.adw4289": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "34",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                8,
+                22
+              ]
+            ],
+            "date-time": "2025-08-22T00:00:00Z",
+            "timestamp": 1755820800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.science.org/content/page/science-licenses-journal-article-reuse"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.adw4289",
+      "type": "journal-article",
+      "title": [
+        "Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia"
+      ],
+      "volume": "11",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7600-1582",
+          "authenticated-orcid": true,
+          "given": "Hang",
+          "family": "Yu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "College of Urban and Environmental Sciences, Peking University, Beijing 100871, China."
+            },
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8849-7506",
+          "authenticated-orcid": true,
+          "given": "Shuai",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2779-9049",
+          "authenticated-orcid": true,
+          "given": "Yamini",
+          "family": "Jangir",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6819-373X",
+          "authenticated-orcid": true,
+          "given": "Gunter",
+          "family": "Wegener",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MARUM, Center for Marine Environmental Sciences, University of Bremen, Bremen 28359, Germany."
+            },
+            {
+              "name": "Max Planck Institute for Marine Microbiology, Bremen 28359, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5374-6178",
+          "authenticated-orcid": true,
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5599-6309",
+          "authenticated-orcid": true,
+          "given": "Mohamed Y.",
+          "family": "El-Naggar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Physics and Astronomy, University of Southern California, Los Angeles, CA 90089, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Science Advances"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            22
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1126/sciadv.adw4289",
+      "relation": {},
+      "article-number": "eadw4289"
+    },
     "10.1126/sciadv.aef5836": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
       "issue": "33",

@@ -393,7 +393,7 @@ Bowman, J. P., Nichols, C. M., & Gibson, J. A. E. (2003). Algoriphagus ratkowsky
 
 Bowman, J. P., Nichols, D. S., & McMeekin, T. A. (1997). *Psychrobacter glacincola* sp. nov., a halotolerant, psychrophilic bacterium isolated from Antarctic sea ice. *Systematic and Applied Microbiology, 20*(2), 209–215. https://doi.org/10.1016/s0723-2020(97)80067-7
 
-Bowman, J. S., & Ducklow, H. W. (2015). Microbial communities can be described by metabolic structure: A general framework and application to a seasonally variable, depth-stratified microbial community from the coastal west Antarctic Peninsula. *PLOS ONE, 10*(8), Article e0135868. https://doi.org/10.1371/journal.pone.0135868
+Bowman, J. S., & Ducklow, H. W. (2015). Microbial communities can be described by metabolic structure: A general framework and application to a seasonally variable, depth-stratified microbial community from the coastal West Antarctic Peninsula. *PLOS ONE, 10*(8), Article e0135868. https://doi.org/10.1371/journal.pone.0135868
 
 Brambilla, E., Hippe, H., Hagelstein, A., Tindall, B. J., & Stackebrandt, E. (2001). 16S rDNA diversity of cultured and uncultured prokaryotes of a mat sample from Lake Fryxell, McMurdo Dry Valleys, Antarctica. *Extremophiles, 5*(1), 23–33. https://doi.org/10.1007/s007920000169
 
@@ -1653,7 +1653,7 @@ Duarte, A. W. F., dos Santos, J. A., Vianna, M. V., Vieira, J. M. F., Mallagutti
 
 Dubischar, C. D., & Bathmann, U. V. (1997). Grazing impact of copepods and salps on phytoplankton in the Atlantic sector of the Southern ocean. *Deep Sea Research Part II: Topical Studies in Oceanography, 44*(1-2), 415–433. https://doi.org/10.1016/s0967-0645(96)00064-1
 
-Ducklow, H. W., Baker, K., Martinson, D. G., Quetin, L. B., Ross, R. M., Smith, R. C., Stammerjohn, S. E., Vernet, M., & Fraser, W. (2006). Marine pelagic ecosystems: The west Antarctic Peninsula. *Philosophical Transactions of the Royal Society B: Biological Sciences, 362*(1477), 67–94. https://doi.org/10.1098/rstb.2006.1955
+Ducklow, H. W., Baker, K., Martinson, D. G., Quetin, L. B., Ross, R. M., Smith, R. C., Stammerjohn, S. E., Vernet, M., & Fraser, W. (2006). Marine pelagic ecosystems: The West Antarctic Peninsula. *Philosophical Transactions of the Royal Society B: Biological Sciences, 362*(1477), 67–94. https://doi.org/10.1098/rstb.2006.1955
 
 Dunton, K. (1992). Arctic biogeography: The paradox of the marine benthic fauna and flora. *Trends in Ecology & Evolution, 7*(6), 183–189. https://doi.org/10.1016/0169-5347(92)90070-r
 
@@ -1727,7 +1727,7 @@ Graeve, M., Albers, C., & Kattner, G. (2005). Assimilation and biosynthesis of l
 
 Graeve, M., Kattner, G., & Hagen, W. (1994). Diet-induced changes in the fatty acid composition of Arctic herbivorous copepods: Experimental evidence of trophic markers. *Journal of Experimental Marine Biology and Ecology, 182*(1), 97–110. https://doi.org/10.1016/0022-0981(94)90213-5
 
-Grange, L. J., & Smith, C. R. (2013). Megafaunal communities in rapidly warming fjords along the west Antarctic Peninsula: Hotspots of abundance and beta diversity. *PLoS ONE, 8*(12), Article e77917. https://doi.org/10.1371/journal.pone.0077917
+Grange, L. J., & Smith, C. R. (2013). Megafaunal communities in rapidly warming fjords along the West Antarctic Peninsula: Hotspots of abundance and beta diversity. *PLoS ONE, 8*(12), Article e77917. https://doi.org/10.1371/journal.pone.0077917
 
 Gray, A., Krolikowski, M., Fretwell, P., Convey, P., Peck, L. S., Mendelova, M., Smith, A. G., & Davey, M. P. (2020). Remote sensing reveals Antarctic green snow algae as important terrestrial carbon sink. *Nature Communications, 11*(1), Article 2527. https://doi.org/10.1038/s41467-020-16018-w
 
@@ -2111,7 +2111,7 @@ Poulin, M., Daugbjerg, N., Gradinger, R., Ilyash, L., Ratkova, T., & von Quillfe
 
 Procházková, L., Leya, T., Křížková, H., & Nedbalová, L. (2019). *Sanguina nivaloides* and *Sanguina aurantia* gen. et spp. nov. (Chlorophyta): The taxonomy, phylogeny, biogeography and ecology of two newly recognised algae causing red and orange snow. *FEMS Microbiology Ecology, 95*(6), Article fiz064. https://doi.org/10.1093/femsec/fiz064 [Foundation]
 
-Prézelin, B. B., Hofmann, E. E., Mengelt, C., & Klinck, J. M. (2000). The linkage between upper Circumpolar Deep Water (UCDW) and phytoplankton assemblages on the west Antarctic Peninsula continental shelf. *Journal of Marine Research, 58*(2), 165–202. https://doi.org/10.1357/002224000321511133
+Prézelin, B. B., Hofmann, E. E., Mengelt, C., & Klinck, J. M. (2000). The linkage between upper Circumpolar Deep Water (UCDW) and phytoplankton assemblages on the West Antarctic Peninsula continental shelf. *Journal of Marine Research, 58*(2), 165–202. https://doi.org/10.1357/002224000321511133
 
 Quetin, L. B., & Ross, R. M. (1991). Behavioral and physiological characteristics of the Antarctic krill,*Euphausia superba*. *American Zoologist, 31*(1), 49–63. https://doi.org/10.1093/icb/31.1.49
 
@@ -2837,7 +2837,7 @@ Dowdeswell, J. A., Cofaigh, C. Ó., & Pudsey, C. J. (2004). Thickness and extent
 
 Driscoll, C. T., Mason, R. P., Chan, H. M., Jacob, D. J., & Pirrone, N. (2013). Mercury as a global pollutant: Sources, pathways, and effects. *Environmental Science & Technology, 47*(10), 4967–4983. https://doi.org/10.1021/es305071v [Foundation]
 
-Ducklow, H. W., Baker, K., Martinson, D. G., Quetin, L. B., Ross, R. M., Smith, R. C., Stammerjohn, S. E., Vernet, M., & Fraser, W. (2006). Marine pelagic ecosystems: The west Antarctic Peninsula. *Philosophical Transactions of the Royal Society B: Biological Sciences, 362*(1477), 67–94. https://doi.org/10.1098/rstb.2006.1955
+Ducklow, H. W., Baker, K., Martinson, D. G., Quetin, L. B., Ross, R. M., Smith, R. C., Stammerjohn, S. E., Vernet, M., & Fraser, W. (2006). Marine pelagic ecosystems: The West Antarctic Peninsula. *Philosophical Transactions of the Royal Society B: Biological Sciences, 362*(1477), 67–94. https://doi.org/10.1098/rstb.2006.1955
 
 Dutrieux, P., De Rydt, J., Jenkins, A., Holland, P. R., Ha, H. K., Lee, S. H., Steig, E. J., Ding, Q., Abrahamsen, E. P., & Schröder, M. (2014). Strong sensitivity of Pine Island ice-shelf melting to climatic variability. *Science, 343*(6167), 174–178. https://doi.org/10.1126/science.1244341
 

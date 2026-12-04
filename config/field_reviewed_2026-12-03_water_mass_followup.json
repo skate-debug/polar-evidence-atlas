@@ -1,0 +1,94 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1111/jeu.70133", "slug": "northern-norway-fjord-protist-fractions",
+      "title_zh": "挪威北部峡湾亚北极夏季水体的原生生物空间多样性",
+      "fields": ["arctic-prokaryotes", "polar-eukaryotes"], "domains": ["Arctic prokaryotes", "Polar eukaryotes"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:marine-water-column"], "methods": ["method:amplicon-sequencing", "method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13653249/",
+      "type": ["Northern Norway gateway fjord transects", "挪威北部北极门户的峡湾样带"],
+      "scope": ["Six northern Norwegian coastal transects, from Vesterålen to Tanafjord; temperate-to-sub-Arctic transition, not the central Arctic.", "挪威北部自 Vesterålen 至塔纳峡湾的六条近岸样带，属于温带至亚北极过渡，而非中央北冰洋。"],
+      "time": ["RV Heincke HE533, 20 May–6 June 2019.", "2019 年 5 月 20 日至 6 月 6 日，Heincke 号 HE533 航次。"],
+      "design": ["Compared CTD and nutrient profiles with size-fractionated plankton markers. Small-plankton and bacterial water samples pooled three depths before filtration.", "以 CTD、营养盐剖面与粒级分组的浮游生物标记对照；小型浮游生物和细菌样品将三个深度混合后再过滤。"],
+      "use": ["A voyage-based fjord and size-fraction comparator for distinguishing pooled-depth protist data from true vertical profiles.", "可用于航次尺度的峡湾及滤膜粒级对照，区分混合多水深的原生生物数据与真实垂向剖面。"],
+      "limit": ["A single May–June transect series, not seasonally replicated. Ordination associations do not prove direct environmental effects or species interactions.", "仅一次 5—6 月样带调查，未跨季节重复；排序关联不证明直接环境效应或物种互作。"],
+      "accessions": ["ERP134612"],
+      "findings": [
+        {"id": "fjord-temperature-salinity", "object": "process:phytoplankton-community-shift", "evidence": "inferred",
+         "statement": ["In the study's protist ordination, temperature and salinity accounted for 18.3% and 9.6% of total compositional variation, respectively.", "在研究的原生生物排序中，温度和盐度分别解释总组成变异的 18.3% 和 9.6%。"],
+         "basis": ["Fjord-scale distance-based redundancy analysis of marker data.", "对峡湾尺度标记数据进行基于距离的冗余分析。"],
+         "locator": ["Methods §§2.1–2.2 and 2.6; Results §3.3, Figure 4.", "方法第 2.1—2.2、2.6 节；结果第 3.3 节，图 4。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1835163", "slug": "ecology-glacier-mat-isolate-substrates",
+      "title_zh": "南极生态冰川冰缘微生物席细菌的碳底物利用表型",
+      "fields": ["antarctic-prokaryotes"], "domains": ["Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:king-george-island"], "habitats": ["habitat:benthic-microbial-mat", "habitat:glacier-fed-freshwater"],
+      "methods": ["method:biochemical-assay", "method:cultivation"], "processes": ["process:organic-matter-degradation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1835163/full",
+      "type": ["Freshwater mat isolate phenotyping", "淡水微生物席分离株表型测定"],
+      "scope": ["Forty-three bacterial isolates from freshwater mats near Ecology Glacier on King George Island.", "乔治王岛生态冰川附近淡水微生物席的 43 株细菌分离株。"],
+      "time": ["Sampling year is not specified in the inspected sample description.", "所查采样描述未注明采样年份。"],
+      "design": ["Compared substrate use of cultured isolates grouped by currently documented geography, not by a survey of all bacteria in the mat.", "比较培养分离株的底物利用，按目前记录的地理分布分组，不是对微生物席内全部细菌的调查。"],
+      "use": ["A laboratory phenotype comparator to discuss how ecological interpretation differs between isolate substrate use and metagenomic annotations.", "用于对比实验室分离株底物利用与宏基因组注释在生态解释上的差别。"],
+      "limit": ["Cultivation selects a subset of organisms. Public records constrain geographic classes; cold-associated does not mean proven Antarctic endemism. Plate results do not measure in situ carbon use.", "培养只选取部分生物，地理分类受公共记录限制；寒冷环境相关不代表已证实的南极特有性。板式结果不是原位碳利用速率。"],
+      "findings": [
+        {"id": "substrate-panel-use", "object": "process:organic-matter-degradation", "evidence": "reported",
+         "statement": ["In the assay, isolates with widely documented distributions used an average of 49% of tested carbon substrates versus 35% for the cold-associated group (p < .05).", "在该测定中，有广泛分布记录的分离株平均利用 49% 的测试碳底物，寒冷环境相关组为 35%（p < .05）。"],
+         "basis": ["Measured panel response of the isolates under the study's lab conditions, conditional on the authors' geographic grouping.", "分离株在该研究实验室条件下的底物板响应，取决于作者采用的地理分组。"],
+         "locator": ["Materials and methods §§2.1–2.3; Results §§3.1–3.2, Figures 2–3.", "材料与方法第 2.1—2.3 节；结果第 3.1—3.2 节，图 2—3。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-025-02435-6", "slug": "wap-glacial-melt-surface-phytoplankton",
+      "title_zh": "南极半岛西侧表层冰川融水与浮游植物叶绿素的关联",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:western-antarctic-peninsula"], "habitats": ["habitat:marine-water-column"], "methods": ["method:remote-sensing", "method:pigment-analysis"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162344/",
+      "type": ["Field and remote-sensing association study", "现场观测与遥感关联研究"],
+      "scope": ["Surface waters of the western Antarctic Peninsula shelf and Andvord Bay.", "南极半岛西侧陆架及安德沃德湾表层水。"],
+      "time": ["Field and satellite records spanning 2002–2022, including separate 2015 and 2016 Andvord Bay observations.", "现场和卫星资料涵盖 2002—2022 年，包括安德沃德湾 2015 和 2016 年的独立观测。"],
+      "design": ["Compared ocean-colour estimates and in situ chlorophyll with glacial or meteoric freshwater fractions inferred from salinity and oxygen isotopes or optical data.", "将海色估计及原位叶绿素与由盐度、氧同位素或光学数据推算的冰川或大气降水来源淡水比例对比。"],
+      "use": ["Context for why glacial meltwater, pigment and mixed-layer conditions may need to be separated in Antarctic cross-site analysis.", "用于说明南极跨站分析为何需要区分冰川融水、色素与混合层条件。"],
+      "limit": ["Chlorophyll at the surface does not measure depth-integrated production or composition. The association does not identify an iron or meltwater-only causal effect.", "表层叶绿素不等同于深度积分生产率或物种组成；关联不能单独识别铁或融水的因果效应。"],
+      "findings": [
+        {"id": "surface-chl-correlation", "object": "process:phytoplankton-bloom-phenology", "evidence": "inferred",
+         "statement": ["The pooled field and satellite comparison reported a positive association between estimated surface glacial meltwater fraction and chlorophyll a (r = .70, n = 3,860).", "现场与卫星结果合并比较中，估算的表层冰川融水比例与叶绿素 a 正相关（r = .70，n = 3,860）。"],
+         "basis": ["Observed and derived surface-water variables in a pooled correlation, not a fertilization experiment.", "依据表层水观测和推算变量的合并相关分析，不是施肥实验。"],
+         "locator": ["Methods, Data description; Results and discussion, Glacial meltwater drives regional phytoplankton growth, Figure 2A.", "方法：数据描述；结果与讨论：冰川融水与区域浮游植物生长，图 2A。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-57881-9", "slug": "mosaic-transpolar-ice-ocean-tracers",
+      "title_zh": "MOSAiC 跨极漂流中海冰与表层海水的西伯利亚河流示踪",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:central-arctic", "region:siberian-shelves"], "expedition_ids": ["expedition:mosaic-2019-2020"],
+      "habitats": ["habitat:sea-ice", "habitat:marine-water-column"], "methods": ["method:geochemistry"], "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-57881-9",
+      "type": ["Drifting expedition tracer profiles and ice age alignment", "漂流航次示踪剖面与冰龄对齐"],
+      "scope": ["Central Arctic MOSAiC drift, linking surface seawater and sea-ice horizon tracers along the Transpolar Drift.", "中央北冰洋 MOSAiC 跨极漂流，将表层海水示踪与海冰层段示踪对应。"],
+      "time": ["October 2019–September 2020 for seawater; ice cores collected 8 April 2020.", "海水采样为 2019 年 10 月至 2020 年 9 月；冰芯采于 2020 年 4 月 8 日。"],
+      "design": ["Compared salinity and isotope profiles in first-year sea ice with earlier surface water, aligning depths to time with an ice-growth model.", "将一年冰盐度和同位素剖面与更早的表层海水对比，以海冰生长模型对齐深度与时间。"],
+      "use": ["Expedition provenance and geochemical evidence that adjacent ice layers can archive different source-water histories during drift.", "用于航次来源及地球化学论证，说明漂流中相邻冰层可保留不同源水历史。"],
+      "limit": ["Merging core horizons reduces replication in the vertical profiles; inferred river shares depend on endmember and growth-model assumptions. No microbial transport or survival was measured.", "合并冰芯层段减少了剖面独立重复；河流比例估计取决于端元及生长模型假设，并未测量微生物输运或存活。"],
+      "accessions": ["10.1594/PANGAEA.966223", "10.1594/PANGAEA.966225"],
+      "findings": [
+        {"id": "endmember-vertical-switches", "object": "habitat:sea-ice", "evidence": "inferred",
+         "statement": ["In the composite first-year ice profile, tracer mixing assigned roughly equal Lena and Yenisei/Ob contributions at 0–30 and 70–120 cm, but predominantly Yenisei/Ob contributions at 30–70 and 120–150 cm.", "一年冰合成剖面 0—30 与 70—120 厘米层段的勒拿河及叶尼塞河／鄂毕河端元贡献估计接近；30—70 与 120—150 厘米层段以叶尼塞河／鄂毕河端元为主。"],
+         "basis": ["Neodymium and stable oxygen isotopes combined with seawater endmember estimates and ice-growth alignment.", "结合钕、稳定氧同位素、海水端元估计及海冰生长对齐。"],
+         "locator": ["Methods, Sampling and pre-treatment and Alignment of sea ice and ocean surface signatures; Results and discussion, Uptake of Siberian matter by sea ice throughout ice growth and drift, Figures 5–6.", "方法：采样与预处理、海冰及表层海水信号对齐；结果与讨论：海冰形成和漂流中的西伯利亚物质纳入，图 5—6。"]}
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1007/s00248-026-02913-0",
+      "title": "Sea Ice Meltwater Alters Prokaryotic Community Structure and Interaction Networks in the Amundsen Sea, Antarctica",
+      "decision": "version_check",
+      "reason": ["The publisher still marks this as an early, accepted article. Recheck the final version and distinguish sea-ice meltwater influence from direct sampling of ice before adding a profile.", "出版方仍标为提前上线的已接收稿；建档前核对最终版，并区分海冰融水影响与直接海冰采样。"],
+      "evidence_url": "https://link.springer.com/article/10.1007/s00248-026-02913-0"
+    }
+  ]
+}

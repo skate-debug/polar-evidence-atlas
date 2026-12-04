@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-229 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 229 篇证据档案，核查材料及引用边界见各档案。
+233 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 233 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -17,6 +17,8 @@ Che, Y.-H., Wang, J.-F., Ding, W.-P., Xiao, Z.-H., Shi, X.-F., Wu, J.-M., Wang, 
 Che, Y.-H., Wang, J.-F., Shi, X.-F., Ding, W.-P., Xiao, Z.-H., Wu, J.-M., Wang, F.-Z., & Zhang, S. (2025). 8*R*-methoxy-9*R*-hydroxyl-fumitremorgin C, a new diketopiperazine alkaloid from Haima cold seep-derived fungus *Aspergillus fumigatus* CYH-5. *Natural Product Research, 39*(8), 2197–2202. https://doi.org/10.1080/14786419.2023.2294483
 
 Chen, H., Zhao, J., Liang, Q., Li, J., Feng, J., Xiao, X., Chen, Z., Li, Y., & Xiong, Y. (2025). Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration. *Marine and Petroleum Geology, 180*, Article 107449. https://doi.org/10.1016/j.marpetgeo.2025.107449
+
+Chen, J., Deng, L., Wang, X., Zhong, C., Xia, X., & Liu, H. (2024). Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters. *mSystems, 9*(9), Article e00176-24. https://doi.org/10.1128/msystems.00176-24
 
 Chen, S.-C., Teng, N.-H., Lin, Y.-S., Lai, M.-C., Chen, H.-H., & Wang, C.-C. (2020). *Methanofollis fontis* sp. nov., a methanogen isolated from marine sediment near a cold seep at Four-Way Closure Ridge offshore southwestern Taiwan. *International Journal of Systematic and Evolutionary Microbiology, 70*(10), 5497–5502. https://doi.org/10.1099/ijsem.0.004440
 
@@ -290,7 +292,7 @@ Sun, X., Yang, J., Zheng, M., & Zhang, X. (2021). Artificial construction of the
 
 Sun, Y., Wang, M., Li, L., Zhou, L., Wang, X., Zheng, P., Yu, H., Li, C., & Sun, S. (2017). Molecular identification of methane monooxygenase and quantitative analysis of methanotrophic endosymbionts under laboratory maintenance inbathymodiolus platifronsfrom the South China Sea. *PeerJ, 5*, Article e3565. https://doi.org/10.7717/peerj.3565
 
-Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, Gigantidas platifrons. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
+Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, *Gigantidas platifrons*. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
 
 Sun, Y.-Y., Zhou, H.-Z., & Sun, Q.-L. (2021). *Bacillus fonticola* sp. nov., isolated from deep sea cold seep sediment. *Archives of Microbiology, 203*(7), 4127–4132. https://doi.org/10.1007/s00203-021-02401-8
 
@@ -321,6 +323,8 @@ Wang, X., Lin, M., Peckmann, J., Bayon, G., Liang, Q., Roberts, H. H., & Feng, D
 Wang, X., Wang, J., Mao, S.-H., Zhou, Z., Liu, Q., He, Q., & Zhuang, G.-C. (2024). Speciation and distribution of arsenic in cold seep sediments of the South China Sea. *Marine Pollution Bulletin, 202*, Article 116258. https://doi.org/10.1016/j.marpolbul.2024.116258
 
 Wang, X., Wang, W., Jin, J., Zhang, G., Luan, Z., Li, C., Wang, M., Zhang, Z., Liu, B., Li, W., & Li, S. (2025). Multiple observations to delineate the characteristics of cold seep system in the Qiongdongnan Basin. *Marine and Petroleum Geology, 181*, Article 107522. https://doi.org/10.1016/j.marpetgeo.2025.107522
+
+Wang, Y., Gong, L., Dong, D., & Li, X. (2025). Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground. *Environmental Microbiome, 20*(1), Article 122. https://doi.org/10.1186/s40793-025-00777-4
 
 Wang, Y., Gong, L., Gao, Z., Dong, D., & Li, X. (2025). Comparative analysis of sponge-associated, seawater, and sediment microbial communities from Site F cold seep in the South China Sea. *Microorganisms, 13*(12), Article 2672. https://doi.org/10.3390/microorganisms13122672
 
@@ -436,6 +440,8 @@ Zhang, Y., Liu, H., & Jing, H. (2025). Community differences and potential funct
 
 Zhang, Y., Xi, S., Ma, L., Li, L., He, W., Du, Z., Wang, Z., Tao, J., & Zhang, X. (2026). Quantitative study of methane sequestration by hydrate-encapsulated bubbles at cold seeps: Kinetic characteristics and environmental implications. *Environmental Science & Technology, 60*(43), 30540–30550. https://doi.org/10.1021/acs.est.6c11347
 
+Zhang, Y., Zhang, X., Zhang, N., Chen, H., Ma, J., Cui, Z., Ji, Q., Dong, X., Xiao, Y., Zhang, Z., Fan, G., Zhang, W., Liu, S., Zhang, H., & Meng, L. (2025). A single-cell plume transcriptome atlas of the cold-seep tubeworm *Paraescarpia echinospica*. *Scientific Data, 12*(1), Article 1020. https://doi.org/10.1038/s41597-025-05392-z
+
 Zhang, Z., Feng, J.-C., Jiang, S., Wang, B., Xie, Y., Xu, L., Pan, H., Yang, Z., & Zhang, S. (2026). Content gradient of “Haima” cold seep sediments controls methane hydrate formation patterns: Multi-mechanism regulatory analysis. *Deep Sea Research Part I: Oceanographic Research Papers, 232*, Article 104745. https://doi.org/10.1016/j.dsr.2026.104745
 
 Zhao, J., Wu, X., Zhang, W., Wan, Z., Dong, Y., Xiao, X., Wu, Y., Wu, X., Feng, J., & Liang, Q. (2025). Multistage formation and geochemical response of pipe-morphology cold seep carbonate in the Qiongdongnan Basin, northern South China Sea. *Chemical Geology, 673*, Article 122524. https://doi.org/10.1016/j.chemgeo.2024.122524
@@ -457,5 +463,7 @@ Zhou, Y.-L., Feng, J.-C., Lu, R., Chen, Z., Mara, P., Tao, X., Liu, J., Huang, Y
 Zhou, Y.-Z., Lai, M.-C., You, Y.-T., Lai, S.-J., Wu, S.-Y., Hung, C.-C., Ding, J.-Y., Shih, C.-J., Wu, Y.-C., Zhang, W.-L., & Chen, S.-C. (2024). *Methanochimaera problematica* gen. nov., sp. nov., a novel methanoarchaeon isolated from cold seep sediment and reclassification of methanomicrobium antiquum as methanoeremita antiquus gen. nov., comb. nov. *International Journal of Systematic and Evolutionary Microbiology, 74*(12). https://doi.org/10.1099/ijsem.0.006593
 
 Zhu, C., Wei, T., Lin, Y., Yan, G., & Qian, P.-Y. (2026). The patterns of microbial community distribution and co-occurrence in water columns and sediments of Haima cold seep. *Microbiology Spectrum, 14*(7), Article e00256-26. https://doi.org/10.1128/spectrum.00256-26
+
+Zhu, J., Miao, X., Guan, H., Nan, H., Zhang, Y., Zhang, Y., Wu, N., & Li, S. (2025). Cryptic carbon cycle at methane‐seeps of the South China Sea: Evidence from porewaters. *Geophysical Research Letters, 52*(23), Article e2025GL117494. https://doi.org/10.1029/2025gl117494
 
 Zhu, K., Liu, P., Liu, Y., Fu, L., Du, Z., Zhang, R., Liu, J., Zhang, X., & Li, J. (2025). Global distribution and biogeochemical significance of magnetotactic bacteria in deep‐sea cold seep ecosystems. *Journal of Geophysical Research: Biogeosciences, 130*(8), Article e2025JG008888. https://doi.org/10.1029/2025jg008888

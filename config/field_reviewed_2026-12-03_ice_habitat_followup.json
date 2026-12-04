@@ -1,0 +1,178 @@
+{
+  "reviewed_at": "2026-12-03",
+  "papers": [
+    {
+      "doi": "10.1128/mra.01298-24", "slug": "scale-winter-ice-seawater-mag-reference",
+      "title_zh": "南大洋冬季海冰与海水的高质量宏基因组组装基因组",
+      "fields": ["antarctic-prokaryotes"], "domains": ["Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean"], "habitats": ["habitat:sea-ice", "habitat:marine-water-column"],
+      "methods": ["method:shotgun-metagenomics", "method:genome-resolved-analysis"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12243495/",
+      "type": ["Genome resource from paired sample media", "涵盖两类样品介质的基因组资源"],
+      "scope": ["Southern Ocean floating sea ice and surface seawater during the SCALE winter cruise; two samples of each medium.", "南大洋 SCALE 冬季航次采集的浮动海冰与表层海水，每类介质各两个样品。"],
+      "time": ["11–31 July 2022 aboard SA Agulhas II.", "2022 年 7 月 11—31 日，SA Agulhas II 号。"],
+      "design": ["Sequenced separately retained membrane samples from melted cores and seawater; Table 1 maps assembled prokaryotic genomes to their original sample media.", "分别对融化冰芯和海水的膜截留样品测序；表 1 将组装所得原核生物基因组对应到原始样品介质。"],
+      "use": ["A Southern Ocean precedent and reusable sequence resource for recovering genomes from membrane-filtered sea ice, with seawater kept as a separate sample class.", "可用于引用南大洋海冰融样膜过滤后回收基因组的先例及开放序列资源；海水应作为独立样品类别。"],
+      "limit": ["Four libraries and selective genome recovery do not provide a replicated ice-versus-water community comparison. Gene annotations do not establish in situ activity.", "四个文库及有选择性的基因组回收不足以提供有重复的冰—水群落对比；基因注释不能代表原位活性。"],
+      "accessions": ["PRJNA1167212", "PRJNA1192238"],
+      "findings": [
+        {"id": "genome-resource", "object": "method:genome-resolved-analysis", "evidence": "reported",
+         "statement": ["Seven high-quality metagenome-assembled genomes were reported from the four winter sea-ice and seawater libraries, with sample origin and quality listed by genome.", "四个冬季海冰与海水文库共报告七个高质量宏基因组组装基因组，逐一注明样品来源和基因组质量。"],
+         "basis": ["Publisher genome resource announcement and sample-resolved genome table.", "期刊基因组资源公告及按样品分辨的基因组表。"],
+         "locator": ["Announcement, sampling and bin-quality paragraphs; Table 1; Data Availability.", "资源公告：采样与分箱质量段落；表 1；数据可用性。"]}
+      ]
+    },
+    {
+      "doi": "10.1016/j.isci.2025.112417", "slug": "mcmurdo-platelet-ice-microalgae-formation",
+      "title_zh": "麦克默多湾海冰形成时序与板片冰微藻群落",
+      "fields": ["polar-eukaryotes", "polar-earth-system"], "domains": ["Polar eukaryotes", "Polar Earth system"], "poles": ["Antarctic"],
+      "regions": ["region:ross-sea"], "habitats": ["habitat:sea-ice", "habitat:bottom-sea-ice"],
+      "methods": ["method:amplicon-sequencing", "method:microscopy", "method:pigment-analysis", "method:remote-sensing"], "taxa": ["taxon:ice-algae"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12063147/",
+      "type": ["Three-site landfast and platelet ice comparison", "三个站位的固定冰与板片冰对比"],
+      "scope": ["McMurdo Sound, one site for each of three conditions: March ice with platelets, September ice with platelets, and September ice without a substantial platelet layer.", "麦克默多湾三个站位分别代表三种条件：3 月形成且有板片冰、9 月形成且有板片冰、以及 9 月形成且无明显板片冰层。"],
+      "time": ["24 October–24 November 2022; March and September denote ice formation, not sampling dates.", "2022 年 10 月 24 日至 11 月 24 日；3 月和 9 月指海冰形成时段，不是采样日期。"],
+      "design": ["Dated ice formation from imagery, profiled consolidated and platelet ice, and compared 18S marker reads, microscope counts and integrated chlorophyll a.", "利用遥感影像确定结冰时序，对固结冰与板片冰分层取样，并对比 18S 标记读段、显微计数和积分叶绿素 a。"],
+      "use": ["A directly sampled ice-layer comparator for deciding whether to separate consolidated ice, the ice-water interface and underlying platelet ice in Antarctic studies.", "用于比较南极直接采集的不同冰层，并说明分开记录固结冰、冰水界面及下方板片冰的重要性。"],
+      "limit": ["One site per condition in one spring campaign; formation timing, snow/ice structure and site are not independently replicated. Chlorophyll is a biomass proxy rather than a production rate.", "每种条件仅一个站位、一次春季调查；形成时序、雪冰结构与站位未进行独立重复。叶绿素是生物量代理指标，不是生产速率。"],
+      "findings": [
+        {"id": "platelet-pigments", "object": "habitat:bottom-sea-ice", "evidence": "reported",
+         "statement": ["Across the two sites with a platelet layer, integrated ice-column chlorophyll a was 33.5 mg m⁻² for March-formed ice and 38.2 mg m⁻² for September-formed ice; the totals did not differ significantly (p = .9). The vertical pigment maxima differed between sites.", "在均有板片冰层的两个站位，3 月和 9 月形成冰的整柱积分叶绿素 a 分别为 33.5 和 38.2 mg m⁻²，总量差异不显著（p = .9），但垂向峰值位置不同。"],
+         "basis": ["Measured pigment integrated across depth; significance assessed for the study's sampled cores.", "对各深度实测色素积分，显著性仅针对所采冰芯。"],
+         "locator": ["STAR Methods, Environmental sampling and Chlorophyll-a; Results, Biomass and community composition, Figure 4A–B.", "STAR 方法：环境采样与叶绿素 a；结果：生物量与群落组成，图 4A—B。"]},
+        {"id": "layer-composition", "object": "taxon:ice-algae", "evidence": "reported",
+         "statement": ["At the March-formed site, both microscopy and 18S profiles showed a higher relative contribution of polar centric diatoms at the ice–water interface and in platelet ice than inside consolidated ice.", "在 3 月形成冰的站位，显微计数与 18S 图谱均显示，冰水界面和板片冰中极地中心硅藻的相对比例高于固结冰内部。"],
+         "basis": ["Direction supported by two counting approaches; 18S proportions are not calibrated cell abundances.", "两种计数方法支持相同方向；18S 相对比例并非校准后的细胞丰度。"],
+         "locator": ["Results, Biomass and community composition, Figure 4A; STAR Methods, Community composition.", "结果：生物量与群落组成，图 4A；STAR 方法：群落组成。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-025-05223-1", "slug": "mosaic-underice-rov-context-data",
+      "title_zh": "MOSAiC 冰下遥控潜水器的跨季节环境观测数据",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:central-arctic", "region:fram-strait"], "expedition_ids": ["expedition:mosaic-2019-2020"],
+      "habitats": ["habitat:sea-ice", "habitat:marine-water-column"], "methods": ["method:marine-geophysics"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12141493/",
+      "type": ["Data descriptor and sensor validation", "数据说明与传感器核验"],
+      "scope": ["Under drifting Arctic sea ice along Polarstern's MOSAiC track, from north of the Laptev Sea toward Fram Strait.", "沿 Polarstern 号 MOSAiC 漂流航线，在拉普捷夫海以北至弗拉姆海峡方向的漂移海冰下观测。"],
+      "time": ["November 2019–September 2020, with multiple deployments in different seasonal ice conditions.", "2019 年 11 月至 2020 年 9 月，在不同季节的冰况下多次布放。"],
+      "design": ["ROV records connect dive events with ice draft, under-ice irradiance, upper-water properties and images; seawater sensor profiles were compared with ship CTD data.", "以 ROV 潜次串联冰下吃水深度、辐照度、上层水属性和图像，并与船载 CTD 剖面对照。"],
+      "use": ["Environmental context and a reusable metadata model for linking ice access, time, optical habitat and under-ice water measurements to sampling.", "可用于引用冰下环境背景，或复用其元数据组织方式，将冰下入水位置、时间、光学环境与水层观测关联。"],
+      "limit": ["Optical and fluorometric data are environmental proxies; the archive is not a membrane DNA or community sequencing dataset. The example CTD comparison is not simultaneous or co-located.", "光学和荧光数据为环境代理指标，该档案并非滤膜 DNA 或群落测序数据；示例 CTD 对照不同步、也不在同一位置。"],
+      "accessions": ["10.1594/PANGAEA.952676", "10.1594/PANGAEA.951647"],
+      "findings": [
+        {"id": "cross-season-surveys", "object": "expedition:mosaic-2019-2020", "evidence": "reported",
+         "statement": ["More than 80 under-ice ROV survey events were catalogued with survey-specific sensors and observations; the data tables identify which products cover each dive or site.", "档案登记了 80 余次冰下 ROV 调查，记录各潜次的传感器和观测内容；数据表注明各产品覆盖的潜次或站位。"],
+         "basis": ["Logged field operations with product inventory and technical checks.", "有日志的现场作业、数据产品清单及技术核验。"],
+         "locator": ["Methods, ROV system and sites and Operations and datasets, Figure 1 and Tables 1–3; Technical Validation, Physical and biological oceanographic properties.", "方法：ROV 系统及站位、作业与数据集，图 1、表 1—3；技术核验：物理及生物海洋属性。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-39719-6", "slug": "artofmelt-brine-organic-alkalinity",
+      "title_zh": "北极海冰卤水有机碱度对碳酸盐体系计算的影响",
+      "fields": ["polar-earth-system"], "domains": ["Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:sea-ice", "habitat:marine-water-column"], "methods": ["method:geochemistry"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13003127/",
+      "type": ["Sea-ice chemistry survey and carbonate parameter sensitivity analysis", "海冰化学观测与碳酸盐参数敏感性分析"],
+      "scope": ["ARTofMELT Arctic sea-ice environment; brine, slush, ice, snow, under-ice/lead water and open water, with narrower subsets for particular analytes.", "北极 ARTofMELT 海冰环境，涉及卤水、雪泥、海冰、积雪、冰下或冰间水和开阔海水；不同指标的分析子集不同。"],
+      "time": ["I/B Oden, May–June 2023.", "2023 年 5—6 月，Oden 号。"],
+      "design": ["Measured dissolved organic carbon and organic alkalinity in defined sample subsets and recomputed carbonate parameters under alternative alkalinity and boron assumptions.", "在指定样品子集中实测溶解有机碳和有机碱度，并在不同碱度与硼假设下重算碳酸盐参数。"],
+      "use": ["Cite for melt-season chemistry controls and for keeping brine, bulk ice and ice-adjacent seawater separate in context metadata.", "可引用融季化学控制条件，以及在环境元数据中区分海冰卤水、整体海冰与邻冰海水的必要性。"],
+      "limit": ["Small campaign-specific subsets and calculations conditional on the chosen inputs. Neither microbial production of organic alkalinity nor air–sea CO₂ flux was measured by this comparison.", "分析基于该航次的小样品子集，并依赖选定计算输入；并未由该对比直接测量微生物产生有机碱度或海气 CO₂ 通量。"],
+      "findings": [
+        {"id": "brine-doc", "object": "nutrient:organic-carbon", "evidence": "reported",
+         "statement": ["Brine had the highest sample-group mean dissolved organic carbon concentration (129.0 µM); the highest individual measurement was in under-ice water (265.2 µM).", "卤水组的平均溶解有机碳浓度最高（129.0 µM），而单个样品最高值来自冰下水（265.2 µM）。"],
+         "basis": ["Measured DOC by sample group; the group mean and the individual maximum describe different summaries.", "按介质实测溶解有机碳；组均值与单样峰值是不同统计量。"],
+         "locator": ["Methods, Sample location and collection and Dissolved organic carbon analysis; Results, Quantification of dissolved organic carbon content, Table 1.", "方法：采样部位与采样、溶解有机碳分析；结果：溶解有机碳定量，表 1。"]},
+        {"id": "carbonate-sensitivity", "object": "habitat:sea-ice", "evidence": "modeled",
+         "statement": ["In the carbonate calculations using total alkalinity and dissolved inorganic carbon, including measured organic alkalinity raised calculated brine pCO₂ by 4–84 µatm relative to omitting it.", "采用总碱度和溶解无机碳计算时，相比忽略有机碱度，纳入实测有机碱度使卤水 pCO₂ 计算值提高 4—84 µatm。"],
+         "basis": ["Input-sensitivity calculation for sampled brines; not a gas-flux measurement.", "所采卤水的计算输入敏感性比较，不是气体通量实测。"],
+         "locator": ["Methods, Carbonate speciation error computations; Results, Carbonate speciation calculations, Figure 3 and Table 3; Discussion.", "方法：碳酸盐形态误差计算；结果：碳酸盐形态计算，图 3、表 3；讨论。"]}
+      ]
+    },
+    {
+      "doi": "10.1128/mbio.00749-25", "slug": "dease-strait-underice-nitrogen-transcripts",
+      "title_zh": "迪斯海峡冰下藻华期氮循环与氮同化的转录变化",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "expedition_ids": ["expedition:ice-camps-2014"],
+      "habitats": ["habitat:marine-water-column"], "methods": ["method:shotgun-metagenomics", "method:metatranscriptomics", "method:genome-resolved-analysis"],
+      "processes": ["process:nitrification"], "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12153308/",
+      "type": ["Under-ice seawater time series with genomes and transcripts", "基因组与转录组结合的冰下海水时间序列"],
+      "scope": ["Dease Strait, lower Northwest Passage, Nunavut; most samples were water at 2.5 m under first-year sea ice, not melted cores.", "努纳武特西北航道迪斯海峡，多数样品为一年冰下方 2.5 米水深的海水，并非融冰样。"],
+      "time": ["March–July 2014 during the ICE-CAMPS study.", "2014 年 3—7 月，ICE-CAMPS 调查。"],
+      "design": ["Analyzed the final membrane fraction of serially filtered seawater, combining 13 DNA metagenomes, RNA read recruitment and nutrient records through a bloom.", "分析串联过滤海水的末级膜截留部分，将 13 个 DNA 宏基因组、RNA 读段回贴与藻华期营养盐记录结合。"],
+      "use": ["A benchmark for interpreting DNA versus RNA evidence for nitrogen cycling in water beneath sea ice and for explaining the importance of season and filter fraction.", "可用于对照冰下海水中氮循环的 DNA 与 RNA 证据，说明季节与滤膜粒级的重要性。"],
+      "limit": ["Transcripts are not nitrogen transformation rate measurements. Genome bins captured roughly half the metagenomic reads and the final filter omits cells retained by preceding fractions.", "转录本不代表氮转化实测速率。基因组分箱覆盖约一半宏基因组读段；末级滤膜不包含被前级截留的细胞。"],
+      "accessions": ["PRJNA803814", "PRJNA1044758"],
+      "findings": [
+        {"id": "winter-nitrification-transcripts", "object": "process:nitrification", "evidence": "reported",
+         "statement": ["The Nitrosopumilus bin's ammonia-oxidation transcripts peaked in March; a Nitrospinia bin also showed strong winter transcription of a nitrite-oxidation marker.", "Nitrosopumilus 分箱的氨氧化相关转录本在 3 月达到峰值，Nitrospinia 分箱的一个亚硝酸盐氧化标记在冬季也表现出较强转录。"],
+         "basis": ["Relative RNA read recruitment to annotated genes in published bins, not transformation rates.", "RNA 读段相对回贴到已发表分箱的注释基因，并非转化速率。"],
+         "locator": ["Materials and Methods, Sampling, nucleic acid extraction, and sequencing; Results, Nitrification-related genes are highly expressed during winter-mid-spring, Figures 3–4.", "材料与方法：采样、核酸提取与测序；结果：冬至春季中期硝化相关基因的转录，图 3—4。"]}
+      ]
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf161", "slug": "isfjorden-benthic-fractions-polar-seasons",
+      "title_zh": "伊斯峡湾沉积物微生物粒级的极昼与极夜异养功能",
+      "fields": ["arctic-prokaryotes"], "domains": ["Arctic prokaryotes"], "poles": ["Arctic"],
+      "regions": ["region:svalbard"], "habitats": ["habitat:marine-sediment", "habitat:marine-water-column"],
+      "methods": ["method:amplicon-sequencing", "method:fluorescence-in-situ-hybridization"], "processes": ["process:organic-matter-degradation"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12503162/",
+      "type": ["Seasonal shallow benthic fractionation and incubations", "浅海底栖沉积物的季节分级与培养测定"],
+      "scope": ["One shallow station in Isfjorden, Svalbard, at approximately 4.5 m water depth; the upper 2 cm of sediment and overlying water.", "斯瓦尔巴伊斯峡湾的一个浅水站位，水深约 4.5 米；取表层 2 厘米沉积物与上覆水。"],
+      "time": ["Polar night and spring/summer polar day campaigns, 2021–2023.", "2021—2023 年极夜和春夏极昼调查。"],
+      "design": ["Operationally separated porewater, loosely attached and firmly attached cells; compared 16S profiles, CARD-FISH counts, hydrolysis of added laminarin and oxygen consumption.", "按操作流程分为孔隙水游离、松散附着和牢固附着细胞，比较 16S 图谱、CARD-FISH 计数、添加昆布多糖后的水解及耗氧。"],
+      "use": ["A non-seep Arctic benthic comparison for separating particle attachment, seasonal community structure and potential organic matter hydrolysis.", "可作为北极非渗漏底栖对照，区分颗粒附着、季节性群落结构与潜在有机质水解。"],
+      "limit": ["One shallow fjord station and operational cell fractions. Added-substrate hydrolysis estimates potential under incubation conditions, not in situ organic carbon turnover.", "仅一个浅水峡湾站位；细胞组分为操作性分级。添加底物的培养水解反映潜在能力，而非原位有机碳周转。"],
+      "accessions": ["PRJEB67636", "PRJEB86178"],
+      "findings": [
+        {"id": "laminarin-seasonal-porewater", "object": "process:organic-matter-degradation", "evidence": "reported",
+         "statement": ["Porewater and loosely attached fractions hydrolyzed added laminarin faster in spring polar-day incubations than in polar-night incubations; seasonal community shifts were also greater in those fractions than in firmly attached cells.", "相较于极夜培养，春季极昼的孔隙水和松散附着组分更快水解所添加的昆布多糖；这两类组分的季节群落变化也大于牢固附着组分。"],
+         "basis": ["Spring and winter incubation assays and separate 16S community comparisons.", "春季与冬季的培养测定，以及独立的 16S 群落对比。"],
+         "locator": ["Methods, Fractionation of sediments and Laminarin extracellular hydrolysis rate measurements; Results, Figures 2–4 and 6.", "方法：沉积物分级与昆布多糖胞外水解速率测定；结果：图 2—4、6。"]}
+      ]
+    },
+    {
+      "doi": "10.1111/gcb.70910", "slug": "mirai-pacific-arctic-nitrogen-fixation-rates",
+      "title_zh": "白令海输入背景下太平洋北极水体的固氮实测速率",
+      "bibliographic_overrides": {"title": ["Enhancing Role of Nitrogen Fixation in Biogeochemical Cycles of the Pacific Arctic"]},
+      "fields": ["arctic-prokaryotes", "polar-earth-system"], "domains": ["Arctic prokaryotes", "Polar Earth system"], "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"], "habitats": ["habitat:marine-water-column"], "methods": ["method:isotope-rate-assay", "method:amplicon-sequencing", "method:ocean-biogeochemical-model"],
+      "processes": ["process:nitrogen-fixation"], "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13177275/",
+      "type": ["Multi-cruise rate measurements and modeled water origin", "多航次速率测定及水团来源模拟"],
+      "scope": ["Water column on the Chukchi Sea shelf and at the Beaufort Sea shelf break.", "楚科奇海陆架及波弗特海陆架坡折带水柱。"],
+      "time": ["Mirai cruises MR15-03, MR16-06, MR17-05C and MR20-05C; late summer 2015–2017 and October 2020.", "Mirai 号 MR15-03、MR16-06、MR17-05C 和 MR20-05C；2015—2017 年夏末及 2020 年 10 月。"],
+      "design": ["Compared nitrogen fixation, primary production, nitrate uptake and nitrification incubations, and interpreted diazotroph markers alongside modeled Pacific-water tracer transport.", "对比固氮、初级生产、硝酸盐吸收及硝化培养测定，结合太平洋水示踪物模拟解释固氮生物标记。"],
+      "use": ["A rate-based Pacific Arctic water-column comparison for ice/seawater metagenome interpretations, with the origin hypothesis kept distinct from the measured rates.", "为解释冰与海水宏基因组提供太平洋北极水柱的实测速率对照；水团来源假说与实测速率须区分。"],
+      "limit": ["Cruise dates and coverage differ among years. October nondetection is not evidence of zero year-round nitrogen fixation, and a transported water tracer does not directly track cells.", "各年航次日期及覆盖范围不同；10 月未检出不能代表全年无固氮，模型水团示踪也不直接追踪细胞。"],
+      "accessions": ["PRJDB5679"],
+      "findings": [
+        {"id": "late-summer-measured-rates", "object": "process:nitrogen-fixation", "evidence": "reported",
+         "statement": ["Nitrogen fixation rates in the sampled late-summer waters were higher in 2017 than in 2015 or 2016 (p < .05); no fixation was detected on the October 2020 cruise.", "所采夏末水体的固氮速率在 2017 年高于 2015 和 2016 年（p < .05）；2020 年 10 月航次未检出固氮。"],
+         "basis": ["Shipboard rate assays and inter-cruise statistical comparisons within sampled periods.", "船上速率培养及所采时段的航次间统计对比。"],
+         "locator": ["Methods §2.2; Results and Discussion §3.1, Figure 2D.", "方法第 2.2 节；结果与讨论第 3.1 节，图 2D。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2025.1707790", "slug": "legin-pond-freezeup-stratified-prokaryotes",
+      "title_zh": "南极莱金融水池冻结过程中的原核生物分层",
+      "fields": ["antarctic-prokaryotes"], "domains": ["Antarctic prokaryotes"], "poles": ["Antarctic"],
+      "regions": ["region:ross-ice-shelf"], "habitats": ["habitat:melt-pond"], "methods": ["method:amplicon-sequencing"],
+      "access": "publisher_full_text_extracts", "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851595/",
+      "type": ["Stratified pond-water marker time series", "分层池水的标记基因时间序列"],
+      "scope": ["Legin Pond near Bratina Island and the Brown Peninsula, Ross Ice Shelf area; pond water at multiple depths, not marine sea ice.", "罗斯冰架附近布拉蒂纳岛与布朗半岛区域的莱金融水池；采集不同深度池水，不是海冰。"],
+      "time": ["2008 austral summer-to-autumn transition; four sequenced time points from February to April.", "2008 年南半球夏秋交替期；2—4 月四个测序时点。"],
+      "design": ["Compared 16S profiles across depth and freeze-up, alongside conductivity, temperature and oxygen profiles from the same historical campaign.", "将不同深度与冻结时点的 16S 图谱和同次历史调查的电导率、温度及溶解氧剖面结合。"],
+      "use": ["A terrestrial/ice-shelf pond comparator for testing whether depth and sample chemistry explain more community variation than sampling date.", "作为陆源或冰架融水池对照，评估深度及样品化学条件是否比采样时间更能解释群落差异。"],
+      "limit": ["One pond, four DNA snapshots, confounding among depth-associated variables. Marker profiles cannot demonstrate activity, and the results do not transfer to ocean ice cores.", "单一水池、四次 DNA 快照，随深度变化的变量相互混杂。标记图谱不能证明活性，也不宜外推到海冰冰芯。"],
+      "accessions": ["PX370068–PX370363"],
+      "findings": [
+        {"id": "chemocline-community", "object": "process:community-assembly", "evidence": "inferred",
+         "statement": ["The conductivity-defined chemocline and upper mixed layer differed in 16S community composition (PERMANOVA R² = .207, p = .001); grouping by the four ice-thickness/date classes did not yield a significant centroid difference (p = .192).", "按电导率划分的化学跃层与上部混合层的 16S 群落组成不同（PERMANOVA，R² = .207，p = .001）；按四个冰厚或日期组分类时，组中心差异不显著（p = .192）。"],
+         "basis": ["Statistical association in one stratified pond, not a test of salinity causation.", "单个分层水池的统计关联，不是盐度作用的因果检验。"],
+         "locator": ["Methods, Extended season sampling and ASV data analysis; Results, Physicochemical analysis and Alpha and beta diversity and community composition, Figures 2–3.", "方法：跨季节采样、ASV 分析；结果：理化分析及 α、β 多样性与群落组成，图 2—3。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

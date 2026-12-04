@@ -70,9 +70,25 @@ def main():
     reviews = {item["doi"]: item for item in ledger["reviews"]}
     if len({item["doi"] for item in packets}) != len(packets):
         raise SystemExit("Duplicate DOI in reviewed packets")
+    # Regional reclassification must not break existing graph and BibTeX links.
+    # Verify all three identifiers before permitting a targeted ownership change.
+    source_lookup = {item["doi"]: item for item in sources}
+    claim_lookup = {item["id"]: item for item in claims}
+    for packet in packets:
+        identity = packet.get("previous_identity")
+        if not identity:
+            continue
+        existing = source_lookup.get(packet["doi"], {})
+        claim = claim_lookup.get(identity["claim_id"], {})
+        if (existing.get("id") != identity["source_id"]
+                or existing.get("citation_key") != identity["citation_key"]
+                or claim.get("source_id") != identity["source_id"]):
+            raise SystemExit(f"Reclassification identity mismatch: {packet['doi']}")
+        if existing.get("collection") != "scs-cold-seeps" and not args.refresh:
+            raise SystemExit(f"Use --refresh --doi to reclassify {packet['doi']}")
     if args.refresh:
-        ids = {"src:scs-" + item["slug"] for item in packets}
-        claim_ids = {"claim:scs-" + item["slug"] for item in packets}
+        ids = {item.get("previous_identity", {}).get("source_id", "src:scs-" + item["slug"]) for item in packets}
+        claim_ids = {item.get("previous_identity", {}).get("claim_id", "claim:scs-" + item["slug"]) for item in packets}
         sources = [item for item in sources if item["id"] not in ids]
         claims = [item for item in claims if item["id"] not in claim_ids]
     by_doi = {item["doi"]: item for item in sources}
@@ -93,7 +109,10 @@ def main():
                 raise SystemExit(f"Missing full-text evidence: {doi}")
         title = one(record.get("title") or candidate["title"])
         year = int(bibliographic_date_parts(record)[0])
-        sid, cid = "src:scs-" + packet["slug"], "claim:scs-" + packet["slug"]
+        identity = packet.get("previous_identity", {})
+        sid = identity.get("source_id", "src:scs-" + packet["slug"])
+        cid = identity.get("claim_id", "claim:scs-" + packet["slug"])
+        citation_key = identity.get("citation_key", "SCS" + "".join(word.title() for word in packet["slug"].split("-")))
         scope, design, finding, limit = (packet[key] for key in ("scope", "design", "finding", "limit"))
         temporal = packet.get("time", ["Sampling date not specified in the inspected abstract.", "所核查摘要未说明采样日期。"])
         locator = packet.get("locator", ["Abstract: study design and principal results.", "摘要：研究设计与主要结果。"])
@@ -106,7 +125,7 @@ def main():
             basis = "DOI bibliographic metadata and source passage inspected; " + ("abstract-scoped evidence only." if access == "abstract" else "specific full-text sections listed in the claim locator.")
             basis_zh = "已核查 DOI 出版信息及支持论断的原文；" + ("本档案仅依据公开摘要。" if access == "abstract" else "全文核查范围见论断中的证据位置。")
         source = {
-            "id": sid, "citation_key": "SCS" + "".join(word.title() for word in packet["slug"].split("-")),
+            "id": sid, "citation_key": citation_key,
             "doi": doi, "title": title, "year": year, "poles": [], "collection": "scs-cold-seeps",
             "regions": ["region:south-china-sea"] + [SITE_REGION[site] for site in packet["sites"] if site in SITE_REGION],
             "compartments": packet["compartments"], "topics": packet["topics"], "sites": packet["sites"],
@@ -124,6 +143,8 @@ def main():
             "curation": {"status": "curated", "basis": basis, "last_verified": review_date, "access_level": access,
                 "evidence_url": source_url, "review_packet": "config/cold_seep_reviewed.json"},
         }
+        if identity:
+            source["curation"]["verified_fields"] = ["scs-cold-seeps"]
         claim = {"id": cid, "source_id": sid, "subject": sid,
             "predicate": packet.get("predicate", "associated_with"), "object": packet["object"],
             "statement": finding[0], "scope": scope[0], "evidence_type": packet["evidence_type"],
