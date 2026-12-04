@@ -136,6 +136,12 @@ def run(browser, url, captures=None):
     page.locator("[data-desk-mode=compare]").click()
     assert page.locator(".comparison-table thead th").count() == 4
     assert page.locator(".compare-doi").count() == 3
+    assert page.locator(".compare-hint").is_hidden()
+    page.set_viewport_size({"width": 375, "height": 812})
+    page.locator(".compare-hint").wait_for()
+    assert page.locator(".comparison-table-wrap").get_attribute("tabindex") == "0"
+    page.set_viewport_size({"width": 1440, "height": 960})
+    page.locator(".compare-hint").wait_for(state="hidden")
     check_print(page, "#comparePanel", ".compare-doi")
     if captures:
         page.locator("#comparePanel").evaluate("e => e.scrollIntoView({block:'start', behavior:'instant'})")

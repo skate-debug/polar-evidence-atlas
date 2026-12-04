@@ -79,6 +79,15 @@
   const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
   const graphViewport = els.graphSvg.parentElement;
   const updateGraphHint = () => { els.graphScrollHint.hidden = graphViewport.scrollWidth <= graphViewport.clientWidth + 1; };
+  const updateComparisonHint = () => {
+    if (els.comparePanel.hidden) return;
+    const wrap = els.compareBody.querySelector(".comparison-table-wrap");
+    const hint = els.compareBody.querySelector(".compare-hint");
+    if (!wrap || !hint) return;
+    const overflows = wrap.scrollWidth > wrap.clientWidth + 1;
+    hint.hidden = state.pinned.length > 1 && !overflows;
+    wrap.tabIndex = overflows ? 0 : -1;
+  };
   const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
   const languageButtons = [...document.querySelectorAll("[data-language-choice]")];
   const modeButtons = [...document.querySelectorAll("[data-desk-mode]")];
@@ -936,7 +945,7 @@
     els.compareCount.textContent = number(state.pinned.length);
     modeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.deskMode === state.mode)));
     if (state.mode === "papers") renderDetail(selected, sources);
-    if (state.mode === "compare") renderCompare();
+    if (state.mode === "compare") { renderCompare(); updateComparisonHint(); }
     if (state.mode === "graph") {
       if (selected) renderSourceGraph(selected); else renderOverview(sources);
       updateGraphHint();
@@ -1353,8 +1362,13 @@
   addEventListener("resize", scheduleChapter, {passive: true});
   addEventListener("afterprint", scheduleChapter);
   matchMedia("print").addEventListener("change", scheduleChapter);
-  if (typeof ResizeObserver === "function") new ResizeObserver(updateGraphHint).observe(graphViewport);
-  else addEventListener("resize", updateGraphHint);
+  if (typeof ResizeObserver === "function") {
+    new ResizeObserver(updateGraphHint).observe(graphViewport);
+    new ResizeObserver(updateComparisonHint).observe(els.comparePanel);
+  } else {
+    addEventListener("resize", updateGraphHint);
+    addEventListener("resize", updateComparisonHint);
+  }
   scheduleChapter();
   if (startupParameters.get("command") === "1") {
     openCommand();
