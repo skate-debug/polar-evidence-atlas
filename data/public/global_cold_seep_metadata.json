@@ -44007,9 +44007,7 @@
       },
       "DOI": "10.1073/pnas.2316878121",
       "type": "journal-article",
-      "title": [
-        "Cold seep formation from salt diapir–controlled deep biosphere oases"
-      ],
+      "title": "Cold seep formation from salt diapir–controlled deep biosphere oases",
       "volume": "121",
       "author": [
         {
@@ -44254,9 +44252,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Proceedings of the National Academy of Sciences"
-      ],
+      "container-title": "Proceedings of the National Academy of Sciences",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -44267,7 +44263,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1073/pnas.2316878121",
+      "URL": "http://dx.doi.org/10.1073/pnas.2316878121",
       "relation": {},
       "article-number": "e2316878121"
     },
@@ -56690,9 +56686,7 @@
       },
       "DOI": "10.1111/1758-2229.13263",
       "type": "journal-article",
-      "title": [
-        "Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments"
-      ],
+      "title": "Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments",
       "volume": "16",
       "author": [
         {
@@ -56744,9 +56738,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Environmental Microbiology Reports"
-      ],
+      "container-title": "Environmental Microbiology Reports",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -56757,7 +56749,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1111/1758-2229.13263",
+      "URL": "http://dx.doi.org/10.1111/1758-2229.13263",
       "relation": {},
       "article-number": "e13263"
     },
@@ -83683,6 +83675,172 @@
       "relation": {},
       "article-number": "1128064"
     },
+    "10.3389/fmicb.2023.1157337": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                5,
+                24
+              ]
+            ],
+            "date-time": "2023-05-24T00:00:00Z",
+            "timestamp": 1684886400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2023.1157337",
+      "type": "journal-article",
+      "title": "Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments",
+      "volume": "14",
+      "author": [
+        {
+          "given": "Gordon",
+          "family": "Webster",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Barry A.",
+          "family": "Cragg",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Joachim",
+          "family": "Rinna",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew J.",
+          "family": "Watkins",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Henrik",
+          "family": "Sass",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrew J.",
+          "family": "Weightman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R. John",
+          "family": "Parkes",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            24
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            24
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2023.1157337",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2023.1157337.s006",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "article-number": "1157337"
+    },
     "10.3389/fmicb.2023.1197476": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -83932,6 +84090,155 @@
       "URL": "https://doi.org/10.3389/fmicb.2023.1337146",
       "relation": {},
       "article-number": "1337146"
+    },
+    "10.3389/fmicb.2024.1461252": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                9,
+                20
+              ]
+            ],
+            "date-time": "2024-09-20T00:00:00Z",
+            "timestamp": 1726790400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2024.1461252",
+      "type": "journal-article",
+      "title": "Variations in microbial community compositions and processes imposed under contrast geochemical contexts in Sicilian mud volcanoes, Italy",
+      "volume": "15",
+      "author": [
+        {
+          "given": "Jhen-Nien",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yi-Ping",
+          "family": "Chiu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tzu-Hsuan",
+          "family": "Tu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Francesco",
+          "family": "Italiano",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pei-Ling",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li-Hung",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            20
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            20
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2024.1461252",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2024.1461252.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2024.1461252.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2024.1461252.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2024.1461252.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2024.1461252.s005",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "article-number": "1461252"
     },
     "10.3389/fmicb.2025.1533506": {
       "publisher": "Frontiers Media SA",

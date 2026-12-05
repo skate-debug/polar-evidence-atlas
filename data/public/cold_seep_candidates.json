@@ -13219,6 +13219,124 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1002-mlf2-12159",
+      "doi": "10.1002/mlf2.12159",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Developing a microfluidic‐based epicPCR reveals diverse potential hosts of the mcrA gene in marine cold seep",
+      "publication_date": "2025-02-20",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Wenli Shen",
+        "Danrui Wang",
+        "Jiangtao Li",
+        "Yue Liu",
+        "Yinzhao Wang",
+        "Xingsheng Yang",
+        "Xi Peng",
+        "Bingliang Xie",
+        "Lei Su",
+        "Ziyan Wei",
+        "Qing He",
+        "Zhiyi Wang",
+        "Kai Feng",
+        "Wenbin Du",
+        "Ye Deng"
+      ],
+      "author_records": [
+        {
+          "firstName": "Wenli",
+          "lastName": "Shen"
+        },
+        {
+          "firstName": "Danrui",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Jiangtao",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Yue",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Yinzhao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Xingsheng",
+          "lastName": "Yang"
+        },
+        {
+          "firstName": "Xi",
+          "lastName": "Peng"
+        },
+        {
+          "firstName": "Bingliang",
+          "lastName": "Xie"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Su"
+        },
+        {
+          "firstName": "Ziyan",
+          "lastName": "Wei"
+        },
+        {
+          "firstName": "Qing",
+          "lastName": "He"
+        },
+        {
+          "firstName": "Zhiyi",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Kai",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Wenbin",
+          "lastName": "Du"
+        },
+        {
+          "firstName": "Ye",
+          "lastName": "Deng"
+        }
+      ],
+      "journal": "mLife",
+      "volume": "4",
+      "issue": "1",
+      "pages": "70-82",
+      "pmid": "40026575",
+      "pmcid": "PMC11868836",
+      "url": "https://doi.org/10.1002/mlf2.12159",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "methane",
+        "sulfur",
+        "cultivation",
+        "methods"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
+    },
+    {
       "id": "seep-candidate:10-1038-s41598-025-87460-3",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -23497,6 +23615,90 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1016-j-isci-2023-107033",
+      "doi": "10.1016/j.isci.2023.107033",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm",
+      "publication_date": "2023-06-07",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Zhao-Ming Gao",
+        "Ting Xu",
+        "Hua-Guan Chen",
+        "Rui Lu",
+        "Jun Tao",
+        "Hong-Bin Wang",
+        "Jian-Wen Qiu",
+        "Yong Wang"
+      ],
+      "author_records": [
+        {
+          "firstName": "Zhao-Ming",
+          "lastName": "Gao"
+        },
+        {
+          "firstName": "Ting",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Hua-Guan",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Rui",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Jun",
+          "lastName": "Tao"
+        },
+        {
+          "firstName": "Hong-Bin",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Jian-Wen",
+          "lastName": "Qiu"
+        },
+        {
+          "firstName": "Yong",
+          "lastName": "Wang"
+        }
+      ],
+      "journal": "iScience",
+      "volume": "26",
+      "issue": "7",
+      "pages": "107033",
+      "pmid": "37389180",
+      "pmcid": "PMC10300362",
+      "url": "https://doi.org/10.1016/j.isci.2023.107033",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "genomes",
+        "nitrogen",
+        "phosphorus",
+        "viruses",
+        "symbioses",
+        "cultivation"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
+    },
+    {
       "id": "seep-candidate:10-6620-zs-2023-62-26",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -25071,6 +25273,111 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1186-s42523-023-00238-8",
+      "doi": "10.1186/s42523-023-00238-8",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment",
+      "publication_date": "2023-03-11",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yao Xiao",
+        "Hao Wang",
+        "Yi Lan",
+        "Cheng Zhong",
+        "Guoyong Yan",
+        "Zhimeng Xu",
+        "Guangyuan Lu",
+        "Jiawei Chen",
+        "Tong Wei",
+        "Wai Chuen Wong",
+        "Yick Hang Kwan",
+        "Pei-Yuan Qian"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yao",
+          "lastName": "Xiao"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Yi",
+          "lastName": "Lan"
+        },
+        {
+          "firstName": "Cheng",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Guoyong",
+          "lastName": "Yan"
+        },
+        {
+          "firstName": "Zhimeng",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Guangyuan",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Jiawei",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Tong",
+          "lastName": "Wei"
+        },
+        {
+          "firstName": "Wai Chuen",
+          "lastName": "Wong"
+        },
+        {
+          "firstName": "Yick Hang",
+          "lastName": "Kwan"
+        },
+        {
+          "firstName": "Pei-Yuan",
+          "lastName": "Qian"
+        }
+      ],
+      "journal": "Animal Microbiome",
+      "volume": "5",
+      "issue": "1",
+      "pages": "",
+      "pmid": "36906632",
+      "pmcid": "PMC10008618",
+      "url": "https://doi.org/10.1186/s42523-023-00238-8",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "sulfur",
+        "nitrogen",
+        "phosphorus",
+        "symbioses",
+        "methods"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
     },
     {
       "id": "seep-candidate:10-1029-2022jc019194",

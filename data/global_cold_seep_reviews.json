@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -4018,13 +4018,28 @@
     {
       "doi": "10.1073/pnas.2316878121",
       "candidate_id": "global-seep-candidate:10-1073-pnas-2316878121",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-scotian-slope-seep-methane-ages",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10963010/",
+      "locator": "Results, Radiocarbon age dating of methane, Figure 2C and Table S4.",
+      "reason": "Use for radiocarbon ages of Scotian Slope seep methane, not for a microbial production rate.",
+      "reason_zh": "可用于斯科舍陆坡冷泉甲烷的放射性碳年龄，不能当作微生物产率。",
+      "compartments": [
+        "bottom-water"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1073/pnas.2501422122",
@@ -5089,13 +5104,28 @@
     {
       "doi": "10.1111/1758-2229.13263",
       "candidate_id": "global-seep-candidate:10-1111-1758-2229-13263",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cascadia-seep-iron-sulfur-enrichments",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11070330/",
+      "locator": "Results, Establishing lineages under sulfate-depleted conditions, Figure 1.",
+      "reason": "Use for a culture observation that sulfate availability changes where iron-oxidation fronts form in Cascadia seep inocula.",
+      "reason_zh": "可用于一个培养观察：硫酸盐是否存在会改变卡斯卡迪亚冷泉接种物中铁氧化前缘的位置。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1111/eva.12696",
@@ -7829,6 +7859,33 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.3389/fmicb.2023.1157337",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2023-1157337",
+      "source_id": "src:fl-cadiz-mud-volcano-methanogenesis",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/",
+      "locator": "Results, Methanogenic activity, Supplementary Table S2 and Figure S5.",
+      "reason": "Use for low but elevated methanogenesis rates in Gulf of Cádiz mud-volcano sediments versus nearby reference sites.",
+      "reason_zh": "可用于加的斯湾泥火山沉积物中偏低但高于邻近参照站的产甲烷速率。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "community"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.3389/fmicb.2023.1197476",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2023-1197476",
       "status": "awaiting_source_review",
@@ -7849,6 +7906,34 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1461252",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2024-1461252",
+      "source_id": "src:fl-sicilian-mud-volcano-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11449744/",
+      "locator": "Results, Gene abundances and Community compositions, Figures 3 and 4.",
+      "reason": "Use for bacterial and archaeal 16S copy numbers and the dominance of ANME-2a-2b at site AR.",
+      "reason_zh": "可用于 AR 点细菌和古菌 16S 拷贝数，以及 ANME-2a-2b 占优势的记录。",
+      "compartments": [
+        "sediment",
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmicb.2025.1533506",

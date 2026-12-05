@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-170 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 170 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+174 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 174 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -13,6 +13,8 @@ Argentino, C., Fallati, L., Petters, S., Bernstein, H. C., Barrenechea Angeles, 
 Argentino, C., Mattingsdal, R., Eidvin, T., Ohm, S. E., & Panieri, G. (2025). A constellation of mud volcanoes originated from a buried Arctic mega-slide, southwestern Barents Sea. *Scientific Reports, 15*(1), Article 15161. https://doi.org/10.1038/s41598-025-99578-5
 
 Argentino, C., Waghorn, K. A., Vadakkepuliyambatta, S., Polteau, S., Bünz, S., & Panieri, G. (2021). Dynamic and history of methane seepage in the SW Barents Sea: New insights from Leirdjupet fault complex. *Scientific Reports, 11*(1), Article 4373. https://doi.org/10.1038/s41598-021-83542-0
+
+Baker, I. R., & Girguis, P. R. (2024). Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments. *Environmental Microbiology Reports, 16*(3), Article e13263. https://doi.org/10.1111/1758-2229.13263
 
 Barrenechea Angeles, I., Argentino, C., Cermakova, K., Holzmann, M., Pawlowski, J., & Panieri, G. (2025). Sediment eDNA metabarcoding reveals the endemism in benthic foraminifera from Arctic methane cold seepages. *ISME Communications, 5*(1), Article ycaf058. https://doi.org/10.1093/ismeco/ycaf058
 
@@ -44,11 +46,15 @@ Carrier, V., Svenning, M. M., Gründger, F., Niemann, H., Dessandier, P.-A., Pan
 
 Chen, J., Li, Y., Zhong, C., Xu, Z., Lu, G., Jing, H., & Liu, H. (2023). Genomic insights into niche partitioning across sediment depth among anaerobic methane-oxidizing archaea in global methane seeps. *mSystems, 8*(2), Article e01179-22. https://doi.org/10.1128/msystems.01179-22
 
+Chen, J.-N., Chiu, Y.-P., Tu, T.-H., Italiano, F., Wang, P.-L., & Lin, L.-H. (2024). Variations in microbial community compositions and processes imposed under contrast geochemical contexts in sicilian mud volcanoes, italy. *Frontiers in Microbiology, 15*, Article 1461252. https://doi.org/10.3389/fmicb.2024.1461252
+
 Chen, Y., Dong, X., Sun, Z., Xu, C., Zhang, X., Qin, S., Geng, W., Cao, H., Zhai, B., Li, X., & Wu, N. (2024). Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments. *Microbiology Spectrum, 12*(6), Article e03490-23. https://doi.org/10.1128/spectrum.03490-23
 
 Chen, Y., Xu, C., Wu, N., Sun, Z., Liu, C., Zhen, Y., Xin, Y., Zhang, X., Geng, W., Cao, H., Zhai, B., Li, J., Qin, S., & Zhou, Y. (2022). Diversity of anaerobic methane oxidizers in the cold seep sediments of the Okinawa Trough. *Frontiers in Microbiology, 13*, Article 819187. https://doi.org/10.3389/fmicb.2022.819187
 
 Cheng, Z., Tian, Z., Wu, J., Zhang, Z., Bian, S., Su, M., & Guo, X. (2026). Global seafloor gas venting: New insights from paleo-coldseep systems. *The Innovation Water, 1*(1), Article 100006. https://doi.org/10.59717/j.tiw.2026.100006
+
+Chowdhury, A., Ventura, G. T., Owino, Y., Lalk, E. J., MacAdam, N., Dooma, J. M., Ono, S., Fowler, M., MacDonald, A., Bennett, R., MacRae, R. A., Hubert, C. R. J., Bentley, J. N., & Kerr, M. J. (2024). Cold seep formation from salt diapir–controlled deep biosphere oases. *Proceedings of the National Academy of Sciences, 121*(12), Article e2316878121. https://doi.org/10.1073/pnas.2316878121
 
 Coelho, F. J. R. C., Louvado, A., Domingues, P. M., Cleary, D. F. R., Ferreira, M., Almeida, A., Cunha, M. R., Cunha, Â., & Gomes, N. C. M. (2016). Integrated analysis of bacterial and microeukaryotic communities from differentially active mud volcanoes in the Gulf of Cadiz. *Scientific Reports, 6*(1), Article 35272. https://doi.org/10.1038/srep35272
 
@@ -309,6 +315,8 @@ Wallmann, K., Riedel, M., Hong, W. L., Patton, H., Hubbard, A., Pape, T., Hsu, C
 Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z., Zhang, Z., Li, B., Chen, L., & Zhang, X. (2026). In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling. *Science Advances, 12*(33), Article eaef5836. https://doi.org/10.1126/sciadv.aef5836
 
 Warkhade, Y., Schaerer, L. G., Bigcraft, I., Hazen, T. C., & Techtmann, S. M. (2025). Diversity and distribution of hydrocarbon-degrading genes in the cold seeps from the Mediterranean and Caspian seas. *Microorganisms, 13*(2), Article 222. https://doi.org/10.3390/microorganisms13020222
+
+Webster, G., Cragg, B. A., Rinna, J., Watkins, A. J., Sass, H., Weightman, A. J., & Parkes, R. J. (2023). Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments. *Frontiers in Microbiology, 14*, Article 1157337. https://doi.org/10.3389/fmicb.2023.1157337
 
 Westbrook, G. K., Thatcher, K. E., Rohling, E. J., Piotrowski, A. M., Pälike, H., Osborne, A. H., Nisbet, E. G., Minshull, T. A., Lanoisellé, M., James, R. H., Hühnerbach, V., Green, D., Fisher, R. E., Crocker, A. J., Chabert, A., Bolton, C., Beszczynska‐Möller, A., Berndt, C., & Aquilina, A. (2009). Escape of methane gas from the seabed along the West Spitsbergen continental margin. *Geophysical Research Letters, 36*(15), Article 2009GL039191. https://doi.org/10.1029/2009gl039191
 

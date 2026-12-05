@@ -1,8 +1,8 @@
 # South China Sea cold-seep literature: APA 7
 
-Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-04.
+Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-05.
 
-349 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 349 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+352 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 352 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -117,6 +117,8 @@ Gao, C., Hu, Y., Peckmann, J., Chen, L., Liang, Q., Chen, D., & Feng, D. (2026).
 Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung, E. L.-H., Liu, D., & Yan, W. (2024). Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing. *mSphere, 9*(12), Article e00770-24. https://doi.org/10.1128/msphere.00770-24
 
 Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus *Yoldiella* (Bivalvia, Protobranchia, Yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
+
+Gao, Z.-M., Xu, T., Chen, H.-G., Lu, R., Tao, J., Wang, H.-B., Qiu, J.-W., & Wang, Y. (2023). Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm. *iScience, 26*(7), Article 107033. https://doi.org/10.1016/j.isci.2023.107033
 
 Ge, L., Chen, W., Zhu, B., Fan, M., Yang, T., & Jiang, S. (2020). Sr and nd isotopes of cold seep carbonates from the northern South China Sea as proxies for fluid sources. *Marine and Petroleum Geology, 115*, Article 104284. https://doi.org/10.1016/j.marpetgeo.2020.104284
 
@@ -412,6 +414,8 @@ Quan, Q., Liu, J., Xia, X., Zhang, S., Ke, Z., Wang, M., & Tan, Y. (2024). Cold 
 
 Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional role of fungi in cold seep sediment. *Microbiology Spectrum, 11*(2), Article e01978-22. https://doi.org/10.1128/spectrum.01978-22
 
+Shen, W., Wang, D., Li, J., Liu, Y., Wang, Y., Yang, X., Peng, X., Xie, B., Su, L., Wei, Z., He, Q., Wang, Z., Feng, K., Du, W., & Deng, Y. (2025). Developing a microfluidic‐based epicpcr reveals diverse potential hosts of the *mcrA* gene in marine cold seep. *mLife, 4*(1), 70–82. https://doi.org/10.1002/mlf2.12159
+
 Shi, Y., Yao, G., Zhang, H., Jia, H., Xiong, P., & He, M. (2022). Proteome and transcriptome analysis of gonads reveals intersex in *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 174. https://doi.org/10.1186/s12864-022-08407-w
 
 Su, L., Marshall, I. P. G., Teske, A. P., Yao, H., & Li, J. (2024). Genomic characterization of the bacterial phylum *Candidatus* Effluviviacota, a cosmopolitan member of the global seep microbiome. *mBio, 15*(8), Article e00992-24. https://doi.org/10.1128/mbio.00992-24
@@ -547,6 +551,8 @@ Xi, S., Zhang, X., Du, Z., Li, L., Wang, B., Luan, Z., Lian, C., & Yan, J. (2018
 Xiao, X., Liang, Q.-Y., Zhao, Y.-M., Zhan, Z.-G., Zhao, J., Geng, M.-H., Ren, J.-F., Wu, Y., Wang, Z.-G., Peng, J., & Wang, J.-H. (2026). The substantial yet unaccounted carbon sink: Microbially-derived black carbon in cold seep sediments. *Environmental Science & Technology, 60*(16), 12219–12232. https://doi.org/10.1021/acs.est.5c18624
 
 Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Chen, Z., Liang, Q., & Dong, X. (2023). Metal-driven anaerobic oxidation of methane as an important methane sink in methanic cold seep sediments. *Microbiology Spectrum, 11*(2), Article e05337-22. https://doi.org/10.1128/spectrum.05337-22
+
+Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
 
 Xie, Y., Huang, Y., Feng, J., Wu, G., Xu, Z., Zhang, Z., Wang, Y., Zhou, Z., Wang, B., Zhang, S., & Yang, Z. (2024). Experimental and modeling investigations on CH4 hydrate phase equilibria in multi-ion “Haima” cold seep environment. *Gas Science and Engineering, 128*, Article 205362. https://doi.org/10.1016/j.jgsce.2024.205362
 

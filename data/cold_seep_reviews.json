@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
@@ -100,6 +100,32 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
       "inspected_abstract_sha256": "ccd12a86b8cd5ca23a6142828837e430fc16cac5c3527631d938979b3a8b2edc"
+    },
+    {
+      "doi": "10.1002/mlf2.12159",
+      "candidate_id": "seep-candidate:10-1002-mlf2-12159",
+      "source_id": "src:fl-haima-mcra-epicpcr-hosts",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11868836/",
+      "locator": "Results, Diverse potential hosts.",
+      "reason": "Use for the diversity of 16S sequences linked to mcrA at Haima, not for a methane-production rate.",
+      "reason_zh": "可用于海马与 mcrA 相连的 16S 序列多样性，不能当作甲烷产生速率。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "genomes",
+        "methods"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1007/s00203-021-02401-8",
@@ -848,6 +874,33 @@
       "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1016-j-ijbiomac-2025-140871",
       "reviewed_at": "2026-10-13"
+    },
+    {
+      "doi": "10.1016/j.isci.2023.107033",
+      "candidate_id": "seep-candidate:10-1016-j-isci-2023-107033",
+      "source_id": "src:fl-haima-tubeworm-endosymbiont-prophage",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10300362/",
+      "locator": "Results, endosymbiont genome recovery and a prophage undergoing the lytic cycle, Figure 1.",
+      "reason": "Use for a complete Haima tubeworm endosymbiont genome and evidence that its prophage can be circular.",
+      "reason_zh": "可用于海马管虫内共生菌的完整基因组，以及其前噬菌体可以成环的证据。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "viruses",
+        "genomes",
+        "sulfur"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1016/j.isci.2024.110095",
@@ -3876,6 +3929,31 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Extend with additional section- or figure-specific claims as needed.",
       "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1186/s42523-023-00238-8",
+      "candidate_id": "seep-candidate:10-1186-s42523-023-00238-8",
+      "source_id": "src:fl-haima-mussel-gut-transplant",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10008618/",
+      "locator": "Methods, transplantation experiment; Results, community shifts, Figure 5a.",
+      "reason": "Use for a short transplant effect on Haima mussel gut communities, not for gill symbiont methane oxidation.",
+      "reason_zh": "可用于海马贻贝肠道群落的短期移栽效应，不能代替鳃共生菌的甲烷氧化。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1190/int-2020-0105.1",

@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 520 active DOI records; 170 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 522 active DOI records; 174 persistent curated comparisons; 22 archived records.
 
-Access: 86 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 69 inspected full-text passages. / 核查材料：86 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，69 篇已核查相关全文段落。
+Access: 86 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 73 inspected full-text passages. / 核查材料：86 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，73 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 305 |
-| curated | 150 |
+| awaiting_source_review | 303 |
+| curated | 154 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -217,8 +217,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Cold seeps are hotspots of deep-sea nitrogen-loss driven by microorganisms across 21 phyla](https://doi.org/10.1101/2024.06.05.597523) (2024; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
-- [Sulfur cycling likely obscures dynamic biologically-driven iron redox cycling in contemporary methane seep environments.](https://doi.org/10.1111/1758-2229.13263) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Exploring the depths: Metagenomic profiling of cold seep bacterial communities and isolation of hydrocarbon-degrading microbes from the Cauvery-Mannar basin](https://doi.org/10.1016/j.rsma.2024.103440) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium.](https://doi.org/10.1016/j.isci.2024.110095) (2024; excluded). The study's seep sediment and in situ comparison are from the South China Sea; the remote sediment is not a comparison seep from another region. 研究中的冷泉沉积物及原位对比来自南海；远离渗漏的沉积物并非其他地区的对照冷泉。
@@ -230,8 +228,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [A vast repertoire of secondary metabolites potentially influences community dynamics and biogeochemical processes in cold seeps.](https://doi.org/10.1126/sciadv.adl2281) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [New Hydroxyphenylacetic Acids and α-Pyrone Derivative from the Deep-Sea Cold Seep Sediment-Derived Fungus Penicillium corylophilum CS-682.](https://doi.org/10.1002/cbdv.202400584) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Cold seep formation from salt diapir-controlled deep biosphere oases.](https://doi.org/10.1073/pnas.2316878121) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [A remarkable new deep-sea nereidid (Annelida: Nereididae) with gills.](https://doi.org/10.1371/journal.pone.0297961) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

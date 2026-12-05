@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-240 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 240 篇证据档案，核查材料及引用边界见各档案。
+243 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 243 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -81,6 +81,8 @@ Gao, C., Hu, Y., Peckmann, J., Chen, L., Liang, Q., Chen, D., & Feng, D. (2026).
 Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung, E. L.-H., Liu, D., & Yan, W. (2024). Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing. *mSphere, 9*(12), Article e00770-24. https://doi.org/10.1128/msphere.00770-24
 
 Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus *Yoldiella* (Bivalvia, Protobranchia, Yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
+
+Gao, Z.-M., Xu, T., Chen, H.-G., Lu, R., Tao, J., Wang, H.-B., Qiu, J.-W., & Wang, Y. (2023). Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm. *iScience, 26*(7), Article 107033. https://doi.org/10.1016/j.isci.2023.107033
 
 Gong, Y., Liang, J., Tian, D., Li, X., Yang, S., Deng, W., Fang, Y., & Feng, J. (2026). Haima cold seeps: Direct evidence for the occurrence of gas hydrates—a case study from the Qiongdongnan sea area, South China Sea. *Journal of Marine Science and Engineering, 14*(20), Article 1881. https://doi.org/10.3390/jmse14201881
 
@@ -276,6 +278,8 @@ Quan, Q., Liu, J., Xia, X., Zhang, S., Ke, Z., Wang, M., & Tan, Y. (2024). Cold 
 
 Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional role of fungi in cold seep sediment. *Microbiology Spectrum, 11*(2), Article e01978-22. https://doi.org/10.1128/spectrum.01978-22
 
+Shen, W., Wang, D., Li, J., Liu, Y., Wang, Y., Yang, X., Peng, X., Xie, B., Su, L., Wei, Z., He, Q., Wang, Z., Feng, K., Du, W., & Deng, Y. (2025). Developing a microfluidic‐based epicpcr reveals diverse potential hosts of the *mcrA* gene in marine cold seep. *mLife, 4*(1), 70–82. https://doi.org/10.1002/mlf2.12159
+
 Shi, Y., Yao, G., Zhang, H., Jia, H., Xiong, P., & He, M. (2022). Proteome and transcriptome analysis of gonads reveals intersex in *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 174. https://doi.org/10.1186/s12864-022-08407-w
 
 Su, L., Marshall, I. P. G., Teske, A. P., Yao, H., & Li, J. (2024). Genomic characterization of the bacterial phylum *Candidatus* Effluviviacota, a cosmopolitan member of the global seep microbiome. *mBio, 15*(8), Article e00992-24. https://doi.org/10.1128/mbio.00992-24
@@ -377,6 +381,8 @@ Wu, Z., Zheng, Z., Zhong, W., Jiang, Q., Cong, M., Zhang, H., Wang, F., Liu, Y.,
 Xiao, X., Liang, Q.-Y., Zhao, Y.-M., Zhan, Z.-G., Zhao, J., Geng, M.-H., Ren, J.-F., Wu, Y., Wang, Z.-G., Peng, J., & Wang, J.-H. (2026). The substantial yet unaccounted carbon sink: Microbially-derived black carbon in cold seep sediments. *Environmental Science & Technology, 60*(16), 12219–12232. https://doi.org/10.1021/acs.est.5c18624
 
 Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Chen, Z., Liang, Q., & Dong, X. (2023). Metal-driven anaerobic oxidation of methane as an important methane sink in methanic cold seep sediments. *Microbiology Spectrum, 11*(2), Article e05337-22. https://doi.org/10.1128/spectrum.05337-22
+
+Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
 
 Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & Ren, L. (2025). Seepage area of the cold seep exhibits strong homogeneous selection on prokaryotic community assembly and supports high depth variability of both archaeal and bacterial communities. *Microbiology Spectrum, 13*(7), Article e02722-24. https://doi.org/10.1128/spectrum.02722-24
 

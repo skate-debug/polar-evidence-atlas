@@ -1,0 +1,2853 @@
+{
+  "reviewed_at": "2026-12-05",
+  "papers": [
+    {
+      "doi": "10.1186/s40168-025-02053-6",
+      "slug": "kilpisjarvi-tunturi-soil-viruses",
+      "title_zh": "芬兰基尔皮斯耶尔维苔原土壤的 Tunturi 噬菌体与酸杆菌病毒组",
+      "fields": [
+        "arctic-viruses",
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:viral-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11924767/",
+      "type": [
+        "Soil virome and cultivated phage-host pairs",
+        "土壤病毒组与可培养噬菌体–宿主配对"
+      ],
+      "scope": [
+        "Oroarctic fen and meadow soils at Kilpisjärvi, northwestern Finland (69.04°N, 20.79°E).",
+        "芬兰西北部基尔皮斯耶尔维（69.04°N，20.79°E）的高北极沼泽与草甸土壤。"
+      ],
+      "time": [
+        "Metagenomes from soil cores collected in July 2017 and July 2018; virus-isolation soils collected in April 2021.",
+        "宏基因组来自 2017 年 7 月和 2018 年 7 月的土芯；病毒分离用土采于 2021 年 4 月。"
+      ],
+      "design": [
+        "Isolated phages on local acidobacterial strains and predicted vOTUs and hosts from 22 fen and meadow metagenomes.",
+        "在当地酸杆菌菌株上分离噬菌体，并从 22 个沼泽与草甸宏基因组预测病毒操作分类单元及宿主。"
+      ],
+      "use": [
+        "Use for cultivated Arctic tundra phage–Acidobacteriota pairs and for the composition of a fen-versus-meadow soil virome.",
+        "可用于北极苔原酸杆菌的可培养噬菌体配对，以及沼泽与草甸土壤病毒组的组成比较。"
+      ],
+      "limit": [
+        "Host links from iPHoP are predictions. Relative vOTU abundance is not a lysis rate, and room-temperature plaque assays are not in situ activity.",
+        "iPHoP 宿主关联是预测。病毒操作分类单元的相对丰度不是裂解速率，室温噬斑试验也不是原位活性。"
+      ],
+      "accessions": [
+        "PP887698",
+        "PP885685",
+        "PP885686",
+        "PP885687",
+        "PP885688"
+      ],
+      "findings": [
+        {
+          "id": "five-tunturi-isolates",
+          "object": "taxon:caudoviricetes",
+          "evidence": "reported",
+          "statement": [
+            "Five tailed viruses, Tunturi 1–5, were isolated from Kilpisjärvi soil on Tunturiibacter strains from the same area. Tunturi 4 also infected Granulicella sp. J1AC2, at 10^7 PFU mL−1 versus 10^8 PFU mL−1 on its isolation host.",
+            "从基尔皮斯耶尔维土壤、以同区 Tunturiibacter 菌株为宿主分离出五种有尾病毒 Tunturi 1–5。Tunturi 4 还能感染 Granulicella sp. J1AC2，效价为 10^7 PFU mL−1，低于其分离宿主上的 10^8 PFU mL−1。"
+          ],
+          "basis": [
+            "Plaque assays and electron microscopy of five purified isolates.",
+            "五个纯化分离株的噬斑试验与电镜观察。"
+          ],
+          "locator": [
+            "Methods, Soil samples and Virus isolation; Results, Virus isolation, Figure 1 and Table 1.",
+            "方法：土壤样品与病毒分离；结果：病毒分离，图 1 与表 1。"
+          ]
+        },
+        {
+          "id": "votu-caudoviricetes-and-hosts",
+          "object": "habitat:polar-soil",
+          "evidence": "inferred",
+          "statement": [
+            "Twenty-two metagenomes yielded 1,881 vOTUs, of which 184 were medium or high quality and 46 were predicted ≥90% complete. GeNomad assigned 1,843 (98%) to Caudoviricetes, and iPHoP linked 722 vOTUs to hosts, including 125 to Acidobacteriota.",
+            "22 个宏基因组得到 1,881 个病毒操作分类单元，其中 184 个为中或高质量，46 个预测完整度不低于 90%。GeNomad 将 1,843 个（98%）归入有尾病毒纲，iPHoP 将 722 个连接到宿主，其中包括 125 个酸杆菌门宿主。"
+          ],
+          "basis": [
+            "Metagenomic virus prediction and bioinformatic host linkage, not infection assays for the vOTUs.",
+            "宏基因组病毒预测与生物信息学宿主关联，不是这些病毒操作分类单元的感染试验。"
+          ],
+          "locator": [
+            "Results, Metagenome-derived vOTUs and Virus-host linkages, Figure 3A.",
+            "结果：宏基因组来源的病毒操作分类单元及病毒–宿主关联，图 3A。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-024-01796-y",
+      "slug": "greenland-ice-sheet-giant-virus-markers",
+      "title_zh": "格陵兰冰盖表面的巨型病毒标记基因",
+      "fields": [
+        "arctic-viruses",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-cap-surface",
+        "habitat:cryoconite-hole",
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics",
+        "method:viral-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11100222/",
+      "type": [
+        "Ice-surface metagenomes and snow-algal genomes",
+        "冰面宏基因组与雪藻基因组"
+      ],
+      "scope": [
+        "Southeast Greenland Ice Sheet and nearby Mittivakkat, Bruckner and Heim glaciers, plus five cultivated snow-algal strains.",
+        "格陵兰冰盖东南部及附近的米蒂瓦卡特、布鲁克纳和海姆冰川，外加五株培养的雪藻。"
+      ],
+      "time": [
+        "Field samples in July 2019 and July 2020.",
+        "野外样品采于 2019 年 7 月和 2020 年 7 月。"
+      ],
+      "design": [
+        "Searched metagenomes, pooled metatranscriptomes, one dark-ice metavirome and algal genomes for ten NCLDV marker genes after an NCBI screen.",
+        "在宏基因组、合并宏转录组、一份暗冰宏病毒组和藻类基因组中检索十个核质大 DNA 病毒标记基因，并用 NCBI 筛选。"
+      ],
+      "use": [
+        "Use for sequence evidence of nucleocytoviruses on Greenland ice and snow algae, separate from measured lysis or albedo change.",
+        "可用于格陵兰冰雪藻类上核质病毒的序列证据，须与实测裂解或反照率变化区分。"
+      ],
+      "limit": [
+        "Marker-gene counts are not virion counts or infection rates. Cultured algal genomes are not an ice-sheet census.",
+        "标记基因计数不是病毒颗粒数或感染速率。培养藻类的基因组也不能代表整片冰盖。"
+      ],
+      "accessions": [
+        "PRJNA1011216",
+        "PRJNA1036577"
+      ],
+      "findings": [
+        {
+          "id": "ncldv-marker-counts-by-habitat",
+          "object": "taxon:nucleocytoviricota",
+          "evidence": "inferred",
+          "statement": [
+            "After removing fragmented hits and checking NCBI, 879 NCLDV marker genes remained: 387 from red snow, 298 from snow-algal genome assemblies, 87 from green snow and 82 from dark ice. Major-capsid-protein genes fell from 211 before that screen to 67 after it.",
+            "去除片段化命中并经 NCBI 核对后，保留 879 个核质大 DNA 病毒标记基因：红雪 387、雪藻基因组组装 298、绿雪 87、暗冰 82。主要衣壳蛋白基因由筛选前的 211 个降至 67 个。"
+          ],
+          "basis": [
+            "Homology searches for ten marker genes, followed by a database screen.",
+            "对十个标记基因做同源检索，再经数据库筛选。"
+          ],
+          "locator": [
+            "Results and discussion; Methods, Samples collection and preparation.",
+            "结果与讨论；方法：样品采集与制备。"
+          ]
+        },
+        {
+          "id": "ten-giant-virus-mags",
+          "object": "taxon:nucleocytoviricota",
+          "evidence": "inferred",
+          "statement": [
+            "Bins were treated as giant-virus metagenome-assembled genomes when they carried at least five marker genes and exceeded 100 kbp. Phylogenetic placement used 10 such genomes together with 1,171 external Nucleocytoviricota genomes.",
+            "当重叠群分箱至少含五个标记基因且大于 100 kbp 时，将其视为巨型病毒宏基因组组装基因组。系统发育分析把这样的 10 个基因组与 1,171 个外部核质病毒基因组放在一起。"
+          ],
+          "basis": [
+            "Assembly binning and a marker-gene phylogeny, not cultured giant viruses from the ice.",
+            "组装分箱与标记基因系统发育，不是从冰中培养出的巨型病毒。"
+          ],
+          "locator": [
+            "Methods, Metagenome, metatranscriptome, and GVMAG assembly; Phylogeny of the GVMAGs.",
+            "方法：宏基因组、宏转录组与巨型病毒组装基因组；巨型病毒组装基因组的系统发育。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms12020276",
+      "slug": "kongsfjorden-april-june-phages",
+      "title_zh": "斯瓦尔巴国王湾四月与六月的噬菌体和细菌",
+      "fields": [
+        "arctic-viruses",
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10893223/",
+      "type": [
+        "Fjord seawater virome and 16S comparison",
+        "峡湾海水病毒组与 16S 比较"
+      ],
+      "scope": [
+        "Kongsfjorden Bay, Svalbard, comparing free-living bacteria and dsDNA viruses in seawater.",
+        "斯瓦尔巴国王湾，比较海水中自由生活细菌与双链 DNA 病毒。"
+      ],
+      "time": [
+        "April and June samples. The calendar year is that of the deposited metavirome and 16S projects.",
+        "四月与六月样品。日历年以存档的宏病毒组和 16S 项目为准。"
+      ],
+      "design": [
+        "Reanalyzed a DNA viral metagenome and sequenced bacterial V3–V4 amplicons from 0.2 µm filters after 3 µm prefiltration.",
+        "重新分析 DNA 病毒宏基因组，并对 3 微米预过滤后 0.2 微米滤膜上的细菌 V3–V4 扩增子测序。"
+      ],
+      "use": [
+        "Use for a seasonal contrast of Kongsfjorden bacterial classes alongside the count of assigned dsDNA viral contigs.",
+        "可用于国王湾细菌类群的季节对比，以及已注释双链 DNA 病毒重叠群的数量。"
+      ],
+      "limit": [
+        "Class percentages are relative read composition. The paper does not measure a lysis rate, and the lysogenic-to-lytic shift is an inference from season and prior literature.",
+        "类群百分比是序列相对组成。本文没有测定裂解速率，溶原向裂解的转变是结合季节与既往文献的推断。"
+      ],
+      "accessions": [
+        "PRJNA848283",
+        "PRJNA999943"
+      ],
+      "findings": [
+        {
+          "id": "april-june-bacterial-classes",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Mean observed bacterial OTUs were 225 in April and 100 in June. The April group was 56.5% Gammaproteobacteria, while the June group was 86.5% Alphaproteobacteria.",
+            "观测到的细菌操作分类单元平均数在四月为 225、六月为 100。四月组中 γ-变形菌纲占 56.5%，六月组中 α-变形菌纲占 86.5%。"
+          ],
+          "basis": [
+            "16S OTU counts and class-level relative abundance.",
+            "16S 操作分类单元计数与纲级相对丰度。"
+          ],
+          "locator": [
+            "Results, section 3, Figures 1 and 2.",
+            "结果第 3 节，图 1 与图 2。"
+          ]
+        },
+        {
+          "id": "assigned-dsdna-viral-contigs",
+          "object": "process:viral-lysis",
+          "evidence": "inferred",
+          "statement": [
+            "After quality checks, 5,996 dsDNA viral contigs were taxonomically assigned, 4,077 as bacteriophage-associated and 1,907 as eukaryotic-virus-associated.",
+            "质控后对 5,996 条双链 DNA 病毒重叠群做了分类注释，其中 4,077 条与噬菌体相关，1,907 条与真核病毒相关。"
+          ],
+          "basis": [
+            "CheckV filtering and RefSeq taxonomic assignment of assembled contigs.",
+            "对组装重叠群做 CheckV 过滤和 RefSeq 分类注释。"
+          ],
+          "locator": [
+            "Results, section 3, Table S3.",
+            "结果第 3 节，表 S3。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-023-01619-6",
+      "slug": "utqiagvik-cryopeg-and-sea-ice-brine-viruses",
+      "title_zh": "乌特恰维克冻土卤水和海冰卤水的病毒组",
+      "fields": [
+        "arctic-viruses"
+      ],
+      "domains": [
+        "Arctic viruses"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:utqiagvik"
+      ],
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:long-read-metagenomics",
+        "method:metatranscriptomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10405475/",
+      "type": [
+        "Cryopeg, sea-ice brine and seawater viromes",
+        "冻土卤水、海冰卤水与海水病毒组"
+      ],
+      "scope": [
+        "Cryopeg brine from the Barrow Permafrost Tunnel, landfast sea-ice brine and underlying seawater near Utqiaġvik, Alaska.",
+        "阿拉斯加乌特恰维克附近巴罗冻土隧道的冻土卤水、固定冰卤水及其下海水。"
+      ],
+      "time": [
+        "May 2017 and May 2018.",
+        "2017 年 5 月和 2018 年 5 月。"
+      ],
+      "design": [
+        "Compared long-read-aided viromes from two cryopeg years, one sea-ice brine and one seawater sample, and recruited published metatranscriptomes.",
+        "比较两个年份的冻土卤水、一份海冰卤水和一份海水的长读长辅助病毒组，并回贴已发表的宏转录组。"
+      ],
+      "use": [
+        "Use to separate a multi-year cryopeg brine virome from first-year sea-ice brine and seawater at the same coast.",
+        "可用于区分同一海岸的多年冻土卤水病毒组与一年生海冰卤水及海水病毒组。"
+      ],
+      "limit": [
+        "Viral concentrations cited from earlier papers on these brines are not new measurements here. Genus novelty is a network classification, not a culture collection.",
+        "文中引用的病毒浓度来自这些卤水的既往论文，不是本文的新测定。属级新颖性是网络分类，不是培养物收集。"
+      ],
+      "findings": [
+        {
+          "id": "cryopeg-overlap-and-brine-richness",
+          "object": "habitat:permafrost",
+          "evidence": "reported",
+          "statement": [
+            "The two cryopeg years shared 400 of 596 vOTUs, and those shared vOTUs made up more than 97.6% of each community. Seawater richness was twice that of sea-ice brine (10,188 versus 5,084 vOTUs).",
+            "两个年份的冻土卤水共有 596 个病毒操作分类单元中的 400 个，这些共享单元占各自群落的 97.6% 以上。海水的丰富度是海冰卤水的两倍（10,188 对 5,084 个）。"
+          ],
+          "basis": [
+            "vOTU overlap and richness from hybrid viral assemblies.",
+            "杂交病毒组装得到的病毒操作分类单元重叠与丰富度。"
+          ],
+          "locator": [
+            "Results, CB communities remain mostly stable; SB and SW communities, Figure 2.",
+            "结果：冻土卤水群落在连续两年大体稳定；海冰卤水与海水群落，图 2。"
+          ]
+        },
+        {
+          "id": "cryopeg-genus-novelty",
+          "object": "habitat:sea-ice",
+          "evidence": "inferred",
+          "statement": [
+            "Among vOTUs of at least 10 kb, 85.5% of the cryopeg set and 54.4% of the sea-ice-brine plus seawater set did not form genus-level clusters with database viruses.",
+            "在不少于 10 kb 的病毒操作分类单元中，冻土卤水集合的 85.5%、海冰卤水加海水集合的 54.4% 没有与数据库病毒形成属级聚类。"
+          ],
+          "basis": [
+            "Genome-content network clusters against RefSeq and published metagenomes.",
+            "相对 RefSeq 和已发表宏基因组的基因组内容网络聚类。"
+          ],
+          "locator": [
+            "Results, Higher novelty in CB viruses, Figure 3.",
+            "结果：冻土卤水病毒的更高新颖性，图 3。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41396-021-01033-6",
+      "slug": "rothera-phytoplankton-size-and-viral-loss",
+      "title_zh": "罗瑟拉时序站浮游植物粒径与病毒损失测定",
+      "fields": [
+        "antarctic-viruses",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic viruses",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:rothera-time-series",
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:flow-cytometry",
+        "method:pigment-analysis",
+        "method:laboratory-incubation"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8630045/",
+      "type": [
+        "Seasonal dilution assays of phytoplankton loss",
+        "浮游植物损失的季节稀释实验"
+      ],
+      "scope": [
+        "15 m seawater at the Rothera Time Series in Ryder Bay, western Antarctic Peninsula (67.572°S, 68.231°W).",
+        "南极半岛西部赖德湾罗瑟拉时序站 15 米海水（67.572°S，68.231°W）。"
+      ],
+      "time": [
+        "December 2012 through March 2013.",
+        "2012 年 12 月至 2013 年 3 月。"
+      ],
+      "design": [
+        "Followed eight phytoplankton populations with a modified dilution assay for viral lysis and small-grazer mortality, and measured chlorophyll size classes.",
+        "用改良稀释法追踪八个浮游植物类群的病毒裂解和小粒径摄食死亡，并测定叶绿素粒径组成。"
+      ],
+      "use": [
+        "Use for the seasonal contribution of pico- and nano-phytoplankton at Rothera during a study that also assayed viral lysis.",
+        "可用于罗瑟拉在同时测定病毒裂解的季节中，微微型与微型浮游植物对叶绿素的贡献。"
+      ],
+      "limit": [
+        "This profile locates the chlorophyll size split, not a single lysis rate for the whole community. Population-specific rates in the paper’s figures should not be replaced by the chlorophyll percentage.",
+        "本档案定位的是叶绿素粒径分配，不是整个群落的单一裂解速率。不能用叶绿素百分比代替文中分种群速率图。"
+      ],
+      "findings": [
+        {
+          "id": "pico-nano-chlorophyll-share",
+          "object": "process:viral-lysis",
+          "evidence": "reported",
+          "statement": [
+            "Phytoplankton of 20 µm or smaller contributed 70% (±22%, n = 13) of total chlorophyll a over the season, and 77% (±16%, n = 11) from late December to the end of the season.",
+            "全季节中，20 微米及更小的浮游植物贡献总叶绿素 a 的 70%（±22%，n = 13）；12 月下旬至季末为 77%（±16%，n = 11）。"
+          ],
+          "basis": [
+            "HPLC chlorophyll size fractions across the productive season.",
+            "生产季 HPLC 叶绿素粒径组分。"
+          ],
+          "locator": [
+            "Results, Specific phytoplankton viral lysis rates, Figure S4.",
+            "结果：特定浮游植物的病毒裂解速率，补图 S4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf157",
+      "slug": "livingston-deglaciated-soil-viruses",
+      "title_zh": "利文斯顿岛新退冰川原土壤的短期病毒–宿主关系",
+      "fields": [
+        "antarctic-viruses",
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic viruses",
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island"
+      ],
+      "habitats": [
+        "habitat:glacier-foreland",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:shotgun-metagenomics",
+        "method:q-pcr"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12507030/",
+      "type": [
+        "Proglacial soil metagenomes",
+        "冰前土壤宏基因组"
+      ],
+      "scope": [
+        "Soils in the proglacial area of the Sally Rock tongue of Hurd Glacier, Livingston Island.",
+        "利文斯顿岛赫德冰川 Sally Rock 冰舌前缘的土壤。"
+      ],
+      "time": [
+        "February 2019.",
+        "2019 年 2 月。"
+      ],
+      "design": [
+        "Recovered viral contigs from eight soil metagenomes and compared lytic and prophage predictions along a short successional setting.",
+        "从八个土壤宏基因组回收病毒重叠群，并在短演替梯度上比较裂解型与前噬菌体预测。"
+      ],
+      "use": [
+        "Use for viral richness in newly deglaciated Antarctic tundra soils, not for a long-term successional rate.",
+        "可用于新近退冰的南极苔原土壤病毒丰富度，不能当作长期演替速率。"
+      ],
+      "limit": [
+        "Lytic versus prophage labels are genomic predictions. Most vOTUs were sample-specific, so a single soil does not represent the foreland.",
+        "裂解型与前噬菌体的划分是基因组预测。多数病毒操作分类单元只出现在单个样品中，一份土壤不能代表整个冰前地。"
+      ],
+      "findings": [
+        {
+          "id": "proglacial-votu-lytic-prophage",
+          "object": "process:lysogeny",
+          "evidence": "inferred",
+          "statement": [
+            "Eight soil metagenomes yielded 106 DNA viral contigs grouped into 91 vOTUs, of which 63 were called lytic and 28 prophages. Almost half (49%) of vOTUs occurred in only one sample.",
+            "八个土壤宏基因组得到 106 条 DNA 病毒重叠群，归为 91 个病毒操作分类单元，其中 63 个被标为裂解型、28 个为前噬菌体。近一半（49%）只出现在一个样品中。"
+          ],
+          "basis": [
+            "Metagenomic virus recovery and genomic lifestyle prediction.",
+            "宏基因组病毒回收与基于基因组的生活方式预测。"
+          ],
+          "locator": [
+            "Results, Diversity, abundance, and activity of virus.",
+            "结果：病毒的多样性、丰度与活性。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ismejo/wrae161",
+      "slug": "micromonas-polaris-virus-temperature",
+      "title_zh": "温度改变北极微单胞藻两种病毒的竞争",
+      "fields": [
+        "arctic-viruses",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:flow-cytometry",
+        "method:q-pcr"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11370638/",
+      "type": [
+        "Laboratory coinfection of an Arctic picoalga",
+        "北极微微型藻的实验室共感染"
+      ],
+      "scope": [
+        "Micromonas polaris RCC2258 and two prasinoviruses, MpoV-45T and MpoV-46T, in culture.",
+        "培养体系中的北极微单胞藻 Micromonas polaris RCC2258 及两种青绿藻病毒 MpoV-45T 和 MpoV-46T。"
+      ],
+      "time": [
+        "Experiments at 3°C and 7°C; the host is an Arctic culture strain, not a new field transect.",
+        "实验温度为 3°C 和 7°C；宿主是北极培养株，不是新的野外断面。"
+      ],
+      "design": [
+        "Compared single and dual infections by flow cytometry and polB qPCR at two temperatures.",
+        "在两个温度下用流式细胞术和 polB 定量 PCR 比较单一感染与双重感染。"
+      ],
+      "use": [
+        "Use for temperature-dependent latent period and burst size of two viruses on one Arctic picoalga.",
+        "可用于一种北极微微型藻上两种病毒的潜伏期和释放量如何随温度变化。"
+      ],
+      "limit": [
+        "Culture ratios are not ocean infection rates. The starting virus-to-host ratio was about 7–12, with roughly 40% and 60% of particles infectious.",
+        "培养比例不是海洋感染速率。起始病毒与宿主比约为 7–12，其中约 40% 和 60% 的颗粒具有感染性。"
+      ],
+      "findings": [
+        {
+          "id": "burst-size-and-temperature",
+          "object": "process:viral-lysis",
+          "evidence": "reported",
+          "statement": [
+            "At 3°C, burst size was 226 ± 31 viruses per lysed cell for MpoV-46T versus 172 ± 19 for MpoV-45T, and dual infection lowered it to 151 ± 16. At 7°C, uninfected host growth was 0.56 ± 0.06 d−1 versus 0.34 ± 0.04 d−1 at 3°C, and particle production for both viruses was 1.5-fold faster (1.36 ± 0.21 × 10^6 versus 0.91 ± 0.14 × 10^6 particles mL−1 h−1).",
+            "3°C 时，MpoV-46T 的释放量为每个裂解细胞 226 ± 31 个病毒，MpoV-45T 为 172 ± 19；双重感染降至 151 ± 16。7°C 时未感染宿主的生长率为 0.56 ± 0.06 d−1，3°C 时为 0.34 ± 0.04 d−1；两种病毒的颗粒产率均快 1.5 倍（1.36 ± 0.21 × 10^6 对 0.91 ± 0.14 × 10^6 个 mL−1 h−1）。"
+          ],
+          "basis": [
+            "Flow-cytometry counts and growth rates in replicated culture infections.",
+            "重复培养感染实验中的流式计数与生长率。"
+          ],
+          "locator": [
+            "Results, Dual infection dynamics and Temperature effect on virus competition dynamics, Figures 1 and 5.",
+            "结果：双重感染动态，以及温度对病毒竞争动态的影响，图 1 与图 5。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41396-023-01424-x",
+      "slug": "arctic-diazotroph-qpcr-detection",
+      "title_zh": "北冰洋固氮菌基因组的定量 PCR 检出",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:q-pcr",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10356936/",
+      "type": [
+        "Reanalysis of Arctic metagenomes plus nifH qPCR",
+        "北极宏基因组再分析及 nifH 定量 PCR"
+      ],
+      "scope": [
+        "Water-column metagenomes from across the Arctic Ocean, with new qPCR on the Pacific side of the Arctic Ocean.",
+        "北冰洋水柱宏基因组，并在北极太平洋一侧做了新的定量 PCR。"
+      ],
+      "time": [
+        "Metagenomes compiled from earlier cruises; qPCR samples from three summer cruises. Sea-surface temperature on those qPCR cruises was −1.2 to 7.6°C.",
+        "宏基因组汇编自更早航次；定量 PCR 样品来自三个夏季航次。这些航次的海表温度为 −1.2 至 7.6°C。"
+      ],
+      "design": [
+        "Reconstructed diazotroph genomes from 111 Arctic metagenomes and tested selected nifH phylotypes by qPCR.",
+        "从 111 个北极宏基因组重建固氮菌基因组，并用定量 PCR 检测选定的 nifH 型。"
+      ],
+      "use": [
+        "Use for which Arctic diazotroph phylotypes were detected by qPCR in open water, not for a basin-wide nitrogen-fixation rate.",
+        "可用于哪些北极固氮菌型在开阔水域被定量 PCR 检出，不能当作全海盆固氮速率。"
+      ],
+      "limit": [
+        "Non-detection in the qPCR set is not absence from the whole Arctic. Genome traits compared with lower-latitude microbes are inferences from assemblies.",
+        "定量 PCR 未检出不等于整个北冰洋都不存在。与低纬度微生物比较的基因组性状来自组装推断。"
+      ],
+      "findings": [
+        {
+          "id": "qpcr-detected-phylotypes",
+          "object": "process:nitrogen-fixation",
+          "evidence": "reported",
+          "statement": [
+            "Arc-UCYN-A2, Arc-Alpha and Alpha-04 were detected by qPCR on each of the three cruises, whereas Arc-Bactero, Arc-Gamma-01, C. chwakensis and Alpha-02 were not detected in those samples. North of 70°N, nitrogenous nutrients were generally below 0.1 µM, with sporadic values above 1 µM in the Bering Strait.",
+            "Arc-UCYN-A2、Arc-Alpha 和 Alpha-04 在三个航次的定量 PCR 中均被检出，而 Arc-Bactero、Arc-Gamma-01、C. chwakensis 和 Alpha-02 在这些样品中未检出。70°N 以北的含氮营养盐一般低于 0.1 µM，白令海峡偶发高于 1 µM。"
+          ],
+          "basis": [
+            "nifH qPCR on summer surface samples, with nutrient measurements from the same cruises.",
+            "夏季表层样品的 nifH 定量 PCR，以及同航次的营养盐测定。"
+          ],
+          "locator": [
+            "Results, nifH gene abundance among diazotroph MAGs; Supplementary Table S8.",
+            "结果：固氮菌组装基因组的 nifH 丰度；补表 S8。"
+          ]
+        }
+      ],
+      "correction": {
+        "doi": "10.1038/s41396-023-01444-7",
+        "published": "2023-06-01",
+        "note": [
+          "The correction says the author name Takuhei Shiozaki had been printed as Shiozaki Takuhei. It does not change the results.",
+          "勘误说明作者姓名 Takuhei Shiozaki 曾被印成 Shiozaki Takuhei，并不改变结果。"
+        ]
+      }
+    },
+    {
+      "doi": "10.1186/s40168-022-01417-6",
+      "slug": "canada-basin-terrestrial-aromatic-genes",
+      "title_zh": "加拿大海盆微生物组中的陆源芳香化合物降解基因",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:canada-basin"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9789639/",
+      "type": [
+        "Water-column metagenomes and metatranscriptomes",
+        "水柱宏基因组与宏转录组"
+      ],
+      "scope": [
+        "Canada Basin water column, including the surface mixed layer and deeper features sampled on one cruise.",
+        "加拿大海盆水柱，包括一次航次采集的表层混合层和更深的水团特征。"
+      ],
+      "time": [
+        "September 2017 Joint Ocean Ice Study cruise.",
+        "2017 年 9 月联合海洋冰研究航次。"
+      ],
+      "design": [
+        "Searched 22 metagenomes and 25 metatranscriptomes for aromatic-compound degradation pathways and marker-gene coverage.",
+        "在 22 个宏基因组和 25 个宏转录组中检索芳香化合物降解途径及标记基因覆盖度。"
+      ],
+      "use": [
+        "Use for the genetic potential and transcript presence of terrestrial aromatic-compound pathways in the Canada Basin, not for in situ degradation rates.",
+        "可用于加拿大海盆中陆源芳香化合物途径的基因潜力与转录本存在，不能当作原位降解速率。"
+      ],
+      "limit": [
+        "Pathway completeness and read depth are not fluxes. A marker gene can be present without that substrate being the main carbon source.",
+        "途径完整度和读数深度不是通量。标记基因存在并不等于该底物是主要碳源。"
+      ],
+      "findings": [
+        {
+          "id": "aromatic-pathways-and-vanillate",
+          "object": "process:organic-matter-degradation",
+          "evidence": "inferred",
+          "statement": [
+            "Metagenomes contained evidence for 44 of 46 aromatic-compound degradation pathways. Vanillate monooxygenase was the most abundant terrestrial-aromatic marker in every water-column feature, at 20 copies per million reads in the fluorescent DOM maximum, compared with 8 copies per million reads for 3-O-methylgallate 3,4-dioxygenase at that feature.",
+            "宏基因组中有 46 条芳香化合物降解途径中的 44 条的证据。香草酸盐单加氧酶是每个水柱特征中最丰富的陆源芳香标记，在荧光溶解有机质最大值处为每百万读数 20 个拷贝；同一位置的 3-O-甲基棓酸盐 3,4-双加氧酶为每百万读数 8 个拷贝。"
+          ],
+          "basis": [
+            "Marker-gene coverage in metagenomes, normalized per million reads.",
+            "宏基因组中按每百万读数标准化的标记基因覆盖度。"
+          ],
+          "locator": [
+            "Results, Distribution of aromatic compound degradation genes and pathways, Figure S4 and Table S2.",
+            "结果：芳香化合物降解基因与途径的分布，补图 S4 与表 S2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/aem.01079-25",
+      "slug": "fildes-lake-bacteria-space-time",
+      "title_zh": "菲尔德斯半岛湖泊细菌的空间差异大于年间差异",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:king-george-island"
+      ],
+      "habitats": [
+        "habitat:lake",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12628676/",
+      "type": [
+        "Multi-year lake water and sediment amplicons",
+        "多年湖泊水与沉积物扩增子"
+      ],
+      "scope": [
+        "Eleven lakes and ponds on Fildes Peninsula, King George Island, littoral surface water and 0–10 cm sediment.",
+        "乔治王岛菲尔德斯半岛 11 个湖塘的沿岸表层水和 0–10 厘米沉积物。"
+      ],
+      "time": [
+        "Austral summers of 2017, 2019, 2021 and 2023; 165 water and sediment samples.",
+        "2017、2019、2021 和 2023 年南半球夏季；165 份水与沉积物样品。"
+      ],
+      "design": [
+        "Compared community dissimilarity across lakes and across years, then partitioned assembly processes for water and sediment.",
+        "比较湖泊之间和年份之间的群落差异，再分解水与沉积物的组装过程。"
+      ],
+      "use": [
+        "Use when a single-summer Antarctic lake survey is being treated as if it captured interannual change.",
+        "当有人把单季南极湖泊调查当作已经捕捉到年际变化时，可用本文对照。"
+      ],
+      "limit": [
+        "Variance partitioning and Stegen-style assembly classes are statistical attributions, not measured dispersal or selection rates.",
+        "方差分解和 Stegen 式组装类别是统计归因，不是实测的扩散或选择速率。"
+      ],
+      "findings": [
+        {
+          "id": "space-exceeds-time",
+          "object": "process:community-assembly",
+          "evidence": "inferred",
+          "statement": [
+            "Spatial dissimilarity exceeded temporal dissimilarity for surface sediment (P = 0.00048) and surface water (P < 0.0001). Space alone accounted for 25% of sediment variation and 28% of water variation, against 6% and 4% for year. In sediment, stochastic processes were 56.7% of pairwise outcomes, of which dispersal limitation was 50.4%.",
+            "表层沉积物（P = 0.00048）和表层水（P < 0.0001）的空间差异都大于时间差异。空间单独解释沉积物变异的 25% 和水变异的 28%，年份只解释 6% 和 4%。沉积物中随机过程占成对比较的 56.7%，其中扩散限制为 50.4%。"
+          ],
+          "basis": [
+            "Community-dissimilarity tests, variation partitioning and a phylogenetic assembly framework.",
+            "群落差异检验、变异分解和系统发育组装框架。"
+          ],
+          "locator": [
+            "Results, Extent of spatial and temporal variability; Assembly processes, Figures 3 and 5.",
+            "结果：时空变异幅度；组装过程，图 3 与图 5。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/msystems.01306-23",
+      "slug": "wap-diatom-transcript-assemblages",
+      "title_zh": "南极半岛西部浮游植物转录本组成与营养盐",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:pigment-analysis",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10949512/",
+      "type": [
+        "Summer metatranscriptomes along the peninsula",
+        "半岛夏季宏转录组"
+      ],
+      "scope": [
+        "Palmer LTER stations along the western Antarctic Peninsula, from northern shelf and slope to southern coastal waters.",
+        "帕尔默长期生态研究站，沿南极半岛西部从北部陆架和陆坡到南部近岸。"
+      ],
+      "time": [
+        "A summer survey whose oceanographic series is the Palmer LTER package knb-lter-pal.310.1.",
+        "夏季调查，海洋序列为帕尔默长期生态研究数据包 knb-lter-pal.310.1。"
+      ],
+      "design": [
+        "Annotated metatranscriptomes to major phytoplankton groups and compared them with HPLC pigments and nutrient profiles.",
+        "将宏转录组注释到主要浮游植物类群，并与 HPLC 色素和营养盐剖面比较。"
+      ],
+      "use": [
+        "Use for which groups dominated the transcript pool, and for the observation that nitrate plus nitrite stayed above 15 µmol/L.",
+        "可用于哪些类群主导转录本库，以及硝酸盐加亚硝酸盐仍高于 15 µmol/L 的观测。"
+      ],
+      "limit": [
+        "Transcript percentages are not biomass. HPLC and RNA disagreed on the diatom versus dinoflagellate share, so neither is a cell count.",
+        "转录本百分比不是生物量。HPLC 与 RNA 对硅藻和甲藻份额的判断不一致，两者都不是细胞计数。"
+      ],
+      "findings": [
+        {
+          "id": "transcript-group-shares",
+          "object": "taxon:diatoms",
+          "evidence": "inferred",
+          "statement": [
+            "Across the peninsula, dinoflagellates, diatoms, haptophytes and cryptophytes made up 37.9%, 23.1%, 21% and 2.7% of the annotated transcript pool. Fragilariopsis reached 52.5% of diatom transcripts at some shelf and slope sites, and nitrate plus nitrite remained above 15 µmol/L at every station.",
+            "在整个半岛，甲藻、硅藻、定鞭藻和隐藻分别占已注释转录本库的 37.9%、23.1%、21% 和 2.7%。在部分陆架和陆坡站，拟脆杆藻属占硅藻转录本的 52.5%。每个站位的硝酸盐加亚硝酸盐都高于 15 µmol/L。"
+          ],
+          "basis": [
+            "Taxonomic annotation of metatranscript reads, with HPLC and nutrient context.",
+            "宏转录本读数的分类注释，并以 HPLC 和营养盐为背景。"
+          ],
+          "locator": [
+            "Results, Eukaryotic plankton community composition and diversity, Figure 2A; nutrient statement in the cross-shelf results.",
+            "结果：真核浮游生物群落组成与多样性，图 2A；营养盐陈述见跨陆架结果。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/spectrum.04035-23",
+      "slug": "bransfield-krill-gut-microbiome",
+      "title_zh": "布兰斯菲尔德海峡南极磷虾肠道微生物",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10986584/",
+      "type": [
+        "Seasonal krill-gut microbiome",
+        "季节性磷虾肠道微生物组"
+      ],
+      "scope": [
+        "Adult Antarctic krill caught in the Bransfield Strait and dissected on a fishing vessel.",
+        "在布兰斯菲尔德海峡捕获、并在渔船上解剖的成年南极磷虾。"
+      ],
+      "time": [
+        "13 May–1 June 2021 and 18 January–7 March 2022.",
+        "2021 年 5 月 13 日至 6 月 1 日，以及 2022 年 1 月 18 日至 3 月 7 日。"
+      ],
+      "design": [
+        "Preserved guts from freshly caught adults and profiled the microbiome, including carbohydrate-active genes.",
+        "保存刚捕获成体的肠道，并分析微生物组及碳水化合物活性基因。"
+      ],
+      "use": [
+        "Use for the anaerobic-leaning composition of krill guts in this strait, not for fecal-pellet carbon flux.",
+        "可用于该海峡磷虾肠道偏厌氧的组成，不能代替粪粒碳通量。"
+      ],
+      "limit": [
+        "Relative read abundance, including the Bacillota share, is not a cell count or a degradation rate.",
+        "包括芽孢杆菌门份额在内的相对读数不是细胞数或降解速率。"
+      ],
+      "findings": [
+        {
+          "id": "bacillota-read-share",
+          "object": "process:organic-matter-degradation",
+          "evidence": "inferred",
+          "statement": [
+            "Bacillota accounted for 75% of total reads in the resolved krill-gut microbiome, including families typical of intestinal tracts such as Clostridiaceae and Lachnospiraceae.",
+            "在解析出的磷虾肠道微生物组中，芽孢杆菌门占总读数的 75%，其中包括梭菌科和毛螺菌科等肠道常见类群。"
+          ],
+          "basis": [
+            "Relative abundance of gut-community reads.",
+            "肠道群落读数的相对丰度。"
+          ],
+          "locator": [
+            "Results, opening community description.",
+            "结果：群落描述的开篇。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-37132-5",
+      "slug": "deception-penguin-guano-iron",
+      "title_zh": "欺骗岛企鹅粪便对南大洋铁库的贡献",
+      "fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar Earth system",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:deception-island"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:trace-metal-analysis",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10090129/",
+      "type": [
+        "Colony guano iron budget",
+        "繁殖地粪便铁收支"
+      ],
+      "scope": [
+        "Chinstrap penguin guano at the Vapour Col colony, Deception Island.",
+        "欺骗岛 Vapour Col 繁殖地的南极帽带企鹅粪便。"
+      ],
+      "time": [
+        "January and February 2021.",
+        "2021 年 1 月和 2 月。"
+      ],
+      "design": [
+        "Measured iron in fresh guano from soil, ice and plate traps and scaled a colony budget with a penguin count.",
+        "测定土壤、冰和托盘收集的新鲜粪便中的铁，并用企鹅数量放大到繁殖地收支。"
+      ],
+      "use": [
+        "Use for a measured guano iron concentration and a colony-scale iron mass at one Deception Island site.",
+        "可用于欺骗岛一个地点实测的粪便铁浓度和繁殖地尺度的铁质量。"
+      ],
+      "limit": [
+        "The colony total depends on the census model, a 120-day season and dry-weight conversion. It is not a dissolved-iron flux to the open Southern Ocean.",
+        "繁殖地总量依赖于普查模型、120 天繁殖季和干重换算。它不是进入开阔南大洋的溶解铁通量。"
+      ],
+      "findings": [
+        {
+          "id": "guano-iron-mass",
+          "object": "nutrient:iron",
+          "evidence": "reported",
+          "statement": [
+            "Iron averaged 3.0 ± 1.4 mg g−1 of guano. For 16,725 ± 907 penguins, the breeding-season estimate was 169.4 t dry guano containing 512 ± 246 kg iron; a parallel calculation gave 165.5 t and 500 ± 241 kg iron.",
+            "粪便铁平均为 3.0 ± 1.4 mg g−1。按 16,725 ± 907 只企鹅估计，繁殖季有 169.4 吨干粪便、含铁 512 ± 246 kg；另一平行计算为 165.5 吨和 500 ± 241 kg 铁。"
+          ],
+          "basis": [
+            "Guano iron assays scaled by a colony census.",
+            "粪便铁测定按繁殖地数量放大。"
+          ],
+          "locator": [
+            "Results, guano iron concentrations and colony scaling; Methods.",
+            "结果：粪便铁浓度与繁殖地放大；方法。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/biology12091246",
+      "slug": "fram-strait-prochlorococcus-otu",
+      "title_zh": "弗拉姆海峡陆架上的原绿球藻序列",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait",
+        "region:svalbard",
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10525857/",
+      "type": [
+        "Shelf 16S survey",
+        "陆架 16S 调查"
+      ],
+      "scope": [
+        "Five stations on the western Spitsbergen and eastern Greenland shelves in Fram Strait, at 0, 25 and 50 m.",
+        "弗拉姆海峡西斯匹次卑尔根和东格陵兰陆架的五个站位，深度为 0、25 和 50 米。"
+      ],
+      "time": [
+        "R/V Oceania, August 2018.",
+        "海洋号，2018 年 8 月。"
+      ],
+      "design": [
+        "Clustered 16S reads at 97% identity and placed one Prochlorococcus OTU on a reference tree.",
+        "以 97% 相似度聚类 16S 读数，并把一个原绿球藻操作分类单元放到参考树上。"
+      ],
+      "use": [
+        "Use for amplicon evidence of a Prochlorococcus-assigned OTU on the Spitsbergen shelf.",
+        "可用于斯匹次卑尔根陆架上被注释为原绿球藻的操作分类单元的扩增子证据。"
+      ],
+      "limit": [
+        "Sequence counts are not cell concentrations. An amplicon detection does not show that the cells were dividing in Arctic water.",
+        "序列数不是细胞浓度。扩增子检出不能证明这些细胞在北极水中正在分裂。"
+      ],
+      "findings": [
+        {
+          "id": "prochlorococcus-read-counts",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "An OTU assigned to Prochlorococcus marinus (OTUdenovo12) was recovered from the Spitsbergen shelf, with 283 to 4,000 sequences per station in the reported tables.",
+            "从斯匹次卑尔根陆架得到一个注释为海洋原绿球藻的操作分类单元（OTUdenovo12），报告的表中每个站位有 283 至 4,000 条序列。"
+          ],
+          "basis": [
+            "16S OTU counts and a reference-tree placement.",
+            "16S 操作分类单元计数及参考树定位。"
+          ],
+          "locator": [
+            "Results, section 3.5, Figure 6 and Tables 4, 5 and S1.",
+            "结果第 3.5 节，图 6 及表 4、表 5 和表 S1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/msystems.01260-22",
+      "slug": "sots-giant-virus-transcription",
+      "title_zh": "亚南极南大洋活跃转录的巨型病毒",
+      "fields": [
+        "antarctic-viruses",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic viruses",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10134803/",
+      "type": [
+        "Subantarctic water-column metatranscriptomes",
+        "亚南极水柱宏转录组"
+      ],
+      "scope": [
+        "Southern Ocean Time Series site in March 2018, sampled from RV Investigator through the upper 500 m.",
+        "2018 年 3 月南大洋时间序列站，调查者号从上层至 500 米取样。"
+      ],
+      "time": [
+        "March 2018, including 5, 7 and 9 March nutrient profiles and a warmer 17 March point.",
+        "2018 年 3 月，包括 3 月 5、7、9 日的营养盐剖面和较暖的 3 月 17 日。"
+      ],
+      "design": [
+        "Detected transcriptionally active giant-virus genomes in metatranscriptomes and placed them with hallmark proteins.",
+        "在宏转录组中检测活跃转录的巨型病毒基因组，并用标志蛋白定位。"
+      ],
+      "use": [
+        "Use for the share of reads recruited to active giant-virus genomes at SOTS, not for an iron-fertilization response.",
+        "可用于南大洋时间序列站活跃巨型病毒基因组所招募的读数份额，不能当作铁施肥响应。"
+      ],
+      "limit": [
+        "Read fractions below 0.04% are not infection rates. Iron is environmental context in this profile’s located claim.",
+        "低于 0.04% 的读数比例不是感染速率。本档案所定位的论断里，铁只是环境背景。"
+      ],
+      "findings": [
+        {
+          "id": "active-giant-virus-read-share",
+          "object": "taxon:nucleocytoviricota",
+          "evidence": "inferred",
+          "statement": [
+            "The survey detected 100 unique, transcriptionally active giant-virus genomes, contributing 0.0005–0.0335% of total reads. Half of these genomes had more than 50% of their genes detected, and four had more than 80%.",
+            "调查检出 100 个独特且转录活跃的巨型病毒基因组，占总读数的 0.0005–0.0335%。其中一半的基因组有超过 50% 的基因被检出，四个超过 80%。"
+          ],
+          "basis": [
+            "Read recruitment to giant-virus genomes in metatranscriptomes.",
+            "宏转录组读数向巨型病毒基因组的回贴。"
+          ],
+          "locator": [
+            "Results, Detection of the active giant virus community, Figure S4.",
+            "结果：活跃巨型病毒群落的检出，补图 S4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ismeco/ycaf003",
+      "slug": "fildes-green-red-snow-cazymes",
+      "title_zh": "菲尔德斯半岛绿雪与红雪的碳水化合物酶潜力",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:king-george-island"
+      ],
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11765414/",
+      "type": [
+        "Colored-snow metagenomes",
+        "有色雪宏基因组"
+      ],
+      "scope": [
+        "Fildes Peninsula, King George Island: seven green-snow and six red-snow samples from 50 × 50 cm plots.",
+        "乔治王岛菲尔德斯半岛：七份绿雪和六份红雪，采样框为 50 × 50 厘米。"
+      ],
+      "time": [
+        "December 2019 and January 2020.",
+        "2019 年 12 月和 2020 年 1 月。"
+      ],
+      "design": [
+        "Assembled metagenomes and compared carbohydrate-active enzyme families between snow colors.",
+        "组装宏基因组，并比较两种雪色之间的碳水化合物活性酶家族。"
+      ],
+      "use": [
+        "Use for a difference in carbohydrate-degradation potential between green and red snow at one peninsula.",
+        "可用于同一半岛绿雪与红雪在碳水化合物降解潜力上的差异。"
+      ],
+      "limit": [
+        "CAZyme relative abundance is genomic potential. The ordination explains a modest fraction of family composition.",
+        "碳水化合物酶的相对丰度是基因组潜力。排序只解释了家族组成中不大的一部分。"
+      ],
+      "findings": [
+        {
+          "id": "snow-color-cazyme-ordination",
+          "object": "process:organic-matter-degradation",
+          "evidence": "inferred",
+          "statement": [
+            "Relative abundance of CAZyme families differed between green and red snow (adonis R² = 0.164, P < 0.05). The search covered 394 enzyme families.",
+            "绿雪与红雪的碳水化合物酶家族相对丰度不同（adonis R² = 0.164，P < 0.05）。检索覆盖 394 个酶家族。"
+          ],
+          "basis": [
+            "Metagenomic CAZyme profiles and a permutation test.",
+            "宏基因组碳水化合物酶图谱及置换检验。"
+          ],
+          "locator": [
+            "Results, Metabolic potential of complex carbohydrate metabolism.",
+            "结果：复杂碳水化合物代谢的潜力。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiag101",
+      "slug": "livingston-rocky-outcrop-microbes",
+      "title_zh": "利文斯顿岛岩露头与周围土壤的微生物差异",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13564095/",
+      "type": [
+        "Outcrop versus surrounding-soil amplicons",
+        "岩露头与周围土壤的扩增子对比"
+      ],
+      "scope": [
+        "Ice-free ground near Juan Carlos I station, Livingston Island (62°39′S, 60°21′W).",
+        "利文斯顿岛胡安·卡洛斯一世站附近的无冰地面（62°39′S，60°21′W）。"
+      ],
+      "time": [
+        "February 2019.",
+        "2019 年 2 月。"
+      ],
+      "design": [
+        "Compared bacterial and fungal communities in rocky-outcrop soils and surrounding soils; diversity metrics used 30 soil samples.",
+        "比较岩露头土壤与周围土壤的细菌和真菌群落；多样性指标用了 30 份土样。"
+      ],
+      "use": [
+        "Use to justify treating Antarctic rocky outcrops as a distinct soil habitat from adjacent ground.",
+        "可用于说明南极岩露头应作为与邻近地面不同的土壤生境。"
+      ],
+      "limit": [
+        "A significant composition shift is not a difference in bacterial richness. Fungal richness was higher on outcrops, without a rate or causal guano flux.",
+        "组成显著变化不等于细菌丰富度不同。露头上真菌丰富度更高，但没有速率或鸟粪因果通量。"
+      ],
+      "findings": [
+        {
+          "id": "outcrop-bacterial-composition",
+          "object": "habitat:polar-soil",
+          "evidence": "reported",
+          "statement": [
+            "Bacterial community composition differed between outcrop and surrounding soils (NMDS axis-1 scores; t = 6.89, P < 0.001), while bacterial richness and Shannon diversity did not. Fungal communities had significantly higher richness on outcrops.",
+            "岩露头与周围土壤的细菌群落组成不同（NMDS 第一轴得分；t = 6.89，P < 0.001），但细菌丰富度和香农多样性没有显著差异。露头上的真菌丰富度显著更高。"
+          ],
+          "basis": [
+            "16S and fungal amplicon ordination and diversity tests.",
+            "16S 与真菌扩增子的排序和多样性检验。"
+          ],
+          "locator": [
+            "Results, Differences in microbial community structure between outcrop and surrounding soils.",
+            "结果：露头与周围土壤的微生物群落结构差异。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adi3059",
+      "slug": "atlantic-southern-ocean-nanoplankton-chlorophyll",
+      "title_zh": "大西洋扇区南大洋春季叶绿素以微型浮游植物为主",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:size-fractionation",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10691778/",
+      "type": [
+        "Spring size-fraction chlorophyll transect",
+        "春季粒径分级叶绿素断面"
+      ],
+      "scope": [
+        "Atlantic sector of the Southern Ocean in spring, across hydrographic zones including the marginal ice zone and polar front.",
+        "春季南大洋大西洋扇区，跨越包括海冰边缘区和极锋在内的水文区域。"
+      ],
+      "time": [
+        "A spring cruise; the profile does not assign a calendar year beyond the paper’s voyage.",
+        "一次春季航次；本档案不另写论文航次以外的日历年。"
+      ],
+      "design": [
+        "Size-fractionated chlorophyll and measured particulate organic carbon in the euphotic zone.",
+        "对真光层叶绿素做粒径分级，并测定颗粒有机碳。"
+      ],
+      "use": [
+        "Use for the nanoplankton share of chlorophyll on this transect, not for a global export law.",
+        "可用于该断面叶绿素中微型浮游植物的份额，不能推广成全球输出定律。"
+      ],
+      "limit": [
+        "Chlorophyll fractions are not carbon-export fluxes. The paper sets unmeasured rates at the mixed-layer base to zero in one calculation.",
+        "叶绿素组分不是碳输出通量。文中有一处计算把混合层底部未测速率设为零。"
+      ],
+      "findings": [
+        {
+          "id": "nanoplankton-chlorophyll-share",
+          "object": "process:carbon-export",
+          "evidence": "reported",
+          "statement": [
+            "Across the transect, nanoplankton contributed an average of 65 ± 12% of chlorophyll a. The mixed layer was 160 m in the marginal ice zone and 75 m in the polar-front zone, with euphotic depths of 37.5–45 m.",
+            "整个断面上，微型浮游植物平均贡献叶绿素 a 的 65 ± 12%。海冰边缘区混合层为 160 米，极锋区为 75 米，真光层深度为 37.5–45 米。"
+          ],
+          "basis": [
+            "Size-fractionated chlorophyll and CTD-derived layer depths.",
+            "粒径分级叶绿素及由 CTD 得到的层深。"
+          ],
+          "locator": [
+            "Results, Phytoplankton biomass and distributions, Figure 2.",
+            "结果：浮游植物生物量与分布，图 2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ismejo/wraf255",
+      "slug": "solace-mesopelagic-particle-attenuation",
+      "title_zh": "南大洋中层颗粒有机碳通量的衰减",
+      "fields": [
+        "polar-earth-system",
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Polar Earth system",
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:sediment-trap",
+        "method:laboratory-incubation",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12694406/",
+      "type": [
+        "Drifting traps and particle incubations",
+        "漂流捕集器与颗粒物培养"
+      ],
+      "scope": [
+        "SOLACE voyage, one subantarctic site at the Southern Ocean Time Series (47°S, 141°E) and a polar-front comparison.",
+        "SOLACE 航次，亚南极的南大洋时间序列站（47°S，141°E）以及极锋对比。"
+      ],
+      "time": [
+        "4 December 2020 to 15 January 2021.",
+        "2020 年 12 月 4 日至 2021 年 1 月 15 日。"
+      ],
+      "design": [
+        "Deployed surface-tethered traps and dual interceptor-incubators at three upper-mesopelagic depths and compared particle types.",
+        "在中层上部三个深度布放表层系留捕集器和双用途拦截培养器，并比较颗粒类型。"
+      ],
+      "use": [
+        "Use for how much of the shallower particulate-carbon flux was gone by the third depth on this voyage.",
+        "可用于该航次较浅层颗粒碳通量到第三个深度时衰减了多少。"
+      ],
+      "limit": [
+        "Attenuation coefficients describe trapped particles, not a basin-wide biological pump. Respiratory quotients are a separate microbial measurement from the flux percentage cited here.",
+        "衰减系数描述的是被捕获的颗粒，不是全海盆生物泵。呼吸商是与这里引用的通量百分比不同的微生物测定。"
+      ],
+      "findings": [
+        {
+          "id": "poc-flux-attenuation",
+          "object": "process:carbon-export",
+          "evidence": "reported",
+          "statement": [
+            "About 25–32% of the particulate organic carbon flux at the shallowest trap depth had been attenuated by the third depth. SOTS particles were dominated by small, dense aggregates with a high share of zooplankton fecal pellets.",
+            "最浅捕集器深度的颗粒有机碳通量，到第三个深度时大约衰减了 25–32%。南大洋时间序列站的颗粒以小而密的聚集体为主，其中浮游动物粪粒比例高。"
+          ],
+          "basis": [
+            "Trap fluxes and particle-image classification.",
+            "捕集器通量与颗粒图像分类。"
+          ],
+          "locator": [
+            "Results, Particle flux attenuation and characteristics, Figure 2B and Figure S5.",
+            "结果：颗粒通量衰减与特征，图 2B 与补图 S5。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/aem.00228-22",
+      "slug": "milne-fiord-epishelf-virome",
+      "title_zh": "米尔恩峡湾陆架冰湖的分层病毒组",
+      "fields": [
+        "arctic-viruses"
+      ],
+      "domains": [
+        "Arctic viruses"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:lake",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:flow-cytometry",
+        "method:pigment-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9469726/",
+      "type": [
+        "Under-ice epishelf virome",
+        "冰下陆架冰湖病毒组"
+      ],
+      "scope": [
+        "Milne Fiord epishelf lake, Neige Bay, Nunavut (82°35.54′N, 80°35.76′W), under about 87 cm of ice.",
+        "努纳武特米尔恩峡湾陆架冰湖的 Neige 湾（82°35.54′N，80°35.76′W），冰厚约 87 厘米。"
+      ],
+      "time": [
+        "17 July 2016, before the 2020 ice-shelf calving.",
+        "2016 年 7 月 17 日，早于 2020 年陆架冰崩解。"
+      ],
+      "design": [
+        "Triplicate dsDNA viromes at 2, 9, 13 and 20 m across the halocline.",
+        "在盐跃层两侧的 2、9、13 和 20 米做三份双链 DNA 病毒组。"
+      ],
+      "use": [
+        "Use for a freshwater-over-marine viral split inside one Arctic epishelf lake.",
+        "可用于同一个北极陆架冰湖内淡水层与海水层的病毒差异。"
+      ],
+      "limit": [
+        "vOTU overlap is compositional. A virus-to-prokaryote ratio is not a lysis rate.",
+        "病毒操作分类单元的重叠是组成指标。病毒与原核生物的比值不是裂解速率。"
+      ],
+      "findings": [
+        {
+          "id": "halocline-votu-split",
+          "object": "habitat:lake",
+          "evidence": "reported",
+          "statement": [
+            "The viromes yielded 2,290 vOTUs, and only 150 (6.5%) occurred on both sides of the halocline. Diversity at 13 m was lower because one vOTU accounted for about 13% of that layer.",
+            "病毒组得到 2,290 个病毒操作分类单元，只有 150 个（6.5%）在盐跃层两侧都出现。13 米处多样性较低，是因为一个单元约占该层的 13%。"
+          ],
+          "basis": [
+            "dsDNA viromes of the less-than-0.22 µm fraction.",
+            "小于 0.22 微米组分的双链 DNA 病毒组。"
+          ],
+          "locator": [
+            "Results, viral community across the halocline.",
+            "结果：盐跃层两侧的病毒群落。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJNA781624"
+      ]
+    },
+    {
+      "doi": "10.3390/v15102061",
+      "slug": "arctic-shelf-pseudoalteromonas-phages",
+      "title_zh": "北极陆架沉积物中的两株假交替单胞菌噬菌体",
+      "fields": [
+        "arctic-viruses",
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:isolate-genome-sequencing",
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10612066/",
+      "type": [
+        "Cultivated cold-active phage–host pairs",
+        "可培养的冷活性噬菌体–宿主配对"
+      ],
+      "scope": [
+        "Two gravity cores from the continental shelf in the North Pacific sector of the Arctic Ocean; phage hosts came from 1.9 and 4.0 m below the seafloor.",
+        "北冰洋北太平洋扇区陆架的两根重力柱；噬菌体宿主来自海底以下 1.9 米和 4.0 米。"
+      ],
+      "time": [
+        "IBRV Araon, August 2011.",
+        "破冰船 Araon，2011 年 8 月。"
+      ],
+      "design": [
+        "Screened 36 strains and purified two non-cross-infecting phage–host pairs, ACA1 and ACA2.",
+        "筛选 36 株细菌，纯化出两对不交叉感染的噬菌体–宿主 ACA1 和 ACA2。"
+      ],
+      "use": [
+        "Use for cultivated cold-active phages from Arctic shelf sediment, including the temperature window of plaque formation.",
+        "可用于北极陆架沉积物中可培养的冷活性噬菌体，包括形成噬斑的温度窗口。"
+      ],
+      "limit": [
+        "Plaque formation in the laboratory is not an in situ infection rate. The two hosts are different species.",
+        "实验室噬斑不是原位感染速率。两个宿主属于不同物种。"
+      ],
+      "findings": [
+        {
+          "id": "plaque-temperature-window",
+          "object": "process:cold-adaptation",
+          "evidence": "reported",
+          "statement": [
+            "Both phages formed plaques from 1 to 40°C, including at 1 and 3°C. ACA1 production at 30°C was about two orders of magnitude higher than at 4°C, and about 10-fold lower at 40°C than at 4°C.",
+            "两种噬菌体在 1 至 40°C 都能形成噬斑，包括 1°C 和 3°C。ACA1 在 30°C 的产量大约比 4°C 高两个数量级，在 40°C 则大约比 4°C 低 10 倍。"
+          ],
+          "basis": [
+            "Double-layer plaque assays across a temperature series.",
+            "一系列温度下的双层噬斑试验。"
+          ],
+          "locator": [
+            "Results, temperature range of plaque formation.",
+            "结果：噬斑形成的温度范围。"
+          ]
+        }
+      ],
+      "accessions": [
+        "OR438928",
+        "OR438929",
+        "OR438030"
+      ]
+    },
+    {
+      "doi": "10.1186/s12866-026-05031-6",
+      "slug": "antarctic-soil-phage-perkons",
+      "title_zh": "南极无冰土壤中的温带噬菌体 Perkons",
+      "fields": [
+        "antarctic-viruses",
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic viruses",
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:q-pcr",
+        "method:isolate-genome-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13245101/",
+      "type": [
+        "Temperate soil phage and lysogen",
+        "土壤温带噬菌体与溶原菌"
+      ],
+      "scope": [
+        "Ice-free peaty soil over rock at 4–10 cm, near 64°05′S, 65°15′W.",
+        "约 64°05′S、65°15′W 的无冰泥炭质土壤，深 4–10 厘米。"
+      ],
+      "time": [
+        "17 March 2018.",
+        "2018 年 3 月 17 日。"
+      ],
+      "design": [
+        "Isolated Psychrobacillus L4 and temperate phage Perkons from the same soil aliquot and tracked genome copies during growth.",
+        "从同一份土壤分离出 Psychrobacillus L4 和温带噬菌体 Perkons，并在生长过程中追踪基因组拷贝。"
+      ],
+      "use": [
+        "Use for spontaneous increase of a temperate Antarctic soil phage inside its lysogen.",
+        "可用于一株南极土壤温带噬菌体在其溶原菌内的自发增加。"
+      ],
+      "limit": [
+        "Copy-number ratios at about 23°C are not an in situ induction rate. A single soil aliquot is not a regional virome.",
+        "约 23°C 下的拷贝数比值不是原位诱导速率。一份土壤也不能代表区域病毒组。"
+      ],
+      "findings": [
+        {
+          "id": "spontaneous-prophage-increase",
+          "object": "process:lysogeny",
+          "evidence": "reported",
+          "statement": [
+            "In lysogenized Psychrobacillus L4, Perkons genome copies rose from about 6.01 to 50.43 per host genome over 20 h without added inducer. With 1 µg/mL mitomycin C the 20 h ratio was 27.36.",
+            "在溶原化的 Psychrobacillus L4 中，不加诱导剂时 Perkons 的基因组拷贝在 20 小时内从每个宿主基因组约 6.01 升至 50.43。加入 1 µg/mL 丝裂霉素 C 后，20 小时比值为 27.36。"
+          ],
+          "basis": [
+            "Droplet digital PCR during growth curves.",
+            "生长曲线期间的微滴数字 PCR。"
+          ],
+          "locator": [
+            "Results, lysogen growth and phage copy number.",
+            "结果：溶原菌生长与噬菌体拷贝数。"
+          ]
+        }
+      ],
+      "accessions": [
+        "MT325768.1",
+        "CP168496.1"
+      ]
+    },
+    {
+      "doi": "10.1128/mbio.00651-22",
+      "slug": "antarctic-sea-ice-phage-adsorption",
+      "title_zh": "南极海冰噬菌体的吸附与一步生长",
+      "fields": [
+        "antarctic-viruses"
+      ],
+      "domains": [
+        "Antarctic viruses"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:laboratory-incubation"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239159/",
+      "type": [
+        "Infectivity assays of four sea-ice phages",
+        "四株海冰噬菌体的感染性测定"
+      ],
+      "scope": [
+        "Four phages previously isolated from Antarctic sea ice: PANV1 and PANV2 on Paraglaciecola, and OANV1 and OANV2 on Octadecabacter.",
+        "四株先前从南极海冰分离的噬菌体：PANV1 和 PANV2 以 Paraglaciecola 为宿主，OANV1 和 OANV2 以 Octadecabacter 为宿主。"
+      ],
+      "time": [
+        "Laboratory assays at 4–5°C. This paper does not restate the original ice station.",
+        "实验室测定在 4–5°C。本文没有重述原来的冰站。"
+      ],
+      "design": [
+        "Measured adsorption at 4°C and one-step growth, plus infectivity after heat and salt treatments.",
+        "测定 4°C 吸附和一步生长，以及加热和盐处理后的感染性。"
+      ],
+      "use": [
+        "Use for how fast these cultured sea-ice phages bind their hosts at 4°C.",
+        "可用于这些培养的海冰噬菌体在 4°C 与宿主结合的快慢。"
+      ],
+      "limit": [
+        "Adsorption constants from three replicates are not field decay rates. The original ice coordinates are not in this paper.",
+        "三次重复的吸附常数不是野外衰减速率。原冰站坐标不在本文中。"
+      ],
+      "findings": [
+        {
+          "id": "adsorption-rates",
+          "object": "process:viral-lysis",
+          "evidence": "reported",
+          "statement": [
+            "At 4°C, PANV2 adsorbed fastest (3.9 × 10^−9 mL/min; about 80% bound by 30 min), while OANV1 was slowest (4.6 × 10^−13 mL/min). PANV1 and OANV1 reached only about 70% adsorption by 12 hours.",
+            "4°C 时 PANV2 吸附最快（3.9 × 10^−9 mL/min，约 30 分钟结合 80%），OANV1 最慢（4.6 × 10^−13 mL/min）。PANV1 和 OANV1 在 12 小时只达到约 70% 的吸附。"
+          ],
+          "basis": [
+            "Adsorption assays at multiplicity about 0.001, n = 3.",
+            "感染复数约 0.001 的吸附试验，n = 3。"
+          ],
+          "locator": [
+            "Results, adsorption at 4°C.",
+            "结果：4°C 吸附。"
+          ]
+        }
+      ],
+      "accessions": [
+        "MW805361",
+        "MW805362",
+        "MW805363",
+        "MW805364"
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms10081618",
+      "slug": "n-ice2015-bottom-ice-communities",
+      "title_zh": "N-ICE2015 底层海冰中细菌和古菌的冬夏转变",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard",
+        "region:central-arctic"
+      ],
+      "habitats": [
+        "habitat:bottom-sea-ice"
+      ],
+      "methods": [
+        "method:flow-cytometry",
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9414599/",
+      "type": [
+        "Drift-ice core time series",
+        "漂流冰芯时间序列"
+      ],
+      "scope": [
+        "Bottom 0–10 cm of pack ice north of Svalbard, from 83°N in winter to about 81°N in June.",
+        "斯瓦尔巴以北浮冰的底部 0–10 厘米，从冬季约 83°N 到 6 月约 81°N。"
+      ],
+      "time": [
+        "N-ICE2015, RV Lance, 15 January to 22 June 2015.",
+        "N-ICE2015，兰斯号，2015 年 1 月 15 日至 6 月 22 日。"
+      ],
+      "design": [
+        "Seven cores from four floes, with cell counts and 16S profiles from DNA and cDNA.",
+        "四块冰盘上的七根冰芯，做细胞计数以及 DNA 和 cDNA 的 16S 图谱。"
+      ],
+      "use": [
+        "Use for the winter decline and early-summer rebound of cells in bottom Arctic pack ice, and for the March peak of Nitrosopumilus.",
+        "可用于北极浮冰底部细胞数的冬季下降和初夏回升，以及亚硝化侏儒菌属在 3 月的峰值。"
+      ],
+      "limit": [
+        "Relative abundance is not an ammonia-oxidation rate. Cores come from different floes, so time and location both change.",
+        "相对丰度不是氨氧化速率。冰芯来自不同冰盘，时间和位置同时在变。"
+      ],
+      "findings": [
+        {
+          "id": "bottom-ice-cells-and-nitrosopumilus",
+          "object": "process:nitrification",
+          "evidence": "reported",
+          "statement": [
+            "Combined bacterial and archaeal cells in the bottom 10 cm fell from 3.5 × 10^4 cells mL−1 in January to 6.4 × 10^3 on 21 May, then rose to 3.0 × 10^4 and 2.1 × 10^4 on 4 and 17 June. Candidatus Nitrosopumilus rose from 13.3% in January to 37.9% in March and fell to 0.6% in late June.",
+            "底部 10 厘米的细菌和古菌细胞数从 1 月的 3.5 × 10^4 个 mL−1 降到 5 月 21 日的 6.4 × 10^3，再在 6 月 4 日和 17 日升到 3.0 × 10^4 和 2.1 × 10^4。候选亚硝化侏儒菌从 1 月的 13.3% 升到 3 月的 37.9%，6 月下旬降到 0.6%。"
+          ],
+          "basis": [
+            "Flow cytometry and 16S relative abundance.",
+            "流式细胞术与 16S 相对丰度。"
+          ],
+          "locator": [
+            "Results, cell counts and archaeal succession.",
+            "结果：细胞计数与古菌演替。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJEB47256"
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms10020328",
+      "slug": "ofotfjorden-oiled-ice-metagenomes",
+      "title_zh": "奥福特峡湾含油海冰的烃降解基因",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:ofotfjorden"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:laboratory-incubation",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8879337/",
+      "type": [
+        "Laboratory ice grown from fjord water",
+        "用峡湾水在实验室生长的海冰"
+      ],
+      "scope": [
+        "Seawater from Ofotfjorden at Kvitvika, Norway (68.44208°N, 17.38917°E), frozen in tanks with or without Troll B crude oil.",
+        "挪威 Kvitvika 奥福特峡湾海水（68.44208°N，17.38917°E），在有或无 Troll B 原油的水槽中结冰。"
+      ],
+      "time": [
+        "Water collected 22 October and 5 November 2015, then held at −14°C for 3 months.",
+        "水样采于 2015 年 10 月 22 日和 11 月 5 日，随后在 −14°C 保存 3 个月。"
+      ],
+      "design": [
+        "Pooled metagenomes of source seawater, clean ice and oil-encapsulated ice.",
+        "把源海水、清洁冰和封油冰的宏基因组分别合并。"
+      ],
+      "use": [
+        "Use for the counterintuitive result that targeted hydrocarbon genes were not enriched in the oiled ice relative to clean ice.",
+        "可用于一个与直觉相反的结果：目标烃降解基因在封油冰中并不比清洁冰更富集。"
+      ],
+      "limit": [
+        "A three-month tank is not an oil-spill rate. Gene counts are not degradation fluxes.",
+        "三个月的水槽不是溢油速率。基因计数不是降解通量。"
+      ],
+      "findings": [
+        {
+          "id": "hydrocarbon-gene-counts",
+          "object": "process:hydrocarbon-degradation",
+          "evidence": "inferred",
+          "statement": [
+            "Genera previously linked to hydrocarbon degradation made up 7.11% of prokaryotic sequences in seawater, 9.35% in clean ice and 12.16% in oil-encapsulated ice. Summed normalized counts of the targeted hydrocarbon genes were 146 RPKG in clean ice, 125 in seawater and 118 in oiled ice.",
+            "既往与烃降解相关的属占原核序列的比例在海水为 7.11%、清洁冰 9.35%、封油冰 12.16%。目标烃降解基因的标准化计数合计为清洁冰 146 RPKG、海水 125、封油冰 118。"
+          ],
+          "basis": [
+            "Kaiju taxonomy and HMMER gene counts normalized by genome equivalents.",
+            "Kaiju 分类和按基因组当量标准化的 HMMER 基因计数。"
+          ],
+          "locator": [
+            "Results, community composition and hydrocarbon-degradation genes.",
+            "结果：群落组成与烃降解基因。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJEB49528"
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-023-01600-3",
+      "slug": "kerguelen-iron-and-carbon-transporters",
+      "title_zh": "凯尔盖朗海域微生物碳与铁转运蛋白的季节变化",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:metaproteomics",
+        "method:shotgun-metagenomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10439609/",
+      "type": [
+        "Spring versus late-summer transporter profiles",
+        "春季与夏末转运蛋白图谱"
+      ],
+      "scope": [
+        "Surface water at HNLC station KERFIX and iron-fertilized station A3 on the Kerguelen Plateau.",
+        "高营养盐低叶绿素站 KERFIX 和凯尔盖朗海台铁施肥站 A3 的表层水。"
+      ],
+      "time": [
+        "SOCLIM, 6 October–1 November 2016, and MOBYDICK, 18 February–29 March 2018.",
+        "SOCLIM，2016 年 10 月 6 日至 11 月 1 日；MOBYDICK，2018 年 2 月 18 日至 3 月 29 日。"
+      ],
+      "design": [
+        "Compared the free-living 0.2–0.8 µm fraction at both stations in early spring and late summer.",
+        "比较两站早春和夏末的 0.2–0.8 微米自由生活组分。"
+      ],
+      "use": [
+        "Use for the seasonal switch from amino-acid transporters toward iron transporters around Kerguelen.",
+        "可用于凯尔盖朗附近从氨基酸转运蛋白转向铁转运蛋白的季节变化。"
+      ],
+      "limit": [
+        "Protein and transcript proportions are not uptake rates. Two stations and two seasons cannot separate iron from all other seasonal changes.",
+        "蛋白质和转录本比例不是吸收速率。两个站和两个季节不能把铁与所有其他季节变化分开。"
+      ],
+      "findings": [
+        {
+          "id": "amino-acid-versus-iron-transporters",
+          "object": "nutrient:iron",
+          "evidence": "inferred",
+          "statement": [
+            "Amino-acid transporters were 25–42% of identified transporter proteins in early spring and 15–21% in late summer, while iron ABC and outer-membrane transporters were 4.6% in early spring and 15.5% in late summer at both stations.",
+            "早春已鉴定转运蛋白中氨基酸转运蛋白占 25–42%，夏末为 15–21%；铁 ABC 和外膜转运蛋白在两站早春为 4.6%，夏末为 15.5%。"
+          ],
+          "basis": [
+            "Metaproteomic spectral counts of transporter proteins.",
+            "转运蛋白的宏蛋白质组谱图计数。"
+          ],
+          "locator": [
+            "Results, seasonal transporter composition.",
+            "结果：转运蛋白的季节组成。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ismejo/wrag020",
+      "slug": "east-antarctic-soil-hydrogen-oxidation",
+      "title_zh": "东南极土壤细菌在低温下氧化氢气",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:geochemistry",
+        "method:shotgun-metagenomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12998438/",
+      "type": [
+        "Trace-gas oxidation assays",
+        "痕量气体氧化实验"
+      ],
+      "scope": [
+        "Ice-free surface soils in Dronning Maud Land, Robinson Ridge and Bunger Hills.",
+        "毛德皇后地、罗宾逊岭和邦格丘陵的无冰表层土壤。"
+      ],
+      "time": [
+        "Field seasons from February 2022 through December 2024.",
+        "2022 年 2 月至 2024 年 12 月的野外季节。"
+      ],
+      "design": [
+        "Measured hydrogen, carbon monoxide and methane consumption ex situ at 4°C and −20°C, and hydrogen oxidation in situ.",
+        "在 4°C 和 −20°C 离位测定氢、一氧化碳和甲烷消耗，并原位测定氢氧化。"
+      ],
+      "use": [
+        "Use for measured hydrogen consumption by East Antarctic soils at temperatures that include −20°C.",
+        "可用于东南极土壤在包括 −20°C 在内的温度下实测的氢气消耗。"
+      ],
+      "limit": [
+        "Jar rates are not landscape fluxes. Not every soil consumed hydrogen at −20°C.",
+        "罐内速率不是景观通量。并非每份土壤在 −20°C 都消耗氢气。"
+      ],
+      "findings": [
+        {
+          "id": "hydrogen-consumption-at-cold",
+          "object": "process:trace-gas-oxidation",
+          "evidence": "reported",
+          "statement": [
+            "At 4°C all 31 Dronning Maud Land soils consumed H2, 28 of them to below 0.53 ppm, at 3.6 × 10^−3 to 7.1 × 10^−1 nmol H2 h−1 g−1. At −20°C, 21 of 31 soils still consumed H2 at 2.3 × 10^−5 to 2.9 × 10^−2 nmol H2 h−1 g−1.",
+            "4°C 时 31 份毛德皇后地土壤都消耗氢气，其中 28 份降到 0.53 ppm 以下，速率为 3.6 × 10^−3 至 7.1 × 10^−1 nmol H2 h−1 g−1。−20°C 时 31 份中的 21 份仍消耗氢气，速率为 2.3 × 10^−5 至 2.9 × 10^−2 nmol H2 h−1 g−1。"
+          ],
+          "basis": [
+            "Ex situ gas-chromatography assays of surface soils.",
+            "表层土壤的离位气相色谱测定。"
+          ],
+          "locator": [
+            "Results, ex situ hydrogen oxidation.",
+            "结果：离位氢氧化。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJNA1272669",
+        "PRJNA1272656",
+        "PRJNA1272657"
+      ]
+    },
+    {
+      "doi": "10.1186/s40793-024-00655-5",
+      "slug": "erebus-tramway-ridge-thermophiles",
+      "title_zh": "埃里伯斯火山电车道岭的嗜热微生物基因组",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:geothermal-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11657696/",
+      "type": [
+        "Fumarole-soil metagenomes",
+        "喷气孔土壤宏基因组"
+      ],
+      "scope": [
+        "Tramway Ridge, Mount Erebus, two 65°C fumarole soils in ASPA 130.",
+        "埃里伯斯火山电车道岭，ASPA 130 内两处 65°C 喷气孔土壤。"
+      ],
+      "time": [
+        "February 2009.",
+        "2009 年 2 月。"
+      ],
+      "design": [
+        "Two sites and two depths, assembled to 63 strain-level MAGs in 35 species.",
+        "两个地点、两个深度，组装成 35 个物种中的 63 个菌株级宏基因组组装基因组。"
+      ],
+      "use": [
+        "Use for geothermal Antarctic soil lineages that are rare in other Antarctic soils, not for a continental thermophile census.",
+        "可用于其他南极土壤中罕见的地热土壤谱系，不能当作全大陆嗜热生物普查。"
+      ],
+      "limit": [
+        "A 2009 pair of fumaroles is a refuge, not the whole of Mount Erebus. Endemicity indices are SNP-based inferences.",
+        "2009 年的两处喷气孔是一个避难所，不是整座埃里伯斯山。特有性指数是基于单核苷酸多态性的推断。"
+      ],
+      "findings": [
+        {
+          "id": "novel-subsurface-bins",
+          "object": "habitat:geothermal-soil",
+          "evidence": "inferred",
+          "statement": [
+            "Sixty-three strain-level MAGs clustered into 35 species. Subsurface bin ERB_5_1 shared less than 40% amino-acid identity with any other Nitrososphaeria, and ERB_15_1 shared 69% amino-acid identity and 77% nucleotide identity with its nearest relative.",
+            "63 个菌株级组装基因组聚成 35 个物种。地下分箱 ERB_5_1 与任何其他 Nitrososphaeria 的氨基酸一致性都低于 40%，ERB_15_1 与最近缘类群的氨基酸一致性为 69%、核苷酸一致性为 77%。"
+          ],
+          "basis": [
+            "Metagenome-assembled genomes and identity comparisons.",
+            "宏基因组组装基因组及一致性比较。"
+          ],
+          "locator": [
+            "Results, novel subsurface-dominant bins.",
+            "结果：地下优势的新分箱。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJNA431961"
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms11061572",
+      "slug": "ps118-sea-ice-cover-sediments",
+      "title_zh": "海冰覆盖对南极陆架沉积物微生物群落的影响",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10305693/",
+      "type": [
+        "Shelf-sediment transect under contrasting ice",
+        "不同海冰条件下的陆架沉积物断面"
+      ],
+      "scope": [
+        "Five shelf stations, 329–455 m, from the eastern Antarctic Peninsula toward the South Orkney Islands.",
+        "五个陆架站，水深 329–455 米，从南极半岛东部通向南奥克尼群岛。"
+      ],
+      "time": [
+        "RV Polarstern PS118, February–April 2019.",
+        "极星号 PS118，2019 年 2–4 月。"
+      ],
+      "design": [
+        "Ninety 16S samples from six sediment depths at five stations grouped by sea-ice cover.",
+        "五个站、六个沉积物深度的 90 份 16S 样品，按海冰覆盖分组。"
+      ],
+      "use": [
+        "Use for a community difference between heavy-ice and low-ice shelf sediments on this transect.",
+        "可用于该断面重冰与低冰陆架沉积物之间的群落差异。"
+      ],
+      "limit": [
+        "Ice cover is collinear with geography. A few percent of explained variation is not a causal ice effect.",
+        "海冰覆盖与地理位置共线。百分之几的解释变异不是海冰的因果效应。"
+      ],
+      "findings": [
+        {
+          "id": "ice-cover-community-contrast",
+          "object": "driver:sea-ice-cover",
+          "evidence": "inferred",
+          "statement": [
+            "Heavy-ice and low-ice stations differed in community structure (ANOSIM r > 0.53, p < 0.001). The frequency of moderate sea ice (5–35% cover) explained 4% of variation across all sediment depths and 13% in surface layers.",
+            "重冰站与低冰站的群落结构不同（ANOSIM r > 0.53，p < 0.001）。中等海冰（覆盖 5–35%）的频率解释全部沉积物深度变异的 4%，表层为 13%。"
+          ],
+          "basis": [
+            "16S communities constrained by satellite ice frequency.",
+            "用卫星冰频率约束的 16S 群落。"
+          ],
+          "locator": [
+            "Results, ice-cover comparisons.",
+            "结果：海冰覆盖比较。"
+          ]
+        }
+      ],
+      "accessions": [
+        "PRJEB57442"
+      ]
+    },
+    {
+      "doi": "10.1038/s43705-022-00192-7",
+      "slug": "hudson-bay-ice-microbial-food-web",
+      "title_zh": "哈得孙湾海冰覆盖下的微生物食物网",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:flow-cytometry",
+        "method:pigment-analysis"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9723562/",
+      "type": [
+        "Ice-covered versus open-water communities",
+        "覆冰与开阔水的群落对比"
+      ],
+      "scope": [
+        "Eleven stations in northwestern and central Hudson Bay.",
+        "哈得孙湾西北部和中部的 11 个站。"
+      ],
+      "time": [
+        "CCGS Amundsen, June 2018.",
+        "加拿大海岸警卫队阿蒙森号，2018 年 6 月。"
+      ],
+      "design": [
+        "Forty-two samples at the surface, chlorophyll maximum, 70 m and near-bottom, in two size fractions.",
+        "表层、叶绿素最大值、70 米和近底层的 42 份样品，分两个粒径。"
+      ],
+      "use": [
+        "Use for the June contrast between ice-covered central Hudson Bay and ice-free water to the northwest.",
+        "可用于 6 月覆冰的哈得孙湾中部与西北部无冰水之间的对比。"
+      ],
+      "limit": [
+        "One June survey confounds ice cover with region. ASV percentages are not biomass.",
+        "一次 6 月调查中，海冰覆盖与区域混在一起。扩增子百分比不是生物量。"
+      ],
+      "accessions": [
+        "PRJNA627250",
+        "PRJNA721720"
+      ],
+      "findings": [
+        {
+          "id": "ice-versus-open-water",
+          "object": "driver:sea-ice-cover",
+          "evidence": "reported",
+          "statement": [
+            "Ice-covered central Hudson Bay had surface water of −1.3 to −1.4°C and chlorophyll a mostly below 1 μg L−1, while ice-free northwestern stations were 0.1–2.4°C and reached 4.81 μg L−1. Choanoflagellates plus Gyrodinium were 18.9% of ASVs in the northwest versus 2.6% in the center.",
+            "覆冰的哈得孙湾中部表层水温为 −1.3 至 −1.4°C，叶绿素 a 大多低于 1 μg L−1；西北部无冰站为 0.1–2.4°C，叶绿素 a 达到 4.81 μg L−1。领鞭虫加 Gyrodinium 在西北部占扩增子的 18.9%，在中部为 2.6%。"
+          ],
+          "basis": [
+            "CTD, chlorophyll and 18S amplicons.",
+            "CTD、叶绿素和 18S 扩增子。"
+          ],
+          "locator": [
+            "Results, environmental contrast and surface communities.",
+            "结果：环境对比与表层群落。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1038/s41467-023-36992-1",
+      "slug": "weddell-gyre-open-ocean-bloom",
+      "title_zh": "威德尔环流东部开阔大洋的浮游植物水华",
+      "fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar Earth system",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:weddell-gyre"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:remote-sensing",
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9998654/",
+      "type": [
+        "Open-ocean bloom survey",
+        "开阔大洋水华调查"
+      ],
+      "scope": [
+        "Kong Håkon VII Hav, eastern Weddell Gyre, over water deeper than 3,000 m.",
+        "威德尔环流东部 Kong Håkon VII Hav，水深超过 3,000 米。"
+      ],
+      "time": [
+        "RV Kronprins Haakon, 11–12 March 2019, with a satellite record from 1997 to 2019.",
+        "王储哈康号，2019 年 3 月 11–12 日，卫星记录为 1997–2019 年。"
+      ],
+      "design": [
+        "Crossed a bloom with ship samples and a Seaglider, and counted how often the satellite bloom recurred.",
+        "用船测和滑翔机穿过水华，并统计卫星水华的重现次数。"
+      ],
+      "use": [
+        "Use for the size and recurrence of this open-ocean Weddell bloom, not for a circumpolar iron budget.",
+        "可用于这次威德尔开阔大洋水华的规模和重现，不能当作环南极铁收支。"
+      ],
+      "limit": [
+        "The 20 g C m−2 figure is an upper-100 m integration for the sampled bloom, not an annual export.",
+        "20 g C m−2 是这次水华上层 100 米的积分，不是年输出。"
+      ],
+      "findings": [
+        {
+          "id": "bloom-carbon-and-recurrence",
+          "object": "process:phytoplankton-bloom-phenology",
+          "evidence": "reported",
+          "statement": [
+            "The March 2019 bloom covered 9,000 km² and held up to 20 g C m−2 of particulate organic carbon in the upper 100 m, with a core concentration of 1,080 mg m−3. The same open-ocean bloom occurred in 9 of 22 years and lasted 44.5 ± 4 days on average. In 2019, Chaetoceros dichaeta made up 39–67% of surface phytoplankton cells.",
+            "2019 年 3 月的水华覆盖 9,000 km²，上层 100 米颗粒有机碳最高达 20 g C m−2，核心浓度 1,080 mg m−3。同样的开阔大洋水华在 22 年中出现 9 次，平均持续 44.5 ± 4 天。2019 年 Chaetoceros dichaeta 占表层浮游植物细胞的 39–67%。"
+          ],
+          "basis": [
+            "Satellite chlorophyll, calibrated glider backscatter and microscopy.",
+            "卫星叶绿素、定标的滑翔机后向散射和显微镜。"
+          ],
+          "locator": [
+            "Results, bloom extent, recurrence and species composition.",
+            "结果：水华范围、重现与物种组成。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1093/pnasnexus/pgae081",
+      "slug": "fram-strait-ice-edge-ballast-export",
+      "title_zh": "弗拉姆海峡冰缘附近的压舱颗粒与碳输出",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:sediment-trap",
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10978062/",
+      "type": [
+        "Moored traps and roller-tank ballast tests",
+        "锚系捕集器与滚筒压舱试验"
+      ],
+      "scope": [
+        "HAUSGARTEN HG-IV in central Fram Strait, about 79°N, 4°E, traps at 180–340 m.",
+        "弗拉姆海峡中部 HAUSGARTEN HG-IV，约 79°N、4°E，捕集器在 180–340 米。"
+      ],
+      "time": [
+        "Sediment-trap series 2000–2013; gypsum experiments on cruises in 2017 and 2019.",
+        "沉积物捕集器序列 2000–2013 年；石膏试验在 2017 和 2019 年航次。"
+      ],
+      "design": [
+        "Compared March–September fluxes within 40 km of the 15% ice edge with those 40–80 km away, and tested gypsum crystal ballast in roller tanks.",
+        "比较 3–9 月距 15% 冰缘 40 公里以内与 40–80 公里的通量，并在滚筒中测试石膏晶体压舱。"
+      ],
+      "use": [
+        "Use for higher particulate-carbon flux near the Fram Strait ice edge and for a laboratory ballast effect of large gypsum crystals.",
+        "可用于弗拉姆海峡冰缘附近更高的颗粒碳通量，以及大颗石膏晶体的实验室压舱效应。"
+      ],
+      "limit": [
+        "The ice-edge contrast is a distance class, not a proof that gypsum caused the multi-year flux. The 10-fold settling change is a tank result.",
+        "冰缘对比是距离分组，不能证明石膏造成了多年通量。10 倍沉降变化是水槽结果。"
+      ],
+      "findings": [
+        {
+          "id": "ice-edge-poc-and-gypsum",
+          "object": "process:carbon-export",
+          "evidence": "reported",
+          "statement": [
+            "At HG-IV, particulate organic carbon flux was significantly higher within 40 km of the ice edge than at 40–80 km (Wilcoxon P < 0.05) and was positively correlated with terrigenous sterol flux (Spearman P < 0.001). In 2°C roller tanks, gypsum crystals larger than 63 µm raised aggregate settling velocity throughout a 15-hour incubation (two-way ANOVA P < 0.05).",
+            "在 HG-IV，距冰缘 40 公里以内的颗粒有机碳通量显著高于 40–80 公里（Wilcoxon P < 0.05），并与陆源甾醇通量正相关（Spearman P < 0.001）。在 2°C 滚筒中，大于 63 微米的石膏晶体在 15 小时培养中提高了聚集体沉降速度（双因素方差分析 P < 0.05）。"
+          ],
+          "basis": [
+            "Moored trap fluxes and video settling assays.",
+            "锚系捕集器通量与视频沉降测定。"
+          ],
+          "locator": [
+            "Results, ice-edge fluxes and roller-tank ballast.",
+            "结果：冰缘通量与滚筒压舱。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1038/s41467-024-52135-6",
+      "slug": "krill-fecal-pellet-carbon-sequestration",
+      "title_zh": "南极磷虾粪粒碳的封存估计",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11380667/",
+      "type": [
+        "Circumpolar pellet-carbon model",
+        "环南极粪粒碳模型"
+      ],
+      "scope": [
+        "Southern Ocean krill habitat on a 2° × 6° grid.",
+        "2° × 6° 网格上的南大洋磷虾栖息地。"
+      ],
+      "time": [
+        "KRILLBASE densities from 1926–2016; productive season October–April.",
+        "KRILLBASE 密度为 1926–2016 年；生产季为 10 月至 4 月。"
+      ],
+      "design": [
+        "Attenuated faecal-pellet production with a Martin curve to a 100-year sequestration depth.",
+        "用 Martin 曲线把粪粒产量衰减到 100 年封存深度。"
+      ],
+      "use": [
+        "Use as a model estimate of krill pellet carbon that remains sequestered, with the published sensitivity range.",
+        "可作为磷虾粪粒碳封存量的模型估计，并保留论文给出的敏感性范围。"
+      ],
+      "limit": [
+        "This is not a measured trap flux for the whole Southern Ocean. Changing the attenuation rate moves the sequestered total from 4 to 63 MtC around the 20 MtC estimate.",
+        "这不是整个南大洋的实测捕集器通量。改变衰减率会使封存总量在 20 MtC 估计值周围从 4 变到 63 MtC。"
+      ],
+      "findings": [
+        {
+          "id": "sequestered-pellet-carbon",
+          "object": "process:biological-carbon-pump",
+          "evidence": "modeled",
+          "statement": [
+            "The model estimates that Antarctic krill faecal pellets sequester 20 MtC per productive season, 45% of 44 MtC produced, after sinking to a mean sequestration depth of 381 m. Plausible attenuation rates change that sequestered total from 4 to 63 MtC.",
+            "模型估计南极磷虾粪粒每个生产季封存 20 MtC，为所产 44 MtC 的 45%，平均封存深度 381 米。合理的衰减率会使封存总量在 4 到 63 MtC 之间变化。"
+          ],
+          "basis": [
+            "KRILLBASE densities, an egestion synthesis and an ocean-circulation sequestration depth.",
+            "KRILLBASE 密度、排泄综合和海洋环流封存深度。"
+          ],
+          "locator": [
+            "Results, circumpolar sequestration estimate and sensitivity.",
+            "结果：环南极封存估计与敏感性。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1038/s41467-024-51852-2",
+      "slug": "chukchi-zooplankton-mercury-source",
+      "title_zh": "楚科奇海浮游动物汞的大气来源",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean",
+        "region:northern-bering-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:trace-metal-analysis",
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11365953/",
+      "type": [
+        "Mercury isotope source mixing",
+        "汞同位素来源混合"
+      ],
+      "scope": [
+        "Bering Strait, Chukchi Sea and Beaufort Sea or Mackenzie estuary, from R/V ARAON.",
+        "白令海峡、楚科奇海和波弗特海或马更些河口，破冰船 ARAON。"
+      ],
+      "time": [
+        "21 July–20 August and 26 August–12 September 2022.",
+        "2022 年 7 月 21 日至 8 月 20 日，以及 8 月 26 日至 9 月 12 日。"
+      ],
+      "design": [
+        "Measured mercury concentrations and stable isotopes in zooplankton size fractions, Arctic cod, seawater, sediment and snow.",
+        "测定浮游动物粒径组分、北极鳕、海水、沉积物和雪中的汞浓度与稳定同位素。"
+      ],
+      "use": [
+        "Use for the isotope-based share of zooplankton mercury assigned to elemental mercury in this 2022 survey.",
+        "可用于这次 2022 年调查中，同位素把浮游动物汞归于元素汞的份额。"
+      ],
+      "limit": [
+        "Mixing percentages are model attributions with large standard deviations. They are not a pan-Arctic mercury budget.",
+        "混合百分比是标准差很大的模型归因，不是泛北极汞收支。"
+      ],
+      "findings": [
+        {
+          "id": "zooplankton-mercury-mixture",
+          "object": "process:mercury-transformation",
+          "evidence": "modeled",
+          "statement": [
+            "Zooplankton total mercury averaged 64.0 ± 48.4 ng g−1 in the medium size fraction and was highest in the open Chukchi Sea (90.4 ± 31.9 ng g−1). Isotope mixing assigned about 71 ± 20% of zooplankton mercury and 83 ± 15% of Arctic cod mercury to an elemental-mercury source.",
+            "中等粒径浮游动物的总汞平均为 64.0 ± 48.4 ng g−1，开阔楚科奇海最高（90.4 ± 31.9 ng g−1）。同位素混合把浮游动物汞的约 71 ± 20% 和北极鳕汞的 83 ± 15% 归于元素汞来源。"
+          ],
+          "basis": [
+            "Concentration assays and a multi-end-member isotope mix.",
+            "浓度测定与多端元同位素混合。"
+          ],
+          "locator": [
+            "Results, concentrations and source mixing.",
+            "结果：浓度与来源混合。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1126/sciadv.adf9696",
+      "slug": "phaeocystis-southern-ocean-iron-uptake",
+      "title_zh": "南大洋棕囊藻对溶解铁的吸收",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea",
+        "region:mertz-polynya"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:iron-addition-incubation",
+        "method:trace-metal-analysis"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10306294/",
+      "type": [
+        "Iron-uptake bioassays",
+        "铁吸收生物测定"
+      ],
+      "scope": [
+        "Pacific sector south of the Antarctic Circumpolar Current: Mertz Glacier polynya, Balleny Islands and the Ross Sea.",
+        "南极绕极流以南的太平洋扇区：默茨冰川冰间湖、巴勒尼群岛和罗斯海。"
+      ],
+      "time": [
+        "January–March 2017, Antarctic Circumnavigation Expedition.",
+        "2017 年 1–3 月，南极环航考察。"
+      ],
+      "design": [
+        "55Fe uptake by iron-limited Phaeocystis antarctica in 47 natural seawater samples from six profiles.",
+        "用铁限制的南极棕囊藻，在六个剖面的 47 份天然海水中做 55Fe 吸收。"
+      ],
+      "use": [
+        "Use for how variable natural Southern Ocean iron was to one cultured Phaeocystis strain.",
+        "可用于天然南大洋铁对一株培养棕囊藻的可利用性有多大变化。"
+      ],
+      "limit": [
+        "Uptake by one iron-limited culture is not community primary production. The bioavailability proxy is relative to inorganic iron and a siderophore.",
+        "一株铁限制培养物的吸收不是群落初级生产。生物可利用性指标是相对于无机铁和一种铁载体的。"
+      ],
+      "findings": [
+        {
+          "id": "variable-iron-bioavailability",
+          "object": "nutrient:iron",
+          "evidence": "reported",
+          "statement": [
+            "Phaeocystis antarctica took up dissolved iron from natural samples at rates from less than 1% to more than 150% of the inorganic-iron benchmark, and uptake varied by three orders of magnitude among upper-ocean samples. The average bioavailability proxy was 18-fold lower than free inorganic iron and 54-fold higher than iron bound to desferrioxamine B.",
+            "南极棕囊藻从天然样品吸收溶解铁的速率，从低于无机铁基准的 1% 到高于 150%，上层样品之间相差三个数量级。平均生物可利用性指标比游离无机铁低 18 倍，比与去铁胺 B 结合的铁高 54 倍。"
+          ],
+          "basis": [
+            "55Fe uptake normalized to cell surface area.",
+            "按细胞表面积标准化的 55Fe 吸收。"
+          ],
+          "locator": [
+            "Results, uptake rates and ligand comparison.",
+            "结果：吸收速率与配体比较。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.3390/md22100476",
+      "slug": "amundsen-polynya-particulate-amino-acids",
+      "title_zh": "阿蒙森海冰间湖的颗粒氨基酸与有机碳",
+      "fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar Earth system",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:amundsen-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:coastal-polynya"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:pigment-analysis"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11509804/",
+      "type": [
+        "Polynya organic-matter survey",
+        "冰间湖有机质调查"
+      ],
+      "scope": [
+        "Amundsen Sea Polynya, Dotson Ice Shelf and the western Getz Ice Shelf, 14 stations.",
+        "阿蒙森海冰间湖、多森冰架和盖兹冰架西部，14 个站。"
+      ],
+      "time": [
+        "RV Araon, January–February 2016.",
+        "破冰船 Araon，2016 年 1–2 月。"
+      ],
+      "design": [
+        "Surface and chlorophyll-maximum samples for chlorophyll, amino acids and carbon isotopes.",
+        "表层和叶绿素最大值样品，测定叶绿素、氨基酸和碳同位素。"
+      ],
+      "use": [
+        "Use for particulate amino-acid concentrations and a degradation index inside the Amundsen polynya.",
+        "可用于阿蒙森冰间湖内的颗粒氨基酸浓度和降解指数。"
+      ],
+      "limit": [
+        "A degradation index from amino-acid composition is not a remineralization rate.",
+        "由氨基酸组成得到的降解指数不是再矿化速率。"
+      ],
+      "findings": [
+        {
+          "id": "amino-acids-and-degradation-index",
+          "object": "nutrient:organic-carbon",
+          "evidence": "reported",
+          "statement": [
+            "Polynya chlorophyll a averaged 4.60 ± 3.25 µg L−1 and particulate amino acids spanned 0.83–10.2 µM, with the highest mean at the Dotson Ice Shelf (9.05 ± 0.92 µM). Phaeocystis-dominated samples had a more positive degradation index (2.29 ± 2.30) than samples co-dominated by diatoms and Dictyocha speculum (0.04 ± 3.64).",
+            "冰间湖叶绿素 a 平均为 4.60 ± 3.25 µg L−1，颗粒氨基酸为 0.83–10.2 µM，多森冰架的平均值最高（9.05 ± 0.92 µM）。以棕囊藻为主的样品降解指数更正（2.29 ± 2.30），硅藻与 Dictyocha speculum 共同主导的样品为 0.04 ± 3.64。"
+          ],
+          "basis": [
+            "HPLC of particulate amino acids and chlorophyll.",
+            "颗粒氨基酸和叶绿素的 HPLC。"
+          ],
+          "locator": [
+            "Results, concentrations and degradation index.",
+            "结果：浓度与降解指数。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.1073/pnas.2611019123",
+      "slug": "greenland-antarctic-plateau-airborne-bacteria",
+      "title_zh": "格陵兰与南极高原气溶胶细菌的差异",
+      "fields": [
+        "arctic-prokaryotes",
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic",
+        "Antarctic"
+      ],
+      "regions": [
+        "region:greenland",
+        "region:dome-fuji"
+      ],
+      "habitats": [
+        "habitat:coastal-aerosol",
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13825047/",
+      "type": [
+        "High-elevation air sampling",
+        "高海拔空气采样"
+      ],
+      "scope": [
+        "South Dome of the Greenland Ice Sheet and the Antarctic plateau around Dome Fuji.",
+        "格陵兰冰盖南穹和富士穹丘一带的南极高原。"
+      ],
+      "time": [
+        "Greenland May–June 2022; Antarctica January–February 2019.",
+        "格陵兰 2022 年 5–6 月；南极 2019 年 1–2 月。"
+      ],
+      "design": [
+        "Active air sampling at 37 sites above 2,000 m, 17 in Greenland and 20 in Antarctica.",
+        "在海拔 2,000 米以上的 37 个地点主动采空气，格陵兰 17 个、南极 20 个。"
+      ],
+      "use": [
+        "Use for the contrast in airborne bacterial richness and atmospheric connectivity between the two plateaus.",
+        "可用于两个高原气溶胶细菌丰富度和大气连通性的对比。"
+      ],
+      "limit": [
+        "Amplicon richness is not a cell flux. The two campaigns were in different years and seasons.",
+        "扩增子丰富度不是细胞通量。两次采样的年份和季节不同。"
+      ],
+      "accessions": [
+        "PRJNA1367018",
+        "PRJNA1367336"
+      ],
+      "findings": [
+        {
+          "id": "plateau-asv-and-influx",
+          "object": "process:microbial-dispersal",
+          "evidence": "reported",
+          "statement": [
+            "Air over the Antarctic plateau had fewer bacterial ASVs (171 versus 511) and was dominated by Comamonadaceae (mean 50.2%). Long-term air-mass influx into the Greenland plateau was 0.525 kg m−2 s−1, 15 times the Antarctic value of 0.035, and 5-day back-trajectories explained 20.2% of Greenland bacterial variation (P = 0.01) but not the Antarctic variation.",
+            "南极高原空气中的细菌扩增子更少（171 对 511），丛毛单胞菌科平均占 50.2%。进入格陵兰高原的长期气团通量为 0.525 kg m−2 s−1，是南极 0.035 的 15 倍。5 天后向轨迹解释格陵兰细菌变异的 20.2%（P = 0.01），但不能解释南极的变异。"
+          ],
+          "basis": [
+            "Amplicon surveys and ERA5 air-mass influx.",
+            "扩增子调查与 ERA5 气团通量。"
+          ],
+          "locator": [
+            "Results, richness and trajectory variance.",
+            "结果：丰富度与轨迹解释的变异。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    },
+    {
+      "doi": "10.3389/fmicb.2021.757812",
+      "slug": "bayelva-active-layer-enzymes",
+      "title_zh": "新奥勒松活动层冻土的碳降解酶",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:ny-alesund",
+        "region:bayelva"
+      ],
+      "habitats": [
+        "habitat:active-layer-soil",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:shotgun-metagenomics",
+        "method:cultivation"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8851200/",
+      "type": [
+        "Frozen active-layer cores",
+        "冻结活动层岩芯"
+      ],
+      "scope": [
+        "Two sites 84 m apart at Bayelva, Ny-Ålesund, Svalbard.",
+        "斯瓦尔巴新奥勒松 Bayelva 相距 84 米的两个地点。"
+      ],
+      "time": [
+        "April 2018.",
+        "2018 年 4 月。"
+      ],
+      "design": [
+        "Drilled frozen active-layer cores and assayed carbon, nutrients and extracellular enzymes, with metagenomes and 10 Pseudomonas isolates.",
+        "钻取冻结的活动层岩芯，测定碳、营养盐和胞外酶，并做宏基因组和 10 株假单胞菌。"
+      ],
+      "use": [
+        "Use for enzyme activity and carbon chemistry in frozen Svalbard active-layer soil.",
+        "可用于斯瓦尔巴冻结活动层土壤中的酶活性和碳化学。"
+      ],
+      "limit": [
+        "Potential enzyme assays at 5–25°C are not in situ rates in frozen soil. Two boreholes are not a permafrost landscape.",
+        "5–25°C 的潜在酶测定不是冻土中的原位速率。两个钻孔不是一片冻土景观。"
+      ],
+      "accessions": [
+        "PRJNA649544"
+      ],
+      "findings": [
+        {
+          "id": "leucine-aminopeptidase-dominance",
+          "object": "process:organic-matter-degradation",
+          "evidence": "reported",
+          "statement": [
+            "The two profiles differed in organic carbon (1–3.5% at BPF1 versus a decline from 2.0 to 1.0% at BPF2) and labile carbon (582 ± 109 versus 225 ± 31 mg permanganate-oxidizable carbon). Leucine aminopeptidase reached 225 nmol g−1 h−1 and was nearly two orders of magnitude more active than the other assayed enzymes.",
+            "两个剖面的有机碳不同（BPF1 为 1–3.5%，BPF2 从 2.0% 降到 1.0%），活性碳为 582 ± 109 对 225 ± 31 mg 高锰酸盐可氧化碳。亮氨酸氨肽酶达到 225 nmol g−1 h−1，比其他测定的酶大约高两个数量级。"
+          ],
+          "basis": [
+            "Elemental analysis and fluorometric enzyme assays.",
+            "元素分析和荧光酶测定。"
+          ],
+          "locator": [
+            "Results, carbon profiles and enzyme rates.",
+            "结果：碳剖面与酶速率。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts"
+    }
+  ],
+  "holds": []
+}
