@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-168 inspected comparison profiles; 6 reuse existing atlas sources by DOI. / 共 168 篇已核查比较档案，6 篇按 DOI 复用已有来源。
+170 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 170 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -139,6 +139,8 @@ Klasek, S. A., Hong, W.-L., Torres, M. E., Ross, S., Hostetler, K., Portnov, A.,
 Kleindienst, S., Polerecky, L., Amann, R., Musat, F., & Knittel, K. (2025). In situ metabolic rates of alkane‐degrading sulphate‐reducing bacteria in hydrocarbon seep sediments revealed by combining CARD-FISH, NanoSIMS, and mathematical modelling. *Environmental Microbiology, 27*(8), Article e70151. https://doi.org/10.1111/1462-2920.70151
 
 Klomp, R., Wallenius, A. J., Schutgens, M. A. W., van Alen, T., Röckmann, T., Jetten, M. S. M., & Slomp, C. P. (2026). ANME-2a perform methane oxidation in brackish coastal sediments via multiple pathways. *Science Advances, 12*(44), Article eaei5868. https://doi.org/10.1126/sciadv.aei5868
+
+Klomp, R., Wallenius, A. J., van Helmond, N. A. G. M., Lenstra, W. K., Żygadłowska, O. M., Jetten, M. S. M., & Slomp, C. P. (2026). Potential for manganese oxide driven anaerobic methane oxidation in sediments of a seasonally euxinic coastal basin. *Estuaries and Coasts, 49*(3), Article 72. https://doi.org/10.1007/s12237-026-01685-7
 
 Knittel, K., & Boetius, A. (2009). Anaerobic oxidation of methane: Progress with an unknown process. *Annual Review of Microbiology, 63*(1), 311–334. https://doi.org/10.1146/annurev.micro.61.080706.093130
 
@@ -293,6 +295,8 @@ Tarnovetskii, I. Y., Merkel, A. Y., Kanapatskiy, T. A., Ivanova, E. A., Gulin, M
 Teske, A. (2026). Cold seep seafloor observatories revise the notion of ‘life in the slow lane’. *National Science Review, 13*(12), Article nwag267. https://doi.org/10.1093/nsr/nwag267
 
 Thurber, A. R., Seabrook, S., & Welsh, R. M. (2020). Riddles in the cold: Antarctic endemism and microbial succession impact methane cycling in the Southern Ocean. *Proceedings of the Royal Society B: Biological Sciences, 287*(1931), Article 20201134. https://doi.org/10.1098/rspb.2020.1134
+
+Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
 
 Vigneron, A., Alsop, E. B., Cruaud, P., Philibert, G., King, B., Baksmaty, L., Lavallee, D., Lomans, B. P., Eloe-Fadrosh, E., Kyrpides, N. C., Head, I. M., & Tsesmetzis, N. (2019). Contrasting pathways for anaerobic methane oxidation in Gulf of Mexico cold seep sediments. *mSystems, 4*(1), Article e00091-18. https://doi.org/10.1128/msystems.00091-18
 

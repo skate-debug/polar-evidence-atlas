@@ -948,7 +948,8 @@ def carry_forward(payload: dict, previous: dict) -> dict:
             if fid not in windows or (doi in current and fid in current[doi]["fields"]):
                 continue
             klass = date_class(prior.get("publication_date", ""), *windows[fid])
-            if (entry["tier"] == "recent" and klass == "recent") or entry["tier"] in ("classic", "foundation", "baseline"):
+            reviewed_after_cutoff = klass == "future" and "verified after discovery cutoff" in entry.get("provenance", [])
+            if (entry["tier"] == "recent" and (klass == "recent" or reviewed_after_cutoff)) or entry["tier"] in ("classic", "foundation", "baseline"):
                 target = current.setdefault(doi, {**{key: value for key, value in prior.items() if key != "fields"}, "fields": {}})
                 target["fields"][fid] = {**entry, "retained_from": prior.get("last_seen_at")}
     payload["records"] = sorted(current.values(), key=lambda item: item["doi"])
@@ -1051,9 +1052,10 @@ POLAR_GENERA = [
     "Chionodraco", "Notothenia", "Dissostichus", "Nitzschia", "Navicula", "Chlamydomonas", "Sanguina", "Ancylonema", "Cryomyces", "Rhodotorula",
     "Mrakia", "Pithovirus", "Mollivirus", "Aspergillus", "Penicillium", "Staphylococcus", "Bathymodiolus", "Calyptogena", "Lamellibrachia",
     "Riftia", "Beggiatoa", "Thiomargarita", "Methanosarcina", "Methanoperedens", "Desulfosarcina", "Desulfococcus", "Methylococcus", "Methylobacter",
+    "Branchinecta",
 ]
 NOT_EPITHETS = {"and", "or", "in", "of", "from", "with", "virus", "viruses", "sp", "spp", "strain", "strains", "isolates", "species", "genome",
-                "genomes", "populations", "communities", "bloom", "blooms", "cells", "the", "to", "at", "on", "by", "for", "as", "is", "are"}
+                "genomes", "populations", "communities", "bloom", "blooms", "cells", "limpet", "the", "to", "at", "on", "by", "for", "as", "is", "are"}
 
 
 def apa_title(title: str) -> str:
@@ -1185,6 +1187,7 @@ def report(payload: dict) -> None:
         "",
         "## Method / 方法",
         "",
+        "- **Post-cutoff supplements / 截止后补充**: individually verified publisher records are identified in their membership provenance and do not advance the bulk-search date. / 个别经出版方核查的补充文献注明收录来源，不改变批量检索日期。",
         "- **Recent tier / 近期层**: every record that passes the field scope screen and was first published inside the rolling window, including works that at least recent_min_local_citations recent field papers cite. Imprecise dates count only when their whole interval is inside. / 首次发表日期完全落在滚动窗口内并通过领域范围筛选的全部记录，包括被足够多篇近期领域文献引用的文献。",
         "- **Classic and foundation tiers / 经典层与基础层**: " + payload["classic_rule"] + " / 经典文献须早于领域近期窗口首次发表、通过领域范围筛选、Crossref 被引次数不低于领域下限，"
         "并在至少一个领域检索式的窗口前结果中位列前若干名，或被足够多篇近期领域期刊文献引用（依据 Crossref 开放参考文献）。基础文献同样早于窗口并达到引用下限、被足够多篇近期领域文献引用，"

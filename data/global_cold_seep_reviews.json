@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -163,15 +163,15 @@
       "candidate_id": "global-seep-candidate:10-1002-ece3-74597",
       "source_id": "src:gcs-svalbard-fjord-sgd-macrofauna",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1002/ece3.74597",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Keep fjord groundwater discharge distinct from the shelf cold seep when discussing coastal Arctic benthos.",
-      "reason_zh": "讨论沿岸北极底栖生物时，把峡湾地下水排放与陆架冷泉分开。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.74597?af=R",
+      "locator": "Methods §§2.1–2.2 and Table 1; Results §§3.1–3.2, Figures 2 and 4.",
+      "reason": "Use as a documented Arctic comparison where cold seepage and groundwater discharge support different macrofauna rather than treating all seep-like flow regimes as interchangeable.",
+      "reason_zh": "作为具实证的北极对照，可区分冷泉与地下水排放所对应的大型底栖动物群，避免将不同渗漏流态视为等同。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -621,6 +621,33 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.1007/s12237-026-01685-7",
+      "candidate_id": "global-seep-candidate:10-1007-s12237-026-01685-7",
+      "source_id": "src:fl-grevelingen-manganese-methane-coastal-comparator",
+      "status": "curated",
+      "reviewed_at": "2026-12-04",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s12237-026-01685-7",
+      "locator": "Materials and Methods, Sample Collection and Sediment Incubations; Results, Sediment Incubations, Figure 2D–F.",
+      "reason": "Use as a mechanistic comparator for separating manganese-linked methane oxidation from indirect sulfur recycling, not as a field seep measurement.",
+      "reason_zh": "可作区分锰相关甲烷氧化与间接硫再循环的机制对照，不是冷泉野外测量。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1007/s13131-021-1899-7",
@@ -1140,13 +1167,17 @@
     {
       "doi": "10.1016/j.isci.2024.110095",
       "candidate_id": "global-seep-candidate:10-1016-j-isci-2024-110095",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-site-f-sediment-sulfate-reducers-expression",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214288/",
+      "locator": "STAR Methods, deep-sea sampling and metatranscriptomic analysis; Results, In situ metatranscriptomic analysis, Figure 6A.",
+      "reason": "The study's seep sediment and in situ comparison are from the South China Sea; the remote sediment is not a comparison seep from another region.",
+      "reason_zh": "研究中的冷泉沉积物及原位对比来自南海；远离渗漏的沉积物并非其他地区的对照冷泉。",
+      "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison."
     },
     {
       "doi": "10.1016/j.jenvman.2023.119240",
@@ -3165,27 +3196,31 @@
     {
       "doi": "10.1038/s41467-026-76253-5",
       "candidate_id": "global-seep-candidate:10-1038-s41467-026-76253-5",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-site-f-laminarin-utilizing-sediment-bacteria",
+      "status": "excluded",
+      "access_level": "publisher_full_text_extracts",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-76253-5",
+      "locator": "Methods, Sample collection and isolate assays; Results, Strict laminarin utilization by deep-sea PVC superphylum bacteria, Figure 5A–B.",
+      "reason": "The sampled cold seeps are Site F and Haima in the South China Sea. The other habitats are hydrothermal vents and a seamount, not independent external seep systems.",
+      "reason_zh": "所采冷泉为南海的 F 站及海马；其他生境为热液区与海山，并非独立的外部冷泉。",
+      "next_action": "Use the same full-text profile in the South China Sea collection; not an external comparison."
     },
     {
       "doi": "10.1038/s41467-026-78965-0",
       "candidate_id": "global-seep-candidate:10-1038-s41467-026-78965-0",
       "source_id": "src:gcs-shenloong-dracosphera",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "full_text_extracts",
-      "evidence_url": "https://doi.org/10.1038/s41467-026-78965-0",
-      "locator": "Publisher abstract: organelle description. Acknowledgements: Haima and Tanegashima specimens.",
-      "reason": "Use as a mechanistic example of an intracellular chemosymbiotic compartment, and note that one acknowledged specimen is from Haima.",
-      "reason_zh": "作为细胞内化能共生区室的机制实例，并注明致谢中的一号标本来自海马。",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-78965-0_reference.pdf",
+      "locator": "Methods, Sample collection and preservation; Results, A symbiotic architecture, Figures 1F and 2A–B and Supplementary Table 1.",
+      "reason": "Compare an aplacophoran digestive-gland association with seep clam gill symbioses. The Japanese specimen comes from a documented seep, so include the same paper once, with both localities.",
+      "reason_zh": "可比较无板纲软体动物的消化腺共生与冷泉蛤的鳃共生。日本标本来自明确记录的冷泉；同文收录两处地点但只计一次。",
       "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "symbiosis",
@@ -3200,7 +3235,7 @@
         "japan-seeps",
         "global-comparison"
       ],
-      "comparison_role": "mechanistic_context",
+      "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": "aefadb397fcc7e9db91d6c986670092e7eb10c57a2e6712752c37bddca0d036c"
     },
     {
@@ -5906,15 +5941,15 @@
       "candidate_id": "global-seep-candidate:10-1128-spectrum-03033-24",
       "source_id": "src:gcs-cross-basin-microbial-prediction",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/40833080",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Explain why SCS microbial indicators or classifiers need external-region validation before being generalized.",
-      "reason_zh": "说明南海微生物指标或分类器在推广前需要其他区域验证。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502611/",
+      "locator": "Materials and Methods, reciprocal testing; Results, Using models from one basin to predict hydrocarbon status in another, Figure 4B; Discussion, Model performance influenced by differences in sediment sampling.",
+      "reason": "Use to justify basin-held-out validation and harmonized geochemistry before treating 16S profiles as regional seep indicators.",
+      "reason_zh": "在将 16S 图谱作为区域渗漏指标前，可引用此文说明需进行整盆地留出验证并统一地球化学判据。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -5928,7 +5963,7 @@
         "atlantic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "897f7761848c834c65b73805a047555074f909eba2865496ac6a2ac9d64293b9"
     },
     {
       "doi": "10.1128/spectrum.03490-23",
@@ -7898,6 +7933,34 @@
       "inspected_abstract_sha256": null
     },
     {
+      "doi": "10.3389/fmicb.2026.1877669",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2026-1877669",
+      "source_id": "src:fl-seep-vent-disaccharide-enrichments",
+      "status": "curated",
+      "reviewed_at": "2026-12-04",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1877669/full",
+      "locator": "Methods §2.1 and Table 1; Results §3.1, Figure 1.",
+      "reason": "Use as a mechanistic comparison for dissolved carbohydrate pools in methane seeps, separating mixed-culture evidence from field concentrations.",
+      "reason_zh": "可作为解释甲烷冷泉溶解碳水化合物库的机制对照，须区分混合培养证据和野外浓度。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "carbon",
+        "methane",
+        "cultivation"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
+    },
+    {
       "doi": "10.3389/fphys.2018.01456",
       "candidate_id": "global-seep-candidate:10-3389-fphys-2018-01456",
       "status": "awaiting_source_review",
@@ -8316,15 +8379,15 @@
       "candidate_id": "global-seep-candidate:10-5194-amt-19-3983-2026",
       "source_id": "src:gcs-mackenzie-uav-seep-methane",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-04",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.5194/amt-19-3983-2026",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Use as an Arctic geological point-source method, and keep it distinct from submarine seep inventories.",
-      "reason_zh": "作为北极地质点源的方法使用，并与海底冷泉清单区分。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://amt.copernicus.org/articles/19/3983/2026/",
+      "locator": "Methods §§2.1–2.2.1; Results §3.2.1 and Figure 6.",
+      "reason": "Use as a terrestrial Arctic atmospheric-flux methods comparison only, not as evidence for methane oxidation or an underwater seep flux.",
+      "reason_zh": "仅用作北极陆地大气通量方法对照，不作为甲烷氧化或水下冷泉通量证据。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "terrestrial-seep"
       ],

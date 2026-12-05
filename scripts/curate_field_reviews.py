@@ -82,9 +82,13 @@ def editorial_followup(doi, row, record, candidate, library_fields):
     for fid in row["fields"]:
         window = library_fields[fid]
         when = date_class(first, date.fromisoformat(window["since"]), date.fromisoformat(window["until"]))
-        require(when == "recent", "Supplement is outside the library window: " + doi)
+        late = when == "future" and row.get("after_discovery_cutoff") is True
+        require(when == "recent" or (late and provenance == "publisher and DOI record" and first <= row["reviewed_at"]),
+                "Supplement is outside the library window without a verified post-cutoff review: " + doi)
         fields[fid] = {"tier": "recent", "basis": "editorial", "queries": [], "facets": [],
                        "provenance": ["explicit supplement", provenance]}
+        if late:
+            fields[fid]["provenance"].append("verified after discovery cutoff")
     authors = [[a.get("family", ""), a.get("given") or a.get("literal", "")] for a in record["author"]]
     return {"doi": doi, "title": one(record["title"]), "year": int(bibliographic_date_parts(record)[0]),
             "publication_date": first, "publication_date_precision": "day",
@@ -222,6 +226,8 @@ def materialize(library, packets):
         }
         if row.get("first_publication_date"):
             source["curation"].update(first_publication_date=row["first_publication_date"], date_evidence_url=row["date_evidence_url"])
+        if row.get("after_discovery_cutoff") is True:
+            source["curation"]["after_discovery_cutoff"] = True
         if correction:
             source["curation"]["correction"] = correction
         sources.append(source)

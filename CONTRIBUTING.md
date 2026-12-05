@@ -93,6 +93,10 @@ retain its source ID, claim ID and citation key in the SCS packet's
 refresh only the affected SCS DOIs, then refresh the international ledger with
 the matching `transferred_to_scs` records. The international inventory retains
 the discovery history but excludes these reports from external comparisons.
+If Methods confirm a real comparison to a non-SCS seep, update the
+international review first. Then set `retain_international_comparison` on the
+SCS reclassification and `existing_source_id` on the international packet,
+so the two ledgers point to the same unchanged source and claim IDs.
 
 南海冷泉证据包须同时填写准确的中英文提取内容，注明实际核查材料与证据位置。
 仅阅读摘要时应明确标注；核查相关全文段落不代表已检查全部图表或补充材料。
@@ -172,6 +176,10 @@ For a fully inspected polar paper missed by the search, set
 and publisher link. The independent DOI record must confirm that date; use
 `scripts/inspect_cold_seep_sources.py --metadata <DOI>` to cache the citation
 before materializing. The review, not the DOI deposit, supports the findings.
+An individually verified polar journal paper first published after the bulk
+search may also set `after_discovery_cutoff: true` if the confirmed publication
+date is no later than the review date. It is marked as an editorial supplement;
+it does not advance the underlying discovery cutoff.
 The packet stores only
 bilingual paraphrases, claim locators, and limits, never full text. Held and
 preprint records stay out of evidence counts. For the reviewed DOI, the atlas

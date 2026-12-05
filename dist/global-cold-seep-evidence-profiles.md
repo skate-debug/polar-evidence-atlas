@@ -148,35 +148,35 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 Li, Y., Chen, C., Liu, X., Li, M., Yan, G., Zhou, H., Wang, H., Zheng, X., He, X., Liu, S., Qiu, J.-W., Qian, P.-Y., & Sun, J. (2026). A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment. *Nature Communications*. https://doi.org/10.1038/s41467-026-78965-0
 
-**Study scope / 研究范围**: The cold-seep aplacophoran Chaetoderma shenloong. The acknowledgements credit one specimen from the Haima seep, South China Sea, and one from off Tanegashima, Kagoshima, Japan; they do not state that the Japan locality is itself a seep.
+**Study scope / 研究范围**: Eight Chaetoderma shenloong specimens from the Haima methane seep, South China Sea, and one from seepage at the MV3 mud volcano off Tanegashima, Japan.
 
-冷泉无板纲动物 Chaetoderma shenloong。致谢中一号标本来自南海海马冷泉，一号标本来自日本鹿儿岛种子岛外海；致谢并未说明日本地点本身是冷泉。
+八份 Chaetoderma shenloong 标本来自南海海马甲烷冷泉，另有一份来自日本种子岛外海 MV3 泥火山冷泉。
 
-**Design / 研究设计**: Microscopy of a multilamellar compartment in the digestive gland, with genomic and spatial transcriptomic analyses cited in support of an oxygen-limitation interpretation.
+**Design / 研究设计**: Tissue microscopy and spatial profiling localized symbionts within layered structures of the digestive gland; the Methods distinguish the two seep localities.
 
-观察消化腺中的多层膜区室，并以基因组和空间转录组分析支持限氧解释。
+组织显微与空间分析将共生菌定位于消化腺层状结构，方法部分区分两处冷泉产地。
 
-**Finding / 发现**: The publisher abstract reports sulphur-oxidising bacteria inside spherical multilamellar compartments about 12 μm across, named dracosphera, throughout the hypertrophied digestive gland of C. shenloong, whose gut is otherwise largely lost. It describes the symbionts as microaerobic and the host as living in anoxic sediment tens of centimetres below the surface, and suggests the organelle may limit oxygen reaching the bacteria.
+**Finding / 发现**: At Haima, microscopy localized bacterial signals within 10–15 µm spheres in the digestive gland; electron microscopy showed that these densely colonized structures can have more than 20 membrane layers.
 
-出版方摘要报道硫氧化细菌位于直径约 12 μm 的球形多层膜区室中，作者将其命名为 dracosphera，遍布 C. shenloong 肥大的消化腺；该消化腺之外的肠道大多已经失去。摘要称共生菌微需氧，宿主生活在表层以下数十厘米的缺氧沉积物中，并认为该细胞器可能限制到达细菌的氧气。
+海马标本显微结果显示，细菌信号位于消化腺内直径 10—15 微米的球状结构；电镜表明这些细菌密集分布的结构可包含二十余层膜。
 
-**Citation limits / 引用边界**: The oxygen-barrier role is an interpretation supported by genomic and spatial transcriptomic analyses, not a measured oxygen flux. Two acknowledged specimens do not show how common the organelle is at other seeps, and the Japan locality is not identified as a seep in the inspected acknowledgement.
+**Citation limits / 引用边界**: Structures are characterized in a small, uneven set of specimens. The proposed role in oxygen control and the quantitative contribution to host nutrition are not direct in vivo measurements.
 
-限氧作用是基因组和空间转录组所支持的解释，不是实测氧通量。致谢中的两号标本不能说明该细胞器在其他冷泉有多普遍，而且所查致谢没有把日本地点标识为冷泉。
+结构表征基于少量且产地分配不均的标本；推测的控氧作用及对宿主营养的定量贡献未在活体直接测量。
 
-**Discussion use / 讨论用途**: Use as a mechanistic example of an intracellular chemosymbiotic compartment, and note that one acknowledged specimen is from Haima.
+**Discussion use / 讨论用途**: Compare an aplacophoran digestive-gland association with seep clam gill symbioses. The Japanese specimen comes from a documented seep, so include the same paper once, with both localities.
 
-作为细胞内化能共生区室的机制实例，并注明致谢中的一号标本来自海马。
+可比较无板纲软体动物的消化腺共生与冷泉蛤的鳃共生。日本标本来自明确记录的冷泉；同文收录两处地点但只计一次。
 
-Sampling time / 采样时间：Published 30 October 2026. The inspected abstract and acknowledgements name cruises XYH01-2022-06, NORC2025-303 and KH-23-4 Leg 2, without sample depths for this paper. 2026 年 10 月 30 日发表。所查摘要和致谢提到航次 XYH01-2022-06、NORC2025-303 和 KH-23-4 第 2 航段，但没有给出本文的样品深度。
+Sampling time / 采样时间：September 2022 Haima collection from R/V Xiangyanghong 01; Japanese comparison from Hakuho Maru cruise KH-23-4 Leg 2. 2022 年 9 月向阳红 01 航次采集海马样本；日本对照标本来自白凤丸 KH-23-4 第 2 航段。
 
-Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
 
-Evidence locator / 证据位置：Publisher abstract: organelle description. Acknowledgements: Haima and Tanegashima specimens.
+Evidence locator / 证据位置：Methods, Sample collection and preservation; Results, A symbiotic architecture, Figures 1F and 2A–B and Supplementary Table 1.
 
-出版方摘要：细胞器描述。致谢：海马与种子岛标本。
+方法：标本采集与保存；结果：共生结构，图 1F、2A—B 及补表 1。
 
-[Inspected source / 核查来源](https://doi.org/10.1038/s41467-026-78965-0) · `src:gcs-shenloong-dracosphera` · Mechanistic precedent / 机制先例
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-026-78965-0_reference.pdf) · `src:gcs-shenloong-dracosphera` · Regional comparison / 区域比较
 
 ## A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species Novipirellula methanifontis sp. nov.
 
@@ -288,6 +288,42 @@ Evidence locator / 证据位置：Abstract; Introduction; Materials and Methods 
 
 Data accessions / 数据登录号：10.5281/zenodo.16920164, PRJNA1306556
 
+## Alkane-oxidizing consortia produce substantial amounts of disaccharides
+
+冷泉和热液富集群落中的烷烃氧化与二糖
+
+Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
+
+**Study scope / 研究范围**: Gas-rich sediments from sites including the Cascadia Margin, Elba, the Isis Mud Volcano and hydrothermal Guaymas Basin; analysis performed on derived mixed cultures.
+
+包括卡斯卡迪亚陆缘、厄尔巴岛、Isis 泥火山及瓜伊马斯盆地热液区等富气沉积物；实际分析对象为来源于沉积物的混合培养物。
+
+**Design / 研究设计**: Compared metabolite profiles across mixed consortia oxidizing distinct hydrocarbons and analyzed disaccharide identity using spectral evidence.
+
+比较氧化不同烃类的混合群落的代谢物图谱，以光谱证据分析二糖身份。
+
+**Finding / 发现**: Disaccharide signals exceeded half of the annotated metabolite profiles in the surveyed cultures except ISIS20. Trehalose dominated the Cascadia HR12 culture, while several other enrichments contained unidentified disaccharides.
+
+除 ISIS20 外，所查培养物的二糖信号超过已注释代谢物图谱的一半；卡斯卡迪亚 HR12 中海藻糖占优势，多个其他富集培养物含未鉴定二糖。
+
+**Citation limits / 引用边界**: Metabolite proportions from mixed enrichments are not sediment concentrations or production rates. Identity of some disaccharides and the producer of each compound remained unresolved.
+
+混合富集的代谢物比例不是沉积物浓度或生产速率；部分二糖身份及各化合物的具体产生者仍未确定。
+
+**Discussion use / 讨论用途**: Use as a mechanistic comparison for dissolved carbohydrate pools in methane seeps, separating mixed-culture evidence from field concentrations.
+
+可作为解释甲烷冷泉溶解碳水化合物库的机制对照，须区分混合培养证据和野外浓度。
+
+Sampling time / 采样时间：Multiple collections and archived enrichments from separate expeditions (Table 1). 不同航次的多个样品和已有富集培养物（表 1）。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Methods §2.1 and Table 1; Results §3.1, Figure 1.
+
+方法第 2.1 节与表 1；结果第 3.1 节，图 1。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1877669/full) · `src:fl-seep-vent-disaccharide-enrichments` · Habitat context / 生境背景
+
 ## Anaerobic oxidation of methane supports a minimal microbial community in a subsurface biofilm at Ginsburg mud volcano
 
 Ginsburg 泥火山深部生物膜的简化甲烷氧化群落
@@ -366,35 +402,35 @@ Evidence locator / 证据位置：Methods §§2.1, 2.4–2.5; Results §3.3.1 an
 
 Bolek, A., Beattie, M. N., Norooz Oliaee, J., MacLeod, R., Skeeter, J., Morse, P., Heimann, M., & Göckede, M. (2026). Application of UAV-based methods for quantifying methane point source emissions over an Arctic geological seep. *Atmospheric Measurement Techniques, 19*(12), 3983–3998. https://doi.org/10.5194/amt-19-3983-2026
 
-**Study scope / 研究范围**: A known geological methane seep on the outer Mackenzie River delta, Canada.
+**Study scope / 研究范围**: Channel Seep 2 on the outer Mackenzie River delta, Northwest Territories, Canada; a terrestrial deltaic geological methane point source.
 
-加拿大麦肯齐河三角洲外缘一处已知地质甲烷渗漏点。
+加拿大西北地区麦肯齐河三角洲外缘 Channel Seep 2，为陆地三角洲地质甲烷点源。
 
-**Design / 研究设计**: Two UAV platforms flew vertical flux-plane curtains with open-path and closed-path methane sensors.
+**Design / 研究设计**: Paired methane and wind observations from two UAV platforms and compared flux estimates using mass balance and plume-inversion approaches.
 
-两个无人机平台用开路和闭路甲烷传感器飞行垂直通量截面。
+配对两个无人机平台的甲烷及风场观测，比较质量平衡与羽流反演的通量估计。
 
-**Finding / 发现**: In July 2025 the UAVs sampled downwind concentration planes at the geological seep, as an alternative to stationary towers and small flux chambers.
+**Finding / 发现**: Four direct mass-balance estimates for the measured flight sections had central values between 10.0 and 13.5 kg CH₄ h⁻¹, with individual reported uncertainties of 5.5–8.8 kg h⁻¹.
 
-2025 年 7 月，无人机在该地质渗漏点采集下风向浓度截面，以替代固定通量塔和小面积通量箱。
+实测飞行断面的四项直接质量平衡估算中心值为 10.0—13.5 kg CH₄ h⁻¹，各自报告的不确定度为 5.5—8.8 kg h⁻¹。
 
-**Citation limits / 引用边界**: The retrieved abstract evaluates the method and does not include the quantified emission rate. It also does not establish that this delta seep is a submarine cold seep.
+**Citation limits / 引用边界**: A short atmospheric campaign at one deltaic point source. Method-specific uncertainty is substantial and neither seabed emissions nor aerobic oxidation were measured.
 
-检索到的摘要评估的是方法，没有给出量化后的排放率，也不能确定该三角洲渗漏是海底冷泉。
+单一三角洲点源的短时大气观测，方法特异的不确定度较大，未测海底排放或甲烷好氧氧化。
 
-**Discussion use / 讨论用途**: Use as an Arctic geological point-source method, and keep it distinct from submarine seep inventories.
+**Discussion use / 讨论用途**: Use as a terrestrial Arctic atmospheric-flux methods comparison only, not as evidence for methane oxidation or an underwater seep flux.
 
-作为北极地质点源的方法使用，并与海底冷泉清单区分。
+仅用作北极陆地大气通量方法对照，不作为甲烷氧化或水下冷泉通量证据。
 
-Sampling time / 采样时间：July 2025 deployment. 2025 年 7 月作业。
+Sampling time / 采样时间：July 2025 drone survey. 2025 年 7 月无人机调查。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Methods §§2.1–2.2.1; Results §3.2.1 and Figure 6.
 
-摘要：研究设计与主要发现。
+方法第 2.1—2.2.1 节；结果第 3.2.1 节和图 6。
 
-[Inspected source / 核查来源](https://doi.org/10.5194/amt-19-3983-2026) · `src:gcs-mackenzie-uav-seep-methane` · Habitat context / 生境背景
+[Inspected source / 核查来源](https://amt.copernicus.org/articles/19/3983/2026/) · `src:gcs-mackenzie-uav-seep-methane` · Habitat context / 生境背景
 
 ## Authigenic carbonates from cold seep sites in the Laptev Sea: 230Th/U chronology and insights into fluid sources
 
@@ -1242,33 +1278,35 @@ Evidence locator / 证据位置：Utrecht University repository abstract: design
 
 Schramm, J., Hong, W.-L., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A. (2026). Macrofauna associated with submarine groundwater discharge sites and a cold seep in Svalbard fjords. *Ecology and Evolution, 16*(10), Article e74597. https://doi.org/10.1002/ece3.74597
 
-**Study scope / 研究范围**: Three Svalbard fjord submarine-groundwater sites and one Svalbard shelf cold seep, at about 40–117 m.
+**Study scope / 研究范围**: Three Svalbard submarine groundwater-discharge locations in Tempelfjorden and Hornsund versus the active Hornsundbanken methane seep at 126 m water depth.
 
-三处斯瓦尔巴峡湾海底地下水排放点和一处斯瓦尔巴陆架冷泉，水深约 40–117 m。
+比较斯瓦尔巴坦普尔峡湾及霍恩松峡湾三个海底地下水排放点与水深 126 米的活跃 Hornsundbanken 甲烷冷泉。
 
-**Design / 研究设计**: Compare macrobenthos with sediment chemistry at SGD sites and at a shelf seep.
+**Design / 研究设计**: Standardized sediment-core macrobenthos counts by area and compared porewater geochemistry and faunal composition.
 
-比较地下水排放点与陆架冷泉的大型底栖动物及沉积物化学。
+按面积标准化岩芯大型底栖动物计数，并比较孔隙水地球化学及动物群落组成。
 
-**Finding / 发现**: The fjord SGD sites did not resemble the sampled cold seep: porewater methane was undetectable, free sulfide was low, and diversity and abundance were extremely low.
+**Finding / 发现**: Methane was below detection in sampled discharge-site porewaters. Macrofaunal composition separated from the seep samples in the reported ANOSIM (global R = .519, p = .0091).
 
-峡湾地下水排放点并不像所采冷泉：孔隙水测不到甲烷，游离硫化物低，多样性和丰度极低。
+所采排放点孔隙水中甲烷低于检出限；报告的 ANOSIM 显示大型底栖动物组成与冷泉样品区分（全局 R = .519，p = .0091）。
 
-**Citation limits / 引用边界**: The contrast is among the sampled sites. It does not show that future permafrost thaw will make SGD ecologically equivalent to seeps.
+**Citation limits / 引用边界**: One cruise and one reference seep, with different core collection methods; no universal inference about all groundwater discharges or microbial activity.
 
-差异限于所采站位，不能说明未来冻土融化会使地下水排放在生态上等同于冷泉。
+一次航次和一处冷泉参照，取芯方法不完全相同；不能推及全部地下水排放点或微生物活性。
 
-**Discussion use / 讨论用途**: Keep fjord groundwater discharge distinct from the shelf cold seep when discussing coastal Arctic benthos.
+**Discussion use / 讨论用途**: Use as a documented Arctic comparison where cold seepage and groundwater discharge support different macrofauna rather than treating all seep-like flow regimes as interchangeable.
 
-讨论沿岸北极底栖生物时，把峡湾地下水排放与陆架冷泉分开。
+作为具实证的北极对照，可区分冷泉与地下水排放所对应的大型底栖动物群，避免将不同渗漏流态视为等同。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：March 2023 R/V Kronprins Haakon, Arctic SGD project. 2023 年 3 月 Kronprins Haakon 号北极海底地下水排放项目航次。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods §§2.1–2.2 and Table 1; Results §§3.1–3.2, Figures 2 and 4.
 
-[Inspected source / 核查来源](https://doi.org/10.1002/ece3.74597) · `src:gcs-svalbard-fjord-sgd-macrofauna` · Habitat context / 生境背景
+方法第 2.1—2.2 节及表 1；结果第 3.1—3.2 节，图 2 和图 4。
+
+[Inspected source / 核查来源](https://onlinelibrary.wiley.com/doi/10.1002/ece3.74597?af=R) · `src:gcs-svalbard-fjord-sgd-macrofauna` · Habitat context / 生境背景
 
 ## Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung basin
 
@@ -1455,6 +1493,42 @@ Evidence locator / 证据位置：Methods, Shipboard isotope labelling experimen
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13009185) · `src:fl-costa-rica-seep-coral-carbon` · Regional comparison / 区域比较
 
 Data accessions / 数据登录号：PRJNA1085978
+
+## Potential for Manganese Oxide Driven Anaerobic Methane Oxidation in Sediments of a Seasonally Euxinic Coastal Basin
+
+格雷弗林根湖季节性硫化海水盆地的锰与甲烷氧化对照
+
+Klomp, R., Wallenius, A. J., van Helmond, N. A. G. M., Lenstra, W. K., Żygadłowska, O. M., Jetten, M. S. M., & Slomp, C. P. (2026). Potential for manganese oxide driven anaerobic methane oxidation in sediments of a seasonally euxinic coastal basin. *Estuaries and Coasts, 49*(3), Article 72. https://doi.org/10.1007/s12237-026-01685-7
+
+**Study scope / 研究范围**: Scharendijke basin in saline Lake Grevelingen, the Netherlands; a seasonally euxinic coastal comparator, not a marine cold seep.
+
+荷兰盐水格雷弗林根湖 Scharendijke 盆地；为季节性硫化海水沿岸对照，不是海洋冷泉。
+
+**Design / 研究设计**: Compared labeled methane conversion in sediment incubations from two depths under different manganese additions, with controls and sulfur chemistry.
+
+比较来自两种沉积深度的培养物在不同锰添加条件下的标记甲烷转化，并设置对照和硫地球化学分析。
+
+**Finding / 发现**: At 15–20 cm depth, the birnessite-amended sediment incubation reached a labeled-to-unlabeled CO₂ ratio of 0.056 compared with 0.015 in its control; responses with other phases were smaller.
+
+在 15—20 厘米层位，添加水钠锰矿的沉积物培养中标记与未标记 CO₂ 比值达到 0.056，对照为 0.015；其他锰矿物的响应较小。
+
+**Citation limits / 引用边界**: Manganese oxides can regenerate sulfate from reduced sulfur. The incubations cannot distinguish direct manganese coupling from cryptic sulfur cycling or quantify a field flux.
+
+锰氧化物可将还原硫再氧化为硫酸盐。培养实验不能区分直接锰耦合与隐性硫循环，也不能确定野外通量。
+
+**Discussion use / 讨论用途**: Use as a mechanistic comparator for separating manganese-linked methane oxidation from indirect sulfur recycling, not as a field seep measurement.
+
+可作区分锰相关甲烷氧化与间接硫再循环的机制对照，不是冷泉野外测量。
+
+Sampling time / 采样时间：October 2021 sampling on R/V Navicula, followed by laboratory assays. 2021 年 10 月 Navicula 号采样，之后进行实验室测定。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Materials and Methods, Sample Collection and Sediment Incubations; Results, Sediment Incubations, Figure 2D–F.
+
+材料与方法：样品采集及沉积物培养；结果：沉积物培养，图 2D—F。
+
+[Inspected source / 核查来源](https://link.springer.com/article/10.1007/s12237-026-01685-7) · `src:fl-grevelingen-manganese-methane-coastal-comparator` · Habitat context / 生境背景
 
 ## Progression of organic and inorganic matter in cold seep rocks during anaerobic oxidation of methane studied by solid-state NMR
 
@@ -2376,33 +2450,35 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 Khan, R., Bhardwaj, T., Li, C., Chakraborty, A., Seoane, J. M., Brooks, J. M., Bernard, B. B., MacDonald, A., MacAdam, N., Campbell, C., Fowler, M., & Hubert, C. R. J. (2025). Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy. *Microbiology Spectrum, 13*(10), Article e03033-24. https://doi.org/10.1128/spectrum.03033-24
 
-**Study scope / 研究范围**: Eastern Gulf of Mexico and northwest Atlantic Scotian Slope surface sediment libraries.
+**Study scope / 研究范围**: Surface sediments in the eastern Gulf of Mexico and Scotian Slope, totaling 377 sediment DNA libraries with independently assessed hydrocarbon status.
 
-东墨西哥湾与西北大西洋斯科舍陆坡的表层沉积物文库。
+墨西哥湾东部与斯科舍陆坡表层沉积物，共 377 份独立判定烃类状态的沉积物 DNA 文库。
 
-**Design / 研究设计**: Train hydrocarbon-status models on 377 bacterial 16S libraries and compare within-basin and reciprocal cross-basin predictions.
+**Design / 研究设计**: Trained classifiers on 16S community profiles, tested transfer in both directions between basins, and tested a mixed-basin training set.
 
-基于 377 个细菌 16S 文库训练油气状态模型，并比较海盆内与相互跨海盆预测。
+基于 16S 群落图谱训练分类器，双向检验盆地间迁移，并测试混合盆地训练集。
 
-**Finding / 发现**: Taxonomic predictors differed between basins; reciprocal prediction was less consistent than within-basin prediction, while combined selected features improved transfer.
+**Finding / 发现**: Scotian Slope-trained models called all Gulf of Mexico samples negative despite 93.6% apparent accuracy. In the reverse direction, the class-level model detected 30 of 31 Scotian positives but also misclassified 26 of 174 negatives.
 
-分类预测指标因海盆而异；相互跨海盆预测较海盆内不稳定，整合筛选特征改善迁移。
+斯科舍陆坡训练模型将墨西哥湾样品全判为阴性，表面准确率仍为 93.6%；反向迁移时，纲级模型识别 31 个斯科舍阳性中的 30 个，却把 174 个阴性中的 26 个误判。
 
-**Citation limits / 引用边界**: Predictive taxa do not prove hydrocarbon metabolism, and accuracy must be revalidated in SCS sampling and processing conditions.
+**Citation limits / 引用边界**: Basin protocols and the definitions of positive geochemistry differ. Random split performance on a mixture is not external validation in a third region.
 
-预测类群不能证明烃代谢，准确率须在南海采样及处理条件下重新验证。
+不同盆地的流程与地球化学阳性定义不同；混合数据随机划分的表现不是第三地区的外部验证。
 
-**Discussion use / 讨论用途**: Explain why SCS microbial indicators or classifiers need external-region validation before being generalized.
+**Discussion use / 讨论用途**: Use to justify basin-held-out validation and harmonized geochemistry before treating 16S profiles as regional seep indicators.
 
-说明南海微生物指标或分类器在推广前需要其他区域验证。
+在将 16S 图谱作为区域渗漏指标前，可引用此文说明需进行整盆地留出验证并统一地球化学判据。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：Archived sediment surveys; basin-specific source data and collection protocols are documented in Methods. 来自既往沉积物调查；各盆地的数据来源与采样方案见方法。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-04.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Materials and Methods, reciprocal testing; Results, Using models from one basin to predict hydrocarbon status in another, Figure 4B; Discussion, Model performance influenced by differences in sediment sampling.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/40833080) · `src:gcs-cross-basin-microbial-prediction` · Regional comparison / 区域比较
+材料与方法：双向迁移检验；结果：单盆地模型预测另一盆地烃类状态，图 4B；讨论：沉积物采样差异影响模型表现。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12502611/) · `src:gcs-cross-basin-microbial-prediction` · Regional comparison / 区域比较
 
 ## Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia
 

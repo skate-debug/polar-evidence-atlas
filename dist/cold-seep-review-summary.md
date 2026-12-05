@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-345 inventory DOI records; 235 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+349 inventory DOI records; 240 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 235 |
+| Curated evidence / 已建立证据档案 | 240 |
 | Awaiting source review / 待核查原文 | 0 |
 | Source text needed / 需获取支持性原文 | 40 |
-| Screened context / 已初筛背景文献 | 49 |
+| Screened context / 已初筛背景文献 | 48 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：128 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；93 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：126 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；100 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -143,8 +143,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
 - [Exploring carbon content variation in microplastics sequestrated from seawater to sediment in the Haima cold seep area.](https://doi.org/10.1016/j.jhazmat.2023.132742) (2023). Abstract read; retained as a contextual comparison. Finer study-specific findings await a dedicated extraction and evidence locator. 已阅读摘要，保留为背景比较；更细的研究发现待专门提取并记录证据位置。
   Next action: Inspect Methods and relevant results, then curate a context profile if needed.
 - [Biodiversity exploration of Formosa Ridge cold seep in the South China Sea using an eDNA metabarcoding approach.](https://doi.org/10.1016/j.marenvres.2023.106109) (2023). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
-- [A New Paralepetopsis Limpet from a South China Sea Seep Hints at a Paraphyletic Neolepetopsidae.](https://doi.org/10.6620/zs.2023.62-26) (2023). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Mercury Isotopes in Deep-Sea Epibenthic Biota Suggest Limited Hg Transfer from Photosynthetic to Chemosynthetic Food Webs.](https://doi.org/10.1021/acs.est.3c01276) (2023). Abstract read; retained as a contextual comparison. Finer study-specific findings await a dedicated extraction and evidence locator. 已阅读摘要，保留为背景比较；更细的研究发现待专门提取并记录证据位置。
   Next action: Inspect Methods and relevant results, then curate a context profile if needed.

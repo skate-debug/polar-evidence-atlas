@@ -1,8 +1,8 @@
 # South China Sea cold-seep literature: APA 7
 
-Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-03.
+Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-04.
 
-345 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 345 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+349 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 349 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -30,7 +30,7 @@ Chen, C., Liu, X., Gu, X., Qiu, J.-W., & Sun, J. (2024). Integrative taxonomy of
 
 Chen, C., Zhong, L., Wan, Z., Cheng, C., Zhou, W., & Xu, X. (2022). Geochemical characteristics of cold-seep carbonates in Shenhu area, South China Sea. *Journal of Oceanology and Limnology, 40*(3), 969–985. https://doi.org/10.1007/s00343-021-1112-z
 
-Chen, C., Zhong, Z., Qiu, J.-W., & Sun, J. (2023). A new *Paralepetopsis limpet* from a South China Sea seep hints at a paraphyletic Neolepetopsidae. *Zoological Studies, 62*, Article 26. https://doi.org/10.6620/zs.2023.62-26
+Chen, C., Zhong, Z., Qiu, J.-W., & Sun, J. (2023). A new *Paralepetopsis* limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae. *Zoological Studies, 62*, Article 26. https://doi.org/10.6620/zs.2023.62-26
 
 Chen, H., Zhao, J., Liang, Q., Li, J., Feng, J., Xiao, X., Chen, Z., Li, Y., & Xiong, Y. (2025). Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration. *Marine and Petroleum Geology, 180*, Article 107449. https://doi.org/10.1016/j.marpetgeo.2025.107449
 
@@ -59,6 +59,8 @@ Chen, Z., Ma, S., Qin, G., Qu, M., Zhang, B., & Lin, Q. (2022). Strategy of micr
 Chen, Z., Wang, L., Liu, D., & Pan, Z. (2026). Occurrence patterns, spatial heterogeneity, and compositional variation of PFASs in deep-sea cold seep sediments from the northern South China Sea. *Environmental Pollution, 403*, Article 128425. https://doi.org/10.1016/j.envpol.2026.128425
 
 Cheng, J., Hui, M., & Sha, Z. (2019). Transcriptomic analysis reveals insights into deep-sea adaptations of the dominant species, *Shinkaia crosnieri* (Crustacea: Decapoda: Anomura), inhabiting both hydrothermal vents and cold seeps. *BMC Genomics, 20*(1), Article 388. https://doi.org/10.1186/s12864-019-5753-7
+
+Cheng, J., Hui, M., Yu, M., Wang, M., & Sha, Z. (2026). Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster *Shinkaia crosnieri*. *Molecular Biology and Evolution, 43*(11), Article msag262. https://doi.org/10.1093/molbev/msag262
 
 Cong, M., Zhang, Y., Feng, X., Pang, X., Liu, Y., Zhang, X., Yang, Z., & Wang, J. (2022). Anti-inflammatory alkaloids from the cold-seep-derived fungus *Talaromyces helicus* SCSIO41311. *3 Biotech, 12*(8), Article 161. https://doi.org/10.1007/s13205-022-03237-9
 
@@ -276,6 +278,8 @@ Li, X. (2017). Taxonomic research on deep‐sea macrofauna in the South China Se
 
 Li, X., Dai, Z., Di, P., Feng, J., Tao, J., Chen, D., Li, N., & Li, Y. (2021). Distinct bottom-water bacterial communities at methane seeps with various seepage intensities in Haima, South China Sea. *Frontiers in Marine Science, 8*, Article 753952. https://doi.org/10.3389/fmars.2021.753952
 
+Li, Y., Chen, C., Liu, X., Li, M., Yan, G., Zhou, H., Wang, H., Zheng, X., He, X., Liu, S., Qiu, J.-W., Qian, P.-Y., & Sun, J. (2026). A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment. *Nature Communications*. https://doi.org/10.1038/s41467-026-78965-0
+
 Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
 
 Li, Y., Li, X., Li, X., Yang, S., Wang, B., & Li, H. (2022). Verrucosidin derivatives from the deep sea cold-seep-derived fungus *Penicillium polonicum* CS-252. *International Journal of Molecular Sciences, 23*(10), Article 5567. https://doi.org/10.3390/ijms23105567
@@ -453,6 +457,8 @@ Wan, Z., Chen, C., Liang, J., Zhang, W., Huang, W., & Su, P. (2020). Hydrochemic
 Wang, B., Du, Z., Luan, Z., Zhang, X., Wang, M., Wang, X., Lian, C., & Yan, J. (2021). Seabed features associated with cold seep activity at the Formosa Ridge, South China Sea: Integrated application of high-resolution acoustic data and photomosaic images. *Deep Sea Research Part I: Oceanographic Research Papers, 177*, Article 103622. https://doi.org/10.1016/j.dsr.2021.103622
 
 Wang, C., Jia, W., Wang, D., & Song, Z. (2017). Organic matter in surface sediments from the Gulf of Mexico and South China Sea: Compositions, distributions and sources. *Marine Pollution Bulletin, 120*(1-2), 174–183. https://doi.org/10.1016/j.marpolbul.2017.04.042
+
+Wang, C., Zheng, R., & Sun, C. (2024). Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium. *iScience, 27*(6), Article 110095. https://doi.org/10.1016/j.isci.2024.110095
 
 Wang, C., Zheng, R., & Sun, C. (2025). Deep-sea viral diversity and their role in host metabolism of complex organic matter. *Nature Communications, 16*(1), Article 10134. https://doi.org/10.1038/s41467-025-65207-y
 
@@ -669,6 +675,8 @@ Zhao, R., Yang, Y., Li, S., Chen, S., Ding, J., Wu, Y., Qu, M., & Di, Y. (2024).
 Zhao, Y., Jiang, S., Zhang, J., Guan, X.-L., Sun, B.-G., & Sun, L. (2021). A virulent *Bacillus cereus* strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture. *Virulence, 12*(1), 1362–1376. https://doi.org/10.1080/21505594.2021.1926649
 
 Zhao, Y., Xu, T., Law, Y. S., Feng, D., Li, N., Xin, R., Wang, H., Ji, F., Zhou, H., & Qiu, J.-W. (2020). Ecological characterization of cold-seep epifauna in the South China Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 163*, Article 103361. https://doi.org/10.1016/j.dsr.2020.103361
+
+Zheng, R., Wang, C., & Sun, C. (2026). Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea. *Nature Communications, 17*(1), Article 9269. https://doi.org/10.1038/s41467-026-76253-5
 
 Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow. *China Geology, 9*(3), 456–467. https://doi.org/10.31035/cg2025196
 

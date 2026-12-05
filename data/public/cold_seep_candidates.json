@@ -46,6 +46,114 @@
   ],
   "candidates": [
     {
+      "id": "seep-candidate:10-1038-s41467-026-78965-0",
+      "doi": "10.1038/s41467-026-78965-0",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment",
+      "publication_date": "2026-10-30",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yunlong Li",
+        "Chong Chen",
+        "Xu Liu",
+        "Menggong Li",
+        "Guoyong Yan",
+        "Haiyun Zhou",
+        "Hui Wang",
+        "Xiaoshan Zheng",
+        "Xing He",
+        "Shanshan Liu",
+        "Jian-Wen Qiu",
+        "Pei-Yuan Qian",
+        "Jin Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yunlong",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Chong",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Xu",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Menggong",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Guoyong",
+          "lastName": "Yan"
+        },
+        {
+          "firstName": "Haiyun",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Hui",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Xiaoshan",
+          "lastName": "Zheng"
+        },
+        {
+          "firstName": "Xing",
+          "lastName": "He"
+        },
+        {
+          "firstName": "Shanshan",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Jian-Wen",
+          "lastName": "Qiu"
+        },
+        {
+          "firstName": "Pei-Yuan",
+          "lastName": "Qian"
+        },
+        {
+          "firstName": "Jin",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "Nature Communications",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1038/s41467-026-78965-0",
+      "compartments": [
+        "symbiosis",
+        "sediment"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "haima",
+        "comparative",
+        "japan-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T04:22:38.825152+00:00",
+      "last_seen_at": "2026-12-05T04:22:38.825152+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-marenvres-2026-108507",
       "doi": "10.1016/j.marenvres.2026.108507",
       "collection": "scs-cold-seeps",
@@ -276,6 +384,73 @@
       "discovery_source": "Primary-source citation and Methods follow-up",
       "first_discovered_at": "2026-11-05T06:05:55.556307+00:00",
       "last_seen_at": "2026-11-05T06:05:55.556307+00:00"
+    },
+    {
+      "id": "seep-candidate:10-1093-molbev-msag262",
+      "doi": "10.1093/molbev/msag262",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster Shinkaia crosnieri",
+      "publication_date": "2026-10-21",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Jiao Cheng",
+        "Min Hui",
+        "Mengjun Yu",
+        "Minxiao Wang",
+        "Zhongli Sha"
+      ],
+      "author_records": [
+        {
+          "firstName": "Jiao",
+          "lastName": "Cheng"
+        },
+        {
+          "firstName": "Min",
+          "lastName": "Hui"
+        },
+        {
+          "firstName": "Mengjun",
+          "lastName": "Yu"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Zhongli",
+          "lastName": "Sha"
+        }
+      ],
+      "journal": "Molecular Biology and Evolution",
+      "volume": "43",
+      "issue": "11",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1093/molbev/msag262",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community",
+        "genomes"
+      ],
+      "sites": [
+        "site-f",
+        "comparative"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T04:22:38.825152+00:00",
+      "last_seen_at": "2026-12-05T04:22:38.825152+00:00"
     },
     {
       "id": "seep-candidate:10-3390-jmse14201914",
@@ -2555,6 +2730,64 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1038-s41467-026-76253-5",
+      "doi": "10.1038/s41467-026-76253-5",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea",
+      "publication_date": "2026-07-31",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Rikuan Zheng",
+        "Chong Wang",
+        "Chaomin Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Rikuan",
+          "lastName": "Zheng"
+        },
+        {
+          "firstName": "Chong",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Chaomin",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "Nature Communications",
+      "volume": "17",
+      "issue": "1",
+      "pages": "",
+      "pmid": "42669679",
+      "pmcid": "PMC13526803",
+      "url": "https://doi.org/10.1038/s41467-026-76253-5",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "carbon",
+        "cultivation",
+        "genomes"
+      ],
+      "sites": [
+        "site-f",
+        "haima",
+        "comparative"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T04:22:38.825152+00:00",
+      "last_seen_at": "2026-12-05T04:22:38.825152+00:00"
     },
     {
       "id": "seep-candidate:10-1029-2026gc013027",
@@ -18417,6 +18650,62 @@
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
     },
     {
+      "id": "seep-candidate:10-1016-j-isci-2024-110095",
+      "doi": "10.1016/j.isci.2024.110095",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium",
+      "publication_date": "2024-05-23",
+      "publication_date_precision": "day",
+      "year": 2024,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Chong Wang",
+        "Rikuan Zheng",
+        "Chaomin Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Chong",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Rikuan",
+          "lastName": "Zheng"
+        },
+        {
+          "firstName": "Chaomin",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "iScience",
+      "volume": "27",
+      "issue": "6",
+      "pages": "110095",
+      "pmid": "38947506",
+      "pmcid": "PMC11214288",
+      "url": "https://doi.org/10.1016/j.isci.2024.110095",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "sulfur",
+        "community",
+        "cultivation"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T04:22:38.825152+00:00",
+      "last_seen_at": "2026-12-05T04:22:38.825152+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-scitotenv-2024-173072",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -23213,67 +23502,27 @@
       "status": "candidate",
       "title": "A New Paralepetopsis Limpet from a South China Sea Seep Hints at a Paraphyletic Neolepetopsidae.",
       "authors": [
-        "Chen C",
-        "Zhong Z",
-        "Qiu JW",
-        "Sun J"
+        "Chong Chen",
+        "Zhaoyan Zhong",
+        "Jian-Wen Qiu",
+        "Jin Sun"
       ],
       "author_records": [
         {
-          "fullName": "Chen C",
-          "lastName": "Chen",
           "firstName": "Chong",
-          "initials": "C",
-          "authorId": {
-            "type": "ORCID",
-            "value": "0000-0002-5035-4021"
-          },
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "X-STAR, Japan Agency for Marine-Earth Science and Technology (JAMSTEC), 2-15 Natsushima, Yokosuka 237-0061, Japan. E-mail: cchen@jamstec.go.jp (Chen)."
-              }
-            ]
-          }
+          "lastName": "Chen"
         },
         {
-          "fullName": "Zhong Z",
-          "lastName": "Zhong",
           "firstName": "Zhaoyan",
-          "initials": "Z",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Institute of Evolution & Marine Biodiversity, Ocean University of China, Qingdao 266003, China. E-mail: zhongzhaoyan@stu.ouc.edu.cn (Zhong); qiujw@hkbu.edu.hk (Qiu)."
-              }
-            ]
-          }
+          "lastName": "Zhong"
         },
         {
-          "fullName": "Qiu JW",
-          "lastName": "Qiu",
           "firstName": "Jian-Wen",
-          "initials": "JW",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Department of Biology and Hong Kong Branch of the Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Hong Kong Baptist University, 224 Waterloo Road, Hong Kong. E-mail: jin_sun@ouc.edu.cn (Sun)."
-              }
-            ]
-          }
+          "lastName": "Qiu"
         },
         {
-          "fullName": "Sun J",
-          "lastName": "Sun",
           "firstName": "Jin",
-          "initials": "J",
-          "authorAffiliationDetailsList": {
-            "authorAffiliation": [
-              {
-                "affiliation": "Institute of Evolution & Marine Biodiversity, Ocean University of China, Qingdao 266003, China. E-mail: zhongzhaoyan@stu.ouc.edu.cn (Zhong); qiujw@hkbu.edu.hk (Qiu)."
-              }
-            ]
-          }
+          "lastName": "Sun"
         }
       ],
       "journal": "Zoological studies",
@@ -23286,16 +23535,17 @@
       "pmid": "37533558",
       "pmcid": "PMC10390325",
       "url": "https://doi.org/10.6620/zs.2023.62-26",
-      "compartments": [],
+      "compartments": [
+        "interface"
+      ],
       "topics": [
-        "methane",
-        "cultivation"
+        "community"
       ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_haima"
       ],

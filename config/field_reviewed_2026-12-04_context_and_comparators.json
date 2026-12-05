@@ -1,0 +1,124 @@
+{
+  "reviewed_at": "2026-12-04",
+  "papers": [
+    {
+      "doi": "10.1007/s00248-026-02820-4",
+      "slug": "king-george-island-fairy-shrimp-gut-compartments",
+      "title_zh": "乔治王岛南极仙女虾肠道组织与内容物微生物组",
+      "fields": ["antarctic-prokaryotes","polar-eukaryotes"],
+      "domains": ["Antarctic prokaryotes","Polar eukaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:king-george-island"],
+      "habitats": ["habitat:lake"],
+      "methods": ["method:amplicon-sequencing","method:microscopy"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00248-026-02820-4",
+      "type": ["Freshwater host gut microcompartment comparison","淡水宿主肠道微区比较"],
+      "scope": ["Eight freshwater pond sites near Admiralty and King George bays; seven ponds contributed the bacterial gut comparison.","阿德默勒尔蒂湾及乔治王湾附近八处淡水池站点，其中七处进入肠道细菌对比。"],
+      "time": ["Austral summer 2021/2022 field collections.","2021/2022 年南半球夏季野外采样。"],
+      "design": ["Compared pooled site-level gut contents and cleaned tracts of Branchinecta gaini using bacterial and eukaryotic markers and microscopy.","以细菌、真核标记及显微观测比较按站汇集的 Branchinecta gaini 肠内容物与清洗肠道组织。"],
+      "use": ["Use for separating feeding-associated material from microbes associated with a gut tract, especially when fish or invertebrate diets are inferred from marker data.","可用于区分摄食相关物质与肠道组织相关微生物，尤其适用于以标记数据推断鱼类或无脊椎动物食谱时。"],
+      "limit": ["Pooling prevents individual-level inference, and dispersion differed between groups. Marker detection alone cannot establish active colonization or ingestion of a specific taxon.","混合样不能推断个体差异，两组离散度也不同；标记检出不能单独证实活体定殖或摄食特定类群。"],
+      "findings": [
+        {"id":"gut-content-versus-tissue-composition","object":"method:amplicon-sequencing","evidence":"inferred","statement":["The reported PERMANOVA assigned R² = .57 to gut compartment in pooled bacterial profiles (p = .001), but dispersion also differed, so separation cannot be attributed entirely to shifts in group centroids.","汇集细菌图谱的 PERMANOVA 报告肠道区室的 R² = .57（p = .001），但离散度也不同，不能将分离完全归因于组质心变化。"],"basis":["Bray–Curtis multivariate comparison and PERMDISP on compartment-level profiles.","区室图谱的 Bray–Curtis 多变量比较与离散度检验。"],"locator":["Materials and Methods, Study Sites and Molecular Analyses; Results, Gut content Composition and Figure 4B.","材料与方法：研究站点与分子分析；结果：肠内容物组成，图 4B。"]}
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1921961",
+      "slug": "western-dronning-maud-nunatak-cultural-diversity",
+      "title_zh": "南极西部毛德皇后地冰面孤峰的培养微生物多样性",
+      "fields": ["antarctic-prokaryotes","polar-eukaryotes"],
+      "domains": ["Antarctic prokaryotes","Polar eukaryotes"],
+      "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"],
+      "habitats": ["habitat:polar-soil"],
+      "methods": ["method:cultivation","method:phylogenetics"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13736047/",
+      "type": ["Culturable soil microorganisms across exposed rock terrain","裸露岩石地带的土壤可培养微生物调查"],
+      "scope": ["Ice-free soils at nine isolated nunataks in western Dronning Maud Land and a rookery comparison.","毛德皇后地西部九处孤立冰面孤峰的无冰土壤，以及企鹅繁殖地对照。"],
+      "time": ["Field samples linked to previous site soil chemistry; the reported comparisons concern isolate recovery.","野外样与既往站点土壤化学数据关联；报告的站位比较针对回收分离株。"],
+      "design": ["Identified cultured bacterial and fungal isolates and compared recovered richness among sites.","鉴定培养获得的细菌及真菌分离株，比较各站回收丰富度。"],
+      "use": ["Use for a culture-dependent view of Antarctic nunatak heterogeneity, alongside distinct environmental DNA surveys.","可作为南极孤峰异质性的培养依赖证据，并与环境 DNA 调查相区分。"],
+      "limit": ["Recovered taxa are selected by culturability and sampling effort; these counts do not estimate total soil species richness or mechanisms of adaptation.","回收类群受可培养性与采样强度筛选；该计数不估计全部土壤物种丰富度，也不能验证适应机制。"],
+      "findings": [
+        {"id":"culture-dependent-site-richness","object":"habitat:polar-soil","evidence":"reported","statement":["Among the cultured bacteria identified with 16S markers, Schumacherfjellet yielded 10 species assignments, while Valterkulten and Vassdalen yielded six each.","经 16S 标记鉴定的培养细菌中，Schumacherfjellet 获得 10 个物种归属，Valterkulten 与 Vassdalen 各为 6 个。"],"basis":["Species assignments for cultured isolates, not whole-community richness.","培养分离株的物种归属，并非整个群落丰富度。"],"locator":["Methods §§2.1–2.3; Results §3.5, Table 2 and Figure 8.","方法第 2.1—2.3 节；结果第 3.5 节，表 2 与图 8。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-77979-y",
+      "slug": "vincennes-bay-polynya-wave-breakup",
+      "title_zh": "文森斯湾冰间湖局地风浪与海冰破裂",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"],
+      "habitats": ["habitat:coastal-polynya","habitat:sea-ice"],
+      "methods": ["method:in-situ-monitoring","method:remote-sensing"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13720198/",
+      "type": ["Wave–ice buoy observations and wave hindcast","海冰波浪浮标观测及波浪后报"],
+      "scope": ["Vincennes Bay coastal polynya near Casey Station, East Antarctica.","东南极凯西站附近的文森斯湾沿岸冰间湖。"],
+      "time": ["2021, 2022, 2024 and 2025 field campaigns; separate April–October hindcast for 2003–2022.","2021、2022、2024 和 2025 年野外观测；另对 2003—2022 年 4—10 月开展后报。"],
+      "design": ["Compared drift-buoy wave observations to wind-fetch simulations and remotely sensed ice cover.","将漂流浮标波浪观测与风区长度模拟及遥感海冰覆盖相比较。"],
+      "use": ["Use for separating local wave exposure and ice breakup from distant swell effects when positioning coastal sea-ice samplings.","在安排沿岸海冰采样时，可用于区分局地风浪及冰体破碎与远处涌浪影响。"],
+      "limit": ["The climatological wave maxima and breakup potential are estimates for one polynya; neither proves that all modeled breakups occurred or that biology responded.","气候尺度波高极值及破裂潜势是针对一个冰间湖的估计；不证明所有模型破裂均实际发生，也不证明生物响应。"],
+      "findings": [
+        {"id":"fetch-limited-polynya-wave-exposure","object":"habitat:coastal-polynya","evidence":"modeled","statement":["The median of the estimated largest daily significant wave height was 1.07 m, and the 95th percentile was 2.02 m. The largest estimated values tended to occur on the northwestern boundary under prevailing winds.","估算的日最大有效波高中位数为 1.07 米，95 分位数为 2.02 米；盛行风下估算的高值多出现在冰间湖西北边界。"],"basis":["Fetch-limited wave estimates constrained by the buoy comparison; these distribution values are not direct wave-height observations.","以浮标对照约束的有限风区波浪估计；这些分布值不是直接波高观测。"],"locator":["Methods, In situ experiments and Wave-induced sea ice break-up; Results, Wave-induced break-up, Figure 7.","方法：原位观测及风浪致海冰破裂；结果：风浪致破裂，图 7。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-026-06683-9",
+      "slug": "pan-arctic-sar-drift-chinare-buoys",
+      "title_zh": "泛北极 400 米网格海冰漂移数据与中国北极航次浮标验证",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:arctic-ocean"],
+      "habitats": ["habitat:sea-ice"],
+      "methods": ["method:remote-sensing","method:in-situ-monitoring"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-06683-9",
+      "type": ["Satellite drift data descriptor with field validation","卫星漂移数据集及野外验证说明"],
+      "scope": ["Pan-Arctic sea-ice motion products with buoy comparisons including MOSAiC and the 7th, 9th and 12th Chinese National Arctic Research Expeditions.","泛北极海冰运动产品；浮标对照包括 MOSAiC 及中国第七、九、十二次北极科学考察。"],
+      "time": ["Product and archived buoy coverage 2017–2021.","产品及归档浮标覆盖 2017—2021 年。"],
+      "design": ["Derived sea-ice motion vectors from sequential Sentinel-1 synthetic aperture radar scenes and compared matched trajectories with GPS buoy motion.","根据连续 Sentinel-1 合成孔径雷达影像推导海冰运动向量，并与匹配的 GPS 浮标轨迹比较。"],
+      "use": ["Use to contextualize drift history and spatial nonindependence of nearby stations along Arctic cruises, including Chinese Arctic expeditions.","可用于解释北极航次（含中国北极科学考察）中漂流轨迹与邻近站位的空间非独立性。"],
+      "limit": ["The 400 m grid is a derived product, not a direct observation in every cell. Many matchups on one buoy trajectory are not independent cruises.","400 米网格为推导产品，并非逐格直接观测；同一浮标轨迹上的多次匹配不是独立航次。"],
+      "expedition_ids": ["expedition:mosaic-2019-2020","expedition:chinare7-2016","expedition:chinare9-2018"],
+      "findings": [
+        {"id":"chinese-expedition-ice-drift-validation","object":"habitat:sea-ice","evidence":"reported","statement":["The archive contains more than 350,000 distinct motion products; the validation used 139,492 spatially and temporally matched satellite–buoy pairs from several observing programs.","归档含超过 35 万个运动产品；验证使用来自多个观测计划的 139,492 个时空匹配卫星—浮标样对。"],"basis":["Article-reported product counts and buoy matchup records, not counts of independent buoys.","正文报告的产品及浮标匹配计数，而非独立浮标数量。"],"locator":["Methods, SAR data processing; Data Records; Technical Validation, Comparison to Arctic drifting buoys, Figure 6 and Table 5.","方法：SAR 数据处理；数据记录；技术验证：与北极漂流浮标对照，图 6 和表 5。"]}
+      ]
+    },
+    {
+      "doi": "10.1007/s12237-026-01685-7",
+      "slug": "grevelingen-manganese-methane-coastal-comparator",
+      "title_zh": "格雷弗林根湖季节性硫化海水盆地的锰与甲烷氧化对照",
+      "collection": "global-cold-seeps",
+      "fields": ["global-cold-seeps"],
+      "domains": ["Cold-seep prokaryotes","Cold-seep biogeochemistry"],
+      "poles": [],
+      "regions": ["region:global-seeps"],
+      "sites": ["global-comparison"],
+      "compartments": ["sediment"],
+      "topics": ["methane","geochemistry","sulfur"],
+      "habitats": ["habitat:marine-sediment"],
+      "methods": ["method:isotope-rate-assay","method:laboratory-incubation","method:geochemistry"],
+      "access": "publisher_full_text_extracts",
+      "comparison_role": "contextual_habitat",
+      "evidence_url": "https://link.springer.com/article/10.1007/s12237-026-01685-7",
+      "type": ["Coastal nonseep sediment isotope incubation","沿岸非冷泉沉积物同位素培养"],
+      "scope": ["Scharendijke basin in saline Lake Grevelingen, the Netherlands; a seasonally euxinic coastal comparator, not a marine cold seep.","荷兰盐水格雷弗林根湖 Scharendijke 盆地；为季节性硫化海水沿岸对照，不是海洋冷泉。"],
+      "time": ["October 2021 sampling on R/V Navicula, followed by laboratory assays.","2021 年 10 月 Navicula 号采样，之后进行实验室测定。"],
+      "design": ["Compared labeled methane conversion in sediment incubations from two depths under different manganese additions, with controls and sulfur chemistry.","比较来自两种沉积深度的培养物在不同锰添加条件下的标记甲烷转化，并设置对照和硫地球化学分析。"],
+      "use": ["Use as a mechanistic comparator for separating manganese-linked methane oxidation from indirect sulfur recycling, not as a field seep measurement.","可作区分锰相关甲烷氧化与间接硫再循环的机制对照，不是冷泉野外测量。"],
+      "limit": ["Manganese oxides can regenerate sulfate from reduced sulfur. The incubations cannot distinguish direct manganese coupling from cryptic sulfur cycling or quantify a field flux.","锰氧化物可将还原硫再氧化为硫酸盐。培养实验不能区分直接锰耦合与隐性硫循环，也不能确定野外通量。"],
+      "findings": [
+        {"id":"deep-incubation-birnessite-labeling","object":"process:anaerobic-methane-oxidation","evidence":"reported","statement":["At 15–20 cm depth, the birnessite-amended sediment incubation reached a labeled-to-unlabeled CO₂ ratio of 0.056 compared with 0.015 in its control; responses with other phases were smaller.","在 15—20 厘米层位，添加水钠锰矿的沉积物培养中标记与未标记 CO₂ 比值达到 0.056，对照为 0.015；其他锰矿物的响应较小。"],"basis":["Laboratory isotope response in one sediment setting, not a demonstrated terminal electron-acceptor assignment.","单一沉积环境中的实验室同位素响应，不能确认直接末端电子受体。"],"locator":["Materials and Methods, Sample Collection and Sediment Incubations; Results, Sediment Incubations, Figure 2D–F.","材料与方法：样品采集及沉积物培养；结果：沉积物培养，图 2D—F。"]}
+      ]
+    }
+  ],
+  "holds": [
+    {"doi":"10.1016/j.apor.2026.105339","decision":"needs_full_text","reason":["The publisher lists the Haima study and its abstract, but the Methods, Results and relevant figures could not be retrieved for review.","出版方列出海马研究及摘要，但尚无法取得方法、结果及相关图表供核查。"],"evidence_url":"https://www.sciencedirect.com/science/article/pii/S0141118726004207"}
+  ]
+}

@@ -397,6 +397,25 @@
     "description": "Supraglacial snow and ice exposed to light."
   },
   {
+    "id": "habitat:cryoconite-hole",
+    "type": "Habitat",
+    "label": "Cryoconite hole",
+    "description": "Melt depression on glacier ice where dark mineral and organic sediment accumulates.",
+    "parent": "habitat:ice-cap-surface"
+  },
+  {
+    "id": "habitat:polar-snowpack",
+    "type": "Habitat",
+    "label": "Polar snowpack",
+    "description": "Seasonal or perennial polar snow, distinct from solid glacial or sea ice."
+  },
+  {
+    "id": "region:labrador-sea",
+    "type": "Region",
+    "label": "Labrador Sea",
+    "description": "Subpolar northwest Atlantic basin between Labrador and Greenland."
+  },
+  {
     "id": "habitat:marine-sediment",
     "type": "Habitat",
     "label": "Marine sediment",

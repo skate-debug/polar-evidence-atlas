@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:42:48.873699+00:00",
+  "generated_at": "2026-12-05T04:30:03.171597+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -1200,6 +1200,47 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-3389-fmicb-2026-1877669",
+      "doi": "10.3389/fmicb.2026.1877669",
+      "title": "Alkane-oxidizing consortia produce substantial amounts of disaccharides",
+      "publication_date": "2026-09-09",
+      "year": 2026,
+      "authors": [
+        "Stian Torset",
+        "Lennart Stock",
+        "Marcus Elvert",
+        "Manuel Liebeke",
+        "Gunter Wegener"
+      ],
+      "journal": "Frontiers in Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmicb.2026.1877669",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "carbon",
+        "methane",
+        "cultivation"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T04:22:38.963044+00:00",
+      "last_seen_at": "2026-12-05T04:22:38.963044+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -5683,6 +5724,48 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1007-s12237-026-01685-7",
+      "doi": "10.1007/s12237-026-01685-7",
+      "title": "Potential for Manganese Oxide Driven Anaerobic Methane Oxidation in Sediments of a Seasonally Euxinic Coastal Basin",
+      "publication_date": "2026-03-16",
+      "year": 2026,
+      "authors": [
+        "Robin Klomp",
+        "Anna J. Wallenius",
+        "Niels A. G. M. van Helmond",
+        "Wytze K. Lenstra",
+        "Olga M. Żygadłowska",
+        "Mike S. M. Jetten",
+        "Caroline P. Slomp"
+      ],
+      "journal": "Estuaries and Coasts",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1007/s12237-026-01685-7",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T04:30:03.171597+00:00",
+      "last_seen_at": "2026-12-05T04:30:03.171597+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {

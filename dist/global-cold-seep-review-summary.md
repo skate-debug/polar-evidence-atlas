@@ -1,16 +1,16 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 518 active DOI records; 168 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 520 active DOI records; 170 persistent curated comparisons; 22 archived records.
 
-Access: 89 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 64 inspected full-text passages. / 核查材料：89 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，64 篇已核查相关全文段落。
+Access: 86 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 69 inspected full-text passages. / 核查材料：86 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，69 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 307 |
-| curated | 148 |
-| excluded | 8 |
+| awaiting_source_review | 305 |
+| curated | 150 |
+| excluded | 10 |
 | version_check | 55 |
 
 ## Remaining candidates / 待核查候选
@@ -31,8 +31,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Tracing paleo methane seepage activities using lipid biomarkers in methane seep sediments of the Krishna Godavari Basin, Bay of Bengal](https://doi.org/10.1016/j.marger.2026.207766) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea.](https://doi.org/10.1038/s41467-026-76253-5) (2026; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea.](https://doi.org/10.1038/s41467-026-76253-5) (2026; excluded). The sampled cold seeps are Site F and Haima in the South China Sea. The other habitats are hydrothermal vents and a seamount, not independent external seep systems. 所采冷泉为南海的 F 站及海马；其他生境为热液区与海山，并非独立的外部冷泉。
+  Next action: Use the same full-text profile in the South China Sea collection; not an external comparison.
 - [Compositional Heterogeneity Structures Microbial Microhabitats across Distinct Mineral Substrates](https://doi.org/10.64898/2026.07.31.742068) (2026; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Late-stage evolution of the Crotone Mud Volcano and implications for mud volcanism in the Calabrian Accretionary Prism](https://doi.org/10.21203/rs.3.rs-10392540/v1) (2026; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
@@ -221,8 +221,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Exploring the depths: Metagenomic profiling of cold seep bacterial communities and isolation of hydrocarbon-degrading microbes from the Cauvery-Mannar basin](https://doi.org/10.1016/j.rsma.2024.103440) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium.](https://doi.org/10.1016/j.isci.2024.110095) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
+- [Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium.](https://doi.org/10.1016/j.isci.2024.110095) (2024; excluded). The study's seep sediment and in situ comparison are from the South China Sea; the remote sediment is not a comparison seep from another region. 研究中的冷泉沉积物及原位对比来自南海；远离渗漏的沉积物并非其他地区的对照冷泉。
+  Next action: Use the same full-text profile in the South China Sea collection; not an external comparison.
 - [Evolutionary ecology of denitrifying methanotrophic NC10 bacteria in the deep-sea biosphere.](https://doi.org/10.1111/mec.17372) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Lateral migration of methane at a cold seep: Evidence from U–Th dating of methane-derived authigenic carbonate in the Middle Okinawa Trough](https://doi.org/10.1016/j.marpetgeo.2024.106778) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。

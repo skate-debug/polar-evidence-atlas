@@ -479,6 +479,24 @@
       "schema:description": "Supraglacial snow and ice exposed to light."
     },
     {
+      "@id": "habitat:cryoconite-hole",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Cryoconite hole",
+      "schema:description": "Melt depression on glacier ice where dark mineral and organic sediment accumulates."
+    },
+    {
+      "@id": "habitat:polar-snowpack",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Polar snowpack",
+      "schema:description": "Seasonal or perennial polar snow, distinct from solid glacial or sea ice."
+    },
+    {
+      "@id": "region:labrador-sea",
+      "@type": "pkg:Region",
+      "rdfs:label": "Labrador Sea",
+      "schema:description": "Subpolar northwest Atlantic basin between Labrador and Greenland."
+    },
+    {
       "@id": "habitat:marine-sediment",
       "@type": "pkg:Habitat",
       "rdfs:label": "Marine sediment",
@@ -4116,14 +4134,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.marpolbul.2026.119308"
     },
     {
-      "@id": "src:scs-haima-methane-water-porewater",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Distribution and potential drivers of methane emissions from deep-sea environments in Haima cold seep areas",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.3389/fmars.2025.1714180",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1714180"
-    },
-    {
       "@id": "src:scs-haima-photoacoustic-methane-sensor",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "In Situ High-Precision Measurement of Deep-Sea Dissolved Methane by Quartz-Enhanced Photoacoustic and Light-Induced Thermoelastic Spectroscopy",
@@ -4266,14 +4276,6 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.1063/5.0298170",
       "schema:sameAs": "https://doi.org/10.1063/5.0298170"
-    },
-    {
-      "@id": "src:scs-hydrate-fluid-self-sealing-model",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Quantifying Thermo‐Fluid‐Chemical Coupling: Advection Governs Multi‐Phase Zonation and Self‐Sealing in a Hydrate‐Cold Seep System",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.1029/2026gc013027",
-      "schema:sameAs": "https://doi.org/10.1029/2026gc013027"
     },
     {
       "@id": "src:scs-scs-hydrate-seep-system-review",
@@ -4450,14 +4452,6 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.3390/jof11120878",
       "schema:sameAs": "https://doi.org/10.3390/jof11120878"
-    },
-    {
-      "@id": "src:gcs-cross-basin-microbial-prediction",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.1128/spectrum.03033-24",
-      "schema:sameAs": "https://doi.org/10.1128/spectrum.03033-24"
     },
     {
       "@id": "src:gcs-okinawa-anme-iron-gradients",
@@ -4996,14 +4990,6 @@
       "schema:sameAs": "https://doi.org/10.1007/s11802-026-6261-4"
     },
     {
-      "@id": "src:gcs-svalbard-fjord-sgd-macrofauna",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Macrofauna Associated With Submarine Groundwater Discharge Sites and a Cold Seep in Svalbard Fjords",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.1002/ece3.74597",
-      "schema:sameAs": "https://doi.org/10.1002/ece3.74597"
-    },
-    {
       "@id": "src:gcs-saglek-seep-corals",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the Northeast Saglek Bank cold-water coral hotspot, Eastern Canadian Arctic",
@@ -5114,14 +5100,6 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.1016/j.marchem.2025.104570",
       "schema:sameAs": "https://doi.org/10.1016/j.marchem.2025.104570"
-    },
-    {
-      "@id": "src:gcs-mackenzie-uav-seep-methane",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Application of UAV-based methods for quantifying methane point source emissions over an Arctic geological seep",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.5194/amt-19-3983-2026",
-      "schema:sameAs": "https://doi.org/10.5194/amt-19-3983-2026"
     },
     {
       "@id": "src:gcs-prins-karls-forland-oil-seep",
@@ -5466,14 +5444,6 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.1111/mec.70190",
       "schema:sameAs": "https://doi.org/10.1111/mec.70190"
-    },
-    {
-      "@id": "src:gcs-shenloong-dracosphera",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.1038/s41467-026-78965-0",
-      "schema:sameAs": "https://doi.org/10.1038/s41467-026-78965-0"
     },
     {
       "@id": "src:gcs-carbonate-episodic-seepage-redox",
@@ -7530,6 +7500,238 @@
       "schema:datePublished": 2023,
       "schema:identifier": "10.3389/fmars.2023.1269197",
       "schema:sameAs": "https://doi.org/10.3389/fmars.2023.1269197"
+    },
+    {
+      "@id": "src:fl-mosaic-polar-night-under-ice-zooplankton",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Under-ice habitat enables survival of Arctic zooplankton during the polar night",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41559-026-03220-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41559-026-03220-0"
+    },
+    {
+      "@id": "src:fl-weddell-deep-water-dissolved-organics",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Conserved molecular properties of dissolved organic matter during Weddell Sea Deep Water formation",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-79040-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-79040-4"
+    },
+    {
+      "@id": "src:fl-svalbard-soil-moisture-by-layer",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Differential effects of moisture on surface versus mineral soil microbial communities in the High-Arctic",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag126",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag126"
+    },
+    {
+      "@id": "src:fl-bratina-mat-desiccation-shading",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Desiccation, but not shading, substantially shifts the microbial community composition of benthic microbial mats in meltwater ponds near Bratina Island, Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag069",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag069"
+    },
+    {
+      "@id": "src:fl-fildes-red-green-snow-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Unveiling microbial communities and biogeochemical cycles in Antarctic colored snow",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s12866-026-05306-y",
+      "schema:sameAs": "https://doi.org/10.1186/s12866-026-05306-y"
+    },
+    {
+      "@id": "src:fl-canada-glacier-cryoconite-nutrient-microcosms",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of Nutrient Limitation on Antarctic Microbial Community Diversity, Composition, and Interactions: A Cryoconite Microcosm Study",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/microorganisms14081807",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms14081807"
+    },
+    {
+      "@id": "src:fl-labrador-gateway-sea-ice-sedimentary-dna",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Changing sea ice cover led to marine biodiversity shifts in the Late Quaternary",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s43247-026-03696-5",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-026-03696-5"
+    },
+    {
+      "@id": "src:fl-oden-north-greenland-meltwater-methane-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Thermogenic methane beneath the North Greenland Ice Sheet revealed by isotopic and geological evidence",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-75951-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-75951-4"
+    },
+    {
+      "@id": "src:fl-resice-harmonized-bipolar-ice-core-data",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Reusability-targeted enrichment of sea ice core data",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41597-025-04665-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-025-04665-x"
+    },
+    {
+      "@id": "src:fl-east-antarctic-granular-sea-ice-connectivity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Percolation threshold for vertical fluid flow through granular sea ice",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-41706-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-41706-w"
+    },
+    {
+      "@id": "src:fl-mosaic-snow-sea-ice-recrystallization",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The contribution of sea-ice recrystallization to the Arctic snowpack",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-68762-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-68762-0"
+    },
+    {
+      "@id": "src:fl-larsen-c-iron-rich-sediment-microbiota",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Novel Antarctic chemolithotroph drives iron biomineralization",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s40168-026-02536-0",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-026-02536-0"
+    },
+    {
+      "@id": "src:fl-weddell-isopods-sea-ice-and-current",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1098/rsbl.2026.0309",
+      "schema:sameAs": "https://doi.org/10.1098/rsbl.2026.0309"
+    },
+    {
+      "@id": "src:fl-site-f-laminarin-utilizing-sediment-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-76253-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-76253-5"
+    },
+    {
+      "@id": "src:fl-formosa-ridge-squat-lobster-epibionts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster Shinkaia crosnieri",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/molbev/msag262",
+      "schema:sameAs": "https://doi.org/10.1093/molbev/msag262"
+    },
+    {
+      "@id": "src:fl-site-f-sediment-sulfate-reducers-expression",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1016/j.isci.2024.110095",
+      "schema:sameAs": "https://doi.org/10.1016/j.isci.2024.110095"
+    },
+    {
+      "@id": "src:fl-haima-paralepetopsis-clam-shells",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A new Paralepetopsis limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.6620/zs.2023.62-26",
+      "schema:sameAs": "https://doi.org/10.6620/zs.2023.62-26"
+    },
+    {
+      "@id": "src:fl-seep-vent-disaccharide-enrichments",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Alkane-oxidizing consortia produce substantial amounts of disaccharides",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1877669",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1877669"
+    },
+    {
+      "@id": "src:gcs-shenloong-dracosphera",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-78965-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-78965-0"
+    },
+    {
+      "@id": "src:scs-haima-methane-water-porewater",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distribution and potential drivers of methane emissions from deep-sea environments in Haima cold seep areas",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2025.1714180",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1714180"
+    },
+    {
+      "@id": "src:scs-hydrate-fluid-self-sealing-model",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Quantifying Thermo‐Fluid‐Chemical Coupling: Advection Governs Multi‐Phase Zonation and Self‐Sealing in a Hydrate‐Cold Seep System",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1029/2026gc013027",
+      "schema:sameAs": "https://doi.org/10.1029/2026gc013027"
+    },
+    {
+      "@id": "src:gcs-cross-basin-microbial-prediction",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/spectrum.03033-24",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.03033-24"
+    },
+    {
+      "@id": "src:gcs-svalbard-fjord-sgd-macrofauna",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Macrofauna Associated With Submarine Groundwater Discharge Sites and a Cold Seep in Svalbard Fjords",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1002/ece3.74597",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.74597"
+    },
+    {
+      "@id": "src:fl-king-george-island-fairy-shrimp-gut-compartments",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gut Microbiota and Feeding Patterns of the Antarctic Fairy Shrimp (Branchinecta gaini Daday, 1910): A Metabarcoding Perspective",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s00248-026-02820-4",
+      "schema:sameAs": "https://doi.org/10.1007/s00248-026-02820-4"
+    },
+    {
+      "@id": "src:fl-western-dronning-maud-nunatak-cultural-diversity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial diversity and adaptation Strategies in the nunataks of Western Dronning Maud Land, Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1921961",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1921961"
+    },
+    {
+      "@id": "src:fl-vincennes-bay-polynya-wave-breakup",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Inside-outward breakup of sea ice by locally generated waves in the Vincennes Bay Polynya",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-77979-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-77979-y"
+    },
+    {
+      "@id": "src:fl-pan-arctic-sar-drift-chinare-buoys",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pan-Arctic sea ice drift data at 400 m grids based on spaceborne SAR",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41597-026-06683-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-026-06683-9"
+    },
+    {
+      "@id": "src:fl-grevelingen-manganese-methane-coastal-comparator",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Potential for Manganese Oxide Driven Anaerobic Methane Oxidation in Sediments of a Seasonally Euxinic Coastal Basin",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s12237-026-01685-7",
+      "schema:sameAs": "https://doi.org/10.1007/s12237-026-01685-7"
+    },
+    {
+      "@id": "src:gcs-mackenzie-uav-seep-methane",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Application of UAV-based methods for quantifying methane point source emissions over an Arctic geological seep",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/amt-19-3983-2026",
+      "schema:sameAs": "https://doi.org/10.5194/amt-19-3983-2026"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -11153,23 +11355,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-haima-methane-water-porewater",
-      "@type": "pkg:Claim",
-      "schema:text": "Methane distributions varied spatially and vertically and covaried with distinct water-column and sediment geochemical variables.",
-      "pkg:subject": {
-        "@id": "src:scs-haima-methane-water-porewater"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-water-column"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-haima-methane-water-porewater"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-haima-photoacoustic-methane-sensor",
       "@type": "pkg:Claim",
       "schema:text": "The compact instrument measured dissolved methane during deployment; laboratory spectrometer tests reported a 0.21-ppm detection limit and approximately four-minute system response.",
@@ -11473,23 +11658,6 @@
         "@id": "src:scs-shenhu-new-plume-field"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-hydrate-fluid-self-sealing-model",
-      "@type": "pkg:Claim",
-      "schema:text": "The model linked lateral fluid-advection differences to hydrate/free-gas zonation and proposed carbonate-mediated weakening of seep conduits.",
-      "pkg:subject": {
-        "@id": "src:scs-hydrate-fluid-self-sealing-model"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:hydrate-bearing-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-hydrate-fluid-self-sealing-model"
-      },
-      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     },
     {
@@ -11864,23 +12032,6 @@
         "@id": "src:gcs-global-fungal-biogeography"
       },
       "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-cross-basin-microbial-prediction",
-      "@type": "pkg:Claim",
-      "schema:text": "Taxonomic predictors differed between basins; reciprocal prediction was less consistent than within-basin prediction, while combined selected features improved transfer.",
-      "pkg:subject": {
-        "@id": "src:gcs-cross-basin-microbial-prediction"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:community-assembly"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-cross-basin-microbial-prediction"
-      },
-      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     },
     {
@@ -13023,23 +13174,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-svalbard-fjord-sgd-macrofauna",
-      "@type": "pkg:Claim",
-      "schema:text": "The fjord SGD sites did not resemble the sampled cold seep: porewater methane was undetectable, free sulfide was low, and diversity and abundance were extremely low.",
-      "pkg:subject": {
-        "@id": "src:gcs-svalbard-fjord-sgd-macrofauna"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-svalbard-fjord-sgd-macrofauna"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-saglek-seep-corals",
       "@type": "pkg:Claim",
       "schema:text": "Microbial mats and authigenic carbonate occurred only at the seep. Coral density tracked boulder density more than carbonate, and the association between Primnoa resedaeformis and the seep was weak and interpreted as coincidental.",
@@ -13275,23 +13409,6 @@
         "@id": "src:gcs-svalbard-fjord-hydrate-om"
       },
       "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-mackenzie-uav-seep-methane",
-      "@type": "pkg:Claim",
-      "schema:text": "In July 2025 the UAVs sampled downwind concentration planes at the geological seep, as an alternative to stationary towers and small flux chambers.",
-      "pkg:subject": {
-        "@id": "src:gcs-mackenzie-uav-seep-methane"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:aerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-mackenzie-uav-seep-methane"
-      },
-      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     },
     {
@@ -14023,23 +14140,6 @@
         "@id": "src:scs-haima-mollusc-feeding-genomes"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-shenloong-dracosphera",
-      "@type": "pkg:Claim",
-      "schema:text": "The publisher abstract reports sulphur-oxidising bacteria inside spherical multilamellar compartments about 12 μm across, named dracosphera, throughout the hypertrophied digestive gland of C. shenloong, whose gut is otherwise largely lost. It describes the symbionts as microaerobic and the host as living in anoxic sediment tens of centimetres below the surface, and suggests the organelle may limit oxygen reaching the bacteria.",
-      "pkg:subject": {
-        "@id": "src:gcs-shenloong-dracosphera"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-shenloong-dracosphera"
-      },
-      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     },
     {
@@ -19174,6 +19274,533 @@
         "@id": "src:gcs-av-hakon-mosby-rov-microtopography"
       },
       "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-polar-night-under-ice-zooplankton-vertical-preferences",
+      "@type": "pkg:Claim",
+      "schema:text": "Cyclopina sp. occurred right at the ice–water interface, whereas Calanus glacialis and Metridia longa were more associated with the 10 m layer in the reported comparisons.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-polar-night-under-ice-zooplankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-polar-night-under-ice-zooplankton"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-polar-night-under-ice-zooplankton-seasonal-carbon-biomass",
+      "@type": "pkg:Claim",
+      "schema:text": "Estimated under-ice zooplankton carbon biomass was 40 mg C m⁻² in autumn, 50 mg C m⁻² in winter, and 4.8 mg C m⁻² in spring for the sampled ecosystem states.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-polar-night-under-ice-zooplankton"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-polar-night-under-ice-zooplankton"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-deep-water-dissolved-organics-conserved-shelf-to-deep-water-dom",
+      "@type": "pkg:Claim",
+      "schema:text": "Extractable dissolved organic matter showed closely similar molecular and structural properties across sampled shelf and deep-water masses. The mean apparent radiocarbon age of the extracted carbon was 5,726 ± 346 years across 54 determinations.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-deep-water-dissolved-organics"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "water:dense-shelf-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-deep-water-dissolved-organics"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-soil-moisture-by-layer-horizon-specific-environmental-associations",
+      "@type": "pkg:Claim",
+      "schema:text": "Surface bacterial composition was associated with pH and moisture (10.0% and 5.6% of adjusted variation, respectively). In mineral soils the reported bacterial correlates instead included clay fraction and C:N ratio.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-soil-moisture-by-layer"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:moisture"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-soil-moisture-by-layer"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-soil-moisture-by-layer-surface-microeukaryote-water-association",
+      "@type": "pkg:Claim",
+      "schema:text": "In surface soil, gravimetric moisture accounted for 10.4% of adjusted microeukaryotic compositional variation in the reported analysis, with Chlorophyta more represented at drier sites and Ciliophora at wetter sites.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-soil-moisture-by-layer"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-soil-moisture-by-layer"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bratina-mat-desiccation-shading-desiccation-versus-shade",
+      "@type": "pkg:Claim",
+      "schema:text": "Desiccation altered prokaryotic composition in each pond compared with controls (PERMANOVA R² = .22–.26, p < .01). Shading did not consistently change composition across ponds.",
+      "pkg:subject": {
+        "@id": "src:fl-bratina-mat-desiccation-shading"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:moisture"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bratina-mat-desiccation-shading"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fildes-red-green-snow-metagenomes-snow-color-composition-versus-alpha",
+      "@type": "pkg:Claim",
+      "schema:text": "The study reported different red-versus-green snow assemblages by beta diversity but no significant whole-community alpha-diversity difference. In the algal subset, green snow had higher Shannon and Simpson diversity.",
+      "pkg:subject": {
+        "@id": "src:fl-fildes-red-green-snow-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fildes-red-green-snow-metagenomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-canada-glacier-cryoconite-nutrient-microcosms-paired-nutrient-coverage-response",
+      "@type": "pkg:Claim",
+      "schema:text": "Mean final phototroph cover was 90% with combined nitrogen and phosphorus but only 25% and 24% with nitrogen or phosphorus alone, respectively, in these microcosms.",
+      "pkg:subject": {
+        "@id": "src:fl-canada-glacier-cryoconite-nutrient-microcosms"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:nutrient-availability"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-canada-glacier-cryoconite-nutrient-microcosms"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-labrador-gateway-sea-ice-sedimentary-dna-eukaryotic-turnover-in-proxy-record",
+      "@type": "pkg:Claim",
+      "schema:text": "Among 114 sediment samples, eukaryotic diversity and composition changed around Heinrich Event 4 and after the onset of the Bølling–Allerød warming; timing is constrained by the sediment age model.",
+      "pkg:subject": {
+        "@id": "src:fl-labrador-gateway-sea-ice-sedimentary-dna"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-labrador-gateway-sea-ice-sedimentary-dna"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-oden-north-greenland-meltwater-methane-isotopes-northern-meltwater-source-constraints",
+      "@type": "pkg:Claim",
+      "schema:text": "Northern meltwaters contained approximately 12–20 nM dissolved methane with δ¹³C of −41.9 to −35.1‰. Together with regional geology, the isotope values were consistent with a thermogenic contribution.",
+      "pkg:subject": {
+        "@id": "src:fl-oden-north-greenland-meltwater-methane-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-oden-north-greenland-meltwater-methane-isotopes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-resice-harmonized-bipolar-ice-core-data-dataset-depth-aligned-temperature-salinity",
+      "@type": "pkg:Claim",
+      "schema:text": "The public tabular release contains 2,745 temperature and 2,862 salinity measurements across 4,327 depth rows, with coincident temperature and salinity measurements sharing rows.",
+      "pkg:subject": {
+        "@id": "src:fl-resice-harmonized-bipolar-ice-core-data"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-resice-harmonized-bipolar-ice-core-data"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctic-granular-sea-ice-connectivity-bulk-flow-brine-fraction",
+      "@type": "pkg:Claim",
+      "schema:text": "Bail and tracer observations supported a transition near 10% brine volume for bulk vertical flow through granular ice, above the roughly 5% benchmark discussed for columnar ice.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctic-granular-sea-ice-connectivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-structure"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctic-granular-sea-ice-connectivity"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-snow-sea-ice-recrystallization-snow-water-equivalent-from-recrystallization",
+      "@type": "pkg:Claim",
+      "schema:text": "For the analyzed snow profiles, the isotope model estimated an ice-derived contribution of 18 ± 7 mm snow-water equivalent for mean snow height of 192 ± 10 mm.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-snow-sea-ice-recrystallization"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-snow-sea-ice-recrystallization"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-larsen-c-iron-rich-sediment-microbiota-sediment-facies-community-comparison",
+      "@type": "pkg:Claim",
+      "schema:text": "Amplicon profiles distinguished the study's contrasting marine depositional phases. A candidate bacterial lineage with iron-oxidation potential was recovered from selected layers, but active counts and in situ reaction rates were not measured through the core.",
+      "pkg:subject": {
+        "@id": "src:fl-larsen-c-iron-rich-sediment-microbiota"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-larsen-c-iron-rich-sediment-microbiota"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-isopods-sea-ice-and-current-ice-cover-and-benthic-richness",
+      "@type": "pkg:Claim",
+      "schema:text": "Isopod species richness was higher where sea-ice cover was greater in the sampled comparisons. Current velocity and sea ice were the environmental variables that best explained variation in assemblage composition in the reported analysis.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-isopods-sea-ice-and-current"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-isopods-sea-ice-and-current"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-laminarin-utilizing-sediment-bacteria-laminarin-consumption-isolate-assay",
+      "@type": "pkg:Claim",
+      "schema:text": "In the two Site F isolates, growth coincided with a decline in relative laminarin content to 55.7% and 66.5% of the starting value for WC338 and WC36, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-laminarin-utilizing-sediment-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-laminarin-utilizing-sediment-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-ridge-squat-lobster-epibionts-setal-methanotroph-relative-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "Methylococcales accounted for 39.59% of the reported seep epibiont profile versus 0.15% in the vent profile, where Thiotrichales and Campylobacterales were predominant.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-ridge-squat-lobster-epibionts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-ridge-squat-lobster-epibionts"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-sediment-sulfate-reducers-expression-seep-associated-sulfur-transcripts",
+      "@type": "pkg:Claim",
+      "schema:text": "The vent-proximal sediment had higher relative transcript representation for several reductive sulfur-cycle functions than the more distant sediment in the reported comparison.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-sediment-sulfate-reducers-expression"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-reduction"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-sediment-sulfate-reducers-expression"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-paralepetopsis-clam-shells-limpet-type-locality-and-substrate",
+      "@type": "pkg:Claim",
+      "schema:text": "Paralepetopsis polita was described from a holotype and four paratypes collected on A. marissinica shells. The diagnosis records a largely smooth shell and a differentiated radula.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-paralepetopsis-clam-shells"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-interface"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-paralepetopsis-clam-shells"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-vent-disaccharide-enrichments-enrichment-disaccharide-dominance",
+      "@type": "pkg:Claim",
+      "schema:text": "Disaccharide signals exceeded half of the annotated metabolite profiles in the surveyed cultures except ISIS20. Trehalose dominated the Cascadia HR12 culture, while several other enrichments contained unidentified disaccharides.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-vent-disaccharide-enrichments"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-vent-disaccharide-enrichments"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-shenloong-dracosphera",
+      "@type": "pkg:Claim",
+      "schema:text": "At Haima, microscopy localized bacterial signals within 10–15 µm spheres in the digestive gland; electron microscopy showed that these densely colonized structures can have more than 20 membrane layers.",
+      "pkg:subject": {
+        "@id": "src:gcs-shenloong-dracosphera"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-shenloong-dracosphera"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-haima-methane-water-porewater",
+      "@type": "pkg:Claim",
+      "schema:text": "Near-surface dissolved methane ranged from 0.50 to 5.32 nmol L⁻¹. Calculated sea-to-air flux ranged from −5.35 to 12.77 µmol m⁻² d⁻¹ across five stations, so the sign of local exchange was not uniform.",
+      "pkg:subject": {
+        "@id": "src:scs-haima-methane-water-porewater"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-haima-methane-water-porewater"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-hydrate-fluid-self-sealing-model",
+      "@type": "pkg:Claim",
+      "schema:text": "Fitted upward fluid flow decreased from 28.25 mm yr⁻¹ at H27 to 22.60 at H28 and 18.08 at H29. The authors interpret these numbers as model upper limits and relate the outward decline to different inferred gas and hydrate zones.",
+      "pkg:subject": {
+        "@id": "src:scs-hydrate-fluid-self-sealing-model"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-hydrate-fluid-self-sealing-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-cross-basin-microbial-prediction",
+      "@type": "pkg:Claim",
+      "schema:text": "Scotian Slope-trained models called all Gulf of Mexico samples negative despite 93.6% apparent accuracy. In the reverse direction, the class-level model detected 30 of 31 Scotian positives but also misclassified 26 of 174 negatives.",
+      "pkg:subject": {
+        "@id": "src:gcs-cross-basin-microbial-prediction"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:machine-learning"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-cross-basin-microbial-prediction"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-svalbard-fjord-sgd-macrofauna",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane was below detection in sampled discharge-site porewaters. Macrofaunal composition separated from the seep samples in the reported ANOSIM (global R = .519, p = .0091).",
+      "pkg:subject": {
+        "@id": "src:gcs-svalbard-fjord-sgd-macrofauna"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-svalbard-fjord-sgd-macrofauna"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-king-george-island-fairy-shrimp-gut-compartments-gut-content-versus-tissue-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "The reported PERMANOVA assigned R² = .57 to gut compartment in pooled bacterial profiles (p = .001), but dispersion also differed, so separation cannot be attributed entirely to shifts in group centroids.",
+      "pkg:subject": {
+        "@id": "src:fl-king-george-island-fairy-shrimp-gut-compartments"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:amplicon-sequencing"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-king-george-island-fairy-shrimp-gut-compartments"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-western-dronning-maud-nunatak-cultural-diversity-culture-dependent-site-richness",
+      "@type": "pkg:Claim",
+      "schema:text": "Among the cultured bacteria identified with 16S markers, Schumacherfjellet yielded 10 species assignments, while Valterkulten and Vassdalen yielded six each.",
+      "pkg:subject": {
+        "@id": "src:fl-western-dronning-maud-nunatak-cultural-diversity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-western-dronning-maud-nunatak-cultural-diversity"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vincennes-bay-polynya-wave-breakup-fetch-limited-polynya-wave-exposure",
+      "@type": "pkg:Claim",
+      "schema:text": "The median of the estimated largest daily significant wave height was 1.07 m, and the 95th percentile was 2.02 m. The largest estimated values tended to occur on the northwestern boundary under prevailing winds.",
+      "pkg:subject": {
+        "@id": "src:fl-vincennes-bay-polynya-wave-breakup"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:coastal-polynya"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vincennes-bay-polynya-wave-breakup"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pan-arctic-sar-drift-chinare-buoys-chinese-expedition-ice-drift-validation",
+      "@type": "pkg:Claim",
+      "schema:text": "The archive contains more than 350,000 distinct motion products; the validation used 139,492 spatially and temporally matched satellite–buoy pairs from several observing programs.",
+      "pkg:subject": {
+        "@id": "src:fl-pan-arctic-sar-drift-chinare-buoys"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pan-arctic-sar-drift-chinare-buoys"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-grevelingen-manganese-methane-coastal-comparator-deep-incubation-birnessite-labeling",
+      "@type": "pkg:Claim",
+      "schema:text": "At 15–20 cm depth, the birnessite-amended sediment incubation reached a labeled-to-unlabeled CO₂ ratio of 0.056 compared with 0.015 in its control; responses with other phases were smaller.",
+      "pkg:subject": {
+        "@id": "src:fl-grevelingen-manganese-methane-coastal-comparator"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-grevelingen-manganese-methane-coastal-comparator"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-mackenzie-uav-seep-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "Four direct mass-balance estimates for the measured flight sections had central values between 10.0 and 13.5 kg CH₄ h⁻¹, with individual reported uncertainties of 5.5–8.8 kg h⁻¹.",
+      "pkg:subject": {
+        "@id": "src:gcs-mackenzie-uav-seep-methane"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:terrestrial-methane-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-mackenzie-uav-seep-methane"
+      },
+      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     }
   ]

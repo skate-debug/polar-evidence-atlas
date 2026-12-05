@@ -46,6 +46,48 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.marenvres.2026.108507) · `src:scs-haima-fish-edna-trawl`
 
+## A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment
+
+海马冷泉无板纲软体动物消化腺中的多层膜共生结构
+
+Li, Y., Chen, C., Liu, X., Li, M., Yan, G., Zhou, H., Wang, H., Zheng, X., He, X., Liu, S., Qiu, J.-W., Qian, P.-Y., & Sun, J. (2026). A multilamellar organelle for chemosymbiosis in an aplacophoran mollusc adapted to anoxic cold seep sediment. *Nature Communications*. https://doi.org/10.1038/s41467-026-78965-0
+
+**Design / 研究设计**: Tissue microscopy and spatial profiling localized symbionts within layered structures of the digestive gland; the Methods distinguish the two seep localities.
+
+组织显微与空间分析将共生菌定位于消化腺层状结构，方法部分区分两处冷泉产地。
+
+**Sampling scope / 采样范围**: Eight Chaetoderma shenloong specimens from the Haima methane seep, South China Sea, and one from seepage at the MV3 mud volcano off Tanegashima, Japan.
+
+八份 Chaetoderma shenloong 标本来自南海海马甲烷冷泉，另有一份来自日本种子岛外海 MV3 泥火山冷泉。
+
+**Time / 时间**: September 2022 Haima collection from R/V Xiangyanghong 01; Japanese comparison from Hakuho Maru cruise KH-23-4 Leg 2.
+
+2022 年 9 月向阳红 01 航次采集海马样本；日本对照标本来自白凤丸 KH-23-4 第 2 航段。
+
+**Methods / 方法**: Microscopy and cell imaging; Fluorescence in situ hybridization (FISH)
+
+显微观察与细胞成像；荧光原位杂交（FISH）
+
+**Measured or derived / 测量或推导指标**: Tissue localization and ultrastructure of multilamellar bacterial compartments
+
+多层膜细菌区室的组织定位与超微结构
+
+**Findings / 发现**: At Haima, microscopy localized bacterial signals within 10–15 µm spheres in the digestive gland; electron microscopy showed that these densely colonized structures can have more than 20 membrane layers.
+
+海马标本显微结果显示，细菌信号位于消化腺内直径 10—15 微米的球状结构；电镜表明这些细菌密集分布的结构可包含二十余层膜。
+
+**Citation limits / 引用边界**: Structures are characterized in a small, uneven set of specimens. The proposed role in oxygen control and the quantitative contribution to host nutrition are not direct in vivo measurements.
+
+结构表征基于少量且产地分配不均的标本；推测的控氧作用及对宿主营养的定量贡献未在活体直接测量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Methods, Sample collection and preservation; Results, A symbiotic architecture, Figures 1F and 2A–B and Supplementary Table 1.
+
+方法：标本采集与保存；结果：共生结构，图 1F、2A—B 及补表 1。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-026-78965-0_reference.pdf) · `src:gcs-shenloong-dracosphera`
+
 ## Anomalous mercury isotopic composition highlights the essential role of terrestrial erosion in forming cold seeps in the continental margin of the South China Sea
 
 汞同位素异常显示陆源侵蚀对南海陆缘冷泉形成的作用
@@ -806,6 +848,48 @@ Evidence locator / 证据位置：Open-access PDF abstract and the saturation de
 
 [Inspected source / 核查来源](https://doi.org/10.31035/cg2025196) · `src:scs-shenhu-two-stage-hydrate`
 
+## Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster Shinkaia crosnieri
+
+福尔摩沙海脊冷泉与冲绳海槽热液铠甲虾的表生菌对比
+
+Cheng, J., Hui, M., Yu, M., Wang, M., & Sha, Z. (2026). Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster *Shinkaia crosnieri*. *Molecular Biology and Evolution, 43*(11), Article msag262. https://doi.org/10.1093/molbev/msag262
+
+**Design / 研究设计**: Compared host population and tissue datasets, and assessed taxonomic composition and metabolic potential of setal microbial communities.
+
+比较宿主种群和组织数据，并分析刚毛附着微生物群落的分类组成及代谢潜力。
+
+**Sampling scope / 采样范围**: Shinkaia crosnieri from Formosa Ridge methane seep (~1,119 m, South China Sea) and an Okinawa Trough hydrothermal vent (~984 m).
+
+比较南海福尔摩沙海脊甲烷冷泉（约 1,119 米）与冲绳海槽热液区（约 984 米）的铠甲虾 Shinkaia crosnieri。
+
+**Time / 时间**: Combined cruise-collected specimens and published seep epibiont metagenomes; overlaps with Xu et al. (2022) are documented in the study.
+
+结合航次采集标本及既往冷泉体表共生菌宏基因组；与 Xu 等（2022）的数据重叠见原文。
+
+**Methods / 方法**: Shotgun metagenomics; Host transcriptomics; Microscopy and cell imaging
+
+鸟枪法宏基因组测序；宿主转录组学；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Sequence-derived order-level proportions in host-associated microbial profiles.
+
+宿主相关微生物图谱推断的目级相对丰度。
+
+**Findings / 发现**: Methylococcales accounted for 39.59% of the reported seep epibiont profile versus 0.15% in the vent profile, where Thiotrichales and Campylobacterales were predominant.
+
+报告的冷泉体表共生菌组成中，Methylococcales 占 39.59%，热液区则占 0.15%；热液组以 Thiotrichales 和 Campylobacterales 为主。
+
+**Citation limits / 引用边界**: The Okinawa sample is from a vent, not an external cold seep. Site, habitat and host population co-vary, and metagenomic proportions are not carbon transfer or assimilation rates.
+
+冲绳样品来自热液区，不是外部冷泉；站位、生境和宿主种群共变，宏基因组比例不是碳转移或同化速率。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Materials and methods, Sample collection and episymbiont metagenomics; Results, habitat-specific structuring of epibiotic communities, Figure 4C–D.
+
+材料与方法：采样与体表共生菌宏基因组；结果：体表群落的生境特异性结构，图 4C—D。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13733663/pdf/) · `src:fl-formosa-ridge-squat-lobster-epibionts`
+
 ## Enrichment of potential polyvinyl chloride and polycarbonate microplastic-degrading bacteria and their distribution characteristics in deep-sea cold seep
 
 海马冷泉 PVC 与聚碳酸酯潜在降解菌的富集与分布
@@ -1482,6 +1566,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41014870) · `src:scs-haima-amino-compounds`
 
+## Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea
+
+南海 F 站冷泉沉积物中利用昆布多糖的细菌
+
+Zheng, R., Wang, C., & Sun, C. (2026). Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea. *Nature Communications, 17*(1), Article 9269. https://doi.org/10.1038/s41467-026-76253-5
+
+**Design / 研究设计**: Compared sediment multi-omics across habitat types and tested laminarin utilization phenotypes in two Site F isolates.
+
+比较不同生境沉积物多组学结果，并测定两株 F 站分离株利用昆布多糖的表型。
+
+**Sampling scope / 采样范围**: Top centimetre of sediments at Site F and Haima, two hydrothermal sites and Zhenbei Seamount; isolates came from Site F cold-seep sediment.
+
+F 站及海马、两个热液活动点及珍贝海山顶层一厘米沉积物；分离株取自 F 站冷泉沉积物。
+
+**Time / 时间**: RV KEXUE expeditions in 2018 and 2022.
+
+科学号 2018 及 2022 年航次。
+
+**Methods / 方法**: Genome-resolved metagenomic analysis; Metatranscriptomics; Microbial cultivation
+
+基因组解析宏基因组分析；宏转录组学；微生物培养
+
+**Measured or derived / 测量或推导指标**: Substrate-assay comparison on two isolates, with measured relative polysaccharide content.
+
+对两株分离株的底物试验，测定多糖相对含量。
+
+**Findings / 发现**: In the two Site F isolates, growth coincided with a decline in relative laminarin content to 55.7% and 66.5% of the starting value for WC338 and WC36, respectively.
+
+两株 F 站分离株生长时，WC338 和 WC36 体系中昆布多糖相对含量分别降至起始值的 55.7% 和 66.5%。
+
+**Citation limits / 引用边界**: Isolate substrate use does not give rates or fluxes for in situ sediment. Vent and seamount sediments in the same study are comparison habitats, not additional seeps.
+
+分离株底物利用不能给出原位沉积物速率或通量；同文的热液和海山沉积物是对比生境，不是额外冷泉。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Methods, Sample collection and isolate assays; Results, Strict laminarin utilization by deep-sea PVC superphylum bacteria, Figure 5A–B.
+
+方法：样品采集与分离株测定；结果：深海 PVC 超门细菌对昆布多糖的选择性利用，图 5A—B。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-026-76253-5) · `src:fl-site-f-laminarin-utilizing-sediment-bacteria`
+
 ## New Cytotoxic Anthraquinone Derivatives from a Deep-Sea-Derived Aspergillus sp. SCSIO 41331
 
 冷泉沉积物来源 Aspergillus 的蒽醌类化合物及细胞实验
@@ -1656,17 +1782,17 @@ Evidence locator / 证据位置：Publisher abstract: design and the vent versus
 
 Huang, W., Jia, Z., Ren, J., Liang, J., Zhang, W., Wang, L., & Yang, S. (2026). Quantifying thermo‐fluid‐chemical coupling: Advection governs multi‐phase zonation and self‐sealing in a hydrate‐cold seep system. *Geochemistry, Geophysics, Geosystems, 27*(7), Article e2026GC013027. https://doi.org/10.1029/2026gc013027
 
-**Design / 研究设计**: Combine 3D seismic, drilling, geothermal/geochemical observations and numerical modeling.
+**Design / 研究设计**: Combined heat-flow, porewater and seismic observations with a one-dimensional advection–conduction model.
 
-结合三维地震、钻探、地热／地球化学观测及数值模拟。
+将热流、孔隙水和地震观测与一维平流—传导模型结合。
 
-**Sampling scope / 采样范围**: A South China Sea gas-chimney/hydrate–seep system.
+**Sampling scope / 采样范围**: Radial transect across a gas chimney in the Qiongdongnan Basin: central H27, transitional H28 and peripheral H29, with supporting seismic and well data.
 
-南海一处气烟囱／水合物–冷泉系统。
+琼东南盆地气烟囱的径向断面：中心 H27、过渡 H28 和外围 H29，并有地震与钻孔数据辅助。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Regional drilling and field transects documented in the Methods; no repeated time series of conduit change.
 
-所核查摘要未说明采样日期。
+资料来自方法所示区域钻探及野外断面，并非通道变化的重复时间序列。
 
 **Methods / 方法**: Porewater and water geochemistry; Reactive-transport modeling
 
@@ -1676,21 +1802,21 @@ Huang, W., Jia, Z., Ren, J., Liang, J., Zhang, W., Wang, L., & Yang, S. (2026). 
 
 模型平流与水合物分区
 
-**Findings / 发现**: The model linked lateral fluid-advection differences to hydrate/free-gas zonation and proposed carbonate-mediated weakening of seep conduits.
+**Findings / 发现**: Fitted upward fluid flow decreased from 28.25 mm yr⁻¹ at H27 to 22.60 at H28 and 18.08 at H29. The authors interpret these numbers as model upper limits and relate the outward decline to different inferred gas and hydrate zones.
 
-模型将横向流体平流差异与水合物／游离气分区联系，并提出碳酸盐沉淀减弱渗漏通道的机制。
+拟合上升流体速率自 H27 的 28.25 mm yr⁻¹ 下降至 H28 的 22.60 与 H29 的 18.08。作者视这些数值为模型上限，并将向外减小与推断的游离气及水合物分带联系。
 
-**Citation limits / 引用边界**: Fitted transport parameters and self-sealing feedback are model dependent; microbial precipitation rates were not directly quantified.
+**Citation limits / 引用边界**: Modeled fluid speeds are not directly measured. The proposed carbonate-sealing feedback was not followed through time; the study does not measure rates of microbial carbonate production.
 
-拟合输运参数与自封闭反馈依赖模型；未直接量化微生物沉淀速率。
+流速为模型值而非直接测量；推测的碳酸盐封堵反馈没有时间序列追踪，研究未测量微生物碳酸盐形成速率。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods §§3.1–3.2; Results §4.4, Figure 2D; Discussion §5.1 on upper-limit interpretation.
 
-摘要：研究设计与主要结果。
+方法第 3.1—3.2 节；结果第 4.4 节，图 2D；讨论第 5.1 节关于上限的解释。
 
-[Inspected source / 核查来源](https://doi.org/10.1029/2026gc013027) · `src:scs-hydrate-fluid-self-sealing-model`
+[Inspected source / 核查来源](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013027) · `src:scs-hydrate-fluid-self-sealing-model`
 
 ## Quantifying the deep-sea cold seep gas flux using multibeam water column data: A case study in the Shenhu area of the South China sea
 
@@ -3146,17 +3272,17 @@ Data accessions / 数据登录号：PRJNA1188207, CNP0006250
 
 Tang, L., Feng, J.-C., Li, C.-R., Chen, X., Zhang, H., & Zhang, S. (2025). Distribution and potential drivers of methane emissions from deep-sea environments in Haima cold seep areas. *Frontiers in Marine Science, 12*, Article 1714180. https://doi.org/10.3389/fmars.2025.1714180
 
-**Design / 研究设计**: Compare methane distributions with water chemistry and sediment depth, porosity and porewater constituents.
+**Design / 研究设计**: Paired water-column sensor observations and sediment porewater measurements; estimated sediment diffusion and sea-to-air gas exchange separately.
 
-比较甲烷分布与水体化学、沉积深度、孔隙度及孔隙水组分。
+将水柱传感器观测与沉积物孔隙水测量配对，并分别估算沉积扩散与海气交换。
 
-**Sampling scope / 采样范围**: Haima seepage and non-seepage water/porewater profiles.
+**Sampling scope / 采样范围**: Three seep and two nonseep stations in Haima; discrete water samples at 25–1,350 m and sediment cores from 1,366–1,483 m water depth.
 
-海马渗漏与非渗漏水体／孔隙水剖面。
+海马三个渗漏站与两个非渗漏站；水样水深 25—1,350 米，沉积物岩芯站水深 1,366—1,483 米。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: May 2021, R/V Haiyang Dizhi Liuhao.
 
-所核查摘要未说明采样日期。
+2021 年 5 月，海洋地质六号调查船。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -3166,21 +3292,21 @@ Tang, L., Feng, J.-C., Li, C.-R., Chen, X., Zhang, H., & Zhang, S. (2025). Distr
 
 甲烷与环境剖面
 
-**Findings / 发现**: Methane distributions varied spatially and vertically and covaried with distinct water-column and sediment geochemical variables.
+**Findings / 发现**: Near-surface dissolved methane ranged from 0.50 to 5.32 nmol L⁻¹. Calculated sea-to-air flux ranged from −5.35 to 12.77 µmol m⁻² d⁻¹ across five stations, so the sign of local exchange was not uniform.
 
-甲烷分布在空间及垂向变化，并与水体、沉积物中不同地球化学变量共变。
+近表层溶解甲烷为 0.50—5.32 nmol L⁻¹；五站计算海气通量为 −5.35 至 12.77 µmol m⁻² d⁻¹，表明局地交换方向并不一致。
 
-**Citation limits / 引用边界**: Correlations do not uniquely identify biological consumption; atmospheric-source claims require examination of the gas-exchange calculations.
+**Citation limits / 引用边界**: The fluxes are calculated for one cruise, not directly measured or regionally integrated. The study does not directly quantify microbial water-column methane oxidation.
 
-相关性不能唯一识别生物消耗；大气源论断需进一步检查气体交换计算。
+通量为一次航次计算值，非直接测量或区域积分。研究未直接定量水柱微生物甲烷氧化。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods §§2.1–2.3; Results §3.1.2, Table 1.
 
-摘要：研究设计与主要结果。
+方法第 2.1—2.3 节；结果第 3.1.2 节，表 1。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2025.1714180) · `src:scs-haima-methane-water-porewater`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1714180/full) · `src:scs-haima-methane-water-porewater`
 
 ## Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps
 
@@ -5304,6 +5430,48 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1029/2023gc011379) · `src:scs-seep-carbonate-molybdenum`
 
+## Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium
+
+南海 F 站冷泉沉积物的硫酸盐还原菌及硫循环转录对比
+
+Wang, C., Zheng, R., & Sun, C. (2024). Multi-omics analyses provide insights into the sulfur metabolism of a novel deep-sea sulfate-reducing bacterium. *iScience, 27*(6), Article 110095. https://doi.org/10.1016/j.isci.2024.110095
+
+**Design / 研究设计**: Identified an environmental sulfate reducer from seep sediments and compared sulfur-metabolism profiles in an exposure assay and natural sediment metatranscriptomes.
+
+从冷泉沉积物鉴定环境硫酸盐还原菌，并比较暴露实验与天然沉积物宏转录组的硫代谢图谱。
+
+**Sampling scope / 采样范围**: Near-vent and more distant sediment from a South China Sea cold seep near Site F; original isolate sample at about 1,146 m water depth.
+
+南海 F 站附近冷泉的近渗漏口和较远沉积物；原分离株样品的水深约 1,146 米。
+
+**Time / 时间**: RV KEXUE July 2018 collection for isolate and sediment survey; other samples documented in STAR Methods.
+
+科学号 2018 年 7 月采集分离株来源与调查沉积物；其他样品见 STAR 方法。
+
+**Methods / 方法**: Metatranscriptomics; Microbial cultivation; Marker-gene amplicon sequencing
+
+宏转录组学；微生物培养；标记基因扩增子测序
+
+**Measured or derived / 测量或推导指标**: Comparative gene-expression estimates in two sediment contexts, not an isotope or sulfur-flux assay.
+
+对两种沉积环境开展基因表达比较，而非同位素或硫通量测量。
+
+**Findings / 发现**: The vent-proximal sediment had higher relative transcript representation for several reductive sulfur-cycle functions than the more distant sediment in the reported comparison.
+
+报告的对比中，近渗漏口沉积物的若干还原性硫循环功能相关转录本相对丰度高于较远沉积物。
+
+**Citation limits / 引用边界**: Normalized transcript comparisons do not quantify sulfate reduction rates, and isolate responses cannot represent the whole sediment community.
+
+标准化转录本对比不能定量硫酸盐还原速率，分离株响应也不能代表整个沉积物群落。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：STAR Methods, deep-sea sampling and metatranscriptomic analysis; Results, In situ metatranscriptomic analysis, Figure 6A.
+
+STAR 方法：深海采样及宏转录组分析；结果：原位宏转录组分析，图 6A。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11214288/) · `src:fl-site-f-sediment-sulfate-reducers-expression`
+
 ## New Phenol Derivatives from the Haima Cold Seep-Derived Fungus Aspergillus subversicolor CYH-17
 
 海马 Aspergillus subversicolor 新酚类及阴性活性筛查
@@ -5729,6 +5897,50 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 经核验的 DOI 书目记录与标题；未检索到摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.dsr.2024.104264) · `src:scs-haima-mussel-scaleworm-trophic`
+
+## A new Paralepetopsis limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae
+
+海马冷泉蛤壳上的新种帽贝 Paralepetopsis polita
+
+Chen, C., Zhong, Z., Qiu, J.-W., & Sun, J. (2023). A new *Paralepetopsis* limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae. *Zoological Studies, 62*, Article 26. https://doi.org/10.6620/zs.2023.62-26
+
+**Design / 研究设计**: Combined shell and radula morphology with mitochondrial COI from two specimens and reference-sequence phylogeny.
+
+结合壳与齿舌形态、两个标本的线粒体 COI 和参考序列系统发育分析。
+
+**Sampling scope / 采样范围**: Five limpet type specimens from Archivesica marissinica shells at the Haima methane seep, 1,361 m water depth.
+
+海马甲烷冷泉水深 1,361 米的 Archivesica marissinica 蛤壳上采得五份帽贝模式标本。
+
+**Time / 时间**: September 2020 HYDZ6-202005 cruise, with ROV Haima II.
+
+2020 年 9 月 HYDZ6-202005 航次，使用海马 II 号遥控潜水器。
+
+**Methods / 方法**: Microscopy and cell imaging; Phylogenetic analysis
+
+显微观察与细胞成像；系统发育分析
+
+**Measured or derived / 测量或推导指标**: Type specimens and shell and radular microscopy.
+
+模式标本与壳、齿舌显微观测。
+
+**Findings / 发现**: Paralepetopsis polita was described from a holotype and four paratypes collected on A. marissinica shells. The diagnosis records a largely smooth shell and a differentiated radula.
+
+Paralepetopsis polita 的分类描述基于采自 A. marissinica 蛤壳的一份正模及四份副模，诊断记录其壳面大致平滑且齿舌具有分化形态。
+
+**Citation limits / 引用边界**: The specimens establish occurrence on shells; the diet and prevalence were not measured. A single gene tree cannot resolve family-level systematics conclusively.
+
+标本证明其出现在蛤壳，未定量食性与出现频率；单一基因树不能最终解决科级系统分类。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-04.
+
+Evidence locator / 证据位置：Materials and Methods, morphological and genetic analysis; Results, Systematics, type locality and diagnosis, Figures 2–4.
+
+材料与方法：形态和遗传分析；结果：系统分类、模式产地与诊断，图 2—4。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10390325/) · `src:fl-haima-paralepetopsis-clam-shells`
+
+Data accessions / 数据登录号：ON810774, ON810775
 
 ## Active pathways of anaerobic methane oxidization in deep-sea cold seeps of the South China Sea
 

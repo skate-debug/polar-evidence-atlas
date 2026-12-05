@@ -376,6 +376,14 @@ def main() -> int:
                     errors.append(f"field library {fid} {doi}: invalid tier {tier}")
                 elif tier == "recent" and not editorial and not (span and field["since"] <= span[0].isoformat() and span[1].isoformat() <= field["until"]):
                     errors.append(f"field library {fid} {doi}: recent record outside {field['since']}–{field['until']}")
+                elif tier == "recent" and "verified after discovery cutoff" in entry.get("provenance", []):
+                    review = (source or {}).get("curation", {})
+                    published = record.get("publication_date", "")
+                    if not (editorial and span and span[0] == span[1] and review.get("after_discovery_cutoff") is True
+                            and published == review.get("first_publication_date")
+                            and published <= review.get("last_verified", "")
+                            and entry.get("scope_review") == "verified_full_text"):
+                        errors.append(f"field library {fid} {doi}: post-cutoff supplement lacks a verified publication date or source review")
                 elif tier == "classic":
                     if not span or span[1].isoformat() >= field["since"]:
                         errors.append(f"field library {fid} {doi}: classic is not first published before the recent window")

@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 518 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 520 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -379,6 +379,8 @@ Klasek, S., Hong, W.-L., Torres, M., Ross, S., Hostetler, K., Portnov, A., Grund
 Kleindienst, S., Polerecky, L., Amann, R., Musat, F., & Knittel, K. (2025). In situ metabolic rates of alkane‐degrading sulphate‐reducing bacteria in hydrocarbon seep sediments revealed by combining CARD-FISH, NanoSIMS, and mathematical modelling. *Environmental Microbiology, 27*(8), Article e70151. https://doi.org/10.1111/1462-2920.70151
 
 Klomp, R., Wallenius, A. J., Schutgens, M. A. W., van Alen, T., Röckmann, T., Jetten, M. S. M., & Slomp, C. P. (2026). ANME-2a perform methane oxidation in brackish coastal sediments via multiple pathways. *Science Advances, 12*(44), Article eaei5868. https://doi.org/10.1126/sciadv.aei5868
+
+Klomp, R., Wallenius, A. J., van Helmond, N. A. G. M., Lenstra, W. K., Żygadłowska, O. M., Jetten, M. S. M., & Slomp, C. P. (2026). Potential for manganese oxide driven anaerobic methane oxidation in sediments of a seasonally euxinic coastal basin. *Estuaries and Coasts, 49*(3), Article 72. https://doi.org/10.1007/s12237-026-01685-7
 
 Knies, J., Vadakkepuliyambatta, S., Sen, A., Grundvåg, S.-A., Himmler, T., Velle Heggdal, J., Lindgren, M., & Krogh Johansen, S. (2023). CAGE20-0 cruise report: From seep to source – Lofoten canyons and PL998 license. *CAGE – Centre for Arctic Gas Hydrate, Environment and Climate Report Series, 8*. https://doi.org/10.7557/cage.6741
 
@@ -833,6 +835,8 @@ Thurber, A. R., Seabrook, S., & Welsh, R. M. (2020). Riddles in the cold: Antarc
 Tian, R.-M., Zhang, W., Cai, L., Wong, Y.-H., Ding, W., & Qian, P.-Y. (2017). Genome reduction and microbe-host interactions drive adaptation of a sulfur-oxidizing bacterium associated with a cold seep sponge. *mSystems, 2*(2), Article e00184-16. https://doi.org/10.1128/msystems.00184-16
 
 Tong, H., Feng, D., Peckmann, J., Roberts, H. H., Chen, L., Bian, Y., & Chen, D. (2019). Environments favoring dolomite formation at cold seeps: A case study from the Gulf of Mexico. *Chemical Geology, 518*, 9–18. https://doi.org/10.1016/j.chemgeo.2019.04.016
+
+Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
 
 Tréhu, A. M., Beeson, J. W., & Merle, S. G. (2022). A new approach to processing and imaging multibeam water column echosounder data: Application to a complex methane seep on the southern cascadia margin. *Interpretation, 10*(1), SB93-SB106. https://doi.org/10.1190/int-2021-0195.1
 

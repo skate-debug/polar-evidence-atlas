@@ -60,12 +60,12 @@ def protected_pattern(term):
 def _sentence_case(raw):
     italic_terms = [one(term) for term in re.findall(r"<(?:i|em)>(.*?)</(?:i|em)>", str(raw or ""), re.S)]
     title = one(raw).lstrip("\ufeff").lstrip()
-    for genus in [*GENERA, "Nitzschia", "Fragilariopsis", "Ruditapes"]:
+    for genus in [*GENERA, "Nitzschia", "Fragilariopsis", "Ruditapes", "Branchinecta"]:
         # Source-reported binomials and a genus followed by "sp." retain italics.
         italic_terms += re.findall(r"\b" + genus + r" [a-z]{3,}\b(?=\s|[,.]|$)", title)
         if re.search(r"\b" + genus + r"\s+sp\.", title):
             italic_terms.append(genus)
-    italic_terms = [term for term in italic_terms if not re.search(r"\b(?:gen|species|strains|and|from|with|isolated)$", term)]
+    italic_terms = [term for term in italic_terms if not re.search(r"\b(?:gen|species|strains|and|from|with|isolated|limpet)$", term)]
     italic_terms += [term for term in ("Yoldiella", "Macellicephaloides", "Munidopsis", "Endoxocrinus (Diplocrinus) kexuei")
                      if re.search(r"\b" + re.escape(term) + r"\b", title)]
     # Inline markup can leave whitespace inside stereochemical identifiers.
@@ -91,6 +91,8 @@ def _sentence_case(raw):
                   "Echinodermata", "Crinoidea", "Isocrinida", "Balanocrinidae", "Crustacea", "Anomura", "Munidopsidae"]
     if re.search(r"\bgenus Acharax\b", title, re.I):
         italic_terms.append("Acharax")
+    if re.search(r"\bParalepetopsis limpet\b", title, re.I):
+        italic_terms.append("Paralepetopsis")
     protected += ["Nares Strait", "Kattegat", "Messinian", "Monte Palco", "Sicily", "Qiongdongnan Basin", "Verrill", "Ophiuroidea", "Ophiacanthidae", "Amphilochidea", "Cyphocarididae", "Neogastropoda", "Conoidea", "Raphitomidae"]
     for term in ("Synechococcus", "Novipirellula methanifontis", "Gigantidas haimaensis", "Ophioplinthaca", "Ophiophthalmus", "Cyphocaris"):
         if re.search(r"\b" + term + r"\b", title) and not any(term in other for other in italic_terms):
@@ -100,6 +102,7 @@ def _sentence_case(raw):
                   "East Antarctic Plateau", "Dry Valleys", "LiDAR", "Bacteroidetes", "Nitzschia"]
     protected += ["Bratina Island", "Disko Bay", "West Antarctic Peninsula", "Transpolar Drift", "Siberian", "Pacific Arctic"]
     protected += ["Håkon Mosby Mud Volcano", "Ruditapes", "Fragilariopsis"]
+    protected += ["Branchinecta", "Daday"]
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = protected_pattern(term)

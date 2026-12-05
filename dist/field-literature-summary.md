@@ -1,9 +1,9 @@
 # Field literature library: recent works and highly cited classics
 # 领域文献库：近期文献与高被引经典文献
 
-As of / 截至：**2026-11-26**. 16593 unique DOI records across 8 fields; 621 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
+As of / 截至：**2026-11-26**. 16594 unique DOI records across 8 fields; 644 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
 
-共 16593 条唯一 DOI 记录，覆盖 8 个领域，其中 621 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
+共 16594 条唯一 DOI 记录，覆盖 8 个领域，其中 644 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
 
 > Discovery inventory, not a systematic review and not evidence. Every record awaits source review unless it links to a curated profile. Citation counts come from Crossref as retrieved (2026-11-26 – 2026-11-30, UTC) and are lower than Scopus or Google Scholar counts; they rank works within a field and are not quality scores.
 >
@@ -15,15 +15,16 @@ As of / 截至：**2026-11-26**. 16593 unique DOI records across 8 fields; 621 a
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 123 | 62 | 30 | 0 | 18 | ≥30 | 40 | ≥4 |
 | Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 88 | 45 | 21 | 0 | 13 | ≥30 | 40 | ≥4 |
-| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 786 | 233 | 55 | 0 | 47 | ≥75 | 40 | ≥8 |
-| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 618 | 185 | 51 | 0 | 107 | ≥75 | 40 | ≥8 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2208 | 446 | 56 | 0 | 112 | ≥100 | 30 | ≥12 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8145 | 915 | 128 | 2 | 165 | ≥150 | 25 | ≥25 |
-| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 761 | 79 | 136 | 0 | 245 | ≥30 | 40 | ≥12 |
-| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2764 | 586 | 75 | 1 | 212 | ≥75 | 40 | ≥12 |
+| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 786 | 233 | 55 | 0 | 53 | ≥75 | 40 | ≥8 |
+| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 617 | 185 | 51 | 0 | 108 | ≥75 | 40 | ≥8 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2210 | 446 | 56 | 0 | 120 | ≥100 | 30 | ≥12 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8141 | 915 | 128 | 2 | 175 | ≥150 | 25 | ≥25 |
+| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 765 | 79 | 136 | 0 | 250 | ≥30 | 40 | ≥12 |
+| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2761 | 586 | 75 | 1 | 214 | ≥75 | 40 | ≥12 |
 
 ## Method / 方法
 
+- **Post-cutoff supplements / 截止后补充**: individually verified publisher records are identified in their membership provenance and do not advance the bulk-search date. / 个别经出版方核查的补充文献注明收录来源，不改变批量检索日期。
 - **Recent tier / 近期层**: every record that passes the field scope screen and was first published inside the rolling window, including works that at least recent_min_local_citations recent field papers cite. Imprecise dates count only when their whole interval is inside. / 首次发表日期完全落在滚动窗口内并通过领域范围筛选的全部记录，包括被足够多篇近期领域文献引用的文献。
 - **Classic and foundation tiers / 经典层与基础层**: Classics and foundations are first published before the field's recent window and have at least classic_min_citations Crossref citations. A classic passes the field scope screen and either ranks within classic_top_per_query among the screened pre-window results of at least one field query, or is cited by at least classic_min_local_citations of the field's recent journal records (Crossref open reference lists). A foundation is cited that often but names only the field topic in its title, not its region: a general work the field relies on. Software, database and method titles are not foundations. Curated sources and explicit supplements older than the window are classics when they meet the citation floor, otherwise baselines. Documented citation-matching artifacts do not count towards the floor. / 经典文献须早于领域近期窗口首次发表、通过领域范围筛选、Crossref 被引次数不低于领域下限，并在至少一个领域检索式的窗口前结果中位列前若干名，或被足够多篇近期领域期刊文献引用（依据 Crossref 开放参考文献）。基础文献同样早于窗口并达到引用下限、被足够多篇近期领域文献引用，但标题只含领域主题词、不含地理词，代表领域依赖的通用基础研究；软件、数据库与方法类标题不计入。早于窗口的已建档来源及明确补充文献达到下限即列为经典，否则列为基线。已记录的引用匹配异常不计入引用下限。
 - **Cited by recent field papers / 近期领域文献引用**: how many of the field's recent journal records cite the work in their Crossref reference lists. It is a local citation count: it shows what the field builds on, including works that do not name the field's region, and depends on publishers depositing references. / 指该领域近期期刊记录中，在 Crossref 参考文献列表里引用该文献的篇数，反映领域实际依赖的基础文献，覆盖范围取决于出版方是否提交参考文献。
@@ -309,7 +310,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Antarctic prokaryotes / 南极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **786** · Classic / 经典 **233** · Foundation / 基础 **55** · Baseline / 基线 **0** · Curated / 已建档 **47**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **786** · Classic / 经典 **233** · Foundation / 基础 **55** · Baseline / 基线 **0** · Curated / 已建档 **53**
 
 Classic routes / 经典入选途径：query rank / 检索排名 179 · cited by recent field papers / 近期领域文献引用 54 · editorial / 编辑补充 0. Reference lists / 参考文献列表：687 of 709 recent journal records / 篇近期期刊记录。
 
@@ -453,7 +454,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic prokaryotes / 北极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **618** · Classic / 经典 **185** · Foundation / 基础 **51** · Baseline / 基线 **0** · Curated / 已建档 **107**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **617** · Classic / 经典 **185** · Foundation / 基础 **51** · Baseline / 基线 **0** · Curated / 已建档 **108**
 
 Classic routes / 经典入选途径：query rank / 检索排名 162 · cited by recent field papers / 近期领域文献引用 21 · editorial / 编辑补充 2. Reference lists / 参考文献列表：528 of 544 recent journal records / 篇近期期刊记录。
 
@@ -599,7 +600,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2208** · Classic / 经典 **446** · Foundation / 基础 **56** · Baseline / 基线 **0** · Curated / 已建档 **112**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2210** · Classic / 经典 **446** · Foundation / 基础 **56** · Baseline / 基线 **0** · Curated / 已建档 **120**
 
 Classic routes / 经典入选途径：query rank / 检索排名 332 · cited by recent field papers / 近期领域文献引用 113 · editorial / 编辑补充 1. Reference lists / 参考文献列表：1941 of 2007 recent journal records / 篇近期期刊记录。
 
@@ -769,7 +770,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8145** · Classic / 经典 **915** · Foundation / 基础 **128** · Baseline / 基线 **2** · Curated / 已建档 **165**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8141** · Classic / 经典 **915** · Foundation / 基础 **128** · Baseline / 基线 **2** · Curated / 已建档 **175**
 
 Classic routes / 经典入选途径：query rank / 检索排名 526 · cited by recent field papers / 近期领域文献引用 389 · editorial / 编辑补充 0. Reference lists / 参考文献列表：6453 of 6980 recent journal records / 篇近期期刊记录。
 
@@ -951,7 +952,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## South China Sea cold seeps / 南海冷泉
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **761** · Classic / 经典 **79** · Foundation / 基础 **136** · Baseline / 基线 **0** · Curated / 已建档 **245**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **765** · Classic / 经典 **79** · Foundation / 基础 **136** · Baseline / 基线 **0** · Curated / 已建档 **250**
 
 Classic routes / 经典入选途径：query rank / 检索排名 71 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：671 of 711 recent journal records / 篇近期期刊记录。
 
@@ -1099,7 +1100,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Cold seeps across regions / 全球冷泉比较
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2764** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **212**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2761** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **214**
 
 Classic routes / 经典入选途径：query rank / 检索排名 328 · cited by recent field papers / 近期领域文献引用 257 · editorial / 编辑补充 1. Reference lists / 参考文献列表：2209 of 2444 recent journal records / 篇近期期刊记录。
 

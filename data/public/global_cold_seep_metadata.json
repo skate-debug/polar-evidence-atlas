@@ -6489,6 +6489,167 @@
       "URL": "https://doi.org/10.1007/s12040-025-02569-3",
       "article-number": "124"
     },
+    "10.1007/s12237-026-01685-7": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2026-03-16T00:00:00Z",
+            "timestamp": 1773619200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2026-03-16T00:00:00Z",
+            "timestamp": 1773619200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "DOI": "10.1007/s12237-026-01685-7",
+      "type": "journal-article",
+      "title": "Potential for Manganese Oxide Driven Anaerobic Methane Oxidation in Sediments of a Seasonally Euxinic Coastal Basin",
+      "volume": "49",
+      "author": [
+        {
+          "given": "Robin",
+          "family": "Klomp",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Anna J.",
+          "family": "Wallenius",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Niels A. G. M.",
+          "family": "van Helmond",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0979-5594",
+          "authenticated-orcid": false,
+          "given": "Wytze K.",
+          "family": "Lenstra",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Olga M.",
+          "family": "Żygadłowska",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mike S. M.",
+          "family": "Jetten",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Caroline P.",
+          "family": "Slomp",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            16
+          ]
+        ]
+      },
+      "container-title": "Estuaries and Coasts",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            16
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1007/s12237-026-01685-7",
+      "relation": {},
+      "article-number": "72"
+    },
     "10.1007/s13131-021-1899-7": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "9",
@@ -84588,6 +84749,217 @@
       "URL": "https://doi.org/10.3389/fmicb.2026.1709097",
       "relation": {},
       "article-number": "1709097"
+    },
+    "10.3389/fmicb.2026.1877669": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                9
+              ]
+            ],
+            "date-time": "2026-09-09T00:00:00Z",
+            "timestamp": 1788912000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2026.1877669",
+      "type": "journal-article",
+      "title": "Alkane-oxidizing consortia produce substantial amounts of disaccharides",
+      "volume": "17",
+      "author": [
+        {
+          "given": "Stian",
+          "family": "Torset",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "Alfred Wegener Institute, Helmholtz Center for Polar and Marine Research",
+              "place": [
+                "Bremerhaven, Germany"
+              ]
+            },
+            {
+              "name": "Faculty of Geosciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "Department of Microbiology, Radboud Institute for Biological and Environmental Sciences, Radboud University",
+              "place": [
+                "Nijmegen, Netherlands"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lennart",
+          "family": "Stock",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Geosciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "MARUM, Center of Marine Environmental Sciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "ICBM, Institute for Chemistry and Biology of the Marine Environment, Carl von Ossietzky University Oldenburg",
+              "place": [
+                "Oldenburg, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marcus",
+          "family": "Elvert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Faculty of Geosciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "MARUM, Center of Marine Environmental Sciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Manuel",
+          "family": "Liebeke",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "Department for Metabolomics, Faculty of Agriculture and Nutrition, University of Kiel",
+              "place": [
+                "Kiel, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gunter",
+          "family": "Wegener",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "Faculty of Geosciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "MARUM, Center of Marine Environmental Sciences, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            9
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2026.1877669",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2026.1877669.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2026.1877669.s002",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "article-number": "1877669"
     },
     "10.3389/fphys.2018.01456": {
       "publisher": "Frontiers Media SA",

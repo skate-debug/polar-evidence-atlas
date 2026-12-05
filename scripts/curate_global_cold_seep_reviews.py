@@ -75,7 +75,8 @@ def main():
     HABITATS["terrestrial-seep"] = terrestrial["id"]
     if args.refresh:
         new_source_ids = {"src:gcs-" + packet["slug"] for packet in packets if not packet.get("existing_source_id") and not packet.get("transferred_to_scs")}
-        new_claim_ids = {"claim:gcs-" + packet["slug"] for packet in packets if not packet.get("transferred_to_scs")}
+        new_claim_ids = {"claim:gcs-" + packet["slug"] for packet in packets
+                         if not packet.get("existing_source_id") and not packet.get("transferred_to_scs")}
         sources = [item for item in sources if item["id"] not in new_source_ids]
         claims = [item for item in claims if item["id"] not in new_claim_ids]
     by_doi = {source["doi"]: source for source in sources}

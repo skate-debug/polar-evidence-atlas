@@ -1,0 +1,139 @@
+{
+  "reviewed_at": "2026-12-04",
+  "papers": [
+    {
+      "doi": "10.1038/s41467-026-75951-4",
+      "slug": "oden-north-greenland-meltwater-methane-isotopes",
+      "title_zh": "奥登号北格陵兰航次冰川融水的甲烷同位素",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:greenland"],
+      "habitats": ["habitat:glacier-fed-freshwater","habitat:lake"],
+      "methods": ["method:geochemistry","method:compound-specific-isotopes"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13400647/",
+      "type": ["Glacier runoff and periglacial methane survey","冰川径流与冰缘水体甲烷调查"],
+      "scope": ["Meltwater and nearby lakes, creeks and rivers in north Greenland, near Petermann, Sherard Osborn, Victoria and Nordenskjöld fjords.","北格陵兰彼得曼、谢拉德·奥斯本、维多利亚和诺登舍尔德峡湾附近的融水及冰缘湖泊、溪流、河流。"],
+      "time": ["August–September 2024 GEOEO-North of Greenland expedition on icebreaker Oden.","2024 年 8—9 月奥登号破冰船 GEOEO 北格陵兰航次。"],
+      "design": ["Paired dissolved methane concentrations and carbon isotopes with geological source comparisons.","将溶解甲烷浓度和碳同位素与地质端元资料对比。"],
+      "use": ["Use as an expedition-based counterexample to assuming that subglacial methane is always produced by contemporary microbes.","可作为航次实证对照，避免假设所有冰下甲烷均由现代微生物产生。"],
+      "limit": ["Isotope signatures constrain rather than uniquely identify mixtures or oxidation; sampled northern catchments do not represent all Greenland.","同位素特征对混合或氧化具有约束但不能唯一判别；所采北部流域并不代表整个格陵兰。"],
+      "findings": [
+        {"id":"northern-meltwater-source-constraints","object":"process:methanogenesis","evidence":"inferred","statement":["Northern meltwaters contained approximately 12–20 nM dissolved methane with δ¹³C of −41.9 to −35.1‰. Together with regional geology, the isotope values were consistent with a thermogenic contribution.","北部融水溶解甲烷约为 12—20 nM，δ¹³C 为 −41.9 至 −35.1‰。结合同一区域地质，这些同位素值与热成因甲烷贡献一致。"],"basis":["Measured concentrations and isotope ratios interpreted against glacial catchments and regional sedimentary sources.","实测浓度及同位素比值，并与冰川流域和区域沉积源对照解释。"],"locator":["Methods, Methane concentration and Stable carbon isotopes; Results, Figures 2–3 and Supplementary Table 1.","方法：甲烷浓度及稳定碳同位素；结果：图 2—3 和补表 1。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-025-04665-x",
+      "slug": "resice-harmonized-bipolar-ice-core-data",
+      "title_zh": "RESICE 两极海冰岩芯再利用数据库",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic","Antarctic"],
+      "regions": ["region:arctic-ocean","region:southern-ocean"],
+      "habitats": ["habitat:sea-ice"],
+      "methods": ["method:geochemistry"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11926198/",
+      "type": ["Bipolar data descriptor and harmonization audit","两极数据说明与统一性核验"],
+      "scope": ["Sea-ice cores from multiple Arctic and Antarctic source datasets, with measurement depth and source-specific physical metadata.","来自北极和南极多个已有数据集的海冰岩芯，含测量深度及原数据特异的物理元数据。"],
+      "time": ["Compilation of multi-campaign observations; sampling times are attached to each reusable record rather than one collection date.","汇编多个航次观测；采样时间按可复用记录附列，无统一采样日期。"],
+      "design": ["Traced variables to primary datasets and contextual documentation, standardized units and depth conventions, and spot-checked traceability.","追踪变量至原始数据及背景文献，统一单位及深度定义，并抽查溯源性。"],
+      "use": ["Use for matching temperature, salinity and sampling depth when comparing sea-ice microbiome studies.","可用于比较海冰微生物组研究时匹配温度、盐度和采样深度。"],
+      "limit": ["The data descriptor harmonizes existing measurements, not microbial communities; technical validation spot-checks transfer and does not validate each original sensor.","该数据说明统一的是已有理化测量而非微生物群落；技术核验抽查数据转移，不逐一验证原传感器。"],
+      "findings": [
+        {"id":"dataset-depth-aligned-temperature-salinity","object":"habitat:sea-ice","evidence":"reported","statement":["The public tabular release contains 2,745 temperature and 2,862 salinity measurements across 4,327 depth rows, with coincident temperature and salinity measurements sharing rows.","公开表格版含 2,745 条温度和 2,862 条盐度测量，分布于 4,327 个深度行；同深度的温度和盐度共用一行。"],"basis":["The article enumerates measurements and depth rows separately; neither count is the number of unique cores.","文献分别列出测量值与深度行，两种计数均不是独立冰芯数量。"],"locator":["Methods, reuse and source matching; Data Records, first paragraph and Table 8; Technical Validation, Consistency of RESICE.","方法：数据再利用与来源匹配；数据记录首段及表 8；技术验证：RESICE 一致性。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-41706-w",
+      "slug": "east-antarctic-granular-sea-ice-connectivity",
+      "title_zh": "东南极粒状海冰的垂向卤水连通阈值",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:east-antarctica"],
+      "habitats": ["habitat:sea-ice"],
+      "methods": ["method:in-situ-monitoring","method:microscopy"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13056909/",
+      "type": ["Field permeability and tracer evidence with a physical model","野外渗透性、示踪证据与物理模型"],
+      "scope": ["First-year Antarctic pack ice off East Antarctica, with distinct ice textures.","东南极外海具有不同晶体结构的一年生南极浮冰。"],
+      "time": ["SIPEX I in September–October 2007 and SIPEX II in September–October 2012.","2007 年 9—10 月 SIPEX I 及 2012 年 9—10 月 SIPEX II 航次。"],
+      "design": ["Compared in situ permeability and vertical tracer penetration with brine fractions estimated from depth-resolved salinity and temperature.","将原位渗透性、垂向示踪渗入深度与分层温盐估计的卤水体积分数比较。"],
+      "use": ["Use as a physical reason to distinguish granular and columnar ice when interpreting exchanges between sea ice and underlying water.","可用于解释为何讨论海冰与冰下水交换时需区分粒状冰和柱状冰。"],
+      "limit": ["The threshold applies to bulk flow over at least centimetres under the sampled conditions; it is not a prohibition on microscopic flow or a measured microbial activity threshold.","该阈值针对所采条件下至少厘米尺度的整体输运；不意味着无微尺度水流，也不是实测微生物活性阈值。"],
+      "findings": [
+        {"id":"bulk-flow-brine-fraction","object":"driver:sea-ice-structure","evidence":"inferred","statement":["Bail and tracer observations supported a transition near 10% brine volume for bulk vertical flow through granular ice, above the roughly 5% benchmark discussed for columnar ice.","抽水与示踪观测支持粒状海冰的整体垂向流动在卤水体积分数约 10% 时转变，高于柱状冰约 5% 的参考值。"],"basis":["Antarctic tracer and permeability observations interpreted with ice texture and percolation analysis.","结合海冰晶体结构和渗流分析解释南极示踪及渗透性观测。"],"locator":["Methods, field permeability methods; Results, Field experiments, Figures 2–3; Discussion, scale limitation.","方法：野外渗透性测量；结果：野外试验，图 2—3；讨论：尺度限制。"]}
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-68762-0",
+      "slug": "mosaic-snow-sea-ice-recrystallization",
+      "title_zh": "MOSAiC 漂流站海冰对雪层的再结晶供给",
+      "fields": ["polar-earth-system"],
+      "domains": ["Polar Earth system"],
+      "poles": ["Arctic"],
+      "regions": ["region:central-arctic"],
+      "habitats": ["habitat:sea-ice","habitat:polar-snowpack"],
+      "methods": ["method:in-situ-monitoring","method:compound-specific-isotopes"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12987933/",
+      "type": ["Repeat snowpack observations and isotope mixing analysis","雪层重复观测与同位素混合分析"],
+      "scope": ["Snow on MOSAiC Central Observatory 1 sea ice in the high Arctic, 83.4°–88.6°N.","北极高纬 83.4°—88.6°N 的 MOSAiC 一号中央观测点海冰积雪。"],
+      "time": ["November 2019–May 2020, prior to melt influence in the analyzed interval.","2019 年 11 月至 2020 年 5 月；分析区间不包括融化影响。"],
+      "design": ["Combined snowpack temperature and density measurements with oxygen isotope profiles to estimate the contribution of ice-derived water vapor.","结合雪层温度、密度及氧同位素剖面，估计源自海冰的水汽贡献。"],
+      "use": ["Use to distinguish marine-ice-derived water in an overlying snow layer from atmospheric inputs; do not equate it with transport of cells.","可用于区分上覆积雪中来自海冰的水分与大气输入，不能等同于细胞输运。"],
+      "limit": ["A two-endmember model with assumptions about vapor retention and heterogeneous snow; it is not a measured flux of salts, nutrients or microorganisms.","为双端元模型，对水汽留存和雪层异质性设定假设；并非盐分、营养盐或微生物通量实测。"],
+      "expedition_ids": ["expedition:mosaic-2019-2020"],
+      "findings": [
+        {"id":"snow-water-equivalent-from-recrystallization","object":"habitat:polar-snowpack","evidence":"modeled","statement":["For the analyzed snow profiles, the isotope model estimated an ice-derived contribution of 18 ± 7 mm snow-water equivalent for mean snow height of 192 ± 10 mm.","对所分析雪层剖面，同位素模型估计在平均积雪高度 192 ± 10 毫米时，来源于海冰的雪水当量为 18 ± 7 毫米。"],"basis":["Two-endmember oxygen isotope model combined with snow height and density.","将氧同位素双端元模型与雪高及密度结合。"],"locator":["Methods, snow measurements; Results, Quantifying isotopic enrichment with two-source endmembers, Figure 6.","方法：积雪测量；结果：双端元模型量化同位素富集，图 6。"]}
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-026-02536-0",
+      "slug": "larsen-c-iron-rich-sediment-microbiota",
+      "title_zh": "拉森 C 冰架下方沉积物的微生物组成与铁矿化证据",
+      "fields": ["antarctic-prokaryotes","polar-earth-system"],
+      "domains": ["Antarctic prokaryotes","Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:antarctic-peninsula","region:weddell-gyre"],
+      "habitats": ["habitat:marine-sediment","habitat:ice-shelf-cavity"],
+      "methods": ["method:amplicon-sequencing","method:genome-resolved-analysis","method:geochemistry"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-026-02536-0",
+      "type": ["Ice-shelf sediment-core microbiome and geochemistry","冰架下沉积岩芯的微生物组与地球化学"],
+      "scope": ["Larsen C Ice Shelf embayment on the Antarctic Peninsula; GC16B core and 37 sampled horizons for 16S data.","南极半岛拉森 C 冰架湾的 GC16B 岩芯及 37 个取得 16S 数据的沉积层位。"],
+      "time": ["Holocene sediment archive with dated changes in ice and marine conditions; core sampled in a modern expedition.","全新世沉积记录，涵盖已定年的冰体和海洋环境转变；岩芯于现代航次采集。"],
+      "design": ["Compared depth-resolved 16S communities and geochemical indicators, and annotated genomes from selected sediment layers.","比较不同深度的 16S 群落和地球化学指标，并对选定沉积层回收的基因组进行注释。"],
+      "use": ["Use for connecting historical ice-shelf changes with modern subsurface microbial zonation, carefully distinguishing sediment history from microbial age.","可用于将冰架历史变化与现今地下微生物分带联系，注意区分沉积历史和微生物年龄。"],
+      "limit": ["One sediment core. A gene or assay result supports functional potential, not an in situ iron oxidation rate or the age of particular cells.","仅一根沉积岩芯。基因或实验结果提供功能潜力证据，不代表原位铁氧化速率或特定细胞年龄。"],
+      "findings": [
+        {"id":"sediment-facies-community-comparison","object":"habitat:marine-sediment","evidence":"inferred","statement":["Amplicon profiles distinguished the study's contrasting marine depositional phases. A candidate bacterial lineage with iron-oxidation potential was recovered from selected layers, but active counts and in situ reaction rates were not measured through the core.","扩增子图谱可区分研究中的两种海相沉积阶段；选定层位回收到具铁氧化潜力的细菌候选谱系，但并未沿岩芯直接测定活性细胞数量或原位反应速率。"],"basis":["Depth-resolved composition and genome-resolved metabolic inference contextualized by sediment facies.","按深度解析组成及基因组代谢潜力，并以沉积相为背景。"],"locator":["Methods, Sample collection; Results, Microbiota reflect environmental change and Iron oxidation by a keystone bacterial taxon, Figures 1 and 3.","方法：样品采集；结果：微生物组与环境变化、关键细菌类群的铁氧化，图 1 和图 3。"]}
+      ]
+    },
+    {
+      "doi": "10.1098/rsbl.2026.0309",
+      "slug": "weddell-isopods-sea-ice-and-current",
+      "title_zh": "南大西洋扇区底栖等足目多样性与海冰和海流",
+      "fields": ["polar-eukaryotes","polar-earth-system"],
+      "domains": ["Polar eukaryotes","Polar Earth system"],
+      "poles": ["Antarctic"],
+      "regions": ["region:southern-ocean","region:weddell-gyre"],
+      "habitats": ["habitat:benthos"],
+      "methods": ["method:in-situ-monitoring","method:remote-sensing"],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730635/",
+      "type": ["Multi-expedition seabed faunal survey","多航次海底动物群调查"],
+      "scope": ["Atlantic sector of the Southern Ocean, between 60° and 77°S, with sled samples collected from 403–4,976 m depth.","南大洋大西洋扇区南纬 60°—77°，海底拖橇样品来自水深 403—4,976 米。"],
+      "time": ["Four expeditions in 2012–2019, including Polarstern PS118 and James Clark Ross cruises.","2012—2019 年四次航次，包括极星号 PS118 和 James Clark Ross 号航次。"],
+      "design": ["Standardized epibenthic sledge samples by haul length, screened environmental correlates and related spatial community patterns to sea ice and currents.","按拖曳长度标准化表栖底栖拖橇样品，筛选环境相关变量并检验群落空间格局与海冰、海流的关系。"],
+      "use": ["Use for pelagic–benthic habitat context and expedition comparisons, not as a microbial-diversity survey.","可用于表层海洋与海底生境联系及航次对比，不是微生物多样性调查。"],
+      "limit": ["The geographic correlations are not measurements of future local extinctions or causal effects of ice cover.","地理相关性不能直接测量未来局地灭绝，也不能证明海冰覆盖的因果作用。"],
+      "findings": [
+        {"id":"ice-cover-and-benthic-richness","object":"driver:sea-ice-cover","evidence":"inferred","statement":["Isopod species richness was higher where sea-ice cover was greater in the sampled comparisons. Current velocity and sea ice were the environmental variables that best explained variation in assemblage composition in the reported analysis.","报告的对比中，海冰覆盖率较高的地点等足目物种丰富度较高；海流速度与海冰是最能解释群落组成变异的环境变量。"],"basis":["Spatial association with standardized sled catches and redundancy analysis.","基于标准化拖橇捕获样本的空间关联及冗余分析。"],"locator":["Material and methods, expedition sampling; Results and discussion §3(a), Figure 1D and Table 1.","材料与方法：航次采样；结果与讨论第 3(a) 节，图 1D 和表 1。"]}
+      ]
+    }
+  ],
+  "holds": []
+}

@@ -148,6 +148,13 @@ def main():
             raise SystemExit(f"Verified SCS placement needs supporting full text: {doi}")
         if identity or packet.get("verify_field_scope"):
             source["curation"]["verified_fields"] = ["scs-cold-seeps"]
+        if packet.get("retain_international_comparison"):
+            reviews_global = read(DATA / "global_cold_seep_reviews.json", {"reviews": []})["reviews"]
+            if (not identity or access not in {"full_text_extracts", "publisher_full_text_extracts"}
+                    or not any(r["doi"] == doi and r.get("status") == "curated" and r.get("source_id") == sid
+                               for r in reviews_global)):
+                raise SystemExit(f"Retaining an international comparison requires a matching curated review: {doi}")
+            source["curation"]["verified_fields"].append("global-cold-seeps")
         claim = {"id": cid, "source_id": sid, "subject": sid,
             "predicate": packet.get("predicate", "associated_with"), "object": packet["object"],
             "statement": finding[0], "scope": scope[0], "evidence_type": packet["evidence_type"],
