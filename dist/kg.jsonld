@@ -7734,6 +7734,422 @@
       "schema:sameAs": "https://doi.org/10.5194/amt-19-3983-2026"
     },
     {
+      "@id": "src:fl-kilpisjarvi-tunturi-soil-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Tunturi virus isolates and metagenome-assembled viral genomes provide insights into the virome of Acidobacteriota in Arctic tundra soils",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1186/s40168-025-02053-6",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-025-02053-6"
+    },
+    {
+      "@id": "src:fl-greenland-ice-sheet-giant-virus-markers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Giant viral signatures on the Greenland ice sheet",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1186/s40168-024-01796-y",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-024-01796-y"
+    },
+    {
+      "@id": "src:fl-kongsfjorden-april-june-phages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ecological Interaction between Bacteriophages and Bacteria in Sub-Arctic Kongsfjorden Bay, Svalbard, Norway",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3390/microorganisms12020276",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms12020276"
+    },
+    {
+      "@id": "src:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Lower viral evolutionary pressure under stable versus fluctuating conditions in subzero Arctic brines",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40168-023-01619-6",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01619-6"
+    },
+    {
+      "@id": "src:fl-rothera-phytoplankton-size-and-viral-loss",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Viral lysis modifies seasonal phytoplankton dynamics and carbon flow in the Southern Ocean",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1038/s41396-021-01033-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-021-01033-6"
+    },
+    {
+      "@id": "src:fl-livingston-deglaciated-soil-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Short-term virus-host interactions and functional dynamics in recently deglaciated Antarctic tundra soils",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismeco/ycaf157",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycaf157"
+    },
+    {
+      "@id": "src:fl-micromonas-polaris-virus-temperature",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Temperature modulates dominance of a superinfecting Arctic virus in its unicellular algal host",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismejo/wrae161",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrae161"
+    },
+    {
+      "@id": "src:fl-arctic-diazotroph-qpcr-detection",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distribution and survival strategies of endemic and cosmopolitan diazotrophs in the Arctic Ocean",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41396-023-01424-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-023-01424-x"
+    },
+    {
+      "@id": "src:fl-canada-basin-terrestrial-aromatic-genes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Degradation pathways for organic matter of terrestrial origin are widespread and expressed in Arctic Ocean microbiomes",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1186/s40168-022-01417-6",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-022-01417-6"
+    },
+    {
+      "@id": "src:fl-fildes-lake-bacteria-space-time",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Higher variability of bacterial communities across space than over time in Antarctic lakes, and contrasting assembly processes",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/aem.01079-25",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01079-25"
+    },
+    {
+      "@id": "src:fl-wap-diatom-transcript-assemblages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Molecular physiology of Antarctic diatom natural assemblages and bloom event reveal insights into strategies contributing to their ecological success",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1128/msystems.01306-23",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.01306-23"
+    },
+    {
+      "@id": "src:fl-bransfield-krill-gut-microbiome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rich microbial and depolymerising diversity in Antarctic krill gut",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1128/spectrum.04035-23",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.04035-23"
+    },
+    {
+      "@id": "src:fl-deception-penguin-guano-iron",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The contribution of penguin guano to the Southern Ocean iron pool",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37132-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37132-5"
+    },
+    {
+      "@id": "src:fl-fram-strait-prochlorococcus-otu",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Contrasting Marine Microbial Communities of the Fram Strait with the First Confirmed Record of Cyanobacteria Prochlorococcus marinus in the Arctic Region",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/biology12091246",
+      "schema:sameAs": "https://doi.org/10.3390/biology12091246"
+    },
+    {
+      "@id": "src:fl-sots-giant-virus-transcription",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Giant Virus Infection Signatures Are Modulated by Euphotic Zone Depth Strata and Iron Regimes of the Subantarctic Southern Ocean",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1128/msystems.01260-22",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.01260-22"
+    },
+    {
+      "@id": "src:fl-fildes-green-red-snow-cazymes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Decrypting the phylogeny and metabolism of microbial dark matter in green and red Antarctic snow",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismeco/ycaf003",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycaf003"
+    },
+    {
+      "@id": "src:fl-livingston-rocky-outcrop-microbes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic rocky outcrops as microbial diversity and biogeochemical hotspots",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag101",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag101"
+    },
+    {
+      "@id": "src:fl-atlantic-southern-ocean-nanoplankton-chlorophyll",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nanoplankton: The dominant vector for carbon export across the Atlantic Southern Ocean in spring",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.adi3059",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adi3059"
+    },
+    {
+      "@id": "src:fl-solace-mesopelagic-particle-attenuation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Respiratory quotients of particle-associated microbes track carbon flux attenuation in the mesopelagic Southern Ocean",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1093/ismejo/wraf255",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wraf255"
+    },
+    {
+      "@id": "src:fl-milne-fiord-epishelf-virome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate-Endangered Arctic Epishelf Lake Harbors Viral Assemblages with Distinct Genetic Repertoires",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/aem.00228-22",
+      "schema:sameAs": "https://doi.org/10.1128/aem.00228-22"
+    },
+    {
+      "@id": "src:fl-arctic-shelf-pseudoalteromonas-phages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic Analysis of Two Cold-Active Pseudoalteromonas Phages Isolated from the Continental Shelf in the Arctic Ocean",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/v15102061",
+      "schema:sameAs": "https://doi.org/10.3390/v15102061"
+    },
+    {
+      "@id": "src:fl-antarctic-soil-phage-perkons",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic and experimental characterization of unique Antarctic temperate phage Perkons reveals multiple integrases and complex lysogenic dynamics in Psychrobacillus sp. L4",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s12866-026-05031-6",
+      "schema:sameAs": "https://doi.org/10.1186/s12866-026-05031-6"
+    },
+    {
+      "@id": "src:fl-antarctic-sea-ice-phage-adsorption",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Virus-Host Interactions and Genetic Diversity of Antarctic Sea Ice Bacteriophages",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/mbio.00651-22",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.00651-22"
+    },
+    {
+      "@id": "src:fl-n-ice2015-bottom-ice-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A Winter-to-Summer Transition of Bacterial and Archaeal Communities in Arctic Sea Ice",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/microorganisms10081618",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms10081618"
+    },
+    {
+      "@id": "src:fl-ofotfjorden-oiled-ice-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Assessment of Hydrocarbon Degradation Potential in Microbial Communities in Arctic Sea Ice",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/microorganisms10020328",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms10020328"
+    },
+    {
+      "@id": "src:fl-kerguelen-iron-and-carbon-transporters",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal patterns in microbial carbon and iron transporter expression in the Southern Ocean",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40168-023-01600-3",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01600-3"
+    },
+    {
+      "@id": "src:fl-east-antarctic-soil-hydrogen-oxidation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Resilient Antarctic soil bacteria consume trace gases across wide temperature ranges",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/ismejo/wrag020",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrag020"
+    },
+    {
+      "@id": "src:fl-erebus-tramway-ridge-thermophiles",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nutritional niches of potentially endemic, facultatively anaerobic heterotrophs from an isolated Antarctic terrestrial hydrothermal refugium elucidated through metagenomics",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1186/s40793-024-00655-5",
+      "schema:sameAs": "https://doi.org/10.1186/s40793-024-00655-5"
+    },
+    {
+      "@id": "src:fl-ps118-sea-ice-cover-sediments",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Impact of Sea Ice Cover on Microbial Communities in Antarctic Shelf Sediments",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/microorganisms11061572",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms11061572"
+    },
+    {
+      "@id": "src:fl-hudson-bay-ice-microbial-food-web",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Contrasting sea ice conditions shape microbial food webs in Hudson Bay (Canadian Arctic)",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s43705-022-00192-7",
+      "schema:sameAs": "https://doi.org/10.1038/s43705-022-00192-7"
+    },
+    {
+      "@id": "src:fl-weddell-gyre-open-ocean-bloom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Wind-driven upwelling of iron sustains dense blooms and food webs in the eastern Weddell Gyre",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-36992-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-36992-1"
+    },
+    {
+      "@id": "src:fl-fram-strait-ice-edge-ballast-export",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Release of ballast material during sea-ice melt enhances carbon export in the Arctic Ocean",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/pnasnexus/pgae081",
+      "schema:sameAs": "https://doi.org/10.1093/pnasnexus/pgae081"
+    },
+    {
+      "@id": "src:fl-krill-fecal-pellet-carbon-sequestration",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic krill sequester similar amounts of carbon to key coastal blue carbon habitats",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-52135-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-52135-6"
+    },
+    {
+      "@id": "src:fl-chukchi-zooplankton-mercury-source",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Near surface oxidation of elemental mercury leads to mercury exposure in the Arctic Ocean biota",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-51852-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-51852-2"
+    },
+    {
+      "@id": "src:fl-phaeocystis-southern-ocean-iron-uptake",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Chasing iron bioavailability in the Southern Ocean: Insights from Phaeocystis antarctica and iron speciation",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.adf9696",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adf9696"
+    },
+    {
+      "@id": "src:fl-amundsen-polynya-particulate-amino-acids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization of Phytoplankton-Derived Amino Acids and Tracing the Source of Organic Carbon Using Stable Isotopes in the Amundsen Sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3390/md22100476",
+      "schema:sameAs": "https://doi.org/10.3390/md22100476"
+    },
+    {
+      "@id": "src:fl-greenland-antarctic-plateau-airborne-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Airborne microbial diversity over Greenlandic and Antarctic plateaus reflects divergent atmospheric connectivity",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1073/pnas.2611019123",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2611019123"
+    },
+    {
+      "@id": "src:fl-bayelva-active-layer-enzymes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Permafrost Active Layer Microbes From Ny Ålesund, Svalbard (79°N) Show Autotrophic and Heterotrophic Metabolisms With Diverse Carbon-Degrading Enzymes",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2021.757812",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2021.757812"
+    },
+    {
+      "@id": "src:fl-haima-mussel-gut-transplant",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s42523-023-00238-8",
+      "schema:sameAs": "https://doi.org/10.1186/s42523-023-00238-8"
+    },
+    {
+      "@id": "src:fl-haima-tubeworm-endosymbiont-prophage",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1016/j.isci.2023.107033",
+      "schema:sameAs": "https://doi.org/10.1016/j.isci.2023.107033"
+    },
+    {
+      "@id": "src:fl-haima-mcra-epicpcr-hosts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Developing a microfluidic‐based epicPCR reveals diverse potential hosts of the mcrA gene in marine cold seep",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1002/mlf2.12159",
+      "schema:sameAs": "https://doi.org/10.1002/mlf2.12159"
+    },
+    {
+      "@id": "src:fl-cadiz-mud-volcano-methanogenesis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmicb.2023.1157337",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2023.1157337"
+    },
+    {
+      "@id": "src:fl-sicilian-mud-volcano-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Variations in microbial community compositions and processes imposed under contrast geochemical contexts in Sicilian mud volcanoes, Italy",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fmicb.2024.1461252",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2024.1461252"
+    },
+    {
+      "@id": "src:fl-scotian-slope-seep-methane-ages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Cold seep formation from salt diapir–controlled deep biosphere oases",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1073/pnas.2316878121",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2316878121"
+    },
+    {
+      "@id": "src:fl-cascadia-seep-iron-sulfur-enrichments",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1111/1758-2229.13263",
+      "schema:sameAs": "https://doi.org/10.1111/1758-2229.13263"
+    },
+    {
+      "@id": "src:fl-hikurangi-seep-nematodes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.7717/peerj.14867",
+      "schema:sameAs": "https://doi.org/10.7717/peerj.14867"
+    },
+    {
+      "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adn0155",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adn0155"
+    },
+    {
+      "@id": "src:fl-scs-seep-methanogen-polyphosphate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1073/pnas.2608127123",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2608127123"
+    },
+    {
+      "@id": "src:fl-site-f-mussel-bacteriocytes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/gpbjnl/qzaf109",
+      "schema:sameAs": "https://doi.org/10.1093/gpbjnl/qzaf109"
+    },
+    {
+      "@id": "src:fl-haima-glass-scallop-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-71169-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-71169-6"
+    },
+    {
+      "@id": "src:fl-sakata-knoll-methane-mat",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1021/acs.est.3c09484",
+      "schema:sameAs": "https://doi.org/10.1021/acs.est.3c09484"
+    },
+    {
+      "@id": "src:fl-pacific-seep-vent-shrimp-ciliates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/jeu.70115",
+      "schema:sameAs": "https://doi.org/10.1111/jeu.70115"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -19801,6 +20217,958 @@
         "@id": "src:gcs-mackenzie-uav-seep-methane"
       },
       "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kilpisjarvi-tunturi-soil-viruses-five-tunturi-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Five tailed viruses, Tunturi 1–5, were isolated from Kilpisjärvi soil on Tunturiibacter strains from the same area. Tunturi 4 also infected Granulicella sp. J1AC2, at 10^7 PFU mL−1 versus 10^8 PFU mL−1 on its isolation host.",
+      "pkg:subject": {
+        "@id": "src:fl-kilpisjarvi-tunturi-soil-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:caudoviricetes"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kilpisjarvi-tunturi-soil-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kilpisjarvi-tunturi-soil-viruses-votu-caudoviricetes-and-hosts",
+      "@type": "pkg:Claim",
+      "schema:text": "Twenty-two metagenomes yielded 1,881 vOTUs, of which 184 were medium or high quality and 46 were predicted ≥90% complete. GeNomad assigned 1,843 (98%) to Caudoviricetes, and iPHoP linked 722 vOTUs to hosts, including 125 to Acidobacteriota.",
+      "pkg:subject": {
+        "@id": "src:fl-kilpisjarvi-tunturi-soil-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kilpisjarvi-tunturi-soil-viruses"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-giant-virus-markers-ncldv-marker-counts-by-habitat",
+      "@type": "pkg:Claim",
+      "schema:text": "After removing fragmented hits and checking NCBI, 879 NCLDV marker genes remained: 387 from red snow, 298 from snow-algal genome assemblies, 87 from green snow and 82 from dark ice. Major-capsid-protein genes fell from 211 before that screen to 67 after it.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-giant-virus-markers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-giant-virus-markers"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-giant-virus-markers-ten-giant-virus-mags",
+      "@type": "pkg:Claim",
+      "schema:text": "Bins were treated as giant-virus metagenome-assembled genomes when they carried at least five marker genes and exceeded 100 kbp. Phylogenetic placement used 10 such genomes together with 1,171 external Nucleocytoviricota genomes.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-giant-virus-markers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-giant-virus-markers"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kongsfjorden-april-june-phages-april-june-bacterial-classes",
+      "@type": "pkg:Claim",
+      "schema:text": "Mean observed bacterial OTUs were 225 in April and 100 in June. The April group was 56.5% Gammaproteobacteria, while the June group was 86.5% Alphaproteobacteria.",
+      "pkg:subject": {
+        "@id": "src:fl-kongsfjorden-april-june-phages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kongsfjorden-april-june-phages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kongsfjorden-april-june-phages-assigned-dsdna-viral-contigs",
+      "@type": "pkg:Claim",
+      "schema:text": "After quality checks, 5,996 dsDNA viral contigs were taxonomically assigned, 4,077 as bacteriophage-associated and 1,907 as eukaryotic-virus-associated.",
+      "pkg:subject": {
+        "@id": "src:fl-kongsfjorden-april-june-phages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kongsfjorden-april-june-phages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses-cryopeg-overlap-and-brine-richness",
+      "@type": "pkg:Claim",
+      "schema:text": "The two cryopeg years shared 400 of 596 vOTUs, and those shared vOTUs made up more than 97.6% of each community. Seawater richness was twice that of sea-ice brine (10,188 versus 5,084 vOTUs).",
+      "pkg:subject": {
+        "@id": "src:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses-cryopeg-genus-novelty",
+      "@type": "pkg:Claim",
+      "schema:text": "Among vOTUs of at least 10 kb, 85.5% of the cryopeg set and 54.4% of the sea-ice-brine plus seawater set did not form genus-level clusters with database viruses.",
+      "pkg:subject": {
+        "@id": "src:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-utqiagvik-cryopeg-and-sea-ice-brine-viruses"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-rothera-phytoplankton-size-and-viral-loss-pico-nano-chlorophyll-share",
+      "@type": "pkg:Claim",
+      "schema:text": "Phytoplankton of 20 µm or smaller contributed 70% (±22%, n = 13) of total chlorophyll a over the season, and 77% (±16%, n = 11) from late December to the end of the season.",
+      "pkg:subject": {
+        "@id": "src:fl-rothera-phytoplankton-size-and-viral-loss"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-rothera-phytoplankton-size-and-viral-loss"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-deglaciated-soil-viruses-proglacial-votu-lytic-prophage",
+      "@type": "pkg:Claim",
+      "schema:text": "Eight soil metagenomes yielded 106 DNA viral contigs grouped into 91 vOTUs, of which 63 were called lytic and 28 prophages. Almost half (49%) of vOTUs occurred in only one sample.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-deglaciated-soil-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-deglaciated-soil-viruses"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-micromonas-polaris-virus-temperature-burst-size-and-temperature",
+      "@type": "pkg:Claim",
+      "schema:text": "At 3°C, burst size was 226 ± 31 viruses per lysed cell for MpoV-46T versus 172 ± 19 for MpoV-45T, and dual infection lowered it to 151 ± 16. At 7°C, uninfected host growth was 0.56 ± 0.06 d−1 versus 0.34 ± 0.04 d−1 at 3°C, and particle production for both viruses was 1.5-fold faster (1.36 ± 0.21 × 10^6 versus 0.91 ± 0.14 × 10^6 particles mL−1 h−1).",
+      "pkg:subject": {
+        "@id": "src:fl-micromonas-polaris-virus-temperature"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-micromonas-polaris-virus-temperature"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-diazotroph-qpcr-detection-qpcr-detected-phylotypes",
+      "@type": "pkg:Claim",
+      "schema:text": "Arc-UCYN-A2, Arc-Alpha and Alpha-04 were detected by qPCR on each of the three cruises, whereas Arc-Bactero, Arc-Gamma-01, C. chwakensis and Alpha-02 were not detected in those samples. North of 70°N, nitrogenous nutrients were generally below 0.1 µM, with sporadic values above 1 µM in the Bering Strait.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-diazotroph-qpcr-detection"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrogen-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-diazotroph-qpcr-detection"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-canada-basin-terrestrial-aromatic-genes-aromatic-pathways-and-vanillate",
+      "@type": "pkg:Claim",
+      "schema:text": "Metagenomes contained evidence for 44 of 46 aromatic-compound degradation pathways. Vanillate monooxygenase was the most abundant terrestrial-aromatic marker in every water-column feature, at 20 copies per million reads in the fluorescent DOM maximum, compared with 8 copies per million reads for 3-O-methylgallate 3,4-dioxygenase at that feature.",
+      "pkg:subject": {
+        "@id": "src:fl-canada-basin-terrestrial-aromatic-genes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-canada-basin-terrestrial-aromatic-genes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fildes-lake-bacteria-space-time-space-exceeds-time",
+      "@type": "pkg:Claim",
+      "schema:text": "Spatial dissimilarity exceeded temporal dissimilarity for surface sediment (P = 0.00048) and surface water (P < 0.0001). Space alone accounted for 25% of sediment variation and 28% of water variation, against 6% and 4% for year. In sediment, stochastic processes were 56.7% of pairwise outcomes, of which dispersal limitation was 50.4%.",
+      "pkg:subject": {
+        "@id": "src:fl-fildes-lake-bacteria-space-time"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fildes-lake-bacteria-space-time"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wap-diatom-transcript-assemblages-transcript-group-shares",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the peninsula, dinoflagellates, diatoms, haptophytes and cryptophytes made up 37.9%, 23.1%, 21% and 2.7% of the annotated transcript pool. Fragilariopsis reached 52.5% of diatom transcripts at some shelf and slope sites, and nitrate plus nitrite remained above 15 µmol/L at every station.",
+      "pkg:subject": {
+        "@id": "src:fl-wap-diatom-transcript-assemblages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:diatoms"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wap-diatom-transcript-assemblages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bransfield-krill-gut-microbiome-bacillota-read-share",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacillota accounted for 75% of total reads in the resolved krill-gut microbiome, including families typical of intestinal tracts such as Clostridiaceae and Lachnospiraceae.",
+      "pkg:subject": {
+        "@id": "src:fl-bransfield-krill-gut-microbiome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bransfield-krill-gut-microbiome"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-deception-penguin-guano-iron-guano-iron-mass",
+      "@type": "pkg:Claim",
+      "schema:text": "Iron averaged 3.0 ± 1.4 mg g−1 of guano. For 16,725 ± 907 penguins, the breeding-season estimate was 169.4 t dry guano containing 512 ± 246 kg iron; a parallel calculation gave 165.5 t and 500 ± 241 kg iron.",
+      "pkg:subject": {
+        "@id": "src:fl-deception-penguin-guano-iron"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:iron"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-deception-penguin-guano-iron"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fram-strait-prochlorococcus-otu-prochlorococcus-read-counts",
+      "@type": "pkg:Claim",
+      "schema:text": "An OTU assigned to Prochlorococcus marinus (OTUdenovo12) was recovered from the Spitsbergen shelf, with 283 to 4,000 sequences per station in the reported tables.",
+      "pkg:subject": {
+        "@id": "src:fl-fram-strait-prochlorococcus-otu"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fram-strait-prochlorococcus-otu"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sots-giant-virus-transcription-active-giant-virus-read-share",
+      "@type": "pkg:Claim",
+      "schema:text": "The survey detected 100 unique, transcriptionally active giant-virus genomes, contributing 0.0005–0.0335% of total reads. Half of these genomes had more than 50% of their genes detected, and four had more than 80%.",
+      "pkg:subject": {
+        "@id": "src:fl-sots-giant-virus-transcription"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sots-giant-virus-transcription"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fildes-green-red-snow-cazymes-snow-color-cazyme-ordination",
+      "@type": "pkg:Claim",
+      "schema:text": "Relative abundance of CAZyme families differed between green and red snow (adonis R² = 0.164, P < 0.05). The search covered 394 enzyme families.",
+      "pkg:subject": {
+        "@id": "src:fl-fildes-green-red-snow-cazymes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fildes-green-red-snow-cazymes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-rocky-outcrop-microbes-outcrop-bacterial-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial community composition differed between outcrop and surrounding soils (NMDS axis-1 scores; t = 6.89, P < 0.001), while bacterial richness and Shannon diversity did not. Fungal communities had significantly higher richness on outcrops.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-rocky-outcrop-microbes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-rocky-outcrop-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-atlantic-southern-ocean-nanoplankton-chlorophyll-nanoplankton-chlorophyll-share",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the transect, nanoplankton contributed an average of 65 ± 12% of chlorophyll a. The mixed layer was 160 m in the marginal ice zone and 75 m in the polar-front zone, with euphotic depths of 37.5–45 m.",
+      "pkg:subject": {
+        "@id": "src:fl-atlantic-southern-ocean-nanoplankton-chlorophyll"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-atlantic-southern-ocean-nanoplankton-chlorophyll"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-solace-mesopelagic-particle-attenuation-poc-flux-attenuation",
+      "@type": "pkg:Claim",
+      "schema:text": "About 25–32% of the particulate organic carbon flux at the shallowest trap depth had been attenuated by the third depth. SOTS particles were dominated by small, dense aggregates with a high share of zooplankton fecal pellets.",
+      "pkg:subject": {
+        "@id": "src:fl-solace-mesopelagic-particle-attenuation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-solace-mesopelagic-particle-attenuation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-milne-fiord-epishelf-virome-halocline-votu-split",
+      "@type": "pkg:Claim",
+      "schema:text": "The viromes yielded 2,290 vOTUs, and only 150 (6.5%) occurred on both sides of the halocline. Diversity at 13 m was lower because one vOTU accounted for about 13% of that layer.",
+      "pkg:subject": {
+        "@id": "src:fl-milne-fiord-epishelf-virome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-milne-fiord-epishelf-virome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-shelf-pseudoalteromonas-phages-plaque-temperature-window",
+      "@type": "pkg:Claim",
+      "schema:text": "Both phages formed plaques from 1 to 40°C, including at 1 and 3°C. ACA1 production at 30°C was about two orders of magnitude higher than at 4°C, and about 10-fold lower at 40°C than at 4°C.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-shelf-pseudoalteromonas-phages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-shelf-pseudoalteromonas-phages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-soil-phage-perkons-spontaneous-prophage-increase",
+      "@type": "pkg:Claim",
+      "schema:text": "In lysogenized Psychrobacillus L4, Perkons genome copies rose from about 6.01 to 50.43 per host genome over 20 h without added inducer. With 1 µg/mL mitomycin C the 20 h ratio was 27.36.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-soil-phage-perkons"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-soil-phage-perkons"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-phage-adsorption-adsorption-rates",
+      "@type": "pkg:Claim",
+      "schema:text": "At 4°C, PANV2 adsorbed fastest (3.9 × 10^−9 mL/min; about 80% bound by 30 min), while OANV1 was slowest (4.6 × 10^−13 mL/min). PANV1 and OANV1 reached only about 70% adsorption by 12 hours.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-phage-adsorption"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-phage-adsorption"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-n-ice2015-bottom-ice-communities-bottom-ice-cells-and-nitrosopumilus",
+      "@type": "pkg:Claim",
+      "schema:text": "Combined bacterial and archaeal cells in the bottom 10 cm fell from 3.5 × 10^4 cells mL−1 in January to 6.4 × 10^3 on 21 May, then rose to 3.0 × 10^4 and 2.1 × 10^4 on 4 and 17 June. Candidatus Nitrosopumilus rose from 13.3% in January to 37.9% in March and fell to 0.6% in late June.",
+      "pkg:subject": {
+        "@id": "src:fl-n-ice2015-bottom-ice-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-n-ice2015-bottom-ice-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ofotfjorden-oiled-ice-metagenomes-hydrocarbon-gene-counts",
+      "@type": "pkg:Claim",
+      "schema:text": "Genera previously linked to hydrocarbon degradation made up 7.11% of prokaryotic sequences in seawater, 9.35% in clean ice and 12.16% in oil-encapsulated ice. Summed normalized counts of the targeted hydrocarbon genes were 146 RPKG in clean ice, 125 in seawater and 118 in oiled ice.",
+      "pkg:subject": {
+        "@id": "src:fl-ofotfjorden-oiled-ice-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ofotfjorden-oiled-ice-metagenomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kerguelen-iron-and-carbon-transporters-amino-acid-versus-iron-transporters",
+      "@type": "pkg:Claim",
+      "schema:text": "Amino-acid transporters were 25–42% of identified transporter proteins in early spring and 15–21% in late summer, while iron ABC and outer-membrane transporters were 4.6% in early spring and 15.5% in late summer at both stations.",
+      "pkg:subject": {
+        "@id": "src:fl-kerguelen-iron-and-carbon-transporters"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:iron"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kerguelen-iron-and-carbon-transporters"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctic-soil-hydrogen-oxidation-hydrogen-consumption-at-cold",
+      "@type": "pkg:Claim",
+      "schema:text": "At 4°C all 31 Dronning Maud Land soils consumed H2, 28 of them to below 0.53 ppm, at 3.6 × 10^−3 to 7.1 × 10^−1 nmol H2 h−1 g−1. At −20°C, 21 of 31 soils still consumed H2 at 2.3 × 10^−5 to 2.9 × 10^−2 nmol H2 h−1 g−1.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctic-soil-hydrogen-oxidation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:trace-gas-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctic-soil-hydrogen-oxidation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-erebus-tramway-ridge-thermophiles-novel-subsurface-bins",
+      "@type": "pkg:Claim",
+      "schema:text": "Sixty-three strain-level MAGs clustered into 35 species. Subsurface bin ERB_5_1 shared less than 40% amino-acid identity with any other Nitrososphaeria, and ERB_15_1 shared 69% amino-acid identity and 77% nucleotide identity with its nearest relative.",
+      "pkg:subject": {
+        "@id": "src:fl-erebus-tramway-ridge-thermophiles"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:geothermal-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-erebus-tramway-ridge-thermophiles"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ps118-sea-ice-cover-sediments-ice-cover-community-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "Heavy-ice and low-ice stations differed in community structure (ANOSIM r > 0.53, p < 0.001). The frequency of moderate sea ice (5–35% cover) explained 4% of variation across all sediment depths and 13% in surface layers.",
+      "pkg:subject": {
+        "@id": "src:fl-ps118-sea-ice-cover-sediments"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ps118-sea-ice-cover-sediments"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hudson-bay-ice-microbial-food-web-ice-versus-open-water",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice-covered central Hudson Bay had surface water of −1.3 to −1.4°C and chlorophyll a mostly below 1 μg L−1, while ice-free northwestern stations were 0.1–2.4°C and reached 4.81 μg L−1. Choanoflagellates plus Gyrodinium were 18.9% of ASVs in the northwest versus 2.6% in the center.",
+      "pkg:subject": {
+        "@id": "src:fl-hudson-bay-ice-microbial-food-web"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hudson-bay-ice-microbial-food-web"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-gyre-open-ocean-bloom-bloom-carbon-and-recurrence",
+      "@type": "pkg:Claim",
+      "schema:text": "The March 2019 bloom covered 9,000 km² and held up to 20 g C m−2 of particulate organic carbon in the upper 100 m, with a core concentration of 1,080 mg m−3. The same open-ocean bloom occurred in 9 of 22 years and lasted 44.5 ± 4 days on average. In 2019, Chaetoceros dichaeta made up 39–67% of surface phytoplankton cells.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-gyre-open-ocean-bloom"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:phytoplankton-bloom-phenology"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-gyre-open-ocean-bloom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fram-strait-ice-edge-ballast-export-ice-edge-poc-and-gypsum",
+      "@type": "pkg:Claim",
+      "schema:text": "At HG-IV, particulate organic carbon flux was significantly higher within 40 km of the ice edge than at 40–80 km (Wilcoxon P < 0.05) and was positively correlated with terrigenous sterol flux (Spearman P < 0.001). In 2°C roller tanks, gypsum crystals larger than 63 µm raised aggregate settling velocity throughout a 15-hour incubation (two-way ANOVA P < 0.05).",
+      "pkg:subject": {
+        "@id": "src:fl-fram-strait-ice-edge-ballast-export"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fram-strait-ice-edge-ballast-export"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-krill-fecal-pellet-carbon-sequestration-sequestered-pellet-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "The model estimates that Antarctic krill faecal pellets sequester 20 MtC per productive season, 45% of 44 MtC produced, after sinking to a mean sequestration depth of 381 m. Plausible attenuation rates change that sequestered total from 4 to 63 MtC.",
+      "pkg:subject": {
+        "@id": "src:fl-krill-fecal-pellet-carbon-sequestration"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:biological-carbon-pump"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-krill-fecal-pellet-carbon-sequestration"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-chukchi-zooplankton-mercury-source-zooplankton-mercury-mixture",
+      "@type": "pkg:Claim",
+      "schema:text": "Zooplankton total mercury averaged 64.0 ± 48.4 ng g−1 in the medium size fraction and was highest in the open Chukchi Sea (90.4 ± 31.9 ng g−1). Isotope mixing assigned about 71 ± 20% of zooplankton mercury and 83 ± 15% of Arctic cod mercury to an elemental-mercury source.",
+      "pkg:subject": {
+        "@id": "src:fl-chukchi-zooplankton-mercury-source"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:mercury-transformation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-chukchi-zooplankton-mercury-source"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-phaeocystis-southern-ocean-iron-uptake-variable-iron-bioavailability",
+      "@type": "pkg:Claim",
+      "schema:text": "Phaeocystis antarctica took up dissolved iron from natural samples at rates from less than 1% to more than 150% of the inorganic-iron benchmark, and uptake varied by three orders of magnitude among upper-ocean samples. The average bioavailability proxy was 18-fold lower than free inorganic iron and 54-fold higher than iron bound to desferrioxamine B.",
+      "pkg:subject": {
+        "@id": "src:fl-phaeocystis-southern-ocean-iron-uptake"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:iron"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-phaeocystis-southern-ocean-iron-uptake"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-polynya-particulate-amino-acids-amino-acids-and-degradation-index",
+      "@type": "pkg:Claim",
+      "schema:text": "Polynya chlorophyll a averaged 4.60 ± 3.25 µg L−1 and particulate amino acids spanned 0.83–10.2 µM, with the highest mean at the Dotson Ice Shelf (9.05 ± 0.92 µM). Phaeocystis-dominated samples had a more positive degradation index (2.29 ± 2.30) than samples co-dominated by diatoms and Dictyocha speculum (0.04 ± 3.64).",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-polynya-particulate-amino-acids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-polynya-particulate-amino-acids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-antarctic-plateau-airborne-bacteria-plateau-asv-and-influx",
+      "@type": "pkg:Claim",
+      "schema:text": "Air over the Antarctic plateau had fewer bacterial ASVs (171 versus 511) and was dominated by Comamonadaceae (mean 50.2%). Long-term air-mass influx into the Greenland plateau was 0.525 kg m−2 s−1, 15 times the Antarctic value of 0.035, and 5-day back-trajectories explained 20.2% of Greenland bacterial variation (P = 0.01) but not the Antarctic variation.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-antarctic-plateau-airborne-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-antarctic-plateau-airborne-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bayelva-active-layer-enzymes-leucine-aminopeptidase-dominance",
+      "@type": "pkg:Claim",
+      "schema:text": "The two profiles differed in organic carbon (1–3.5% at BPF1 versus a decline from 2.0 to 1.0% at BPF2) and labile carbon (582 ± 109 versus 225 ± 31 mg permanganate-oxidizable carbon). Leucine aminopeptidase reached 225 nmol g−1 h−1 and was nearly two orders of magnitude more active than the other assayed enzymes.",
+      "pkg:subject": {
+        "@id": "src:fl-bayelva-active-layer-enzymes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bayelva-active-layer-enzymes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-mussel-gut-transplant-transplant-asv-overlap",
+      "@type": "pkg:Claim",
+      "schema:text": "Twenty-one gut samples produced 5,033 ASVs, of which 572 (11.4%) were shared between transplanted and original mussels. ACE, richness and Chao1 were significantly lower after transplantation (p < 0.05).",
+      "pkg:subject": {
+        "@id": "src:fl-haima-mussel-gut-transplant"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-mussel-gut-transplant"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-tubeworm-endosymbiont-prophage-endosymbiont-and-prophage-lengths",
+      "@type": "pkg:Claim",
+      "schema:text": "The endosymbiont genome HMS1 is a complete circle of 3.35 Mbp with 50.41% GC. Its prophage proHMS1 is 41,030 bp and was recovered both integrated and as a circular genome.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-tubeworm-endosymbiont-prophage"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-tubeworm-endosymbiont-prophage"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-mcra-epicpcr-hosts-mcra-host-asv-count",
+      "@type": "pkg:Claim",
+      "schema:text": "After removing 12 methanogen ASVs in Methanosaeta, Methanohalophilus and Methanococcoides, 3,725 host ASVs were classified into 23 phyla. The whole prokaryotic community in the same analysis contained 120,785 ASVs.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-mcra-epicpcr-hosts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-mcra-epicpcr-hosts"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cadiz-mud-volcano-methanogenesis-mud-volcano-methanogenesis-rates",
+      "@type": "pkg:Claim",
+      "schema:text": "Methanogenesis from acetate, bicarbonate, methylamine and methanol was detected at all four mud volcanoes, at 0.001–50.5 pmol cm−3 d−1. Average rates at each mud volcano were up to two orders of magnitude higher than at its non-volcano reference site.",
+      "pkg:subject": {
+        "@id": "src:fl-cadiz-mud-volcano-methanogenesis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cadiz-mud-volcano-methanogenesis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sicilian-mud-volcano-communities-site-ar-16s-copies",
+      "@type": "pkg:Claim",
+      "schema:text": "At site AR, bacterial 16S copies were 2.50 × 10^8 per gram of mud-pool fluid and 2.57 × 10^8 to 7.88 × 10^8 per gram of sediment. Archaeal 16S copies in the mud pool were 4.50 × 10^6 per gram. ANME-2a-2b and Woesearchaeota dominated the archaeal reads, and Desulfobacterales comprised about 30% of bacterial reads.",
+      "pkg:subject": {
+        "@id": "src:fl-sicilian-mud-volcano-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sicilian-mud-volcano-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scotian-slope-seep-methane-ages-seep-methane-radiocarbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Reportable radiocarbon ages were >44,600 years at the Clamshell seep, 44,800 ± 7,400 years at The Hole site 2A-1, and 36,100 ± 2,500 and 37,100 ± 2,900 years for two void-gas samples at 2B-1.",
+      "pkg:subject": {
+        "@id": "src:fl-scotian-slope-seep-methane-ages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scotian-slope-seep-methane-ages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cascadia-seep-iron-sulfur-enrichments-deeper-iron-fronts-without-sulfate",
+      "@type": "pkg:Claim",
+      "schema:text": "In sulfate-depleted transfers of lines 13Asd and 13Bsd, the black material disappeared over successive generations and several iron-oxidizing fronts formed, all deeper than the single front in the sulfate-containing parent cultures.",
+      "pkg:subject": {
+        "@id": "src:fl-cascadia-seep-iron-sulfur-enrichments"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cascadia-seep-iron-sulfur-enrichments"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hikurangi-seep-nematodes-hikurangi-nematodes-new",
+      "@type": "pkg:Claim",
+      "schema:text": "Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science.",
+      "pkg:subject": {
+        "@id": "src:fl-hikurangi-seep-nematodes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hikurangi-seep-nematodes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-ridge-carbonate-clumped-isotopes-aragonite-matches-bottom-water",
+      "@type": "pkg:Claim",
+      "schema:text": "Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-methanogen-polyphosphate-ppk1-granules-and-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-methanogen-polyphosphate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-methanogen-polyphosphate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-bacteriocytes-long-transplant-symbiont-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-bacteriocytes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-bacteriocytes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-glass-scallop-genome-scallop-genome-size",
+      "@type": "pkg:Claim",
+      "schema:text": "The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-glass-scallop-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-glass-scallop-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sakata-knoll-methane-mat-mat-methane-and-oxic-incubation",
+      "@type": "pkg:Claim",
+      "schema:text": "Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation.",
+      "pkg:subject": {
+        "@id": "src:fl-sakata-knoll-methane-mat"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sakata-knoll-methane-mat"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-seep-vent-shrimp-ciliates-scs-seep-ciliate-prevalence",
+      "@type": "pkg:Claim",
+      "schema:text": "Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-seep-vent-shrimp-ciliates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-seep-vent-shrimp-ciliates"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

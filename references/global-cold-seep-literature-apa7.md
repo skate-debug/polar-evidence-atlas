@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 520 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 524 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -119,6 +119,8 @@ Chen, H., Wang, M., Zhang, H., Wang, H., Zhou, L., Zhong, Z., Cao, L., Lian, C.,
 Chen, J., Deng, L., Wang, X., Zhong, C., Xia, X., & Liu, H. (2024). Chemosynthetic alphaproteobacterial diazotrophs reside in deep-sea cold-seep bottom waters. *mSystems, 9*(9), Article e00176-24. https://doi.org/10.1128/msystems.00176-24
 
 Chen, J., Li, Y., Zhong, C., Xu, Z., Lu, G., Jing, H., & Liu, H. (2023). Genomic insights into niche partitioning across sediment depth among anaerobic methane-oxidizing archaea in global methane seeps. *mSystems, 8*(2), Article e01179-22. https://doi.org/10.1128/msystems.01179-22
+
+Chen, J.-N., Chiu, Y.-P., Tu, T.-H., Italiano, F., Wang, P.-L., & Lin, L.-H. (2024). Variations in microbial community compositions and processes imposed under contrast geochemical contexts in sicilian mud volcanoes, italy. *Frontiers in Microbiology, 15*, Article 1461252. https://doi.org/10.3389/fmicb.2024.1461252
 
 Chen, Y., Dong, X., Sun, Z., Xu, C., Zhang, X., Qin, S., Geng, W., Cao, H., Zhai, B., Li, X., & Wu, N. (2024). Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments. *Microbiology Spectrum, 12*(6), Article e03490-23. https://doi.org/10.1128/spectrum.03490-23
 
@@ -281,6 +283,8 @@ Han, Y., Zhang, C., Zhao, Z., Peng, Y., Liao, J., Jiang, Q., Liu, Q., Shao, Z., 
 Hatch, A. S., Liew, H., Hourdez, S., & Rouse, G. W. (2020). Hungry scale worms: Phylogenetics of peinaleopolynoe (Polynoidae, Annelida), with four new species. *ZooKeys, 932*, 27–74. https://doi.org/10.3897/zookeys.932.48532
 
 Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schivalocchi, F., Fusca, C., & Savini, A. (2026). Seafloor‐image analysis techniques to highlight the role of substrate as a driver of benthic community structure in Arctic cold seep areas. *Limnology and Oceanography, 71*(1), Article e70312. https://doi.org/10.1002/lno.70312
+
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
 
 Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
@@ -557,6 +561,8 @@ Miller, J. I., Techtmann, S., Fortney, J., Mahmoudi, N., Joyner, D., Liu, J., Ol
 Mishra, A. K., Santos, R., & Hall -Spencer, J. M. (2020). Elevated trace elements in sediments and seagrasses at CO2 seeps. *Marine Environmental Research, 153*, Article 104810. https://doi.org/10.1016/j.marenvres.2019.104810
 
 Mishra, A. K., Santos, R., & Hall-Spencer, J. M. (2018). *Elevated trace elements in *Posidonia oceanica* and *Cymodocea nodosa* at six Mediterranean volcanic seeps*. [Preprint]. Preprint server. https://doi.org/10.1101/433987
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
 
 Mizuno, K., Nomaki, H., Chen, C., & Seike, K. (2022). Deep-sea infauna with calcified exoskeletons imaged in situ using a new 3D acoustic coring system (a-core-2000). *Scientific Reports, 12*(1), Article 12101. https://doi.org/10.1038/s41598-022-16356-3
 
@@ -895,6 +901,8 @@ Wang, Y., Gong, L., Dong, D., & Li, X. (2025). Metagenomic binning reveals commu
 Wang, Z., Peng, Y., Tang, Q., Schiffbauer, J. D., Xiao, S., Fike, D. A., Jia, Z., Feng, D., Crockford, P. W., Cai, Y., Yuan, X., & Pratt, L. M. (2026). Chemosymbiotic trophic strategy in an ediacaran tubular animal. *Proceedings of the National Academy of Sciences, 123*(35), Article e2526201123. https://doi.org/10.1073/pnas.2526201123
 
 Warkhade, Y., Schaerer, L. G., Bigcraft, I., Hazen, T. C., & Techtmann, S. M. (2025). Diversity and distribution of hydrocarbon-degrading genes in the cold seeps from the Mediterranean and Caspian seas. *Microorganisms, 13*(2), Article 222. https://doi.org/10.3390/microorganisms13020222
+
+Webster, G., Cragg, B. A., Rinna, J., Watkins, A. J., Sass, H., Weightman, A. J., & Parkes, R. J. (2023). Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments. *Frontiers in Microbiology, 14*, Article 1157337. https://doi.org/10.3389/fmicb.2023.1157337
 
 Wei, J., Wu, T., Deng, X., Haider, S. W., Kahkashan, S., & Yang, S. (2021). Seafloor methane emission on the makran continental margin. *Science of The Total Environment, 801*, Article 149772. https://doi.org/10.1016/j.scitotenv.2021.149772
 

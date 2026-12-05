@@ -896,6 +896,322 @@
       "URL": "https://doi.org/10.1002/mlf2.12038",
       "relation": {}
     },
+    "10.1002/mlf2.12159": {
+      "publisher": "Wiley",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                20
+              ]
+            ],
+            "date-time": "2025-02-20T00:00:00Z",
+            "timestamp": 1740009600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 19,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1002/mlf2.12159",
+      "type": "journal-article",
+      "page": "70-82",
+      "title": "Developing a microfluidic‐based epicPCR reveals diverse potential hosts of the <i>mcrA</i> gene in marine cold seep",
+      "volume": "4",
+      "author": [
+        {
+          "given": "Wenli",
+          "family": "Shen",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            },
+            {
+              "name": "Institute for Marine Science and Technology Shandong University Qingdao China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Danrui",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            },
+            {
+              "name": "Soil Ecology Lab Nanjing Agricultural University Nanjing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiangtao",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Marine Geology Tongji University Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yue",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Environmental Science and Engineering Liaoning Technical University Fuxin China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8715-1386",
+          "authenticated-orcid": false,
+          "given": "Yinzhao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Microbiology Division, School of Life Sciences and Biotechnology Shanghai Jiao Tong University Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xingsheng",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xi",
+          "family": "Peng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bingliang",
+          "family": "Xie",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Microbial Resources, Institute of Microbiology Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Su",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Marine Geology Tongji University Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ziyan",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Microbial Resources, Institute of Microbiology Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qing",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhiyi",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Microbial Resources, Institute of Microbiology Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7401-1410",
+          "authenticated-orcid": false,
+          "given": "Wenbin",
+          "family": "Du",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Microbial Resources, Institute of Microbiology Chinese Academy of Sciences Beijing China"
+            },
+            {
+              "name": "Savaid Medical School University of the Chinese Academy of Sciences Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7584-0632",
+          "authenticated-orcid": false,
+          "given": "Ye",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Environmental Biotechnology, Research Center for Eco‐Environmental Sciences Chinese Academy of Sciences Beijing China"
+            },
+            {
+              "name": "Institute for Marine Science and Technology Shandong University Qingdao China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            20
+          ]
+        ]
+      },
+      "container-title": "mLife",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            2
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1002/mlf2.12159",
+      "relation": {}
+    },
     "10.1007/s00203-021-02401-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "7",
@@ -8611,6 +8927,186 @@
       "URL": "https://doi.org/10.1016/j.ijbiomac.2025.140871",
       "relation": {},
       "article-number": "140871"
+    },
+    "10.1016/j.isci.2023.107033": {
+      "publisher": "Elsevier BV",
+      "issue": "7",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2023-07-01T00:00:00Z",
+            "timestamp": 1688169600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2023-07-01T00:00:00Z",
+            "timestamp": 1688169600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                2
+              ]
+            ],
+            "date-time": "2023-06-02T00:00:00Z",
+            "timestamp": 1685664000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            7
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.isci.2023.107033",
+      "type": "journal-article",
+      "page": "107033",
+      "title": "Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm",
+      "volume": "26",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-4405-6837",
+          "authenticated-orcid": false,
+          "given": "Zhao-Ming",
+          "family": "Gao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ting",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hua-Guan",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rui",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jun",
+          "family": "Tao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hong-Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian-Wen",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yong",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "iScience",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            7
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1016/j.isci.2023.107033",
+      "relation": {},
+      "article-number": "107033"
     },
     "10.1016/j.isci.2024.110095": {
       "publisher": "Elsevier BV",
@@ -28335,6 +28831,227 @@
       "relation": {},
       "article-number": "1427"
     },
+    "10.1038/s41467-026-71169-6": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2026-04-01T00:00:00Z",
+            "timestamp": 1775001600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                5,
+                27
+              ]
+            ],
+            "date-time": "2026-05-27T00:00:00Z",
+            "timestamp": 1779840000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 56,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-026-71169-6",
+      "type": "journal-article",
+      "title": "Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis",
+      "volume": "17",
+      "author": [
+        {
+          "given": "Yi-Tao",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wentao",
+          "family": "Han",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4532-8299",
+          "authenticated-orcid": false,
+          "given": "Maeva",
+          "family": "Perez",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4477-7351",
+          "authenticated-orcid": false,
+          "given": "Jack Chi-Ho",
+          "family": "Ip",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ting",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kelvin Sze-Yin",
+          "family": "Leung",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuan",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lisui",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8002-6881",
+          "authenticated-orcid": false,
+          "given": "Jin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9571-9864",
+          "authenticated-orcid": false,
+          "given": "Shi",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhenmin",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1541-9627",
+          "authenticated-orcid": false,
+          "given": "Jian-Wen",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-026-71169-6",
+      "relation": {},
+      "article-number": "4713"
+    },
     "10.1038/s41467-026-73573-4": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -31077,6 +31794,319 @@
       },
       "article-number": "103347"
     },
+    "10.1073/pnas.2608127123": {
+      "publisher": "National Academy of Sciences",
+      "issue": "23",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2026-06-01T00:00:00Z",
+            "timestamp": 1780272000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            9
+          ]
+        ]
+      },
+      "DOI": "10.1073/pnas.2608127123",
+      "type": "journal-article",
+      "title": "Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea",
+      "volume": "123",
+      "author": [
+        {
+          "given": "Rikuan",
+          "family": "Zheng",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory of Experimental Marine Biology and Center of Deep Sea Research, Shandong Province Key Laboratory of Marine Biodiversity and Bio-resource Sustainable Utilization, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/026sv7t11",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chong",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory of Experimental Marine Biology and Center of Deep Sea Research, Shandong Province Key Laboratory of Marine Biodiversity and Bio-resource Sustainable Utilization, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/026sv7t11",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-7136-8477",
+          "authenticated-orcid": false,
+          "given": "Yuxin",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03x1jna21",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "School of Life Sciences, Central China Normal University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory of Experimental Marine Biology and Center of Deep Sea Research, Shandong Province Key Laboratory of Marine Biodiversity and Bio-resource Sustainable Utilization, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/026sv7t11",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kaitao",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory of Experimental Marine Biology and Center of Deep Sea Research, Shandong Province Key Laboratory of Marine Biodiversity and Bio-resource Sustainable Utilization, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/026sv7t11",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2773-6806",
+          "authenticated-orcid": false,
+          "given": "Jie",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "State Key Laboratory of Microbial Diversity and Innovative Utilization, Institute of Microbiology, Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4802-184X",
+          "authenticated-orcid": false,
+          "given": "Chaomin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory of Experimental Marine Biology and Center of Deep Sea Research, Shandong Province Key Laboratory of Marine Biodiversity and Bio-resource Sustainable Utilization, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/026sv7t11",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            1
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the National Academy of Sciences",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            1
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1073/pnas.2608127123",
+      "relation": {},
+      "article-number": "e2608127123"
+    },
     "10.1080/13235818.2025.2566524": {
       "issue": "4",
       "published-print": {
@@ -31865,6 +32895,372 @@
       },
       "URL": "http://dx.doi.org/10.1093/femsec/fix101",
       "relation": {}
+    },
+    "10.1093/gpbjnl/qzaf109": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                11,
+                25
+              ]
+            ],
+            "date-time": "2025-11-25T00:00:00Z",
+            "timestamp": 1764028800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            27
+          ]
+        ]
+      },
+      "DOI": "10.1093/gpbjnl/qzaf109",
+      "type": "journal-article",
+      "title": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+      "volume": "24",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6697-0809",
+          "authenticated-orcid": false,
+          "given": "Hao",
+          "family": "Chen (陈浩)",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0005-7866-1495",
+          "authenticated-orcid": false,
+          "given": "Mengna",
+          "family": "Li (李梦娜)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            },
+            {
+              "name": "National Deep Sea Center , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1643-5407",
+          "authenticated-orcid": false,
+          "given": "Zhaoshan",
+          "family": "Zhong (钟兆山)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8594-7217",
+          "authenticated-orcid": false,
+          "given": "Inge",
+          "family": "Seim",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Marine Mammal and Marine Bioacoustics Laboratory, Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences , Sanya 572000,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6567-3295",
+          "authenticated-orcid": false,
+          "given": "Minxiao",
+          "family": "Wang (王敏晓)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-5696-737X",
+          "authenticated-orcid": false,
+          "given": "Chao",
+          "family": "Lian (连超)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-7609-9138",
+          "authenticated-orcid": false,
+          "given": "Lianhong",
+          "family": "Zhuo (卓联鸿)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-7011-8397",
+          "authenticated-orcid": false,
+          "given": "Xinjiang",
+          "family": "Wan (宛新江)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9435-5501",
+          "authenticated-orcid": false,
+          "given": "Hao",
+          "family": "Wang (王昊)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-5040-3601",
+          "authenticated-orcid": false,
+          "given": "Guanghui",
+          "family": "Han (韩广辉)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6270-6314",
+          "authenticated-orcid": false,
+          "given": "Li",
+          "family": "Zhou (周丽)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7269-8004",
+          "authenticated-orcid": false,
+          "given": "Huan",
+          "family": "Zhang (张峘)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0003-8615-8617",
+          "authenticated-orcid": false,
+          "given": "Lei",
+          "family": "Cao (曹磊)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research, Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1890-0587",
+          "authenticated-orcid": false,
+          "given": "Chaolun",
+          "family": "Li (李超伦)",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "South China Sea Institute of Oceanology, Chinese Academy of Sciences , Guangzhou 510301,",
+              "place": [
+                "China"
+              ]
+            },
+            {
+              "name": "Laoshan Laboratory , Qingdao 266071,",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            25
+          ]
+        ]
+      },
+      "container-title": "Genomics, Proteomics &amp; Bioinformatics",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            25
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1093/gpbjnl/qzaf109",
+      "relation": {},
+      "article-number": "qzaf109"
     },
     "10.1093/ismeco/ycaf002": {
       "publisher": "Oxford University Press (OUP)",
@@ -37427,6 +38823,165 @@
       },
       "URL": "https://doi.org/10.1121/10.0042232",
       "relation": {}
+    },
+    "10.1126/sciadv.adn0155": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "22",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            31
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.adn0155",
+      "type": "journal-article",
+      "title": "Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆\n            <sub>47</sub>\n            /∆\n            <sub>48</sub>\n            analysis",
+      "volume": "10",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6895-508X",
+          "authenticated-orcid": true,
+          "given": "Philip",
+          "family": "Staudigel",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Goethe-Universität Frankfurt, Institut für Geowissenschaften, Frankfurt am Main 60438, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7612-8823",
+          "authenticated-orcid": true,
+          "given": "Dong",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Ocean University, College of Marine Sciences, Shanghai 201306, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8572-0060",
+          "authenticated-orcid": true,
+          "given": "Jörn",
+          "family": "Peckmann",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Universität Hamburg, Institute for Geology, Center for Earth System Research and Sustainability, Hamburg 20146, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4754-9474",
+          "authenticated-orcid": true,
+          "given": "Miguel",
+          "family": "Bernecker",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Goethe-Universität Frankfurt, Institut für Geowissenschaften, Frankfurt am Main 60438, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Amelia",
+          "family": "Davies",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Goethe-Universität Frankfurt, Institut für Geowissenschaften, Frankfurt am Main 60438, Germany."
+            },
+            {
+              "name": "Universität zu Köln, Institut für Geologie und Mineralogie, Köln 50939, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mattia",
+          "family": "Tagliavento",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Goethe-Universität Frankfurt, Institut für Geowissenschaften, Frankfurt am Main 60438, Germany."
+            },
+            {
+              "name": "Division of Geological and Planetary Sciences, Caltech, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jens",
+          "family": "Fiebig",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Goethe-Universität Frankfurt, Institut für Geowissenschaften, Frankfurt am Main 60438, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Science Advances",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            31
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1126/sciadv.adn0155",
+      "relation": {},
+      "article-number": "eadn0155"
     },
     "10.1126/sciadv.aed8728": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
@@ -45897,6 +47452,217 @@
       "URL": "https://doi.org/10.1186/s40793-025-00777-4",
       "relation": {},
       "article-number": "122"
+    },
+    "10.1186/s42523-023-00238-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2023-03-11T00:00:00Z",
+            "timestamp": 1678492800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                3,
+                11
+              ]
+            ],
+            "date-time": "2023-03-11T00:00:00Z",
+            "timestamp": 1678492800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1186/s42523-023-00238-8",
+      "type": "journal-article",
+      "title": "Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment",
+      "volume": "5",
+      "author": [
+        {
+          "given": "Yao",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yi",
+          "family": "Lan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cheng",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guoyong",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhimeng",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guangyuan",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiawei",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tong",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wai Chuen",
+          "family": "Wong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yick Hang",
+          "family": "Kwan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            11
+          ]
+        ]
+      },
+      "container-title": "Animal Microbiome",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            11
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1186/s42523-023-00238-8",
+      "relation": {},
+      "article-number": "17"
     },
     "10.1190/int-2020-0105.1": {
       "issue": "2",

@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-240 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 240 篇证据档案，核查材料及引用边界见各档案。
+247 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 247 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -15,6 +15,8 @@ Che, Y.-H., Ding, W.-P., Xiao, Z.-H., Wu, J.-M., Yin, H., Wang, F.-Z., & Zhang, 
 Che, Y.-H., Wang, J.-F., Ding, W.-P., Xiao, Z.-H., Shi, X.-F., Wu, J.-M., Wang, F.-Z., & Zhang, S. (2024). New diketopiperazine alkaloids from the Haima cold seep-derived fungus *Toxicocladosporium* sp. CYH-18. *Phytochemistry Letters, 60*, 96–100. https://doi.org/10.1016/j.phytol.2024.01.017
 
 Che, Y.-H., Wang, J.-F., Shi, X.-F., Ding, W.-P., Xiao, Z.-H., Wu, J.-M., Wang, F.-Z., & Zhang, S. (2025). 8*R*-methoxy-9*R*-hydroxyl-fumitremorgin C, a new diketopiperazine alkaloid from Haima cold seep-derived fungus *Aspergillus fumigatus* CYH-5. *Natural Product Research, 39*(8), 2197–2202. https://doi.org/10.1080/14786419.2023.2294483
+
+Chen (陈浩), H., Li (李梦娜), M., Zhong (钟兆山), Z., Seim, I., Wang (王敏晓), M., Lian (连超), C., Zhuo (卓联鸿), L., Wan (宛新江), X., Wang (王昊), H., Han (韩广辉), G., Zhou (周丽), L., Zhang (张峘), H., Cao (曹磊), L., & Li (李超伦), C. (2026). Function and development of deep-sea mussel bacteriocytes revealed by snrna-seq and spatial transcriptomics. *Genomics, Proteomics & Bioinformatics, 24*(1), Article qzaf109. https://doi.org/10.1093/gpbjnl/qzaf109
 
 Chen, C., Zhong, Z., Qiu, J.-W., & Sun, J. (2023). A new *Paralepetopsis* limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae. *Zoological Studies, 62*, Article 26. https://doi.org/10.6620/zs.2023.62-26
 
@@ -81,6 +83,8 @@ Gao, C., Hu, Y., Peckmann, J., Chen, L., Liang, Q., Chen, D., & Feng, D. (2026).
 Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung, E. L.-H., Liu, D., & Yan, W. (2024). Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing. *mSphere, 9*(12), Article e00770-24. https://doi.org/10.1128/msphere.00770-24
 
 Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus *Yoldiella* (Bivalvia, Protobranchia, Yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
+
+Gao, Z.-M., Xu, T., Chen, H.-G., Lu, R., Tao, J., Wang, H.-B., Qiu, J.-W., & Wang, Y. (2023). Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm. *iScience, 26*(7), Article 107033. https://doi.org/10.1016/j.isci.2023.107033
 
 Gong, Y., Liang, J., Tian, D., Li, X., Yang, S., Deng, W., Fang, Y., & Feng, J. (2026). Haima cold seeps: Direct evidence for the occurrence of gas hydrates—a case study from the Qiongdongnan sea area, South China Sea. *Journal of Marine Science and Engineering, 14*(20), Article 1881. https://doi.org/10.3390/jmse14201881
 
@@ -212,6 +216,8 @@ Liang, X., Du, M., Qin, Y., Cai, W., Huang, J., Lin, G., & Lu, J. (2025). Functi
 
 Lin, Y., Sun, J., Zhou, X., Zhong, C., Yang, X., Yu, L., Sun, J., Qian, P.-Y., & Li, J. (2025). Chemoautotrophy enhances iron and phosphorus recycling from sediments at deep‐sea methane seeps. *Global Biogeochemical Cycles, 39*(8), Article e2025GB008735. https://doi.org/10.1029/2025gb008735
 
+Lin, Y.-T., Han, W., Perez, M., Ip, J. C.-H., Xu, T., Leung, K. S.-Y., Lu, Y., Bao, L., Sun, J., Wang, S., Bao, Z., & Qiu, J.-W. (2026). Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis. *Nature Communications, 17*(1), Article 4713. https://doi.org/10.1038/s41467-026-71169-6
+
 Ling, J., Guan, H., Liu, L., Tao, J., Li, J., Dong, J., & Zhang, S. (2020). The diversity, composition, and putative functions of gill-associated bacteria of bathymodiolin mussel and vesicomyid clam from Haima cold seep, South China Sea. *Microorganisms, 8*(11), Article 1699. https://doi.org/10.3390/microorganisms8111699
 
 Ling, Y., Chen, X., Wu, D., Zhang, Q., Mao, S., Jin, G., Liu, J., Zhai, H., Yang, C., Su, Z., & Wu, N. (2025). The process of trace metals enrichment in pyrite under methane seepage in the northern South China Sea. *Frontiers in Marine Science, 12*, Article 1653453. https://doi.org/10.3389/fmars.2025.1653453
@@ -276,7 +282,11 @@ Quan, Q., Liu, J., Xia, X., Zhang, S., Ke, Z., Wang, M., & Tan, Y. (2024). Cold 
 
 Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional role of fungi in cold seep sediment. *Microbiology Spectrum, 11*(2), Article e01978-22. https://doi.org/10.1128/spectrum.01978-22
 
+Shen, W., Wang, D., Li, J., Liu, Y., Wang, Y., Yang, X., Peng, X., Xie, B., Su, L., Wei, Z., He, Q., Wang, Z., Feng, K., Du, W., & Deng, Y. (2025). Developing a microfluidic‐based epicpcr reveals diverse potential hosts of the *mcrA* gene in marine cold seep. *mLife, 4*(1), 70–82. https://doi.org/10.1002/mlf2.12159
+
 Shi, Y., Yao, G., Zhang, H., Jia, H., Xiong, P., & He, M. (2022). Proteome and transcriptome analysis of gonads reveals intersex in *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 174. https://doi.org/10.1186/s12864-022-08407-w
+
+Staudigel, P., Feng, D., Peckmann, J., Bernecker, M., Davies, A., Tagliavento, M., & Fiebig, J. (2024). Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis. *Science Advances, 10*(22), Article eadn0155. https://doi.org/10.1126/sciadv.adn0155
 
 Su, L., Marshall, I. P. G., Teske, A. P., Yao, H., & Li, J. (2024). Genomic characterization of the bacterial phylum *Candidatus* Effluviviacota, a cosmopolitan member of the global seep microbiome. *mBio, 15*(8), Article e00992-24. https://doi.org/10.1128/mbio.00992-24
 
@@ -378,6 +388,8 @@ Xiao, X., Liang, Q.-Y., Zhao, Y.-M., Zhan, Z.-G., Zhao, J., Geng, M.-H., Ren, J.
 
 Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Chen, Z., Liang, Q., & Dong, X. (2023). Metal-driven anaerobic oxidation of methane as an important methane sink in methanic cold seep sediments. *Microbiology Spectrum, 11*(2), Article e05337-22. https://doi.org/10.1128/spectrum.05337-22
 
+Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
+
 Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & Ren, L. (2025). Seepage area of the cold seep exhibits strong homogeneous selection on prokaryotic community assembly and supports high depth variability of both archaeal and bacterial communities. *Microbiology Spectrum, 13*(7), Article e02722-24. https://doi.org/10.1128/spectrum.02722-24
 
 Xu, J., Zhao, R., Liu, A., Li, L., Li, S., Li, Y., Qu, M., & Di, Y. (2024). To live or die: “fine-tuning” adaptation revealed by systemic analyses in symbiotic bathymodiolin mussels from diverse deep-sea extreme ecosystems. *Science of The Total Environment, 917*, Article 170434. https://doi.org/10.1016/j.scitotenv.2024.170434
@@ -459,6 +471,8 @@ Zhang, Z., Feng, J.-C., Jiang, S., Wang, B., Xie, Y., Xu, L., Pan, H., Yang, Z.,
 Zhao, J., Wu, X., Zhang, W., Wan, Z., Dong, Y., Xiao, X., Wu, Y., Wu, X., Feng, J., & Liang, Q. (2025). Multistage formation and geochemical response of pipe-morphology cold seep carbonate in the Qiongdongnan Basin, northern South China Sea. *Chemical Geology, 673*, Article 122524. https://doi.org/10.1016/j.chemgeo.2024.122524
 
 Zheng, R., Wang, C., & Sun, C. (2026). Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea. *Nature Communications, 17*(1), Article 9269. https://doi.org/10.1038/s41467-026-76253-5
+
+Zheng, R., Wang, C., Zheng, Y., Cao, L., Liu, K., Li, J., & Sun, C. (2026). Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea. *Proceedings of the National Academy of Sciences, 123*(23), Article e2608127123. https://doi.org/10.1073/pnas.2608127123
 
 Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow. *China Geology, 9*(3), 456–467. https://doi.org/10.31035/cg2025196
 

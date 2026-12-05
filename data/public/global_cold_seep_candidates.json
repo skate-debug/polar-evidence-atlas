@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:30:03.171597+00:00",
+  "generated_at": "2026-12-05T05:12:08.242534+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -1433,6 +1433,47 @@
       ],
       "discovery_source": "Europe PMC core API",
       "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1111-jeu-70115",
+      "doi": "10.1111/jeu.70115",
+      "title": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+      "publication_date": "2026-08-17",
+      "year": 2026,
+      "authors": [
+        "Lison Hey",
+        "Chong Chen",
+        "Ting Xu",
+        "Emily Cowell",
+        "Dewi Langlet",
+        "Pierre Methou"
+      ],
+      "journal": "Journal of Eukaryotic Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1111/jeu.70115",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "microeukaryotes",
+        "symbioses"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "42608964",
+      "pmcid": "PMC13482145",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T05:12:08.242534+00:00",
+      "last_seen_at": "2026-12-05T05:12:08.242534+00:00",
+      "discovery_scope_screen": "lexical_or_editorial",
+      "publication_date_precision": "day"
     },
     {
       "id": "global-seep-candidate:10-1016-j-marchem-2026-104677",
@@ -19661,6 +19702,50 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-3389-fmicb-2024-1461252",
+      "doi": "10.3389/fmicb.2024.1461252",
+      "title": "Variations in microbial community compositions and processes imposed under contrast geochemical contexts in Sicilian mud volcanoes, Italy",
+      "publication_date": "2024-09-20",
+      "year": 2024,
+      "authors": [
+        "Jhen-Nien Chen",
+        "Yi-Ping Chiu",
+        "Tzu-Hsuan Tu",
+        "Francesco Italiano",
+        "Pei-Ling Wang",
+        "Li-Hung Lin"
+      ],
+      "journal": "Frontiers in Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmicb.2024.1461252",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "39372275",
+      "pmcid": "PMC11449744",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T05:05:54.227888+00:00",
+      "last_seen_at": "2026-12-05T05:05:54.227888+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-3897-zse-100-127169",
       "doi": "10.3897/zse.100.127169",
       "title": "Integrative taxonomy reveals a new species of deep-sea squat lobster (Galatheoidea, Munidopsidae) from cold seeps in the Gulf of Mexico",
@@ -23402,6 +23487,53 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1021-acs-est-3c09484",
+      "doi": "10.1021/acs.est.3c09484",
+      "title": "Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area",
+      "publication_date": "2024-03-06",
+      "year": 2024,
+      "authors": [
+        "Yusuke Miyajima",
+        "Tomo Aoyagi",
+        "Hideyoshi Yoshioka",
+        "Tomoyuki Hori",
+        "Hiroshi A. Takahashi",
+        "Minako Tanaka",
+        "Ayumi Tsukasaki",
+        "Shusaku Goto",
+        "Masahiro Suzumura"
+      ],
+      "journal": "Environmental Science & Technology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1021/acs.est.3c09484",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "phosphorus",
+        "cultivation",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "38445630",
+      "pmcid": "PMC10956523",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T05:12:08.242534+00:00",
+      "last_seen_at": "2026-12-05T05:12:08.242534+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -28663,6 +28795,51 @@
         "arctic_margins"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-3389-fmicb-2023-1157337",
+      "doi": "10.3389/fmicb.2023.1157337",
+      "title": "Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments",
+      "publication_date": "2023-05-24",
+      "year": 2023,
+      "authors": [
+        "Gordon Webster",
+        "Barry A. Cragg",
+        "Joachim Rinna",
+        "Andrew J. Watkins",
+        "Henrik Sass",
+        "Andrew J. Weightman",
+        "R. John Parkes"
+      ],
+      "journal": "Frontiers in Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmicb.2023.1157337",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "carbon",
+        "cultivation",
+        "geochemistry"
+      ],
+      "sites": [
+        "atlantic-seeps",
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "37293223",
+      "pmcid": "PMC10244519",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T05:05:54.227888+00:00",
+      "last_seen_at": "2026-12-05T05:05:54.227888+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {

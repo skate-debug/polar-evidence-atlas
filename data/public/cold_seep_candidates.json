@@ -4431,6 +4431,83 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1073-pnas-2608127123",
+      "doi": "10.1073/pnas.2608127123",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea",
+      "publication_date": "2026-06-01",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Rikuan Zheng",
+        "Chong Wang",
+        "Yuxin Zheng",
+        "Lei Cao",
+        "Kaitao Liu",
+        "Jie Li",
+        "Chaomin Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Rikuan",
+          "lastName": "Zheng"
+        },
+        {
+          "firstName": "Chong",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Yuxin",
+          "lastName": "Zheng"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao"
+        },
+        {
+          "firstName": "Kaitao",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Jie",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Chaomin",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "123",
+      "issue": "23",
+      "pages": "",
+      "pmid": "42224606",
+      "pmcid": "PMC13250607",
+      "url": "https://doi.org/10.1073/pnas.2608127123",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "phosphorus",
+        "cultivation",
+        "methods"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
+      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-dsr-2026-104675",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -5311,6 +5388,108 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1038-s41467-026-71169-6",
+      "doi": "10.1038/s41467-026-71169-6",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yi-Tao Lin",
+        "Wentao Han",
+        "Maeva Perez",
+        "Jack Chi-Ho Ip",
+        "Ting Xu",
+        "Kelvin Sze-Yin Leung",
+        "Yuan Lu",
+        "Lisui Bao",
+        "Jin Sun",
+        "Shi Wang",
+        "Zhenmin Bao",
+        "Jian-Wen Qiu"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yi-Tao",
+          "lastName": "Lin"
+        },
+        {
+          "firstName": "Wentao",
+          "lastName": "Han"
+        },
+        {
+          "firstName": "Maeva",
+          "lastName": "Perez"
+        },
+        {
+          "firstName": "Jack Chi-Ho",
+          "lastName": "Ip"
+        },
+        {
+          "firstName": "Ting",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Kelvin Sze-Yin",
+          "lastName": "Leung"
+        },
+        {
+          "firstName": "Yuan",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Lisui",
+          "lastName": "Bao"
+        },
+        {
+          "firstName": "Jin",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Shi",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Zhenmin",
+          "lastName": "Bao"
+        },
+        {
+          "firstName": "Jian-Wen",
+          "lastName": "Qiu"
+        }
+      ],
+      "journal": "Nature Communications",
+      "volume": "17",
+      "issue": "1",
+      "pages": "",
+      "pmid": "41922329",
+      "pmcid": "PMC13212745",
+      "url": "https://doi.org/10.1038/s41467-026-71169-6",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "genomes",
+        "sulfur",
+        "phosphorus",
+        "symbioses"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
+      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-marger-2026-207691",
@@ -6391,6 +6570,119 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1093-gpbjnl-qzaf109",
+      "doi": "10.1093/gpbjnl/qzaf109",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+      "publication_date": "2025-11-25",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Hao Chen (陈浩)",
+        "Mengna Li (李梦娜)",
+        "Zhaoshan Zhong (钟兆山)",
+        "Inge Seim",
+        "Minxiao Wang (王敏晓)",
+        "Chao Lian (连超)",
+        "Lianhong Zhuo (卓联鸿)",
+        "Xinjiang Wan (宛新江)",
+        "Hao Wang (王昊)",
+        "Guanghui Han (韩广辉)",
+        "Li Zhou (周丽)",
+        "Huan Zhang (张峘)",
+        "Lei Cao (曹磊)",
+        "Chaolun Li (李超伦)"
+      ],
+      "author_records": [
+        {
+          "firstName": "Hao",
+          "lastName": "Chen (陈浩)"
+        },
+        {
+          "firstName": "Mengna",
+          "lastName": "Li (李梦娜)"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong (钟兆山)"
+        },
+        {
+          "firstName": "Inge",
+          "lastName": "Seim"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang (王敏晓)"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lian (连超)"
+        },
+        {
+          "firstName": "Lianhong",
+          "lastName": "Zhuo (卓联鸿)"
+        },
+        {
+          "firstName": "Xinjiang",
+          "lastName": "Wan (宛新江)"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang (王昊)"
+        },
+        {
+          "firstName": "Guanghui",
+          "lastName": "Han (韩广辉)"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Zhou (周丽)"
+        },
+        {
+          "firstName": "Huan",
+          "lastName": "Zhang (张峘)"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao (曹磊)"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li (李超伦)"
+        }
+      ],
+      "journal": "Genomics, Proteomics &amp; Bioinformatics",
+      "volume": "24",
+      "issue": "1",
+      "pages": "",
+      "pmid": "41289084",
+      "pmcid": "PMC13401447",
+      "url": "https://doi.org/10.1093/gpbjnl/qzaf109",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "nitrogen",
+        "phosphorus",
+        "symbioses",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
+      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
     },
     {
       "id": "seep-candidate:10-31035-cg2025196",
@@ -13219,6 +13511,122 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1002-mlf2-12159",
+      "doi": "10.1002/mlf2.12159",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Developing a microfluidic‐based epicPCR reveals diverse potential hosts of the mcrA gene in marine cold seep",
+      "publication_date": "2025-02-20",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Wenli Shen",
+        "Danrui Wang",
+        "Jiangtao Li",
+        "Yue Liu",
+        "Yinzhao Wang",
+        "Xingsheng Yang",
+        "Xi Peng",
+        "Bingliang Xie",
+        "Lei Su",
+        "Ziyan Wei",
+        "Qing He",
+        "Zhiyi Wang",
+        "Kai Feng",
+        "Wenbin Du",
+        "Ye Deng"
+      ],
+      "author_records": [
+        {
+          "firstName": "Wenli",
+          "lastName": "Shen"
+        },
+        {
+          "firstName": "Danrui",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Jiangtao",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Yue",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Yinzhao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Xingsheng",
+          "lastName": "Yang"
+        },
+        {
+          "firstName": "Xi",
+          "lastName": "Peng"
+        },
+        {
+          "firstName": "Bingliang",
+          "lastName": "Xie"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Su"
+        },
+        {
+          "firstName": "Ziyan",
+          "lastName": "Wei"
+        },
+        {
+          "firstName": "Qing",
+          "lastName": "He"
+        },
+        {
+          "firstName": "Zhiyi",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Kai",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Wenbin",
+          "lastName": "Du"
+        },
+        {
+          "firstName": "Ye",
+          "lastName": "Deng"
+        }
+      ],
+      "journal": "mLife",
+      "volume": "4",
+      "issue": "1",
+      "pages": "70-82",
+      "pmid": "40026575",
+      "pmcid": "PMC11868836",
+      "url": "https://doi.org/10.1002/mlf2.12159",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "genomes",
+        "methods"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
+    },
+    {
       "id": "seep-candidate:10-1038-s41598-025-87460-3",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -18650,6 +19058,82 @@
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
     },
     {
+      "id": "seep-candidate:10-1126-sciadv-adn0155",
+      "doi": "10.1126/sciadv.adn0155",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis",
+      "publication_date": "2024-05-29",
+      "publication_date_precision": "day",
+      "year": 2024,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Philip Staudigel",
+        "Dong Feng",
+        "Jörn Peckmann",
+        "Miguel Bernecker",
+        "Amelia Davies",
+        "Mattia Tagliavento",
+        "Jens Fiebig"
+      ],
+      "author_records": [
+        {
+          "firstName": "Philip",
+          "lastName": "Staudigel"
+        },
+        {
+          "firstName": "Dong",
+          "lastName": "Feng"
+        },
+        {
+          "firstName": "Jörn",
+          "lastName": "Peckmann"
+        },
+        {
+          "firstName": "Miguel",
+          "lastName": "Bernecker"
+        },
+        {
+          "firstName": "Amelia",
+          "lastName": "Davies"
+        },
+        {
+          "firstName": "Mattia",
+          "lastName": "Tagliavento"
+        },
+        {
+          "firstName": "Jens",
+          "lastName": "Fiebig"
+        }
+      ],
+      "journal": "Science Advances",
+      "volume": "10",
+      "issue": "22",
+      "pages": "",
+      "pmid": "38809987",
+      "pmcid": "PMC11135390",
+      "url": "https://doi.org/10.1126/sciadv.adn0155",
+      "compartments": [
+        "water-column",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
+      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-isci-2024-110095",
       "doi": "10.1016/j.isci.2024.110095",
       "collection": "scs-cold-seeps",
@@ -23497,6 +23981,88 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1016-j-isci-2023-107033",
+      "doi": "10.1016/j.isci.2023.107033",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Early genome erosion and internal phage-symbiont-host interaction in the endosymbionts of a cold-seep tubeworm",
+      "publication_date": "2023-06-07",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Zhao-Ming Gao",
+        "Ting Xu",
+        "Hua-Guan Chen",
+        "Rui Lu",
+        "Jun Tao",
+        "Hong-Bin Wang",
+        "Jian-Wen Qiu",
+        "Yong Wang"
+      ],
+      "author_records": [
+        {
+          "firstName": "Zhao-Ming",
+          "lastName": "Gao"
+        },
+        {
+          "firstName": "Ting",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Hua-Guan",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Rui",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Jun",
+          "lastName": "Tao"
+        },
+        {
+          "firstName": "Hong-Bin",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Jian-Wen",
+          "lastName": "Qiu"
+        },
+        {
+          "firstName": "Yong",
+          "lastName": "Wang"
+        }
+      ],
+      "journal": "iScience",
+      "volume": "26",
+      "issue": "7",
+      "pages": "107033",
+      "pmid": "37389180",
+      "pmcid": "PMC10300362",
+      "url": "https://doi.org/10.1016/j.isci.2023.107033",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "viruses",
+        "genomes",
+        "sulfur"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
+    },
+    {
       "id": "seep-candidate:10-6620-zs-2023-62-26",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -25071,6 +25637,106 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1186-s42523-023-00238-8",
+      "doi": "10.1186/s42523-023-00238-8",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment",
+      "publication_date": "2023-03-11",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yao Xiao",
+        "Hao Wang",
+        "Yi Lan",
+        "Cheng Zhong",
+        "Guoyong Yan",
+        "Zhimeng Xu",
+        "Guangyuan Lu",
+        "Jiawei Chen",
+        "Tong Wei",
+        "Wai Chuen Wong",
+        "Yick Hang Kwan",
+        "Pei-Yuan Qian"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yao",
+          "lastName": "Xiao"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Yi",
+          "lastName": "Lan"
+        },
+        {
+          "firstName": "Cheng",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Guoyong",
+          "lastName": "Yan"
+        },
+        {
+          "firstName": "Zhimeng",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Guangyuan",
+          "lastName": "Lu"
+        },
+        {
+          "firstName": "Jiawei",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Tong",
+          "lastName": "Wei"
+        },
+        {
+          "firstName": "Wai Chuen",
+          "lastName": "Wong"
+        },
+        {
+          "firstName": "Yick Hang",
+          "lastName": "Kwan"
+        },
+        {
+          "firstName": "Pei-Yuan",
+          "lastName": "Qian"
+        }
+      ],
+      "journal": "Animal Microbiome",
+      "volume": "5",
+      "issue": "1",
+      "pages": "",
+      "pmid": "36906632",
+      "pmcid": "PMC10008618",
+      "url": "https://doi.org/10.1186/s42523-023-00238-8",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:05:51.848353+00:00",
+      "last_seen_at": "2026-12-05T05:05:51.848353+00:00"
     },
     {
       "id": "seep-candidate:10-1029-2022jc019194",

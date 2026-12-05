@@ -331,7 +331,7 @@ Yu, Z.-C., Chen, X.-L., Shen, Q.-T., Zhao, D.-L., Tang, B.-L., Su, H.-N., Wu, Z.
 
 ## Antarctic prokaryotes / 南极原核生物
 
-233 classics, 55 foundations and 0 curated baselines.
+232 classics, 55 foundations and 0 curated baselines.
 
 Abell, G. C. J., & Bowman, J. P. (2005). Ecological and biogeographic relationships of class Flavobacteria in the Southern Ocean. *FEMS Microbiology Ecology, 51*(2), 265–277. https://doi.org/10.1016/j.femsec.2004.09.001
 
@@ -368,8 +368,6 @@ Bay, S. K., Dong, X., Bradley, J. A., Leung, P. M., Grinter, R., Jirapanjawat, T
 Bertrand, E. M., McCrow, J. P., Moustafa, A., Zheng, H., McQuaid, J. B., Delmont, T. O., Post, A. F., Sipler, R. E., Spackeen, J. L., Xu, K., Bronk, D. A., Hutchins, D. A., & Allen, A. E. (2015). Phytoplankton–bacterial interactions mediate micronutrient colimitation at the coastal Antarctic sea ice edge. *Proceedings of the National Academy of Sciences, 112*(32), 9938–9943. https://doi.org/10.1073/pnas.1501615112
 
 Beyer, L., Bölter, M., & Seppelt, R. D. (2000). Nutrient and thermal regime, microbial biomass, and vegetation of Antarctic soils in the windmill islands region of East Antarctica (Wilkes Land). *Arctic, Antarctic, and Alpine Research, 32*(1), 30–39. https://doi.org/10.1080/15230430.2000.12003336
-
-Biggs, T. E. G., Huisman, J., & Brussaard, C. P. D. (2021). Viral lysis modifies seasonal phytoplankton dynamics and carbon flow in the Southern Ocean. *The ISME Journal, 15*(12), 3615–3622. https://doi.org/10.1038/s41396-021-01033-6
 
 Bjørnsen, P., & Kuparinen, J. (1991). Determination of bacterioplankton biomass, net production and growth efficiency in the Southern Ocean. *Marine Ecology Progress Series, 71*, 185–194. https://doi.org/10.3354/meps071185
 
@@ -1387,7 +1385,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-446 classics, 56 foundations and 0 curated baselines.
+446 classics, 56 foundations and 1 curated baselines.
 
 Ackley, S. F., Buck, K. R., & Taguchi, S. (1979). Standing crop of algae in the sea ice of the Weddell Sea region. *Deep Sea Research Part A. Oceanographic Research Papers, 26*(3), 269–281. https://doi.org/10.1016/0198-0149(79)90024-4
 
@@ -1496,6 +1494,8 @@ Benoit, D., Simard, Y., Gagné, J., Geoffroy, M., & Fortier, L. (2010). From pol
 Berge, J., Cottier, F., Last, K. S., Varpe, Ø., Leu, E., Søreide, J., Eiane, K., Falk-Petersen, S., Willis, K., Nygård, H., Vogedes, D., Griffiths, C., Johnsen, G., Lorentzen, D., & Brierley, A. S. (2008). Diel vertical migration of Arctic zooplankton during the polar night. *Biology Letters, 5*(1), 69–72. https://doi.org/10.1098/rsbl.2008.0484
 
 Bergmann, M., Wirzberger, V., Krumpen, T., Lorenz, C., Primpke, S., Tekman, M. B., & Gerdts, G. (2017). High quantities of microplastic in Arctic deep-sea sediments from the HAUSGARTEN observatory. *Environmental Science & Technology, 51*(19), 11000–11010. https://doi.org/10.1021/acs.est.7b03331
+
+Biggs, T. E. G., Huisman, J., & Brussaard, C. P. D. (2021). Viral lysis modifies seasonal phytoplankton dynamics and carbon flow in the Southern Ocean. *The ISME Journal, 15*(12), 3615–3622. https://doi.org/10.1038/s41396-021-01033-6 [Curated baseline]
 
 Bjorbækmo, M. F. M., Carlsen, T., Brysting, A., Vrålstad, T., Høiland, K., Ugland, K. I., Geml, J., Schumacher, T., & Kauserud, H. (2010). High diversity of root associated fungi in both alpine and arctic Dryas octopetala. *BMC Plant Biology, 10*(1), Article 244. https://doi.org/10.1186/1471-2229-10-244
 

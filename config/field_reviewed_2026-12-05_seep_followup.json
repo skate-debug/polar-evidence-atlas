@@ -1,0 +1,578 @@
+{
+  "reviewed_at": "2026-12-05",
+  "papers": [
+    {
+      "doi": "10.7717/peerj.14867",
+      "slug": "hikurangi-seep-nematodes",
+      "title_zh": "希库朗伊陆缘冷泉的自由生活线虫新种",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "regions": [
+        "region:hikurangi-seeps"
+      ],
+      "sites": [
+        "hikurangi"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "microeukaryotes"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Seep meiofauna systematics",
+        "冷泉小型底栖动物分类"
+      ],
+      "scope": [
+        "Mungaroa at about 2,000 m and Uruti South at about 1,250 m on the Hikurangi Margin, New Zealand.",
+        "新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。"
+      ],
+      "time": [
+        "NIWA cruise TAN1904, July 2019.",
+        "NIWA TAN1904 航次，2019 年 7 月。"
+      ],
+      "design": [
+        "Described free-living nematodes from macrofauna cores at two active seep centres and deposited the types at NIWA.",
+        "根据两个活动冷泉中心的大型底栖生物岩芯描述自由生活线虫，模式标本存于 NIWA。"
+      ],
+      "use": [
+        "Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science.",
+        "可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。"
+      ],
+      "limit": [
+        "A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites.",
+        "物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。"
+      ],
+      "findings": [
+        {
+          "id": "hikurangi-nematodes-new",
+          "object": "habitat:seep-sediment",
+          "evidence": "reported",
+          "statement": [
+            "Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science.",
+            "采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。"
+          ],
+          "basis": [
+            "Morphological descriptions of type specimens from the 2019 cores.",
+            "2019 年岩芯模式标本的形态描述。"
+          ],
+          "locator": [
+            "Methods, site description; Discussion; Data availability, NIWA lots.",
+            "方法：地点描述；讨论；数据可用性，NIWA 馆藏号。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1126/sciadv.adn0155",
+      "slug": "formosa-ridge-carbonate-clumped-isotopes",
+      "title_zh": "福尔摩沙海脊冷泉碳酸盐的团簇同位素温度",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:site-f-seep"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "habitats": [
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/",
+      "type": [
+        "Seep-carbonate clumped isotopes",
+        "冷泉碳酸盐团簇同位素"
+      ],
+      "scope": [
+        "Carbonates from Formosa Ridge in the northern South China Sea.",
+        "南海北部福尔摩沙海脊的碳酸盐。"
+      ],
+      "time": [
+        "The temperature comparison uses the measured benthic temperature reported with these samples.",
+        "温度对比使用与这些样品一同报告的实测底层水温。"
+      ],
+      "design": [
+        "Measured δ13C, δ18O, Δ47 and Δ48 on aragonite-rich and calcite-rich carbonates and compared them with bottom-water temperature.",
+        "测定富文石和富方解石碳酸盐的 δ13C、δ18O、Δ47 和 Δ48，并与底层水温比较。"
+      ],
+      "use": [
+        "Use for the agreement between Formosa Ridge aragonite clumped-isotope temperatures and the measured 3.5°C bottom water.",
+        "可用于福尔摩沙海脊文石团簇同位素温度与实测 3.5°C 底层水相符这一结果。"
+      ],
+      "limit": [
+        "Calcite in the same study does not give the same temperature. A reconstructed temperature is not a methane flux.",
+        "同文的方解石并不给出相同温度。重建温度不是甲烷通量。"
+      ],
+      "findings": [
+        {
+          "id": "aragonite-matches-bottom-water",
+          "object": "habitat:seep-carbonate",
+          "evidence": "reported",
+          "statement": [
+            "Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C.",
+            "福尔摩沙海脊碳酸盐含 70–100 wt% 文石或方解石，δ13C 为 −35 至 −55‰ VPDB。文石 Δ47 重建的平均温度为 4.4 ± 1.1°C，除一个样品外均与实测底层水温 3.5°C 无法区分。"
+          ],
+          "basis": [
+            "Clumped-isotope measurements compared with a measured benthic temperature.",
+            "团簇同位素测定与实测底层水温的比较。"
+          ],
+          "locator": [
+            "Results, carbonate isotopes and empirical temperature reconstruction, Figures 2 and 3.",
+            "结果：碳酸盐同位素与经验温度重建，图 2 与图 3。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1073/pnas.2608127123",
+      "slug": "scs-seep-methanogen-polyphosphate",
+      "title_zh": "南海冷泉产甲烷古菌的多聚磷酸盐",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:haima-seep",
+        "region:site-f-seep"
+      ],
+      "sites": [
+        "haima",
+        "site-f"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "phosphorus",
+        "cultivation"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:microscopy"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13250607/",
+      "type": [
+        "Methanogen isolation and polyphosphate mutants",
+        "产甲烷菌分离与多聚磷酸盐突变体"
+      ],
+      "scope": [
+        "Enrichments from Site F, Haima and the Zhenbei seamount; physiology focused on Haima strain ZRKC1.",
+        "富集来自 F 站、海马和珍贝海山；生理实验以海马菌株 ZRKC1 为主。"
+      ],
+      "time": [
+        "Enrichments were held for over a month before roll-tube purification.",
+        "富集超过一个月后用亨盖特滚管纯化。"
+      ],
+      "design": [
+        "Isolated methanogens from three deep-sea sediments and deleted ppk1 in ZRKC1.",
+        "从三处深海沉积物分离产甲烷菌，并敲除 ZRKC1 的 ppk1。"
+      ],
+      "use": [
+        "Use for cultivated methanogens from two South China Sea seeps and for the loss of polyphosphate granules when ppk1 is deleted.",
+        "可用于两个南海冷泉的产甲烷菌培养物，以及敲除 ppk1 后多聚磷酸盐颗粒消失。"
+      ],
+      "limit": [
+        "The Zhenbei seamount enrichment is not a cold seep. Granule loss in a mutant is not an in situ phosphorus flux.",
+        "珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。"
+      ],
+      "findings": [
+        {
+          "id": "ppk1-granules-and-isolates",
+          "object": "process:methanogenesis",
+          "evidence": "reported",
+          "statement": [
+            "Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type.",
+            "来自 F 站、海马和珍贝沉积物的八株产甲烷菌与已描述菌株的 16S rRNA 一致性为 96.75–98.23%。海马菌株 ZRKC1 的 Δppk1 突变体没有形成野生型中可见的多聚磷酸盐颗粒。"
+          ],
+          "basis": [
+            "16S sequencing of isolates and electron microscopy of a deletion mutant.",
+            "分离株 16S 测序及缺失突变体的电镜。"
+          ],
+          "locator": [
+            "Results, isolation and PPK1-mediated polyphosphate synthesis, Figures 1 and 4A.",
+            "结果：分离及 PPK1 介导的多聚磷酸盐合成，图 1 与图 4A。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1093/gpbjnl/qzaf109",
+      "slug": "site-f-mussel-bacteriocytes",
+      "title_zh": "福尔摩沙海脊贻贝鳃细菌细胞的单核转录组",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep symbioses",
+        "Cold-seep eukaryotes"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:site-f-seep"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:host-transcriptomics",
+        "method:q-pcr"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/",
+      "type": [
+        "Single-nucleus gill transcriptomes after a long transplant",
+        "长期移栽后的鳃单核转录组"
+      ],
+      "scope": [
+        "Gigantidas platifrons from 22°06′N, 119°17′E in the South China Sea.",
+        "南海 22°06′N、119°17′E 的偏顶蛤 Gigantidas platifrons。"
+      ],
+      "time": [
+        "Cruises KEXUE-1807 in 2018 and KEXUE-2002 in 2020; one transplant lasted 604 days.",
+        "科学号 2018 年 KEXUE-1807 和 2020 年 KEXUE-2002；一次移栽持续 604 天。"
+      ],
+      "design": [
+        "Compared fully symbiotic mussels from seep water with mussels held 604 days at a low-methane site, using qPCR and single-nucleus RNA sequencing.",
+        "用定量 PCR 和单核 RNA 测序，比较冷泉完全共生贻贝与在低甲烷地点放置 604 天的贻贝。"
+      ],
+      "use": [
+        "Use for the measured loss of endosymbionts after a 604-day move away from seep methane, separate from the six-day gut transplant.",
+        "可用于离开冷泉甲烷 604 天后内共生菌的实测减少，须与六天肠道移栽分开。"
+      ],
+      "limit": [
+        "The percentage is a qPCR ratio of a methane-monooxygenase gene to host DNA, not a cell count of every symbiont. One long transplant is not a reversible-acclimation curve.",
+        "该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。"
+      ],
+      "findings": [
+        {
+          "id": "long-transplant-symbiont-loss",
+          "object": "process:chemosynthetic-symbiosis",
+          "evidence": "reported",
+          "statement": [
+            "Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average.",
+            "冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。"
+          ],
+          "basis": [
+            "qPCR of a methane-monooxygenase gene relative to host DNA.",
+            "甲烷单加氧酶基因相对宿主 DNA 的定量 PCR。"
+          ],
+          "locator": [
+            "Methods, sample collection and the InS versus DeC comparison.",
+            "方法：样品采集及完全共生组与去共生组的比较。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": [],
+      "first_publication_date": "2025-11-25",
+      "date_evidence_url": "https://doi.org/10.1093/gpbjnl/qzaf109"
+    },
+    {
+      "doi": "10.1038/s41467-026-71169-6",
+      "slug": "haima-glass-scallop-genome",
+      "title_zh": "海马冷泉玻璃扇贝的基因组与外共生",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes",
+        "Cold-seep symbioses"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:haima-seep"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:long-read-genome-sequencing",
+        "method:host-transcriptomics"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041758/",
+      "type": [
+        "Host genome of a seep scallop",
+        "冷泉扇贝宿主基因组"
+      ],
+      "scope": [
+        "The glass scallop Catillopecten margaritatus from the Haima cold seep.",
+        "海马冷泉的玻璃扇贝 Catillopecten margaritatus。"
+      ],
+      "time": [
+        "The genome paper reports the Haima specimens used for assembly and gill expression.",
+        "基因组论文报告了用于组装和鳃表达分析的海马标本。"
+      ],
+      "design": [
+        "Assembled a chromosome-scale genome and examined gill expression associated with ectosymbionts.",
+        "组装染色体水平基因组，并检查与外共生菌相关的鳃表达。"
+      ],
+      "use": [
+        "Use for the size and chromosome count of this Haima scallop genome, not for a measured sulfide flux.",
+        "可用于这只海马扇贝基因组的大小和染色体数目，不能当作实测硫化物通量。"
+      ],
+      "limit": [
+        "A single assembly does not show how common the species is at Haima. Expression of a sulfide-oxidation gene is not a rate.",
+        "单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。"
+      ],
+      "findings": [
+        {
+          "id": "scallop-genome-size",
+          "object": "process:chemosynthetic-symbiosis",
+          "evidence": "reported",
+          "statement": [
+            "The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes.",
+            "Catillopecten margaritatus 的组装总长 1.1 Gb，含 1,173 条重叠群，N50 为 1.6 Mb，Hi-C 将其定位到 19 条染色体。"
+          ],
+          "basis": [
+            "Long-read assembly plus Hi-C scaffolding.",
+            "长读长组装加 Hi-C 挂载。"
+          ],
+          "locator": [
+            "Results, genome assembly, Figure 1a.",
+            "结果：基因组组装，图 1a。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": [],
+      "first_publication_date": "2026-04-01",
+      "date_evidence_url": "https://doi.org/10.1038/s41467-026-71169-6"
+    },
+    {
+      "doi": "10.1021/acs.est.3c09484",
+      "slug": "sakata-knoll-methane-mat",
+      "title_zh": "酒田海丘水合物冷泉微生物席下的甲烷剖面",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry",
+        "Cold-seep prokaryotes"
+      ],
+      "regions": [
+        "region:japan-pacific-seeps"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:isotope-rate-assay"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Seep-mat geochemistry and oxidation incubations",
+        "冷泉微生物席的地球化学与氧化培养"
+      ],
+      "scope": [
+        "Sakata Knoll gas-hydrate seep, about 525 m, off Sakata City, Japan.",
+        "日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。"
+      ],
+      "time": [
+        "The core profiles and 13C incubations are those reported for the inside-mat, outside-mat and reference sediments.",
+        "岩芯剖面和 13C 培养针对席内、席外和参照沉积物。"
+      ],
+      "design": [
+        "Compared methane profiles and 13C-methane incubations with and without added oxygen.",
+        "比较甲烷剖面，以及加氧和不加氧的 13C 甲烷培养。"
+      ],
+      "use": [
+        "Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles.",
+        "可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。"
+      ],
+      "limit": [
+        "Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux.",
+        "岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。"
+      ],
+      "findings": [
+        {
+          "id": "mat-methane-and-oxic-incubation",
+          "object": "process:aerobic-methane-oxidation",
+          "evidence": "reported",
+          "statement": [
+            "Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation.",
+            "微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。"
+          ],
+          "basis": [
+            "Pore-water methane profiles and 13C-methane incubations.",
+            "孔隙水甲烷剖面与 13C 甲烷培养。"
+          ],
+          "locator": [
+            "Results, geochemical characterization and potential methane oxidation rates, Figure 1A and Figure S11.",
+            "结果：地球化学特征与潜在甲烷氧化速率，图 1A 与补图 S11。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1111/jeu.70115",
+      "slug": "pacific-seep-vent-shrimp-ciliates",
+      "title_zh": "太平洋冷泉和热液区虾鳃上的纤毛虫",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep microeukaryotes",
+        "Cold-seep eukaryotes"
+      ],
+      "regions": [
+        "region:global-seeps",
+        "region:japan-pacific-seeps",
+        "region:costa-rica-seeps",
+        "region:south-china-sea"
+      ],
+      "sites": [
+        "global-comparison",
+        "japan-seeps",
+        "costa-rica"
+      ],
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "microeukaryotes",
+        "symbioses"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Gill ciliates across vents and seeps",
+        "热液与冷泉虾鳃纤毛虫"
+      ],
+      "scope": [
+        "224 shrimps from 16 hydrothermal vent fields and five hydrocarbon seeps in the Pacific, including South China Sea seeps.",
+        "太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。"
+      ],
+      "time": [
+        "Depths 628–3,388 m; cruise dates are listed in the paper’s sample tables.",
+        "水深 628–3,388 米；航次日期见文中样品表。"
+      ],
+      "design": [
+        "Scored gill ciliate prevalence by region and compared haplotypes among seep and vent hosts.",
+        "按区域统计鳃纤毛虫出现率，并比较冷泉与热液宿主的单倍型。"
+      ],
+      "use": [
+        "Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites.",
+        "可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。"
+      ],
+      "limit": [
+        "Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total.",
+        "包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。"
+      ],
+      "findings": [
+        {
+          "id": "scs-seep-ciliate-prevalence",
+          "object": "habitat:seep-symbiosis",
+          "evidence": "reported",
+          "statement": [
+            "Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps.",
+            "南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。"
+          ],
+          "basis": [
+            "Microscopic prevalence counts by region.",
+            "按区域的显微出现率计数。"
+          ],
+          "locator": [
+            "Results, regional prevalence.",
+            "结果：分区出现率。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": [],
+      "first_publication_date": "2026-08-17",
+      "date_evidence_url": "https://doi.org/10.1111/jeu.70115"
+    }
+  ],
+  "holds": []
+}

@@ -1744,6 +1744,42 @@ Evidence locator / 证据位置：Abstract; Results and discussion: elevated met
 
 [Inspected source / 核查来源](https://www.nature.com/articles/s43247-026-03222-7) · `src:gcs-av-laptev-triple-isotope-sources` · Regional comparison / 区域比较
 
+## Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean
+
+太平洋冷泉和热液区虾鳃上的纤毛虫
+
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
+
+**Study scope / 研究范围**: 224 shrimps from 16 hydrothermal vent fields and five hydrocarbon seeps in the Pacific, including South China Sea seeps.
+
+太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。
+
+**Design / 研究设计**: Scored gill ciliate prevalence by region and compared haplotypes among seep and vent hosts.
+
+按区域统计鳃纤毛虫出现率，并比较冷泉与热液宿主的单倍型。
+
+**Finding / 发现**: Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps.
+
+南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。
+
+**Citation limits / 引用边界**: Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total.
+
+包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。
+
+**Discussion use / 讨论用途**: Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites.
+
+可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。
+
+Sampling time / 采样时间：Depths 628–3,388 m; cruise dates are listed in the paper’s sample tables. 水深 628–3,388 米；航次日期见文中样品表。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, regional prevalence.
+
+结果：分区出现率。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/) · `src:fl-pacific-seep-vent-shrimp-ciliates` · Regional comparison / 区域比较
+
 ## A constellation of mud volcanoes originated from a buried Arctic mega-slide, Southwestern Barents Sea
 
 西南巴伦支海埋藏巨型滑坡形成的泥火山群
@@ -2862,6 +2898,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/39269636) · `src:gcs-svalbard-terrestrial-ice-interface` · Habitat context / 生境背景
 
+## Cold seep formation from salt diapir–controlled deep biosphere oases
+
+斯科舍陆坡冷泉甲烷的放射性碳年龄
+
+Chowdhury, A., Ventura, G. T., Owino, Y., Lalk, E. J., MacAdam, N., Dooma, J. M., Ono, S., Fowler, M., MacDonald, A., Bennett, R., MacRae, R. A., Hubert, C. R. J., Bentley, J. N., & Kerr, M. J. (2024). Cold seep formation from salt diapir–controlled deep biosphere oases. *Proceedings of the National Academy of Sciences, 121*(12), Article e2316878121. https://doi.org/10.1073/pnas.2316878121
+
+**Study scope / 研究范围**: Scotian Slope, 18,400 km² of 3D seismic coverage from 500 m to more than 4,000 m water depth.
+
+斯科舍陆坡，18,400 km² 三维地震，水深 500 米至超过 4,000 米。
+
+**Design / 研究设计**: Dated purified seep methane and mapped salt-controlled fluid pathways.
+
+测定纯化渗漏甲烷的年代，并绘制盐构造控制的流体通道。
+
+**Finding / 发现**: Reportable radiocarbon ages were >44,600 years at the Clamshell seep, 44,800 ± 7,400 years at The Hole site 2A-1, and 36,100 ± 2,500 and 37,100 ± 2,900 years for two void-gas samples at 2B-1.
+
+可报告的放射性碳年龄为：Clamshell 冷泉大于 44,600 年，The Hole 的 2A-1 点为 44,800 ± 7,400 年，2B-1 的两份孔隙气为 36,100 ± 2,500 年和 37,100 ± 2,900 年。
+
+**Citation limits / 引用边界**: Only four of nine methane isolates were pure enough for reportable ages. An age is not a flux.
+
+九份甲烷样品中只有四份纯度足以报告年龄。年龄不是通量。
+
+**Discussion use / 讨论用途**: Use for radiocarbon ages of Scotian Slope seep methane, not for a microbial production rate.
+
+可用于斯科舍陆坡冷泉甲烷的放射性碳年龄，不能当作微生物产率。
+
+Sampling time / 采样时间：Radiocarbon ages are on methane samples reported in this study; seismic surveys are named Shelburne and Tangier. 放射性碳年龄来自本研究报告的甲烷样品；地震调查名为 Shelburne 和 Tangier。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, Radiocarbon age dating of methane, Figure 2C and Table S4.
+
+结果：甲烷放射性碳测年，图 2C 与表 S4。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10963010/) · `src:fl-scotian-slope-seep-methane-ages` · Regional comparison / 区域比较
+
 ## Cross-shelf processes of terrigenous organic matter drive mercury speciation on the east siberian shelf in the Arctic Ocean
 
 陆源有机质跨陆架过程与东西伯利亚陆架汞形态
@@ -3140,6 +3212,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.orggeochem.2024.104862) · `src:gcs-seep-hydroxy-gdgt-methanogenesis` · Mechanistic precedent / 机制先例
 
+## Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area
+
+酒田海丘水合物冷泉微生物席下的甲烷剖面
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
+
+**Study scope / 研究范围**: Sakata Knoll gas-hydrate seep, about 525 m, off Sakata City, Japan.
+
+日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。
+
+**Design / 研究设计**: Compared methane profiles and 13C-methane incubations with and without added oxygen.
+
+比较甲烷剖面，以及加氧和不加氧的 13C 甲烷培养。
+
+**Finding / 发现**: Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation.
+
+微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。
+
+**Citation limits / 引用边界**: Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux.
+
+岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。
+
+**Discussion use / 讨论用途**: Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles.
+
+可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。
+
+Sampling time / 采样时间：The core profiles and 13C incubations are those reported for the inside-mat, outside-mat and reference sediments. 岩芯剖面和 13C 培养针对席内、席外和参照沉积物。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, geochemical characterization and potential methane oxidation rates, Figure 1A and Figure S11.
+
+结果：地球化学特征与潜在甲烷氧化速率，图 1A 与补图 S11。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/) · `src:fl-sakata-knoll-methane-mat` · Regional comparison / 区域比较
+
 ## Magnesium geochemistry of authigenic carbonate at marine cold seep
 
 海洋冷泉自生碳酸盐的镁地球化学
@@ -3316,6 +3424,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1355621) · `src:gcs-barents-carbonate-uth-ages` · Regional comparison / 区域比较
 
+## Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments
+
+卡斯卡迪亚冷泉富集培养中铁氧化前缘随硫酸盐变化
+
+Baker, I. R., & Girguis, P. R. (2024). Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments. *Environmental Microbiology Reports, 16*(3), Article e13263. https://doi.org/10.1111/1758-2229.13263
+
+**Study scope / 研究范围**: Microbial mat and loose sediment from actively bubbling seafloor at McArthur Promontory, Cascadia Margin, about 834 m.
+
+卡斯卡迪亚陆缘 McArthur Promontory 正在冒泡的海底微生物席和松散沉积物，水深约 834 米。
+
+**Design / 研究设计**: Moved sulfate-containing iron-oxidizer enrichments into sulfate-depleted gradient tubes and watched the mineral fronts.
+
+把含硫酸盐的铁氧化富集物转入缺硫酸盐的梯度管，观察矿物前缘。
+
+**Finding / 发现**: In sulfate-depleted transfers of lines 13Asd and 13Bsd, the black material disappeared over successive generations and several iron-oxidizing fronts formed, all deeper than the single front in the sulfate-containing parent cultures.
+
+在缺硫酸盐的 13Asd 和 13Bsd 传代中，黑色物质逐代消失，并形成多个铁氧化前缘，位置都比含硫酸盐亲本培养中的单一前缘更深。
+
+**Citation limits / 引用边界**: Gradient-tube fronts are not sediment iron-oxidation rates. The inoculum is from one seep.
+
+梯度管前缘不是沉积物铁氧化速率。接种物来自一个冷泉。
+
+**Discussion use / 讨论用途**: Use for a culture observation that sulfate availability changes where iron-oxidation fronts form in Cascadia seep inocula.
+
+可用于一个培养观察：硫酸盐是否存在会改变卡斯卡迪亚冷泉接种物中铁氧化前缘的位置。
+
+Sampling time / 采样时间：ROV SuBastian, August 2018, Schmidt Ocean Institute cruise FK180824. 遥控潜水器 SuBastian，2018 年 8 月，施密特海洋研究所 FK180824 航次。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, Establishing lineages under sulfate-depleted conditions, Figure 1.
+
+结果：在缺硫酸盐条件下建立谱系，图 1。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11070330/) · `src:fl-cascadia-seep-iron-sulfur-enrichments` · Habitat context / 生境背景
+
 ## Targeting methanotrophs and isolation of a novel psychrophilic Methylobacter species from a terrestrial Arctic alkaline methane seep in Lagoon Pingo, Central Spitsbergen (78° N)
 
 北极陆地甲烷渗漏中嗜冷 Methylobacter 的分离与表型
@@ -3459,6 +3603,42 @@ Evidence locator / 证据位置：Methods, Core handling and logging and Stable 
 方法：岩芯处理与测井、稳定同位素；结果：940 和 1252 岩芯 δ¹³C 与温度变化，图 3H 及正文对补图 S4 的说明。
 
 [Inspected source / 核查来源](https://www.nature.com/articles/s41598-024-72865-3) · `src:fl-vestnesa-pockmark-paleo-isotopes` · Regional comparison / 区域比较
+
+## Variations in microbial community compositions and processes imposed under contrast geochemical contexts in Sicilian mud volcanoes, Italy
+
+西西里泥火山流体与沉积物的微生物数量
+
+Chen, J.-N., Chiu, Y.-P., Tu, T.-H., Italiano, F., Wang, P.-L., & Lin, L.-H. (2024). Variations in microbial community compositions and processes imposed under contrast geochemical contexts in sicilian mud volcanoes, italy. *Frontiers in Microbiology, 15*, Article 1461252. https://doi.org/10.3389/fmicb.2024.1461252
+
+**Study scope / 研究范围**: Sicilian mud volcanoes with contrasting fluids, including site AR.
+
+流体性质不同的西西里泥火山，包括 AR 点。
+
+**Design / 研究设计**: Compared 16S communities and qPCR gene counts among mud-pool fluid and sediment depths.
+
+比较泥池流体和不同深度沉积物的 16S 群落与定量 PCR 基因数。
+
+**Finding / 发现**: At site AR, bacterial 16S copies were 2.50 × 10^8 per gram of mud-pool fluid and 2.57 × 10^8 to 7.88 × 10^8 per gram of sediment. Archaeal 16S copies in the mud pool were 4.50 × 10^6 per gram. ANME-2a-2b and Woesearchaeota dominated the archaeal reads, and Desulfobacterales comprised about 30% of bacterial reads.
+
+在 AR 点，细菌 16S 拷贝为每克泥池流体 2.50 × 10^8，沉积物为每克 2.57 × 10^8 至 7.88 × 10^8。泥池古菌 16S 为每克 4.50 × 10^6。古菌读数以 ANME-2a-2b 和 Woesearchaeota 为主，脱硫杆菌目约占细菌读数的 30%。
+
+**Citation limits / 引用边界**: Copy numbers are not cell-specific rates. Ammonia-oxidizer genes were below detection, which is a limit of this assay rather than proof of absence everywhere.
+
+拷贝数不是细胞比速率。氨氧化基因低于检测限，只说明这次测定未检出，不能证明各处都不存在。
+
+**Discussion use / 讨论用途**: Use for bacterial and archaeal 16S copy numbers and the dominance of ANME-2a-2b at site AR.
+
+可用于 AR 点细菌和古菌 16S 拷贝数，以及 ANME-2a-2b 占优势的记录。
+
+Sampling time / 采样时间：The collection date is given in the paper’s site-acquisition section. 采集日期见本文的站点获取章节。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, Gene abundances and Community compositions, Figures 3 and 4.
+
+结果：基因丰度与群落组成，图 3 与图 4。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11449744/) · `src:fl-sicilian-mud-volcano-communities` · Regional comparison / 区域比较
 
 ## Vertical stratification of arctic microbial communities near potential hydrocarbon seepage off Cape Dyer, Nunavut
 
@@ -3843,6 +4023,78 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37210404) · `src:gcs-mediterranean-mussel-handoffs` · Regional comparison / 区域比较
+
+## Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments
+
+加的斯湾泥火山沉积物的产甲烷活性
+
+Webster, G., Cragg, B. A., Rinna, J., Watkins, A. J., Sass, H., Weightman, A. J., & Parkes, R. J. (2023). Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments. *Frontiers in Microbiology, 14*, Article 1157337. https://doi.org/10.3389/fmicb.2023.1157337
+
+**Study scope / 研究范围**: Carlos Ribeiro, Captain Arutyunov, Darwin and Mercator mud volcanoes in the Gulf of Cádiz, with non-volcano reference sites.
+
+加的斯湾的 Carlos Ribeiro、Captain Arutyunov、Darwin 和 Mercator 泥火山，以及非泥火山参照站。
+
+**Design / 研究设计**: Measured 14C-methanogenesis from four substrates and counted cells relative to the sulfate-methane transition.
+
+用四种底物测定 14C 产甲烷，并相对硫酸盐–甲烷转换带计数细胞。
+
+**Finding / 发现**: Methanogenesis from acetate, bicarbonate, methylamine and methanol was detected at all four mud volcanoes, at 0.001–50.5 pmol cm−3 d−1. Average rates at each mud volcano were up to two orders of magnitude higher than at its non-volcano reference site.
+
+在四个泥火山都检出由乙酸、碳酸氢盐、甲胺和甲醇产生的甲烷，速率为 0.001–50.5 pmol cm−3 d−1。每个泥火山的平均速率最高比其非泥火山参照站高两个数量级。
+
+**Citation limits / 引用边界**: Rates of 0.001–50.5 pmol cm−3 d−1 are discrete depths, not core-integrated fluxes. Average elevations are relative to the paper’s own reference sites.
+
+0.001–50.5 pmol cm−3 d−1 是离散深度的速率，不是整芯通量。平均值的升高是相对本文自己的参照站。
+
+**Discussion use / 讨论用途**: Use for low but elevated methanogenesis rates in Gulf of Cádiz mud-volcano sediments versus nearby reference sites.
+
+可用于加的斯湾泥火山沉积物中偏低但高于邻近参照站的产甲烷速率。
+
+Sampling time / 采样时间：The activity assays use the cores described in the site-collection section of this paper. 活性测定使用本文站位采集章节描述的岩芯。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, Methanogenic activity, Supplementary Table S2 and Figure S5.
+
+结果：产甲烷活性，补表 S2 与补图 S5。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/) · `src:fl-cadiz-mud-volcano-methanogenesis` · Regional comparison / 区域比较
+
+## Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand
+
+希库朗伊陆缘冷泉的自由生活线虫新种
+
+Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
+**Study scope / 研究范围**: Mungaroa at about 2,000 m and Uruti South at about 1,250 m on the Hikurangi Margin, New Zealand.
+
+新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。
+
+**Design / 研究设计**: Described free-living nematodes from macrofauna cores at two active seep centres and deposited the types at NIWA.
+
+根据两个活动冷泉中心的大型底栖生物岩芯描述自由生活线虫，模式标本存于 NIWA。
+
+**Finding / 发现**: Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science.
+
+采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。
+
+**Citation limits / 引用边界**: A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites.
+
+物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。
+
+**Discussion use / 讨论用途**: Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science.
+
+可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。
+
+Sampling time / 采样时间：NIWA cruise TAN1904, July 2019. NIWA TAN1904 航次，2019 年 7 月。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Methods, site description; Discussion; Data availability, NIWA lots.
+
+方法：地点描述；讨论；数据可用性，NIWA 馆藏号。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/) · `src:fl-hikurangi-seep-nematodes` · Regional comparison / 区域比较
 
 ## Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments
 

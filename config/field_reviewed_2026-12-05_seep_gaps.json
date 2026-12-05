@@ -1,0 +1,624 @@
+{
+  "reviewed_at": "2026-12-05",
+  "papers": [
+    {
+      "doi": "10.1186/s42523-023-00238-8",
+      "slug": "haima-mussel-gut-transplant",
+      "title_zh": "海马冷泉贻贝原位移栽六天后的肠道微生物",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep symbioses"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:haima-seep"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-transplant",
+        "method:fluorescence-in-situ-hybridization"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10008618/",
+      "type": [
+        "Six-day in situ mussel transplant",
+        "六天原位贻贝移栽"
+      ],
+      "scope": [
+        "Haima cold seep, about 1,400 m, South China Sea.",
+        "南海海马冷泉，水深约 1,400 米。"
+      ],
+      "time": [
+        "May 2021, ROV Haima 2 on R/V Haiyangdizhi 6.",
+        "2021 年 5 月，海洋地质六号，海马 2 号遥控潜水器。"
+      ],
+      "design": [
+        "Moved mussels 100 m from a dense bed to a site with no mussels and compared guts after 6 days.",
+        "把贻贝从密集贝床移到 100 米外没有贻贝的地点，6 天后比较肠道。"
+      ],
+      "use": [
+        "Use for a short transplant effect on Haima mussel gut communities, not for gill symbiont methane oxidation.",
+        "可用于海马贻贝肠道群落的短期移栽效应，不能代替鳃共生菌的甲烷氧化。"
+      ],
+      "limit": [
+        "Six days and one distance do not show whether the shift is reversible or caused by food, sulfide or handling.",
+        "六天和一个距离不能说明变化是否可逆，也不能区分食物、硫化物或操作的作用。"
+      ],
+      "findings": [
+        {
+          "id": "transplant-asv-overlap",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "Twenty-one gut samples produced 5,033 ASVs, of which 572 (11.4%) were shared between transplanted and original mussels. ACE, richness and Chao1 were significantly lower after transplantation (p < 0.05).",
+            "21 份肠道样品得到 5,033 个扩增子序列变体，其中 572 个（11.4%）在移栽组与原位组之间共享。移栽后 ACE、丰富度和 Chao1 显著降低（p < 0.05）。"
+          ],
+          "basis": [
+            "16S amplicons and diversity tests.",
+            "16S 扩增子与多样性检验。"
+          ],
+          "locator": [
+            "Methods, transplantation experiment; Results, community shifts, Figure 5a.",
+            "方法：移栽实验；结果：群落变化，图 5a。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1016/j.isci.2023.107033",
+      "slug": "haima-tubeworm-endosymbiont-prophage",
+      "title_zh": "海马冷泉管虫内共生菌及其活跃前噬菌体",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep symbioses",
+        "Cold-seep viruses"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:haima-seep"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "viruses",
+        "genomes",
+        "sulfur"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:isolate-genome-sequencing",
+        "method:long-read-genome-sequencing",
+        "method:metatranscriptomics"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10300362/",
+      "type": [
+        "Host, endosymbiont and prophage genomes",
+        "宿主、内共生菌和前噬菌体基因组"
+      ],
+      "scope": [
+        "Sclerolinum annulatum from the Haima cold seep at 1,425 m.",
+        "海马冷泉 1,425 米的管虫 Sclerolinum annulatum。"
+      ],
+      "time": [
+        "May 2019.",
+        "2019 年 5 月。"
+      ],
+      "design": [
+        "Assembled one circular endosymbiont genome and its prophage from Illumina and PacBio reads of one tubeworm.",
+        "用一个管虫的 Illumina 和 PacBio 读数组装环状内共生菌基因组及其前噬菌体。"
+      ],
+      "use": [
+        "Use for a complete Haima tubeworm endosymbiont genome and evidence that its prophage can be circular.",
+        "可用于海马管虫内共生菌的完整基因组，以及其前噬菌体可以成环的证据。"
+      ],
+      "limit": [
+        "One animal is not a population. Read coverage suggests lytic activity but is not a burst size.",
+        "一个个体不是一个种群。读数覆盖提示裂解活动，但不是释放量。"
+      ],
+      "findings": [
+        {
+          "id": "endosymbiont-and-prophage-lengths",
+          "object": "process:chemosynthetic-symbiosis",
+          "evidence": "reported",
+          "statement": [
+            "The endosymbiont genome HMS1 is a complete circle of 3.35 Mbp with 50.41% GC. Its prophage proHMS1 is 41,030 bp and was recovered both integrated and as a circular genome.",
+            "内共生菌基因组 HMS1 是 3.35 Mbp 的完整环，GC 含量 50.41%。其前噬菌体 proHMS1 长 41,030 bp，既能整合在基因组中，也能以环状基因组回收。"
+          ],
+          "basis": [
+            "Hybrid assembly and long-read mapping.",
+            "杂交组装与长读长比对。"
+          ],
+          "locator": [
+            "Results, endosymbiont genome recovery and a prophage undergoing the lytic cycle, Figure 1.",
+            "结果：内共生菌基因组回收及进入裂解周期的前噬菌体，图 1。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1002/mlf2.12159",
+      "slug": "haima-mcra-epicpcr-hosts",
+      "title_zh": "海马冷泉沉积物中 mcrA 的潜在宿主",
+      "collection": "scs-cold-seeps",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes"
+      ],
+      "regions": [
+        "region:south-china-sea",
+        "region:haima-seep"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "genomes",
+        "methods"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11868836/",
+      "type": [
+        "Emulsion PCR linkage of mcrA and 16S",
+        "mcrA 与 16S 的乳液 PCR 关联"
+      ],
+      "scope": [
+        "Push cores HM1, HM3 and HM6 from the Haima cold seep.",
+        "海马冷泉的推芯 HM1、HM3 和 HM6。"
+      ],
+      "time": [
+        "Cores stored at −80°C after collection; the cruise date is not restated in the linkage sections used here.",
+        "岩芯采集后在 −80°C 保存；本文用于关联分析的章节没有重述航次日期。"
+      ],
+      "design": [
+        "Linked mcrA to 16S inside beads and compared those hosts with the whole-community amplicons.",
+        "在微珠内把 mcrA 连到 16S，并与全群落扩增子比较。"
+      ],
+      "use": [
+        "Use for the diversity of 16S sequences linked to mcrA at Haima, not for a methane-production rate.",
+        "可用于海马与 mcrA 相连的 16S 序列多样性，不能当作甲烷产生速率。"
+      ],
+      "limit": [
+        "A linked 16S sequence is a potential host, not proof that the cell made methane. Most host ASVs were not classified to genus.",
+        "相连的 16S 序列只是潜在宿主，不能证明该细胞产生了甲烷。多数宿主扩增子没有分到属。"
+      ],
+      "findings": [
+        {
+          "id": "mcra-host-asv-count",
+          "object": "process:methanogenesis",
+          "evidence": "inferred",
+          "statement": [
+            "After removing 12 methanogen ASVs in Methanosaeta, Methanohalophilus and Methanococcoides, 3,725 host ASVs were classified into 23 phyla. The whole prokaryotic community in the same analysis contained 120,785 ASVs.",
+            "去除 Methanosaeta、Methanohalophilus 和 Methanococcoides 的 12 个产甲烷古菌扩增子后，3,725 个宿主扩增子归入 23 个门。同一次分析中的全原核群落有 120,785 个扩增子。"
+          ],
+          "basis": [
+            "Emulsion PCR linkage and 16S classification.",
+            "乳液 PCR 关联与 16S 分类。"
+          ],
+          "locator": [
+            "Results, Diverse potential hosts.",
+            "结果：多样的潜在宿主。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1157337",
+      "slug": "cadiz-mud-volcano-methanogenesis",
+      "title_zh": "加的斯湾泥火山沉积物的产甲烷活性",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "regions": [
+        "region:atlantic-seeps"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "community"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Mud-volcano rate assays",
+        "泥火山水率测定"
+      ],
+      "scope": [
+        "Carlos Ribeiro, Captain Arutyunov, Darwin and Mercator mud volcanoes in the Gulf of Cádiz, with non-volcano reference sites.",
+        "加的斯湾的 Carlos Ribeiro、Captain Arutyunov、Darwin 和 Mercator 泥火山，以及非泥火山参照站。"
+      ],
+      "time": [
+        "The activity assays use the cores described in the site-collection section of this paper.",
+        "活性测定使用本文站位采集章节描述的岩芯。"
+      ],
+      "design": [
+        "Measured 14C-methanogenesis from four substrates and counted cells relative to the sulfate-methane transition.",
+        "用四种底物测定 14C 产甲烷，并相对硫酸盐–甲烷转换带计数细胞。"
+      ],
+      "use": [
+        "Use for low but elevated methanogenesis rates in Gulf of Cádiz mud-volcano sediments versus nearby reference sites.",
+        "可用于加的斯湾泥火山沉积物中偏低但高于邻近参照站的产甲烷速率。"
+      ],
+      "limit": [
+        "Rates of 0.001–50.5 pmol cm−3 d−1 are discrete depths, not core-integrated fluxes. Average elevations are relative to the paper’s own reference sites.",
+        "0.001–50.5 pmol cm−3 d−1 是离散深度的速率，不是整芯通量。平均值的升高是相对本文自己的参照站。"
+      ],
+      "findings": [
+        {
+          "id": "mud-volcano-methanogenesis-rates",
+          "object": "process:methanogenesis",
+          "evidence": "reported",
+          "statement": [
+            "Methanogenesis from acetate, bicarbonate, methylamine and methanol was detected at all four mud volcanoes, at 0.001–50.5 pmol cm−3 d−1. Average rates at each mud volcano were up to two orders of magnitude higher than at its non-volcano reference site.",
+            "在四个泥火山都检出由乙酸、碳酸氢盐、甲胺和甲醇产生的甲烷，速率为 0.001–50.5 pmol cm−3 d−1。每个泥火山的平均速率最高比其非泥火山参照站高两个数量级。"
+          ],
+          "basis": [
+            "14C substrate incubations.",
+            "14C 底物培养。"
+          ],
+          "locator": [
+            "Results, Methanogenic activity, Supplementary Table S2 and Figure S5.",
+            "结果：产甲烷活性，补表 S2 与补图 S5。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1461252",
+      "slug": "sicilian-mud-volcano-communities",
+      "title_zh": "西西里泥火山流体与沉积物的微生物数量",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes"
+      ],
+      "regions": [
+        "region:mediterranean-seeps"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "compartments": [
+        "sediment",
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:q-pcr",
+        "method:geochemistry"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11449744/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Mud-pool and sediment qPCR",
+        "泥池与沉积物定量 PCR"
+      ],
+      "scope": [
+        "Sicilian mud volcanoes with contrasting fluids, including site AR.",
+        "流体性质不同的西西里泥火山，包括 AR 点。"
+      ],
+      "time": [
+        "The collection date is given in the paper’s site-acquisition section.",
+        "采集日期见本文的站点获取章节。"
+      ],
+      "design": [
+        "Compared 16S communities and qPCR gene counts among mud-pool fluid and sediment depths.",
+        "比较泥池流体和不同深度沉积物的 16S 群落与定量 PCR 基因数。"
+      ],
+      "use": [
+        "Use for bacterial and archaeal 16S copy numbers and the dominance of ANME-2a-2b at site AR.",
+        "可用于 AR 点细菌和古菌 16S 拷贝数，以及 ANME-2a-2b 占优势的记录。"
+      ],
+      "limit": [
+        "Copy numbers are not cell-specific rates. Ammonia-oxidizer genes were below detection, which is a limit of this assay rather than proof of absence everywhere.",
+        "拷贝数不是细胞比速率。氨氧化基因低于检测限，只说明这次测定未检出，不能证明各处都不存在。"
+      ],
+      "findings": [
+        {
+          "id": "site-ar-16s-copies",
+          "object": "taxon:anme",
+          "evidence": "reported",
+          "statement": [
+            "At site AR, bacterial 16S copies were 2.50 × 10^8 per gram of mud-pool fluid and 2.57 × 10^8 to 7.88 × 10^8 per gram of sediment. Archaeal 16S copies in the mud pool were 4.50 × 10^6 per gram. ANME-2a-2b and Woesearchaeota dominated the archaeal reads, and Desulfobacterales comprised about 30% of bacterial reads.",
+            "在 AR 点，细菌 16S 拷贝为每克泥池流体 2.50 × 10^8，沉积物为每克 2.57 × 10^8 至 7.88 × 10^8。泥池古菌 16S 为每克 4.50 × 10^6。古菌读数以 ANME-2a-2b 和 Woesearchaeota 为主，脱硫杆菌目约占细菌读数的 30%。"
+          ],
+          "basis": [
+            "qPCR and 16S relative abundance.",
+            "定量 PCR 与 16S 相对丰度。"
+          ],
+          "locator": [
+            "Results, Gene abundances and Community compositions, Figures 3 and 4.",
+            "结果：基因丰度与群落组成，图 3 与图 4。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1073/pnas.2316878121",
+      "slug": "scotian-slope-seep-methane-ages",
+      "title_zh": "斯科舍陆坡冷泉甲烷的放射性碳年龄",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "regions": [
+        "region:atlantic-seeps"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "compartments": [
+        "bottom-water"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "habitats": [
+        "habitat:seep-bottom-water"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:marine-geophysics"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10963010/",
+      "comparison_role": "regional_comparison",
+      "type": [
+        "Seep-gas isotopes and seismic mapping",
+        "渗漏气体同位素与地震成图"
+      ],
+      "scope": [
+        "Scotian Slope, 18,400 km² of 3D seismic coverage from 500 m to more than 4,000 m water depth.",
+        "斯科舍陆坡，18,400 km² 三维地震，水深 500 米至超过 4,000 米。"
+      ],
+      "time": [
+        "Radiocarbon ages are on methane samples reported in this study; seismic surveys are named Shelburne and Tangier.",
+        "放射性碳年龄来自本研究报告的甲烷样品；地震调查名为 Shelburne 和 Tangier。"
+      ],
+      "design": [
+        "Dated purified seep methane and mapped salt-controlled fluid pathways.",
+        "测定纯化渗漏甲烷的年代，并绘制盐构造控制的流体通道。"
+      ],
+      "use": [
+        "Use for radiocarbon ages of Scotian Slope seep methane, not for a microbial production rate.",
+        "可用于斯科舍陆坡冷泉甲烷的放射性碳年龄，不能当作微生物产率。"
+      ],
+      "limit": [
+        "Only four of nine methane isolates were pure enough for reportable ages. An age is not a flux.",
+        "九份甲烷样品中只有四份纯度足以报告年龄。年龄不是通量。"
+      ],
+      "findings": [
+        {
+          "id": "seep-methane-radiocarbon",
+          "object": "process:methanogenesis",
+          "evidence": "reported",
+          "statement": [
+            "Reportable radiocarbon ages were >44,600 years at the Clamshell seep, 44,800 ± 7,400 years at The Hole site 2A-1, and 36,100 ± 2,500 and 37,100 ± 2,900 years for two void-gas samples at 2B-1.",
+            "可报告的放射性碳年龄为：Clamshell 冷泉大于 44,600 年，The Hole 的 2A-1 点为 44,800 ± 7,400 年，2B-1 的两份孔隙气为 36,100 ± 2,500 年和 37,100 ± 2,900 年。"
+          ],
+          "basis": [
+            "AMS radiocarbon dating of purified methane.",
+            "纯化甲烷的加速器质谱放射性碳测年。"
+          ],
+          "locator": [
+            "Results, Radiocarbon age dating of methane, Figure 2C and Table S4.",
+            "结果：甲烷放射性碳测年，图 2C 与表 S4。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    },
+    {
+      "doi": "10.1111/1758-2229.13263",
+      "slug": "cascadia-seep-iron-sulfur-enrichments",
+      "title_zh": "卡斯卡迪亚冷泉富集培养中铁氧化前缘随硫酸盐变化",
+      "collection": "global-cold-seeps",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "regions": [
+        "region:northeast-pacific-seeps"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "sulfur"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:cultivation"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11070330/",
+      "comparison_role": "contextual_habitat",
+      "type": [
+        "Sulfate-depleted iron-oxidation enrichments",
+        "缺硫酸盐的铁氧化富集"
+      ],
+      "scope": [
+        "Microbial mat and loose sediment from actively bubbling seafloor at McArthur Promontory, Cascadia Margin, about 834 m.",
+        "卡斯卡迪亚陆缘 McArthur Promontory 正在冒泡的海底微生物席和松散沉积物，水深约 834 米。"
+      ],
+      "time": [
+        "ROV SuBastian, August 2018, Schmidt Ocean Institute cruise FK180824.",
+        "遥控潜水器 SuBastian，2018 年 8 月，施密特海洋研究所 FK180824 航次。"
+      ],
+      "design": [
+        "Moved sulfate-containing iron-oxidizer enrichments into sulfate-depleted gradient tubes and watched the mineral fronts.",
+        "把含硫酸盐的铁氧化富集物转入缺硫酸盐的梯度管，观察矿物前缘。"
+      ],
+      "use": [
+        "Use for a culture observation that sulfate availability changes where iron-oxidation fronts form in Cascadia seep inocula.",
+        "可用于一个培养观察：硫酸盐是否存在会改变卡斯卡迪亚冷泉接种物中铁氧化前缘的位置。"
+      ],
+      "limit": [
+        "Gradient-tube fronts are not sediment iron-oxidation rates. The inoculum is from one seep.",
+        "梯度管前缘不是沉积物铁氧化速率。接种物来自一个冷泉。"
+      ],
+      "findings": [
+        {
+          "id": "deeper-iron-fronts-without-sulfate",
+          "object": "process:sulfur-oxidation",
+          "evidence": "reported",
+          "statement": [
+            "In sulfate-depleted transfers of lines 13Asd and 13Bsd, the black material disappeared over successive generations and several iron-oxidizing fronts formed, all deeper than the single front in the sulfate-containing parent cultures.",
+            "在缺硫酸盐的 13Asd 和 13Bsd 传代中，黑色物质逐代消失，并形成多个铁氧化前缘，位置都比含硫酸盐亲本培养中的单一前缘更深。"
+          ],
+          "basis": [
+            "Visual gradient-tube enrichments.",
+            "梯度管富集的目视观察。"
+          ],
+          "locator": [
+            "Results, Establishing lineages under sulfate-depleted conditions, Figure 1.",
+            "结果：在缺硫酸盐条件下建立谱系，图 1。"
+          ]
+        }
+      ],
+      "access": "publisher_full_text_extracts",
+      "poles": []
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1038/s41564-022-01297-4",
+      "decision": "excluded_scope",
+      "title": "Evolutionary diversification of methanotrophic ANME-1 archaea and their expansive virome",
+      "reason": [
+        "The sampled rocks are from the 3.7 km-deep Auka hydrothermal vent field, not a cold seep.",
+        "样品岩石来自水深 3.7 公里的 Auka 热液区，不是冷泉。"
+      ],
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9894754/"
+    },
+    {
+      "doi": "10.1016/j.envpol.2026.129404",
+      "decision": "needs_full_text",
+      "title": "Unexpected enrichment of chlorinated–iodinated carbazoles in deep-sea sediments from the Haima cold-seep area",
+      "reason": [
+        "Europe PMC lists the article as subscription-only, and no publisher open-access copy was obtained.",
+        "Europe PMC 将该文标为订阅获取，未能取得出版社开放获取全文。"
+      ],
+      "evidence_url": "https://doi.org/10.1016/j.envpol.2026.129404"
+    },
+    {
+      "doi": "10.1016/j.marger.2026.207839",
+      "decision": "needs_full_text",
+      "title": "Potential factors controlling the δ44/40Ca values in seep carbonates from Okinawa Trough and Jiulong Methane Reef",
+      "reason": [
+        "Crossref shows an Elsevier record without an open-access license, and no full text was retrieved.",
+        "Crossref 显示该 Elsevier 记录没有开放获取许可，未能取得全文。"
+      ],
+      "evidence_url": "https://doi.org/10.1016/j.marger.2026.207839"
+    },
+    {
+      "doi": "10.1016/j.marger.2026.207842",
+      "decision": "needs_full_text",
+      "title": "System openness shapes pyrite’ tale: Morphology, isotopes, and elements record OSR-AOM coupling in methane-seep sediments",
+      "reason": [
+        "No Europe PMC record and no open full text were retrieved for this DOI.",
+        "该 DOI 没有 Europe PMC 记录，也未能取得开放全文。"
+      ],
+      "evidence_url": "https://doi.org/10.1016/j.marger.2026.207842"
+    },
+    {
+      "doi": "10.1029/2026gl123130",
+      "decision": "needs_full_text",
+      "title": "Million-Year Scale Hydrothermal and Hydrocarbon Evolution Hosted Within Stratified Thermohydraulic Systems in Sedimented Ultraslow-Spreading Settings, Svyatogor and Vestnesa Ridges",
+      "reason": [
+        "The article is CC BY, but the publisher PDF and XML were blocked by a Cloudflare challenge, so the full text was not read.",
+        "文章为 CC BY，但出版社 PDF 和 XML 被 Cloudflare 拦截，因此没有读到全文。"
+      ],
+      "evidence_url": "https://doi.org/10.1029/2026GL123130"
+    }
+  ]
+}

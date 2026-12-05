@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -2222,6 +2222,33 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.1021/acs.est.3c09484",
+      "candidate_id": "global-seep-candidate:10-1021-acs-est-3c09484",
+      "source_id": "src:fl-sakata-knoll-methane-mat",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/",
+      "locator": "Results, geochemical characterization and potential methane oxidation rates, Figure 1A and Figure S11.",
+      "reason": "Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles.",
+      "reason_zh": "可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1021/acs.est.4c12940",
       "candidate_id": "global-seep-candidate:10-1021-acs-est-4c12940",
       "status": "awaiting_source_review",
@@ -4018,13 +4045,28 @@
     {
       "doi": "10.1073/pnas.2316878121",
       "candidate_id": "global-seep-candidate:10-1073-pnas-2316878121",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-scotian-slope-seep-methane-ages",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10963010/",
+      "locator": "Results, Radiocarbon age dating of methane, Figure 2C and Table S4.",
+      "reason": "Use for radiocarbon ages of Scotian Slope seep methane, not for a microbial production rate.",
+      "reason_zh": "可用于斯科舍陆坡冷泉甲烷的放射性碳年龄，不能当作微生物产率。",
+      "compartments": [
+        "bottom-water"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1073/pnas.2501422122",
@@ -5089,13 +5131,28 @@
     {
       "doi": "10.1111/1758-2229.13263",
       "candidate_id": "global-seep-candidate:10-1111-1758-2229-13263",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cascadia-seep-iron-sulfur-enrichments",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11070330/",
+      "locator": "Results, Establishing lineages under sulfate-depleted conditions, Figure 1.",
+      "reason": "Use for a culture observation that sulfate availability changes where iron-oxidation fronts form in Cascadia seep inocula.",
+      "reason_zh": "可用于一个培养观察：硫酸盐是否存在会改变卡斯卡迪亚冷泉接种物中铁氧化前缘的位置。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1111/eva.12696",
@@ -5315,6 +5372,34 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": "1cdd05ee3c8d827de838dd6dc18de8f0f2eb5fd8535aac6748192ec803634f96"
+    },
+    {
+      "doi": "10.1111/jeu.70115",
+      "candidate_id": "global-seep-candidate:10-1111-jeu-70115",
+      "source_id": "src:fl-pacific-seep-vent-shrimp-ciliates",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/",
+      "locator": "Results, regional prevalence.",
+      "reason": "Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites.",
+      "reason_zh": "可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "microeukaryotes",
+        "symbioses"
+      ],
+      "sites": [
+        "global-comparison",
+        "japan-seeps",
+        "costa-rica"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1111/mec.14539",
@@ -7829,6 +7914,33 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.3389/fmicb.2023.1157337",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2023-1157337",
+      "source_id": "src:fl-cadiz-mud-volcano-methanogenesis",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/",
+      "locator": "Results, Methanogenic activity, Supplementary Table S2 and Figure S5.",
+      "reason": "Use for low but elevated methanogenesis rates in Gulf of Cádiz mud-volcano sediments versus nearby reference sites.",
+      "reason_zh": "可用于加的斯湾泥火山沉积物中偏低但高于邻近参照站的产甲烷速率。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "community"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.3389/fmicb.2023.1197476",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2023-1197476",
       "status": "awaiting_source_review",
@@ -7849,6 +7961,34 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.3389/fmicb.2024.1461252",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2024-1461252",
+      "source_id": "src:fl-sicilian-mud-volcano-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11449744/",
+      "locator": "Results, Gene abundances and Community compositions, Figures 3 and 4.",
+      "reason": "Use for bacterial and archaeal 16S copy numbers and the dominance of ANME-2a-2b at site AR.",
+      "reason_zh": "可用于 AR 点细菌和古菌 16S 拷贝数，以及 ANME-2a-2b 占优势的记录。",
+      "compartments": [
+        "sediment",
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmicb.2025.1533506",
@@ -8819,13 +8959,28 @@
     {
       "doi": "10.7717/peerj.14867",
       "candidate_id": "global-seep-candidate:10-7717-peerj-14867",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-hikurangi-seep-nematodes",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/",
+      "locator": "Methods, site description; Discussion; Data availability, NIWA lots.",
+      "reason": "Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science.",
+      "reason_zh": "可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "microeukaryotes"
+      ],
+      "sites": [
+        "hikurangi"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.7717/peerj.15119",
