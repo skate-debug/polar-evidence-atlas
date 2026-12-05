@@ -19320,6 +19320,188 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "6490dd40895cc11e"
+    },
+    "src:fl-hikurangi-seep-nematodes": {
+      "title": "希库朗伊陆缘冷泉的自由生活线虫新种",
+      "study_type": "冷泉小型底栖动物分类",
+      "study_profile": {
+        "spatial_scope": "新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。",
+        "temporal_scope": "NIWA TAN1904 航次，2019 年 7 月。",
+        "sample_design": "根据两个活动冷泉中心的大型底栖生物岩芯描述自由生活线虫，模式标本存于 NIWA。",
+        "measured_or_derived": [
+          "2019 年岩芯模式标本的形态描述。"
+        ]
+      },
+      "key_findings": [
+        "采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。"
+      ],
+      "limitations": [
+        "物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。"
+      ],
+      "cite_for": [
+        "可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。"
+      ],
+      "do_not_overcite": [
+        "物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c4cf511210ec2075"
+    },
+    "src:fl-formosa-ridge-carbonate-clumped-isotopes": {
+      "title": "福尔摩沙海脊冷泉碳酸盐的团簇同位素温度",
+      "study_type": "冷泉碳酸盐团簇同位素",
+      "study_profile": {
+        "spatial_scope": "南海北部福尔摩沙海脊的碳酸盐。",
+        "temporal_scope": "温度对比使用与这些样品一同报告的实测底层水温。",
+        "sample_design": "测定富文石和富方解石碳酸盐的 δ13C、δ18O、Δ47 和 Δ48，并与底层水温比较。",
+        "measured_or_derived": [
+          "团簇同位素测定与实测底层水温的比较。"
+        ]
+      },
+      "key_findings": [
+        "福尔摩沙海脊碳酸盐含 70–100 wt% 文石或方解石，δ13C 为 −35 至 −55‰ VPDB。文石 Δ47 重建的平均温度为 4.4 ± 1.1°C，除一个样品外均与实测底层水温 3.5°C 无法区分。"
+      ],
+      "limitations": [
+        "同文的方解石并不给出相同温度。重建温度不是甲烷通量。"
+      ],
+      "cite_for": [
+        "可用于福尔摩沙海脊文石团簇同位素温度与实测 3.5°C 底层水相符这一结果。"
+      ],
+      "do_not_overcite": [
+        "同文的方解石并不给出相同温度。重建温度不是甲烷通量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b24d5be51b486cbc"
+    },
+    "src:fl-scs-seep-methanogen-polyphosphate": {
+      "title": "南海冷泉产甲烷古菌的多聚磷酸盐",
+      "study_type": "产甲烷菌分离与多聚磷酸盐突变体",
+      "study_profile": {
+        "spatial_scope": "富集来自 F 站、海马和珍贝海山；生理实验以海马菌株 ZRKC1 为主。",
+        "temporal_scope": "富集超过一个月后用亨盖特滚管纯化。",
+        "sample_design": "从三处深海沉积物分离产甲烷菌，并敲除 ZRKC1 的 ppk1。",
+        "measured_or_derived": [
+          "分离株 16S 测序及缺失突变体的电镜。"
+        ]
+      },
+      "key_findings": [
+        "来自 F 站、海马和珍贝沉积物的八株产甲烷菌与已描述菌株的 16S rRNA 一致性为 96.75–98.23%。海马菌株 ZRKC1 的 Δppk1 突变体没有形成野生型中可见的多聚磷酸盐颗粒。"
+      ],
+      "limitations": [
+        "珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。"
+      ],
+      "cite_for": [
+        "可用于两个南海冷泉的产甲烷菌培养物，以及敲除 ppk1 后多聚磷酸盐颗粒消失。"
+      ],
+      "do_not_overcite": [
+        "珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "dd53b7640748bcdf"
+    },
+    "src:fl-site-f-mussel-bacteriocytes": {
+      "title": "福尔摩沙海脊贻贝鳃细菌细胞的单核转录组",
+      "study_type": "长期移栽后的鳃单核转录组",
+      "study_profile": {
+        "spatial_scope": "南海 22°06′N、119°17′E 的偏顶蛤 Gigantidas platifrons。",
+        "temporal_scope": "科学号 2018 年 KEXUE-1807 和 2020 年 KEXUE-2002；一次移栽持续 604 天。",
+        "sample_design": "用定量 PCR 和单核 RNA 测序，比较冷泉完全共生贻贝与在低甲烷地点放置 604 天的贻贝。",
+        "measured_or_derived": [
+          "甲烷单加氧酶基因相对宿主 DNA 的定量 PCR。"
+        ]
+      },
+      "key_findings": [
+        "冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。"
+      ],
+      "limitations": [
+        "该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。"
+      ],
+      "cite_for": [
+        "可用于离开冷泉甲烷 604 天后内共生菌的实测减少，须与六天肠道移栽分开。"
+      ],
+      "do_not_overcite": [
+        "该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2aba9b87aea424b9"
+    },
+    "src:fl-haima-glass-scallop-genome": {
+      "title": "海马冷泉玻璃扇贝的基因组与外共生",
+      "study_type": "冷泉扇贝宿主基因组",
+      "study_profile": {
+        "spatial_scope": "海马冷泉的玻璃扇贝 Catillopecten margaritatus。",
+        "temporal_scope": "基因组论文报告了用于组装和鳃表达分析的海马标本。",
+        "sample_design": "组装染色体水平基因组，并检查与外共生菌相关的鳃表达。",
+        "measured_or_derived": [
+          "长读长组装加 Hi-C 挂载。"
+        ]
+      },
+      "key_findings": [
+        "Catillopecten margaritatus 的组装总长 1.1 Gb，含 1,173 条重叠群，N50 为 1.6 Mb，Hi-C 将其定位到 19 条染色体。"
+      ],
+      "limitations": [
+        "单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。"
+      ],
+      "cite_for": [
+        "可用于这只海马扇贝基因组的大小和染色体数目，不能当作实测硫化物通量。"
+      ],
+      "do_not_overcite": [
+        "单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3569bbee7241ec3f"
+    },
+    "src:fl-sakata-knoll-methane-mat": {
+      "title": "酒田海丘水合物冷泉微生物席下的甲烷剖面",
+      "study_type": "冷泉微生物席的地球化学与氧化培养",
+      "study_profile": {
+        "spatial_scope": "日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。",
+        "temporal_scope": "岩芯剖面和 13C 培养针对席内、席外和参照沉积物。",
+        "sample_design": "比较甲烷剖面，以及加氧和不加氧的 13C 甲烷培养。",
+        "measured_or_derived": [
+          "孔隙水甲烷剖面与 13C 甲烷培养。"
+        ]
+      },
+      "key_findings": [
+        "微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。"
+      ],
+      "limitations": [
+        "岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。"
+      ],
+      "cite_for": [
+        "可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。"
+      ],
+      "do_not_overcite": [
+        "岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1400df6909b0ebfa"
+    },
+    "src:fl-pacific-seep-vent-shrimp-ciliates": {
+      "title": "太平洋冷泉和热液区虾鳃上的纤毛虫",
+      "study_type": "热液与冷泉虾鳃纤毛虫",
+      "study_profile": {
+        "spatial_scope": "太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。",
+        "temporal_scope": "水深 628–3,388 米；航次日期见文中样品表。",
+        "sample_design": "按区域统计鳃纤毛虫出现率，并比较冷泉与热液宿主的单倍型。",
+        "measured_or_derived": [
+          "按区域的显微出现率计数。"
+        ]
+      },
+      "key_findings": [
+        "南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。"
+      ],
+      "limitations": [
+        "包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。"
+      ],
+      "cite_for": [
+        "可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。"
+      ],
+      "do_not_overcite": [
+        "包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "90f170a1d96f8fb5"
     }
   },
   "claims": {
@@ -25394,6 +25576,62 @@
       "locator": "结果：在缺硫酸盐条件下建立谱系，图 1。",
       "confidence_note": "梯度管前缘不是沉积物铁氧化速率。接种物来自一个冷泉。",
       "_source_hash": "6e5f4be5c34e4f8d"
+    },
+    "claim:fl-hikurangi-seep-nematodes-hikurangi-nematodes-new": {
+      "statement": "采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。",
+      "scope": "新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。",
+      "evidence_basis": "2019 年岩芯模式标本的形态描述。",
+      "locator": "方法：地点描述；讨论；数据可用性，NIWA 馆藏号。",
+      "confidence_note": "物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。",
+      "_source_hash": "8ffb127d763dd57a"
+    },
+    "claim:fl-formosa-ridge-carbonate-clumped-isotopes-aragonite-matches-bottom-water": {
+      "statement": "福尔摩沙海脊碳酸盐含 70–100 wt% 文石或方解石，δ13C 为 −35 至 −55‰ VPDB。文石 Δ47 重建的平均温度为 4.4 ± 1.1°C，除一个样品外均与实测底层水温 3.5°C 无法区分。",
+      "scope": "南海北部福尔摩沙海脊的碳酸盐。",
+      "evidence_basis": "团簇同位素测定与实测底层水温的比较。",
+      "locator": "结果：碳酸盐同位素与经验温度重建，图 2 与图 3。",
+      "confidence_note": "同文的方解石并不给出相同温度。重建温度不是甲烷通量。",
+      "_source_hash": "2c8616098a1c5270"
+    },
+    "claim:fl-scs-seep-methanogen-polyphosphate-ppk1-granules-and-isolates": {
+      "statement": "来自 F 站、海马和珍贝沉积物的八株产甲烷菌与已描述菌株的 16S rRNA 一致性为 96.75–98.23%。海马菌株 ZRKC1 的 Δppk1 突变体没有形成野生型中可见的多聚磷酸盐颗粒。",
+      "scope": "富集来自 F 站、海马和珍贝海山；生理实验以海马菌株 ZRKC1 为主。",
+      "evidence_basis": "分离株 16S 测序及缺失突变体的电镜。",
+      "locator": "结果：分离及 PPK1 介导的多聚磷酸盐合成，图 1 与图 4A。",
+      "confidence_note": "珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。",
+      "_source_hash": "a160559b7527b8e0"
+    },
+    "claim:fl-site-f-mussel-bacteriocytes-long-transplant-symbiont-loss": {
+      "statement": "冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。",
+      "scope": "南海 22°06′N、119°17′E 的偏顶蛤 Gigantidas platifrons。",
+      "evidence_basis": "甲烷单加氧酶基因相对宿主 DNA 的定量 PCR。",
+      "locator": "方法：样品采集及完全共生组与去共生组的比较。",
+      "confidence_note": "该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。",
+      "_source_hash": "9342ea5275b2c63f"
+    },
+    "claim:fl-haima-glass-scallop-genome-scallop-genome-size": {
+      "statement": "Catillopecten margaritatus 的组装总长 1.1 Gb，含 1,173 条重叠群，N50 为 1.6 Mb，Hi-C 将其定位到 19 条染色体。",
+      "scope": "海马冷泉的玻璃扇贝 Catillopecten margaritatus。",
+      "evidence_basis": "长读长组装加 Hi-C 挂载。",
+      "locator": "结果：基因组组装，图 1a。",
+      "confidence_note": "单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。",
+      "_source_hash": "45ef7c4a3278f9fc"
+    },
+    "claim:fl-sakata-knoll-methane-mat-mat-methane-and-oxic-incubation": {
+      "statement": "微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。",
+      "scope": "日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。",
+      "evidence_basis": "孔隙水甲烷剖面与 13C 甲烷培养。",
+      "locator": "结果：地球化学特征与潜在甲烷氧化速率，图 1A 与补图 S11。",
+      "confidence_note": "岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。",
+      "_source_hash": "0ca85ce7c6e7ee2f"
+    },
+    "claim:fl-pacific-seep-vent-shrimp-ciliates-scs-seep-ciliate-prevalence": {
+      "statement": "南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。",
+      "scope": "太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。",
+      "evidence_basis": "按区域的显微出现率计数。",
+      "locator": "结果：分区出现率。",
+      "confidence_note": "包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。",
+      "_source_hash": "f1ceeabf77c5277f"
     }
   },
   "concepts": {
@@ -28065,6 +28303,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-05T05:07:18.145452+00:00",
+  "generated_at": "2026-12-05T05:13:25.913257+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

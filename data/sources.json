@@ -48459,5 +48459,511 @@
         "global-cold-seeps"
       ]
     }
+  },
+  {
+    "id": "src:fl-hikurangi-seep-nematodes",
+    "doi": "10.7717/peerj.14867",
+    "citation_key": "FLHikurangiSeepNematodes",
+    "title": "Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand",
+    "year": 2023,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:hikurangi-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seep meiofauna systematics",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "microeukaryotes"
+    ],
+    "sites": [
+      "hikurangi"
+    ],
+    "study_profile": {
+      "spatial_scope": "Mungaroa at about 2,000 m and Uruti South at about 1,250 m on the Hikurangi Margin, New Zealand.",
+      "temporal_scope": "NIWA cruise TAN1904, July 2019.",
+      "sample_design": "Described free-living nematodes from macrofauna cores at two active seep centres and deposited the types at NIWA.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Morphological descriptions of type specimens from the 2019 cores."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science."
+    ],
+    "limitations": [
+      "A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites."
+    ],
+    "cite_for": [
+      "Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science."
+    ],
+    "do_not_overcite": [
+      "A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-formosa-ridge-carbonate-clumped-isotopes",
+    "doi": "10.1126/sciadv.adn0155",
+    "citation_key": "FLFormosaRidgeCarbonateClumpedIsotopes",
+    "title": "Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis",
+    "year": 2024,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:south-china-sea",
+      "region:site-f-seep"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seep-carbonate clumped isotopes",
+    "compartments": [
+      "carbonate"
+    ],
+    "topics": [
+      "geochemistry",
+      "methane"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Carbonates from Formosa Ridge in the northern South China Sea.",
+      "temporal_scope": "The temperature comparison uses the measured benthic temperature reported with these samples.",
+      "sample_design": "Measured δ13C, δ18O, Δ47 and Δ48 on aragonite-rich and calcite-rich carbonates and compared them with bottom-water temperature.",
+      "habitats": [
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Clumped-isotope measurements compared with a measured benthic temperature."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C."
+    ],
+    "limitations": [
+      "Calcite in the same study does not give the same temperature. A reconstructed temperature is not a methane flux."
+    ],
+    "cite_for": [
+      "Use for the agreement between Formosa Ridge aragonite clumped-isotope temperatures and the measured 3.5°C bottom water."
+    ],
+    "do_not_overcite": [
+      "Calcite in the same study does not give the same temperature. A reconstructed temperature is not a methane flux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-scs-seep-methanogen-polyphosphate",
+    "doi": "10.1073/pnas.2608127123",
+    "citation_key": "FLScsSeepMethanogenPolyphosphate",
+    "title": "Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea",
+    "year": 2026,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:south-china-sea",
+      "region:haima-seep",
+      "region:site-f-seep"
+    ],
+    "expedition_ids": [],
+    "study_type": "Methanogen isolation and polyphosphate mutants",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "phosphorus",
+      "cultivation"
+    ],
+    "sites": [
+      "haima",
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Enrichments from Site F, Haima and the Zhenbei seamount; physiology focused on Haima strain ZRKC1.",
+      "temporal_scope": "Enrichments were held for over a month before roll-tube purification.",
+      "sample_design": "Isolated methanogens from three deep-sea sediments and deleted ppk1 in ZRKC1.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "16S sequencing of isolates and electron microscopy of a deletion mutant."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type."
+    ],
+    "limitations": [
+      "The Zhenbei seamount enrichment is not a cold seep. Granule loss in a mutant is not an in situ phosphorus flux."
+    ],
+    "cite_for": [
+      "Use for cultivated methanogens from two South China Sea seeps and for the loss of polyphosphate granules when ppk1 is deleted."
+    ],
+    "do_not_overcite": [
+      "The Zhenbei seamount enrichment is not a cold seep. Granule loss in a mutant is not an in situ phosphorus flux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13250607/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-site-f-mussel-bacteriocytes",
+    "doi": "10.1093/gpbjnl/qzaf109",
+    "citation_key": "FLSiteFMusselBacteriocytes",
+    "title": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+    "year": 2026,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep symbioses",
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:south-china-sea",
+      "region:site-f-seep"
+    ],
+    "expedition_ids": [],
+    "study_type": "Single-nucleus gill transcriptomes after a long transplant",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "methane"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Gigantidas platifrons from 22°06′N, 119°17′E in the South China Sea.",
+      "temporal_scope": "Cruises KEXUE-1807 in 2018 and KEXUE-2002 in 2020; one transplant lasted 604 days.",
+      "sample_design": "Compared fully symbiotic mussels from seep water with mussels held 604 days at a low-methane site, using qPCR and single-nucleus RNA sequencing.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:host-transcriptomics",
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "qPCR of a methane-monooxygenase gene relative to host DNA."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average."
+    ],
+    "limitations": [
+      "The percentage is a qPCR ratio of a methane-monooxygenase gene to host DNA, not a cell count of every symbiont. One long transplant is not a reversible-acclimation curve."
+    ],
+    "cite_for": [
+      "Use for the measured loss of endosymbionts after a 604-day move away from seep methane, separate from the six-day gut transplant."
+    ],
+    "do_not_overcite": [
+      "The percentage is a qPCR ratio of a methane-monooxygenase gene to host DNA, not a cell count of every symbiont. One long transplant is not a reversible-acclimation curve."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ],
+      "first_publication_date": "2025-11-25",
+      "date_evidence_url": "https://doi.org/10.1093/gpbjnl/qzaf109"
+    }
+  },
+  {
+    "id": "src:fl-haima-glass-scallop-genome",
+    "doi": "10.1038/s41467-026-71169-6",
+    "citation_key": "FLHaimaGlassScallopGenome",
+    "title": "Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis",
+    "year": 2026,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes",
+      "Cold-seep symbioses"
+    ],
+    "regions": [
+      "region:south-china-sea",
+      "region:haima-seep"
+    ],
+    "expedition_ids": [],
+    "study_type": "Host genome of a seep scallop",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "genomes"
+    ],
+    "sites": [
+      "haima"
+    ],
+    "study_profile": {
+      "spatial_scope": "The glass scallop Catillopecten margaritatus from the Haima cold seep.",
+      "temporal_scope": "The genome paper reports the Haima specimens used for assembly and gill expression.",
+      "sample_design": "Assembled a chromosome-scale genome and examined gill expression associated with ectosymbionts.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:long-read-genome-sequencing",
+        "method:host-transcriptomics"
+      ],
+      "measured_or_derived": [
+        "Long-read assembly plus Hi-C scaffolding."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes."
+    ],
+    "limitations": [
+      "A single assembly does not show how common the species is at Haima. Expression of a sulfide-oxidation gene is not a rate."
+    ],
+    "cite_for": [
+      "Use for the size and chromosome count of this Haima scallop genome, not for a measured sulfide flux."
+    ],
+    "do_not_overcite": [
+      "A single assembly does not show how common the species is at Haima. Expression of a sulfide-oxidation gene is not a rate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041758/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ],
+      "first_publication_date": "2026-04-01",
+      "date_evidence_url": "https://doi.org/10.1038/s41467-026-71169-6"
+    }
+  },
+  {
+    "id": "src:fl-sakata-knoll-methane-mat",
+    "doi": "10.1021/acs.est.3c09484",
+    "citation_key": "FLSakataKnollMethaneMat",
+    "title": "Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area",
+    "year": 2024,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry",
+      "Cold-seep prokaryotes"
+    ],
+    "regions": [
+      "region:japan-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seep-mat geochemistry and oxidation incubations",
+    "compartments": [
+      "sediment",
+      "interface"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "japan-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Sakata Knoll gas-hydrate seep, about 525 m, off Sakata City, Japan.",
+      "temporal_scope": "The core profiles and 13C incubations are those reported for the inside-mat, outside-mat and reference sediments.",
+      "sample_design": "Compared methane profiles and 13C-methane incubations with and without added oxygen.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:isotope-rate-assay"
+      ],
+      "measured_or_derived": [
+        "Pore-water methane profiles and 13C-methane incubations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation."
+    ],
+    "limitations": [
+      "Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux."
+    ],
+    "cite_for": [
+      "Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles."
+    ],
+    "do_not_overcite": [
+      "Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-pacific-seep-vent-shrimp-ciliates",
+    "doi": "10.1111/jeu.70115",
+    "citation_key": "FLPacificSeepVentShrimpCiliates",
+    "title": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+    "year": 2026,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep microeukaryotes",
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:global-seeps",
+      "region:japan-pacific-seeps",
+      "region:costa-rica-seeps",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Gill ciliates across vents and seeps",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "microeukaryotes",
+      "symbioses"
+    ],
+    "sites": [
+      "global-comparison",
+      "japan-seeps",
+      "costa-rica"
+    ],
+    "study_profile": {
+      "spatial_scope": "224 shrimps from 16 hydrothermal vent fields and five hydrocarbon seeps in the Pacific, including South China Sea seeps.",
+      "temporal_scope": "Depths 628–3,388 m; cruise dates are listed in the paper’s sample tables.",
+      "sample_design": "Scored gill ciliate prevalence by region and compared haplotypes among seep and vent hosts.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Microscopic prevalence counts by region."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps."
+    ],
+    "limitations": [
+      "Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total."
+    ],
+    "cite_for": [
+      "Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites."
+    ],
+    "do_not_overcite": [
+      "Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-05",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/",
+      "review_packet": "config/field_reviewed_2026-12-05_seep_followup.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ],
+      "first_publication_date": "2026-08-17",
+      "date_evidence_url": "https://doi.org/10.1111/jeu.70115"
+    }
   }
 ]

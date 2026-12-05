@@ -1,13 +1,13 @@
 # Field full-text review / 领域全文核查
 
-Discovery cutoff: 2026-11-26; latest field review: 2026-12-05. 16,594 unique DOI records including later editorial supplements; 689 atlas profiles. 204 papers received full-text profiles through this workflow, supporting 252 located claims. An older atlas profile is not necessarily full-text reviewed.
+Discovery cutoff: 2026-11-26; latest field review: 2026-12-05. 16,597 unique DOI records including later editorial supplements; 696 atlas profiles. 211 papers received full-text profiles through this workflow, supporting 259 located claims. An older atlas profile is not necessarily full-text reviewed.
 
 提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。旧档案不会因关联检索记录而自动升级；候选记录及已获取全文均不自动算作已核查。
 
 | DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |
 |---|---:|
-| Linked atlas profile / 已关联图谱档案 | 689 |
-| Journal record awaiting source review / 期刊记录待原文核查 | 14,167 |
+| Linked atlas profile / 已关联图谱档案 | 696 |
+| Journal record awaiting source review / 期刊记录待原文核查 | 14,163 |
 | Out of scope / 超出范围 | 1 |
 | Full text not obtained / 未取得全文 | 3 |
 | Non-journal record awaiting type/scope review / 非期刊记录待类型或范围核查 | 332 |
@@ -22,8 +22,8 @@ Discovery cutoff: 2026-11-26; latest field review: 2026-12-05. 16,594 unique DOI
 | Arctic prokaryotes / 北极原核生物 | 34 |
 | Arctic and Antarctic eukaryotes / 南北极真核生物 | 64 |
 | Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 61 |
-| South China Sea cold seeps / 南海冷泉 | 40 |
-| Cold seeps across regions / 全球冷泉比较 | 23 |
+| South China Sea cold seeps / 南海冷泉 | 44 |
+| Cold seeps across regions / 全球冷泉比较 | 26 |
 
 ## Evidence profiles / 证据档案
 
@@ -3205,6 +3205,45 @@ Sagar Nidhi 号第 184 航次；方法部分以编号标识该航次。
 - **inferred**: At the mound rim the imagery resolved an exposed white layer about 0.65 m thick. Together with acoustic reflectivity and local stability conditions, the authors interpreted the feature as near-seafloor gas hydrate. (Data and methods, Data acquisition and processing; Results, Evidence from visual data, Figures 2, 4 and 5a.)
   在丘缘，影像辨识到一层约 0.65 米厚的白色露头。结合声学反射与当地稳定条件，作者将其解释为近海床气体水合物。（数据与方法：数据获取与处理；结果：视觉证据，图 2、4、5a。）
 
+### Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean
+
+太平洋冷泉和热液区虾鳃上的纤毛虫
+
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-pacific-seep-vent-shrimp-ciliates) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/) · 2026-12-05
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Host-associated microbes / 宿主相关微生物
+
+**Topics / 主题**: Protists and fungi / 原生生物与真菌; Chemosynthetic symbioses / 化能合成共生
+
+**Sites / 站点**: Multiple ocean regions / 多海区比较; Japan and northwest Pacific margins / 日本与西北太平洋陆缘; Costa Rica margin / 哥斯达黎加陆缘
+
+**Scope / 范围**: 224 shrimps from 16 hydrothermal vent fields and five hydrocarbon seeps in the Pacific, including South China Sea seeps.
+
+太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。
+
+**Sampling / 采样**: Depths 628–3,388 m; cruise dates are listed in the paper’s sample tables.
+
+水深 628–3,388 米；航次日期见文中样品表。
+
+**Methods / 方法**: Scored gill ciliate prevalence by region and compared haplotypes among seep and vent hosts.
+
+按区域统计鳃纤毛虫出现率，并比较冷泉与热液宿主的单倍型。
+
+**Cite for / 引用用途**: Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites.
+
+可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。
+
+**Limits / 局限**: Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total.
+
+包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。
+
+- **reported**: Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps. (Results, regional prevalence.)
+  南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。（结果：分区出现率。）
+
 ### Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep
 
 加州甲烷渗漏沉积中塑料定殖不等于降解
@@ -3490,6 +3529,45 @@ Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025
 - **reported**: All three live ANME/sulfate-reducer enrichments showed a redox-linked collector signal across a 5 µm electrode gap; the measurement supports micrometre-scale electron transport in the consortia. (Materials and Methods, Sample collection and enrichment cultivation of ANME/SRB consortia and Electrochemical measurements; Results, generator–collector analysis, Figure 3.)
   三种活体 ANME／硫酸盐还原菌富集物在 5 µm 电极间隙上均有氧化还原相关的收集电极信号，支持联合体内微米尺度的电子传递。（材料与方法：联合体采集与富集及电化学测定；结果：发生—收集电极分析，图 3。）
 
+### Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area
+
+酒田海丘水合物冷泉微生物席下的甲烷剖面
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-sakata-knoll-methane-mat) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/) · 2026-12-05
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水; Sediment–water interface / 沉积物–水界面
+
+**Topics / 主题**: Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Japan and northwest Pacific margins / 日本与西北太平洋陆缘
+
+**Scope / 范围**: Sakata Knoll gas-hydrate seep, about 525 m, off Sakata City, Japan.
+
+日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。
+
+**Sampling / 采样**: The core profiles and 13C incubations are those reported for the inside-mat, outside-mat and reference sediments.
+
+岩芯剖面和 13C 培养针对席内、席外和参照沉积物。
+
+**Methods / 方法**: Compared methane profiles and 13C-methane incubations with and without added oxygen.
+
+比较甲烷剖面，以及加氧和不加氧的 13C 甲烷培养。
+
+**Cite for / 引用用途**: Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles.
+
+可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。
+
+**Limits / 局限**: Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux.
+
+岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。
+
+- **reported**: Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation. (Results, geochemical characterization and potential methane oxidation rates, Figure 1A and Figure S11.)
+  微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。（结果：地球化学特征与潜在甲烷氧化速率，图 1A 与补图 S11。）
+
 ### Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin
 
 斯瓦尔巴西北 Vestnesa 海脊麻坑的古甲烷渗漏同位素记录
@@ -3766,6 +3844,45 @@ JOIDES Resolution 号 IODP 第 385 航次，2019 年 9 月 15 日至 11 月 15 �
 
 - **reported**: Seven of eight drilling sites yielded ANME-1-affiliated mcrA sequences. Sequences from cold-seep borehole U1552B grouped in clusters 3, 7 and 9 in the study phylogeny. (Section 2, Sampling and mcrA gene phylogeny; Section 3, ANME-1 diversity; Table 1 and Figures 5–6.)
   八个钻探站中有七个检出归入 ANME-1 的 mcrA 序列；冷泉钻孔 U1552B 的序列在研究的系统发育树中归入第 3、7 和 9 类群。（第 2 节：采样及 mcrA 系统发育；第 3 节：ANME-1 多样性；表 1 和图 5–6。）
+
+### Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand
+
+希库朗伊陆缘冷泉的自由生活线虫新种
+
+Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-hikurangi-seep-nematodes) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/) · 2026-12-05
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水
+
+**Topics / 主题**: Community diversity and assembly / 群落多样性与组装; Protists and fungi / 原生生物与真菌
+
+**Sites / 站点**: Hikurangi margin, New Zealand / 新西兰希库朗伊陆缘
+
+**Scope / 范围**: Mungaroa at about 2,000 m and Uruti South at about 1,250 m on the Hikurangi Margin, New Zealand.
+
+新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。
+
+**Sampling / 采样**: NIWA cruise TAN1904, July 2019.
+
+NIWA TAN1904 航次，2019 年 7 月。
+
+**Methods / 方法**: Described free-living nematodes from macrofauna cores at two active seep centres and deposited the types at NIWA.
+
+根据两个活动冷泉中心的大型底栖生物岩芯描述自由生活线虫，模式标本存于 NIWA。
+
+**Cite for / 引用用途**: Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science.
+
+可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。
+
+**Limits / 局限**: A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites.
+
+物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。
+
+- **reported**: Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science. (Methods, site description; Discussion; Data availability, NIWA lots.)
+  采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。（方法：地点描述；讨论；数据可用性，NIWA 馆藏号。）
 
 ### Biomarker and Isotopic Composition of Seep Carbonates Record Environmental Conditions in Two Arctic Methane Seeps
 
@@ -5897,6 +6014,45 @@ Gaffey, C. B., Frey, K. E., Cooper, L. W., & Grebmeier, J. M. (2022). Phytoplank
 - **inferred**: A 28% pheophytin fraction cut-off produced 75% agreement with satellite-derived bloom stages across 28 station-year observations with sufficient satellite records and a classifiable bloom. (Methods, Shipboard measurements and Pheophytin threshold model; Results, chlorophyll comparison and Table 1.)
   在卫星时间序列覆盖充分且可判定水华阶段的 28 个站次–年份观测中，脱镁叶绿素比例取 28% 为阈值时，与卫星推断的水华阶段判定一致率为 75%。（方法：船载测定及脱镁叶绿素阈值模型；结果：叶绿素对比及表 1。）
 
+### Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis
+
+海马冷泉玻璃扇贝的基因组与外共生
+
+Lin, Y.-T., Han, W., Perez, M., Ip, J. C.-H., Xu, T., Leung, K. S.-Y., Lu, Y., Bao, L., Sun, J., Wang, S., Bao, Z., & Qiu, J.-W. (2026). Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis. *Nature Communications, 17*(1), Article 4713. https://doi.org/10.1038/s41467-026-71169-6
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-haima-glass-scallop-genome) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041758/) · 2026-12-05
+
+**Verified classification / 核实归属**: South China Sea cold seeps / 南海冷泉
+
+**Sample compartments / 样品介质**: Host-associated microbes / 宿主相关微生物
+
+**Topics / 主题**: Chemosynthetic symbioses / 化能合成共生; Metagenomes, MAGs, and evolution / 宏基因组、MAG 与进化
+
+**Sites / 站点**: Haima / 海马冷泉
+
+**Scope / 范围**: The glass scallop Catillopecten margaritatus from the Haima cold seep.
+
+海马冷泉的玻璃扇贝 Catillopecten margaritatus。
+
+**Sampling / 采样**: The genome paper reports the Haima specimens used for assembly and gill expression.
+
+基因组论文报告了用于组装和鳃表达分析的海马标本。
+
+**Methods / 方法**: Assembled a chromosome-scale genome and examined gill expression associated with ectosymbionts.
+
+组装染色体水平基因组，并检查与外共生菌相关的鳃表达。
+
+**Cite for / 引用用途**: Use for the size and chromosome count of this Haima scallop genome, not for a measured sulfide flux.
+
+可用于这只海马扇贝基因组的大小和染色体数目，不能当作实测硫化物通量。
+
+**Limits / 局限**: A single assembly does not show how common the species is at Haima. Expression of a sulfide-oxidation gene is not a rate.
+
+单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。
+
+- **reported**: The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes. (Results, genome assembly, Figure 1a.)
+  Catillopecten margaritatus 的组装总长 1.1 Gb，含 1,173 条重叠群，N50 为 1.6 Mb，Hi-C 将其定位到 19 条染色体。（结果：基因组组装，图 1a。）
+
 ### Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea
 
 南海 F 站冷泉沉积物中利用昆布多糖的细菌
@@ -5937,6 +6093,86 @@ F 站及海马、两个热液活动点及珍贝海山顶层一厘米沉积物；
 
 - **reported**: In the two Site F isolates, growth coincided with a decline in relative laminarin content to 55.7% and 66.5% of the starting value for WC338 and WC36, respectively. (Methods, Sample collection and isolate assays; Results, Strict laminarin utilization by deep-sea PVC superphylum bacteria, Figure 5A–B.)
   两株 F 站分离株生长时，WC338 和 WC36 体系中昆布多糖相对含量分别降至起始值的 55.7% 和 66.5%。（方法：样品采集与分离株测定；结果：深海 PVC 超门细菌对昆布多糖的选择性利用，图 5A—B。）
+
+### Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea
+
+南海冷泉产甲烷古菌的多聚磷酸盐
+
+Zheng, R., Wang, C., Zheng, Y., Cao, L., Liu, K., Li, J., & Sun, C. (2026). Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea. *Proceedings of the National Academy of Sciences, 123*(23), Article e2608127123. https://doi.org/10.1073/pnas.2608127123
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-scs-seep-methanogen-polyphosphate) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13250607/) · 2026-12-05
+
+**Verified classification / 核实归属**: South China Sea cold seeps / 南海冷泉
+
+Discovery tags not retained / 未沿用的检索标签: Cold seeps across regions
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水
+
+**Topics / 主题**: Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Phosphorus and trace elements / 磷与微量元素; Cultivation and microbial resources / 培养与微生物资源
+
+**Sites / 站点**: Haima / 海马冷泉; Site F / Formosa Ridge / F 站位／福尔摩沙海脊
+
+**Scope / 范围**: Enrichments from Site F, Haima and the Zhenbei seamount; physiology focused on Haima strain ZRKC1.
+
+富集来自 F 站、海马和珍贝海山；生理实验以海马菌株 ZRKC1 为主。
+
+**Sampling / 采样**: Enrichments were held for over a month before roll-tube purification.
+
+富集超过一个月后用亨盖特滚管纯化。
+
+**Methods / 方法**: Isolated methanogens from three deep-sea sediments and deleted ppk1 in ZRKC1.
+
+从三处深海沉积物分离产甲烷菌，并敲除 ZRKC1 的 ppk1。
+
+**Cite for / 引用用途**: Use for cultivated methanogens from two South China Sea seeps and for the loss of polyphosphate granules when ppk1 is deleted.
+
+可用于两个南海冷泉的产甲烷菌培养物，以及敲除 ppk1 后多聚磷酸盐颗粒消失。
+
+**Limits / 局限**: The Zhenbei seamount enrichment is not a cold seep. Granule loss in a mutant is not an in situ phosphorus flux.
+
+珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。
+
+- **reported**: Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type. (Results, isolation and PPK1-mediated polyphosphate synthesis, Figures 1 and 4A.)
+  来自 F 站、海马和珍贝沉积物的八株产甲烷菌与已描述菌株的 16S rRNA 一致性为 96.75–98.23%。海马菌株 ZRKC1 的 Δppk1 突变体没有形成野生型中可见的多聚磷酸盐颗粒。（结果：分离及 PPK1 介导的多聚磷酸盐合成，图 1 与图 4A。）
+
+### Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics
+
+福尔摩沙海脊贻贝鳃细菌细胞的单核转录组
+
+Chen (陈浩), H., Li (李梦娜), M., Zhong (钟兆山), Z., Seim, I., Wang (王敏晓), M., Lian (连超), C., Zhuo (卓联鸿), L., Wan (宛新江), X., Wang (王昊), H., Han (韩广辉), G., Zhou (周丽), L., Zhang (张峘), H., Cao (曹磊), L., & Li (李超伦), C. (2026). Function and development of deep-sea mussel bacteriocytes revealed by snrna-seq and spatial transcriptomics. *Genomics, Proteomics & Bioinformatics, 24*(1), Article qzaf109. https://doi.org/10.1093/gpbjnl/qzaf109
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-site-f-mussel-bacteriocytes) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/) · 2026-12-05
+
+**Verified classification / 核实归属**: South China Sea cold seeps / 南海冷泉
+
+**Sample compartments / 样品介质**: Host-associated microbes / 宿主相关微生物
+
+**Topics / 主题**: Chemosynthetic symbioses / 化能合成共生; Methane cycling and methanotrophy / 甲烷循环与甲烷氧化
+
+**Sites / 站点**: Site F / Formosa Ridge / F 站位／福尔摩沙海脊
+
+**Scope / 范围**: Gigantidas platifrons from 22°06′N, 119°17′E in the South China Sea.
+
+南海 22°06′N、119°17′E 的偏顶蛤 Gigantidas platifrons。
+
+**Sampling / 采样**: Cruises KEXUE-1807 in 2018 and KEXUE-2002 in 2020; one transplant lasted 604 days.
+
+科学号 2018 年 KEXUE-1807 和 2020 年 KEXUE-2002；一次移栽持续 604 天。
+
+**Methods / 方法**: Compared fully symbiotic mussels from seep water with mussels held 604 days at a low-methane site, using qPCR and single-nucleus RNA sequencing.
+
+用定量 PCR 和单核 RNA 测序，比较冷泉完全共生贻贝与在低甲烷地点放置 604 天的贻贝。
+
+**Cite for / 引用用途**: Use for the measured loss of endosymbionts after a 604-day move away from seep methane, separate from the six-day gut transplant.
+
+可用于离开冷泉甲烷 604 天后内共生菌的实测减少，须与六天肠道移栽分开。
+
+**Limits / 局限**: The percentage is a qPCR ratio of a methane-monooxygenase gene to host DNA, not a cell count of every symbiont. One long transplant is not a reversible-acclimation curve.
+
+该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。
+
+- **reported**: Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average. (Methods, sample collection and the InS versus DeC comparison.)
+  冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。（方法：样品采集及完全共生组与去共生组的比较。）
 
 ### Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster Shinkaia crosnieri
 
@@ -6558,6 +6794,47 @@ Discovery tags not retained / 未沿用的检索标签: Cold seeps across region
 
 - **inferred**: The vent-proximal sediment had higher relative transcript representation for several reductive sulfur-cycle functions than the more distant sediment in the reported comparison. (STAR Methods, deep-sea sampling and metatranscriptomic analysis; Results, In situ metatranscriptomic analysis, Figure 6A.)
   报告的对比中，近渗漏口沉积物的若干还原性硫循环功能相关转录本相对丰度高于较远沉积物。（STAR 方法：深海采样及宏转录组分析；结果：原位宏转录组分析，图 6A。）
+
+### Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis
+
+福尔摩沙海脊冷泉碳酸盐的团簇同位素温度
+
+Staudigel, P., Feng, D., Peckmann, J., Bernecker, M., Davies, A., Tagliavento, M., & Fiebig, J. (2024). Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis. *Science Advances, 10*(22), Article eadn0155. https://doi.org/10.1126/sciadv.adn0155
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-formosa-ridge-carbonate-clumped-isotopes) · [Inspected text / 原文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/) · 2026-12-05
+
+**Verified classification / 核实归属**: South China Sea cold seeps / 南海冷泉
+
+Discovery tags not retained / 未沿用的检索标签: Cold seeps across regions
+
+**Sample compartments / 样品介质**: Carbonates and microbial mats / 碳酸盐与微生物席
+
+**Topics / 主题**: Geochemistry and methane transport / 地球化学与甲烷输运; Methane cycling and methanotrophy / 甲烷循环与甲烷氧化
+
+**Sites / 站点**: Site F / Formosa Ridge / F 站位／福尔摩沙海脊
+
+**Scope / 范围**: Carbonates from Formosa Ridge in the northern South China Sea.
+
+南海北部福尔摩沙海脊的碳酸盐。
+
+**Sampling / 采样**: The temperature comparison uses the measured benthic temperature reported with these samples.
+
+温度对比使用与这些样品一同报告的实测底层水温。
+
+**Methods / 方法**: Measured δ13C, δ18O, Δ47 and Δ48 on aragonite-rich and calcite-rich carbonates and compared them with bottom-water temperature.
+
+测定富文石和富方解石碳酸盐的 δ13C、δ18O、Δ47 和 Δ48，并与底层水温比较。
+
+**Cite for / 引用用途**: Use for the agreement between Formosa Ridge aragonite clumped-isotope temperatures and the measured 3.5°C bottom water.
+
+可用于福尔摩沙海脊文石团簇同位素温度与实测 3.5°C 底层水相符这一结果。
+
+**Limits / 局限**: Calcite in the same study does not give the same temperature. A reconstructed temperature is not a methane flux.
+
+同文的方解石并不给出相同温度。重建温度不是甲烷通量。
+
+- **reported**: Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C. (Results, carbonate isotopes and empirical temperature reconstruction, Figures 2 and 3.)
+  福尔摩沙海脊碳酸盐含 70–100 wt% 文石或方解石，δ13C 为 −35 至 −55‰ VPDB。文石 Δ47 重建的平均温度为 4.4 ± 1.1°C，除一个样品外均与实测底层水温 3.5°C 无法区分。（结果：碳酸盐同位素与经验温度重建，图 2 与图 3。）
 
 ### Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications
 

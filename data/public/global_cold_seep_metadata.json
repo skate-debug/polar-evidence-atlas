@@ -27576,6 +27576,214 @@
       "URL": "https://doi.org/10.1021/acs.est.2c01123",
       "relation": {}
     },
+    "10.1021/acs.est.3c09484": {
+      "publisher": "American Chemical Society (ACS)",
+      "issue": "11",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                6
+              ]
+            ],
+            "date-time": "2024-03-06T00:00:00Z",
+            "timestamp": 1709683200000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            19
+          ]
+        ]
+      },
+      "DOI": "10.1021/acs.est.3c09484",
+      "type": "journal-article",
+      "page": "4979-4988",
+      "title": "Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area",
+      "volume": "58",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4537-6653",
+          "authenticated-orcid": true,
+          "given": "Yusuke",
+          "family": "Miyajima",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST), Central 7, 1-1-1 Higashi, Tsukuba, Ibaraki 305-8567, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3191-4377",
+          "authenticated-orcid": true,
+          "given": "Tomo",
+          "family": "Aoyagi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environmental Management Research Institute, National Institute of Advanced Industrial Science and Technology (AIST), 16-1 Onogawa, Tsukuba, Ibaraki 305-8569, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hideyoshi",
+          "family": "Yoshioka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST), Central 7, 1-1-1 Higashi, Tsukuba, Ibaraki 305-8567, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tomoyuki",
+          "family": "Hori",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environmental Management Research Institute, National Institute of Advanced Industrial Science and Technology (AIST), 16-1 Onogawa, Tsukuba, Ibaraki 305-8569, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hiroshi A.",
+          "family": "Takahashi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute of Earthquake and Volcano Geology, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST), Central 7, 1-1-1 Higashi, Tsukuba, Ibaraki 305-8567, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minako",
+          "family": "Tanaka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "KANSO TECHNOS Co., Ltd., 14 Kanda Higashimatsushita-cho, Chiyoda-ku, Tokyo 101-0042, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ayumi",
+          "family": "Tsukasaki",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environmental Management Research Institute, National Institute of Advanced Industrial Science and Technology (AIST), 16-1 Onogawa, Tsukuba, Ibaraki 305-8569, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shusaku",
+          "family": "Goto",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST), Central 7, 1-1-1 Higashi, Tsukuba, Ibaraki 305-8567, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Masahiro",
+          "family": "Suzumura",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environmental Management Research Institute, National Institute of Advanced Industrial Science and Technology (AIST), 16-1 Onogawa, Tsukuba, Ibaraki 305-8569, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            6
+          ]
+        ]
+      },
+      "container-title": "Environmental Science &amp; Technology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            6
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1021/acs.est.3c09484",
+      "relation": {}
+    },
     "10.1021/acs.est.4c12940": {
       "publisher": "American Chemical Society (ACS)",
       "issue": "16",
@@ -59607,6 +59815,211 @@
       },
       "URL": "https://doi.org/10.1111/j.1462-2920.2008.01712.x",
       "relation": {}
+    },
+    "10.1111/jeu.70115": {
+      "publisher": "Wiley",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                17
+              ]
+            ],
+            "date-time": "2026-08-17T00:00:00Z",
+            "timestamp": 1786924800000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                17
+              ]
+            ],
+            "date-time": "2026-08-17T00:00:00Z",
+            "timestamp": 1786924800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                17
+              ]
+            ],
+            "date-time": "2026-08-17T00:00:00Z",
+            "timestamp": 1786924800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      },
+      "DOI": "10.1111/jeu.70115",
+      "type": "journal-article",
+      "title": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+      "volume": "73",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0003-2862-8908",
+          "authenticated-orcid": false,
+          "given": "Lison",
+          "family": "Hey",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Univ Brest, Ifremer, BEEP  Plouzané France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5035-4021",
+          "authenticated-orcid": false,
+          "given": "Chong",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X‐STAR, Japan Agency for Marine‐Earth Science and Technology (JAMSTEC)  Yokosuka Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5911-6097",
+          "authenticated-orcid": false,
+          "given": "Ting",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Ocean Science and Otto Poon Center for Climate Resilience and Sustainability The Hong Kong University of Science and Technology  Hong Kong China"
+            },
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0323-9909",
+          "authenticated-orcid": false,
+          "given": "Emily",
+          "family": "Cowell",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Temple University  Philadelphia Pennsylvania USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2201-0897",
+          "authenticated-orcid": false,
+          "given": "Dewi",
+          "family": "Langlet",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Univ Brest, Ifremer, BEEP  Plouzané France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5454-1775",
+          "authenticated-orcid": false,
+          "given": "Pierre",
+          "family": "Methou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Univ Brest, Ifremer, BEEP  Plouzané France"
+            },
+            {
+              "name": "Institut Systématique Evolution Biodiversité (ISYEB) Muséum National D'Histoire Naturelle, CNRS, Sorbonne Université, EPHE, Université Des Antilles  Paris France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            17
+          ]
+        ]
+      },
+      "container-title": "Journal of Eukaryotic Microbiology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            17
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1111/jeu.70115",
+      "relation": {},
+      "article-number": "e70115"
     },
     "10.1111/mec.14539": {
       "publisher": "Wiley",
@@ -95652,9 +96065,7 @@
       "DOI": "10.7717/peerj.14867",
       "type": "journal-article",
       "page": "e14867",
-      "title": [
-        "Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand"
-      ],
+      "title": "Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand",
       "volume": "11",
       "author": [
         {
@@ -95681,9 +96092,7 @@
           ]
         ]
       },
-      "container-title": [
-        "PeerJ"
-      ],
+      "container-title": "PeerJ",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -95694,7 +96103,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.7717/peerj.14867",
+      "URL": "http://dx.doi.org/10.7717/peerj.14867",
       "relation": {
         "has-review": [
           {

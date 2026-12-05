@@ -1100,6 +1100,48 @@ Evidence locator / 证据位置：Publisher journal pre-proof, Methods §2 and R
 
 [Inspected source / 核查来源](https://www.sciencedirect.com/science/article/pii/S1385110126000596/pdf) · `src:scs-haima-foraminifera-edna`
 
+## Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics
+
+福尔摩沙海脊贻贝鳃细菌细胞的单核转录组
+
+Chen (陈浩), H., Li (李梦娜), M., Zhong (钟兆山), Z., Seim, I., Wang (王敏晓), M., Lian (连超), C., Zhuo (卓联鸿), L., Wan (宛新江), X., Wang (王昊), H., Han (韩广辉), G., Zhou (周丽), L., Zhang (张峘), H., Cao (曹磊), L., & Li (李超伦), C. (2026). Function and development of deep-sea mussel bacteriocytes revealed by snrna-seq and spatial transcriptomics. *Genomics, Proteomics & Bioinformatics, 24*(1), Article qzaf109. https://doi.org/10.1093/gpbjnl/qzaf109
+
+**Design / 研究设计**: Compared fully symbiotic mussels from seep water with mussels held 604 days at a low-methane site, using qPCR and single-nucleus RNA sequencing.
+
+用定量 PCR 和单核 RNA 测序，比较冷泉完全共生贻贝与在低甲烷地点放置 604 天的贻贝。
+
+**Sampling scope / 采样范围**: Gigantidas platifrons from 22°06′N, 119°17′E in the South China Sea.
+
+南海 22°06′N、119°17′E 的偏顶蛤 Gigantidas platifrons。
+
+**Time / 时间**: Cruises KEXUE-1807 in 2018 and KEXUE-2002 in 2020; one transplant lasted 604 days.
+
+科学号 2018 年 KEXUE-1807 和 2020 年 KEXUE-2002；一次移栽持续 604 天。
+
+**Methods / 方法**: Host transcriptomics; Quantitative PCR
+
+宿主转录组学；定量 PCR
+
+**Measured or derived / 测量或推导指标**: qPCR of a methane-monooxygenase gene relative to host DNA.
+
+甲烷单加氧酶基因相对宿主 DNA 的定量 PCR。
+
+**Findings / 发现**: Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average.
+
+冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。
+
+**Citation limits / 引用边界**: The percentage is a qPCR ratio of a methane-monooxygenase gene to host DNA, not a cell count of every symbiont. One long transplant is not a reversible-acclimation curve.
+
+该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Methods, sample collection and the InS versus DeC comparison.
+
+方法：样品采集及完全共生组与去共生组的比较。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/) · `src:fl-site-f-mussel-bacteriocytes`
+
 ## Functional Characterization of Fad Genes from Two Chemosymbiotic Bivalves Inhabiting the Haima Cold Seep
 
 海马共生双壳类脂肪酸去饱和酶的功能鉴定
@@ -1183,6 +1225,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41330119) · `src:scs-curvularia-genome-led-metabolites`
+
+## Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis
+
+海马冷泉玻璃扇贝的基因组与外共生
+
+Lin, Y.-T., Han, W., Perez, M., Ip, J. C.-H., Xu, T., Leung, K. S.-Y., Lu, Y., Bao, L., Sun, J., Wang, S., Bao, Z., & Qiu, J.-W. (2026). Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis. *Nature Communications, 17*(1), Article 4713. https://doi.org/10.1038/s41467-026-71169-6
+
+**Design / 研究设计**: Assembled a chromosome-scale genome and examined gill expression associated with ectosymbionts.
+
+组装染色体水平基因组，并检查与外共生菌相关的鳃表达。
+
+**Sampling scope / 采样范围**: The glass scallop Catillopecten margaritatus from the Haima cold seep.
+
+海马冷泉的玻璃扇贝 Catillopecten margaritatus。
+
+**Time / 时间**: The genome paper reports the Haima specimens used for assembly and gill expression.
+
+基因组论文报告了用于组装和鳃表达分析的海马标本。
+
+**Methods / 方法**: Long-read genome sequencing; Host transcriptomics
+
+长读长基因组测序；宿主转录组学
+
+**Measured or derived / 测量或推导指标**: Long-read assembly plus Hi-C scaffolding.
+
+长读长组装加 Hi-C 挂载。
+
+**Findings / 发现**: The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes.
+
+Catillopecten margaritatus 的组装总长 1.1 Gb，含 1,173 条重叠群，N50 为 1.6 Mb，Hi-C 将其定位到 19 条染色体。
+
+**Citation limits / 引用边界**: A single assembly does not show how common the species is at Haima. Expression of a sulfide-oxidation gene is not a rate.
+
+单一组装不能说明该物种在海马有多常见。硫氧化基因的表达不是速率。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, genome assembly, Figure 1a.
+
+结果：基因组组装，图 1a。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041758/) · `src:fl-haima-glass-scallop-genome`
 
 ## Haima Cold Seeps: Direct Evidence for the Occurrence of Gas Hydrates—A Case Study from the Qiongdongnan Sea Area, South China Sea
 
@@ -1733,6 +1817,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42190835) · `src:scs-scs-pfas-core-occurrence`
+
+## Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea
+
+南海冷泉产甲烷古菌的多聚磷酸盐
+
+Zheng, R., Wang, C., Zheng, Y., Cao, L., Liu, K., Li, J., & Sun, C. (2026). Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea. *Proceedings of the National Academy of Sciences, 123*(23), Article e2608127123. https://doi.org/10.1073/pnas.2608127123
+
+**Design / 研究设计**: Isolated methanogens from three deep-sea sediments and deleted ppk1 in ZRKC1.
+
+从三处深海沉积物分离产甲烷菌，并敲除 ZRKC1 的 ppk1。
+
+**Sampling scope / 采样范围**: Enrichments from Site F, Haima and the Zhenbei seamount; physiology focused on Haima strain ZRKC1.
+
+富集来自 F 站、海马和珍贝海山；生理实验以海马菌株 ZRKC1 为主。
+
+**Time / 时间**: Enrichments were held for over a month before roll-tube purification.
+
+富集超过一个月后用亨盖特滚管纯化。
+
+**Methods / 方法**: Microbial cultivation; Microscopy and cell imaging
+
+微生物培养；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: 16S sequencing of isolates and electron microscopy of a deletion mutant.
+
+分离株 16S 测序及缺失突变体的电镜。
+
+**Findings / 发现**: Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type.
+
+来自 F 站、海马和珍贝沉积物的八株产甲烷菌与已描述菌株的 16S rRNA 一致性为 96.75–98.23%。海马菌株 ZRKC1 的 Δppk1 突变体没有形成野生型中可见的多聚磷酸盐颗粒。
+
+**Citation limits / 引用边界**: The Zhenbei seamount enrichment is not a cold seep. Granule loss in a mutant is not an in situ phosphorus flux.
+
+珍贝海山富集不是冷泉。突变体失去颗粒不是原位磷通量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, isolation and PPK1-mediated polyphosphate synthesis, Figures 1 and 4A.
+
+结果：分离及 PPK1 介导的多聚磷酸盐合成，图 1 与图 4A。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13250607/) · `src:fl-scs-seep-methanogen-polyphosphate`
 
 ## Post-Penetration Excess Pore-Pressure Evolution at Cold Seeps: Sustained Negative Responses at Active Vents
 
@@ -5639,6 +5765,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38734093) · `src:scs-haima-microplastic-occurrence`
+
+## Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis
+
+福尔摩沙海脊冷泉碳酸盐的团簇同位素温度
+
+Staudigel, P., Feng, D., Peckmann, J., Bernecker, M., Davies, A., Tagliavento, M., & Fiebig, J. (2024). Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis. *Science Advances, 10*(22), Article eadn0155. https://doi.org/10.1126/sciadv.adn0155
+
+**Design / 研究设计**: Measured δ13C, δ18O, Δ47 and Δ48 on aragonite-rich and calcite-rich carbonates and compared them with bottom-water temperature.
+
+测定富文石和富方解石碳酸盐的 δ13C、δ18O、Δ47 和 Δ48，并与底层水温比较。
+
+**Sampling scope / 采样范围**: Carbonates from Formosa Ridge in the northern South China Sea.
+
+南海北部福尔摩沙海脊的碳酸盐。
+
+**Time / 时间**: The temperature comparison uses the measured benthic temperature reported with these samples.
+
+温度对比使用与这些样品一同报告的实测底层水温。
+
+**Methods / 方法**: Porewater and water geochemistry
+
+孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Clumped-isotope measurements compared with a measured benthic temperature.
+
+团簇同位素测定与实测底层水温的比较。
+
+**Findings / 发现**: Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C.
+
+福尔摩沙海脊碳酸盐含 70–100 wt% 文石或方解石，δ13C 为 −35 至 −55‰ VPDB。文石 Δ47 重建的平均温度为 4.4 ± 1.1°C，除一个样品外均与实测底层水温 3.5°C 无法区分。
+
+**Citation limits / 引用边界**: Calcite in the same study does not give the same temperature. A reconstructed temperature is not a methane flux.
+
+同文的方解石并不给出相同温度。重建温度不是甲烷通量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, carbonate isotopes and empirical temperature reconstruction, Figures 2 and 3.
+
+结果：碳酸盐同位素与经验温度重建，图 2 与图 3。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/) · `src:fl-formosa-ridge-carbonate-clumped-isotopes`
 
 ## Seep carbonate clumped isotopes revealing ocean warming-induced gas hydrate dissociation
 

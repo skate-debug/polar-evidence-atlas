@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-174 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 174 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+177 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 177 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -108,6 +108,8 @@ Han, Y., Zhang, C., Zhao, Z., Peng, Y., Liao, J., Jiang, Q., Liu, Q., Shao, Z., 
 
 Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schivalocchi, F., Fusca, C., & Savini, A. (2026). Seafloor‐image analysis techniques to highlight the role of substrate as a driver of benthic community structure in Arctic cold seep areas. *Limnology and Oceanography, 71*(1), Article e70312. https://doi.org/10.1002/lno.70312
 
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
+
 Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 Himmler, T., Wagner, D., Sahy, D., Vadakkepuliyambatta, S., Chand, S., Martma, T., Kirsimäe, K., Mattingsdal, R., Panieri, G., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2024). Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by u–th dating of seep carbonates. *Frontiers in Earth Science, 12*, Article 1355621. https://doi.org/10.3389/feart.2024.1355621
@@ -158,6 +160,8 @@ Laso-Pérez, R., Hahn, C., van Vliet, D. M., Tegetmeyer, H. E., Schubotz, F., Sm
 
 Law, C. S., Collins, C., Marriner, A., Bury, S. J., Brown, J. C. S., & Rickard, G. (2024). Dispersion and fate of methane emissions from cold seeps on Hikurangi Margin, New Zealand. *Frontiers in Earth Science, 12*, Article 1354388. https://doi.org/10.3389/feart.2024.1354388
 
+Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
 Lee, D.-H., Kim, J.-H., Lee, Y. M., Stadnitskaia, A., Niemann, H., Huguet, C., Jin, Y.-K., Minami, H., Hachikubo, A., & Shin, K.-H. (2026). Linking biogeochemical signatures to archaeal community structure at active methane seeps in the Tatar Trough, Far Eastern Russia. *Marine Chemistry, 278*, Article 104677. https://doi.org/10.1016/j.marchem.2026.104677
 
 Levin, L. (2005). Ecology of cold seep sediments. *Oceanography and Marine Biology - An Annual Review*, 1–46. https://doi.org/10.1201/9781420037449.ch1
@@ -179,6 +183,8 @@ Marlow, J. J., Hoer, D., Jungbluth, S. P., Reynard, L. M., Gartman, A., Chavez, 
 Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
 
 Metcalfe, K. S., Murali, R., Mullin, S. W., Connon, S. A., & Orphan, V. J. (2021). Experimentally-validated correlation analysis reveals new anaerobic methane oxidation partnerships with consortium-level heterogeneity in diazotrophy. *The ISME Journal, 15*(2), 377–396. https://doi.org/10.1038/s41396-020-00757-1
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
 
 Morganti, T. M., Slaby, B. M., de Kluijver, A., Busch, K., Hentschel, U., Middelburg, J. J., Grotheer, H., Mollenhauer, G., Dannheim, J., Rapp, H. T., Purser, A., & Boetius, A. (2022). Giant sponge grounds of central Arctic seamounts are associated with extinct seep life. *Nature Communications, 13*(1), Article 638. https://doi.org/10.1038/s41467-022-28129-7
 

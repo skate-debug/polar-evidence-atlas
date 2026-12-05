@@ -2451,6 +2451,31 @@
       "reason_zh": "保留南海冷泉首版中已核查的证据档案。"
     },
     {
+      "doi": "10.1038/s41467-026-71169-6",
+      "candidate_id": "seep-candidate:10-1038-s41467-026-71169-6",
+      "source_id": "src:fl-haima-glass-scallop-genome",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041758/",
+      "locator": "Results, genome assembly, Figure 1a.",
+      "reason": "Use for the size and chromosome count of this Haima scallop genome, not for a measured sulfide flux.",
+      "reason_zh": "可用于这只海马扇贝基因组的大小和染色体数目，不能当作实测硫化物通量。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1038/s41467-026-73573-4",
       "candidate_id": "seep-candidate:10-1038-s41467-026-73573-4",
       "source_id": "src:scs-haima-anme1-hotspots",
@@ -2694,6 +2719,33 @@
       "inspected_abstract_sha256": "a4715f3e76a838317d52f7ea3eada77f83e4f2033211d66f6531c8799aa74ebb"
     },
     {
+      "doi": "10.1073/pnas.2608127123",
+      "candidate_id": "seep-candidate:10-1073-pnas-2608127123",
+      "source_id": "src:fl-scs-seep-methanogen-polyphosphate",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13250607/",
+      "locator": "Results, isolation and PPK1-mediated polyphosphate synthesis, Figures 1 and 4A.",
+      "reason": "Use for cultivated methanogens from two South China Sea seeps and for the loss of polyphosphate granules when ppk1 is deleted.",
+      "reason_zh": "可用于两个南海冷泉的产甲烷菌培养物，以及敲除 ppk1 后多聚磷酸盐颗粒消失。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "phosphorus",
+        "cultivation"
+      ],
+      "sites": [
+        "haima",
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1080/13235818.2025.2566524",
       "status": "screened_context",
       "access_level": "title_only",
@@ -2763,6 +2815,31 @@
       "support_status": "supported_after_narrowing",
       "reason": "Reviewed source profile retained from the initial SCS release.",
       "reason_zh": "保留南海冷泉首版中已核查的证据档案。"
+    },
+    {
+      "doi": "10.1093/gpbjnl/qzaf109",
+      "candidate_id": "seep-candidate:10-1093-gpbjnl-qzaf109",
+      "source_id": "src:fl-site-f-mussel-bacteriocytes",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/",
+      "locator": "Methods, sample collection and the InS versus DeC comparison.",
+      "reason": "Use for the measured loss of endosymbionts after a 604-day move away from seep methane, separate from the six-day gut transplant.",
+      "reason_zh": "可用于离开冷泉甲烷 604 天后内共生菌的实测减少，须与六天肠道移栽分开。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1093/ismeco/ycaf002",
@@ -3193,6 +3270,31 @@
       "next_action": "Inspect the abstract and relevant Methods/results before adding a context evidence profile.",
       "candidate_id": "seep-candidate:10-1121-10-0042232",
       "reviewed_at": "2026-10-13"
+    },
+    {
+      "doi": "10.1126/sciadv.adn0155",
+      "candidate_id": "seep-candidate:10-1126-sciadv-adn0155",
+      "source_id": "src:fl-formosa-ridge-carbonate-clumped-isotopes",
+      "status": "curated",
+      "reviewed_at": "2026-12-05",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/",
+      "locator": "Results, carbonate isotopes and empirical temperature reconstruction, Figures 2 and 3.",
+      "reason": "Use for the agreement between Formosa Ridge aragonite clumped-isotope temperatures and the measured 3.5°C bottom water.",
+      "reason_zh": "可用于福尔摩沙海脊文石团簇同位素温度与实测 3.5°C 底层水相符这一结果。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1126/sciadv.aed8728",

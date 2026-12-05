@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 522 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 524 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -284,6 +284,8 @@ Hatch, A. S., Liew, H., Hourdez, S., & Rouse, G. W. (2020). Hungry scale worms: 
 
 Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schivalocchi, F., Fusca, C., & Savini, A. (2026). Seafloor‐image analysis techniques to highlight the role of substrate as a driver of benthic community structure in Arctic cold seep areas. *Limnology and Oceanography, 71*(1), Article e70312. https://doi.org/10.1002/lno.70312
 
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
+
 Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
 
 Higgs, B., Mountjoy, J. J., Crutchley, G. J., Townend, J., Ladroit, Y., Greinert, J., & McGovern, C. (2019). Seep-bubble characteristics and gas flow rates from a shallow-water, high-density seep field on the shelf-to-slope transition of the hikurangi subduction margin. *Marine Geology, 417*, Article 105985. https://doi.org/10.1016/j.margeo.2019.105985
@@ -559,6 +561,8 @@ Miller, J. I., Techtmann, S., Fortney, J., Mahmoudi, N., Joyner, D., Liu, J., Ol
 Mishra, A. K., Santos, R., & Hall -Spencer, J. M. (2020). Elevated trace elements in sediments and seagrasses at CO2 seeps. *Marine Environmental Research, 153*, Article 104810. https://doi.org/10.1016/j.marenvres.2019.104810
 
 Mishra, A. K., Santos, R., & Hall-Spencer, J. M. (2018). *Elevated trace elements in *Posidonia oceanica* and *Cymodocea nodosa* at six Mediterranean volcanic seeps*. [Preprint]. Preprint server. https://doi.org/10.1101/433987
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
 
 Mizuno, K., Nomaki, H., Chen, C., & Seike, K. (2022). Deep-sea infauna with calcified exoskeletons imaged in situ using a new 3D acoustic coring system (a-core-2000). *Scientific Reports, 12*(1), Article 12101. https://doi.org/10.1038/s41598-022-16356-3
 

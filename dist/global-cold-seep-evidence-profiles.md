@@ -1744,6 +1744,42 @@ Evidence locator / 证据位置：Abstract; Results and discussion: elevated met
 
 [Inspected source / 核查来源](https://www.nature.com/articles/s43247-026-03222-7) · `src:gcs-av-laptev-triple-isotope-sources` · Regional comparison / 区域比较
 
+## Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean
+
+太平洋冷泉和热液区虾鳃上的纤毛虫
+
+Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
+
+**Study scope / 研究范围**: 224 shrimps from 16 hydrothermal vent fields and five hydrocarbon seeps in the Pacific, including South China Sea seeps.
+
+太平洋 16 个热液区和 5 个烃类冷泉的 224 只虾，包括南海冷泉。
+
+**Design / 研究设计**: Scored gill ciliate prevalence by region and compared haplotypes among seep and vent hosts.
+
+按区域统计鳃纤毛虫出现率，并比较冷泉与热液宿主的单倍型。
+
+**Finding / 发现**: Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps.
+
+南海冷泉的 17 只虾中有 41% 鳃上有纤毛虫。相模湾冷泉 14 只虾中为 71%，哥斯达黎加陆缘冷泉 6 只中为 50%；若干热液区更低，包括希库朗伊陆缘热液区 12 只虾中的 25%。
+
+**Citation limits / 引用边界**: Several regions, including the South China Sea, have small samples. Vent and seep habitats are both included, so a seep-only rate should not be quoted from the pooled total.
+
+包括南海在内的若干区域样本量小。热液和冷泉都在内，不能把合并总数说成只属于冷泉的出现率。
+
+**Discussion use / 讨论用途**: Use for the prevalence of gill chonotrich ciliates on South China Sea seep shrimps relative to other Pacific chemosynthetic sites.
+
+可用于南海冷泉虾鳃缘毛类纤毛虫的出现率，以及与其他太平洋化能合成地点的比较。
+
+Sampling time / 采样时间：Depths 628–3,388 m; cruise dates are listed in the paper’s sample tables. 水深 628–3,388 米；航次日期见文中样品表。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, regional prevalence.
+
+结果：分区出现率。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13482145/) · `src:fl-pacific-seep-vent-shrimp-ciliates` · Regional comparison / 区域比较
+
 ## A constellation of mud volcanoes originated from a buried Arctic mega-slide, Southwestern Barents Sea
 
 西南巴伦支海埋藏巨型滑坡形成的泥火山群
@@ -3176,6 +3212,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.orggeochem.2024.104862) · `src:gcs-seep-hydroxy-gdgt-methanogenesis` · Mechanistic precedent / 机制先例
 
+## Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area
+
+酒田海丘水合物冷泉微生物席下的甲烷剖面
+
+Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
+
+**Study scope / 研究范围**: Sakata Knoll gas-hydrate seep, about 525 m, off Sakata City, Japan.
+
+日本酒田市外约 525 米的酒田海丘天然气水合物冷泉。
+
+**Design / 研究设计**: Compared methane profiles and 13C-methane incubations with and without added oxygen.
+
+比较甲烷剖面，以及加氧和不加氧的 13C 甲烷培养。
+
+**Finding / 发现**: Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation.
+
+微生物席下，海底以下 3 厘米处甲烷达到 6.5 mM，并向 13 厘米下降。席内 0–10 厘米沉积物中，加氧培养 105 天后溶解无机碳的 δ13C 上升约 2,800‰，厌氧培养 42 天后约上升 180‰。
+
+**Citation limits / 引用边界**: Core methane may be a minimum because of degassing. Bottle incubations are not the in situ efflux.
+
+岩芯甲烷可能因脱气而是下限。瓶中培养不是原位逸出通量。
+
+**Discussion use / 讨论用途**: Use for the shallow methane maximum under the Sakata Knoll mat and for the much larger DIC isotope shift in oxygen-amended bottles.
+
+可用于酒田海丘微生物席下的浅层甲烷最大值，以及加氧瓶中大得多的溶解无机碳同位素变化。
+
+Sampling time / 采样时间：The core profiles and 13C incubations are those reported for the inside-mat, outside-mat and reference sediments. 岩芯剖面和 13C 培养针对席内、席外和参照沉积物。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Results, geochemical characterization and potential methane oxidation rates, Figure 1A and Figure S11.
+
+结果：地球化学特征与潜在甲烷氧化速率，图 1A 与补图 S11。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10956523/) · `src:fl-sakata-knoll-methane-mat` · Regional comparison / 区域比较
+
 ## Magnesium geochemistry of authigenic carbonate at marine cold seep
 
 海洋冷泉自生碳酸盐的镁地球化学
@@ -3987,6 +4059,42 @@ Evidence locator / 证据位置：Results, Methanogenic activity, Supplementary 
 结果：产甲烷活性，补表 S2 与补图 S5。
 
 [Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/) · `src:fl-cadiz-mud-volcano-methanogenesis` · Regional comparison / 区域比较
+
+## Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand
+
+希库朗伊陆缘冷泉的自由生活线虫新种
+
+Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
+**Study scope / 研究范围**: Mungaroa at about 2,000 m and Uruti South at about 1,250 m on the Hikurangi Margin, New Zealand.
+
+新西兰希库朗伊陆缘约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South。
+
+**Design / 研究设计**: Described free-living nematodes from macrofauna cores at two active seep centres and deposited the types at NIWA.
+
+根据两个活动冷泉中心的大型底栖生物岩芯描述自由生活线虫，模式标本存于 NIWA。
+
+**Finding / 发现**: Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science.
+
+采样的两个活动冷泉中心为约 2,000 米的 Mungaroa 和约 1,250 米的 Uruti South，每个中心直径约 200–300 米。本文描述了这些地点的更多线虫物种，并写明希库朗伊陆缘冷泉迄今描述的十二种大型底栖线虫均为科学新种。
+
+**Citation limits / 引用边界**: A species description is not a density or a food-web flux. The count of twelve species includes earlier descriptions from the same sites.
+
+物种描述不是密度或食物网通量。十二个物种的计数包括同一地点更早的描述。
+
+**Discussion use / 讨论用途**: Use for named nematode species and the statement that the macrofaunal nematodes described so far from these two seep sites are new to science.
+
+可用于这两个冷泉已描述的大型底栖线虫均为科学新种这一记录，以及本文命名的物种。
+
+Sampling time / 采样时间：NIWA cruise TAN1904, July 2019. NIWA TAN1904 航次，2019 年 7 月。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-05.
+
+Evidence locator / 证据位置：Methods, site description; Discussion; Data availability, NIWA lots.
+
+方法：地点描述；讨论；数据可用性，NIWA 馆藏号。
+
+[Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9997197/) · `src:fl-hikurangi-seep-nematodes` · Regional comparison / 区域比较
 
 ## Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments
 

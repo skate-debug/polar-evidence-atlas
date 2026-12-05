@@ -8094,6 +8094,62 @@
       "schema:sameAs": "https://doi.org/10.1111/1758-2229.13263"
     },
     {
+      "@id": "src:fl-hikurangi-seep-nematodes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.7717/peerj.14867",
+      "schema:sameAs": "https://doi.org/10.7717/peerj.14867"
+    },
+    {
+      "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adn0155",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adn0155"
+    },
+    {
+      "@id": "src:fl-scs-seep-methanogen-polyphosphate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Polyphosphate affects the growth and methanogenesis of deep-sea methanogenic archaea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1073/pnas.2608127123",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2608127123"
+    },
+    {
+      "@id": "src:fl-site-f-mussel-bacteriocytes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/gpbjnl/qzaf109",
+      "schema:sameAs": "https://doi.org/10.1093/gpbjnl/qzaf109"
+    },
+    {
+      "@id": "src:fl-haima-glass-scallop-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-71169-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-71169-6"
+    },
+    {
+      "@id": "src:fl-sakata-knoll-methane-mat",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Impact of Concurrent aerobic–anaerobic Methanotrophy on Methane Emission from Marine Sediments in Gas Hydrate Area",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1021/acs.est.3c09484",
+      "schema:sameAs": "https://doi.org/10.1021/acs.est.3c09484"
+    },
+    {
+      "@id": "src:fl-pacific-seep-vent-shrimp-ciliates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/jeu.70115",
+      "schema:sameAs": "https://doi.org/10.1111/jeu.70115"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -20992,6 +21048,125 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-cascadia-seep-iron-sulfur-enrichments"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hikurangi-seep-nematodes-hikurangi-nematodes-new",
+      "@type": "pkg:Claim",
+      "schema:text": "Two active seep centres were sampled: Mungaroa at about 2,000 m and Uruti South at about 1,250 m, each seep centre about 200–300 m across. The paper describes additional nematode species from these sites and states that all twelve macrofaunal nematode species described so far from the Hikurangi Margin seeps are new to science.",
+      "pkg:subject": {
+        "@id": "src:fl-hikurangi-seep-nematodes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hikurangi-seep-nematodes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-formosa-ridge-carbonate-clumped-isotopes-aragonite-matches-bottom-water",
+      "@type": "pkg:Claim",
+      "schema:text": "Formosa Ridge carbonates contained 70–100 wt % aragonite or calcite, with δ13C between −35 and −55‰ VPDB. The average temperature reconstructed from aragonite Δ47 was 4.4 ± 1.1°C, and all but one aragonite value were indistinguishable from the measured bottom-water temperature of 3.5°C.",
+      "pkg:subject": {
+        "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-formosa-ridge-carbonate-clumped-isotopes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-methanogen-polyphosphate-ppk1-granules-and-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Eight methanogenic isolates from Site F, Haima and Zhenbei sediments had 96.75–98.23% 16S rRNA identity to previously described strains. In Haima strain ZRKC1, the Δppk1 mutant did not form the distinct polyphosphate granules seen in the wild type.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-methanogen-polyphosphate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-methanogen-polyphosphate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-bacteriocytes-long-transplant-symbiont-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-bacteriocytes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-bacteriocytes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-glass-scallop-genome-scallop-genome-size",
+      "@type": "pkg:Claim",
+      "schema:text": "The Catillopecten margaritatus assembly is 1.1 Gb in 1,173 contigs, with an N50 of 1.6 Mb, and Hi-C placed it on 19 chromosomes.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-glass-scallop-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-glass-scallop-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sakata-knoll-methane-mat-mat-methane-and-oxic-incubation",
+      "@type": "pkg:Claim",
+      "schema:text": "Under the microbial mat, methane reached 6.5 mM at 3 cm below the seafloor and declined toward 13 cm. In 0–10 cm mat sediment, the δ13C of dissolved inorganic carbon rose by about 2,800‰ after 105 days with added oxygen, compared with about 180‰ after 42 days in the anaerobic incubation.",
+      "pkg:subject": {
+        "@id": "src:fl-sakata-knoll-methane-mat"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sakata-knoll-methane-mat"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-seep-vent-shrimp-ciliates-scs-seep-ciliate-prevalence",
+      "@type": "pkg:Claim",
+      "schema:text": "Gill ciliates occurred on 41% of 17 South China Sea seep shrimps. Prevalence was 71% of 14 Sagami Bay seep shrimps and 50% of 6 Costa Rica Margin seep shrimps, while several vent regions were lower, including 25% of 12 Hikurangi Margin vent shrimps.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-seep-vent-shrimp-ciliates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-seep-vent-shrimp-ciliates"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
