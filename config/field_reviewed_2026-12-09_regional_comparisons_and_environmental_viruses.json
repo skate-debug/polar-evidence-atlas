@@ -1,0 +1,389 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1038/s41597-026-08932-3",
+      "slug": "bipolar-aquatic-giant-virus-data-catalog",
+      "title_zh": "两极水生巨型病毒的环境数据目录",
+      "fields": [
+        "arctic-viruses",
+        "antarctic-viruses"
+      ],
+      "domains": [
+        "Arctic viruses",
+        "Antarctic viruses"
+      ],
+      "poles": [
+        "Arctic",
+        "Antarctic"
+      ],
+      "regions": [
+        "region:arctic-ocean",
+        "region:southern-ocean",
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice",
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:genome-resolved-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08932-3",
+      "type": [
+        "Secondary environmental data catalog",
+        "环境数据二次整合目录"
+      ],
+      "scope": [
+        "Reused public seawater, Arctic sea-ice and Antarctic saline-lake metagenomes; the input count combines environments rather than representing a balanced bipolar survey.",
+        "复用公开海水、北极海冰及南极盐湖宏基因组；输入数量合计跨生境数据，并非平衡的双极调查。"
+      ],
+      "time": [
+        "Public data search through January 2026; combines previously sampled campaigns.",
+        "公开数据检索至 2026 年 1 月；整合既往调查样本。"
+      ],
+      "design": [
+        "Compiled public environmental metagenomes and reported a nonredundant catalog alongside input provenance and quality-control summaries.",
+        "整合公开环境宏基因组，提供非冗余目录、输入数据来源与质量核查摘要。"
+      ],
+      "use": [
+        "Cite for which polar aquatic habitats are represented, and for recognizing the small Arctic sea-ice component within a much larger mixed catalog.",
+        "可用于说明目录覆盖哪些极地水生环境，以及北极海冰仅占这个多来源目录很小一部分。"
+      ],
+      "limit": [
+        "More assemblies do not mean more infection or activity; differing habitats, campaigns, sequencing and coverage prevent raw catalog counts from being interpreted as comparable regional richness.",
+        "组装条目较多不表示感染或活动较强；生境、调查、测序和覆盖度差异使目录原始计数不能直接比较区域丰富度。"
+      ],
+      "publisher_supplement": true,
+      "after_discovery_cutoff": true,
+      "first_publication_date": "2026-12-05",
+      "date_evidence_url": "https://www.nature.com/articles/s41597-026-08932-3",
+      "findings": [
+        {
+          "id": "polar-data-coverage-and-representatives",
+          "object": "method:genome-resolved-analysis",
+          "evidence": "reported",
+          "statement": [
+            "The catalog contains 1,565 representative giant-virus genome bins from 1,198 metagenomes. Inputs included 25 Arctic sea-ice samples and 654 Antarctic saline-lake samples, so those are not comparable sample totals.",
+            "目录从 1,198 个宏基因组汇总 1,565 个巨型病毒代表性基因组分箱。输入包括 25 份北极海冰样本和 654 份南极盐湖样本，两类样本数量并不均衡。"
+          ],
+          "basis": [
+            "Habitat-level input counts and final catalog summary.",
+            "按生境统计的输入样本数量及最终目录汇总。"
+          ],
+          "locator": [
+            "Methods, Data collection, Figure 1 and Supplementary Table 1; Data Records and Technical Validation.",
+            "方法：数据收集、图 1 及补充表 1；数据记录和技术验证。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-026-77190-z",
+      "slug": "svalbard-glacial-river-methane-sources",
+      "title_zh": "斯瓦尔巴冰川融水的甲烷来源与冰底条件",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:glacier-fed-freshwater",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:remote-sensing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-77190-z",
+      "type": [
+        "Glacial-river transects with source and thermal interpretation",
+        "冰川融水断面及甲烷来源与热条件解释"
+      ],
+      "scope": [
+        "148 river-water samples in transects of 19 glacial catchments across central Svalbard, from glacier termini downstream.",
+        "斯瓦尔巴中部 19 个冰川集水区，由冰舌末端向下游采集 148 份河水样本。"
+      ],
+      "time": [
+        "Summer-accessible glacier catchments; individual transects and discharge years are listed in Supplementary Table 1.",
+        "在夏季可到达的冰川集水区采样；各断面和流量年份见补充表 1。"
+      ],
+      "design": [
+        "Compared methane concentrations, isotope signatures and selected hydrocarbon ratios with bedrock maps and independent constraints on the basal thermal regime.",
+        "比较甲烷浓度、同位素特征和部分烃比值，并结合基岩图及独立冰底热状态证据。"
+      ],
+      "use": [
+        "Use as an onshore Arctic comparator for source attribution and freshwater delivery, not as a marine cold seep or microbiome inventory.",
+        "用作陆地北极甲烷来源辨识及淡水输运的对比，而非海洋冷泉或微生物组清单。"
+      ],
+      "limit": [
+        "Thermogenic attribution is based on tracers and can coexist with microbial production or oxidation. The authors’ upscaled runoff export is not a direct measurement of annual atmospheric emissions.",
+        "热成因归属基于示踪证据，可与微生物产甲烷或甲烷氧化并存；研究外推的径流输出不等于直接测得的年大气排放。"
+      ],
+      "publisher_supplement": true,
+      "first_publication_date": "2026-09-08",
+      "date_evidence_url": "https://www.nature.com/articles/s41467-026-77190-z",
+      "findings": [
+        {
+          "id": "svalbard-terminus-methane-supersaturation",
+          "object": "habitat:glacier-fed-freshwater",
+          "evidence": "reported",
+          "statement": [
+            "The glacier-terminus samples contained 9–1,700 nM methane; meltwater supersaturation reached up to 425 times the equilibrium concentration. Isotope and light hydrocarbon results supported a chiefly thermogenic source overall.",
+            "冰舌末端样本甲烷浓度为 9—1,700 nM；融水过饱和度最高达平衡浓度的 425 倍。同位素及轻烃结果整体支持以热成因为主。"
+          ],
+          "basis": [
+            "River-transect concentration and isotope measurements, with hydrocarbon ratios for a subset.",
+            "河流断面的浓度与同位素测量，以及部分样本的烃类比值。"
+          ],
+          "locator": [
+            "Methods, River transect sampling and analyses; Results and discussion, Pervasive methane supersaturation and Largely thermogenic methane, Figures 1–3.",
+            "方法：河流断面采样和分析；结果与讨论：甲烷过饱和及以热成因为主的来源，图 1—3。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3897/zookeys.1222.134385",
+      "slug": "costa-rica-methane-seep-morphospecies-inventory",
+      "title_zh": "哥斯达黎加太平洋边缘甲烷冷泉的动物清单",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "regions": [
+        "region:costa-rica-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770332/",
+      "type": [
+        "Multi-cruise regional faunal inventory",
+        "多个航次综合的区域动物清单"
+      ],
+      "scope": [
+        "Methane seeps on the central Pacific continental margin of Costa Rica, including mounds, faults and slide settings.",
+        "哥斯达黎加中部太平洋大陆边缘的甲烷冷泉，含丘体、断层和滑坡相关生境。"
+      ],
+      "time": [
+        "Five Atlantis and Falkor cruises, 2009–2019, using Alvin and SuBastian.",
+        "2009—2019 年 Atlantis 与 Falkor 号五次航次，使用 Alvin 和 SuBastian 潜水器。"
+      ],
+      "design": [
+        "Compiled dive collections and standardized faunal determinations to compare site occurrences and regional ranges.",
+        "汇总潜水采集并统一动物分类鉴定，比较站点检出情况和地理分布。"
+      ],
+      "use": [
+        "Use for the difference between an inventory of morphospecies and a list of formally described species when comparing different seep margins.",
+        "用于不同冷泉陆缘比较时区分形态种清单与正式描述物种清单。"
+      ],
+      "limit": [
+        "Collected morphospecies are not all formally delimited species. Sampling coverage and off-seep knowledge vary, so inventory counts cannot alone infer true endemism or compare alpha diversity directly.",
+        "采集记录的形态种并非均已完成正式物种划定；采样覆盖和非冷泉调查充分度不同，不能仅由清单计数推断真正特有种或直接比较 α 多样性。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "costa-rica"
+      ],
+      "topics": [
+        "community"
+      ],
+      "compartments": [
+        "interface",
+        "sediment"
+      ],
+      "findings": [
+        {
+          "id": "morphospecies-versus-described-range-subset",
+          "object": "region:costa-rica-seeps",
+          "evidence": "reported",
+          "statement": [
+            "The regional inventory identified 488 morphospecies. Geographic ranges were summarized for 131 described species, including 38 then known only from Costa Rica and Panama.",
+            "区域清单鉴定 488 个形态种；研究对 131 个已描述物种总结地理分布，其中 38 个当时仅知分布于哥斯达黎加和巴拿马。"
+          ],
+          "basis": [
+            "Pooled cruise inventories with a narrower formally described species range assessment.",
+            "整合多个航次的清单，再对范围较窄的正式描述物种集进行分布分析。"
+          ],
+          "locator": [
+            "Materials and methods, cruise and collection methods and Figure 1; Results, species inventory and geographic distribution, Table 5 and Supplementary Table S1.",
+            "材料与方法：航次、采样及图 1；结果：物种清单及地理分布，表 5 与补充表 S1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3897/zookeys.1214.128594",
+      "slug": "costa-rica-seep-limpet-vouchers",
+      "title_zh": "哥斯达黎加冷泉帽贝的凭证标本与分类",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "regions": [
+        "region:costa-rica-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11491734/",
+      "type": [
+        "Voucher-linked taxonomy and site records",
+        "以凭证标本关联的分类与站点记录"
+      ],
+      "scope": [
+        "Tropical Pacific margin of Costa Rica, including Jaco Scar, Quepos Seep, and Mound 12.",
+        "哥斯达黎加热带太平洋陆缘，包括雅科陡壁、克波斯冷泉和 12 号丘。"
+      ],
+      "time": [
+        "Samples from 2009, 2010 and 2017–2019 Atlantis and Falkor cruises; some campaigns overlap the regional faunal inventory.",
+        "Atlantis 与 Falkor 号在 2009、2010 及 2017—2019 年航次的样本；部分航次与区域动物清单复用。"
+      ],
+      "design": [
+        "Compared shell and radular characters with two genetic markers and linked taxonomic treatments to specimens and dive-locality records.",
+        "比较贝壳和齿舌特征及两个遗传标记，并将分类描述关联凭证标本和潜次地点。"
+      ],
+      "use": [
+        "Use for taxonomic names and specimen-verified substrate and locality references, not as independent replication of regional inventory sites.",
+        "用于核查分类名称以及标本证实的基底与地点；不是区域清单站点的独立重复。"
+      ],
+      "limit": [
+        "Specimen occurrence on seep tubeworms or other substrate does not demonstrate seep obligacy, nutritional dependence, or a microbial symbiosis.",
+        "在冷泉管栖蠕虫或其他基底发现标本，不证明冷泉专性、营养依赖或存在微生物共生。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "costa-rica"
+      ],
+      "topics": [
+        "community"
+      ],
+      "compartments": [
+        "interface"
+      ],
+      "findings": [
+        {
+          "id": "jaco-scar-new-limpet-voucher",
+          "object": "region:costa-rica-seeps",
+          "evidence": "reported",
+          "statement": [
+            "The type series of Pseudolepetodrilus costaricensis links the new genus and species to specimens collected on tubeworms at Jaco Scar at 1,760 m.",
+            "Pseudolepetodrilus costaricensis 的模式系列将该新属、新种与雅科陡壁水深 1,760 米处、采自管栖蠕虫上的标本相联系。"
+          ],
+          "basis": [
+            "Voucher-based morphology and phylogenetic treatment with an explicit type locality and substrate.",
+            "基于凭证标本的形态与系统发育鉴定，记录明确的模式地点与基底。"
+          ],
+          "locator": [
+            "Materials and methods, Materials and Morphological characterization; Results, taxonomic treatment Pseudolepetodrilus costaricensis, Type locality and Type material; Table 1.",
+            "材料与方法：材料及形态描述；结果：Pseudolepetodrilus costaricensis 分类处理、模式地点及模式材料；表 1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2025.1530207",
+      "slug": "shenhu-quaternary-canyons-hydrate-stability",
+      "title_zh": "神狐峡谷群第四纪水合物稳定带与古渗漏",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:south-china-sea"
+      ],
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:seismic-reflection-profiling"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1530207/full",
+      "type": [
+        "Seismic interpretation and paleo-hydrate stability modeling",
+        "地震解释与古水合物稳定带模拟"
+      ],
+      "scope": [
+        "Shenhu Canyon Group and adjacent Baiyun and Liwan settings of the northern South China Sea.",
+        "南海北部神狐峡谷群及邻近白云与荔湾区域。"
+      ],
+      "time": [
+        "2009–2010 seismic acquisition and modeled changes over the past 2.5 million years.",
+        "2009—2010 年地震资料采集；模拟过去 250 万年的变化。"
+      ],
+      "design": [
+        "Interpreted multichannel seismic profiles and well data, then modeled hydrate stability under reconstructed bottom temperature and sea level.",
+        "解释多道地震剖面和井资料，并根据重建的底层水温与海平面模拟水合物稳定性。"
+      ],
+      "use": [
+        "Cite as geological context for paleo-seepage and possible canyon initiation near seep-related features; not a modern microbiome or emission study.",
+        "可作古冷泉渗漏与渗漏地貌可能参与峡谷起始的地质背景；不是现代微生物组或排放研究。"
+      ],
+      "limit": [
+        "The proposed canyon-formation pathway is based on seismic associations and model assumptions, not a directly dated series of fluid discharges or direct evidence of present activity.",
+        "峡谷形成路径基于地震关联和模型假设，并非经直接定年的流体排放事件序列，也不直接说明现今活动。"
+      ],
+      "collection": "scs-cold-seeps",
+      "sites": [
+        "shenhu"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "seismic-pockmarks-and-hydrate-history",
+          "object": "habitat:hydrate-bearing-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "The authors interpreted buried pockmarks and gas chimneys near paleo-canyons, and used modeled thinning of the hydrate stability zone to propose episodes of methane release preceding canyon development.",
+            "作者解释了古峡谷附近的埋藏麻坑及气烟囱，并依据模拟中水合物稳定带变薄的时段，提出峡谷发育前可能发生过甲烷释放。"
+          ],
+          "basis": [
+            "Seismic features, well control and model-based gas hydrate stability-zone reconstructions.",
+            "地震构造、井约束及基于模型的气体水合物稳定带重建。"
+          ],
+          "locator": [
+            "Data and methods §§3.1–3.2; Results §§4.2–4.3 and Figures 8–10; Discussion §5.3 and Figure 12.",
+            "数据与方法第 3.1—3.2 节；结果第 4.2—4.3 节及图 8—10；讨论第 5.3 节及图 12。"
+          ]
+        }
+      ]
+    }
+  ]
+}

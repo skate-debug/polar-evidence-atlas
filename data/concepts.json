@@ -39,6 +39,20 @@
     "broader": "region:arctic-ocean"
   },
   {
+    "id": "region:stordalen-mire",
+    "type": "Region",
+    "label": "Stordalen Mire",
+    "description": "Northern Swedish peatland with discontinuous permafrost and adjacent palsa, bog and fen habitats along a thaw gradient.",
+    "broader": "pole:arctic"
+  },
+  {
+    "id": "region:chukchi-borderland",
+    "type": "Region",
+    "label": "Chukchi Borderland",
+    "description": "Plateaus and ridges north of the Chukchi shelf in the western Arctic Ocean, crossed by subsurface pathways of Pacific-origin water.",
+    "broader": "region:arctic-ocean"
+  },
+  {
     "id": "region:fram-strait",
     "type": "Region",
     "label": "Fram Strait",
@@ -1062,6 +1076,12 @@
     "type": "Method",
     "label": "Remote sensing",
     "description": "Satellite or airborne observation of surface properties."
+  },
+  {
+    "id": "method:seismic-reflection-profiling",
+    "type": "Method",
+    "label": "Seismic reflection profiling",
+    "description": "Imaging sedimentary and crustal interfaces from reflected acoustic waves, including potential fluid conduits and buried seafloor features."
   },
   {
     "id": "method:ocean-biogeochemical-model",

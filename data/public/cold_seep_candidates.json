@@ -4492,14 +4492,14 @@
       "topics": [
         "methane",
         "phosphorus",
-        "cultivation",
-        "methods"
+        "cultivation"
       ],
       "sites": [
-        "regional"
+        "haima",
+        "site-f"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -5474,16 +5474,14 @@
         "symbiosis"
       ],
       "topics": [
-        "genomes",
-        "sulfur",
-        "phosphorus",
-        "symbioses"
+        "symbioses",
+        "genomes"
       ],
       "sites": [
-        "regional"
+        "haima"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -6666,17 +6664,14 @@
         "symbiosis"
       ],
       "topics": [
-        "nitrogen",
-        "phosphorus",
         "symbioses",
-        "geochemistry",
-        "methods"
+        "methane"
       ],
       "sites": [
-        "regional"
+        "site-f"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -13223,21 +13218,17 @@
       "publication_date_precision": "day",
       "url": "https://doi.org/10.3389/fmars.2025.1530207",
       "compartments": [
-        "water-column",
-        "bottom-water",
         "sediment"
       ],
       "topics": [
-        "genomes",
         "methane",
-        "phosphorus",
         "geochemistry"
       ],
       "sites": [
         "shenhu"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags from publisher-deposited metadata; source review pending",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "crossref:Shenhu hydrate microbial"
       ],
@@ -19114,18 +19105,17 @@
       "pmcid": "PMC11135390",
       "url": "https://doi.org/10.1126/sciadv.adn0155",
       "compartments": [
-        "water-column",
         "carbonate"
       ],
       "topics": [
-        "methane",
-        "geochemistry"
+        "geochemistry",
+        "methane"
       ],
       "sites": [
-        "regional"
+        "site-f"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],

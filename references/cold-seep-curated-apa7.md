@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-247 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 247 篇证据档案，核查材料及引用边界见各档案。
+248 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 248 篇证据档案，核查材料及引用边界见各档案。
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -271,6 +271,8 @@ Nethupul, H., Stöhr, S., & Zhang, H. (2022). Review of *Ophioplinthaca* Verrill
 Niu, M., Deng, L., Su, L., Ruff, S. E., Yang, N., Luo, M., Qi, Q., Li, J., & Wang, F. (2023). Methane supply drives prokaryotic community assembly and networks at cold seeps of the South China Sea. *Molecular Ecology, 32*(3), 660–679. https://doi.org/10.1111/mec.16786
 
 Niu, M., Fan, X., Zhuang, G., Liang, Q., & Wang, F. (2017). Methane-metabolizing microbial communities in sediments of the Haima cold seep area, northwest slope of the South China Sea. *FEMS Microbiology Ecology, 93*(9). https://doi.org/10.1093/femsec/fix101
+
+Pan, H., Xie, H., Zhao, Z., Liu, J., Jiang, G., Li, R., Li, Y., Lee, E. Y., & Yan, W. (2025). Quaternary gas hydrate dissociation promotes the formation of Shenhu canyon group in the South China Sea. *Frontiers in Marine Science, 12*, Article 1530207. https://doi.org/10.3389/fmars.2025.1530207
 
 Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li, C., Rubin-Blum, M., Ma, Q., & Dong, X. (2025). Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps. *Microbiome, 14*(1), Article 16. https://doi.org/10.1186/s40168-025-02280-x
 

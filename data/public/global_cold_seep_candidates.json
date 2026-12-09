@@ -1460,10 +1460,12 @@
         "symbioses"
       ],
       "sites": [
-        "global-unspecified"
+        "global-comparison",
+        "japan-seeps",
+        "costa-rica"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "42608964",
       "pmcid": "PMC13482145",
       "matched_queries": [
@@ -19720,21 +19722,19 @@
       "url": "https://doi.org/10.3389/fmicb.2024.1461252",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment"
+        "sediment",
+        "terrestrial-seep"
       ],
       "topics": [
         "community",
         "methane",
-        "sulfur",
-        "phosphorus",
-        "carbon",
-        "geochemistry"
+        "sulfur"
       ],
       "sites": [
-        "global-unspecified"
+        "mediterranean"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39372275",
       "pmcid": "PMC11449744",
       "matched_queries": [
@@ -21897,21 +21897,17 @@
       "url": "https://doi.org/10.1111/1758-2229.13263",
       "publication_stage": "journal_record",
       "compartments": [
-        "bottom-water",
         "sediment"
       ],
       "topics": [
-        "community",
-        "methane",
-        "sulfur",
-        "phosphorus",
-        "cultivation"
+        "geochemistry",
+        "sulfur"
       ],
       "sites": [
         "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "38705733",
       "pmcid": "PMC11070330",
       "volume": "16",
@@ -23262,20 +23258,17 @@
       "url": "https://doi.org/10.1073/pnas.2316878121",
       "publication_stage": "journal_record",
       "compartments": [
-        "water-column",
-        "sediment"
+        "bottom-water"
       ],
       "topics": [
-        "methane",
-        "sulfur",
-        "carbon",
-        "geochemistry"
+        "geochemistry",
+        "methane"
       ],
       "sites": [
-        "global-unspecified"
+        "atlantic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "38466851",
       "pmcid": "PMC10963010",
       "volume": "121",
@@ -23511,21 +23504,18 @@
       "url": "https://doi.org/10.1021/acs.est.3c09484",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment"
+        "sediment",
+        "interface"
       ],
       "topics": [
-        "community",
         "methane",
-        "phosphorus",
-        "cultivation",
-        "geochemistry",
-        "methods"
+        "geochemistry"
       ],
       "sites": [
-        "global-unspecified"
+        "japan-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "38445630",
       "pmcid": "PMC10956523",
       "matched_queries": [
@@ -28820,18 +28810,15 @@
         "sediment"
       ],
       "topics": [
-        "community",
         "methane",
-        "carbon",
-        "cultivation",
-        "geochemistry"
+        "geochemistry",
+        "community"
       ],
       "sites": [
-        "atlantic-seeps",
-        "global-comparison"
+        "atlantic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "37293223",
       "pmcid": "PMC10244519",
       "matched_queries": [
@@ -31300,19 +31287,17 @@
       "url": "https://doi.org/10.7717/peerj.14867",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "sediment"
       ],
       "topics": [
         "community",
-        "phosphorus",
-        "cultivation"
+        "microeukaryotes"
       ],
       "sites": [
-        "hikurangi",
-        "global-comparison"
+        "hikurangi"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "36908816",
       "pmcid": "PMC9997197",
       "volume": "11",

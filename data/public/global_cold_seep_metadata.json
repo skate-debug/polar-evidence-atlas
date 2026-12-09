@@ -89454,9 +89454,7 @@
       "DOI": "10.3897/zookeys.1214.128594",
       "type": "journal-article",
       "page": "281-324",
-      "title": [
-        "New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin"
-      ],
+      "title": "New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin",
       "volume": "1214",
       "author": [
         {
@@ -89511,9 +89509,7 @@
           ]
         ]
       },
-      "container-title": [
-        "ZooKeys"
-      ],
+      "container-title": "ZooKeys",
       "issued": {
         "date-parts": [
           [
@@ -89523,7 +89519,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3897/zookeys.1214.128594",
+      "URL": "http://dx.doi.org/10.3897/zookeys.1214.128594",
       "relation": {}
     },
     "10.3897/zookeys.1222.134385": {
@@ -89549,9 +89545,7 @@
       "DOI": "10.3897/zookeys.1222.134385",
       "type": "journal-article",
       "page": "1-250",
-      "title": [
-        "A faunal inventory of methane seeps on the Pacific margin of Costa Rica"
-      ],
+      "title": "A faunal inventory of methane seeps on the Pacific margin of Costa Rica",
       "volume": "1222",
       "author": [
         {
@@ -89950,9 +89944,7 @@
           ]
         ]
       },
-      "container-title": [
-        "ZooKeys"
-      ],
+      "container-title": "ZooKeys",
       "issued": {
         "date-parts": [
           [
@@ -89962,12 +89954,424 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3897/zookeys.1222.134385",
+      "URL": "http://dx.doi.org/10.3897/zookeys.1222.134385",
       "relation": {
         "has-preprint": [
           {
             "id-type": "doi",
             "id": "10.3897/arphapreprints.e135174",
+            "asserted-by": "subject"
+          }
+        ],
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure10",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure11",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure12",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure13",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure14",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure15",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure16",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure17",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure18",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure19",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure20",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure21",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure22",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure23",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure24",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure25",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure26",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure27",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure28",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure29",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure3",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure30",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure31",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure32",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure33",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure34",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure35",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure36",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure37",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure38",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure39",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure4",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure40",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure41",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure42",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure43",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure44",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure45",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure46",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure47",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure48",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure49",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure5",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure50",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure51",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure52",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure53",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure54",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure55",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure56",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure57",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure58",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure59",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure6",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure60",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure61",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure62",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure63",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure64",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure65",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure66",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure67",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure68",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure69",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure7",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure70",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure71",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure72",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure73",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure74",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure75",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure76",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure77",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure78",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure79",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure8",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure80",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure81",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.figure9",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3897/zookeys.1222.134385.suppl1",
             "asserted-by": "subject"
           }
         ]

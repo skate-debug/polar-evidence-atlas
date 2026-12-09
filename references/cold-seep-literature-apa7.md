@@ -1,6 +1,6 @@
 # South China Sea cold-seep literature: APA 7
 
-Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-05.
+Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-09.
 
 356 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 356 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 

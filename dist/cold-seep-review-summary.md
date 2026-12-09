@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-356 inventory DOI records; 247 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+356 inventory DOI records; 248 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 247 |
+| Curated evidence / 已建立证据档案 | 248 |
 | Awaiting source review / 待核查原文 | 0 |
 | Source text needed / 需获取支持性原文 | 40 |
-| Screened context / 已初筛背景文献 | 48 |
+| Screened context / 已初筛背景文献 | 47 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：126 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；107 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：121 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；113 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -123,8 +123,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
 - [Isotopic signatures and nutritional composition of selected macrobenthos from the site F cold seep in the South China Sea](https://doi.org/10.1016/j.dsr.2025.104501) (2025). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Miniature deep-sea morphable robot with multimodal locomotion.](https://doi.org/10.1126/scirobotics.adp7821) (2025). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
-  Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [Quaternary gas hydrate dissociation promotes the formation of Shenhu Canyon Group in the South China Sea](https://doi.org/10.3389/fmars.2025.1530207) (2025). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [Proteomic and functional analysis of the shell matrix proteins and the multifunctional Gh26 regulates biomineralization in the Gigantidas haimaensis.](https://doi.org/10.1016/j.ijbiomac.2025.140871) (2025). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.

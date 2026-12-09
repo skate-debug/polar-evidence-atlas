@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-177 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 177 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+179 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 179 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -27,6 +27,8 @@ Bellec, V. K., Chand, S., Knies, J., Bjarnadóttir, L. R., Lepland, A., Sen, A.,
 Berndt, C., Feseker, T., Treude, T., Krastel, S., Liebetrau, V., Niemann, H., Bertics, V. J., Dumke, I., Dünnbier, K., Ferré, B., Graves, C., Gross, F., Hissmann, K., Hühnerbach, V., Krause, S., Lieser, K., Schauer, J., & Steinle, L. (2014). Temporal constraints on hydrate-controlled methane seepage off Svalbard. *Science, 343*(6168), 284–287. https://doi.org/10.1126/science.1246298
 
 Bessette, S., Moalic, Y., Gautey, S., Lesongeur, F., Godfroy, A., & Toffin, L. (2017). Relative abundance and diversity of bacterial methanotrophs at the oxic–anoxic interface of the Congo deep-sea fan. *Frontiers in Microbiology, 8*, Article 715. https://doi.org/10.3389/fmicb.2017.00715
+
+Betters, M. J., Cortés, J., & Cordes, E. E. (2024). New species and records of limpets (mollusca, gastropoda) from the Pacific Costa Rica margin. *ZooKeys, 1214*, 281–324. https://doi.org/10.3897/zookeys.1214.128594
 
 Boetius, A., & Wenzhöfer, F. (2013). Seafloor oxygen consumption fuelled by methane from cold seeps. *Nature Geoscience, 6*(9), 725–734. https://doi.org/10.1038/ngeo1926
 
@@ -255,6 +257,8 @@ Schramm, J., Hong, W.-L., ten Hietbrink, S., Szymczycha, B., Knies, J., & Sen, A
 Schroedl, P., Silverstein, M., DiGregorio, D., Blättler, C. L., Loyd, S., Bradbury, H. J., Edwards, R. L., & Marlow, J. (2024). Carbonate chimneys at the highly productive Point Dume methane seep: Fine‐scale mineralogical, geochemical, and microbiological heterogeneity reflects dynamic and long‐lived methane‐metabolizing habitats. *Geobiology, 22*(4), Article e12608. https://doi.org/10.1111/gbi.12608
 
 Seabrook, S., Law, C. S., Thurber, A. R., Ladroit, Y., Cummings, V., Tait, L., Maurice, A., & Hawes, I. (2025). Antarctic seep emergence and discovery in the shallow coastal environment. *Nature Communications, 16*(1), Article 8740. https://doi.org/10.1038/s41467-025-63404-3
+
+Seid, C. A., Hiley, A. S., McCowin, M. F., Carvajal, J. I., Cha, H., Ahyong, S. T., Ashford, O. S., Breedy, O., Eernisse, D. J., Goffredi, S. K., Hendrickx, M. E., Kocot, K. M., Mah, C. L., Miller, A. K., Mongiardino Koch, N., Mooi, R., O'Hara, T. D., Pleijel, F., Stiller, J., … Rouse, G. W. (2025). A faunal inventory of methane seeps on the Pacific margin of Costa Rica. *ZooKeys, 1222*, 1–250. https://doi.org/10.3897/zookeys.1222.134385
 
 Semler, A. C., & Dekas, A. E. (2025). Unexpected scarcity of ANME archaea in hydrocarbon seeps within Monterey Bay. *Biogeosciences, 22*(2), 385–403. https://doi.org/10.5194/bg-22-385-2025
 

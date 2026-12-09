@@ -1,0 +1,339 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1038/s41559-026-03234-8",
+      "slug": "mosaic-phytoplankton-polar-night-overwintering",
+      "title_zh": "MOSAiC 北极极夜浮游植物的越冬策略",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:flow-cytometry",
+        "method:primary-production-assay",
+        "method:metatranscriptomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41559-026-03234-8",
+      "type": [
+        "Drifting upper-ocean field time series with standardized light assays",
+        "上层海洋漂流时间序列与标准光照测定"
+      ],
+      "scope": [
+        "Upper ocean along the central Arctic ice drift; the main cell and incubation comparisons use 20 m or the chlorophyll maximum.",
+        "北冰洋中部海冰漂流路径沿线的上层海洋；主要细胞和培养测定对比使用 20 米层或叶绿素峰值层。"
+      ],
+      "time": [
+        "MOSAiC, Polarstern, October 2019–September 2020.",
+        "MOSAiC 极星号航次，2019 年 10 月至 2020 年 9 月。"
+      ],
+      "design": [
+        "Combined seasonal pigment and cell observations with carbon-fixation assays under reference light and lineage-level transcript comparisons.",
+        "结合季节性光合色素和细胞观测、标准光照下的碳固定测定，以及不同浮游植物类群的转录比较。"
+      ],
+      "use": [
+        "Cite for pelagic phytoplankton persistence through the polar night and for distinguishing winter photosynthetic capacity from actual production in darkness.",
+        "可用于论述极夜期间水柱浮游植物的持续存在，并区分冬季潜在光合能力与黑暗中的实际生产。"
+      ],
+      "limit": [
+        "One drifting expedition confounds part of the seasonal pattern with geography. Neither the illuminated carbon assay nor transcripts establish in situ carbon fixation during darkness. These samples are not solid ice cores.",
+        "单次漂流航次中，部分季节变化与地理变化混杂；光照测定和转录均不能证实黑暗期间的原位碳固定。样本不是固态海冰冰芯。"
+      ],
+      "publisher_supplement": true,
+      "after_discovery_cutoff": true,
+      "first_publication_date": "2026-12-04",
+      "date_evidence_url": "https://www.nature.com/articles/s41559-026-03234-8",
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "findings": [
+        {
+          "id": "midwinter-phototroph-standing-stock",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "The phytoplankton biomass proxy declined at the onset of polar night but stayed relatively stable from early January to March.",
+            "进入极夜后，浮游植物生物量代理指标先下降，1 月上旬至 3 月相对稳定。"
+          ],
+          "basis": [
+            "Upper-ocean chlorophyll and parallel cell observations over the seasonal drift.",
+            "漂流路径上的上层海洋叶绿素和配套细胞观测。"
+          ],
+          "locator": [
+            "Methods, Sampling programme and Chl-a and phaeopigments; Results and discussion, Sustained phototrophic biomass and Reduced loss rates, Figures 1 and 3 and Supplementary Table 1.",
+            "方法：采样计划及叶绿素 a 与脱镁色素；结果与讨论：光合生物量的维持及损失率下降，图 1、图 3 和补充表 1。"
+          ]
+        },
+        {
+          "id": "light-incubation-versus-darkness",
+          "object": "method:primary-production-assay",
+          "evidence": "reported",
+          "statement": [
+            "The seasonal carbon fixation comparison measured potential net production under standardized illumination; it was not a measurement of carbon fixation under the contemporaneous ice or in darkness.",
+            "季节性碳固定对比测量的是标准光照下的潜在净生产量，而非同期冰下或黑暗条件下的原位碳固定量。"
+          ],
+          "basis": [
+            "Radiocarbon uptake assays compared across months under a common light regime with a dark control.",
+            "在统一光照条件下测定各月放射性碳吸收，并设置暗对照。"
+          ],
+          "locator": [
+            "Methods, Net primary production; Results and discussion, Figure 2.",
+            "方法：净初级生产力；结果与讨论：图 2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-026-11359-w",
+      "slug": "stordalen-peat-microbial-states",
+      "title_zh": "斯托达伦泥炭地融冻梯度中的微生物稳态",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:stordalen-mire"
+      ],
+      "habitats": [
+        "habitat:peat",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:genome-resolved-analysis",
+        "method:metatranscriptomics",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41586-026-11359-w",
+      "type": [
+        "Repeated peat cores across permafrost thaw habitats",
+        "多年泥炭取芯对比不同冻土融化生境"
+      ],
+      "scope": [
+        "Stordalen Mire, northern Sweden; frozen palsa, partly thawed bog and fully thawed fen, stratified by soil depth.",
+        "瑞典北部斯托达伦泥炭地；按土层深度比较冻土丘、部分融化的泥炭沼泽和完全融化的矿养沼泽。"
+      ],
+      "time": [
+        "Annual late-July field sampling, 2011–2017.",
+        "2011—2017 年每年 7 月下旬采样。"
+      ],
+      "design": [
+        "Repeated coring across habitats; compared genome-resolved composition and functions with transcription and field geochemistry.",
+        "对不同生境重复取芯，结合转录和现场地球化学，对比基因组解析的群落组成与功能。"
+      ],
+      "use": [
+        "Cite as evidence that within-habitat temporal stability can coexist with distinct microbial states across a thaw gradient.",
+        "可用于说明：融化梯度上不同生境可形成不同微生物状态，而各生境内的组成和功能仍可多年相对稳定。"
+      ],
+      "limit": [
+        "Same-season samples from one mire. Lack of a significant change in encoded functions does not imply unchanged fluxes, universal stability or resilience after future thaw.",
+        "证据来自单一泥炭地的同季采样；编码功能未显著变化，并不表示通量不变、普遍稳定或未来融化后能够恢复。"
+      ],
+      "publisher_supplement": true,
+      "after_discovery_cutoff": true,
+      "first_publication_date": "2026-12-02",
+      "date_evidence_url": "https://www.nature.com/articles/s41586-026-11359-w",
+      "findings": [
+        {
+          "id": "encoded-functions-habitat-depth-stability",
+          "object": "driver:permafrost-thaw",
+          "evidence": "inferred",
+          "statement": [
+            "Within habitat-by-depth strata, the study found no significant temporal shift in encoded functional profiles for 92% of strata; the exception was the 30–39 cm fen layer.",
+            "按生境和深度分层后，92% 的分层中编码功能组成未见显著时间变化；例外为矿养沼泽的 30—39 厘米土层。"
+          ],
+          "basis": [
+            "Community-wide protein clusters and curated C, N and S pathways from the genome-resolved time series.",
+            "多年基因组解析数据中的全群落蛋白簇及人工核查的碳、氮、硫途径。"
+          ],
+          "locator": [
+            "Methods, Core and porewater sampling and Metabolic and functional annotation; Main, Microbiome composition and function resisted change over time, Figures 1f and 2 and Extended Data Figure 5.",
+            "方法：岩芯与孔隙水采样及代谢功能注释；正文：微生物组组成与功能的时间稳定性，图 1f、图 2 及扩展数据图 5。"
+          ]
+        },
+        {
+          "id": "genome-catalog-distinct-from-species-count",
+          "object": "method:genome-resolved-analysis",
+          "evidence": "reported",
+          "statement": [
+            "The authors reconstructed 13,290 metagenome-assembled genomes, grouped into 1,806 species-level taxa; those are distinct counts.",
+            "作者重建 13,290 个宏基因组组装基因组，并归为 1,806 个物种水平分类单元；两者不是同一计数。"
+          ],
+          "basis": [
+            "Study MAG catalog and species-level sequence clustering.",
+            "研究中的 MAG 目录及物种水平序列聚类。"
+          ],
+          "locator": [
+            "Methods, MAG database construction; Main, Microbiome composition and function resisted change over time, Figure 1e.",
+            "方法：MAG 数据库构建；正文：微生物组组成与功能的时间稳定性，图 1e。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s12915-026-02621-8",
+      "slug": "gerlache-bismarck-water-mass-microbial-fingerprints",
+      "title_zh": "南极格拉什—俾斯麦海峡水团的微生物指纹",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-monitoring"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s12915-026-02621-8",
+      "type": [
+        "Hydrographic transect and size-fractionated microbial profiling",
+        "水文断面调查与分级微生物群落分析"
+      ],
+      "scope": [
+        "Thirteen stations along Gerlache–Bismarck Strait, from off Brabant Island to off Anvers Island.",
+        "格拉什—俾斯麦海峡 13 个站位，自布拉班特岛外海至昂韦尔岛外海。"
+      ],
+      "time": [
+        "R/V Karpuj, February 2020.",
+        "Karpuj 号，2020 年 2 月。"
+      ],
+      "design": [
+        "Assigned hydrographic samples to five water-mass classes and used 16S and 18S rRNA amplicons to compare prokaryotes and microbial eukaryotes among size fractions.",
+        "将水样划分为五类水团，利用 16S 和 18S rRNA 扩增子比较不同粒级的原核生物与微型真核生物。"
+      ],
+      "use": [
+        "Cite as a regional example of microbial assemblages adding biological context to physically defined water masses.",
+        "可用于说明在特定海区，微生物群落能为基于水文性质划分的水团提供生物学背景。"
+      ],
+      "limit": [
+        "One austral-summer transect; indicator ASVs depend on the sample set, fractionation and mixing classification. Amplicons do not measure metabolism or establish that an ASV uniquely identifies a water mass elsewhere.",
+        "仅一次南半球夏季断面；指示 ASV 依赖样本集、粒级划分及混合水团判别。扩增子不测代谢，亦不能证明某 ASV 在其他海区能唯一识别水团。"
+      ],
+      "findings": [
+        {
+          "id": "shared-dominants-and-local-indicator-asvs",
+          "object": "habitat:marine-water-column",
+          "evidence": "inferred",
+          "statement": [
+            "Bacteroidota and Proteobacteria were among the abundant groups across the sampled water masses, yet the indicator analysis recovered different lists of sequence variants for each water mass.",
+            "拟杆菌门和变形菌门在所采各水团中均属优势类群，但指示性分析为各水团识别出不同的序列变体名单。"
+          ],
+          "basis": [
+            "Water-mass assignment, size-fractionated amplicon profiles, and variant-level indicator analysis.",
+            "水团判别、分粒级扩增子谱及序列变体水平的指示性分析。"
+          ],
+          "locator": [
+            "Methods, Sampling, Characterization of water masses mixing and DNA extraction, Sequencing and Sequence processing; Results, Microbial fingerprinting of the water masses, Figures 5–7.",
+            "方法：采样、水团混合判别、DNA 提取及测序处理；结果：水团微生物指纹，图 5—7。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00248-026-02717-2",
+      "slug": "kgi-lake-c2020-aerobic-methanotrophy",
+      "title_zh": "乔治王岛 C-2020 湖沉积物中好氧甲烷氧化的温度响应",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:king-george-island"
+      ],
+      "habitats": [
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:stable-isotope-probing",
+        "method:lipid-biomarker-analysis",
+        "method:amplicon-sequencing",
+        "method:laboratory-incubation"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00248-026-02717-2",
+      "type": [
+        "Freshwater sediment isotope-tracing incubation",
+        "淡水沉积物示踪培养试验"
+      ],
+      "scope": [
+        "Lake C-2020, Fildes Peninsula; diver-collected surface sediment from 3 m water depth.",
+        "菲尔德斯半岛 C-2020 湖；潜水员在水深 3 米处采集表层沉积物。"
+      ],
+      "time": [
+        "Sediment collected in February 2020; results evaluated over a laboratory time series.",
+        "2020 年 2 月采集沉积物，随后进行实验室时间序列比较。"
+      ],
+      "design": [
+        "Compared incubations using methane isotope labeling, phospholipid-derived fatty acids and 16S community profiling.",
+        "用甲烷同位素标记、磷脂来源脂肪酸和 16S 群落分析对比培养试验。"
+      ],
+      "use": [
+        "Use as an Antarctic freshwater sediment example of an activity-linked biomarker study, distinct from marine seep and sea-ice communities.",
+        "可作为南极淡水沉积物中以生物标志物关联活动的案例，不与海洋冷泉或海冰群落混用。"
+      ],
+      "limit": [
+        "Incubations originate from one lake and one collection; fatty-acid labeling integrates assimilation and possible transfer, and does not measure an in situ whole-lake methane sink.",
+        "试验材料来自单一湖泊的一次采样；脂肪酸标记综合反映同化及可能的碳转移，不代表原位全湖甲烷汇。"
+      ],
+      "processes": [
+        "process:aerobic-methane-oxidation"
+      ],
+      "findings": [
+        {
+          "id": "aerobic-methane-assimilation-lake-sediment",
+          "object": "process:aerobic-methane-oxidation",
+          "evidence": "reported",
+          "statement": [
+            "Multiple fatty-acid markers incorporated methane-derived carbon under both tested temperatures; 16S profiles identified candidate organisms but did not directly assign isotope uptake to individual taxa.",
+            "两种试验温度下，多个脂肪酸标志物均掺入甲烷来源的碳；16S 数据识别候选类群，但不直接将同位素摄取归属于单一分类单元。"
+          ],
+          "basis": [
+            "Labeled-versus-unlabeled methane treatments and compound-specific isotope analysis, interpreted separately from 16S profiles.",
+            "比较标记与未标记甲烷处理，并做化合物特异性同位素分析；与 16S 群落结果分开解读。"
+          ],
+          "locator": [
+            "Materials and Methods, PLFA-SIP Assay and Compound-Specific Isotope Analysis; Results, Isotope Analysis of PLFA Biomarkers and Phylogeny and Taxonomic Affiliation, Figures 2 and 5.",
+            "材料与方法：磷脂脂肪酸稳定同位素探针及化合物特异性同位素分析；结果：磷脂脂肪酸标志物同位素分析和系统发育定位，图 2 和图 5。"
+          ]
+        }
+      ]
+    }
+  ]
+}

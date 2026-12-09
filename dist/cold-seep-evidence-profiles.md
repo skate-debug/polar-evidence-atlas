@@ -2034,17 +2034,17 @@ Evidence locator / 证据位置：Abstract: kinetic experiments and the Site F f
 
 Yao, G., Wu, Y., Ren, M., Guo, X., Zhang, H., Tian, H., Xu, H., & He, M. (2026). Rapid post-recovery changes in the gill holobiont of the deep-sea mussel *Gigantidas haimaensis* during short-term ex situ maintenance. *Biology, 15*(15), Article 1305. https://doi.org/10.3390/biology15151305
 
-**Design / 研究设计**: Pair 16S amplicons and RNA-seq to track gill bacteria and host transcription during recovery.
+**Design / 研究设计**: Matched gill 16S amplicon profiles and host RNA-seq across short-term shipboard holding time points.
 
-结合 16S 扩增子与 RNA-seq，跟踪回收后鳃细菌和宿主转录变化。
+对比短时船上暂养各时间点同一鳃样的 16S 扩增子谱和宿主 RNA 测序。
 
-**Sampling scope / 采样范围**: Gigantidas haimaensis from Haima, maintained at atmospheric pressure.
+**Sampling scope / 采样范围**: Haima seep Gigantidas haimaensis gills; mussels recovered from approximately 1,400 m during Haiyang 6 cruise HYDZ6-202005.
 
-海马冷泉 Gigantidas haimaensis，在常压条件下暂养。
+海洋六号 HYDZ6-202005 航次在海马冷泉约 1,400 米水深回收的 Gigantidas haimaensis 鳃样。
 
-**Time / 时间**: Gill samples at 0, 3 and 9 hours after collection.
+**Time / 时间**: Three animals per time point at 0, 3 and 9 h after retrieval; time zero was the shipboard baseline, not the seafloor.
 
-采集后 0、3 和 9 小时取鳃样品。
+回收后 0、3、9 小时各取三个个体；零时是船上基线，不是海底原位。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Host transcriptomics; Laboratory incubation
 
@@ -2054,21 +2054,21 @@ Yao, G., Wu, Y., Ren, M., Guo, X., Zhang, H., Tian, H., Xu, H., & He, M. (2026).
 
 鳃细菌群落组成；宿主转录变化
 
-**Findings / 发现**: Methyloprofundus remained dominant while host transcription changed rapidly; exploratory microbiome–gene associations did not survive false-discovery-rate correction.
+**Findings / 发现**: Methyloprofundus represented 96.3%, 97.8% and 94.3% of relative abundance at 0, 3 and 9 h, respectively. Host transcription changed most at 3 h; no microbiome–transcript gene association survived multiple-test correction.
 
-Methyloprofundus 始终占优势，宿主转录却迅速变化；探索性的菌群–基因关联未通过错误发现率校正。
+回收后 0、3 和 9 小时，Methyloprofundus 相对丰度分别为 96.3%、97.8% 和 94.3%；宿主转录在 3 小时变化最大；微生物组与单基因转录相关未通过多重检验校正。
 
-**Citation limits / 引用边界**: Decompression, nutrition and handling covary; the small recovery series cannot identify their separate causal effects.
+**Citation limits / 引用边界**: A small shipboard time series with no in situ gill baseline or independent manipulation of stressors. Relative abundance cannot show absolute cell loss or growth. The cruise also supplies the companion muscle transcriptome study.
 
-减压、营养与操作影响同时变化；短期回收序列不能区分各因素的因果效应。
+小样本船上时间序列，无海底原位鳃基线，也未独立操纵胁迫因素；相对丰度不反映绝对细胞增减。该航次也是相关肌肉转录组研究的来源。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods §§2.1–2.6; Results §§3.2, 3.4 and 3.7–3.8, including Figure 2A; Discussion §4.3.
 
-摘要：研究设计与主要结果。
+材料与方法第 2.1—2.6 节；结果第 3.2、3.4、3.7—3.8 节及图 2A；讨论第 4.3 节。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/42589172) · `src:scs-mussel-recovery-hours`
+[Inspected source / 核查来源](https://www.mdpi.com/2079-7737/15/15/1305) · `src:scs-mussel-recovery-hours`
 
 ## Rapid de novo assembly of animal-microbe biofilter to mitigate seabed methane leakage
 
@@ -4452,6 +4452,48 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.jseaes.2024.106454) · `src:scs-haima-dic-flux`
 
+## Quaternary gas hydrate dissociation promotes the formation of Shenhu Canyon Group in the South China Sea
+
+神狐峡谷群第四纪水合物稳定带与古渗漏
+
+Pan, H., Xie, H., Zhao, Z., Liu, J., Jiang, G., Li, R., Li, Y., Lee, E. Y., & Yan, W. (2025). Quaternary gas hydrate dissociation promotes the formation of Shenhu canyon group in the South China Sea. *Frontiers in Marine Science, 12*, Article 1530207. https://doi.org/10.3389/fmars.2025.1530207
+
+**Design / 研究设计**: Interpreted multichannel seismic profiles and well data, then modeled hydrate stability under reconstructed bottom temperature and sea level.
+
+解释多道地震剖面和井资料，并根据重建的底层水温与海平面模拟水合物稳定性。
+
+**Sampling scope / 采样范围**: Shenhu Canyon Group and adjacent Baiyun and Liwan settings of the northern South China Sea.
+
+南海北部神狐峡谷群及邻近白云与荔湾区域。
+
+**Time / 时间**: 2009–2010 seismic acquisition and modeled changes over the past 2.5 million years.
+
+2009—2010 年地震资料采集；模拟过去 250 万年的变化。
+
+**Methods / 方法**: Seismic reflection profiling
+
+反射地震剖面探测
+
+**Measured or derived / 测量或推导指标**: Seismic features, well control and model-based gas hydrate stability-zone reconstructions.
+
+地震构造、井约束及基于模型的气体水合物稳定带重建。
+
+**Findings / 发现**: The authors interpreted buried pockmarks and gas chimneys near paleo-canyons, and used modeled thinning of the hydrate stability zone to propose episodes of methane release preceding canyon development.
+
+作者解释了古峡谷附近的埋藏麻坑及气烟囱，并依据模拟中水合物稳定带变薄的时段，提出峡谷发育前可能发生过甲烷释放。
+
+**Citation limits / 引用边界**: The proposed canyon-formation pathway is based on seismic associations and model assumptions, not a directly dated series of fluid discharges or direct evidence of present activity.
+
+峡谷形成路径基于地震关联和模型假设，并非经直接定年的流体排放事件序列，也不直接说明现今活动。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Data and methods §§3.1–3.2; Results §§4.2–4.3 and Figures 8–10; Discussion §5.3 and Figure 12.
+
+数据与方法第 3.1—3.2 节；结果第 4.2—4.3 节及图 8—10；讨论第 5.3 节及图 12。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1530207/full) · `src:fl-shenhu-quaternary-canyons-hydrate-stability`
+
 ## Sediment depth impacts microbial community structure in methane seepage regions
 
 海马深岩芯甲烷渗漏层的群落垂向分化
@@ -4544,17 +4586,17 @@ Data accessions / 数据登录号：PRJNA1131966, PRJNA1133151
 
 Sun, L., Liu, X., Zhou, L., Wang, H., Lian, C., Zhong, Z., Wang, M., Chen, H., & Li, C. (2025). Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights. *Communications Biology, 8*(1), Article 46. https://doi.org/10.1038/s42003-024-07382-0
 
-**Design / 研究设计**: Compare host transcriptomes and associated microbiomes during exposure to seep conditions.
+**Design / 研究设计**: Compared host gill RNA across exposures and compared gill-associated metagenomes of long-term and control groups with published datasets.
 
-比较冷泉暴露期间宿主转录组与相关微生物群落。
+对比不同暴露组的鳃转录组，并结合公开数据比较长期处理组和对照组鳃关联宏基因组。
 
-**Sampling scope / 采样范围**: Mytilus galloprovincialis transferred to Site F cold seep.
+**Sampling scope / 采样范围**: Shallow-water Mytilus galloprovincialis transplanted to 1,119 m at Site F and fixed on site.
 
-移入 F 站位冷泉的 Mytilus galloprovincialis。
+将浅海贻贝 Mytilus galloprovincialis 移至 F 站水深 1,119 米处并在站点固定。
 
-**Time / 时间**: Ten-day deep-sea exposure.
+**Time / 时间**: Mussels collected in May 2021; Site F exposures of 6 hours or 10 days, with an onboard control.
 
-十天深海暴露。
+2021 年 5 月采集贻贝；F 站暴露 6 小时或 10 天，并设船上对照。
 
 **Methods / 方法**: In situ transplant experiment; Host transcriptomics; Shotgun metagenomics
 
@@ -4564,21 +4606,21 @@ Sun, L., Liu, X., Zhou, L., Wang, H., Lian, C., Zhong, Z., Wang, M., Chen, H., &
 
 宿主转录与微生物组成
 
-**Findings / 发现**: Exposed mussels acquired a microbiome richer in methanotrophs alongside host stress, immune and metabolic transcriptional changes.
+**Findings / 发现**: Ten-day animals separated in transcript profiles from six-hour and onboard groups. Their gill metagenomes were heterogeneous but enriched in sequences assigned to a native deep-sea mussel-associated methanotroph.
 
-暴露贻贝的菌群中甲烷氧化菌增多，同时出现宿主胁迫、免疫与代谢转录变化。
+10 天组的转录图谱与 6 小时组及船上对照分离；10 天组的鳃宏基因组较异质，但富集归入深海原生贻贝关联甲烷氧化菌的序列。
 
-**Citation limits / 引用边界**: Short exposure and host–microbe correlations do not demonstrate evolutionary adaptation or a stable nutritional symbiosis.
+**Citation limits / 引用边界**: Seep exposure combines pressure and other conditions. Gill association does not demonstrate intracellular colonization, nutrition transfer or evolutionary adaptation.
 
-短期暴露及宿主–微生物相关性不能证明进化适应或稳定的营养共生。
+冷泉暴露同时改变压力及其他条件；鳃关联不证明细胞内定殖、营养转移或进化适应。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods, Samples Collection and metagenomic analyses; Results, Figures 1 and 5, including taxon-level abundance and gill-community dissimilarity.
 
-摘要：研究设计与主要结果。
+方法：样品采集及宏基因组分析；结果：图 1 和图 5，包括分类单元丰度及鳃群落差异。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/39806046) · `src:scs-shallow-mussel-seep-transplant`
+[Inspected source / 核查来源](https://www.nature.com/articles/s42003-024-07382-0) · `src:scs-shallow-mussel-seep-transplant`
 
 ## Specificity of benthic invertebrate gill-associated microbiome contributes to host fitness to localized heterogeneous environment in the cold seep
 
@@ -5268,17 +5310,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung, E. L.-H., Liu, D., & Yan, W. (2024). Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing. *mSphere, 9*(12), Article e00770-24. https://doi.org/10.1128/msphere.00770-24
 
-**Design / 研究设计**: Compare PacBio full-length and Illumina short-read 16S profiles on sediment samples.
+**Design / 研究设计**: Compared bacterial diversity inferred from full-length PacBio and partial-region Illumina 16S amplicons on subsamples of the same core.
 
-对沉积物样品比较 PacBio 全长与 Illumina 短读长 16S 分析。
+在同一岩芯子样上对比 PacBio 全长与 Illumina 部分区域的 16S 扩增子推断的细菌多样性。
 
-**Sampling scope / 采样范围**: Surface sediment core from the Shenhu cold-seep area off the Pearl River Estuary.
+**Sampling scope / 采样范围**: Shenhu Station Z8, water depth 1,547 m; roughly the upper 10 cm of one sediment core, resolved in 1 cm increments.
 
-珠江口外神狐冷泉区域表层沉积物岩芯。
+神狐 Z8 站，水深 1,547 米；一个沉积物岩芯的表层约 10 厘米，按 1 厘米间隔分析。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Tan Kah Kee cruise, summer 2022.
 
-所核查摘要未说明采样日期。
+嘉庚号 2022 年夏季航次。
 
 **Methods / 方法**: Marker-gene amplicon sequencing
 
@@ -5288,21 +5330,21 @@ Gao, J., Wang, Z., Deng, W., Sa, B., Chen, X., Cai, R., Yan, Y., Jiao, N., Leung
 
 分类率与多样性指标
 
-**Findings / 发现**: PacBio profiles yielded more classified taxa, especially at species level, and resolved additional fine-scale community differences.
+**Findings / 发现**: The full-length assay assigned a greater fraction of units at species level and captured a stronger association between composition and depth (PERMANOVA R² = .477 versus .339 for short reads) in this core.
 
-PacBio 分析获得更多可分类类群，种水平尤为明显，并分辨出更多细尺度群落差异。
+在该岩芯中，全长测序在物种水平鉴定的序列单元比例较高，群落组成与深度关联也更强（PERMANOVA R² 为 .477，短读长为 .339）。
 
-**Citation limits / 引用边界**: Database, primer and pipeline choices affect platform comparisons; improved marker resolution does not provide metabolic or strain-level validation.
+**Citation limits / 引用边界**: Read length, primer target, and platform differ together; one core cannot establish general superiority or seep–background community differences. Archaeal reads were removed from the analysis.
 
-数据库、引物与流程选择影响平台比较；标记分辨率提高不能替代代谢或菌株水平验证。
+读长、引物目标区及平台同时不同；单一岩芯不能证明方法普遍更优，也不能判断冷泉与背景群落差异；分析剔除了古菌读段。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Sample collection; DNA extraction, PCR amplification, and sequencing; Data processing and analysis; main results, Figures 1–2.
 
-摘要：研究设计与主要结果。
+样品采集；DNA 提取、扩增与测序；数据处理与分析；正文结果，图 1—2。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/39530673) · `src:scs-pacbio-shortread-sediment-comparison`
+[Inspected source / 核查来源](https://journals.asm.org/doi/full/10.1128/msphere.00770-24) · `src:scs-pacbio-shortread-sediment-comparison`
 
 ## In Situ High-Precision Measurement of Deep-Sea Dissolved Methane by Quartz-Enhanced Photoacoustic and Light-Induced Thermoelastic Spectroscopy
 
@@ -7140,17 +7182,17 @@ REMIRGE 揭示冷泉功能基因的细尺度系统发育多样性
 
 Wang, D., Li, J., Su, L., Shen, W., Feng, K., Peng, X., Wang, Z., Zhao, B., Zhang, Z., Zhang, Z., Yergeau, É., & Deng, Y. (2023). Phylogenetic diversity of functional genes in deep-sea cold seeps: A novel perspective on metagenomics. *Microbiome, 11*(1), Article 276. https://doi.org/10.1186/s40168-023-01723-7
 
-**Design / 研究设计**: Reconstruct full-length functional genes from shotgun reads with REMIRGE and compare phylogenetic clusters.
+**Design / 研究设计**: Compared functional-gene sequence clusters across four 6 cm intervals, an adjacent control core and published seep datasets.
 
-利用 REMIRGE 从宏基因组读段重建全长功能基因，比较系统发育簇。
+跨四个 6 厘米深度区间、相邻对照岩芯和公开冷泉数据比较功能基因序列簇。
 
-**Sampling scope / 采样范围**: Five seep sites and a non-seep comparison, including centimeter-scale Haima profiles.
+**Sampling scope / 采样范围**: Five cold-seep datasets including 24 cm paired Haima cores from an active seep and nearby non-seep sediment (about 6.73 m away).
 
-五个冷泉与一个非冷泉对照，包括海马厘米尺度剖面。
+五个冷泉数据集，包括海马渗漏处及约 6.73 米外非渗漏沉积物的成对 24 厘米岩芯。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: New Haima pair collected in 2019; other sites used prior metagenomic data.
 
-所核查摘要未说明采样日期。
+海马成对岩芯于 2019 年采集，其余站位复用既有宏基因组数据。
 
 **Methods / 方法**: Shotgun metagenomics; Phylogenetic analysis
 
@@ -7160,21 +7202,21 @@ Wang, D., Li, J., Su, L., Shen, W., Feng, K., Peng, X., Wang, Z., Zhao, B., Zhan
 
 功能基因序列簇；基因多样性的深度变化
 
-**Findings / 发现**: Methane-, sulfur- and nitrogen-related gene clusters differed among sites and sediment depths, revealing variation obscured by conventional functional summaries.
+**Findings / 发现**: At Haima, bulk abundances for many functional genes showed little depth separation, but phylogenetic clusters showed stratification for most AOM-associated genes and for nifH.
 
-甲烷、硫和氮相关基因簇随站位及沉积深度变化，揭示常规功能汇总难以分辨的差异。
+在海马，多项功能基因总体丰度的深度差异不显著，但多数厌氧甲烷氧化相关基因和 nifH 的系统发育序列簇可分辨分层结构。
 
-**Citation limits / 引用边界**: Gene phylogeny improves potential-function resolution but correlated clusters do not prove metabolic coupling or flux.
+**Citation limits / 引用边界**: Subsamples of one core are not independent seep replicates. Gene clusters describe potential and do not establish metabolic coupling or flux.
 
-基因系统发育提高潜在功能分辨率，但相关基因簇不能证明代谢耦合或通量。
+同一岩芯的子样并非独立冷泉重复；基因簇反映潜势，不证明代谢耦合或通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Experimental design; Results, Geographically different and Divergent functional genes, Figures 2 and 4–5 and Data S2–S3.
 
-摘要：研究设计与主要结果。
+材料与方法：实验设计；结果：功能基因地理与深度差异，图 2、4—5 与补充数据 S2—S3。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/38102689) · `src:scs-remirge-functional-phylogeny`
+[Inspected source / 核查来源](https://link.springer.com/article/10.1186/s40168-023-01723-7) · `src:scs-remirge-functional-phylogeny`
 
 ## Pulsed turbidite and methane seep records in the north western South China Sea since the last glacial maximum
 
@@ -8384,9 +8426,9 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Zhang, H., Yao, G., & He, M. (2022). Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 828. https://doi.org/10.1186/s12864-022-09064-9
 
-**Design / 研究设计**: Compare muscle RNA-seq profiles and stress/immune/metabolic pathway enrichment.
+**Design / 研究设计**: Compared muscle RNA from two seafloor-fixed animals and three specimens per post-recovery time point; not gill microbiome sequencing.
 
-比较肌肉 RNA-seq 组成及胁迫／免疫／代谢途径富集。
+比较两只海底原位固定个体与回收后各时间点三只个体的肌肉 RNA；未进行鳃微生物组测序。
 
 **Sampling scope / 采样范围**: Gigantidas haimaensis muscle from Haima, comparing in situ and laboratory samples.
 
@@ -8404,21 +8446,21 @@ Zhang, H., Yao, G., & He, M. (2022). Transcriptome analysis of gene expression p
 
 宿主肌肉差异表达
 
-**Findings / 发现**: Recovery was accompanied by extensive host transcriptional differences, including protein-processing and metabolic pathways.
+**Findings / 发现**: The first surface-sampled group showed 5,460 differentially expressed genes compared with the seafloor-fixed group; post-recovery profiles separated from the in situ group.
 
-回收伴随广泛宿主转录差异，涉及蛋白加工与代谢途径。
+首批到达海面时采样的个体与海底原位固定组之间检测到 5,460 个差异表达基因；回收后图谱与原位组分离。
 
-**Citation limits / 引用边界**: Muscle transcriptomes do not measure gill symbiont activity; handling, pressure and nutrition changes cannot be separated from this series.
+**Citation limits / 引用边界**: A single ascent and holding sequence changes several factors at once. Muscle transcription cannot identify a gill microbiome change or isolate a recovery stressor.
 
-肌肉转录组不测量鳃共生菌活性；该序列不能区分操作、压力与营养变化。
+单次上浮和暂养同时改变多项条件；肌肉转录无法识别鳃微生物组变化，也不能分离单一回收胁迫。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Material and methods, Material collection and Identification of differentially expressed genes; Results, Differential expression analysis and GO term enrichment analysis, Figure 2 and Supplementary Figure S5.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集及差异基因鉴定；结果：差异表达与 GO 富集，图 2 和补充图 S5。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/36517756) · `src:scs-mussel-muscle-recovery-transcripts`
+[Inspected source / 核查来源](https://link.springer.com/article/10.1186/s12864-022-09064-9) · `src:scs-mussel-muscle-recovery-transcripts`
 
 ## Two New Species of Cyphocaris (Amphipoda, Amphilochidea, Cyphocarididae) From Water Columns Above a Methane Seep in the South China Sea
 

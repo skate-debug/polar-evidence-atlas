@@ -53,6 +53,24 @@
       }
     },
     {
+      "@id": "region:stordalen-mire",
+      "@type": "pkg:Region",
+      "rdfs:label": "Stordalen Mire",
+      "schema:description": "Northern Swedish peatland with discontinuous permafrost and adjacent palsa, bog and fen habitats along a thaw gradient.",
+      "skos:broader": {
+        "@id": "pole:arctic"
+      }
+    },
+    {
+      "@id": "region:chukchi-borderland",
+      "@type": "pkg:Region",
+      "rdfs:label": "Chukchi Borderland",
+      "schema:description": "Plateaus and ridges north of the Chukchi shelf in the western Arctic Ocean, crossed by subsurface pathways of Pacific-origin water.",
+      "skos:broader": {
+        "@id": "region:arctic-ocean"
+      }
+    },
+    {
       "@id": "region:fram-strait",
       "@type": "pkg:Region",
       "rdfs:label": "Fram Strait",
@@ -1143,6 +1161,12 @@
       "@type": "pkg:Method",
       "rdfs:label": "Remote sensing",
       "schema:description": "Satellite or airborne observation of surface properties."
+    },
+    {
+      "@id": "method:seismic-reflection-profiling",
+      "@type": "pkg:Method",
+      "rdfs:label": "Seismic reflection profiling",
+      "schema:description": "Imaging sedimentary and crustal interfaces from reflected acoustic waves, including potential fluid conduits and buried seafloor features."
     },
     {
       "@id": "method:ocean-biogeochemical-model",
@@ -3446,14 +3470,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.marenvres.2026.108410"
     },
     {
-      "@id": "src:scs-mussel-recovery-hours",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Rapid Post-Recovery Changes in the Gill Holobiont of the Deep-Sea Mussel Gigantidas haimaensis During Short-Term Ex Situ Maintenance",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.3390/biology15151305",
-      "schema:sameAs": "https://doi.org/10.3390/biology15151305"
-    },
-    {
       "@id": "src:scs-pressure-hydrocarbon-consortia",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Hydrostatic pressure drives metabolic strategies for anaerobic hydrocarbon degradation in cold seep sediments: from autonomy to syntrophic cooperation revealed by metagenomics",
@@ -3590,14 +3606,6 @@
       "schema:sameAs": "https://doi.org/10.1021/acs.est.4c12940"
     },
     {
-      "@id": "src:scs-shallow-mussel-seep-transplant",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.1038/s42003-024-07382-0",
-      "schema:sameAs": "https://doi.org/10.1038/s42003-024-07382-0"
-    },
-    {
       "@id": "src:scs-haima-microplastic-community-response",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Effects of Different Types of Microplastics on Cold Seep Microbial Diversity and Function",
@@ -3638,14 +3646,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.jhazmat.2024.136572"
     },
     {
-      "@id": "src:scs-pacbio-shortread-sediment-comparison",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.1128/msphere.00770-24",
-      "schema:sameAs": "https://doi.org/10.1128/msphere.00770-24"
-    },
-    {
       "@id": "src:scs-haima-dom-water-enrichment",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Insights into prokaryotic communities and their potential functions in biogeochemical cycles in cold seep",
@@ -3668,14 +3668,6 @@
       "schema:datePublished": 2024,
       "schema:identifier": "10.1099/ijsem.0.006256",
       "schema:sameAs": "https://doi.org/10.1099/ijsem.0.006256"
-    },
-    {
-      "@id": "src:scs-remirge-functional-phylogeny",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Phylogenetic diversity of functional genes in deep-sea cold seeps: a novel perspective on metagenomics",
-      "schema:datePublished": 2023,
-      "schema:identifier": "10.1186/s40168-023-01723-7",
-      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01723-7"
     },
     {
       "@id": "src:scs-abyssisolibacter-m8s5",
@@ -4254,14 +4246,6 @@
       "schema:sameAs": "https://doi.org/10.1029/2022jc019194"
     },
     {
-      "@id": "src:scs-mussel-muscle-recovery-transcripts",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.1186/s12864-022-09064-9",
-      "schema:sameAs": "https://doi.org/10.1186/s12864-022-09064-9"
-    },
-    {
       "@id": "src:scs-dongsha-phytoplankton-drilling",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Characteristics of phytoplankton communities and their biomass variation in a gas hydrate drilling area in the northern South China Sea",
@@ -4678,14 +4662,6 @@
       "schema:sameAs": "https://doi.org/10.1038/ncomms15745"
     },
     {
-      "@id": "src:gcs-svalbard-isostatic-hydrate",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Gas hydrate dissociation off Svalbard induced by isostatic rebound rather than global warming",
-      "schema:datePublished": 2018,
-      "schema:identifier": "10.1038/s41467-017-02550-9",
-      "schema:sameAs": "https://doi.org/10.1038/s41467-017-02550-9"
-    },
-    {
       "@id": "src:gcs-svalbard-cold-season-seepage",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Reduced methane seepage from Arctic sediments during cold bottom-water conditions",
@@ -5036,22 +5012,6 @@
       "schema:datePublished": 2025,
       "schema:identifier": "10.3389/fmars.2025.1497616",
       "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1497616"
-    },
-    {
-      "@id": "src:gcs-molloy-hydrate-mounds",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.1038/s41467-025-67165-x",
-      "schema:sameAs": "https://doi.org/10.1038/s41467-025-67165-x"
-    },
-    {
-      "@id": "src:gcs-borealis-mud-volcano",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.1038/s41467-024-55712-x",
-      "schema:sameAs": "https://doi.org/10.1038/s41467-024-55712-x"
     },
     {
       "@id": "src:gcs-hornsund-shallow-seep-fauna",
@@ -8150,6 +8110,174 @@
       "schema:sameAs": "https://doi.org/10.1111/jeu.70115"
     },
     {
+      "@id": "src:scs-mussel-recovery-hours",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rapid Post-Recovery Changes in the Gill Holobiont of the Deep-Sea Mussel Gigantidas haimaensis During Short-Term Ex Situ Maintenance",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/biology15151305",
+      "schema:sameAs": "https://doi.org/10.3390/biology15151305"
+    },
+    {
+      "@id": "src:scs-shallow-mussel-seep-transplant",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s42003-024-07382-0",
+      "schema:sameAs": "https://doi.org/10.1038/s42003-024-07382-0"
+    },
+    {
+      "@id": "src:scs-pacbio-shortread-sediment-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1128/msphere.00770-24",
+      "schema:sameAs": "https://doi.org/10.1128/msphere.00770-24"
+    },
+    {
+      "@id": "src:scs-remirge-functional-phylogeny",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phylogenetic diversity of functional genes in deep-sea cold seeps: a novel perspective on metagenomics",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40168-023-01723-7",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01723-7"
+    },
+    {
+      "@id": "src:scs-mussel-muscle-recovery-transcripts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1186/s12864-022-09064-9",
+      "schema:sameAs": "https://doi.org/10.1186/s12864-022-09064-9"
+    },
+    {
+      "@id": "src:gcs-svalbard-isostatic-hydrate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gas hydrate dissociation off Svalbard induced by isostatic rebound rather than global warming",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-017-02550-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-017-02550-9"
+    },
+    {
+      "@id": "src:gcs-molloy-hydrate-mounds",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-67165-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-67165-x"
+    },
+    {
+      "@id": "src:gcs-borealis-mud-volcano",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-024-55712-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-55712-x"
+    },
+    {
+      "@id": "src:fl-bipolar-aquatic-giant-virus-data-catalog",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41597-026-08932-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-026-08932-3"
+    },
+    {
+      "@id": "src:fl-svalbard-glacial-river-methane-sources",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Subglacial geology and thermal conditions regulate methane emissions from Svalbard glaciers",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-77190-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-77190-z"
+    },
+    {
+      "@id": "src:fl-costa-rica-methane-seep-morphospecies-inventory",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A faunal inventory of methane seeps on the Pacific margin of Costa Rica",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3897/zookeys.1222.134385",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1222.134385"
+    },
+    {
+      "@id": "src:fl-costa-rica-seep-limpet-vouchers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3897/zookeys.1214.128594",
+      "schema:sameAs": "https://doi.org/10.3897/zookeys.1214.128594"
+    },
+    {
+      "@id": "src:fl-shenhu-quaternary-canyons-hydrate-stability",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Quaternary gas hydrate dissociation promotes the formation of Shenhu Canyon Group in the South China Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2025.1530207",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1530207"
+    },
+    {
+      "@id": "src:fl-dry-valleys-lithobiont-dew-frost-potential",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Dew and frost do not serve as water sources for rock-dwelling organisms in the Dry Valleys of Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s00425-026-05011-0",
+      "schema:sameAs": "https://doi.org/10.1007/s00425-026-05011-0"
+    },
+    {
+      "@id": "src:fl-martel-inlet-snow-bacterial-biogeography",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Disentangling bacterial diversity and biogeography in snow-covered regions",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s11274-026-04918-w",
+      "schema:sameAs": "https://doi.org/10.1007/s11274-026-04918-w"
+    },
+    {
+      "@id": "src:fl-concordia-snow-and-ice-interannual-16s",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Interannual Bacterial Diversity Variability in Antarctic Snow/Ice Samples in the Vicinity of Concordia Station",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/life16040596",
+      "schema:sameAs": "https://doi.org/10.3390/life16040596"
+    },
+    {
+      "@id": "src:fl-mirai-chukchi-borderland-pacific-water-heat",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Subsurface warming associated with Pacific Summer Water transport toward the Chukchi Borderland in the Arctic Ocean",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41598-024-81994-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-024-81994-8"
+    },
+    {
+      "@id": "src:fl-mosaic-phytoplankton-polar-night-overwintering",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phytoplankton overwintering strategies in the central Arctic Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41559-026-03234-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41559-026-03234-8"
+    },
+    {
+      "@id": "src:fl-stordalen-peat-microbial-states",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Stable microbial states in an unstable Arctic landscape",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41586-026-11359-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41586-026-11359-w"
+    },
+    {
+      "@id": "src:fl-gerlache-bismarck-water-mass-microbial-fingerprints",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial fingerprinting of marine water masses in an Antarctic and hydrographically complex area",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s12915-026-02621-8",
+      "schema:sameAs": "https://doi.org/10.1186/s12915-026-02621-8"
+    },
+    {
+      "@id": "src:fl-kgi-lake-c2020-aerobic-methanotrophy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Temperature Response of Aerobic Methane-Oxidizing Bacteria in Lake Sediments from King George Island, Maritime Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s00248-026-02717-2",
+      "schema:sameAs": "https://doi.org/10.1007/s00248-026-02717-2"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -10309,23 +10437,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-mussel-recovery-hours",
-      "@type": "pkg:Claim",
-      "schema:text": "Methyloprofundus remained dominant while host transcription changed rapidly; exploratory microbiome–gene associations did not survive false-discovery-rate correction.",
-      "pkg:subject": {
-        "@id": "src:scs-mussel-recovery-hours"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-mussel-recovery-hours"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-pressure-hydrocarbon-consortia",
       "@type": "pkg:Claim",
       "schema:text": "Higher pressure suppressed naphthalene degradation and changed dominant taxa; incomplete pathways in high-pressure Sulfitobacter MAGs suggested metabolic dependence on partner organisms.",
@@ -10615,23 +10726,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-shallow-mussel-seep-transplant",
-      "@type": "pkg:Claim",
-      "schema:text": "Exposed mussels acquired a microbiome richer in methanotrophs alongside host stress, immune and metabolic transcriptional changes.",
-      "pkg:subject": {
-        "@id": "src:scs-shallow-mussel-seep-transplant"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-shallow-mussel-seep-transplant"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-haima-microplastic-community-response",
       "@type": "pkg:Claim",
       "schema:text": "Culture time and original habitat shaped plastic-associated communities, whose inferred network structure and nitrogen/methane functions differed from environmental communities.",
@@ -10717,23 +10811,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-pacbio-shortread-sediment-comparison",
-      "@type": "pkg:Claim",
-      "schema:text": "PacBio profiles yielded more classified taxa, especially at species level, and resolved additional fine-scale community differences.",
-      "pkg:subject": {
-        "@id": "src:scs-pacbio-shortread-sediment-comparison"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "method:amplicon-sequencing"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-pacbio-shortread-sediment-comparison"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-haima-dom-water-enrichment",
       "@type": "pkg:Claim",
       "schema:text": "Bottom-water communities more closely resembled other water layers than sediments; different organic nutrient additions enriched different bacterial orders.",
@@ -10782,23 +10859,6 @@
         "@id": "src:scs-fontisubflavum-water-isolate"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-remirge-functional-phylogeny",
-      "@type": "pkg:Claim",
-      "schema:text": "Methane-, sulfur- and nitrogen-related gene clusters differed among sites and sediment depths, revealing variation obscured by conventional functional summaries.",
-      "pkg:subject": {
-        "@id": "src:scs-remirge-functional-phylogeny"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "method:shotgun-metagenomics"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-remirge-functional-phylogeny"
-      },
-      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     },
     {
@@ -12026,23 +12086,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-mussel-muscle-recovery-transcripts",
-      "@type": "pkg:Claim",
-      "schema:text": "Recovery was accompanied by extensive host transcriptional differences, including protein-processing and metabolic pathways.",
-      "pkg:subject": {
-        "@id": "src:scs-mussel-muscle-recovery-transcripts"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "method:host-transcriptomics"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-mussel-muscle-recovery-transcripts"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-dongsha-phytoplankton-drilling",
       "@type": "pkg:Claim",
       "schema:text": "Phosphate/chlorophyll increased between surveys while phytoplankton abundance did not change significantly; methane showed no significant direct association in the reported analysis.",
@@ -12927,23 +12970,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-svalbard-isostatic-hydrate",
-      "@type": "pkg:Claim",
-      "schema:text": "Modeled freshening begins near 8 ka BP, when isostatic uplift outpaced eustatic sea-level rise, and the resulting hydrate-derived methane fluxes are smaller than present seepage.",
-      "pkg:subject": {
-        "@id": "src:gcs-svalbard-isostatic-hydrate"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-svalbard-isostatic-hydrate"
-      },
-      "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-svalbard-cold-season-seepage",
       "@type": "pkg:Claim",
       "schema:text": "Seepage was substantially weaker under cold May 2016 bottom water, with about a 43% reduction in seep count and methane release rate relative to warmer August 2012 conditions.",
@@ -13689,40 +13715,6 @@
         "@id": "src:gcs-esas-methane-acidification"
       },
       "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-molloy-hydrate-mounds",
-      "@type": "pkg:Claim",
-      "schema:text": "Hydrate mounds with seep fauna were found at 3,640 m. Bubbles rose to within 300 m of the surface, hydrates contained thermogenic gas, and family-level fauna resembled deep Arctic vents more than shallower nearby seeps.",
-      "pkg:subject": {
-        "@id": "src:gcs-molloy-hydrate-mounds"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-molloy-hydrate-mounds"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-borealis-mud-volcano",
-      "@type": "pkg:Claim",
-      "schema:text": "A gryphon released warm 11.5°C Neogene sediment and methane-rich fluid. Irregular carbonates sheltered sessile fauna from trawling and may serve as nursery habitat for threatened fishes.",
-      "pkg:subject": {
-        "@id": "src:gcs-borealis-mud-volcano"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-carbonate"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-borealis-mud-volcano"
-      },
-      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     },
     {
@@ -21167,6 +21159,397 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-pacific-seep-vent-shrimp-ciliates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-mussel-recovery-hours",
+      "@type": "pkg:Claim",
+      "schema:text": "Methyloprofundus represented 96.3%, 97.8% and 94.3% of relative abundance at 0, 3 and 9 h, respectively. Host transcription changed most at 3 h; no microbiome–transcript gene association survived multiple-test correction.",
+      "pkg:subject": {
+        "@id": "src:scs-mussel-recovery-hours"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-mussel-recovery-hours"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-shallow-mussel-seep-transplant",
+      "@type": "pkg:Claim",
+      "schema:text": "Ten-day animals separated in transcript profiles from six-hour and onboard groups. Their gill metagenomes were heterogeneous but enriched in sequences assigned to a native deep-sea mussel-associated methanotroph.",
+      "pkg:subject": {
+        "@id": "src:scs-shallow-mussel-seep-transplant"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-shallow-mussel-seep-transplant"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-pacbio-shortread-sediment-comparison",
+      "@type": "pkg:Claim",
+      "schema:text": "The full-length assay assigned a greater fraction of units at species level and captured a stronger association between composition and depth (PERMANOVA R² = .477 versus .339 for short reads) in this core.",
+      "pkg:subject": {
+        "@id": "src:scs-pacbio-shortread-sediment-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:amplicon-sequencing"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-pacbio-shortread-sediment-comparison"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-remirge-functional-phylogeny",
+      "@type": "pkg:Claim",
+      "schema:text": "At Haima, bulk abundances for many functional genes showed little depth separation, but phylogenetic clusters showed stratification for most AOM-associated genes and for nifH.",
+      "pkg:subject": {
+        "@id": "src:scs-remirge-functional-phylogeny"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:shotgun-metagenomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-remirge-functional-phylogeny"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-mussel-muscle-recovery-transcripts",
+      "@type": "pkg:Claim",
+      "schema:text": "The first surface-sampled group showed 5,460 differentially expressed genes compared with the seafloor-fixed group; post-recovery profiles separated from the in situ group.",
+      "pkg:subject": {
+        "@id": "src:scs-mussel-muscle-recovery-transcripts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:host-transcriptomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-mussel-muscle-recovery-transcripts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-svalbard-isostatic-hydrate",
+      "@type": "pkg:Claim",
+      "schema:text": "Low chloride and isotope profiles supported hydrate-derived freshening at the sampled upper slope. A postglacial rebound scenario explained its modeled onset around 8,000 years ago.",
+      "pkg:subject": {
+        "@id": "src:gcs-svalbard-isostatic-hydrate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-svalbard-isostatic-hydrate"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-molloy-hydrate-mounds",
+      "@type": "pkg:Claim",
+      "schema:text": "Three hydrate mounds supported aggregations of tubeworms and more than 20 faunal morphospecies. Acoustic bubble flares reached about 290 m water depth. At family level, Freya’s fauna resembled that of deep Arctic vents.",
+      "pkg:subject": {
+        "@id": "src:gcs-molloy-hydrate-mounds"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-molloy-hydrate-mounds"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-borealis-mud-volcano",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane vented from four main craters with patches of microbial mats and siboglinid tubeworms. The study recorded Primnoa resedaeformis only on jagged carbonate, where redfish were also observed.",
+      "pkg:subject": {
+        "@id": "src:gcs-borealis-mud-volcano"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-borealis-mud-volcano"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bipolar-aquatic-giant-virus-data-catalog-polar-data-coverage-and-representatives",
+      "@type": "pkg:Claim",
+      "schema:text": "The catalog contains 1,565 representative giant-virus genome bins from 1,198 metagenomes. Inputs included 25 Arctic sea-ice samples and 654 Antarctic saline-lake samples, so those are not comparable sample totals.",
+      "pkg:subject": {
+        "@id": "src:fl-bipolar-aquatic-giant-virus-data-catalog"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bipolar-aquatic-giant-virus-data-catalog"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-glacial-river-methane-sources-svalbard-terminus-methane-supersaturation",
+      "@type": "pkg:Claim",
+      "schema:text": "The glacier-terminus samples contained 9–1,700 nM methane; meltwater supersaturation reached up to 425 times the equilibrium concentration. Isotope and light hydrocarbon results supported a chiefly thermogenic source overall.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-glacial-river-methane-sources"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacier-fed-freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-glacial-river-methane-sources"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-methane-seep-morphospecies-inventory-morphospecies-versus-described-range-subset",
+      "@type": "pkg:Claim",
+      "schema:text": "The regional inventory identified 488 morphospecies. Geographic ranges were summarized for 131 described species, including 38 then known only from Costa Rica and Panama.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-methane-seep-morphospecies-inventory"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:costa-rica-seeps"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-methane-seep-morphospecies-inventory"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-seep-limpet-vouchers-jaco-scar-new-limpet-voucher",
+      "@type": "pkg:Claim",
+      "schema:text": "The type series of Pseudolepetodrilus costaricensis links the new genus and species to specimens collected on tubeworms at Jaco Scar at 1,760 m.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-seep-limpet-vouchers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:costa-rica-seeps"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-seep-limpet-vouchers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-shenhu-quaternary-canyons-hydrate-stability-seismic-pockmarks-and-hydrate-history",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors interpreted buried pockmarks and gas chimneys near paleo-canyons, and used modeled thinning of the hydrate stability zone to propose episodes of methane release preceding canyon development.",
+      "pkg:subject": {
+        "@id": "src:fl-shenhu-quaternary-canyons-hydrate-stability"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-shenhu-quaternary-canyons-hydrate-stability"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dry-valleys-lithobiont-dew-frost-potential-marble-point-frost-window",
+      "@type": "pkg:Claim",
+      "schema:text": "For Marble Point, a temperature-only calculation gave 49.4 potentially frost-compatible hours per year. With the authors’ wind, timing and snowfall screens, the inferred growing-season window fell to about 0.8 hours per year.",
+      "pkg:subject": {
+        "@id": "src:fl-dry-valleys-lithobiont-dew-frost-potential"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:moisture"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dry-valleys-lithobiont-dew-frost-potential"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-martel-inlet-snow-bacterial-biogeography-no-strict-all-sample-snow-core",
+      "@type": "pkg:Claim",
+      "schema:text": "No bacterial genus or family was detected in every sample under the paper’s strict 100%-prevalence rule, at either tested relative-abundance threshold.",
+      "pkg:subject": {
+        "@id": "src:fl-martel-inlet-snow-bacterial-biogeography"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-martel-inlet-snow-bacterial-biogeography"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-concordia-snow-and-ice-interannual-16s-year-associated-composition-not-richness",
+      "@type": "pkg:Claim",
+      "schema:text": "Observed richness did not differ significantly, but community composition separated between campaigns across all four dissimilarity metrics. Abundance-weighted comparisons showed the greatest separation.",
+      "pkg:subject": {
+        "@id": "src:fl-concordia-snow-and-ice-interannual-16s"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-concordia-snow-and-ice-interannual-16s"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mirai-chukchi-borderland-pacific-water-heat-chukchi-borderland-increasing-ocean-heat",
+      "@type": "pkg:Claim",
+      "schema:text": "Estimated subsurface heat content in the study’s southern Chukchi Borderland domain was 316 MJ m⁻² in 1999 and 571 MJ m⁻² in 2020; the fitted increase was 16.6 ± 10.6 MJ m⁻² yr⁻¹ (95% confidence interval).",
+      "pkg:subject": {
+        "@id": "src:fl-mirai-chukchi-borderland-pacific-water-heat"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:chukchi-borderland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mirai-chukchi-borderland-pacific-water-heat"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-phytoplankton-polar-night-overwintering-midwinter-phototroph-standing-stock",
+      "@type": "pkg:Claim",
+      "schema:text": "The phytoplankton biomass proxy declined at the onset of polar night but stayed relatively stable from early January to March.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-phytoplankton-polar-night-overwintering"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-phytoplankton-polar-night-overwintering"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-phytoplankton-polar-night-overwintering-light-incubation-versus-darkness",
+      "@type": "pkg:Claim",
+      "schema:text": "The seasonal carbon fixation comparison measured potential net production under standardized illumination; it was not a measurement of carbon fixation under the contemporaneous ice or in darkness.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-phytoplankton-polar-night-overwintering"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:primary-production-assay"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-phytoplankton-polar-night-overwintering"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-stordalen-peat-microbial-states-encoded-functions-habitat-depth-stability",
+      "@type": "pkg:Claim",
+      "schema:text": "Within habitat-by-depth strata, the study found no significant temporal shift in encoded functional profiles for 92% of strata; the exception was the 30–39 cm fen layer.",
+      "pkg:subject": {
+        "@id": "src:fl-stordalen-peat-microbial-states"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:permafrost-thaw"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-stordalen-peat-microbial-states"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-stordalen-peat-microbial-states-genome-catalog-distinct-from-species-count",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors reconstructed 13,290 metagenome-assembled genomes, grouped into 1,806 species-level taxa; those are distinct counts.",
+      "pkg:subject": {
+        "@id": "src:fl-stordalen-peat-microbial-states"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:genome-resolved-analysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-stordalen-peat-microbial-states"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gerlache-bismarck-water-mass-microbial-fingerprints-shared-dominants-and-local-indicator-asvs",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacteroidota and Proteobacteria were among the abundant groups across the sampled water masses, yet the indicator analysis recovered different lists of sequence variants for each water mass.",
+      "pkg:subject": {
+        "@id": "src:fl-gerlache-bismarck-water-mass-microbial-fingerprints"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gerlache-bismarck-water-mass-microbial-fingerprints"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kgi-lake-c2020-aerobic-methanotrophy-aerobic-methane-assimilation-lake-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "Multiple fatty-acid markers incorporated methane-derived carbon under both tested temperatures; 16S profiles identified candidate organisms but did not directly assign isotope uptake to individual taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-kgi-lake-c2020-aerobic-methanotrophy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kgi-lake-c2020-aerobic-methanotrophy"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

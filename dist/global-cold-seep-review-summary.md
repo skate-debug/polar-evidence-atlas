@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 524 active DOI records; 177 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 524 active DOI records; 179 persistent curated comparisons; 22 archived records.
 
-Access: 86 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 76 inspected full-text passages. / 核查材料：86 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，76 篇已核查相关全文段落。
+Access: 83 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 81 inspected full-text passages. / 核查材料：83 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，81 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 302 |
-| curated | 157 |
+| awaiting_source_review | 300 |
+| curated | 159 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -165,8 +165,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Hydrate formation in porous media with upward-migrating methane and its implications for the evolution of deep-sea cold seep ecosystems.](https://doi.org/10.1016/j.scitotenv.2024.178299) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [﻿A faunal inventory of methane seeps on the Pacific margin of Costa Rica.](https://doi.org/10.3897/zookeys.1222.134385) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Ammonia oxidation by aerobic methanotrophs as a source of marine nitrous oxide.](https://doi.org/10.1093/ismejo/wraf242) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Deep-Sea Ecosystems as an Unexpected Source of Antibiotic Resistance Genes.](https://doi.org/10.3390/md23010017) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -185,8 +183,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [CABO-16S – A Combined Archaea, Bacteria, Organelle 16S database for amplicon analysis of prokaryotes and eukaryotes in environmental samples](https://doi.org/10.1101/2024.10.23.619938) (2024; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
-- [﻿New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin.](https://doi.org/10.3897/zookeys.1214.128594) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Comparative metagenomics highlights the habitat-related diversity in taxonomic composition and metabolic potential of deep-sea sediment microbiota.](https://doi.org/10.1016/j.heliyon.2024.e39055) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Microscale δ34S and δ18O variations of barite as an archive for fluid mixing and microbial sulphur metabolisms in igneous rock aquifers.](https://doi.org/10.1080/10256016.2024.2410293) (2024; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。

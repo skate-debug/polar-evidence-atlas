@@ -1814,6 +1814,42 @@ Evidence locator / 证据位置：Abstract: discovery of ten mud volcanoes and t
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41598-025-99578-5) · `src:gcs-barents-polaris-mud-volcanoes` · Regional comparison / 区域比较
 
+## A faunal inventory of methane seeps on the Pacific margin of Costa Rica
+
+哥斯达黎加太平洋边缘甲烷冷泉的动物清单
+
+Seid, C. A., Hiley, A. S., McCowin, M. F., Carvajal, J. I., Cha, H., Ahyong, S. T., Ashford, O. S., Breedy, O., Eernisse, D. J., Goffredi, S. K., Hendrickx, M. E., Kocot, K. M., Mah, C. L., Miller, A. K., Mongiardino Koch, N., Mooi, R., O'Hara, T. D., Pleijel, F., Stiller, J., … Rouse, G. W. (2025). A faunal inventory of methane seeps on the Pacific margin of Costa Rica. *ZooKeys, 1222*, 1–250. https://doi.org/10.3897/zookeys.1222.134385
+
+**Study scope / 研究范围**: Methane seeps on the central Pacific continental margin of Costa Rica, including mounds, faults and slide settings.
+
+哥斯达黎加中部太平洋大陆边缘的甲烷冷泉，含丘体、断层和滑坡相关生境。
+
+**Design / 研究设计**: Compiled dive collections and standardized faunal determinations to compare site occurrences and regional ranges.
+
+汇总潜水采集并统一动物分类鉴定，比较站点检出情况和地理分布。
+
+**Finding / 发现**: The regional inventory identified 488 morphospecies. Geographic ranges were summarized for 131 described species, including 38 then known only from Costa Rica and Panama.
+
+区域清单鉴定 488 个形态种；研究对 131 个已描述物种总结地理分布，其中 38 个当时仅知分布于哥斯达黎加和巴拿马。
+
+**Citation limits / 引用边界**: Collected morphospecies are not all formally delimited species. Sampling coverage and off-seep knowledge vary, so inventory counts cannot alone infer true endemism or compare alpha diversity directly.
+
+采集记录的形态种并非均已完成正式物种划定；采样覆盖和非冷泉调查充分度不同，不能仅由清单计数推断真正特有种或直接比较 α 多样性。
+
+**Discussion use / 讨论用途**: Use for the difference between an inventory of morphospecies and a list of formally described species when comparing different seep margins.
+
+用于不同冷泉陆缘比较时区分形态种清单与正式描述物种清单。
+
+Sampling time / 采样时间：Five Atlantis and Falkor cruises, 2009–2019, using Alvin and SuBastian. 2009—2019 年 Atlantis 与 Falkor 号五次航次，使用 Alvin 和 SuBastian 潜水器。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Materials and methods, cruise and collection methods and Figure 1; Results, species inventory and geographic distribution, Table 5 and Supplementary Table S1.
+
+材料与方法：航次、采样及图 1；结果：物种清单及地理分布，表 5 与补充表 S1。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11770332/) · `src:fl-costa-rica-methane-seep-morphospecies-inventory` · Regional comparison / 区域比较
+
 ## Abundance, Identity, and Potential Diazotrophic Activity of nifH ‐Containing Organisms at Marine Cold Seeps
 
 海洋冷泉中含 nifH 生物的丰度、身份与潜在固氮活性
@@ -2138,33 +2174,35 @@ Evidence locator / 证据位置：Abstract: abundance, genome and isotope correl
 
 Panieri, G., Copley, J. T., Linse, K., Nye, V., Ramirez-Llodra, E., Argentino, C., Ferré, B., the Arctic Deep - Extreme24 consortium, & Rogers, A. D. (2025). Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea. *Nature Communications, 16*(1), Article 11287. https://doi.org/10.1038/s41467-025-67165-x
 
-**Study scope / 研究范围**: Molloy Ridge, Greenland Sea, at 3,640 m.
+**Study scope / 研究范围**: Freya hydrate mounds at Molloy Ridge, Greenland Sea, around 3,640 m; with Jøtul vents and other Arctic sites as comparisons.
 
-格陵兰海 Molloy 海脊，水深 3,640 m。
+格陵兰海莫洛伊海脊约 3,640 米深处的弗蕾娅水合物丘；与尤图尔热液区及其他北极站点比较。
 
-**Design / 研究设计**: Seafloor observations, gas and oil sampling, and isotopic analysis of hydrates and fauna.
+**Design / 研究设计**: Matched multibeam sonar and CTD observations with ROV Aurora videos, samples of hydrate-associated hydrocarbons and faunal specimens.
 
-海底观测、气和油采样，以及水合物与生物的同位素分析。
+匹配多波束声呐、CTD 观测及 Aurora 遥控潜水器影像、水合物相关烃类样本与动物标本。
 
-**Finding / 发现**: Hydrate mounds with seep fauna were found at 3,640 m. Bubbles rose to within 300 m of the surface, hydrates contained thermogenic gas, and family-level fauna resembled deep Arctic vents more than shallower nearby seeps.
+**Finding / 发现**: Three hydrate mounds supported aggregations of tubeworms and more than 20 faunal morphospecies. Acoustic bubble flares reached about 290 m water depth. At family level, Freya’s fauna resembled that of deep Arctic vents.
 
-在 3,640 m 发现带冷泉生物的水合物丘。气泡升至海面 300 m 以内，水合物含热成因气，科级生物组成更接近同等深度的北极热液，而不是附近较浅的冷泉。
+三个水合物丘有管栖蠕虫聚集，记录到 20 多种动物形态种；声学气泡羽流升至约水深 290 米。弗蕾娅动物在科水平上与深海北极热液群落相似。
 
-**Citation limits / 引用边界**: Family-level similarity is not proof of population connectivity, and one ridge does not reset the depth range of all Arctic hydrates.
+**Citation limits / 引用边界**: An acoustic flare top is not atmospheric methane flux. Family-level similarity is not proof of connectivity or the same symbiosis mechanism.
 
-科级相似不能证明种群连通，一条海脊也不能改写所有北极水合物的深度范围。
+声学羽流顶端不是进入大气的甲烷通量；科级相似不证明种群连通，亦不证明共生机制相同。
 
-**Discussion use / 讨论用途**: Use for the deepest reported Arctic hydrate mounds and seep–vent faunal overlap.
+**Discussion use / 讨论用途**: Use as a very deep Greenland Sea seep comparator; cite water-column flares and seafloor fauna separately, and keep seep and vent habitats distinct.
 
-用于目前报道最深的北极水合物丘，以及冷泉与热液生物的重叠。
+作为格陵兰海超深水冷泉对比；分别引用水柱羽流和海底动物证据，不将冷泉与热液生境等同。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：Ocean Census Arctic Deep–EXTREME24, R/V Kronprins Haakon: Freya surveyed 18 May 2024 and Jøtul sampled 12–13 May. 哈康王储号 Ocean Census Arctic Deep–EXTREME24 航次：2024 年 5 月 18 日调查弗蕾娅，5 月 12—13 日采样尤图尔。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods, Sonar data acquisition and ROV Aurora video survey and sampling; Results, Discovery and Biological community composition, Figures 1–3 and 5 and Table 1; Comparison of Freya fauna with other Arctic seeps and vents.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/41408043) · `src:gcs-molloy-hydrate-mounds` · Regional comparison / 区域比较
+方法：声呐数据采集及 Aurora 影像与采样；结果：发现水合物丘和生物群落组成，图 1—3、图 5 和表 1；弗蕾娅与其他北极冷泉和热液生物的比较。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-025-67165-x) · `src:gcs-molloy-hydrate-mounds` · Regional comparison / 区域比较
 
 ## Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity
 
@@ -2558,33 +2596,33 @@ Borealis 泥火山作为脆弱北极物种的庇护所
 
 Panieri, G., Argentino, C., Savini, A., Ferré, B., Hemmateenejad, F., Eilertsen, M. H., Mattingsdal, R., Ramalho, S. P., Eidvin, T., Youngs, S., Colson, B. C., Michel, A. P. M., Kapit, J. A., Swanborn, D., Rogers, A. D., Angeles, I. B., Polteau, S., Kalenitchenko, D., Buenz, S., & Mazzini, A. (2025). Sanctuary for vulnerable Arctic species at the Borealis mud volcano. *Nature Communications, 16*(1), Article 504. https://doi.org/10.1038/s41467-024-55712-x
 
-**Study scope / 研究范围**: Borealis mud volcano in the Polar North Atlantic.
+**Study scope / 研究范围**: Four Borealis mud volcano craters and adjacent carbonate, mat and background habitats, southwestern Barents Sea.
 
-极地北大西洋的 Borealis 泥火山。
+巴伦支海西南部 Borealis 泥火山的四个喷口洼地与相邻碳酸盐、微生物席和背景生境。
 
-**Design / 研究设计**: ROV observations of a gryphon, carbonates, and associated fauna.
+**Design / 研究设计**: Combined bubble-flare mapping, ROV surveys, core and fluid geochemistry and video-based comparisons by substrate.
 
-用 ROV 观察喷口、碳酸盐及相关生物。
+结合气泡羽流制图、潜水器调查、岩芯与流体地球化学及不同基底的影像比较。
 
-**Finding / 发现**: A gryphon released warm 11.5°C Neogene sediment and methane-rich fluid. Irregular carbonates sheltered sessile fauna from trawling and may serve as nursery habitat for threatened fishes.
+**Finding / 发现**: Methane vented from four main craters with patches of microbial mats and siboglinid tubeworms. The study recorded Primnoa resedaeformis only on jagged carbonate, where redfish were also observed.
 
-喷口释放 11.5°C 的新近纪沉积物和富甲烷流体。不规则碳酸盐为固着生物提供避开拖网的遮蔽，并可能是受威胁鱼类的育幼场所。
+四个主要喷口洼地排放甲烷，并有斑块状微生物席和须腕动物管栖蠕虫。研究仅在崎岖碳酸盐基底记录到珊瑚 Primnoa resedaeformis，也在该基底观察到平鲉类。
 
-**Citation limits / 引用边界**: Nursery use is a possible function of the observed shelter, not a measured recruitment rate.
+**Citation limits / 引用边界**: Images did not determine survival, recruitment or a nursery effect. Visible mats do not establish microbial taxonomic composition, and video did not always resolve redfish to species.
 
-育幼是对所观察到遮蔽作用的一种可能功能，不是实测的补充率。
+影像无法确定存活、补充率或育幼效应；可见微生物席并不代表已解析微生物组成，平鲉类也不总能从影像鉴定至种。
 
-**Discussion use / 讨论用途**: Use as a Polar North Atlantic mud-volcano refuge, distinct from shelf seep inventories.
+**Discussion use / 讨论用途**: Use for contrast among chemosynthetic patches, carbonate-associated fauna and background bottom; flag the nursery proposal as untested.
 
-作为极地北大西洋泥火山庇护所，并与陆架冷泉清单区分。
+用于对比化能生物斑块、碳酸盐关联动物与背景海底；育幼假说尚未检验。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Methods, Multibeam echosounder Water Column Data, ROV and video analyses and Biological samples and observations; Results, Subseafloor, seafloor and water column insights and A unique oasis for faunal communities, Figures 1–2 and 4.
 
-摘要：研究设计与主要发现。
+方法：多波束水柱测量、遥控潜水器影像及生物采样观察；结果：海底以下、海底和水柱证据及动物生境，图 1—2、图 4。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/39870611) · `src:gcs-borealis-mud-volcano` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-024-55712-x) · `src:gcs-borealis-mud-volcano` · Regional comparison / 区域比较
 
 ## Sediment eDNA metabarcoding reveals the endemism in benthic foraminifera from Arctic methane cold seepages
 
@@ -3353,6 +3391,42 @@ Evidence locator / 证据位置：Data and methods §3; Results §§4.1–4.2 an
 数据与方法第 3 节；结果第 4.1—4.2、4.4 节，图 2—4 及表 1。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1328357/full) · `src:gcs-svalbard-sw-slope-seeps` · Regional comparison / 区域比较
+
+## New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin
+
+哥斯达黎加冷泉帽贝的凭证标本与分类
+
+Betters, M. J., Cortés, J., & Cordes, E. E. (2024). New species and records of limpets (mollusca, gastropoda) from the Pacific Costa Rica margin. *ZooKeys, 1214*, 281–324. https://doi.org/10.3897/zookeys.1214.128594
+
+**Study scope / 研究范围**: Tropical Pacific margin of Costa Rica, including Jaco Scar, Quepos Seep, and Mound 12.
+
+哥斯达黎加热带太平洋陆缘，包括雅科陡壁、克波斯冷泉和 12 号丘。
+
+**Design / 研究设计**: Compared shell and radular characters with two genetic markers and linked taxonomic treatments to specimens and dive-locality records.
+
+比较贝壳和齿舌特征及两个遗传标记，并将分类描述关联凭证标本和潜次地点。
+
+**Finding / 发现**: The type series of Pseudolepetodrilus costaricensis links the new genus and species to specimens collected on tubeworms at Jaco Scar at 1,760 m.
+
+Pseudolepetodrilus costaricensis 的模式系列将该新属、新种与雅科陡壁水深 1,760 米处、采自管栖蠕虫上的标本相联系。
+
+**Citation limits / 引用边界**: Specimen occurrence on seep tubeworms or other substrate does not demonstrate seep obligacy, nutritional dependence, or a microbial symbiosis.
+
+在冷泉管栖蠕虫或其他基底发现标本，不证明冷泉专性、营养依赖或存在微生物共生。
+
+**Discussion use / 讨论用途**: Use for taxonomic names and specimen-verified substrate and locality references, not as independent replication of regional inventory sites.
+
+用于核查分类名称以及标本证实的基底与地点；不是区域清单站点的独立重复。
+
+Sampling time / 采样时间：Samples from 2009, 2010 and 2017–2019 Atlantis and Falkor cruises; some campaigns overlap the regional faunal inventory. Atlantis 与 Falkor 号在 2009、2010 及 2017—2019 年航次的样本；部分航次与区域动物清单复用。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Materials and methods, Materials and Morphological characterization; Results, taxonomic treatment Pseudolepetodrilus costaricensis, Type locality and Type material; Table 1.
+
+材料与方法：材料及形态描述；结果：Pseudolepetodrilus costaricensis 分类处理、模式地点及模式材料；表 1。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11491734/) · `src:fl-costa-rica-seep-limpet-vouchers` · Regional comparison / 区域比较
 
 ## Potential coupling of microbial methane, nitrogen, and sulphur cycling in the Okinawa Trough cold seep sediments
 
@@ -5256,29 +5330,31 @@ Wallmann, K., Riedel, M., Hong, W. L., Patton, H., Hubbard, A., Pape, T., Hsu, C
 
 西斯瓦尔巴普林斯卡尔斯前地外海钻取的沉积物岩芯。
 
-**Design / 研究设计**: Identify freshwater from dissociating hydrate and compare the timing of porewater freshening with isostatic uplift and sea-level rise.
+**Design / 研究设计**: Measured porewater chlorinity and isotopes in West Svalbard slope cores and tested hydrate-dissociation scenarios against relative sea-level history.
 
-识别水合物分解产生的淡水，并将孔隙水淡化时间与均衡抬升和海平面上升比较。
+测量斯瓦尔巴西部陆坡岩芯的孔隙水氯度和同位素，结合相对海平面历史检验水合物分解情景。
 
-**Finding / 发现**: Modeled freshening begins near 8 ka BP, when isostatic uplift outpaced eustatic sea-level rise, and the resulting hydrate-derived methane fluxes are smaller than present seepage.
+**Finding / 发现**: Low chloride and isotope profiles supported hydrate-derived freshening at the sampled upper slope. A postglacial rebound scenario explained its modeled onset around 8,000 years ago.
 
-模拟的淡化开始于约 8 ka BP，当时均衡抬升超过全球海平面上升；由此产生的水合物来源甲烷通量小于现今渗漏。
+低氯及同位素剖面支持所采上陆坡的水合物来源淡化；冰后均衡回弹可解释约 8,000 年前开始淡化的模拟结果。
 
-**Citation limits / 引用边界**: The rebound trigger and the interpretation of hydrate as a seal on deeper gas are model results for these cores, not a region-wide exclusion of recent bottom-water warming.
+**Citation limits / 引用边界**: Onset is modeled, not directly dated at a seep. This does not rule out contemporary temperature effects at other depths or sites.
 
-反弹触发以及水合物作为深层气体封盖的解释是这些岩芯的模型结果，不能在整个区域排除近期底层水增温。
+起始时间为模拟而非冷泉直接定年；不排除现代温度变化在其他水深或区域的影响。
 
 **Discussion use / 讨论用途**: Separate postglacial pressure release from anthropogenic bottom-water warming when discussing Svalbard hydrate seepage.
 
 讨论斯瓦尔巴水合物渗漏时，将冰后压力释放与人为底层水增温分开。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Sampling time / 采样时间：R/V Maria S. Merian MSM57, August 2016; postglacial history evaluated by modeling. 玛丽亚·梅里安号 MSM57 航次，2016 年 8 月；用模型评估冰后演变。
 
-Evidence locator / 证据位置：Europe PMC abstract: 8 ka BP rebound, freshening, and hydrate flux versus present seepage.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Europe PMC 摘要：8 ka BP 反弹、淡化，以及水合物通量与现今渗漏的比较。
+Evidence locator / 证据位置：Results, Sampling and Sediment and pore water composition, Figures 1–4; Discussion and Figure 5; Methods, Analytics, Geochemical modeling and Ice sheet modeling.
 
-[Inspected source / 核查来源](https://doi.org/10.1038/s41467-017-02550-9) · `src:gcs-svalbard-isostatic-hydrate` · Regional comparison / 区域比较
+结果：采样及沉积物和孔隙水组成，图 1—4；讨论及图 5；方法：测量、地球化学模拟及冰盖模拟。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-017-02550-9) · `src:gcs-svalbard-isostatic-hydrate` · Regional comparison / 区域比较
 
 ## Methane cold seeps as biological oases in the high‐Arctic deep sea
 

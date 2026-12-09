@@ -8085,79 +8085,6 @@
     }
   },
   {
-    "id": "src:scs-mussel-recovery-hours",
-    "citation_key": "SCSMusselRecoveryHours",
-    "doi": "10.3390/biology15151305",
-    "title": "Rapid Post-Recovery Changes in the Gill Holobiont of the Deep-Sea Mussel Gigantidas haimaensis During Short-Term Ex Situ Maintenance",
-    "year": 2026,
-    "poles": [],
-    "collection": "scs-cold-seeps",
-    "regions": [
-      "region:south-china-sea",
-      "region:haima-seep"
-    ],
-    "compartments": [
-      "symbiosis"
-    ],
-    "topics": [
-      "symbioses",
-      "community",
-      "methods"
-    ],
-    "sites": [
-      "haima"
-    ],
-    "domains": [
-      "Cold-seep prokaryotes",
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Short ex situ holobiont time series",
-    "study_profile": {
-      "spatial_scope": "Gigantidas haimaensis from Haima, maintained at atmospheric pressure.",
-      "temporal_scope": "Gill samples at 0, 3 and 9 hours after collection.",
-      "sample_design": "Pair 16S amplicons and RNA-seq to track gill bacteria and host transcription during recovery.",
-      "habitats": [
-        "habitat:seep-symbiosis"
-      ],
-      "methods": [
-        "method:amplicon-sequencing",
-        "method:host-transcriptomics",
-        "method:laboratory-incubation"
-      ],
-      "measured_or_derived": [
-        "gill bacterial composition",
-        "host transcript changes"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [
-        "process:chemosynthetic-symbiosis"
-      ],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Methyloprofundus remained dominant while host transcription changed rapidly; exploratory microbiome–gene associations did not survive false-discovery-rate correction."
-    ],
-    "limitations": [
-      "Decompression, nutrition and handling covary; the small recovery series cannot identify their separate causal effects."
-    ],
-    "cite_for": [
-      "Short ex situ holobiont time series within the stated study scope.",
-      "Methyloprofundus remained dominant while host transcription changed rapidly; exploratory microbiome–gene associations did not survive false-discovery-rate correction."
-    ],
-    "do_not_overcite": [
-      "Decompression, nutrition and handling covary; the small recovery series cannot identify their separate causal effects."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
-      "last_verified": "2026-10-12",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/42589172",
-      "review_packet": "config/cold_seep_reviewed.json"
-    }
-  },
-  {
     "id": "src:scs-pressure-hydrocarbon-consortia",
     "citation_key": "SCSPressureHydrocarbonConsortia",
     "doi": "10.1016/j.marenvres.2026.108254",
@@ -9374,78 +9301,6 @@
     }
   },
   {
-    "id": "src:scs-shallow-mussel-seep-transplant",
-    "citation_key": "SCSShallowMusselSeepTransplant",
-    "doi": "10.1038/s42003-024-07382-0",
-    "title": "Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights",
-    "year": 2025,
-    "poles": [],
-    "collection": "scs-cold-seeps",
-    "regions": [
-      "region:south-china-sea",
-      "region:site-f-seep"
-    ],
-    "compartments": [
-      "symbiosis"
-    ],
-    "topics": [
-      "symbioses",
-      "methane",
-      "community"
-    ],
-    "sites": [
-      "site-f"
-    ],
-    "domains": [
-      "Cold-seep prokaryotes",
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Deep-sea host exposure experiment",
-    "study_profile": {
-      "spatial_scope": "Mytilus galloprovincialis transferred to Site F cold seep.",
-      "temporal_scope": "Ten-day deep-sea exposure.",
-      "sample_design": "Compare host transcriptomes and associated microbiomes during exposure to seep conditions.",
-      "habitats": [
-        "habitat:seep-symbiosis"
-      ],
-      "methods": [
-        "method:in-situ-transplant",
-        "method:host-transcriptomics",
-        "method:shotgun-metagenomics"
-      ],
-      "measured_or_derived": [
-        "host transcription and microbial composition"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [
-        "process:chemosynthetic-symbiosis"
-      ],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Exposed mussels acquired a microbiome richer in methanotrophs alongside host stress, immune and metabolic transcriptional changes."
-    ],
-    "limitations": [
-      "Short exposure and host–microbe correlations do not demonstrate evolutionary adaptation or a stable nutritional symbiosis."
-    ],
-    "cite_for": [
-      "Deep-sea host exposure experiment within the stated study scope.",
-      "Exposed mussels acquired a microbiome richer in methanotrophs alongside host stress, immune and metabolic transcriptional changes."
-    ],
-    "do_not_overcite": [
-      "Short exposure and host–microbe correlations do not demonstrate evolutionary adaptation or a stable nutritional symbiosis."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
-      "last_verified": "2026-10-12",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/39806046",
-      "review_packet": "config/cold_seep_reviewed.json"
-    }
-  },
-  {
     "id": "src:scs-haima-microplastic-community-response",
     "citation_key": "SCSHaimaMicroplasticCommunityResponse",
     "doi": "10.1021/acs.est.4c08102",
@@ -9822,73 +9677,6 @@
     }
   },
   {
-    "id": "src:scs-pacbio-shortread-sediment-comparison",
-    "citation_key": "SCSPacbioShortreadSedimentComparison",
-    "doi": "10.1128/msphere.00770-24",
-    "title": "Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing",
-    "year": 2024,
-    "poles": [],
-    "collection": "scs-cold-seeps",
-    "regions": [
-      "region:south-china-sea",
-      "region:shenhu"
-    ],
-    "compartments": [
-      "sediment"
-    ],
-    "topics": [
-      "methods",
-      "community"
-    ],
-    "sites": [
-      "shenhu"
-    ],
-    "domains": [
-      "Cold-seep prokaryotes",
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Sequencing-method comparison",
-    "study_profile": {
-      "spatial_scope": "Surface sediment core from the Shenhu cold-seep area off the Pearl River Estuary.",
-      "temporal_scope": "Sampling date not specified in the inspected abstract.",
-      "sample_design": "Compare PacBio full-length and Illumina short-read 16S profiles on sediment samples.",
-      "habitats": [
-        "habitat:seep-sediment"
-      ],
-      "methods": [
-        "method:amplicon-sequencing"
-      ],
-      "measured_or_derived": [
-        "taxonomic assignment and diversity metrics"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "PacBio profiles yielded more classified taxa, especially at species level, and resolved additional fine-scale community differences."
-    ],
-    "limitations": [
-      "Database, primer and pipeline choices affect platform comparisons; improved marker resolution does not provide metabolic or strain-level validation."
-    ],
-    "cite_for": [
-      "Sequencing-method comparison within the stated study scope.",
-      "PacBio profiles yielded more classified taxa, especially at species level, and resolved additional fine-scale community differences."
-    ],
-    "do_not_overcite": [
-      "Database, primer and pipeline choices affect platform comparisons; improved marker resolution does not provide metabolic or strain-level validation."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
-      "last_verified": "2026-10-12",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/39530673",
-      "review_packet": "config/cold_seep_reviewed.json"
-    }
-  },
-  {
     "id": "src:scs-haima-dom-water-enrichment",
     "citation_key": "SCSHaimaDomWaterEnrichment",
     "doi": "10.1128/msphere.00549-24",
@@ -10102,79 +9890,6 @@
       "last_verified": "2026-10-12",
       "access_level": "abstract",
       "evidence_url": "https://europepmc.org/article/MED/38285488",
-      "review_packet": "config/cold_seep_reviewed.json"
-    }
-  },
-  {
-    "id": "src:scs-remirge-functional-phylogeny",
-    "citation_key": "SCSRemirgeFunctionalPhylogeny",
-    "doi": "10.1186/s40168-023-01723-7",
-    "title": "Phylogenetic diversity of functional genes in deep-sea cold seeps: a novel perspective on metagenomics",
-    "year": 2023,
-    "poles": [],
-    "collection": "scs-cold-seeps",
-    "regions": [
-      "region:south-china-sea",
-      "region:haima-seep"
-    ],
-    "compartments": [
-      "sediment"
-    ],
-    "topics": [
-      "methods",
-      "genomes",
-      "methane",
-      "sulfur",
-      "nitrogen"
-    ],
-    "sites": [
-      "haima",
-      "regional"
-    ],
-    "domains": [
-      "Cold-seep prokaryotes",
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Functional-gene reconstruction method",
-    "study_profile": {
-      "spatial_scope": "Five seep sites and a non-seep comparison, including centimeter-scale Haima profiles.",
-      "temporal_scope": "Sampling date not specified in the inspected abstract.",
-      "sample_design": "Reconstruct full-length functional genes from shotgun reads with REMIRGE and compare phylogenetic clusters.",
-      "habitats": [
-        "habitat:seep-sediment"
-      ],
-      "methods": [
-        "method:shotgun-metagenomics",
-        "method:phylogenetics"
-      ],
-      "measured_or_derived": [
-        "functional-gene sequence clusters",
-        "depth-dependent gene diversity"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Methane-, sulfur- and nitrogen-related gene clusters differed among sites and sediment depths, revealing variation obscured by conventional functional summaries."
-    ],
-    "limitations": [
-      "Gene phylogeny improves potential-function resolution but correlated clusters do not prove metabolic coupling or flux."
-    ],
-    "cite_for": [
-      "Functional-gene reconstruction method within the stated study scope.",
-      "Methane-, sulfur- and nitrogen-related gene clusters differed among sites and sediment depths, revealing variation obscured by conventional functional summaries."
-    ],
-    "do_not_overcite": [
-      "Gene phylogeny improves potential-function resolution but correlated clusters do not prove metabolic coupling or flux."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
-      "last_verified": "2026-10-12",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/38102689",
       "review_packet": "config/cold_seep_reviewed.json"
     }
   },
@@ -15253,73 +14968,6 @@
     }
   },
   {
-    "id": "src:scs-mussel-muscle-recovery-transcripts",
-    "citation_key": "SCSMusselMuscleRecoveryTranscripts",
-    "doi": "10.1186/s12864-022-09064-9",
-    "title": "Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis",
-    "year": 2022,
-    "poles": [],
-    "collection": "scs-cold-seeps",
-    "regions": [
-      "region:south-china-sea",
-      "region:haima-seep"
-    ],
-    "compartments": [
-      "symbiosis"
-    ],
-    "topics": [
-      "methods",
-      "symbioses"
-    ],
-    "sites": [
-      "haima"
-    ],
-    "domains": [
-      "Cold-seep eukaryotes",
-      "Cold-seep symbioses"
-    ],
-    "study_type": "Recovery-related host transcriptome series",
-    "study_profile": {
-      "spatial_scope": "Gigantidas haimaensis muscle from Haima, comparing in situ and laboratory samples.",
-      "temporal_scope": "In situ and 0-, 3- and 9-hour laboratory time points.",
-      "sample_design": "Compare muscle RNA-seq profiles and stress/immune/metabolic pathway enrichment.",
-      "habitats": [
-        "habitat:seep-symbiosis"
-      ],
-      "methods": [
-        "method:host-transcriptomics"
-      ],
-      "measured_or_derived": [
-        "host muscle differential expression"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Recovery was accompanied by extensive host transcriptional differences, including protein-processing and metabolic pathways."
-    ],
-    "limitations": [
-      "Muscle transcriptomes do not measure gill symbiont activity; handling, pressure and nutrition changes cannot be separated from this series."
-    ],
-    "cite_for": [
-      "Recovery-related host transcriptome series within the stated study scope.",
-      "Recovery was accompanied by extensive host transcriptional differences, including protein-processing and metabolic pathways."
-    ],
-    "do_not_overcite": [
-      "Muscle transcriptomes do not measure gill symbiont activity; handling, pressure and nutrition changes cannot be separated from this series."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
-      "last_verified": "2026-10-13",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/36517756",
-      "review_packet": "config/cold_seep_reviewed.json"
-    }
-  },
-  {
     "id": "src:scs-dongsha-phytoplankton-drilling",
     "citation_key": "SCSDongshaPhytoplanktonDrilling",
     "doi": "10.1016/j.marpolbul.2018.06.018",
@@ -19013,74 +18661,6 @@
     }
   },
   {
-    "id": "src:gcs-svalbard-isostatic-hydrate",
-    "citation_key": "GCSSvalbardIsostaticHydrate",
-    "doi": "10.1038/s41467-017-02550-9",
-    "title": "Gas hydrate dissociation off Svalbard induced by isostatic rebound rather than global warming",
-    "year": 2018,
-    "poles": [
-      "Arctic"
-    ],
-    "collection": "global-cold-seeps",
-    "regions": [
-      "region:arctic-nordic-seeps"
-    ],
-    "compartments": [
-      "sediment"
-    ],
-    "topics": [
-      "methane",
-      "geochemistry"
-    ],
-    "sites": [
-      "arctic-seeps"
-    ],
-    "domains": [
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Porewater and isostatic-rebound model",
-    "study_profile": {
-      "spatial_scope": "Sediment cores drilled off Prins Karls Forland, western Svalbard.",
-      "temporal_scope": "Sampling date not extracted from the inspected material.",
-      "sample_design": "Identify freshwater from dissociating hydrate and compare the timing of porewater freshening with isostatic uplift and sea-level rise.",
-      "habitats": [
-        "habitat:seep-sediment"
-      ],
-      "methods": [
-        "method:geochemistry",
-        "method:glacial-isostatic-modeling"
-      ],
-      "measured_or_derived": [
-        "porewater chloride and modeled hydrate flux"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Modeled freshening begins near 8 ka BP, when isostatic uplift outpaced eustatic sea-level rise, and the resulting hydrate-derived methane fluxes are smaller than present seepage."
-    ],
-    "limitations": [
-      "The rebound trigger and the interpretation of hydrate as a seal on deeper gas are model results for these cores, not a region-wide exclusion of recent bottom-water warming."
-    ],
-    "cite_for": [
-      "Separate postglacial pressure release from anthropogenic bottom-water warming when discussing Svalbard hydrate seepage.",
-      "Modeled freshening begins near 8 ka BP, when isostatic uplift outpaced eustatic sea-level rise, and the resulting hydrate-derived methane fluxes are smaller than present seepage."
-    ],
-    "do_not_overcite": [
-      "The rebound trigger and the interpretation of hydrate as a seal on deeper gas are model results for these cores, not a region-wide exclusion of recent bottom-water warming."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
-      "last_verified": "2026-11-04",
-      "evidence_url": "https://doi.org/10.1038/s41467-017-02550-9",
-      "review_packet": "config/global_cold_seep_reviewed.json"
-    }
-  },
-  {
     "id": "src:gcs-svalbard-cold-season-seepage",
     "citation_key": "GCSSvalbardColdSeasonSeepage",
     "doi": "10.1038/s41561-019-0515-3",
@@ -22170,150 +21750,6 @@
       "access_level": "abstract",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.3389/fmars.2025.1497616",
-      "review_packet": "config/global_cold_seep_reviewed.json"
-    }
-  },
-  {
-    "id": "src:gcs-molloy-hydrate-mounds",
-    "citation_key": "GCSMolloyHydrateMounds",
-    "doi": "10.1038/s41467-025-67165-x",
-    "title": "Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea",
-    "year": 2025,
-    "poles": [
-      "Arctic"
-    ],
-    "collection": "global-cold-seeps",
-    "regions": [
-      "region:arctic-nordic-seeps"
-    ],
-    "compartments": [
-      "sediment",
-      "bottom-water"
-    ],
-    "topics": [
-      "methane",
-      "geochemistry",
-      "community"
-    ],
-    "sites": [
-      "arctic-seeps"
-    ],
-    "domains": [
-      "Cold-seep biogeochemistry",
-      "Cold-seep eukaryotes"
-    ],
-    "study_type": "Deep Arctic hydrate-mound discovery",
-    "study_profile": {
-      "spatial_scope": "Molloy Ridge, Greenland Sea, at 3,640 m.",
-      "temporal_scope": "Sampling date not extracted from the inspected material.",
-      "sample_design": "Seafloor observations, gas and oil sampling, and isotopic analysis of hydrates and fauna.",
-      "habitats": [
-        "habitat:seep-sediment",
-        "habitat:seep-bottom-water"
-      ],
-      "methods": [
-        "method:geochemistry",
-        "method:in-situ-monitoring"
-      ],
-      "measured_or_derived": [
-        "hydrate gas, bubble rise and seep fauna"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "Hydrate mounds with seep fauna were found at 3,640 m. Bubbles rose to within 300 m of the surface, hydrates contained thermogenic gas, and family-level fauna resembled deep Arctic vents more than shallower nearby seeps."
-    ],
-    "limitations": [
-      "Family-level similarity is not proof of population connectivity, and one ridge does not reset the depth range of all Arctic hydrates."
-    ],
-    "cite_for": [
-      "Use for the deepest reported Arctic hydrate mounds and seep–vent faunal overlap.",
-      "Hydrate mounds with seep fauna were found at 3,640 m. Bubbles rose to within 300 m of the surface, hydrates contained thermogenic gas, and family-level fauna resembled deep Arctic vents more than shallower nearby seeps."
-    ],
-    "do_not_overcite": [
-      "Family-level similarity is not proof of population connectivity, and one ridge does not reset the depth range of all Arctic hydrates."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
-      "last_verified": "2026-11-05",
-      "evidence_url": "https://europepmc.org/article/MED/41408043",
-      "review_packet": "config/global_cold_seep_reviewed.json"
-    }
-  },
-  {
-    "id": "src:gcs-borealis-mud-volcano",
-    "citation_key": "GCSBorealisMudVolcano",
-    "doi": "10.1038/s41467-024-55712-x",
-    "title": "Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano",
-    "year": 2025,
-    "poles": [
-      "Arctic"
-    ],
-    "collection": "global-cold-seeps",
-    "regions": [
-      "region:arctic-nordic-seeps"
-    ],
-    "compartments": [
-      "carbonate",
-      "sediment"
-    ],
-    "topics": [
-      "community",
-      "methane",
-      "geochemistry"
-    ],
-    "sites": [
-      "arctic-seeps"
-    ],
-    "domains": [
-      "Cold-seep eukaryotes",
-      "Cold-seep biogeochemistry"
-    ],
-    "study_type": "Borealis mud-volcano habitat study",
-    "study_profile": {
-      "spatial_scope": "Borealis mud volcano in the Polar North Atlantic.",
-      "temporal_scope": "Sampling date not extracted from the inspected material.",
-      "sample_design": "ROV observations of a gryphon, carbonates, and associated fauna.",
-      "habitats": [
-        "habitat:seep-carbonate",
-        "habitat:seep-sediment"
-      ],
-      "methods": [
-        "method:in-situ-monitoring",
-        "method:geochemistry"
-      ],
-      "measured_or_derived": [
-        "gryphon temperature, methane fluid and carbonate habitat"
-      ],
-      "focal_taxa": [],
-      "focal_processes": [],
-      "environmental_drivers": []
-    },
-    "key_findings": [
-      "A gryphon released warm 11.5°C Neogene sediment and methane-rich fluid. Irregular carbonates sheltered sessile fauna from trawling and may serve as nursery habitat for threatened fishes."
-    ],
-    "limitations": [
-      "Nursery use is a possible function of the observed shelter, not a measured recruitment rate."
-    ],
-    "cite_for": [
-      "Use as a Polar North Atlantic mud-volcano refuge, distinct from shelf seep inventories.",
-      "A gryphon released warm 11.5°C Neogene sediment and methane-rich fluid. Irregular carbonates sheltered sessile fauna from trawling and may serve as nursery habitat for threatened fishes."
-    ],
-    "do_not_overcite": [
-      "Nursery use is a possible function of the observed shelter, not a measured recruitment rate."
-    ],
-    "data_accessions": [],
-    "curation": {
-      "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
-      "last_verified": "2026-11-05",
-      "evidence_url": "https://europepmc.org/article/MED/39870611",
       "review_packet": "config/global_cold_seep_reviewed.json"
     }
   },
@@ -48964,6 +48400,1417 @@
       ],
       "first_publication_date": "2026-08-17",
       "date_evidence_url": "https://doi.org/10.1111/jeu.70115"
+    }
+  },
+  {
+    "id": "src:scs-mussel-recovery-hours",
+    "citation_key": "SCSMusselRecoveryHours",
+    "doi": "10.3390/biology15151305",
+    "title": "Rapid Post-Recovery Changes in the Gill Holobiont of the Deep-Sea Mussel Gigantidas haimaensis During Short-Term Ex Situ Maintenance",
+    "year": 2026,
+    "poles": [],
+    "collection": "scs-cold-seeps",
+    "regions": [
+      "region:south-china-sea",
+      "region:haima-seep"
+    ],
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "community",
+      "methods"
+    ],
+    "sites": [
+      "haima"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Short ex situ holobiont time series",
+    "study_profile": {
+      "spatial_scope": "Haima seep Gigantidas haimaensis gills; mussels recovered from approximately 1,400 m during Haiyang 6 cruise HYDZ6-202005.",
+      "temporal_scope": "Three animals per time point at 0, 3 and 9 h after retrieval; time zero was the shipboard baseline, not the seafloor.",
+      "sample_design": "Matched gill 16S amplicon profiles and host RNA-seq across short-term shipboard holding time points.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:host-transcriptomics",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "gill bacterial composition",
+        "host transcript changes"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Methyloprofundus represented 96.3%, 97.8% and 94.3% of relative abundance at 0, 3 and 9 h, respectively. Host transcription changed most at 3 h; no microbiome–transcript gene association survived multiple-test correction."
+    ],
+    "limitations": [
+      "A small shipboard time series with no in situ gill baseline or independent manipulation of stressors. Relative abundance cannot show absolute cell loss or growth. The cruise also supplies the companion muscle transcriptome study."
+    ],
+    "cite_for": [
+      "Short ex situ holobiont time series within the stated study scope.",
+      "Methyloprofundus represented 96.3%, 97.8% and 94.3% of relative abundance at 0, 3 and 9 h, respectively. Host transcription changed most at 3 h; no microbiome–transcript gene association survived multiple-test correction."
+    ],
+    "do_not_overcite": [
+      "A small shipboard time series with no in situ gill baseline or independent manipulation of stressors. Relative abundance cannot show absolute cell loss or growth. The cruise also supplies the companion muscle transcriptome study."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
+      "last_verified": "2026-12-09",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2079-7737/15/15/1305",
+      "review_packet": "config/cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:scs-shallow-mussel-seep-transplant",
+    "citation_key": "SCSShallowMusselSeepTransplant",
+    "doi": "10.1038/s42003-024-07382-0",
+    "title": "Shallow-water mussels (Mytilus galloprovincialis) adapt to deep-sea environment through transcriptomic and metagenomic insights",
+    "year": 2025,
+    "poles": [],
+    "collection": "scs-cold-seeps",
+    "regions": [
+      "region:south-china-sea",
+      "region:site-f-seep"
+    ],
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "methane",
+      "community"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Deep-sea host exposure experiment",
+    "study_profile": {
+      "spatial_scope": "Shallow-water Mytilus galloprovincialis transplanted to 1,119 m at Site F and fixed on site.",
+      "temporal_scope": "Mussels collected in May 2021; Site F exposures of 6 hours or 10 days, with an onboard control.",
+      "sample_design": "Compared host gill RNA across exposures and compared gill-associated metagenomes of long-term and control groups with published datasets.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:in-situ-transplant",
+        "method:host-transcriptomics",
+        "method:shotgun-metagenomics"
+      ],
+      "measured_or_derived": [
+        "host transcription and microbial composition"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Ten-day animals separated in transcript profiles from six-hour and onboard groups. Their gill metagenomes were heterogeneous but enriched in sequences assigned to a native deep-sea mussel-associated methanotroph."
+    ],
+    "limitations": [
+      "Seep exposure combines pressure and other conditions. Gill association does not demonstrate intracellular colonization, nutrition transfer or evolutionary adaptation."
+    ],
+    "cite_for": [
+      "Deep-sea host exposure experiment within the stated study scope.",
+      "Ten-day animals separated in transcript profiles from six-hour and onboard groups. Their gill metagenomes were heterogeneous but enriched in sequences assigned to a native deep-sea mussel-associated methanotroph."
+    ],
+    "do_not_overcite": [
+      "Seep exposure combines pressure and other conditions. Gill association does not demonstrate intracellular colonization, nutrition transfer or evolutionary adaptation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
+      "last_verified": "2026-12-09",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s42003-024-07382-0",
+      "review_packet": "config/cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:scs-pacbio-shortread-sediment-comparison",
+    "citation_key": "SCSPacbioShortreadSedimentComparison",
+    "doi": "10.1128/msphere.00770-24",
+    "title": "Improved resolution of microbial diversity in deep-sea surface sediments using PacBio long-read 16S rRNA gene sequencing",
+    "year": 2024,
+    "poles": [],
+    "collection": "scs-cold-seeps",
+    "regions": [
+      "region:south-china-sea",
+      "region:shenhu"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methods",
+      "community"
+    ],
+    "sites": [
+      "shenhu"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Sequencing-method comparison",
+    "study_profile": {
+      "spatial_scope": "Shenhu Station Z8, water depth 1,547 m; roughly the upper 10 cm of one sediment core, resolved in 1 cm increments.",
+      "temporal_scope": "Tan Kah Kee cruise, summer 2022.",
+      "sample_design": "Compared bacterial diversity inferred from full-length PacBio and partial-region Illumina 16S amplicons on subsamples of the same core.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "taxonomic assignment and diversity metrics"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The full-length assay assigned a greater fraction of units at species level and captured a stronger association between composition and depth (PERMANOVA R² = .477 versus .339 for short reads) in this core."
+    ],
+    "limitations": [
+      "Read length, primer target, and platform differ together; one core cannot establish general superiority or seep–background community differences. Archaeal reads were removed from the analysis."
+    ],
+    "cite_for": [
+      "Sequencing-method comparison within the stated study scope.",
+      "The full-length assay assigned a greater fraction of units at species level and captured a stronger association between composition and depth (PERMANOVA R² = .477 versus .339 for short reads) in this core."
+    ],
+    "do_not_overcite": [
+      "Read length, primer target, and platform differ together; one core cannot establish general superiority or seep–background community differences. Archaeal reads were removed from the analysis."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
+      "last_verified": "2026-12-09",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://journals.asm.org/doi/full/10.1128/msphere.00770-24",
+      "review_packet": "config/cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:scs-remirge-functional-phylogeny",
+    "citation_key": "SCSRemirgeFunctionalPhylogeny",
+    "doi": "10.1186/s40168-023-01723-7",
+    "title": "Phylogenetic diversity of functional genes in deep-sea cold seeps: a novel perspective on metagenomics",
+    "year": 2023,
+    "poles": [],
+    "collection": "scs-cold-seeps",
+    "regions": [
+      "region:south-china-sea",
+      "region:haima-seep"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methods",
+      "genomes",
+      "methane",
+      "sulfur",
+      "nitrogen"
+    ],
+    "sites": [
+      "haima",
+      "regional"
+    ],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Functional-gene reconstruction method",
+    "study_profile": {
+      "spatial_scope": "Five cold-seep datasets including 24 cm paired Haima cores from an active seep and nearby non-seep sediment (about 6.73 m away).",
+      "temporal_scope": "New Haima pair collected in 2019; other sites used prior metagenomic data.",
+      "sample_design": "Compared functional-gene sequence clusters across four 6 cm intervals, an adjacent control core and published seep datasets.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "functional-gene sequence clusters",
+        "depth-dependent gene diversity"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "At Haima, bulk abundances for many functional genes showed little depth separation, but phylogenetic clusters showed stratification for most AOM-associated genes and for nifH."
+    ],
+    "limitations": [
+      "Subsamples of one core are not independent seep replicates. Gene clusters describe potential and do not establish metabolic coupling or flux."
+    ],
+    "cite_for": [
+      "Functional-gene reconstruction method within the stated study scope.",
+      "At Haima, bulk abundances for many functional genes showed little depth separation, but phylogenetic clusters showed stratification for most AOM-associated genes and for nifH."
+    ],
+    "do_not_overcite": [
+      "Subsamples of one core are not independent seep replicates. Gene clusters describe potential and do not establish metabolic coupling or flux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
+      "last_verified": "2026-12-09",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-023-01723-7",
+      "review_packet": "config/cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:scs-mussel-muscle-recovery-transcripts",
+    "citation_key": "SCSMusselMuscleRecoveryTranscripts",
+    "doi": "10.1186/s12864-022-09064-9",
+    "title": "Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis",
+    "year": 2022,
+    "poles": [],
+    "collection": "scs-cold-seeps",
+    "regions": [
+      "region:south-china-sea",
+      "region:haima-seep"
+    ],
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "methods",
+      "symbioses"
+    ],
+    "sites": [
+      "haima"
+    ],
+    "domains": [
+      "Cold-seep eukaryotes",
+      "Cold-seep symbioses"
+    ],
+    "study_type": "Recovery-related host transcriptome series",
+    "study_profile": {
+      "spatial_scope": "Gigantidas haimaensis muscle from Haima, comparing in situ and laboratory samples.",
+      "temporal_scope": "In situ and 0-, 3- and 9-hour laboratory time points.",
+      "sample_design": "Compared muscle RNA from two seafloor-fixed animals and three specimens per post-recovery time point; not gill microbiome sequencing.",
+      "habitats": [
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:host-transcriptomics"
+      ],
+      "measured_or_derived": [
+        "host muscle differential expression"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The first surface-sampled group showed 5,460 differentially expressed genes compared with the seafloor-fixed group; post-recovery profiles separated from the in situ group."
+    ],
+    "limitations": [
+      "A single ascent and holding sequence changes several factors at once. Muscle transcription cannot identify a gill microbiome change or isolate a recovery stressor."
+    ],
+    "cite_for": [
+      "Recovery-related host transcriptome series within the stated study scope.",
+      "The first surface-sampled group showed 5,460 differentially expressed genes compared with the seafloor-fixed group; post-recovery profiles separated from the in situ group."
+    ],
+    "do_not_overcite": [
+      "A single ascent and holding sequence changes several factors at once. Muscle transcription cannot identify a gill microbiome change or isolate a recovery stressor."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
+      "last_verified": "2026-12-09",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s12864-022-09064-9",
+      "review_packet": "config/cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:gcs-svalbard-isostatic-hydrate",
+    "citation_key": "GCSSvalbardIsostaticHydrate",
+    "doi": "10.1038/s41467-017-02550-9",
+    "title": "Gas hydrate dissociation off Svalbard induced by isostatic rebound rather than global warming",
+    "year": 2018,
+    "poles": [
+      "Arctic"
+    ],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Porewater and isostatic-rebound model",
+    "study_profile": {
+      "spatial_scope": "Sediment cores drilled off Prins Karls Forland, western Svalbard.",
+      "temporal_scope": "R/V Maria S. Merian MSM57, August 2016; postglacial history evaluated by modeling.",
+      "sample_design": "Measured porewater chlorinity and isotopes in West Svalbard slope cores and tested hydrate-dissociation scenarios against relative sea-level history.",
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:glacial-isostatic-modeling"
+      ],
+      "measured_or_derived": [
+        "porewater chloride and modeled hydrate flux"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Low chloride and isotope profiles supported hydrate-derived freshening at the sampled upper slope. A postglacial rebound scenario explained its modeled onset around 8,000 years ago."
+    ],
+    "limitations": [
+      "Onset is modeled, not directly dated at a seep. This does not rule out contemporary temperature effects at other depths or sites."
+    ],
+    "cite_for": [
+      "Separate postglacial pressure release from anthropogenic bottom-water warming when discussing Svalbard hydrate seepage.",
+      "Low chloride and isotope profiles supported hydrate-derived freshening at the sampled upper slope. A postglacial rebound scenario explained its modeled onset around 8,000 years ago."
+    ],
+    "do_not_overcite": [
+      "Onset is modeled, not directly dated at a seep. This does not rule out contemporary temperature effects at other depths or sites."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41467-017-02550-9",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:gcs-molloy-hydrate-mounds",
+    "citation_key": "GCSMolloyHydrateMounds",
+    "doi": "10.1038/s41467-025-67165-x",
+    "title": "Deep-sea gas hydrate mounds and chemosynthetic fauna discovered at 3640 m on the Molloy Ridge, Greenland Sea",
+    "year": 2025,
+    "poles": [
+      "Arctic"
+    ],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "sediment",
+      "bottom-water"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry",
+      "community"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep biogeochemistry",
+      "Cold-seep eukaryotes"
+    ],
+    "study_type": "Deep Arctic hydrate-mound discovery",
+    "study_profile": {
+      "spatial_scope": "Freya hydrate mounds at Molloy Ridge, Greenland Sea, around 3,640 m; with Jøtul vents and other Arctic sites as comparisons.",
+      "temporal_scope": "Ocean Census Arctic Deep–EXTREME24, R/V Kronprins Haakon: Freya surveyed 18 May 2024 and Jøtul sampled 12–13 May.",
+      "sample_design": "Matched multibeam sonar and CTD observations with ROV Aurora videos, samples of hydrate-associated hydrocarbons and faunal specimens.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:seep-bottom-water"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "hydrate gas, bubble rise and seep fauna"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Three hydrate mounds supported aggregations of tubeworms and more than 20 faunal morphospecies. Acoustic bubble flares reached about 290 m water depth. At family level, Freya’s fauna resembled that of deep Arctic vents."
+    ],
+    "limitations": [
+      "An acoustic flare top is not atmospheric methane flux. Family-level similarity is not proof of connectivity or the same symbiosis mechanism."
+    ],
+    "cite_for": [
+      "Use as a very deep Greenland Sea seep comparator; cite water-column flares and seafloor fauna separately, and keep seep and vent habitats distinct.",
+      "Three hydrate mounds supported aggregations of tubeworms and more than 20 faunal morphospecies. Acoustic bubble flares reached about 290 m water depth. At family level, Freya’s fauna resembled that of deep Arctic vents."
+    ],
+    "do_not_overcite": [
+      "An acoustic flare top is not atmospheric methane flux. Family-level similarity is not proof of connectivity or the same symbiosis mechanism."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41467-025-67165-x",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:gcs-borealis-mud-volcano",
+    "citation_key": "GCSBorealisMudVolcano",
+    "doi": "10.1038/s41467-024-55712-x",
+    "title": "Sanctuary for vulnerable Arctic species at the Borealis Mud Volcano",
+    "year": 2025,
+    "poles": [
+      "Arctic"
+    ],
+    "collection": "global-cold-seeps",
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "compartments": [
+      "carbonate",
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "domains": [
+      "Cold-seep eukaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "study_type": "Borealis mud-volcano habitat study",
+    "study_profile": {
+      "spatial_scope": "Four Borealis mud volcano craters and adjacent carbonate, mat and background habitats, southwestern Barents Sea.",
+      "temporal_scope": "Sampling date not extracted from the inspected material.",
+      "sample_design": "Combined bubble-flare mapping, ROV surveys, core and fluid geochemistry and video-based comparisons by substrate.",
+      "habitats": [
+        "habitat:seep-carbonate",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "gryphon temperature, methane fluid and carbonate habitat"
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Methane vented from four main craters with patches of microbial mats and siboglinid tubeworms. The study recorded Primnoa resedaeformis only on jagged carbonate, where redfish were also observed."
+    ],
+    "limitations": [
+      "Images did not determine survival, recruitment or a nursery effect. Visible mats do not establish microbial taxonomic composition, and video did not always resolve redfish to species."
+    ],
+    "cite_for": [
+      "Use for contrast among chemosynthetic patches, carbonate-associated fauna and background bottom; flag the nursery proposal as untested.",
+      "Methane vented from four main craters with patches of microbial mats and siboglinid tubeworms. The study recorded Primnoa resedaeformis only on jagged carbonate, where redfish were also observed."
+    ],
+    "do_not_overcite": [
+      "Images did not determine survival, recruitment or a nursery effect. Visible mats do not establish microbial taxonomic composition, and video did not always resolve redfish to species."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41467-024-55712-x",
+      "review_packet": "config/global_cold_seep_reviewed.json"
+    }
+  },
+  {
+    "id": "src:fl-bipolar-aquatic-giant-virus-data-catalog",
+    "doi": "10.1038/s41597-026-08932-3",
+    "citation_key": "FLBipolarAquaticGiantVirusDataCatalog",
+    "title": "Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic",
+      "Antarctic"
+    ],
+    "domains": [
+      "Arctic viruses",
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:southern-ocean",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Secondary environmental data catalog",
+    "study_profile": {
+      "spatial_scope": "Reused public seawater, Arctic sea-ice and Antarctic saline-lake metagenomes; the input count combines environments rather than representing a balanced bipolar survey.",
+      "temporal_scope": "Public data search through January 2026; combines previously sampled campaigns.",
+      "sample_design": "Compiled public environmental metagenomes and reported a nonredundant catalog alongside input provenance and quality-control summaries.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice",
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Habitat-level input counts and final catalog summary."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The catalog contains 1,565 representative giant-virus genome bins from 1,198 metagenomes. Inputs included 25 Arctic sea-ice samples and 654 Antarctic saline-lake samples, so those are not comparable sample totals."
+    ],
+    "limitations": [
+      "More assemblies do not mean more infection or activity; differing habitats, campaigns, sequencing and coverage prevent raw catalog counts from being interpreted as comparable regional richness."
+    ],
+    "cite_for": [
+      "Cite for which polar aquatic habitats are represented, and for recognizing the small Arctic sea-ice component within a much larger mixed catalog."
+    ],
+    "do_not_overcite": [
+      "More assemblies do not mean more infection or activity; differing habitats, campaigns, sequencing and coverage prevent raw catalog counts from being interpreted as comparable regional richness."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08932-3",
+      "review_packet": "config/field_reviewed_2026-12-09_regional_comparisons_and_environmental_viruses.json",
+      "verified_fields": [
+        "arctic-viruses",
+        "antarctic-viruses"
+      ],
+      "first_publication_date": "2026-12-05",
+      "date_evidence_url": "https://www.nature.com/articles/s41597-026-08932-3",
+      "after_discovery_cutoff": true
+    }
+  },
+  {
+    "id": "src:fl-svalbard-glacial-river-methane-sources",
+    "doi": "10.1038/s41467-026-77190-z",
+    "citation_key": "FLSvalbardGlacialRiverMethaneSources",
+    "title": "Subglacial geology and thermal conditions regulate methane emissions from Svalbard glaciers",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Glacial-river transects with source and thermal interpretation",
+    "study_profile": {
+      "spatial_scope": "148 river-water samples in transects of 19 glacial catchments across central Svalbard, from glacier termini downstream.",
+      "temporal_scope": "Summer-accessible glacier catchments; individual transects and discharge years are listed in Supplementary Table 1.",
+      "sample_design": "Compared methane concentrations, isotope signatures and selected hydrocarbon ratios with bedrock maps and independent constraints on the basal thermal regime.",
+      "habitats": [
+        "habitat:glacier-fed-freshwater",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "River-transect concentration and isotope measurements, with hydrocarbon ratios for a subset."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The glacier-terminus samples contained 9–1,700 nM methane; meltwater supersaturation reached up to 425 times the equilibrium concentration. Isotope and light hydrocarbon results supported a chiefly thermogenic source overall."
+    ],
+    "limitations": [
+      "Thermogenic attribution is based on tracers and can coexist with microbial production or oxidation. The authors’ upscaled runoff export is not a direct measurement of annual atmospheric emissions."
+    ],
+    "cite_for": [
+      "Use as an onshore Arctic comparator for source attribution and freshwater delivery, not as a marine cold seep or microbiome inventory."
+    ],
+    "do_not_overcite": [
+      "Thermogenic attribution is based on tracers and can coexist with microbial production or oxidation. The authors’ upscaled runoff export is not a direct measurement of annual atmospheric emissions."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-77190-z",
+      "review_packet": "config/field_reviewed_2026-12-09_regional_comparisons_and_environmental_viruses.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ],
+      "first_publication_date": "2026-09-08",
+      "date_evidence_url": "https://www.nature.com/articles/s41467-026-77190-z"
+    }
+  },
+  {
+    "id": "src:fl-costa-rica-methane-seep-morphospecies-inventory",
+    "doi": "10.3897/zookeys.1222.134385",
+    "citation_key": "FLCostaRicaMethaneSeepMorphospeciesInventory",
+    "title": "A faunal inventory of methane seeps on the Pacific margin of Costa Rica",
+    "year": 2025,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:costa-rica-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Multi-cruise regional faunal inventory",
+    "compartments": [
+      "interface",
+      "sediment"
+    ],
+    "topics": [
+      "community"
+    ],
+    "sites": [
+      "costa-rica"
+    ],
+    "study_profile": {
+      "spatial_scope": "Methane seeps on the central Pacific continental margin of Costa Rica, including mounds, faults and slide settings.",
+      "temporal_scope": "Five Atlantis and Falkor cruises, 2009–2019, using Alvin and SuBastian.",
+      "sample_design": "Compiled dive collections and standardized faunal determinations to compare site occurrences and regional ranges.",
+      "habitats": [
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Pooled cruise inventories with a narrower formally described species range assessment."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The regional inventory identified 488 morphospecies. Geographic ranges were summarized for 131 described species, including 38 then known only from Costa Rica and Panama."
+    ],
+    "limitations": [
+      "Collected morphospecies are not all formally delimited species. Sampling coverage and off-seep knowledge vary, so inventory counts cannot alone infer true endemism or compare alpha diversity directly."
+    ],
+    "cite_for": [
+      "Use for the difference between an inventory of morphospecies and a list of formally described species when comparing different seep margins."
+    ],
+    "do_not_overcite": [
+      "Collected morphospecies are not all formally delimited species. Sampling coverage and off-seep knowledge vary, so inventory counts cannot alone infer true endemism or compare alpha diversity directly."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770332/",
+      "review_packet": "config/field_reviewed_2026-12-09_regional_comparisons_and_environmental_viruses.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-costa-rica-seep-limpet-vouchers",
+    "doi": "10.3897/zookeys.1214.128594",
+    "citation_key": "FLCostaRicaSeepLimpetVouchers",
+    "title": "New species and records of limpets (Mollusca, Gastropoda) from the Pacific Costa Rica Margin",
+    "year": 2024,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:costa-rica-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Voucher-linked taxonomy and site records",
+    "compartments": [
+      "interface"
+    ],
+    "topics": [
+      "community"
+    ],
+    "sites": [
+      "costa-rica"
+    ],
+    "study_profile": {
+      "spatial_scope": "Tropical Pacific margin of Costa Rica, including Jaco Scar, Quepos Seep, and Mound 12.",
+      "temporal_scope": "Samples from 2009, 2010 and 2017–2019 Atlantis and Falkor cruises; some campaigns overlap the regional faunal inventory.",
+      "sample_design": "Compared shell and radular characters with two genetic markers and linked taxonomic treatments to specimens and dive-locality records.",
+      "habitats": [
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Voucher-based morphology and phylogenetic treatment with an explicit type locality and substrate."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The type series of Pseudolepetodrilus costaricensis links the new genus and species to specimens collected on tubeworms at Jaco Scar at 1,760 m."
+    ],
+    "limitations": [
+      "Specimen occurrence on seep tubeworms or other substrate does not demonstrate seep obligacy, nutritional dependence, or a microbial symbiosis."
+    ],
+    "cite_for": [
+      "Use for taxonomic names and specimen-verified substrate and locality references, not as independent replication of regional inventory sites."
+    ],
+    "do_not_overcite": [
+      "Specimen occurrence on seep tubeworms or other substrate does not demonstrate seep obligacy, nutritional dependence, or a microbial symbiosis."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11491734/",
+      "review_packet": "config/field_reviewed_2026-12-09_regional_comparisons_and_environmental_viruses.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-shenhu-quaternary-canyons-hydrate-stability",
+    "doi": "10.3389/fmars.2025.1530207",
+    "citation_key": "FLShenhuQuaternaryCanyonsHydrateStability",
+    "title": "Quaternary gas hydrate dissociation promotes the formation of Shenhu Canyon Group in the South China Sea",
+    "year": 2025,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seismic interpretation and paleo-hydrate stability modeling",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "shenhu"
+    ],
+    "study_profile": {
+      "spatial_scope": "Shenhu Canyon Group and adjacent Baiyun and Liwan settings of the northern South China Sea.",
+      "temporal_scope": "2009–2010 seismic acquisition and modeled changes over the past 2.5 million years.",
+      "sample_design": "Interpreted multichannel seismic profiles and well data, then modeled hydrate stability under reconstructed bottom temperature and sea level.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:seismic-reflection-profiling"
+      ],
+      "measured_or_derived": [
+        "Seismic features, well control and model-based gas hydrate stability-zone reconstructions."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The authors interpreted buried pockmarks and gas chimneys near paleo-canyons, and used modeled thinning of the hydrate stability zone to propose episodes of methane release preceding canyon development."
+    ],
+    "limitations": [
+      "The proposed canyon-formation pathway is based on seismic associations and model assumptions, not a directly dated series of fluid discharges or direct evidence of present activity."
+    ],
+    "cite_for": [
+      "Cite as geological context for paleo-seepage and possible canyon initiation near seep-related features; not a modern microbiome or emission study."
+    ],
+    "do_not_overcite": [
+      "The proposed canyon-formation pathway is based on seismic associations and model assumptions, not a directly dated series of fluid discharges or direct evidence of present activity."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1530207/full",
+      "review_packet": "config/field_reviewed_2026-12-09_regional_comparisons_and_environmental_viruses.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-dry-valleys-lithobiont-dew-frost-potential",
+    "doi": "10.1007/s00425-026-05011-0",
+    "citation_key": "FLDryValleysLithobiontDewFrostPotential",
+    "title": "Dew and frost do not serve as water sources for rock-dwelling organisms in the Dry Valleys of Antarctica",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:mcmurdo-dry-valleys"
+    ],
+    "expedition_ids": [],
+    "study_type": "Meteorological constraint on water availability to lithobionts",
+    "study_profile": {
+      "spatial_scope": "Low-elevation Dry Valley stations at Lake Fryxell and Explorer Cove plus coastal Marble Point; direct rock temperatures at Marble Point.",
+      "temporal_scope": "Hourly meteorological records summarized for 2015–2020.",
+      "sample_design": "Used air and rock temperatures, humidity and wind to evaluate potential dew and frost windows under field conditions.",
+      "habitats": [],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Comparison of air frost point with measured rock temperature and environmental screening of candidate events."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "For Marble Point, a temperature-only calculation gave 49.4 potentially frost-compatible hours per year. With the authors’ wind, timing and snowfall screens, the inferred growing-season window fell to about 0.8 hours per year."
+    ],
+    "limitations": [
+      "A calculated condensation window is not a direct measurement of lithobiont hydration or activity. The analysis does not encompass all elevations, snowmelt sources or sheltered fissures."
+    ],
+    "cite_for": [
+      "Use for distinguishing meteorologically feasible condensation from presumed water inputs in Antarctic rock habitat."
+    ],
+    "do_not_overcite": [
+      "A calculated condensation window is not a direct measurement of lithobiont hydration or activity. The analysis does not encompass all elevations, snowmelt sources or sheltered fissures."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00425-026-05011-0",
+      "review_packet": "config/field_reviewed_2026-12-09_snow_rock_and_ocean_context.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-martel-inlet-snow-bacterial-biogeography",
+    "doi": "10.1007/s11274-026-04918-w",
+    "citation_key": "FLMartelInletSnowBacterialBiogeography",
+    "title": "Disentangling bacterial diversity and biogeography in snow-covered regions",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:king-george-island",
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Antarctic field sampling and cross-study snow amplicon comparison",
+    "study_profile": {
+      "spatial_scope": "New Martel Inlet snow samples from King George Island, alongside published continental and maritime Antarctic and non-polar datasets.",
+      "temporal_scope": "Field campaigns in December 2019–January 2020 and November 2021; comparator surveys collected separately.",
+      "sample_design": "Combined new 16S profiles with public snow datasets; compared diversity and estimated taxon prevalence across sites.",
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:climate-reanalysis"
+      ],
+      "measured_or_derived": [
+        "Taxon prevalence by genus and family across the combined 16S dataset."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "No bacterial genus or family was detected in every sample under the paper’s strict 100%-prevalence rule, at either tested relative-abundance threshold."
+    ],
+    "limitations": [
+      "Cross-study comparisons mix site, climate and sampling designs; lack of a 100%-prevalence core does not exclude more widely shared taxa under less stringent definitions. Not sea ice."
+    ],
+    "cite_for": [
+      "Cite for snow-site heterogeneity and to illustrate how a core microbiome depends on the prevalence rule and geographic sampling."
+    ],
+    "do_not_overcite": [
+      "Cross-study comparisons mix site, climate and sampling designs; lack of a 100%-prevalence core does not exclude more widely shared taxa under less stringent definitions. Not sea ice."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://link.springer.com/article/10.1007/s11274-026-04918-w",
+      "review_packet": "config/field_reviewed_2026-12-09_snow_rock_and_ocean_context.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-concordia-snow-and-ice-interannual-16s",
+    "doi": "10.3390/life16040596",
+    "citation_key": "FLConcordiaSnowAndIceInterannual16S",
+    "title": "Interannual Bacterial Diversity Variability in Antarctic Snow/Ice Samples in the Vicinity of Concordia Station",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Harmonized reanalysis of two Antarctic Plateau campaigns",
+    "study_profile": {
+      "spatial_scope": "Concordia Station, Dome C; 81 snow and ice samples from three sampling areas at different distances from the station.",
+      "temporal_scope": "Austral summers 2015–2016 (42 samples) and 2018–2019 (39 samples).",
+      "sample_design": "Reprocessed public bacterial amplicon data and compared alpha diversity, between-year dissimilarity, within-year dispersion and a turnover null model.",
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Year-group diversity tests and dissimilarity analyses on the 81 reprocessed samples."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Observed richness did not differ significantly, but community composition separated between campaigns across all four dissimilarity metrics. Abundance-weighted comparisons showed the greatest separation."
+    ],
+    "limitations": [
+      "This reuses prior campaign data and is not independent replication. Between-year dispersion differed, and failure to reject one null model does not prove purely random assembly. Not marine ice."
+    ],
+    "cite_for": [
+      "Cite for distinguishing richness, relative-abundance shifts and possible assembly processes in reanalyzed inland snow and ice."
+    ],
+    "do_not_overcite": [
+      "This reuses prior campaign data and is not independent replication. Between-year dispersion differed, and failure to reject one null model does not prove purely random assembly. Not marine ice."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.mdpi.com/2075-1729/16/4/596",
+      "review_packet": "config/field_reviewed_2026-12-09_snow_rock_and_ocean_context.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-mirai-chukchi-borderland-pacific-water-heat",
+    "doi": "10.1038/s41598-024-81994-8",
+    "citation_key": "FLMiraiChukchiBorderlandPacificWaterHeat",
+    "title": "Subsurface warming associated with Pacific Summer Water transport toward the Chukchi Borderland in the Arctic Ocean",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:chukchi-borderland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Repeat hydrographic cruises and a canyon mooring comparison",
+    "study_profile": {
+      "spatial_scope": "Southern Chukchi Borderland and Barrow Canyon in the Pacific Arctic.",
+      "temporal_scope": "R/V Mirai hydrography within 1999–2020 and Barrow Canyon mooring observations within 2002–2020.",
+      "sample_design": "Estimated subsurface Pacific Summer Water heat content from temperature and salinity and compared it to canyon measurements.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "CTD/XCTD profiles and heat-content integration over the study’s subsurface layer."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Estimated subsurface heat content in the study’s southern Chukchi Borderland domain was 316 MJ m⁻² in 1999 and 571 MJ m⁻² in 2020; the fitted increase was 16.6 ± 10.6 MJ m⁻² yr⁻¹ (95% confidence interval)."
+    ],
+    "limitations": [
+      "Ship coverage varied among years. The circulation interpretation combines correlation, hydrography and dynamically inferred pathways, not direct tracking of the same water parcels or a microbial survey."
+    ],
+    "cite_for": [
+      "Use as an independently observed Pacific Arctic voyage comparator for subsurface water pathways along a northbound transect."
+    ],
+    "do_not_overcite": [
+      "Ship coverage varied among years. The circulation interpretation combines correlation, hydrography and dynamically inferred pathways, not direct tracking of the same water parcels or a microbial survey."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41598-024-81994-8",
+      "review_packet": "config/field_reviewed_2026-12-09_snow_rock_and_ocean_context.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-mosaic-phytoplankton-polar-night-overwintering",
+    "doi": "10.1038/s41559-026-03234-8",
+    "citation_key": "FLMosaicPhytoplanktonPolarNightOverwintering",
+    "title": "Phytoplankton overwintering strategies in the central Arctic Ocean",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:central-arctic"
+    ],
+    "expedition_ids": [
+      "expedition:mosaic-2019-2020"
+    ],
+    "study_type": "Drifting upper-ocean field time series with standardized light assays",
+    "study_profile": {
+      "spatial_scope": "Upper ocean along the central Arctic ice drift; the main cell and incubation comparisons use 20 m or the chlorophyll maximum.",
+      "temporal_scope": "MOSAiC, Polarstern, October 2019–September 2020.",
+      "sample_design": "Combined seasonal pigment and cell observations with carbon-fixation assays under reference light and lineage-level transcript comparisons.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:flow-cytometry",
+        "method:primary-production-assay",
+        "method:metatranscriptomics"
+      ],
+      "measured_or_derived": [
+        "Upper-ocean chlorophyll and parallel cell observations over the seasonal drift.",
+        "Radiocarbon uptake assays compared across months under a common light regime with a dark control."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The phytoplankton biomass proxy declined at the onset of polar night but stayed relatively stable from early January to March.",
+      "The seasonal carbon fixation comparison measured potential net production under standardized illumination; it was not a measurement of carbon fixation under the contemporaneous ice or in darkness."
+    ],
+    "limitations": [
+      "One drifting expedition confounds part of the seasonal pattern with geography. Neither the illuminated carbon assay nor transcripts establish in situ carbon fixation during darkness. These samples are not solid ice cores."
+    ],
+    "cite_for": [
+      "Cite for pelagic phytoplankton persistence through the polar night and for distinguishing winter photosynthetic capacity from actual production in darkness."
+    ],
+    "do_not_overcite": [
+      "One drifting expedition confounds part of the seasonal pattern with geography. Neither the illuminated carbon assay nor transcripts establish in situ carbon fixation during darkness. These samples are not solid ice cores."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41559-026-03234-8",
+      "review_packet": "config/field_reviewed_2026-12-09_voyages_and_polar_microbiomes.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ],
+      "first_publication_date": "2026-12-04",
+      "date_evidence_url": "https://www.nature.com/articles/s41559-026-03234-8",
+      "after_discovery_cutoff": true
+    }
+  },
+  {
+    "id": "src:fl-stordalen-peat-microbial-states",
+    "doi": "10.1038/s41586-026-11359-w",
+    "citation_key": "FLStordalenPeatMicrobialStates",
+    "title": "Stable microbial states in an unstable Arctic landscape",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:stordalen-mire"
+    ],
+    "expedition_ids": [],
+    "study_type": "Repeated peat cores across permafrost thaw habitats",
+    "study_profile": {
+      "spatial_scope": "Stordalen Mire, northern Sweden; frozen palsa, partly thawed bog and fully thawed fen, stratified by soil depth.",
+      "temporal_scope": "Annual late-July field sampling, 2011–2017.",
+      "sample_design": "Repeated coring across habitats; compared genome-resolved composition and functions with transcription and field geochemistry.",
+      "habitats": [
+        "habitat:peat",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:genome-resolved-analysis",
+        "method:metatranscriptomics",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Community-wide protein clusters and curated C, N and S pathways from the genome-resolved time series.",
+        "Study MAG catalog and species-level sequence clustering."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Within habitat-by-depth strata, the study found no significant temporal shift in encoded functional profiles for 92% of strata; the exception was the 30–39 cm fen layer.",
+      "The authors reconstructed 13,290 metagenome-assembled genomes, grouped into 1,806 species-level taxa; those are distinct counts."
+    ],
+    "limitations": [
+      "Same-season samples from one mire. Lack of a significant change in encoded functions does not imply unchanged fluxes, universal stability or resilience after future thaw."
+    ],
+    "cite_for": [
+      "Cite as evidence that within-habitat temporal stability can coexist with distinct microbial states across a thaw gradient."
+    ],
+    "do_not_overcite": [
+      "Same-season samples from one mire. Lack of a significant change in encoded functions does not imply unchanged fluxes, universal stability or resilience after future thaw."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://www.nature.com/articles/s41586-026-11359-w",
+      "review_packet": "config/field_reviewed_2026-12-09_voyages_and_polar_microbiomes.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ],
+      "first_publication_date": "2026-12-02",
+      "date_evidence_url": "https://www.nature.com/articles/s41586-026-11359-w",
+      "after_discovery_cutoff": true
+    }
+  },
+  {
+    "id": "src:fl-gerlache-bismarck-water-mass-microbial-fingerprints",
+    "doi": "10.1186/s12915-026-02621-8",
+    "citation_key": "FLGerlacheBismarckWaterMassMicrobialFingerprints",
+    "title": "Microbial fingerprinting of marine water masses in an Antarctic and hydrographically complex area",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes",
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Hydrographic transect and size-fractionated microbial profiling",
+    "study_profile": {
+      "spatial_scope": "Thirteen stations along Gerlache–Bismarck Strait, from off Brabant Island to off Anvers Island.",
+      "temporal_scope": "R/V Karpuj, February 2020.",
+      "sample_design": "Assigned hydrographic samples to five water-mass classes and used 16S and 18S rRNA amplicons to compare prokaryotes and microbial eukaryotes among size fractions.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Water-mass assignment, size-fractionated amplicon profiles, and variant-level indicator analysis."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Bacteroidota and Proteobacteria were among the abundant groups across the sampled water masses, yet the indicator analysis recovered different lists of sequence variants for each water mass."
+    ],
+    "limitations": [
+      "One austral-summer transect; indicator ASVs depend on the sample set, fractionation and mixing classification. Amplicons do not measure metabolism or establish that an ASV uniquely identifies a water mass elsewhere."
+    ],
+    "cite_for": [
+      "Cite as a regional example of microbial assemblages adding biological context to physically defined water masses."
+    ],
+    "do_not_overcite": [
+      "One austral-summer transect; indicator ASVs depend on the sample set, fractionation and mixing classification. Amplicons do not measure metabolism or establish that an ASV uniquely identifies a water mass elsewhere."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://link.springer.com/article/10.1186/s12915-026-02621-8",
+      "review_packet": "config/field_reviewed_2026-12-09_voyages_and_polar_microbiomes.json",
+      "verified_fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-kgi-lake-c2020-aerobic-methanotrophy",
+    "doi": "10.1007/s00248-026-02717-2",
+    "citation_key": "FLKgiLakeC2020AerobicMethanotrophy",
+    "title": "Temperature Response of Aerobic Methane-Oxidizing Bacteria in Lake Sediments from King George Island, Maritime Antarctica",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:king-george-island"
+    ],
+    "expedition_ids": [],
+    "study_type": "Freshwater sediment isotope-tracing incubation",
+    "study_profile": {
+      "spatial_scope": "Lake C-2020, Fildes Peninsula; diver-collected surface sediment from 3 m water depth.",
+      "temporal_scope": "Sediment collected in February 2020; results evaluated over a laboratory time series.",
+      "sample_design": "Compared incubations using methane isotope labeling, phospholipid-derived fatty acids and 16S community profiling.",
+      "habitats": [
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:stable-isotope-probing",
+        "method:lipid-biomarker-analysis",
+        "method:amplicon-sequencing",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Labeled-versus-unlabeled methane treatments and compound-specific isotope analysis, interpreted separately from 16S profiles."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Multiple fatty-acid markers incorporated methane-derived carbon under both tested temperatures; 16S profiles identified candidate organisms but did not directly assign isotope uptake to individual taxa."
+    ],
+    "limitations": [
+      "Incubations originate from one lake and one collection; fatty-acid labeling integrates assimilation and possible transfer, and does not measure an in situ whole-lake methane sink."
+    ],
+    "cite_for": [
+      "Use as an Antarctic freshwater sediment example of an activity-linked biomarker study, distinct from marine seep and sea-ice communities."
+    ],
+    "do_not_overcite": [
+      "Incubations originate from one lake and one collection; fatty-acid labeling integrates assimilation and possible transfer, and does not measure an in situ whole-lake methane sink."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00248-026-02717-2",
+      "review_packet": "config/field_reviewed_2026-12-09_voyages_and_polar_microbiomes.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
     }
   }
 ]

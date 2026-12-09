@@ -1,0 +1,277 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1007/s00425-026-05011-0",
+      "slug": "dry-valleys-lithobiont-dew-frost-potential",
+      "title_zh": "南极干谷岩栖生物的露霜供水潜力",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:mcmurdo-dry-valleys"
+      ],
+      "habitats": [],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00425-026-05011-0",
+      "type": [
+        "Meteorological constraint on water availability to lithobionts",
+        "利用气象数据约束岩栖生物可获得的水分"
+      ],
+      "scope": [
+        "Low-elevation Dry Valley stations at Lake Fryxell and Explorer Cove plus coastal Marble Point; direct rock temperatures at Marble Point.",
+        "弗里克塞尔湖、探险者湾的低海拔干谷站及沿海马布尔角；马布尔角直接测定岩面温度。"
+      ],
+      "time": [
+        "Hourly meteorological records summarized for 2015–2020.",
+        "按小时整理 2015—2020 年气象记录。"
+      ],
+      "design": [
+        "Used air and rock temperatures, humidity and wind to evaluate potential dew and frost windows under field conditions.",
+        "用空气与岩面温度、湿度和风速评估野外可能形成露霜的时段。"
+      ],
+      "use": [
+        "Use for distinguishing meteorologically feasible condensation from presumed water inputs in Antarctic rock habitat.",
+        "可用于区分南极岩石生境中气象上可能发生的凝结与推测的水分输入。"
+      ],
+      "limit": [
+        "A calculated condensation window is not a direct measurement of lithobiont hydration or activity. The analysis does not encompass all elevations, snowmelt sources or sheltered fissures.",
+        "估算的凝结时段并非直接测得岩栖生物水分吸收或活动；分析不涵盖所有海拔、融雪水源或避风裂隙。"
+      ],
+      "findings": [
+        {
+          "id": "marble-point-frost-window",
+          "object": "driver:moisture",
+          "evidence": "modeled",
+          "statement": [
+            "For Marble Point, a temperature-only calculation gave 49.4 potentially frost-compatible hours per year. With the authors’ wind, timing and snowfall screens, the inferred growing-season window fell to about 0.8 hours per year.",
+            "马布尔角仅按温度估算，每年约有 49.4 小时可能形成霜；按作者的风速、时段及降雪筛选条件，推算的生长季窗口降至每年约 0.8 小时。"
+          ],
+          "basis": [
+            "Comparison of air frost point with measured rock temperature and environmental screening of candidate events.",
+            "比较空气霜点与实测岩面温度，并依据环境条件筛选候选事件。"
+          ],
+          "locator": [
+            "Materials and methods, Meteorological measurements and Quantification of dew/frost amounts; Results, Table 3.",
+            "材料与方法：气象测量及露霜量估算；结果：表 3。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s11274-026-04918-w",
+      "slug": "martel-inlet-snow-bacterial-biogeography",
+      "title_zh": "马特尔湾与全球积雪细菌的生物地理比较",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:king-george-island",
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:climate-reanalysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s11274-026-04918-w",
+      "type": [
+        "Antarctic field sampling and cross-study snow amplicon comparison",
+        "南极野外采样与跨研究积雪扩增子比较"
+      ],
+      "scope": [
+        "New Martel Inlet snow samples from King George Island, alongside published continental and maritime Antarctic and non-polar datasets.",
+        "乔治王岛马特尔湾新采积雪，以及既有的南极大陆、海洋性南极和非极地区域数据集。"
+      ],
+      "time": [
+        "Field campaigns in December 2019–January 2020 and November 2021; comparator surveys collected separately.",
+        "野外航次为 2019 年 12 月至 2020 年 1 月及 2021 年 11 月；对比调查为独立采集。"
+      ],
+      "design": [
+        "Combined new 16S profiles with public snow datasets; compared diversity and estimated taxon prevalence across sites.",
+        "将新增 16S 图谱与公开积雪数据结合，比较多样性及各站位分类单元检出率。"
+      ],
+      "use": [
+        "Cite for snow-site heterogeneity and to illustrate how a core microbiome depends on the prevalence rule and geographic sampling.",
+        "可用于说明各地积雪群落异质性，以及核心微生物组的判定如何取决于检出率规则与采样地理范围。"
+      ],
+      "limit": [
+        "Cross-study comparisons mix site, climate and sampling designs; lack of a 100%-prevalence core does not exclude more widely shared taxa under less stringent definitions. Not sea ice.",
+        "跨研究比较混合站点、气候及采样设计；未见检出率为 100% 的核心群落，不排除采用较宽松定义时存在广泛共享类群。研究对象不是海冰。"
+      ],
+      "findings": [
+        {
+          "id": "no-strict-all-sample-snow-core",
+          "object": "habitat:polar-snowpack",
+          "evidence": "inferred",
+          "statement": [
+            "No bacterial genus or family was detected in every sample under the paper’s strict 100%-prevalence rule, at either tested relative-abundance threshold.",
+            "按论文的 100% 检出率标准，在两个受测相对丰度阈值下，均未发现每份样本中都能检出的细菌属或科。"
+          ],
+          "basis": [
+            "Taxon prevalence by genus and family across the combined 16S dataset.",
+            "在整合的 16S 数据中按属和科估算各类群检出率。"
+          ],
+          "locator": [
+            "Materials and methods, 16S rRNA gene amplicon datasets and Statistical analyses; Results, Structure and geographic patterns of nival bacterial communities across global sites.",
+            "材料与方法：16S rRNA 扩增子数据集及统计分析；结果：全球站点积雪细菌群落的组成及地理格局。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/life16040596",
+      "slug": "concordia-snow-and-ice-interannual-16s",
+      "title_zh": "协和站周边雪冰细菌的年际变化",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2075-1729/16/4/596",
+      "type": [
+        "Harmonized reanalysis of two Antarctic Plateau campaigns",
+        "南极高原两次调查的统一再分析"
+      ],
+      "scope": [
+        "Concordia Station, Dome C; 81 snow and ice samples from three sampling areas at different distances from the station.",
+        "冰穹 C 协和站；不同距站距离的三个采样区，共 81 份雪冰样本。"
+      ],
+      "time": [
+        "Austral summers 2015–2016 (42 samples) and 2018–2019 (39 samples).",
+        "2015—2016 年（42 份）及 2018—2019 年（39 份）南半球夏季。"
+      ],
+      "design": [
+        "Reprocessed public bacterial amplicon data and compared alpha diversity, between-year dissimilarity, within-year dispersion and a turnover null model.",
+        "对公开细菌扩增子数据统一再处理，比较 α 多样性、年际差异、年内离散程度及周转的零模型。"
+      ],
+      "use": [
+        "Cite for distinguishing richness, relative-abundance shifts and possible assembly processes in reanalyzed inland snow and ice.",
+        "可用于区分内陆雪冰再分析中的物种丰富度、相对丰度变化与潜在群落构建过程。"
+      ],
+      "limit": [
+        "This reuses prior campaign data and is not independent replication. Between-year dispersion differed, and failure to reject one null model does not prove purely random assembly. Not marine ice.",
+        "重用既往航次数据，并非独立重复；年间离散程度不同，未拒绝一种零模型不证明群落完全随机构建。样品不是海冰。"
+      ],
+      "findings": [
+        {
+          "id": "year-associated-composition-not-richness",
+          "object": "habitat:polar-snowpack",
+          "evidence": "inferred",
+          "statement": [
+            "Observed richness did not differ significantly, but community composition separated between campaigns across all four dissimilarity metrics. Abundance-weighted comparisons showed the greatest separation.",
+            "观测丰富度无显著年间差异，但四种异度指标均显示两次调查的群落组成有差异，以丰度加权的指标分离最明显。"
+          ],
+          "basis": [
+            "Year-group diversity tests and dissimilarity analyses on the 81 reprocessed samples.",
+            "对 81 份再处理样本开展按年份分组的多样性与异度分析。"
+          ],
+          "locator": [
+            "Materials and Methods §§2.1–2.3; Results §§3.2–3.5, Figures 3–6 and Supplementary Table S1.",
+            "材料与方法第 2.1—2.3 节；结果第 3.2—3.5 节、图 3—6 和补充表 S1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-024-81994-8",
+      "slug": "mirai-chukchi-borderland-pacific-water-heat",
+      "title_zh": "未来号观测楚科奇边缘地的太平洋夏季水增热",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:chukchi-borderland"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-024-81994-8",
+      "type": [
+        "Repeat hydrographic cruises and a canyon mooring comparison",
+        "重复水文航次与海底峡谷锚系对比"
+      ],
+      "scope": [
+        "Southern Chukchi Borderland and Barrow Canyon in the Pacific Arctic.",
+        "太平洋一侧北极的楚科奇边缘地南部及巴罗峡谷。"
+      ],
+      "time": [
+        "R/V Mirai hydrography within 1999–2020 and Barrow Canyon mooring observations within 2002–2020.",
+        "未来号 1999—2020 年间的水文数据以及巴罗峡谷 2002—2020 年间的锚系观测。"
+      ],
+      "design": [
+        "Estimated subsurface Pacific Summer Water heat content from temperature and salinity and compared it to canyon measurements.",
+        "由温盐资料估算次表层太平洋夏季水热含量，并与峡谷实测资料对比。"
+      ],
+      "use": [
+        "Use as an independently observed Pacific Arctic voyage comparator for subsurface water pathways along a northbound transect.",
+        "可作北向断面研究的独立海洋学对比，介绍太平洋一侧北极次表层水输运路径。"
+      ],
+      "limit": [
+        "Ship coverage varied among years. The circulation interpretation combines correlation, hydrography and dynamically inferred pathways, not direct tracking of the same water parcels or a microbial survey.",
+        "各年船测覆盖不一；环流解释结合相关性、水文资料与动力推断路径，并非直接追踪同一水团水体，也不是微生物调查。"
+      ],
+      "findings": [
+        {
+          "id": "chukchi-borderland-increasing-ocean-heat",
+          "object": "region:chukchi-borderland",
+          "evidence": "inferred",
+          "statement": [
+            "Estimated subsurface heat content in the study’s southern Chukchi Borderland domain was 316 MJ m⁻² in 1999 and 571 MJ m⁻² in 2020; the fitted increase was 16.6 ± 10.6 MJ m⁻² yr⁻¹ (95% confidence interval).",
+            "研究划定的楚科奇边缘地南部次表层热含量由 1999 年的 316 MJ m⁻² 增至 2020 年的 571 MJ m⁻²；拟合增速为 16.6 ± 10.6 MJ m⁻² yr⁻¹（95% 置信区间）。"
+          ],
+          "basis": [
+            "CTD/XCTD profiles and heat-content integration over the study’s subsurface layer.",
+            "CTD/XCTD 剖面及对研究所定义的次表层积分求热含量。"
+          ],
+          "locator": [
+            "Methods, Hydrographic data and Ocean heat content; Results, Subsurface ocean heat content in the Chukchi Borderland and Barrow Canyon, Figure 1c–d.",
+            "方法：水文资料及海洋热含量；结果：楚科奇边缘地和巴罗峡谷次表层热含量，图 1c—d。"
+          ]
+        }
+      ]
+    }
+  ]
+}
