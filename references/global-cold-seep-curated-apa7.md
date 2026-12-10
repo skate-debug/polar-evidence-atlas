@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-179 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 179 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+184 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 184 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -132,6 +132,8 @@ Ji, M., Ortmann, A. C., Wohlgeschaffen, G., Jauer, C., & Azetsu-Scott, K. (2024)
 
 Jiang, Q., Cao, L., Han, Y., Li, S., Zhao, R., Zhang, X., Ruff, S. E., Zhao, Z., Peng, J., Liao, J., Zhu, B., Wang, M., Lin, X., & Dong, X. (2025). Cold seeps are potential hotspots of deep-sea nitrogen loss driven by microorganisms across 21 phyla. *Nature Communications, 16*(1), Article 1646. https://doi.org/10.1038/s41467-025-56774-1
 
+Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere. *Communications Earth & Environment, 6*(1), Article 999. https://doi.org/10.1038/s43247-025-03027-0
+
 Kefela, T., Li, D., Van De Werfhorst, L. C., Reynolds, R. M., Behrens, R., Floyd, Y., Brown, J. L., Smith, J., O’Malley, M. A., & Holden, P. A. (2026). Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep. *Applied and Environmental Microbiology, 92*(7), Article e02490-25. https://doi.org/10.1128/aem.02490-25
 
 Khan, R., Bhardwaj, T., Li, C., Chakraborty, A., Seoane, J. M., Brooks, J. M., Bernard, B. B., MacDonald, A., MacAdam, N., Campbell, C., Fowler, M., & Hubert, C. R. J. (2025). Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy. *Microbiology Spectrum, 13*(10), Article e03033-24. https://doi.org/10.1128/spectrum.03033-24
@@ -163,6 +165,8 @@ Laso-Pérez, R., Hahn, C., van Vliet, D. M., Tegetmeyer, H. E., Schubotz, F., Sm
 Law, C. S., Collins, C., Marriner, A., Bury, S. J., Brown, J. C. S., & Rickard, G. (2024). Dispersion and fate of methane emissions from cold seeps on Hikurangi Margin, New Zealand. *Frontiers in Earth Science, 12*, Article 1354388. https://doi.org/10.3389/feart.2024.1354388
 
 Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
+Leduc, D., Rowden, A. A., Seabrook, S., Bowden, D. A., Thurber, A. R., Halliday, J., Law, C. S., Pereira, O. S., Whitten, B. G., & Marriner, A. (2025). Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction. *Frontiers in Marine Science, 11*, Article 1486305. https://doi.org/10.3389/fmars.2024.1486305
 
 Lee, D.-H., Kim, J.-H., Lee, Y. M., Stadnitskaia, A., Niemann, H., Huguet, C., Jin, Y.-K., Minami, H., Hachikubo, A., & Shin, K.-H. (2026). Linking biogeochemical signatures to archaeal community structure at active methane seeps in the Tatar Trough, Far Eastern Russia. *Marine Chemistry, 278*, Article 104677. https://doi.org/10.1016/j.marchem.2026.104677
 
@@ -214,6 +218,8 @@ Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li,
 
 Plaza‐Faverola, A., Bünz, S., Johnson, J. E., Chand, S., Knies, J., Mienert, J., & Franek, P. (2015). Role of tectonic stress in seepage evolution along the gas hydrate‐charged Vestnesa Ridge, Fram Strait. *Geophysical Research Letters, 42*(3), 733–742. https://doi.org/10.1002/2014gl062474
 
+Purgina, D., Moiseeva, Y., Malakhova, T., Toropov, A., Grinko, A., Polivanova, T., Ugolkova, E., Budnikov, A., & Gershelis, E. (2026). Submarine groundwater discharge as a driver of biogeochemical processes in methane seep sediments. *Water, 18*(16), Article 1997. https://doi.org/10.3390/w18161997
+
 Purgina, D., Moiseeva, Y., Wild, B., Guseva, N., Gershelis, E., Gustafsson, O., Khvashevskaya, A., Pakhomova, S., Kholodov, V., Dudarev, O., Kosmach, D., Chernykh, D., Polivanova, T., Gangnus, I., Kurilenko, A., Domaniuk, A., Yakushev, E., & Semiletov, I. (2026). Iron and nitrate-driven anaerobic methane oxidation in methane seep sediments of the Laptev Sea. *Chemical Geology, 699*, Article 123170. https://doi.org/10.1016/j.chemgeo.2025.123170
 
 Raj, V. B. S., Lal, M. A. S., Ramesh, S., Ramesh, N. R., Gullapalli, S., Peketi, A., Gowri, R. S., Deepak, V., Vadivelan, A., & Ramakrishnan, B. (2026). Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal. *Scientific Reports, 16*(1), Article 24593. https://doi.org/10.1038/s41598-026-54088-w
@@ -221,6 +227,8 @@ Raj, V. B. S., Lal, M. A. S., Ramesh, S., Ramesh, N. R., Gullapalli, S., Peketi,
 Rasmussen, T. L., & Nielsen, T. (2024). Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin. *Frontiers in Earth Science, 12*, Article 1356341. https://doi.org/10.3389/feart.2024.1356341
 
 Rasmussen, T. L., El bani Altuna, N., & Thomsen, E. (2024). Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin. *Scientific Reports, 14*(1), Article 22184. https://doi.org/10.1038/s41598-024-72865-3
+
+Redick, M. A., Cummings, M. E., Neuhaus, G. F., Ardor Bellucci, L. M., Thurber, A. R., & McPhail, K. L. (2023). Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps. *Frontiers in Marine Science, 10*, Article 1197338. https://doi.org/10.3389/fmars.2023.1197338
 
 Redshaw, E., Oueslati, G., Umoh, U. U., MacAdam, N., Granados, P., Bentley, J. N., Ahangarian, N., Bennett, R., Baghalabadi, V., Fowler, M. G., MacDonald, A., Hubert, C. R. J., & Ventura, G. T. (2026). Microbial and geochemical architecture of an active Scotian Slope cold seep. *Frontiers in Microbiology, 17*, Article 1709097. https://doi.org/10.3389/fmicb.2026.1709097
 
@@ -287,6 +295,8 @@ Shi, Y., Schroedl, P., Marlow, J., Cui, D., Weitz, D. A., & Song, Y. (2026). Pro
 Sibuet, M., & Olu, K. (1998). Biogeography, biodiversity and fluid dependence of deep-sea cold-seep communities at active and passive margins. *Deep Sea Research Part II: Topical Studies in Oceanography, 45*(1-3), 517–567. https://doi.org/10.1016/s0967-0645(97)00074-x
 
 Soerensen, A. L., Jacob, D. J., Schartup, A. T., Fisher, J. A., Lehnherr, I., St. Louis, V. L., Heimbürger, L.-E., Sonke, J. E., Krabbenhoft, D. P., & Sunderland, E. M. (2016). A mass budget for mercury and methylmercury in the Arctic Ocean. *Global Biogeochemical Cycles, 30*(4), 560–575. https://doi.org/10.1002/2015gb005280
+
+Song, Q., Zhao, J., Wang, J., Algeo, T. J., Wang, Z., & Chen, C. (2026). Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (site U1445, Bay of Bengal). *Frontiers in Marine Science, 13*, Article 1870291. https://doi.org/10.3389/fmars.2026.1870291
 
 Staack, M., Haufschild, T., Hammer, J., Kallscheuer, N., Kumar, G., & Jogler, C. (2026). A novel strain isolated from methane seeps in the Kattegat belongs to the planctomycetal species *Novipirellula methanifontis* sp. nov. *Scientific Reports, 16*(1), Article 6537. https://doi.org/10.1038/s41598-025-33410-y
 

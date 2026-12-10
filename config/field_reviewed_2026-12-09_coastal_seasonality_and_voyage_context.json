@@ -1,0 +1,424 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.3389/fmicb.2026.1992301",
+      "slug": "vernadsky-surface-bacterioplankton-seasonality",
+      "title_zh": "韦尔纳茨基站近岸水体浮游细菌和古菌的季节变化",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1992301/full",
+      "type": [
+        "Multi-season surface-water size-fraction survey",
+        "表层海水多季节分粒级调查"
+      ],
+      "scope": [
+        "102 filter samples across three surface-water stations in the Wilhelm Archipelago near Akademik Vernadsky Station.",
+        "韦尔纳茨基站附近威廉群岛三个表层海水站位，共 102 份滤膜样本。"
+      ],
+      "time": [
+        "May 2021–March 2023, with ten winter samples and no winter samples in the largest fraction.",
+        "2021 年 5 月至 2023 年 3 月；冬季 10 份样本，最大粒级无冬季样本。"
+      ],
+      "design": [
+        "Used 16S amplicons to compare size fractions and seasons alongside nutrients and pigment measurements.",
+        "以 16S 扩增子比较粒级和季节，并结合营养盐及色素指标。"
+      ],
+      "use": [
+        "Cite for localized seasonal turnover and the need to consider fraction and filtration effort when comparing polar water filters.",
+        "可用于说明局地季节性演替，以及比较极地水样滤膜时需考虑粒级及过滤量。"
+      ],
+      "limit": [
+        "Size fractions are operational, not direct attachment measurements; filtration volume and coverage differed by season. Relative sequence shares are not absolute cells, and the study did not sample solid ice.",
+        "粒级由操作定义，并非直接测得附着状态；各季过滤量和覆盖不一。序列相对丰度不是绝对细胞数，且未采集固态海冰。"
+      ],
+      "findings": [
+        {
+          "id": "winter-community-separation",
+          "object": "habitat:marine-water-column",
+          "evidence": "inferred",
+          "statement": [
+            "Winter samples clustered apart in community dissimilarity analyses. Candidatus Nitrosopumilus accounted for 27% of the winter community profile reported in the taxon results.",
+            "冬季样本在群落异度分析中相对独立；分类结果中，冬季群落图谱的 Candidatus Nitrosopumilus 占 27%。"
+          ],
+          "basis": [
+            "Site-scale 16S amplicon ordination and sequence relative abundance across seasons and available fractions.",
+            "基于站位尺度 16S 扩增子数据开展排序和序列相对丰度对比，覆盖各季可获取粒级。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.3; Results §§3.2–3.3, Figures 2 and 4.",
+            "方法第 2.1—2.3 节；结果第 3.2—3.3 节，图 2、图 4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1974728",
+      "slug": "livingston-moss-lichen-soil-community",
+      "title_zh": "利文斯顿岛苔藓、地衣与土壤的细菌群落比较",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1974728/full",
+      "type": [
+        "Paired microhabitat shotgun survey",
+        "配对微生境宏基因组调查"
+      ],
+      "scope": [
+        "Mount Reina Sofía, Livingston Island; moss, lichen and adjacent soil from rock units at 44 and 276 m elevation.",
+        "利文斯顿岛雷纳索菲亚山；在海拔 44 米和 276 米的岩石采样单元收集苔藓、地衣及邻近土壤。"
+      ],
+      "time": [
+        "January 2025 austral summer; 18 samples collected across the six rock units.",
+        "2025 年 1 月南半球夏季；六个岩石采样单元共 18 份样本。"
+      ],
+      "design": [
+        "Compared bacterial read profiles and annotated functions in three microhabitats sampled from each rock unit.",
+        "对每个岩石采样单元的三类微生境比较细菌读段图谱及注释功能。"
+      ],
+      "use": [
+        "Cite for within-site differences among living host surfaces and nearby soil in maritime Antarctica.",
+        "可用于论述海洋性南极同一站点生物宿主表面与邻近土壤的细菌群落差异。"
+      ],
+      "limit": [
+        "The two elevations are two sites, not an independently replicated elevation gradient; DNA annotations do not show activity.",
+        "两个海拔对应两个站点，并非海拔梯度的独立重复；DNA 功能注释不代表实测活动。"
+      ],
+      "findings": [
+        {
+          "id": "lichen-bacterial-profile",
+          "object": "habitat:polar-soil",
+          "evidence": "reported",
+          "statement": [
+            "In the lichen Usnea aurantiacoatra, 81% of assigned bacterial reads were Pseudomonadota and 17% were Cyanobacteriota; moss and soil profiles were distributed more broadly among phyla.",
+            "地衣 Usnea aurantiacoatra 已分类细菌读段中，假单胞菌门占 81%，蓝细菌门占 17%；苔藓和土壤图谱分布于更多细菌门。"
+          ],
+          "basis": [
+            "Shotgun-derived taxonomic read proportions in three adjacent microhabitats.",
+            "基于宏基因组的三种相邻微生境分类读段占比。"
+          ],
+          "locator": [
+            "Materials and methods, Site description and sampling; Results, Bacterial community composition, Figure 3 and Supplementary Figure 2.",
+            "材料与方法：站点与采样；结果：细菌群落组成，图 3 和补充图 2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/bg-23-6979-2026",
+      "slug": "ross-sea-araon-diatom-biomarker-sediment",
+      "title_zh": "罗斯海西南部沉积硅藻与生物标志物的两百年记录",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:lipid-biomarker-analysis",
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://bg.copernicus.org/articles/23/6979/2026/",
+      "type": [
+        "Sediment-transect fossil and lipid proxy comparison",
+        "沉积物断面的微体化石与脂质代用指标对比"
+      ],
+      "scope": [
+        "Southwestern Ross Sea, south of Terra Nova Bay toward McMurdo Sound; six sampled cores, with three used for the downcore paleorecord.",
+        "罗斯海西南部从特拉诺瓦湾以南至麦克默多海峡方向；共采六根岩芯，其中三根用于建立沿深度的古环境记录。"
+      ],
+      "time": [
+        "R/V Araon cruises ANA04C and ANA05B, February 2014 and 2015; sediments represent approximately 200 years at the downcore sites.",
+        "韩国 Araon 号 ANA04C 与 ANA05B 航次，2014 年及 2015 年 2 月；深度剖面站点的沉积物约覆盖两百年。"
+      ],
+      "design": [
+        "Compared lead-dated sediments using diatom counts, lipid biomarkers and spatial sea-ice information.",
+        "结合铅同位素定年，在沉积物中比较硅藻计数、脂质生物标志物与海冰空间信息。"
+      ],
+      "use": [
+        "Cite for spatially variable preservation and the value of using several proxies in Ross Sea sea-ice reconstructions.",
+        "可用于说明罗斯海海冰重建中保存条件的空间差异及使用多种代用指标的价值。"
+      ],
+      "limit": [
+        "Core records incorporate production, export and preservation. Fossil assemblages and lipid profiles do not directly count ancient sea-ice area or contemporary live plankton.",
+        "岩芯记录兼受生产、输出与保存影响；化石群落和脂质谱并非直接测定古海冰面积或当代活浮游生物。"
+      ],
+      "taxa": [
+        "taxon:diatoms"
+      ],
+      "findings": [
+        {
+          "id": "three-core-diatom-baselines",
+          "object": "taxon:diatoms",
+          "evidence": "reported",
+          "statement": [
+            "Absolute diatom abundance was relatively stable downcore in BC02 and BC03 but decreased with depth in BC04, showing that the three cores did not share one downcore pattern.",
+            "硅藻绝对丰度在 BC02 和 BC03 随深度相对稳定，而在 BC04 随深度下降，显示三根岩芯并非同一变化模式。"
+          ],
+          "basis": [
+            "Fossil diatom counts in dated depth profiles, compared with lipid markers.",
+            "定年沉积剖面中的硅藻化石计数，并与脂质标志物对比。"
+          ],
+          "locator": [
+            "Methods §§2.1, 2.3–2.6; Results §3.2 and Figure 7; Discussion §4.2 and Figure 9.",
+            "方法第 2.1、2.3—2.6 节；结果第 3.2 节与图 7；讨论第 4.2 节与图 9。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/os-22-187-2026",
+      "slug": "jones-sound-gateway-circulation-productivity-model",
+      "title_zh": "琼斯海峡交换、海冰与生产力的区域模拟",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://os.copernicus.org/articles/22/187/2026/",
+      "type": [
+        "Regional ocean, sea-ice and biogeochemistry model",
+        "区域海洋、海冰与生物地球化学模拟"
+      ],
+      "scope": [
+        "Jones Sound, Canadian Arctic Archipelago; exchange through Lady Ann, Fram and Glacier sound gateways.",
+        "加拿大北极群岛的琼斯海峡；比较安妮夫人海峡、弗拉姆海峡及冰川海峡通道交换。"
+      ],
+      "time": [
+        "Model years 2003–2016; profiles from campaigns, including R/V Amundsen, were used for evaluation.",
+        "模拟期为 2003—2016 年；用包括 Amundsen 号航次在内的实测剖面作评估。"
+      ],
+      "design": [
+        "Coupled regional ocean and sea-ice simulations with a productivity module and compared runs with and without tidal forcing.",
+        "耦合区域海洋、海冰与生产力模块，并比较有、无潮汐强迫的模拟。"
+      ],
+      "use": [
+        "Use as regional context for possible circulation and productivity contrasts when planning comparisons among Arctic sampling corridors.",
+        "可用作在北极采样通道间比较时有关潜在环流与生产力差异的区域背景。"
+      ],
+      "limit": [
+        "Exchange partitions are modeled, not measured transport. Limited profiles constrain evaluation, and results are neither present-day validation nor a microbiome survey.",
+        "交换比例来自模型，而非实测通量。可用剖面有限；结果亦非当代验证或微生物组调查。"
+      ],
+      "findings": [
+        {
+          "id": "jones-sound-gateway-partition",
+          "object": "habitat:marine-water-column",
+          "evidence": "modeled",
+          "statement": [
+            "In the tidal run, approximately 71%, 14% and 14% of modeled gross exchange occurred through Lady Ann Strait, Fram Sound and Glacier Strait, respectively.",
+            "含潮汐模拟中，约 71%、14% 和 14% 的总交换分别经安妮夫人海峡、弗拉姆海峡与冰川海峡发生。"
+          ],
+          "basis": [
+            "Fourteen-year modeled inflow plus outflow at each gateway; not net transport.",
+            "模拟十四年各通道流入与流出之和，非净输运。"
+          ],
+          "locator": [
+            "Model setup §§2.1–2.3; Results §§3.2–3.3 and Figure 6; Limitations §4.2.",
+            "模型第 2.1—2.3 节；结果第 3.2—3.3 节及图 6；局限第 4.2 节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/tc-19-5317-2025",
+      "slug": "dease-strait-seasonal-ice-co2-flux",
+      "title_zh": "迪斯海峡季节性海冰区的全年二氧化碳交换",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:remote-sensing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://tc.copernicus.org/articles/19/5317/2025/",
+      "type": [
+        "Year-round coastal eddy-covariance record",
+        "近岸全年涡度协方差通量记录"
+      ],
+      "scope": [
+        "Tower on Qikirtaarjuk Island in Dease Strait, west of Cambridge Bay, Nunavut; nearby seasonal sea ice and open water.",
+        "努纳武特剑桥湾以西迪斯海峡的 Qikirtaarjuk 岛观测塔及邻近季节性海冰和开放水域。"
+      ],
+      "time": [
+        "The tower was installed in April 2017. The paper reports seasonal fluxes in 2017 and 2018 and integrates the reported exchange budget for 2017.",
+        "观测塔于 2017 年 4 月安装；论文给出 2017 年和 2018 年分季通量，对 2017 年的交换收支作积分。"
+      ],
+      "design": [
+        "Combined directly observed air–surface CO₂ exchange intervals with sea-ice imagery and seasonal integration of a smoothed flux curve.",
+        "结合直接观测的气表二氧化碳交换、海冰影像及对平滑通量曲线的季节积分。"
+      ],
+      "use": [
+        "Use to distinguish short periods of large CO₂ exchange from annual net exchange in a seasonal sea-ice setting.",
+        "用于区分季节性海冰区的短期强二氧化碳交换与全年净交换。"
+      ],
+      "limit": [
+        "One tower footprint and one annual balance; smoothing and incomplete intervals contribute uncertainty. Exchange alone does not determine biological versus physical drivers.",
+        "单一观测塔的空间范围及单个年度收支；平滑及观测间隙带来不确定性。单凭交换无法区分生物和物理成因。"
+      ],
+      "findings": [
+        {
+          "id": "seasonal-compensation-in-co2-budget",
+          "object": "habitat:sea-ice",
+          "evidence": "inferred",
+          "statement": [
+            "In the 2017 integration, seasonal CO₂ uptake and release nearly canceled: the net magnitude was only 6% of total absolute exchange.",
+            "2017 年积分中，各季二氧化碳吸收与排放近乎抵消；净交换量级仅为绝对总交换量的 6%。"
+          ],
+          "basis": [
+            "Integrated smoothed eddy-covariance flux between seasonal sign changes.",
+            "按季节通量变号时点分段积分平滑涡度协方差通量。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.3; Results §3.2, Figure 4 and Table 2.",
+            "方法第 2.1—2.3 节；结果第 3.2 节、图 4 和表 2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2025.1574292",
+      "slug": "amundsen-arctic-benthos-ice-algae-lipids",
+      "title_zh": "阿蒙森号航次：北极底栖大型动物中的冰藻与浮游植物标志物",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:lipid-biomarker-analysis",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1574292/full",
+      "type": [
+        "Cross-habitat food-source biomarker survey",
+        "跨生境食物来源标志物调查"
+      ],
+      "scope": [
+        "Six Canadian Arctic stations with polynya, seasonal landfast ice or persistent landfast ice conditions.",
+        "加拿大北极六个站点，代表冰间湖、季节性沿岸固定冰或持久沿岸固定冰条件。"
+      ],
+      "time": [
+        "CCGS Amundsen ArcticNet cruise, summer 2013.",
+        "阿蒙森号 ArcticNet 航次，2013 年夏季。"
+      ],
+      "design": [
+        "Compared sediment pigments, stable isotopes and highly branched isoprenoid biomarkers in sampled megafauna gut contents and tissues.",
+        "对比沉积物色素、稳定同位素及所采大型底栖动物消化道内容物和组织中的高度支链类异戊二烯标志物。"
+      ],
+      "use": [
+        "Cite for evidence of delivery and consumption of ice-algae-derived material across different sea-ice settings.",
+        "可用于说明不同海冰环境中冰藻来源物质抵达底栖生境并被摄取的证据。"
+      ],
+      "limit": [
+        "Marker proportions are not the percentages of assimilated carbon or feeding rates; a summer survey does not establish annual diet.",
+        "标志物占比并非同化碳占比或摄食速率；夏季调查不能确定全年食谱。"
+      ],
+      "findings": [
+        {
+          "id": "ice-algal-markers-gut-versus-tissue",
+          "object": "habitat:sea-ice",
+          "evidence": "reported",
+          "statement": [
+            "Ice algae contributed a mean 80.5% of the measured isoprenoid marker composition in gut contents and 69.0% in tissues, with species- and station-level exceptions.",
+            "在所测类异戊二烯标志物组成中，冰藻来源标志物在消化道内容物和组织中的平均占比分别为 80.5% 和 69.0%，具体种类和站位存在例外。"
+          ],
+          "basis": [
+            "Source-indicative lipid marker proportions in gut contents and tissues.",
+            "消化道内容物和组织中特定来源脂质标志物的占比。"
+          ],
+          "locator": [
+            "Methods §§2.1 and 2.3–2.5; Results §§3.1–3.2 and Table 2.",
+            "方法第 2.1、2.3—2.5 节；结果第 3.1—3.2 节及表 2。"
+          ]
+        }
+      ]
+    }
+  ]
+}

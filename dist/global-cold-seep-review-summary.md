@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 524 active DOI records; 179 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 528 active DOI records; 184 persistent curated comparisons; 22 archived records.
 
-Access: 83 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 81 inspected full-text passages. / 核查材料：83 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，81 篇已核查相关全文段落。
+Access: 77 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 92 inspected full-text passages. / 核查材料：77 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，92 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 300 |
-| curated | 159 |
+| awaiting_source_review | 299 |
+| curated | 164 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -258,8 +258,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Подорож до холодних просочень](https://doi.org/10.7557/8.7249) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Mosaic environment-driven evolution of the deep-sea mussel Gigantidas platifrons bacterial endosymbiont.](https://doi.org/10.1186/s40168-023-01695-8) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Integration of Untargeted Metabolomics and Microbial Community Analyses to Characterize Distinct Deep-Sea Methane Seeps.](https://doi.org/10.3389/fmars.2023.1197338) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Distinct diversity patterns and assembly mechanisms of prokaryotic microbial sub-community in the water column of deep-sea cold seeps.](https://doi.org/10.1016/j.jenvman.2023.119240) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

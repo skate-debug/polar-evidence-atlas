@@ -3735,15 +3735,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s41598-025-99578-5",
       "source_id": "src:gcs-barents-polaris-mud-volcanoes",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1038/s41598-025-99578-5",
-      "locator": "Abstract: discovery of ten mud volcanoes and the buried mega-slide.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-025-99578-5",
+      "locator": "Methods, multibeam, ROV imagery and sediment coring; Results and discussion, geomorphological observations and seismic interpretation, Figures 1–4 and Table 1.",
       "reason": "Add the Polaris complex to Barents mud-volcano geography.",
       "reason_zh": "把 Polaris 复合体加入巴伦支海泥火山地理。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -3814,6 +3814,33 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": "4171d6b53aa07c920db6377c9b29b284f31befe5a4759b67a8ea19e446c9ccc5"
+    },
+    {
+      "doi": "10.1038/s43247-025-03027-0",
+      "candidate_id": "global-seep-candidate:10-1038-s43247-025-03027-0",
+      "source_id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-025-03027-0",
+      "locator": "Methods and materials, Site description and Sample collection; Results and discussion, Concentration and ¹⁴C content, Figures 1–3.",
+      "reason": "Use to discuss why surface methane over a deep seep need not originate from the vertical plume beneath it.",
+      "reason_zh": "可用于说明深水冷泉上方表层甲烷不一定来自其正下方的垂向羽流。",
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s43247-026-03222-7",
@@ -4373,15 +4400,15 @@
       "candidate_id": "global-seep-candidate:10-1093-ismejo-wrae170",
       "source_id": "src:gcs-svalbard-terrestrial-ice-interface",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/39269636",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Retain as an explicitly terrestrial context for interface and sulfur–methane coupling, rather than a directly matched deep-sea sample.",
-      "reason_zh": "作为明确标注的陆地界面及硫—甲烷耦合背景比较，保留其与深海样品的环境差异。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://academic.oup.com/ismej/article-pdf/18/1/wrae170/59788919/wrae170.pdf",
+      "locator": "Materials and methods, ice coring and paired DNA/RNA analysis; Results and Discussion, ice-depth community profiles, Figure 1 and Supplementary Figures 1 and 5.",
+      "reason": "Use as a terrestrial analogue for a dark cold water–ice interface, not a marine-seep or Arctic sea-ice rate estimate.",
+      "reason_zh": "用作寒冷黑暗的水–冰界面陆地类比，而非海洋冷泉或北极海冰速率估计。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "terrestrial-seep"
       ],
@@ -4394,7 +4421,7 @@
         "arctic-seeps"
       ],
       "comparison_role": "contextual_habitat",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "bfa5fb8165736cccd7914e88fc5cbf9892fad7d7b454a3207d69bf4b1e24ed12"
     },
     {
       "doi": "10.1093/ismejo/wraf153",
@@ -6692,15 +6719,15 @@
       "candidate_id": "global-seep-candidate:10-1186-s42523-023-00251-x",
       "source_id": "src:gcs-arctic-tubeworm-symbionts",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/37264469",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Compare host symbiont identification using molecular/tissue evidence alongside stable isotopes.",
-      "reason_zh": "比较宿主共生菌身份时，将分子及组织证据与稳定同位素共同考虑。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s42523-023-00251-x",
+      "locator": "Methods, Sites and sample collections, and electron microscopy; Results, bacterial diversity and symbiont morphology, Figures 3–5 and Table 2; Discussion, Absence of methanotrophic symbionts.",
+      "reason": "Use when distinguishing thiotroph-associated tubeworms from ambient sediment methanotrophs or making a comparison with SCS tubeworm hosts.",
+      "reason_zh": "用于区分关联硫氧化共生菌的管栖蠕虫和周边沉积甲烷氧化微生物，或与南海宿主作比较。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "symbiosis"
       ],
@@ -6714,7 +6741,7 @@
         "atlantic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "8c8dcc2b3d8730d3f2e6a0f121ef19050ba5ccbc1147318e55b13a373424251f"
     },
     {
       "doi": "10.1190/int-2021-0195.1",
@@ -7227,15 +7254,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2023-1290882",
       "source_id": "src:gcs-norskebanken-methane-dom",
       "status": "curated",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2023.1290882",
-      "locator": "Crossref abstract: 1 µM amendment, up to 39% more formulas, and 20% loss without methane.",
-      "reason": "Use for a direct test that elevated methane can increase DOM diversity, with the incubation conditions retained.",
-      "reason_zh": "用于升高甲烷可增加 DOM 多样性的直接实验，引用时保留培养条件。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1290882/full",
+      "locator": "Materials and methods §§2.1–2.3; Results §§3.2–3.4, Figures 4 and 7–9 and Table 1.",
+      "reason": "Use as an Arctic near-bottom seawater comparator for Haima porewater studies; keep water-column experiments distinct from sediment flux.",
+      "reason_zh": "用作北极近底海水对照，与海马孔隙水研究比较时区分水柱试验与沉积物通量。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "water-column"
       ],
@@ -7397,15 +7424,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2024-1404027",
       "source_id": "src:gcs-barents-active-seep-inventory",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2024.1404027",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1404027/full",
+      "locator": "Materials and methods §§3.1–3.3; Results §§4.1–4.3; Discussion §§5.1–5.2, Figures 3, 11 and 13.",
       "reason": "Use as a shelf-scale Barents seep inventory with glacial and tectonic controls.",
       "reason_zh": "作为具有冰川和构造控制的巴伦支海陆架尺度冷泉清单。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "bottom-water",
         "sediment"
@@ -7487,15 +7514,15 @@
       "candidate_id": "global-seep-candidate:10-3389-fmars-2022-910558",
       "source_id": "src:gcs-arctic-seep-trophic-isotopes",
       "status": "curated",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/fmars.2022.910558",
-      "locator": "Crossref abstract: siboglinid and consumer δ13C ranges at Svalbard–Barents seeps.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.910558/full",
+      "locator": "Material and methods, Study area and Sampling; Results, Trophic structure at seep versus non-seep sites, Table 2 and Supplementary Table S2.",
       "reason": "Cite the measured isotope ranges, not an unsupported fraction of chemosynthetic carbon.",
       "reason_zh": "引用实测同位素范围，不要使用未经摘要支持的化能碳比例。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment",
         "symbiosis"
@@ -7524,13 +7551,29 @@
     {
       "doi": "10.3389/fmars.2023.1197338",
       "candidate_id": "global-seep-candidate:10-3389-fmars-2023-1197338",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cascadia-seep-core-metabolomic-community-comparison",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1197338/full",
+      "locator": "Methods §§2.1–2.3; Results §§3.1–3.2, Figures 1–3; Discussion on annotation limits.",
+      "reason": "Use when comparing on-seep, near-seep and separate background sediments; useful for discussing compositional evidence alongside sequence-based community data.",
+      "reason_zh": "用于区分冷泉口、邻近冷泉及另设背景沉积物，也便于在讨论中将代谢组成与序列群落并列。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmars.2023.1269197",
@@ -7584,6 +7627,33 @@
       ],
       "comparison_role": "mechanistic_context",
       "inspected_abstract_sha256": "0026d7d46e62d48dbc677ed4cade3a348dd6c060b262e0f1e82ab7d012466947"
+    },
+    {
+      "doi": "10.3389/fmars.2024.1486305",
+      "candidate_id": "global-seep-candidate:10-3389-fmars-2024-1486305",
+      "source_id": "src:fl-hikurangi-seep-transect-nematodes",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1486305/full",
+      "locator": "Methods, Sampling and Statistical analyses; Results, Nematode communities, Figure 4 and Supplement C.",
+      "reason": "Cite for species turnover between comparable seep habitats even where summary diversity metrics do not differ.",
+      "reason_zh": "可用于论述冷泉站点多样性摘要指标相近，但物种组成仍可能周转。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "hikurangi"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmars.2025.1497616",
@@ -7642,6 +7712,33 @@
       ],
       "comparison_role": "mechanistic_context",
       "inspected_abstract_sha256": "03f4d3fa023a43b854824de459c8d8bdbc48e08cec4568f79b66aa677b7a6e56"
+    },
+    {
+      "doi": "10.3389/fmars.2026.1870291",
+      "candidate_id": "global-seep-candidate:10-3389-fmars-2026-1870291",
+      "source_id": "src:fl-bengal-u1445-methane-pyrite-proxy",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1870291/full",
+      "locator": "Methods §§3.1–3.2; Results §§4.1–4.3 and Figures 3–4; Discussion §§5.1–5.3.",
+      "reason": "Use as an Indian Ocean comparator for interpreting paleo-seep pyrite records, with source attribution separate from present activity.",
+      "reason_zh": "用作印度洋古冷泉黄铁矿记录的对比，将来源解释与现今活动分开。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "indian-ocean-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmars.2026.1900674",
@@ -8414,6 +8511,34 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.3390/w18161997",
+      "candidate_id": "global-seep-candidate:10-3390-w18161997",
+      "source_id": "src:fl-black-sea-shallow-seep-interface-porewater",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2073-4441/18/16/1997",
+      "locator": "Materials and Methods §§3.1–3.3; Results and Interpretation §4 and Discussion §5 (dissolved Mn comparison).",
+      "reason": "Use for choosing comparison compartments in diver-based shallow seep work; keep interface mixing-zone water distinct from overlying bottom water.",
+      "reason_zh": "可用于潜水观测浅水冷泉时划分对比介质；需区分界面混合水与上覆底水。",
+      "compartments": [
+        "interface",
+        "sediment",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "black-sea"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.34133/research.0848",

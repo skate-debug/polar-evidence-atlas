@@ -16,7 +16,7 @@ DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数�
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：121 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；113 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：115 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；119 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 

@@ -42036,6 +42036,139 @@
       },
       "article-number": "368"
     },
+    "10.1038/s43247-025-03027-0": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2025-12-15T00:00:00Z",
+            "timestamp": 1765756800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                15
+              ]
+            ],
+            "date-time": "2025-12-15T00:00:00Z",
+            "timestamp": 1765756800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1038/s43247-025-03027-0",
+      "type": "journal-article",
+      "title": "Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere",
+      "volume": "6",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-2711-3780",
+          "authenticated-orcid": false,
+          "given": "DongJoo",
+          "family": "Joung",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4445-6742",
+          "authenticated-orcid": false,
+          "given": "Thomas",
+          "family": "Weber",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Katherine",
+          "family": "Gregory",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jesse",
+          "family": "Dugan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1097-6800",
+          "authenticated-orcid": false,
+          "given": "John",
+          "family": "Kessler",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            15
+          ]
+        ]
+      },
+      "container-title": "Communications Earth &amp; Environment",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            15
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s43247-025-03027-0",
+      "relation": {},
+      "article-number": "999"
+    },
     "10.1038/s43247-026-03222-7": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -80865,9 +80998,7 @@
       ],
       "DOI": "10.3389/fmars.2023.1197338",
       "type": "journal-article",
-      "title": [
-        "Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps"
-      ],
+      "title": "Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps",
       "volume": "10",
       "author": [
         {
@@ -80952,9 +81083,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Frontiers in Marine Science"
-      ],
+      "container-title": "Frontiers in Marine Science",
       "issued": {
         "date-parts": [
           [
@@ -80964,8 +81093,36 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3389/fmars.2023.1197338",
-      "relation": {},
+      "URL": "http://dx.doi.org/10.3389/fmars.2023.1197338",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2023.1197338.s001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2023.1197338.s002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2023.1197338.s003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2023.1197338.s004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmars.2023.1197338.s005",
+            "asserted-by": "subject"
+          }
+        ]
+      },
       "article-number": "1197338"
     },
     "10.3389/fmars.2023.1269197": {
@@ -81177,6 +81334,175 @@
       "URL": "https://doi.org/10.3389/fmars.2024.1463328",
       "relation": {},
       "article-number": "1463328"
+    },
+    "10.3389/fmars.2024.1486305": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                15
+              ]
+            ],
+            "date-time": "2025-01-15T00:00:00Z",
+            "timestamp": 1736899200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2024.1486305",
+      "type": "journal-article",
+      "title": "Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction",
+      "volume": "11",
+      "author": [
+        {
+          "given": "Daniel",
+          "family": "Leduc",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ashley A.",
+          "family": "Rowden",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Sarah",
+          "family": "Seabrook",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "David A.",
+          "family": "Bowden",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Andrew R.",
+          "family": "Thurber",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jane",
+          "family": "Halliday",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Cliff S.",
+          "family": "Law",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Olivia S.",
+          "family": "Pereira",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Bethany G.",
+          "family": "Whitten",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Andrew",
+          "family": "Marriner",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            15
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            15
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2024.1486305",
+      "relation": {},
+      "article-number": "1486305"
     },
     "10.3389/fmars.2025.1497616": {
       "publisher": "Frontiers Media SA",
@@ -81540,6 +81866,199 @@
       "URL": "https://doi.org/10.3389/fmars.2026.1819754",
       "relation": {},
       "article-number": "1819754"
+    },
+    "10.3389/fmars.2026.1870291": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                7,
+                22
+              ]
+            ],
+            "date-time": "2026-07-22T00:00:00Z",
+            "timestamp": 1784678400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2026.1870291",
+      "type": "journal-article",
+      "title": "Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (Site U1445, Bay of Bengal)",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Qiang",
+          "family": "Song",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources and College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes (GMEC), China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jie",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth and Planetary Sciences, Weizmann Institute of Science",
+              "place": [
+                "Rehovot, Israel"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiasheng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources and College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes (GMEC), China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas J.",
+          "family": "Algeo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes (GMEC), China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "Department of Geosciences, University of Cincinnati",
+              "place": [
+                "Cincinnati, OH, United States"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Oil and Gas Reservoir Geology and Exploitation, Chengdu University of Technology",
+              "place": [
+                "Chengdu, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhou",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources and College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes (GMEC), China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Can",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Geosciences, Yangtze University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            22
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            22
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2026.1870291",
+      "relation": {},
+      "article-number": "1870291"
     },
     "10.3389/fmars.2026.1900674": {
       "publisher": "Frontiers Media SA",
@@ -88979,6 +89498,216 @@
         ]
       },
       "URL": "https://doi.org/10.3390/s19235176",
+      "relation": {}
+    },
+    "10.3390/w18161997": {
+      "publisher": "MDPI AG",
+      "issue": "16",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                14
+              ]
+            ],
+            "date-time": "2026-08-14T00:00:00Z",
+            "timestamp": 1786665600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/w18161997",
+      "type": "journal-article",
+      "page": "1997",
+      "title": "Submarine Groundwater Discharge as a Driver of Biogeochemical Processes in Methane Seep Sediments",
+      "volume": "18",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-7169-8264",
+          "authenticated-orcid": false,
+          "given": "Darya",
+          "family": "Purgina",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8166-1040",
+          "authenticated-orcid": false,
+          "given": "Yuliya",
+          "family": "Moiseeva",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9653-7341",
+          "authenticated-orcid": false,
+          "given": "Tatyana",
+          "family": "Malakhova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            },
+            {
+              "name": "A.O. Kovalevsky Institute of Biology of the South Seas, Russian Academy of Sciences, 299011 Sevastopol, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7759-2831",
+          "authenticated-orcid": false,
+          "given": "Andrey",
+          "family": "Toropov",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Chemistry Department, Lomonosov Moscow State University, 119234 Moscow, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8597-8475",
+          "authenticated-orcid": false,
+          "given": "Andrey",
+          "family": "Grinko",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tatyana",
+          "family": "Polivanova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Eva",
+          "family": "Ugolkova",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey",
+          "family": "Budnikov",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Chemistry Department, Lomonosov Moscow State University, 119234 Moscow, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0854-9212",
+          "authenticated-orcid": false,
+          "given": "Elena",
+          "family": "Gershelis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geoecology Department, Sirius University of Science and Technology, 354340 Federal Territory Sirius, Russia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            14
+          ]
+        ]
+      },
+      "container-title": "Water",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            14
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/w18161997",
       "relation": {}
     },
     "10.34133/research.0848": {

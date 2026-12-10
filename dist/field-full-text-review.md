@@ -1,29 +1,29 @@
 # Field full-text review / 领域全文核查
 
-Discovery cutoff: 2026-11-26; latest field review: 2026-12-09. 16,601 unique DOI records including later editorial supplements; 709 atlas profiles. 224 papers received full-text profiles through this workflow, supporting 274 located claims. An older atlas profile is not necessarily full-text reviewed.
+Discovery cutoff: 2026-11-26; latest field review: 2026-12-09. 16,601 unique DOI records including later editorial supplements; 724 atlas profiles. 239 papers received full-text profiles through this workflow, supporting 291 located claims. An older atlas profile is not necessarily full-text reviewed.
 
 提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。旧档案不会因关联检索记录而自动升级；候选记录及已获取全文均不自动算作已核查。
 
 | DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |
 |---|---:|
-| Linked atlas profile / 已关联图谱档案 | 709 |
-| Journal record awaiting source review / 期刊记录待原文核查 | 14,154 |
+| Linked atlas profile / 已关联图谱档案 | 724 |
+| Journal record awaiting source review / 期刊记录待原文核查 | 14,137 |
 | Out of scope / 超出范围 | 1 |
 | Full text not obtained / 未取得全文 | 3 |
 | Non-journal record awaiting type/scope review / 非期刊记录待类型或范围核查 | 332 |
 | Preprint awaiting version review / 预印本待版本核查 | 1,401 |
-| Version unresolved / 版本待确认 | 1 |
+| Version unresolved / 版本待确认 | 3 |
 
 | Field / 领域 | Verified in this workflow / 本流程已核查 |
 |---|---:|
 | Antarctic viruses / 南极病毒 | 13 |
 | Arctic viruses / 北极病毒 | 11 |
-| Antarctic prokaryotes / 南极原核生物 | 46 |
+| Antarctic prokaryotes / 南极原核生物 | 48 |
 | Arctic prokaryotes / 北极原核生物 | 35 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 66 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 64 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 69 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 71 |
 | South China Sea cold seeps / 南海冷泉 | 45 |
-| Cold seeps across regions / 全球冷泉比较 | 28 |
+| Cold seeps across regions / 全球冷泉比较 | 33 |
 
 ## Evidence profiles / 证据档案
 
@@ -759,6 +759,76 @@ Singh, P., & Singh, S. M. (2026). Microbial diversity and adaptation strategies 
 
 - **reported**: Among the cultured bacteria identified with 16S markers, Schumacherfjellet yielded 10 species assignments, while Valterkulten and Vassdalen yielded six each. (Methods §§2.1–2.3; Results §3.5, Table 2 and Figure 8.)
   经 16S 标记鉴定的培养细菌中，Schumacherfjellet 获得 10 个物种归属，Valterkulten 与 Vassdalen 各为 6 个。（方法第 2.1—2.3 节；结果第 3.5 节，表 2 与图 8。）
+
+### A mosaic of bacterial communities and their functional potential across Antarctic moss, lichen and soil
+
+利文斯顿岛苔藓、地衣与土壤的细菌群落比较
+
+Mas-Martinez, I., Höbold, V., Becker, B., Gerasimova, J., & Pushkareva, E. (2026). A MOSAiC of bacterial communities and their functional potential across Antarctic moss, lichen and soil. *Frontiers in Microbiology, 17*, Article 1974728. https://doi.org/10.3389/fmicb.2026.1974728
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-livingston-moss-lichen-soil-community) · [Inspected text / 原文](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1974728/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Antarctic prokaryotes / 南极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Mount Reina Sofía, Livingston Island; moss, lichen and adjacent soil from rock units at 44 and 276 m elevation.
+
+利文斯顿岛雷纳索菲亚山；在海拔 44 米和 276 米的岩石采样单元收集苔藓、地衣及邻近土壤。
+
+**Sampling / 采样**: January 2025 austral summer; 18 samples collected across the six rock units.
+
+2025 年 1 月南半球夏季；六个岩石采样单元共 18 份样本。
+
+**Methods / 方法**: Compared bacterial read profiles and annotated functions in three microhabitats sampled from each rock unit.
+
+对每个岩石采样单元的三类微生境比较细菌读段图谱及注释功能。
+
+**Cite for / 引用用途**: Cite for within-site differences among living host surfaces and nearby soil in maritime Antarctica.
+
+可用于论述海洋性南极同一站点生物宿主表面与邻近土壤的细菌群落差异。
+
+**Limits / 局限**: The two elevations are two sites, not an independently replicated elevation gradient; DNA annotations do not show activity.
+
+两个海拔对应两个站点，并非海拔梯度的独立重复；DNA 功能注释不代表实测活动。
+
+- **reported**: In the lichen Usnea aurantiacoatra, 81% of assigned bacterial reads were Pseudomonadota and 17% were Cyanobacteriota; moss and soil profiles were distributed more broadly among phyla. (Materials and methods, Site description and sampling; Results, Bacterial community composition, Figure 3 and Supplementary Figure 2.)
+  地衣 Usnea aurantiacoatra 已分类细菌读段中，假单胞菌门占 81%，蓝细菌门占 17%；苔藓和土壤图谱分布于更多细菌门。（材料与方法：站点与采样；结果：细菌群落组成，图 3 和补充图 2。）
+
+### Seasonality and lifestyle shape bacterioplankton communities in the Western Antarctic Peninsula
+
+韦尔纳茨基站近岸水体浮游细菌和古菌的季节变化
+
+Pavlovska, M., Prekrasna-Kviatkovska, Y., Dzyndra, M., Puhovkin, A., & Dykyi, E. (2026). Seasonality and lifestyle shape bacterioplankton communities in the Western Antarctic Peninsula. *Frontiers in Microbiology, 17*, Article 1992301. https://doi.org/10.3389/fmicb.2026.1992301
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-vernadsky-surface-bacterioplankton-seasonality) · [Inspected text / 原文](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1992301/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Antarctic prokaryotes / 南极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Arctic and Antarctic eukaryotes
+
+**Scope / 范围**: 102 filter samples across three surface-water stations in the Wilhelm Archipelago near Akademik Vernadsky Station.
+
+韦尔纳茨基站附近威廉群岛三个表层海水站位，共 102 份滤膜样本。
+
+**Sampling / 采样**: May 2021–March 2023, with ten winter samples and no winter samples in the largest fraction.
+
+2021 年 5 月至 2023 年 3 月；冬季 10 份样本，最大粒级无冬季样本。
+
+**Methods / 方法**: Used 16S amplicons to compare size fractions and seasons alongside nutrients and pigment measurements.
+
+以 16S 扩增子比较粒级和季节，并结合营养盐及色素指标。
+
+**Cite for / 引用用途**: Cite for localized seasonal turnover and the need to consider fraction and filtration effort when comparing polar water filters.
+
+可用于说明局地季节性演替，以及比较极地水样滤膜时需考虑粒级及过滤量。
+
+**Limits / 局限**: Size fractions are operational, not direct attachment measurements; filtration volume and coverage differed by season. Relative sequence shares are not absolute cells, and the study did not sample solid ice.
+
+粒级由操作定义，并非直接测得附着状态；各季过滤量和覆盖不一。序列相对丰度不是绝对细胞数，且未采集固态海冰。
+
+- **inferred**: Winter samples clustered apart in community dissimilarity analyses. Candidatus Nitrosopumilus accounted for 27% of the winter community profile reported in the taxon results. (Methods §§2.1–2.3; Results §§3.2–3.3, Figures 2 and 4.)
+  冬季样本在群落异度分析中相对独立；分类结果中，冬季群落图谱的 Candidatus Nitrosopumilus 占 27%。（方法第 2.1—2.3 节；结果第 3.2—3.3 节，图 2、图 4。）
 
 ### Interannual Bacterial Diversity Variability in Antarctic Snow/Ice Samples in the Vicinity of Concordia Station
 
@@ -3561,6 +3631,45 @@ Han, D., Choi, J., Jang, K., Yi, B.-Y., & Kim, J.-H. (2026). Methane dynamics in
 
 Data / 数据: PRJNA1219790
 
+### Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (Site U1445, Bay of Bengal)
+
+孟加拉湾 U1445 岩芯黄铁矿与古甲烷渗漏指标
+
+Song, Q., Zhao, J., Wang, J., Algeo, T. J., Wang, Z., & Chen, C. (2026). Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (site U1445, Bay of Bengal). *Frontiers in Marine Science, 13*, Article 1870291. https://doi.org/10.3389/fmars.2026.1870291
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-bengal-u1445-methane-pyrite-proxy) · [Inspected text / 原文](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1870291/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水
+
+**Topics / 主题**: Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Sulfur cycling and syntrophy / 硫循环与互营; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Indian Ocean seep margins / 印度洋冷泉陆缘
+
+**Scope / 范围**: IODP Site U1445A, Bay of Bengal continental margin, 2,503 m water depth.
+
+孟加拉湾陆缘 IODP U1445A 站，水深 2,503 米。
+
+**Sampling / 采样**: IODP Expedition 353, November 2014–January 2015; paper examines a roughly six-million-year interval.
+
+IODP 第 353 航次，2014 年 11 月至 2015 年 1 月；分析约六百万年区间。
+
+**Methods / 方法**: Compared pyrite morphology, content and sulfur isotopes against bulk carbon and magnetic susceptibility along the core.
+
+沿岩芯比较黄铁矿形貌、含量与硫同位素，并与整体有机碳及磁化率对比。
+
+**Cite for / 引用用途**: Use as an Indian Ocean comparator for interpreting paleo-seep pyrite records, with source attribution separate from present activity.
+
+用作印度洋古冷泉黄铁矿记录的对比，将来源解释与现今活动分开。
+
+**Limits / 局限**: Low magnetic susceptibility is not unique to seepage. Local diagenesis, sediment provenance and biogenic dilution can affect the same indicators.
+
+低磁化率不是冷泉渗漏独有；局地成岩、沉积物物源及生物成分稀释均可影响相同指标。
+
+- **inferred**: Neither the bulk pyrite estimate nor hand-picked pyrite content correlated significantly with bulk organic carbon; the authors used additional sulfur-isotope and stratigraphic evidence to interpret past methane influence. (Methods §§3.1–3.2; Results §§4.1–4.3 and Figures 3–4; Discussion §§5.1–5.3.)
+  整体黄铁矿估计及手选黄铁矿含量均与整体有机碳无显著相关；作者结合硫同位素和地层证据解释过去的甲烷影响。（方法第 3.1—3.2 节；结果第 4.1—4.3 节及图 3—4；讨论第 5.1—5.3 节。）
+
 ### Alkane-oxidizing consortia produce substantial amounts of disaccharides
 
 冷泉和热液富集群落中的烷烃氧化与二糖
@@ -3599,6 +3708,45 @@ Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxi
 
 - **reported**: Disaccharide signals exceeded half of the annotated metabolite profiles in the surveyed cultures except ISIS20. Trehalose dominated the Cascadia HR12 culture, while several other enrichments contained unidentified disaccharides. (Methods §2.1 and Table 1; Results §3.1, Figure 1.)
   除 ISIS20 外，所查培养物的二糖信号超过已注释代谢物图谱的一半；卡斯卡迪亚 HR12 中海藻糖占优势，多个其他富集培养物含未鉴定二糖。（方法第 2.1 节与表 1；结果第 3.1 节，图 1。）
+
+### Submarine Groundwater Discharge as a Driver of Biogeochemical Processes in Methane Seep Sediments
+
+克里米亚半岛南岸浅海渗漏区的界面水与孔隙水化学
+
+Purgina, D., Moiseeva, Y., Malakhova, T., Toropov, A., Grinko, A., Polivanova, T., Ugolkova, E., Budnikov, A., & Gershelis, E. (2026). Submarine groundwater discharge as a driver of biogeochemical processes in methane seep sediments. *Water, 18*(16), Article 1997. https://doi.org/10.3390/w18161997
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-black-sea-shallow-seep-interface-porewater) · [Inspected text / 原文](https://www.mdpi.com/2073-4441/18/16/1997) · 2026-12-09
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediment–water interface / 沉积物–水界面; Sediments and porewater / 沉积物与孔隙水; Bottom water and plumes / 底层水与羽流
+
+**Topics / 主题**: Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Black Sea and Marmara / 黑海与马尔马拉海
+
+**Scope / 范围**: Two shallow methane seep localities on the southern shore of the Crimean Peninsula, Black Sea; active bubbling, visible mat and background areas.
+
+黑海克里米亚半岛南岸两处浅海甲烷渗漏区；比较气泡逸出、可见微生物席及背景区域。
+
+**Sampling / 采样**: Site conditions evaluated at field sampling; the observations do not form a continuous seasonal record.
+
+采样时划分现场条件；非连续季节观测。
+
+**Methods / 方法**: Compared porewater, shallow sediment–water mixing-zone water and overlying water across visual field categories.
+
+比较野外目视划分各区的孔隙水、近沉积物–水界面混合层水和上覆水。
+
+**Cite for / 引用用途**: Use for choosing comparison compartments in diver-based shallow seep work; keep interface mixing-zone water distinct from overlying bottom water.
+
+可用于潜水观测浅水冷泉时划分对比介质；需区分界面混合水与上覆底水。
+
+**Limits / 局限**: Hydrochemistry suggests groundwater influence but does not directly quantify groundwater flux or bacterial activity. Visible mats are not community identifications.
+
+水化学提示地下水影响，但未直接量化地下水通量或细菌活性；可见微生物席不是群落鉴定。
+
+- **reported**: The highest reported dissolved manganese values were 620 μg L⁻¹ in methane-seep porewater and 401 μg L⁻¹ in interface water associated with bacterial mats. (Materials and Methods §§3.1–3.3; Results and Interpretation §4 and Discussion §5 (dissolved Mn comparison).)
+  报告的溶解锰最高值分别为甲烷渗漏区孔隙水的 620 μg L⁻¹，以及细菌席相关界面水的 401 μg L⁻¹。（材料与方法第 3.1—3.3 节；结果及解释第 4 节、讨论第 5 节的溶解锰对比。）
 
 ### Antarctic seep emergence and discovery in the shallow coastal environment
 
@@ -3644,6 +3792,47 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
   船载调查在北维多利亚地调查区水深 40–240 米处记录到 28 个以上的流体或气泡羽流；部分气泡羽流下方可见小型白色微生物席。（结果：北维多利亚地，图 4 及补充图 S5–S10；方法：水体声学分析。）
 
 Data / 数据: OSF 3u69v
+
+### Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere
+
+墨西哥湾深浅冷泉水柱甲烷的放射性碳对比
+
+Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere. *Communications Earth & Environment, 6*(1), Article 999. https://doi.org/10.1038/s43247-025-03027-0
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon) · [Inspected text / 原文](https://www.nature.com/articles/s43247-025-03027-0) · 2026-12-09
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Water column / 水体; Bottom water and plumes / 底层水与羽流
+
+**Topics / 主题**: Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Gulf of Mexico / 墨西哥湾
+
+**Scope / 范围**: Northern Gulf of Mexico: deep Green Canyon 185, shallow shelf seep and De Soto Canyon background vertical profiles, alongside surface-only observations.
+
+墨西哥湾北部：格林峡谷 185 深水冷泉、浅陆架冷泉和德索托峡谷背景站垂向剖面，以及仅表层观测。
+
+**Sampling / 采样**: Cruise-based water-column sampling at established sites; the profiles are snapshots, not a multi-season time series.
+
+航次期间对既有站位进行水柱采样；剖面为时间快照，并非跨季序列。
+
+**Methods / 方法**: Compared dissolved methane vertical distributions and radiocarbon end members and evaluated lateral delivery from shallow sources.
+
+比较溶解甲烷的垂向分布及放射性碳端元，并评估浅水来源的侧向输运。
+
+**Cite for / 引用用途**: Use to discuss why surface methane over a deep seep need not originate from the vertical plume beneath it.
+
+可用于说明深水冷泉上方表层甲烷不一定来自其正下方的垂向羽流。
+
+**Limits / 局限**: A small collection of profiles and end-member assumptions constrain source attribution. This study does not prove zero atmospheric contribution from all deep seeps.
+
+来源推断受有限剖面和端元假设约束；该研究不能证明所有深水冷泉对大气贡献为零。
+
+- **reported**: At Green Canyon 185, dissolved methane was around 60 nM near the bottom, below 1 nM near 250 m water depth, and 4.3 nM at the surface. (Methods and materials, Site description and Sample collection; Results and discussion, Concentration and ¹⁴C content, Figures 1–3.)
+  格林峡谷 185 的溶解甲烷浓度在近底约为 60 nM，水深 250 米附近低于 1 nM，表层为 4.3 nM。（方法与材料：站点与样品采集；结果与讨论：浓度及 ¹⁴C 含量，图 1—3。）
+- **inferred**: The authors interpreted some radiocarbon-depleted surface methane over the deep seep as consistent with lateral delivery from shallow sources, rather than direct vertical transfer through the overlying methane minimum. (Results and discussion, Lateral advection of CH₄ from shallow sites and Reconciling methane dynamics, Figures 2–4.)
+  作者认为深泉上方部分放射性碳亏损的表层甲烷符合浅水来源的侧向输运，而非直接穿过上覆甲烷低值层的垂向传输。（结果与讨论：浅水站甲烷侧向平流及综合解释，图 2—4。）
 
 ### Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity
 
@@ -3763,6 +3952,45 @@ Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025
 
 - **reported**: All three live ANME/sulfate-reducer enrichments showed a redox-linked collector signal across a 5 µm electrode gap; the measurement supports micrometre-scale electron transport in the consortia. (Materials and Methods, Sample collection and enrichment cultivation of ANME/SRB consortia and Electrochemical measurements; Results, generator–collector analysis, Figure 3.)
   三种活体 ANME／硫酸盐还原菌富集物在 5 µm 电极间隙上均有氧化还原相关的收集电极信号，支持联合体内微米尺度的电子传递。（材料与方法：联合体采集与富集及电化学测定；结果：发生—收集电极分析，图 3。）
+
+### Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction
+
+希库朗伊陆缘冷泉梯度上的底栖线虫
+
+Leduc, D., Rowden, A. A., Seabrook, S., Bowden, D. A., Thurber, A. R., Halliday, J., Law, C. S., Pereira, O. S., Whitten, B. G., & Marriner, A. (2025). Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction. *Frontiers in Marine Science, 11*, Article 1486305. https://doi.org/10.3389/fmars.2024.1486305
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-hikurangi-seep-transect-nematodes) · [Inspected text / 原文](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1486305/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水
+
+**Topics / 主题**: Community diversity and assembly / 群落多样性与组装; Methane cycling and methanotrophy / 甲烷循环与甲烷氧化; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Hikurangi margin, New Zealand / 新西兰希库朗伊陆缘
+
+**Scope / 范围**: Maungaroa, Glendhu and Urutī South seep areas on the Hikurangi margin, eastern New Zealand.
+
+新西兰东部希库朗伊陆缘的 Maungaroa、Glendhu 和 Urutī South 三处冷泉区。
+
+**Sampling / 采样**: Field survey across three areas using an initial flare map and subsequent core transects.
+
+三处冷泉现场调查，先绘制羽流位置，再沿断面取芯。
+
+**Methods / 方法**: Compared nematode composition in cores spanning center, edge and periphery, with porewater methane, sulfide and sediment properties.
+
+比较中心、边缘与外围岩芯的线虫组成，并核对孔隙水甲烷、硫化物及沉积物性质。
+
+**Cite for / 引用用途**: Cite for species turnover between comparable seep habitats even where summary diversity metrics do not differ.
+
+可用于论述冷泉站点多样性摘要指标相近，但物种组成仍可能周转。
+
+**Limits / 局限**: A local spatial gradient does not represent succession or responses to future hydrate extraction. Biotic correlations do not isolate methane effects from food and grain size.
+
+局地空间梯度不代表演替或未来水合物开采响应；生物关联不能将甲烷效应与食物及粒径效应分离。
+
+- **inferred**: All three seep areas differed in nematode composition, but abundance, richness, diversity and evenness did not significantly differ between areas in the reported univariate tests. (Methods, Sampling and Statistical analyses; Results, Nematode communities, Figure 4 and Supplement C.)
+  三处冷泉区的线虫组成均有差异，但所报告的单变量检验未发现丰度、物种数、多样性和均匀度在区间有显著差异。（方法：采样及统计分析；结果：线虫群落，图 4 和补充材料 C。）
 
 ### A faunal inventory of methane seeps on the Pacific margin of Costa Rica
 
@@ -4079,6 +4307,45 @@ Atlantis 与 Falkor 号在 2009、2010 及 2017—2019 年航次的样本；部�
 
 - **reported**: The type series of Pseudolepetodrilus costaricensis links the new genus and species to specimens collected on tubeworms at Jaco Scar at 1,760 m. (Materials and methods, Materials and Morphological characterization; Results, taxonomic treatment Pseudolepetodrilus costaricensis, Type locality and Type material; Table 1.)
   Pseudolepetodrilus costaricensis 的模式系列将该新属、新种与雅科陡壁水深 1,760 米处、采自管栖蠕虫上的标本相联系。（材料与方法：材料及形态描述；结果：Pseudolepetodrilus costaricensis 分类处理、模式地点及模式材料；表 1。）
+
+### Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps
+
+卡斯卡迪亚冷泉沉积物的代谢物与微生物群落对比
+
+Redick, M. A., Cummings, M. E., Neuhaus, G. F., Ardor Bellucci, L. M., Thurber, A. R., & McPhail, K. L. (2023). Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps. *Frontiers in Marine Science, 10*, Article 1197338. https://doi.org/10.3389/fmars.2023.1197338
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-cascadia-seep-core-metabolomic-community-comparison) · [Inspected text / 原文](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1197338/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Cold seeps across regions / 全球冷泉比较
+
+**Sample compartments / 样品介质**: Sediments and porewater / 沉积物与孔隙水
+
+**Topics / 主题**: Community diversity and assembly / 群落多样性与组装; Organic matter and carbon fixation / 有机质与碳固定; Geochemistry and methane transport / 地球化学与甲烷输运
+
+**Sites / 站点**: Northeast Pacific margins / 东北太平洋陆缘
+
+**Scope / 范围**: Dagorlad and Emyn Muil on the Cascadia margin; one on-seep and one core 5 m away for each site, plus a separate slope-base comparator.
+
+卡斯卡迪亚陆缘 Dagorlad 与 Emyn Muil 两处冷泉；每处一根泉口岩芯及一根距泉口 5 米的岩芯，另有陆坡底部对比岩芯。
+
+**Sampling / 采样**: E/V Nautilus cruise NA121 for the seep sites; separate cabled-array background sampling.
+
+冷泉使用鹦鹉螺号 NA121 航次样本，背景对比样本来自另一次有缆观测区采样。
+
+**Methods / 方法**: Paired LC-MS metabolite feature profiles with 16S profiles across ten sections of each of the four seep-area cores.
+
+配对比较冷泉区四根岩芯各十个分样的液相色谱–质谱代谢特征和 16S 图谱。
+
+**Cite for / 引用用途**: Use when comparing on-seep, near-seep and separate background sediments; useful for discussing compositional evidence alongside sequence-based community data.
+
+用于区分冷泉口、邻近冷泉及另设背景沉积物，也便于在讨论中将代谢组成与序列群落并列。
+
+**Limits / 局限**: Core sections are not independent site replicates. Predicted chemical classes are not confirmed molecules, rates or evidence linking a molecule to a particular taxon.
+
+岩芯子样并非独立站点重复；预测化学类别不是已确认分子或速率，也不能将某分子归属于特定类群。
+
+- **inferred**: Lipid and lipid-like feature classes made up a greater proportion at both sampled seep sites than at the separate slope-base control. (Methods §§2.1–2.3; Results §§3.1–3.2, Figures 1–3; Discussion on annotation limits.)
+  两个冷泉站的脂质及类脂质特征类别占比高于单独的陆坡底部对照。（方法第 2.1—2.3 节；结果第 3.1—3.2 节、图 1—3；讨论中的注释局限。）
 
 ### Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments
 
@@ -4644,6 +4911,41 @@ Langley, B., Burdett, H. L., Cameron, K., Juul-Pedersen, T., Rouillard, A., Slay
 - **modeled**: Using the study's upper 5% threshold of median predictions (>1.43 wt.%), modeled concentrations in the upper 10 cm were generally greatest on coastal shelves, with extensive hotspots in the Baltic region. (Methods, Surface sediment OC quantile regression forest modelling and Hotspot and coldspot identification; Results, Organic carbon concentration hotspots, Figures 1–2.)
   按研究采用的中位数预测最高 5% 阈值（>1.43 wt.%），上层 10 厘米模型有机碳浓度总体在近岸陆架较高，波罗的海区热点范围较广。（方法：表层有机碳分位数回归森林建模及热点与冷点识别；结果：有机碳浓度热点，图 1—2。）
 
+### Nitrification increases riverine nitrate delivery to changing Arctic fjord ecosystems
+
+斯瓦尔巴流域硝化对峡湾硝酸盐输出的影响
+
+Hodson, A., Verret, M., Nowak, A., Jackson-Blake, L., & Poste, A. (2026). Nitrification increases riverine nitrate delivery to changing Arctic fjord ecosystems. *Communications Earth & Environment, 7*(1), Article 953. https://doi.org/10.1038/s43247-026-03862-9
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-svalbard-catchment-nitrification-nitrate-budgets) · [Inspected text / 原文](https://www.nature.com/articles/s43247-026-03862-9) · 2026-12-09
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+Discovery tags not retained / 未沿用的检索标签: Arctic prokaryotes
+
+**Scope / 范围**: Glacial and periglacial catchments draining toward Kongsfjorden and Adventfjorden, western Spitsbergen.
+
+斯匹次卑尔根岛西部流向孔斯峡湾和阿德文特峡湾的冰川及冰缘流域。
+
+**Sampling / 采样**: Integrated new and historic observations across 1991–2024; individual catchments have different time coverage.
+
+整合 1991—2024 年的新旧观测；各流域的时间覆盖不一。
+
+**Methods / 方法**: Used runoff chemistry, discharge, nitrate isotopes and chloride-based budgets to separate atmospheric nitrate from nitrate produced after deposition.
+
+结合径流水化学、流量、硝酸盐同位素及以氯离子为示踪的收支，区分大气硝酸盐与沉降之后生成的硝酸盐。
+
+**Cite for / 引用用途**: Cite for catchment-dependent terrestrial nitrate input to Arctic fjords, not as evidence of offshore biological uptake.
+
+用于论述北极峡湾陆源硝酸盐输入的流域差异，不作为海上生物摄取证据。
+
+**Limits / 局限**: The comparison is inferred using tracers and end members. It does not directly measure nitrifier abundance or enzymatic rates, and catchments were monitored unevenly.
+
+依赖示踪剂及端元作比较和推断；未直接测定硝化微生物丰度或酶促速率，各流域监测并不均衡。
+
+- **inferred**: Estimated total nitrate export relative to atmospheric nitrate alone was 3.1–6.5 for the Adventdalen basin across reported years, versus a mean 1.4 across the Kongsfjorden area comparisons. (Methods, Water sampling and analysis for nutrients, Stable isotope analysis and mixture modelling; Results, Impact of nitrification upon nitrate export by runoff, Figure 6 and Supplementary Table 1.)
+  估算的总硝酸盐输出与仅有大气硝酸盐来源时的输出之比，阿德文特谷全流域各报告年份为 3.1—6.5，孔斯峡湾区域样本平均为 1.4。（方法：水样营养盐及稳定同位素与混合模型；结果：硝化对径流硝酸盐输出的影响，图 6 及补充表 1。）
+
 ### Fault-controlled hydrothermal activity and volcanic architecture at the Polaris vent field (Gakkel Ridge) revealed by high-resolution bathymetry and photogrammetry
 
 加克海岭 Polaris 热液场的断层与火山构造
@@ -4711,6 +5013,72 @@ Nyamgerel, Y., Han, Y., Hur, S. D., Kim, H., Kim, S., Moon, J., Stenni, B., & Le
   氘盈余在两个比较窗口中均与东南印度洋海表温度相关；若干氧同位素关联在较长窗口中减弱。（第 2.4、3.3.1–3.3.2 及 4 节，表 4、6，数据可用性。）
 
 Data / 数据: 10.22663/KOPRI-KPDC-00000654
+
+### Ocean circulation, sea ice, and productivity simulated in Jones Sound, Canadian Arctic Archipelago, between 2003–2016
+
+琼斯海峡交换、海冰与生产力的区域模拟
+
+Pelle, T., Myers, P. G., Hamilton, A., Mazloff, M., Soderlund, K. M., Beem, L., Blankenship, D. D., Grima, C., Habbal, F., Skidmore, M., & Greenbaum, J. S. (2026). Ocean circulation, sea ice, and productivity simulated in jones sound, Canadian Arctic archipelago, between 2003–2016. *Ocean Science, 22*(1), 187–208. https://doi.org/10.5194/os-22-187-2026
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-jones-sound-gateway-circulation-productivity-model) · [Inspected text / 原文](https://os.copernicus.org/articles/22/187/2026/) · 2026-12-09
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Jones Sound, Canadian Arctic Archipelago; exchange through Lady Ann, Fram and Glacier sound gateways.
+
+加拿大北极群岛的琼斯海峡；比较安妮夫人海峡、弗拉姆海峡及冰川海峡通道交换。
+
+**Sampling / 采样**: Model years 2003–2016; profiles from campaigns, including R/V Amundsen, were used for evaluation.
+
+模拟期为 2003—2016 年；用包括 Amundsen 号航次在内的实测剖面作评估。
+
+**Methods / 方法**: Coupled regional ocean and sea-ice simulations with a productivity module and compared runs with and without tidal forcing.
+
+耦合区域海洋、海冰与生产力模块，并比较有、无潮汐强迫的模拟。
+
+**Cite for / 引用用途**: Use as regional context for possible circulation and productivity contrasts when planning comparisons among Arctic sampling corridors.
+
+可用作在北极采样通道间比较时有关潜在环流与生产力差异的区域背景。
+
+**Limits / 局限**: Exchange partitions are modeled, not measured transport. Limited profiles constrain evaluation, and results are neither present-day validation nor a microbiome survey.
+
+交换比例来自模型，而非实测通量。可用剖面有限；结果亦非当代验证或微生物组调查。
+
+- **modeled**: In the tidal run, approximately 71%, 14% and 14% of modeled gross exchange occurred through Lady Ann Strait, Fram Sound and Glacier Strait, respectively. (Model setup §§2.1–2.3; Results §§3.2–3.3 and Figure 6; Limitations §4.2.)
+  含潮汐模拟中，约 71%、14% 和 14% 的总交换分别经安妮夫人海峡、弗拉姆海峡与冰川海峡发生。（模型第 2.1—2.3 节；结果第 3.2—3.3 节及图 6；局限第 4.2 节。）
+
+### Chukchi Sea circulation and Bering Strait flow reversals from reprocessed satellite altimetry
+
+卫星测高识别的白令海峡地转流反转
+
+Pisareva, M. N., Müller, F. L., Passaro, M., Schwatke, C., Dettmering, D., & Seitz, F. (2025). Chukchi Sea circulation and Bering strait flow reversals from reprocessed satellite altimetry. *Ocean Dynamics, 75*(3), Article 26. https://doi.org/10.1007/s10236-025-01672-9
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-bering-strait-altimetry-geostrophic-reversals) · [Inspected text / 原文](https://link.springer.com/article/10.1007/s10236-025-01672-9) · 2026-12-09
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Bering Strait and Chukchi Sea pathways between the North Pacific and Arctic Ocean.
+
+北太平洋至北冰洋之间的白令海峡及楚科奇海输运通道。
+
+**Sampling / 采样**: Reprocessed SARAL/AltiKa altimetry across 2013–2023, excluding the first three months of 2013 from the reversal count.
+
+再处理 2013—2023 年 SARAL/AltiKa 卫星测高资料，反转计数不含 2013 年最初三个月。
+
+**Methods / 方法**: Estimated geostrophic currents from dynamic ocean topography and evaluated reversal timing and atmospheric conditions.
+
+依据动力海面地形估算地转流，并评估反转时段及大气条件。
+
+**Cite for / 引用用途**: Use for the variability of Pacific-to-Arctic transport along an expedition route; mean direction does not describe every sampling event.
+
+用于说明科考路径上的太平洋至北极输运会发生变化，平均流向不代表每次采样时的情况。
+
+**Limits / 局限**: The estimates describe a geostrophic component, not total transport. Ten-day effective resolution cannot establish the exact timing or duration of individual reversals.
+
+估计反映地转分量，并非总输运；约 10 天的有效分辨率无法确定每次反转的准确起止和持续时间。
+
+- **inferred**: The satellite analysis identified 62 reversals of the along-strait geostrophic flow, with southward flow in 9.1% of the analyzed period. (Methods §§2.3–2.4; Results §3.3.1, Figure 8.)
+  卫星分析识别 62 次沿海峡地转流反转；研究时段内 9.1% 的时间估算为南向流。（方法第 2.3—2.4 节；结果第 3.3.1 节，图 8。）
 
 ### Dynamic ice–ocean pathways along the Transpolar Drift amplify the dispersal of Siberian matter
 
@@ -5049,6 +5417,72 @@ SOLACE 航次，亚南极的南大洋时间序列站（47°S，141°E）以及�
 
 - **reported**: About 25–32% of the particulate organic carbon flux at the shallowest trap depth had been attenuated by the third depth. SOTS particles were dominated by small, dense aggregates with a high share of zooplankton fecal pellets. (Results, Particle flux attenuation and characteristics, Figure 2B and Figure S5.)
   最浅捕集器深度的颗粒有机碳通量，到第三个深度时大约衰减了 25–32%。南大洋时间序列站的颗粒以小而密的聚集体为主，其中浮游动物粪粒比例高。（结果：颗粒通量衰减与特征，图 2B 与补图 S5。）
+
+### New insights in atmospheric methane variability in the Arctic by ship-borne measurements during MOSAiC
+
+MOSAiC 主航段大气甲烷在冰缘和冰区上方的变化
+
+Sellmaier, A., Damm, E., Sachs, T., Kirbus, B., Wiekenkamp, I., Rinke, A., Pätzold, F., Nomura, D., Lampert, A., & Rex, M. (2025). New insights in atmospheric methane variability in the Arctic by ship-borne measurements during MOSAiC. *Atmospheric Chemistry and Physics, 25*(23), 17685–17700. https://doi.org/10.5194/acp-25-17685-2025
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-mosaic-atmospheric-methane-ice-edge-context) · [Inspected text / 原文](https://acp.copernicus.org/articles/25/17685/2025/) · 2026-12-09
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Air above the central Arctic ice pack and Svalbard ice-edge waters along the Polarstern drift and transit.
+
+极星号漂流及航行期间的北冰洋中部密集海冰区和斯瓦尔巴冰缘上方大气。
+
+**Sampling / 采样**: MOSAiC legs 4 and 5, June–October 2020.
+
+MOSAiC 第 4、5 航段，2020 年 6—10 月。
+
+**Methods / 方法**: Compared atmospheric methane concentrations and carbon isotope signatures with air-mass back trajectories and inferred surface residence.
+
+将大气甲烷浓度和碳同位素特征与气团后向轨迹及推算的地表停留时间比较。
+
+**Cite for / 引用用途**: Cite as a route-specific comparison for separating variable atmospheric exposure from local seafloor methane sources.
+
+用于航海路径背景中区分大气气团来源变化与局部海底甲烷源。
+
+**Limits / 局限**: Low concentration variability is not a direct air–sea flux estimate. Trajectory-based association cannot uniquely identify a source near a seep, and measurements are from the same MOSAiC expedition as other atlas profiles.
+
+浓度变化小不等于直接估算的海气通量；基于轨迹的关联无法唯一识别冷泉附近甲烷源，且与图谱其他 MOSAiC 档案来自同一航次。
+
+- **inferred**: Atmospheric methane varied less for trajectories over extensive sea ice near the pole in leg 5 than near the Svalbard ice edge during leg 4. (Methods §§2.1–2.3; Results §§3.1–3.3, Figures 6–8.)
+  第 5 航段中，经北极点附近广泛冰区的气团所对应的大气甲烷变化，小于第 4 航段斯瓦尔巴冰缘附近。（方法第 2.1—2.3 节；结果第 3.1—3.3 节，图 6—8。）
+
+### Annual carbon dioxide flux over seasonal sea ice in the Canadian Arctic
+
+迪斯海峡季节性海冰区的全年二氧化碳交换
+
+Butterworth, B. J., Else, B. G. T., Brown, K. A., Mundy, C. J., Williams, W. J., Rotermund, L. M., & de Boer, G. (2025). Annual carbon dioxide flux over seasonal sea ice in the Canadian Arctic. *The Cryosphere, 19*(11), 5317–5335. https://doi.org/10.5194/tc-19-5317-2025
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-dease-strait-seasonal-ice-co2-flux) · [Inspected text / 原文](https://tc.copernicus.org/articles/19/5317/2025/) · 2026-12-09
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Tower on Qikirtaarjuk Island in Dease Strait, west of Cambridge Bay, Nunavut; nearby seasonal sea ice and open water.
+
+努纳武特剑桥湾以西迪斯海峡的 Qikirtaarjuk 岛观测塔及邻近季节性海冰和开放水域。
+
+**Sampling / 采样**: The tower was installed in April 2017. The paper reports seasonal fluxes in 2017 and 2018 and integrates the reported exchange budget for 2017.
+
+观测塔于 2017 年 4 月安装；论文给出 2017 年和 2018 年分季通量，对 2017 年的交换收支作积分。
+
+**Methods / 方法**: Combined directly observed air–surface CO₂ exchange intervals with sea-ice imagery and seasonal integration of a smoothed flux curve.
+
+结合直接观测的气表二氧化碳交换、海冰影像及对平滑通量曲线的季节积分。
+
+**Cite for / 引用用途**: Use to distinguish short periods of large CO₂ exchange from annual net exchange in a seasonal sea-ice setting.
+
+用于区分季节性海冰区的短期强二氧化碳交换与全年净交换。
+
+**Limits / 局限**: One tower footprint and one annual balance; smoothing and incomplete intervals contribute uncertainty. Exchange alone does not determine biological versus physical drivers.
+
+单一观测塔的空间范围及单个年度收支；平滑及观测间隙带来不确定性。单凭交换无法区分生物和物理成因。
+
+- **inferred**: In the 2017 integration, seasonal CO₂ uptake and release nearly canceled: the net magnitude was only 6% of total absolute exchange. (Methods §§2.1–2.3; Results §3.2, Figure 4 and Table 2.)
+  2017 年积分中，各季二氧化碳吸收与排放近乎抵消；净交换量级仅为绝对总交换量的 6%。（方法第 2.1—2.3 节；结果第 3.2 节、图 4 和表 2。）
 
 ### Near surface oxidation of elemental mercury leads to mercury exposure in the Arctic Ocean biota
 
@@ -6010,6 +6444,74 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic viruses; Polar
 
 Data / 数据: PRJNA1454863
 
+### Biomarkers and diatoms as tracers of phytoplankton communities and past sea ice conditions in the southwestern Ross Sea, Antarctica: drivers and variability over the last 200 years
+
+罗斯海西南部沉积硅藻与生物标志物的两百年记录
+
+de Jong, E. M., Crosta, X., Naeher, S., Duncan, B., Etourneau, J., Lee, J. I., McKay, R., & Winton, V. H. L. (2026). Biomarkers and diatoms as tracers of phytoplankton communities and past sea ice conditions in the southwestern Ross Sea, Antarctica: Drivers and variability over the last 200 years. *Biogeosciences, 23*(19), 6979–7008. https://doi.org/10.5194/bg-23-6979-2026
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-ross-sea-araon-diatom-biomarker-sediment) · [Inspected text / 原文](https://bg.copernicus.org/articles/23/6979/2026/) · 2026-12-09
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Southwestern Ross Sea, south of Terra Nova Bay toward McMurdo Sound; six sampled cores, with three used for the downcore paleorecord.
+
+罗斯海西南部从特拉诺瓦湾以南至麦克默多海峡方向；共采六根岩芯，其中三根用于建立沿深度的古环境记录。
+
+**Sampling / 采样**: R/V Araon cruises ANA04C and ANA05B, February 2014 and 2015; sediments represent approximately 200 years at the downcore sites.
+
+韩国 Araon 号 ANA04C 与 ANA05B 航次，2014 年及 2015 年 2 月；深度剖面站点的沉积物约覆盖两百年。
+
+**Methods / 方法**: Compared lead-dated sediments using diatom counts, lipid biomarkers and spatial sea-ice information.
+
+结合铅同位素定年，在沉积物中比较硅藻计数、脂质生物标志物与海冰空间信息。
+
+**Cite for / 引用用途**: Cite for spatially variable preservation and the value of using several proxies in Ross Sea sea-ice reconstructions.
+
+可用于说明罗斯海海冰重建中保存条件的空间差异及使用多种代用指标的价值。
+
+**Limits / 局限**: Core records incorporate production, export and preservation. Fossil assemblages and lipid profiles do not directly count ancient sea-ice area or contemporary live plankton.
+
+岩芯记录兼受生产、输出与保存影响；化石群落和脂质谱并非直接测定古海冰面积或当代活浮游生物。
+
+- **reported**: Absolute diatom abundance was relatively stable downcore in BC02 and BC03 but decreased with depth in BC04, showing that the three cores did not share one downcore pattern. (Methods §§2.1, 2.3–2.6; Results §3.2 and Figure 7; Discussion §4.2 and Figure 9.)
+  硅藻绝对丰度在 BC02 和 BC03 随深度相对稳定，而在 BC04 随深度下降，显示三根岩芯并非同一变化模式。（方法第 2.1、2.3—2.6 节；结果第 3.2 节与图 7；讨论第 4.2 节与图 9。）
+
+### Spatial patterns in phytoplankton community composition and their relationship to carbon export on the northwest Weddell Sea continental shelf
+
+PICCOLO 威德尔海航次的浮游植物组成与颗粒有机碳输出
+
+Meyer, M. G., Brewin, R. J. W., Sun, X., Manno, C., Atherden, F., Kramer, S. J., Dall'Olmo, G., & Heywood, K. J. (2026). Spatial patterns in phytoplankton community composition and their relationship to carbon export on the northwest weddell sea continental shelf. *Ocean Science, 22*(6), 3521–3535. https://doi.org/10.5194/os-22-3521-2026
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-piccolo-weddell-phytoplankton-and-poc-export) · [Inspected text / 原文](https://os.copernicus.org/articles/22/3521/2026/) · 2026-12-09
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Northwestern Weddell Sea continental shelf, slope and sea ice; particulate organic carbon traps at 50, 100 and 150 m.
+
+威德尔海西北部陆架、陆坡及海冰；在 50、100 和 150 米深处设置颗粒有机碳捕集器。
+
+**Sampling / 采样**: PICCOLO cruise SD035, RRS Sir David Attenborough, 17 January–9 March 2024.
+
+大卫·爱登堡爵士号 PICCOLO 科考 SD035 航次，2024 年 1 月 17 日至 3 月 9 日。
+
+**Methods / 方法**: Inferred broad phytoplankton composition from HPLC pigments and compared it with trap-measured particulate carbon export.
+
+根据液相色谱色素推定浮游植物大类群组成，并与捕集器测得的颗粒碳输出比较。
+
+**Cite for / 引用用途**: Use to pair community indicators with a process measurement, while recognizing that a positive trend can remain statistically inconclusive.
+
+用于将群落指标与过程测量并列解释，同时说明正向趋势仍可能统计不确定。
+
+**Limits / 局限**: Pigment classes are not species inventories. Few paired traps constrain inference, and the paper does not establish that a phytoplankton group caused the carbon flux.
+
+色素类别并非物种清单；配对捕集器样本少，不能据此断言某浮游植物类群导致碳通量。
+
+- **reported**: Six ice-associated samples spanning cores, the ice–ocean interface and brown ice contained 29–42 μg L⁻¹ of chlorophyll a. (Methods §§2.1–2.2; Results §3.5, Figure 2K–L.)
+  六份冰相关样本（冰芯、冰–海界面与褐冰）的叶绿素 a 浓度为 29—42 μg L⁻¹。（方法第 2.1—2.2 节；结果第 3.5 节，图 2K—L。）
+- **inferred**: The reported phytoplankton composition ratio had positive but non-significant associations with particulate carbon flux at all three trap depths; the strongest fit was at 100 m (R² = .83, p > .05). (Methods §§2.3–2.6; Results §3.6, Figure 4.)
+  所报告的浮游植物组成比值与三个深度的颗粒碳通量均呈正向但不显著的关系；100 米层拟合最强（R² = .83，p > .05）。（方法第 2.3—2.6 节；结果第 3.6 节，图 4。）
+
 ### Dietary Flexibility of Calanoid Copepods in the Sub‐Arctic Atlantic: The Role of Protistan Microzooplankton
 
 巴伦支海入口桡足类的氨基酸氮同位素基线与营养级
@@ -6116,6 +6618,39 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 - **inferred**: At control CO₂, the mean growth-rate sensitivities were 0.123 and 0.097 d⁻¹ °C⁻¹ for larger and smaller fractions, respectively. Higher CO₂ shifted the sensitivities in opposite directions, down for larger and up for smaller phytoplankton. (Materials & methods, treatment and sampling paragraphs; Results & discussion, opening comparisons and Figure 2A.)
   在对照 CO₂ 下，大、小粒级生长速率的平均温度敏感度分别为 0.123、0.097 d⁻¹ °C⁻¹；较高 CO₂ 使大粒级敏感度降低，小粒级升高。（材料与方法：处理及采样段；结果与讨论开头及图 2A。）
+
+### Importance of ice algae versus phytoplankton in the diet of megabenthic organisms under contrasting sea ice conditions (Canadian Arctic): a dual biochemical approach (SIA and HBIs)
+
+阿蒙森号航次：北极底栖大型动物中的冰藻与浮游植物标志物
+
+Combaz, T., Witte, U., Brown, T. A., & Archambault, P. (2025). Importance of ice algae versus phytoplankton in the diet of megabenthic organisms under contrasting sea ice conditions (Canadian Arctic): A dual biochemical approach (SIA and hbis). *Frontiers in Marine Science, 12*, Article 1574292. https://doi.org/10.3389/fmars.2025.1574292
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-amundsen-arctic-benthos-ice-algae-lipids) · [Inspected text / 原文](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1574292/full) · 2026-12-09
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Six Canadian Arctic stations with polynya, seasonal landfast ice or persistent landfast ice conditions.
+
+加拿大北极六个站点，代表冰间湖、季节性沿岸固定冰或持久沿岸固定冰条件。
+
+**Sampling / 采样**: CCGS Amundsen ArcticNet cruise, summer 2013.
+
+阿蒙森号 ArcticNet 航次，2013 年夏季。
+
+**Methods / 方法**: Compared sediment pigments, stable isotopes and highly branched isoprenoid biomarkers in sampled megafauna gut contents and tissues.
+
+对比沉积物色素、稳定同位素及所采大型底栖动物消化道内容物和组织中的高度支链类异戊二烯标志物。
+
+**Cite for / 引用用途**: Cite for evidence of delivery and consumption of ice-algae-derived material across different sea-ice settings.
+
+可用于说明不同海冰环境中冰藻来源物质抵达底栖生境并被摄取的证据。
+
+**Limits / 局限**: Marker proportions are not the percentages of assimilated carbon or feeding rates; a summer survey does not establish annual diet.
+
+标志物占比并非同化碳占比或摄食速率；夏季调查不能确定全年食谱。
+
+- **reported**: Ice algae contributed a mean 80.5% of the measured isoprenoid marker composition in gut contents and 69.0% in tissues, with species- and station-level exceptions. (Methods §§2.1 and 2.3–2.5; Results §§3.1–3.2 and Table 2.)
+  在所测类异戊二烯标志物组成中，冰藻来源标志物在消化道内容物和组织中的平均占比分别为 80.5% 和 69.0%，具体种类和站位存在例外。（方法第 2.1、2.3—2.5 节；结果第 3.1—3.2 节及表 2。）
 
 ### Antarctic krill sequester similar amounts of carbon to key coastal blue carbon habitats
 
@@ -8274,7 +8809,10 @@ Wu, D., Sun, T., Xie, R., Pan, M., Chen, X., Ye, Y., Liu, L., & Wu, N. (2019). C
 - [System openness shapes pyrite’ tale: Morphology, isotopes, and elements record OSR-AOM coupling in methane-seep sediments](https://doi.org/10.1016/j.marger.2026.207842) — Full text not obtained / 未取得全文; No Europe PMC record and no open full text were retrieved for this DOI. 该 DOI 没有 Europe PMC 记录，也未能取得开放全文。 [Checked material / 核查材料](https://doi.org/10.1016/j.marger.2026.207842)
 - [Million-Year Scale Hydrothermal and Hydrocarbon Evolution Hosted Within Stratified Thermohydraulic Systems in Sedimented Ultraslow-Spreading Settings, Svyatogor and Vestnesa Ridges](https://doi.org/10.1029/2026gl123130) — Full text not obtained / 未取得全文; The article is CC BY, but the publisher PDF and XML were blocked by a Cloudflare challenge, so the full text was not read. 文章为 CC BY，但出版社 PDF 和 XML 被 Cloudflare 拦截，因此没有读到全文。 [Checked material / 核查材料](https://doi.org/10.1029/2026GL123130)
 - [Isotopic Evidence for Microbial Black Carbon Formation in Methane‐Rich Sediments of the South China Sea](https://doi.org/10.1029/2026jc024269) — Full text not obtained / 未取得全文; The journal version and abstract are identifiable, but the accessible publisher view lacks the body specifying core sampling, isotope endmembers and mixing-model uncertainty. Keep the DOI in the queue, without promoting the abstract's estimate. 可确认期刊版本及摘要，但所访问的出版社页面未提供说明岩芯采样、同位素端元及混合模型不确定性的正文。保留待核查状态，不将摘要中的估算值纳入精选。 [Checked material / 核查材料](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024269)
+- [Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula](https://doi.org/10.1038/s41467-026-80463-2) — Version unresolved / 版本待确认; Publisher page dated 7 December and a full accepted-article PDF were inspected. The publisher marks it as an early version pending the final Version of Record; recheck Methods and figure numbering after replacement. 已核查 12 月 7 日的期刊页面和已接收文章全文；出版方标注为正式出版版前的早期版本。替换后复核方法及图号。 [Checked material / 核查材料](https://www.nature.com/articles/s41467-026-80463-2)
 - [Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs](https://doi.org/10.1038/s41561-026-02147-2) — Full text not obtained / 未取得全文; Publisher identity and DOI verified; only the public article information was available in this pass, so the circulation result was not extracted. 已核查出版社记录及 DOI；本轮只取得公开文章信息，未提取环流论断。 [Checked material / 核查材料](https://www.nature.com/articles/s41561-026-02147-2)
 - [Evolutionary diversification of methanotrophic ANME-1 archaea and their expansive virome](https://doi.org/10.1038/s41564-022-01297-4) — Out of scope / 超出范围; The sampled rocks are from the 3.7 km-deep Auka hydrothermal vent field, not a cold seep. 样品岩石来自水深 3.7 公里的 Auka 热液区，不是冷泉。 [Checked material / 核查材料](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9894754/)
 - [Strain-resolved HiFi assemblies reveal seep microbiome adaptive divergence and interactions with viruses](https://doi.org/10.1038/s42003-026-11347-w) — Version unresolved / 版本待确认; The publisher provides an early accepted version. Wait for the final version and verify sampled geography before classifying the evidence. 目前出版方提供提前上线的已接收稿；等待最终版并核对采样地理范围后再分类建档。 [Checked material / 核查材料](https://www.nature.com/articles/s42003-026-11347-w)
 - [10.1093/femsec/fiag133](https://doi.org/10.1093/femsec/fiag133) — Version unresolved / 版本待确认; The publisher lists an accepted manuscript dated 4 December 2026. The accessible landing page contains the abstract but no Methods or Results; check the full published article before promotion. 出版页面将其标为 2026 年 12 月 4 日的接收稿；可访问页面仅含摘要，不含方法和结果，建档前须核查完整发表版本。 [Checked material / 核查材料](https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag133/9190629)
+- [Antarctic intertidal sediments are overlooked hotspots of dimethyl sulfide production associated with Granulosicoccus-containing microbial communities](https://doi.org/10.1186/s40168-026-02568-6) — Version unresolved / 版本待确认; The publisher marks this as early accepted research. Recheck the final results before assigning incubation-based dimethyl sulfide production or attributing it to taxa. 出版方标注为提前上线的已接收文章；待正式结果上线后复核培养测得的二甲基硫产生及其类群归属。 [Checked material / 核查材料](https://link.springer.com/article/10.1186/s40168-026-02568-6)
+- [Changes in gene expression in eukaryotic phytoplankton at the Atlantic-Arctic polar front](https://doi.org/10.1186/s40168-026-02574-8) — Version unresolved / 版本待确认; The publisher landing page is flagged as an early accepted version; defer evidence promotion until the final text is available to verify seasonal and geographic contrasts. 期刊页面标注为提前上线的已接收版本；待正式正文上线后，核查季节与地理对比再纳入证据。 [Checked material / 核查材料](https://link.springer.com/article/10.1186/s40168-026-02574-8)

@@ -304,17 +304,17 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 Wu, Y., Liang, Q., Liu, H., Wang, J., Xiao, X., Dong, Y., Guo, B., Ni, X., & Zhao, J. (2026). Characterizing iron-bound organic carbon in cold seep sediment cores: Impacts of anaerobic oxidation of methane. *Biogeochemistry, 169*(3), Article 29. https://doi.org/10.1007/s10533-026-01334-y
 
-**Design / 研究设计**: Measure reactive iron-associated OC and isotope-based methane-derived carbon fractions.
+**Design / 研究设计**: Compared operationally defined reactive iron-bound organic carbon, its carbon isotopes and iron fractions. The paper reuses methane and sulfate profiles published earlier for contextual interpretation.
 
-测量活性铁结合有机碳及基于同位素的甲烷来源碳比例。
+比较按提取方法定义的活性铁结合有机碳、其碳同位素及铁组分；为解释背景，沿用此前已发表的甲烷和硫酸盐剖面。
 
-**Sampling scope / 采样范围**: Qiongdongnan methane-rich and reference sediment cores.
+**Sampling scope / 采样范围**: Three Qiongdongnan Basin piston cores: QDN-S18 (PC1) and HM-ROV01 (PC2 and reference PC3), around the Haima seep system.
 
-琼东南富甲烷及对照沉积物岩芯。
+琼东南盆地海马冷泉系统附近的三根活塞岩芯：QDN-S18（PC1）与 HM-ROV01（PC2 和参考岩芯 PC3）。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Haiyangdizhi VI, May 2021 (PC1–PC2), and Haiyangdizhi IV, April 2022 (PC3).
 
-所核查摘要未说明采样日期。
+PC1—PC2 为海洋地质六号 2021 年 5 月采集，PC3 为海洋地质四号 2022 年 4 月采集。
 
 **Methods / 方法**: Porewater and water geochemistry; Trace-metal analysis
 
@@ -324,21 +324,21 @@ Wu, Y., Liang, Q., Liu, H., Wang, J., Xiao, X., Dong, Y., Guo, B., Ni, X., & Zha
 
 活性铁结合有机碳与碳同位素
 
-**Findings / 发现**: Iron-bound carbon fractions generally decreased in methane-rich sediments, while isotope estimates indicated retention of some methane-related organic carbon.
+**Findings / 发现**: PC3 had higher reactive iron, iron-bound organic carbon concentration and iron-bound share of TOC than PC1 and PC2. Iron-bound carbon was more ¹³C depleted in PC2 and PC3 than in PC1, so mineral binding and carbon source did not vary in lockstep.
 
-富甲烷沉积物铁结合碳比例总体降低，同时同位素估计表明部分甲烷相关有机碳被保留。
+与 PC1、PC2 相比，PC3 的活性铁、铁结合有机碳含量及其占总有机碳的比例较高；PC2 和 PC3 的铁结合碳较 PC1 更亏损 ¹³C，说明铁结合量与碳来源并非同步变化。
 
-**Citation limits / 引用边界**: Fractionation and endmember assumptions constrain source estimates; inventories do not directly determine preservation times or carbon sequestration rates.
+**Citation limits / 引用边界**: Three cores and chemically operational iron fractions do not isolate competing mechanisms. The isotopes and profile associations do not directly measure methane-derived carbon incorporation or long-term burial flux.
 
-分级与端元假设限制来源估计；存量不能直接确定保存时间或碳固定速率。
+三根岩芯与操作性化学铁组分不能分离竞争机制；同位素与剖面关联不直接测定甲烷来源碳的掺入或长期埋藏通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods, Sampling, Level and stable isotopes of reactive iron-bound organic carbon, and Iron speciation; Result, Values of FeR, FeR-OC and δ¹³C, Figures 1–3 and Table 1; Discussion, Preservation.
 
-摘要：研究设计与主要结果。
+材料与方法：采样、活性铁结合有机碳含量及稳定同位素、铁形态；结果：活性铁、铁结合有机碳与 δ¹³C，图 1—3 和表 1；讨论：保存。
 
-[Inspected source / 核查来源](https://doi.org/10.1007/s10533-026-01334-y) · `src:scs-qiongdongnan-iron-bound-carbon`
+[Inspected source / 核查来源](https://link.springer.com/article/10.1007/s10533-026-01334-y) · `src:scs-qiongdongnan-iron-bound-carbon`
 
 ## Co-occurrence of diverse defense systems shapes complex microbe-virus relationships in deep-sea cold seeps
 
@@ -4714,17 +4714,17 @@ Data accessions / 数据登录号：PX111635, PX111636, PX111637, PX111638, PX11
 
 Ling, Y., Chen, X., Wu, D., Zhang, Q., Mao, S., Jin, G., Liu, J., Zhai, H., Yang, C., Su, Z., & Wu, N. (2025). The process of trace metals enrichment in pyrite under methane seepage in the northern South China Sea. *Frontiers in Marine Science, 12*, Article 1653453. https://doi.org/10.3389/fmars.2025.1653453
 
-**Design / 研究设计**: Laser-ablation ICP-MS of pyrite, with bulk Sr/Ca, Mg/Ca, molybdenum/uranium enrichment, chromium-reducible sulfur, organic carbon, δ34S, and δ13C used to place the sulfate–methane transition.
+**Design / 研究设计**: Compared sediment and authigenic pyrite trace elements alongside porewater chemistry and carbonate indicators.
 
-用激光剥蚀 ICP-MS 分析黄铁矿，并用全岩 Sr/Ca、Mg/Ca、钼/铀富集、铬可还原硫、有机碳、δ34S 和 δ13C 确定硫酸盐–甲烷过渡带。
+结合孔隙水化学和碳酸盐指标，对比沉积物与自生黄铁矿微量元素。
 
-**Sampling scope / 采样范围**: Core Z22-3 in the northern South China Sea. The inspected abstract does not assign the core to Haima or Shenhu.
+**Sampling scope / 采样范围**: Shenhu sediment core Z22-3, 1,650 m water depth and 14.3 m core length.
 
-南海北部岩芯 Z22-3。所查摘要没有把该岩芯归到海马或神狐。
+神狐 Z22-3 沉积物岩芯，水深 1,650 米，芯长 14.3 米。
 
-**Time / 时间**: Published online 7 October 2025.
+**Time / 时间**: Collected in 2022; downcore record rather than a repeat monitoring survey.
 
-2025 年 10 月 7 日在线发表。
+2022 年取芯；是深度剖面记录，并非重复监测。
 
 **Methods / 方法**: Porewater and water geochemistry; Trace-metal analysis
 
@@ -4734,21 +4734,21 @@ Ling, Y., Chen, X., Wu, D., Zhang, Q., Mao, S., Jin, G., Liu, J., Zhai, H., Yang
 
 黄铁矿微量金属与硫酸盐–甲烷过渡带位置
 
-**Findings / 发现**: Two sulfate–methane transition intervals were placed at 181–481 and 1,101–1,401 cm below the seafloor, where chromium-reducible-sulfur δ34S became more positive, reaching −36.54‰, and Mg/Ca increased. Pyrite there was enriched in Co, Ni, Mo, and Pb and depleted in Mn, Zn, Cu, and V. The authors link that pattern to anaerobic methane oxidation, iron and manganese reduction, and separate sulfide minerals for the faster-exchanging metals.
+**Findings / 发现**: Co, Ni, Pb and Mo were enriched in the sampled pyrite relative to bulk sediment. The paper separates observed enrichment from inferred changes during past methane seepage.
 
-两个硫酸盐–甲烷过渡带位于海床下 181–481 cm 和 1,101–1,401 cm；那里铬可还原硫的 δ34S 更偏正，达到 −36.54‰，Mg/Ca 升高。该处黄铁矿富集 Co、Ni、Mo 和 Pb，亏损 Mn、Zn、Cu 和 V。作者把这一模式与厌氧甲烷氧化、铁锰还原，以及交换更快的金属形成独立硫化物联系起来。
+所采黄铁矿中 Co、Ni、Pb 和 Mo 较整体沉积物富集；论文区分实测富集与推断的既往甲烷渗漏变化。
 
-**Citation limits / 引用边界**: The metal pattern comes from one northern South China Sea core. It is not a seep-wide flux, and the substitution pathway is an interpretation of the enrichments.
+**Citation limits / 引用边界**: Local pyrite enrichment is not unique to methane seepage. Metal partitioning cannot establish a present methane flux, microbial taxonomic structure or activity.
 
-该金属模式来自南海北部的一根岩芯，不是整个冷泉的通量，替代途径也是对富集结果的解释。
+局地黄铁矿富集并非甲烷渗漏独有；金属分配不能确定当前甲烷通量、微生物组成或活动。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：CC BY abstract deposited with Crossref.
+Evidence locator / 证据位置：Materials and methods §3; Results §§4.1–4.3 and Figures 2–4; Discussion §5.1.
 
-随 Crossref 存入的 CC BY 摘要。
+材料与方法第 3 节；结果第 4.1—4.3 节及图 2—4；讨论第 5.1 节。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2025.1653453) · `src:scs-nscs-pyrite-trace-metals`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1653453/full) · `src:scs-nscs-pyrite-trace-metals`
 
 ## The thiodiketopiperazine derivatives shovelmycin A–B and ansamycin derivative divergolide X from the cold-seep-derived Streptomyces olivaceus HDN22-001
 
@@ -5562,17 +5562,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Li, Y., Ye, Z., Lai, M.-C., Liu, C.-S., Paull, C. K., Lin, S., Lai, S.-J., You, Y.-T., Wu, S.-Y., Hung, C.-C., Ding, J.-Y., Shih, C.-J., Wu, Y.-C., Zhao, J., Xiao, W., Wu, C.-H., Dong, G., Zhang, H., Qiu, W., … Chen, S.-C. (2024). Microbial communities in and around the siboglinid tubeworms from the South Yungan East Ridge cold seep offshore southwestern Taiwan at the northern South China Sea. *Microorganisms, 12*(12), Article 2452. https://doi.org/10.3390/microorganisms12122452
 
-**Design / 研究设计**: Use a trunk 16S clone library and full-length environmental 16S amplicons.
+**Design / 研究设计**: Compared organ-specific bacterial clone libraries from the voucher worm with sediment 16S profiles at three depths and porewater chemistry from the companion core.
 
-采用管虫躯干 16S 克隆文库及环境全长 16S 扩增子。
+比较凭证蠕虫各器官细菌克隆文库、三层沉积物 16S 图谱及配套岩芯的孔隙水化学。
 
-**Sampling scope / 采样范围**: Paraescarpia formosa and its habitat at South Yungan East Ridge, southwest of Taiwan.
+**Sampling scope / 采样范围**: South Yungan East Ridge southwest of Taiwan, 1,237 m water depth; one profiled tubeworm and two adjoining sediment cores.
 
-台湾西南南永安东脊 Paraescarpia formosa 及其生境。
+台湾西南外海永安东海脊南段，水深 1,237 米；分析一只管栖蠕虫及两根相邻沉积岩芯。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Ocean Researcher I cruise ORI-1163B/C; collections on 8 May 2017.
 
-所核查摘要未说明采样日期。
+海研一号 ORI-1163B/C 航次，2017 年 5 月 8 日取样。
 
 **Methods / 方法**: Marker-gene amplicon sequencing; Phylogenetic analysis
 
@@ -5582,21 +5582,21 @@ Li, Y., Ye, Z., Lai, M.-C., Liu, C.-S., Paull, C. K., Lin, S., Lai, S.-J., You, 
 
 宿主及生境 16S 系统型
 
-**Findings / 发现**: The trunk library contained one dominant symbiont phylotype; surrounding habitats included ANME-1b and abundant sulfur-oxidizing lineages.
+**Findings / 发现**: Seventeen trunk bacterial clones represented one Sedimenticolaceae phylotype. Organ and sediment profiles were analyzed separately, with sediment results indicating ANME-1b dominance among assigned anaerobic methanotrophs.
 
-躯干部位文库含一个主要共生菌系统型；周围生境包含 ANME-1b 和丰富的硫氧化类群。
+躯干 17 个细菌克隆归入一个 Sedimenticolaceae 系统型。器官与沉积物图谱分开分析；沉积物中被鉴定的厌氧甲烷氧化古菌以 ANME-1b 为主。
 
-**Citation limits / 引用边界**: Marker genes describe membership; they do not identify metabolite transfer or demonstrate specific ANME–SRB partnerships.
+**Citation limits / 引用边界**: One voucher worm and one sequenced core do not establish host-population prevalence. Sequence assignments do not measure sulfur oxidation, methane turnover or nutritional transfer.
 
-标记基因描述成员组成，不能识别代谢物转移或证明特定 ANME–SRB 伙伴关系。
+单个凭证个体及一根测序岩芯不能说明宿主种群普遍性；序列归属不测定硫氧化、甲烷周转或营养转移。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods §§2.1–2.3; Results and Discussion §§3.2–3.4, Figures 3–4 and Supplementary Figure S3.
 
-摘要：研究设计与主要结果。
+材料与方法第 2.1—2.3 节；结果与讨论第 3.2—3.4 节、图 3—4 及补充图 S3。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/39770655) · `src:scs-yungan-tubeworm-microbes`
+[Inspected source / 核查来源](https://www.mdpi.com/2076-2607/12/12/2452) · `src:scs-yungan-tubeworm-microbes`
 
 ## Molybdenum Isotope Fingerprinting of Microbial Sulfate Reduction in Seep Carbonate Rocks
 
@@ -8080,17 +8080,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Guan, H., Feng, D., Birgel, D., Kiel, S., Peckmann, J., Li, S., & Tao, J. (2022). Lipid biomarker patterns reflect nutritional strategies of seep-dwelling bivalves from the South China Sea. *Frontiers in Marine Science, 9*, Article 831286. https://doi.org/10.3389/fmars.2022.831286
 
-**Design / 研究设计**: Analyze tissue lipids and compound-specific carbon isotopes to compare nutritional sources.
+**Design / 研究设计**: Compared tissue fatty-acid and sterol distributions and compound-specific carbon isotope compositions.
 
-分析组织脂质及化合物特异碳同位素，比较营养来源。
+比较组织的脂肪酸、甾醇分布及化合物特异性碳同位素组成。
 
-**Sampling scope / 采样范围**: Four mussel/clam species from Site F and Haima.
+**Sampling scope / 采样范围**: Gill and foot tissue of four bivalve species from Site F and Haima; species and sites were not fully crossed.
 
-F 站位与海马四种贻贝／蛤。
+F 站和海马四种双壳类的鳃及足组织；物种与站位并非全因子交叉。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: April 2018 to May 2019 collections, including the Tan Kah Kee Site F cruise in May 2018.
 
-所核查摘要未说明采样日期。
+2018 年 4 月至 2019 年 5 月采样，包括 2018 年 5 月嘉庚号 F 站航次。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -8100,21 +8100,21 @@ F 站位与海马四种贻贝／蛤。
 
 组织脂质组成与碳同位素
 
-**Findings / 发现**: Methanotroph-hosting and thiotroph-hosting bivalves had distinct lipid signatures; matching host/symbiont isotope patterns supported substantial symbiont-derived nutrition.
+**Findings / 发现**: Fatty acids in gill and foot tissue were more ¹³C depleted in Gigantidas platifrons (−75 to −59‰) and G. haimaensis (−72 to −54‰) than in the other two bivalves, consistent with different dietary carbon sources.
 
-甲烷氧化与硫氧化共生双壳类的脂质特征不同；宿主／共生菌相近同位素模式支持较大的共生营养贡献。
+Gigantidas platifrons（−75 至 −59‰）和 G. haimaensis（−72 至 −54‰）鳃与足组织脂肪酸的 ¹³C 较另外两种双壳类更亏损，与食物碳来源不同相符。
 
-**Citation limits / 引用边界**: Biomarkers infer source contributions; they do not directly measure contemporaneous carbon-transfer rates or ambient oxygen.
+**Citation limits / 引用边界**: Lipid and isotope signatures infer sources; they are not direct symbiont turnover rates. Host differences cannot be completely separated from site effects.
 
-标志物推断来源贡献，未直接测量同步碳转移速率或环境氧浓度。
+脂质及同位素特征用于推断来源，不是直接共生菌周转速率；宿主差异与站点效应不能完全分离。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sample Collection and Storage and Lipid Extraction and Analysis; Results, Fatty Acids, Figures 3–5 and Tables 1–2.
 
-摘要：研究设计与主要结果。
+材料与方法：样品采集与保存及脂质提取和分析；结果：脂肪酸，图 3—5 和表 1—2。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2022.831286) · `src:scs-bivalve-lipid-nutrition`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.831286/full) · `src:scs-bivalve-lipid-nutrition`
 
 ## Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea
 
@@ -8384,17 +8384,17 @@ Data accessions / 数据登录号：10.11922/sciencedb.01146
 
 Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern South China Sea during long-term incubations. *Frontiers in Earth Science, 10*, Article 1014976. https://doi.org/10.3389/feart.2022.1014976
 
-**Design / 研究设计**: Compare methane oxidation/production, sulfate/iron reduction and 16S community shifts during long enrichments.
+**Design / 研究设计**: Compared methane isotope tracing, gas and pore-fluid chemistry and community profiles across different sediment sources and treatments.
 
-在长期富集中比较甲烷氧化／产生、硫酸盐／铁还原及 16S 群落变化。
+跨不同沉积物来源和处理比较甲烷同位素示踪、气体及孔隙流体化学和群落图谱。
 
-**Sampling scope / 采样范围**: Shenhu sediment incubations with electron-acceptor treatments.
+**Sampling scope / 采样范围**: Northeastern South China Sea sediment cores at A27, SH1 and JL1 used in a comparative incubation, including Shenhu-region settings.
 
-具有电子受体处理的神狐沉积物培养。
+比较培养使用南海东北部 A27、SH1 和 JL1 沉积物岩芯，涵盖神狐相关生境。
 
-**Time / 时间**: Incubations lasting up to 199 days.
+**Time / 时间**: R/V Tan Kah Kee NORC 2018-05 cruise; laboratory results include observations after 117 days.
 
-最长 199 天培养。
+嘉庚号 NORC 2018-05 航次；实验室结果包括培养 117 天后的观测。
 
 **Methods / 方法**: Laboratory incubation; Marker-gene amplicon sequencing; Porewater and water geochemistry
 
@@ -8404,21 +8404,21 @@ Kong, Y., Lei, H., Cheng, W., Wang, B., Pan, F., & Huang, F. (2022). Shifting mi
 
 培养甲烷过程与群落变化
 
-**Findings / 发现**: Methane transformations persisted despite undetected classical ANME and declining SEEP-SRB1; community shifts left the responsible unconventional lineages unresolved.
+**Findings / 发现**: Methane accumulated even in the comparison incubations without added methane, while the labeled-methane treatments accumulated excess ¹³CO₂. The results distinguish methane production and oxidation that can occur in sediment incubations.
 
-尽管未检出经典 ANME 且 SEEP-SRB1 减少，甲烷转化仍发生；群落变化尚不能确定责任非常规谱系。
+未加甲烷的对照培养同样累积了甲烷，而标记甲烷处理累积过量的 ¹³CO₂；结果区分了沉积物培养中可发生的产甲烷和甲烷氧化。
 
-**Citation limits / 引用边界**: Long incubation selects populations; co-enrichment cannot attribute AOM to Bathyarchaeota or prove iron-coupled pathways without targeted validation.
+**Citation limits / 引用边界**: Incubation time and altered conditions select communities; net changes in gas do not give gross process rates in intact field sediment or identify the active cells.
 
-长期培养筛选种群；共同富集不能将 AOM 归于 Bathyarchaeota，或在缺乏针对性验证时证明铁耦合途径。
+培养时长及条件变化会选择微生物；气体净变化不能给出完整野外沉积物的总过程速率，也不能确认活性细胞。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods §§2.1–2.5; Results §3.1, Tables 2–3 and the isotope-incubation comparisons.
 
-摘要：研究设计与主要结果。
+材料与方法第 2.1—2.5 节；结果第 3.1 节、表 2—3 及同位素培养对比。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2022.1014976) · `src:scs-shenhu-long-term-incubation`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.1014976/full) · `src:scs-shenhu-long-term-incubation`
 
 ## Transcriptome analysis of gene expression profiling from the deep sea in situ to the laboratory for the cold seep mussel Gigantidas haimaensis
 
@@ -9146,17 +9146,17 @@ Evidence locator / 证据位置：Abstract
 
 Hu, T., Luo, M., Xu, Y., Gong, S., & Chen, D. (2021). Production of labile protein-like dissolved organic carbon associated with anaerobic methane oxidization in the Haima cold seeps, South China Sea. *Frontiers in Marine Science, 8*, Article 797084. https://doi.org/10.3389/fmars.2021.797084
 
-**Design / 研究设计**: Measure sulfate, DOC concentration, DOC carbon isotopes and fluorescence components.
+**Design / 研究设计**: Compared porewater DOC, carbon isotopes, sulfate and optical dissolved-organic-matter profiles downcore.
 
-测量硫酸盐、DOC 浓度、DOC 碳同位素及荧光组分。
+比较岩芯孔隙水溶解有机碳、碳同位素、硫酸盐及溶解有机质光学组成。
 
-**Sampling scope / 采样范围**: Two Haima seep cores and a nearby reference core.
+**Sampling scope / 采样范围**: Two Haima seep cores, ROV1 and ROV5, plus the non-seep QDN-C-S03 reference core.
 
-两支海马冷泉岩芯及附近一支对照岩芯。
+海马两根冷泉岩芯 ROV1 和 ROV5，以及非冷泉参考岩芯 QDN-C-S03。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Seep cores: Haiyang 6, September 2020. Reference: Haiyang 10, August 2019.
 
-所核查摘要未说明采样日期。
+冷泉岩芯：海洋六号 2020 年 9 月；参考岩芯：海洋十号 2019 年 8 月。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -9166,21 +9166,21 @@ Hu, T., Luo, M., Xu, Y., Gong, S., & Chen, D. (2021). Production of labile prote
 
 DOC 碳同位素与荧光
 
-**Findings / 发现**: Seep porewater had high DOC and strongly depleted carbon isotopes, together with more protein-like fluorescence, supporting a methane-related DOC contribution.
+**Findings / 发现**: The seep cores had shallower sulfate–methane transitions, around 120 cm in ROV1 and 30 cm in ROV5, and more ¹³C-depleted DOC than the reference. The pattern supports, but does not directly quantify, methane-associated DOC production.
 
-冷泉孔隙水 DOC 较高、碳同位素明显亏损，且类蛋白荧光较多，支持存在甲烷相关 DOC 贡献。
+冷泉岩芯的硫酸盐–甲烷过渡层较浅，ROV1 约 120 厘米、ROV5 约 30 厘米，且 DOC 的 ¹³C 较参考岩芯更亏损。这支持甲烷相关 DOC 产生，但未直接定量。
 
-**Citation limits / 引用边界**: Isotope/fluorescence proxies do not directly quantify methane-to-DOC production, microbial uptake or export into the ocean.
+**Citation limits / 引用边界**: Three cores from separate cruises do not isolate methane flux from site history. Fluorescence and isotope patterns cannot identify rates or individual DOM molecules.
 
-同位素／荧光代理不能直接量化甲烷向 DOC 的转化、微生物摄取或向海洋输出。
+来自不同航次的三根岩芯无法将甲烷通量与站点历史分离；荧光及同位素图谱不能确定速率或单一溶解有机质分子。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods, Sample Collection and Analytical Methods; Results, Downcore Profiles and Optical Properties; Figures 1–3 and 5.
 
-摘要：研究设计与主要结果。
+材料与方法：采样和分析；结果：岩芯剖面和光学性质；图 1—3 与图 5。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2021.797084) · `src:scs-haima-methane-derived-doc`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.797084/full) · `src:scs-haima-methane-derived-doc`
 
 ## Psychrosphaera ytuae sp. nov., isolated from the deep-sea cold seep sediment of South China Sea
 

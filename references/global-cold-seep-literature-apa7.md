@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 524 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 528 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -344,6 +344,8 @@ Jimi, N., Tsuchida, S., Watanabe, H. K., Ohara, Y., Yokooka, H., Woo, S. P., & F
 
 Johansen, C., Macelloni, L., Natter, M., Silva, M., Woosley, M., Woolsey, A., Diercks, A. R., Hill, J., Viso, R., Marty, E., Lobodin, V. V., Shedd, W., Joye, S. B., & MacDonald, I. R. (2020). Hydrocarbon migration pathway and methane budget for a Gulf of Mexico natural seep site: Green canyon 600. *Earth and Planetary Science Letters, 545*, Article 116411. https://doi.org/10.1016/j.epsl.2020.116411
 
+Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere. *Communications Earth & Environment, 6*(1), Article 999. https://doi.org/10.1038/s43247-025-03027-0
+
 Kaim, A., Hryniewicz, K., Little, C. T. S., & Nakrem, H. A. (2017). Gastropods from the late jurassic–early cretaceous seep deposits in Spitsbergen, Svalbard. *Zootaxa, 4329*(4), 351–374. https://doi.org/10.11646/zootaxa.4329.4.3
 
 Kalenitchenko, D., Péru, E., Contreira Pereira, L., Petetin, C., Galand, P. E., & Le Bris, N. (2018). The early conversion of deep-sea wood falls into chemosynthetic hotspots revealed by in situ monitoring. *Scientific Reports, 8*(1), Article 907. https://doi.org/10.1038/s41598-017-17463-2
@@ -423,6 +425,8 @@ Lazar, C. S., Schmidt, F., Elvert, M., Heuer, V. B., Hinrichs, K.-U., & Teske, A
 Leduc, D. (2023). New nematode species and genera (nematoda: Chromadorea) from cold seeps on Hikurangi Margin, New Zealand. *European Journal of Taxonomy, 856*, 1–45. https://doi.org/10.5852/ejt.2023.856.2025
 
 Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand. *PeerJ, 11*, Article e14867. https://doi.org/10.7717/peerj.14867
+
+Leduc, D., Rowden, A. A., Seabrook, S., Bowden, D. A., Thurber, A. R., Halliday, J., Law, C. S., Pereira, O. S., Whitten, B. G., & Marriner, A. (2025). Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction. *Frontiers in Marine Science, 11*, Article 1486305. https://doi.org/10.3389/fmars.2024.1486305
 
 Lee, D.-H., Kim, J.-H., Lee, Y. M., Bayon, G., Kim, D., Joe, Y. J., Wang, X., Shin, K.-H., & Jin, Y. K. (2022). Metalloenzyme signatures in authigenic carbonates from the Chukchi borderlands in the western Arctic Ocean. *Scientific Reports, 12*(1), Article 16597. https://doi.org/10.1038/s41598-022-21184-6
 
@@ -626,6 +630,8 @@ Pop Ristova, P., Bienhold, C., Wenzhöfer, F., Rossel, P. E., & Boetius, A. (201
 
 Provencher, J. F., Thomas, P. J., Pauli, B., Braune, B. M., Franckowiak, R. P., Gendron, M., Savard, G., Sarma, S. N., Crump, D., Zahaby, Y., O'Brien, J., & Mallory, M. L. (2020). Polycyclic aromatic compounds (pacs) and trace elements in four marine bird species from northern canada in a region of natural marine oil and gas seeps. *Science of The Total Environment, 744*, Article 140959. https://doi.org/10.1016/j.scitotenv.2020.140959
 
+Purgina, D., Moiseeva, Y., Malakhova, T., Toropov, A., Grinko, A., Polivanova, T., Ugolkova, E., Budnikov, A., & Gershelis, E. (2026). Submarine groundwater discharge as a driver of biogeochemical processes in methane seep sediments. *Water, 18*(16), Article 1997. https://doi.org/10.3390/w18161997
+
 Purgina, D., Moiseeva, Y., Wild, B., Guseva, N., Gershelis, E., Gustafsson, O., Khvashevskaya, A., Pakhomova, S., Kholodov, V., Dudarev, O., Kosmach, D., Chernykh, D., Polivanova, T., Gangnus, I., Kurilenko, A., Domaniuk, A., Yakushev, E., & Semiletov, I. (2026). Iron and nitrate-driven anaerobic methane oxidation in methane seep sediments of the Laptev Sea. *Chemical Geology, 699*, Article 123170. https://doi.org/10.1016/j.chemgeo.2025.123170
 
 Qian, J., Wang, X., Jin, J., Ojha, M., Wu, N., Ghosh, R., Sain, K., & Liu, Z. (2025). Characteristics of periodically active cold seep and gas hydrate systems in Krishna-Godavari offshore basin, india. *Marine and Petroleum Geology, 182*, Article 107615. https://doi.org/10.1016/j.marpetgeo.2025.107615
@@ -783,6 +789,8 @@ Shi, Y., Schroedl, P., Marlow, J., Cui, D., Weitz, D. A., & Song, Y. (2026). Pro
 Skennerton, C. T., Chourey, K., Iyer, R., Hettich, R. L., Tyson, G. W., & Orphan, V. J. (2017). Methane-fueled syntrophy through extracellular electron transfer: Uncovering the genomic traits conserved within diverse bacterial partners of anaerobic methanotrophic archaea. *mBio, 8*(4), Article e00530-17. https://doi.org/10.1128/mbio.00530-17
 
 Song, Q., Yang, S.-Q., Li, X.-M., Hu, X.-Y., Li, X., & Wang, B.-G. (2022). Aromatic polyketides from the deep-sea cold-seep mussel associated endozoic fungus *Talaromyces minioluteus* CS-138. *Marine Drugs, 20*(8), Article 529. https://doi.org/10.3390/md20080529
+
+Song, Q., Zhao, J., Wang, J., Algeo, T. J., Wang, Z., & Chen, C. (2026). Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (site U1445, Bay of Bengal). *Frontiers in Marine Science, 13*, Article 1870291. https://doi.org/10.3389/fmars.2026.1870291
 
 Spatafora, D., Quattrocchi, F., Cattano, C., Badalamenti, F., & Milazzo, M. (2021). Nest guarding behaviour of a temperate wrasse differs between sites off Mediterranean CO2 seeps. *Science of The Total Environment, 799*, Article 149376. https://doi.org/10.1016/j.scitotenv.2021.149376
 

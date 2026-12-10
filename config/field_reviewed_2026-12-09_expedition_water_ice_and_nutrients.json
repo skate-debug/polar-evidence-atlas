@@ -1,0 +1,341 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1007/s10236-025-01672-9",
+      "slug": "bering-strait-altimetry-geostrophic-reversals",
+      "title_zh": "卫星测高识别的白令海峡地转流反转",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:northern-bering-sea",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:climate-reanalysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s10236-025-01672-9",
+      "type": [
+        "Satellite-derived circulation and event comparison",
+        "卫星反演环流及反转事件比较"
+      ],
+      "scope": [
+        "Bering Strait and Chukchi Sea pathways between the North Pacific and Arctic Ocean.",
+        "北太平洋至北冰洋之间的白令海峡及楚科奇海输运通道。"
+      ],
+      "time": [
+        "Reprocessed SARAL/AltiKa altimetry across 2013–2023, excluding the first three months of 2013 from the reversal count.",
+        "再处理 2013—2023 年 SARAL/AltiKa 卫星测高资料，反转计数不含 2013 年最初三个月。"
+      ],
+      "design": [
+        "Estimated geostrophic currents from dynamic ocean topography and evaluated reversal timing and atmospheric conditions.",
+        "依据动力海面地形估算地转流，并评估反转时段及大气条件。"
+      ],
+      "use": [
+        "Use for the variability of Pacific-to-Arctic transport along an expedition route; mean direction does not describe every sampling event.",
+        "用于说明科考路径上的太平洋至北极输运会发生变化，平均流向不代表每次采样时的情况。"
+      ],
+      "limit": [
+        "The estimates describe a geostrophic component, not total transport. Ten-day effective resolution cannot establish the exact timing or duration of individual reversals.",
+        "估计反映地转分量，并非总输运；约 10 天的有效分辨率无法确定每次反转的准确起止和持续时间。"
+      ],
+      "findings": [
+        {
+          "id": "bering-geostrophic-flow-reversal-count",
+          "object": "habitat:marine-water-column",
+          "evidence": "inferred",
+          "statement": [
+            "The satellite analysis identified 62 reversals of the along-strait geostrophic flow, with southward flow in 9.1% of the analyzed period.",
+            "卫星分析识别 62 次沿海峡地转流反转；研究时段内 9.1% 的时间估算为南向流。"
+          ],
+          "basis": [
+            "Sign changes and time fractions in altimetry-derived along-strait currents.",
+            "由卫星测高反演沿海峡流，统计流向变号及占比。"
+          ],
+          "locator": [
+            "Methods §§2.3–2.4; Results §3.3.1, Figure 8.",
+            "方法第 2.3—2.4 节；结果第 3.3.1 节，图 8。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/acp-25-17685-2025",
+      "slug": "mosaic-atmospheric-methane-ice-edge-context",
+      "title_zh": "MOSAiC 主航段大气甲烷在冰缘和冰区上方的变化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic",
+        "region:svalbard"
+      ],
+      "habitats": [],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:climate-reanalysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://acp.copernicus.org/articles/25/17685/2025/",
+      "type": [
+        "Shipborne atmospheric methane and trajectory analysis",
+        "船载大气甲烷与气团后向轨迹分析"
+      ],
+      "scope": [
+        "Air above the central Arctic ice pack and Svalbard ice-edge waters along the Polarstern drift and transit.",
+        "极星号漂流及航行期间的北冰洋中部密集海冰区和斯瓦尔巴冰缘上方大气。"
+      ],
+      "time": [
+        "MOSAiC legs 4 and 5, June–October 2020.",
+        "MOSAiC 第 4、5 航段，2020 年 6—10 月。"
+      ],
+      "design": [
+        "Compared atmospheric methane concentrations and carbon isotope signatures with air-mass back trajectories and inferred surface residence.",
+        "将大气甲烷浓度和碳同位素特征与气团后向轨迹及推算的地表停留时间比较。"
+      ],
+      "use": [
+        "Cite as a route-specific comparison for separating variable atmospheric exposure from local seafloor methane sources.",
+        "用于航海路径背景中区分大气气团来源变化与局部海底甲烷源。"
+      ],
+      "limit": [
+        "Low concentration variability is not a direct air–sea flux estimate. Trajectory-based association cannot uniquely identify a source near a seep, and measurements are from the same MOSAiC expedition as other atlas profiles.",
+        "浓度变化小不等于直接估算的海气通量；基于轨迹的关联无法唯一识别冷泉附近甲烷源，且与图谱其他 MOSAiC 档案来自同一航次。"
+      ],
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "findings": [
+        {
+          "id": "contrast-atmospheric-variability-edge-versus-pack",
+          "object": "driver:sea-ice-cover",
+          "evidence": "inferred",
+          "statement": [
+            "Atmospheric methane varied less for trajectories over extensive sea ice near the pole in leg 5 than near the Svalbard ice edge during leg 4.",
+            "第 5 航段中，经北极点附近广泛冰区的气团所对应的大气甲烷变化，小于第 4 航段斯瓦尔巴冰缘附近。"
+          ],
+          "basis": [
+            "Shipboard methane series grouped by effective back-trajectory residence and sea-ice setting.",
+            "按后向轨迹停留时间和海冰环境划分船载大气甲烷序列。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.3; Results §§3.1–3.3, Figures 6–8.",
+            "方法第 2.1—2.3 节；结果第 3.1—3.3 节，图 6—8。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-026-03862-9",
+      "slug": "svalbard-catchment-nitrification-nitrate-budgets",
+      "title_zh": "斯瓦尔巴流域硝化对峡湾硝酸盐输出的影响",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:glacier-fed-freshwater"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-026-03862-9",
+      "type": [
+        "Runoff records plus nitrate-isotope source analysis",
+        "径流资料与硝酸盐同位素来源分析"
+      ],
+      "scope": [
+        "Glacial and periglacial catchments draining toward Kongsfjorden and Adventfjorden, western Spitsbergen.",
+        "斯匹次卑尔根岛西部流向孔斯峡湾和阿德文特峡湾的冰川及冰缘流域。"
+      ],
+      "time": [
+        "Integrated new and historic observations across 1991–2024; individual catchments have different time coverage.",
+        "整合 1991—2024 年的新旧观测；各流域的时间覆盖不一。"
+      ],
+      "design": [
+        "Used runoff chemistry, discharge, nitrate isotopes and chloride-based budgets to separate atmospheric nitrate from nitrate produced after deposition.",
+        "结合径流水化学、流量、硝酸盐同位素及以氯离子为示踪的收支，区分大气硝酸盐与沉降之后生成的硝酸盐。"
+      ],
+      "use": [
+        "Cite for catchment-dependent terrestrial nitrate input to Arctic fjords, not as evidence of offshore biological uptake.",
+        "用于论述北极峡湾陆源硝酸盐输入的流域差异，不作为海上生物摄取证据。"
+      ],
+      "limit": [
+        "The comparison is inferred using tracers and end members. It does not directly measure nitrifier abundance or enzymatic rates, and catchments were monitored unevenly.",
+        "依赖示踪剂及端元作比较和推断；未直接测定硝化微生物丰度或酶促速率，各流域监测并不均衡。"
+      ],
+      "processes": [
+        "process:nitrification"
+      ],
+      "findings": [
+        {
+          "id": "adventdalen-kongsfjorden-nitrate-gain",
+          "object": "process:nitrification",
+          "evidence": "inferred",
+          "statement": [
+            "Estimated total nitrate export relative to atmospheric nitrate alone was 3.1–6.5 for the Adventdalen basin across reported years, versus a mean 1.4 across the Kongsfjorden area comparisons.",
+            "估算的总硝酸盐输出与仅有大气硝酸盐来源时的输出之比，阿德文特谷全流域各报告年份为 3.1—6.5，孔斯峡湾区域样本平均为 1.4。"
+          ],
+          "basis": [
+            "A chloride-referenced nitrate export partition interpreted alongside stable isotope data.",
+            "以氯离子为参照划分硝酸盐输出，并结合稳定同位素判读。"
+          ],
+          "locator": [
+            "Methods, Water sampling and analysis for nutrients, Stable isotope analysis and mixture modelling; Results, Impact of nitrification upon nitrate export by runoff, Figure 6 and Supplementary Table 1.",
+            "方法：水样营养盐及稳定同位素与混合模型；结果：硝化对径流硝酸盐输出的影响，图 6 及补充表 1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/os-22-3521-2026",
+      "slug": "piccolo-weddell-phytoplankton-and-poc-export",
+      "title_zh": "PICCOLO 威德尔海航次的浮游植物组成与颗粒有机碳输出",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:weddell-gyre"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:sediment-trap"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://os.copernicus.org/articles/22/3521/2026/",
+      "type": [
+        "Shipborne pigment survey and sediment-trap comparison",
+        "船载色素调查与沉积物捕集器对比"
+      ],
+      "scope": [
+        "Northwestern Weddell Sea continental shelf, slope and sea ice; particulate organic carbon traps at 50, 100 and 150 m.",
+        "威德尔海西北部陆架、陆坡及海冰；在 50、100 和 150 米深处设置颗粒有机碳捕集器。"
+      ],
+      "time": [
+        "PICCOLO cruise SD035, RRS Sir David Attenborough, 17 January–9 March 2024.",
+        "大卫·爱登堡爵士号 PICCOLO 科考 SD035 航次，2024 年 1 月 17 日至 3 月 9 日。"
+      ],
+      "design": [
+        "Inferred broad phytoplankton composition from HPLC pigments and compared it with trap-measured particulate carbon export.",
+        "根据液相色谱色素推定浮游植物大类群组成，并与捕集器测得的颗粒碳输出比较。"
+      ],
+      "use": [
+        "Use to pair community indicators with a process measurement, while recognizing that a positive trend can remain statistically inconclusive.",
+        "用于将群落指标与过程测量并列解释，同时说明正向趋势仍可能统计不确定。"
+      ],
+      "limit": [
+        "Pigment classes are not species inventories. Few paired traps constrain inference, and the paper does not establish that a phytoplankton group caused the carbon flux.",
+        "色素类别并非物种清单；配对捕集器样本少，不能据此断言某浮游植物类群导致碳通量。"
+      ],
+      "expedition_ids": [
+        "expedition:piccolo-sd035-2024"
+      ],
+      "findings": [
+        {
+          "id": "ice-associated-pigment-range",
+          "object": "habitat:sea-ice",
+          "evidence": "reported",
+          "statement": [
+            "Six ice-associated samples spanning cores, the ice–ocean interface and brown ice contained 29–42 μg L⁻¹ of chlorophyll a.",
+            "六份冰相关样本（冰芯、冰–海界面与褐冰）的叶绿素 a 浓度为 29—42 μg L⁻¹。"
+          ],
+          "basis": [
+            "Reported HPLC chlorophyll concentrations across explicitly separated ice sample types.",
+            "对明确区分的冰样类型所报告的高效液相色谱叶绿素浓度。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.2; Results §3.5, Figure 2K–L.",
+            "方法第 2.1—2.2 节；结果第 3.5 节，图 2K—L。"
+          ]
+        },
+        {
+          "id": "composition-poc-trend-not-significant",
+          "object": "nutrient:organic-carbon",
+          "evidence": "inferred",
+          "statement": [
+            "The reported phytoplankton composition ratio had positive but non-significant associations with particulate carbon flux at all three trap depths; the strongest fit was at 100 m (R² = .83, p > .05).",
+            "所报告的浮游植物组成比值与三个深度的颗粒碳通量均呈正向但不显著的关系；100 米层拟合最强（R² = .83，p > .05）。"
+          ],
+          "basis": [
+            "Depth-specific regressions of trap-measured flux against the pigment-derived community ratio.",
+            "各深度捕集器通量与色素推定群落比例的回归。"
+          ],
+          "locator": [
+            "Methods §§2.3–2.6; Results §3.6, Figure 4.",
+            "方法第 2.3—2.6 节；结果第 3.6 节，图 4。"
+          ]
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1038/s41467-026-80463-2",
+      "title": "Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula",
+      "decision": "version_check",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-80463-2",
+      "reason": [
+        "Publisher page dated 7 December and a full accepted-article PDF were inspected. The publisher marks it as an early version pending the final Version of Record; recheck Methods and figure numbering after replacement.",
+        "已核查 12 月 7 日的期刊页面和已接收文章全文；出版方标注为正式出版版前的早期版本。替换后复核方法及图号。"
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-026-02574-8",
+      "title": "Changes in gene expression in eukaryotic phytoplankton at the Atlantic-Arctic polar front",
+      "decision": "version_check",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-026-02574-8",
+      "reason": [
+        "The publisher landing page is flagged as an early accepted version; defer evidence promotion until the final text is available to verify seasonal and geographic contrasts.",
+        "期刊页面标注为提前上线的已接收版本；待正式正文上线后，核查季节与地理对比再纳入证据。"
+      ]
+    },
+    {
+      "doi": "10.1186/s40168-026-02568-6",
+      "title": "Antarctic intertidal sediments are overlooked hotspots of dimethyl sulfide production associated with Granulosicoccus-containing microbial communities",
+      "decision": "version_check",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40168-026-02568-6",
+      "reason": [
+        "The publisher marks this as early accepted research. Recheck the final results before assigning incubation-based dimethyl sulfide production or attributing it to taxa.",
+        "出版方标注为提前上线的已接收文章；待正式结果上线后复核培养测得的二甲基硫产生及其类群归属。"
+      ]
+    }
+  ]
+}

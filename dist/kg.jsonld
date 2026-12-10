@@ -2360,6 +2360,12 @@
       "schema:description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
     },
     {
+      "@id": "expedition:piccolo-sd035-2024",
+      "@type": "pkg:Expedition",
+      "rdfs:label": "PICCOLO expedition SD035, 2024",
+      "schema:description": "RRS Sir David Attenborough expedition in the northwestern Weddell Sea from 17 January to 9 March 2024, including shelf, slope and sea-ice observations."
+    },
+    {
       "@id": "expedition:green-edge-2016",
       "@type": "pkg:Expedition",
       "rdfs:label": "Green Edge ice camp, 2016",
@@ -3630,14 +3636,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.scitotenv.2024.177861"
     },
     {
-      "@id": "src:scs-yungan-tubeworm-microbes",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Microbial Communities in and Around the Siboglinid Tubeworms from the South Yungan East Ridge Cold Seep Offshore Southwestern Taiwan at the Northern South China Sea",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3390/microorganisms12122452",
-      "schema:sameAs": "https://doi.org/10.3390/microorganisms12122452"
-    },
-    {
       "@id": "src:scs-haima-plastic-aging",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Methane seepage leads to a specific microplastic aging process in the simulated cold seep environment",
@@ -3718,14 +3716,6 @@
       "schema:sameAs": "https://doi.org/10.1111/1755-6724.14928"
     },
     {
-      "@id": "src:scs-bivalve-lipid-nutrition",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Lipid Biomarker Patterns Reflect Nutritional Strategies of Seep-Dwelling Bivalves From the South China Sea",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3389/fmars.2022.831286",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.831286"
-    },
-    {
       "@id": "src:scs-scs-six-carbon-fixation-pathways",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Insights into carbon-fixation pathways through metagonomics in the sediments of deep-sea cold seeps",
@@ -3756,14 +3746,6 @@
       "schema:datePublished": 2021,
       "schema:identifier": "10.1128/spectrum.01539-21",
       "schema:sameAs": "https://doi.org/10.1128/spectrum.01539-21"
-    },
-    {
-      "@id": "src:scs-haima-methane-derived-doc",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Production of Labile Protein-Like Dissolved Organic Carbon Associated With Anaerobic Methane Oxidization in the Haima Cold Seeps, South China Sea",
-      "schema:datePublished": 2021,
-      "schema:identifier": "10.3389/fmars.2021.797084",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2021.797084"
     },
     {
       "@id": "src:scs-iocasia-carbohydrate-fermentation",
@@ -4062,14 +4044,6 @@
       "schema:sameAs": "https://doi.org/10.1099/ijsem.0.006593"
     },
     {
-      "@id": "src:scs-shenhu-long-term-incubation",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern south China sea during long-term incubations",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3389/feart.2022.1014976",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2022.1014976"
-    },
-    {
       "@id": "src:scs-jiaolong-anme-metabolic-diversity",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Metabolic diversification of anaerobic methanotrophic archaea in a deep-sea cold seep",
@@ -4156,14 +4130,6 @@
       "schema:datePublished": 2019,
       "schema:identifier": "10.1155/2019/3240697",
       "schema:sameAs": "https://doi.org/10.1155/2019/3240697"
-    },
-    {
-      "@id": "src:scs-qiongdongnan-iron-bound-carbon",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Characterizing iron-bound organic carbon in cold seep sediment cores: impacts of anaerobic oxidation of methane",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.1007/s10533-026-01334-y",
-      "schema:sameAs": "https://doi.org/10.1007/s10533-026-01334-y"
     },
     {
       "@id": "src:scs-scs-pfas-core-occurrence",
@@ -4358,14 +4324,6 @@
       "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1709097"
     },
     {
-      "@id": "src:gcs-svalbard-terrestrial-ice-interface",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.1093/ismejo/wrae170",
-      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrae170"
-    },
-    {
       "@id": "src:gcs-costa-rica-co-consortia",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Carbon monoxide oxidation expands the known metabolic capacity in anaerobic methanotrophic consortia",
@@ -4532,14 +4490,6 @@
       "schema:datePublished": 2017,
       "schema:identifier": "10.3389/fmicb.2017.00715",
       "schema:sameAs": "https://doi.org/10.3389/fmicb.2017.00715"
-    },
-    {
-      "@id": "src:gcs-arctic-tubeworm-symbionts",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids",
-      "schema:datePublished": 2023,
-      "schema:identifier": "10.1186/s42523-023-00251-x",
-      "schema:sameAs": "https://doi.org/10.1186/s42523-023-00251-x"
     },
     {
       "@id": "src:gcs-costa-rica-host-specificity",
@@ -4782,22 +4732,6 @@
       "schema:sameAs": "https://doi.org/10.3389/feart.2020.552731"
     },
     {
-      "@id": "src:gcs-arctic-seep-trophic-isotopes",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Chemosynthetic and photosynthetic trophic support from cold seeps in Arctic benthic communities",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3389/fmars.2022.910558",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.910558"
-    },
-    {
-      "@id": "src:gcs-norskebanken-methane-dom",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Elevated methane alters dissolved organic matter composition in the Arctic Ocean cold seeps",
-      "schema:datePublished": 2023,
-      "schema:identifier": "10.3389/feart.2023.1290882",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2023.1290882"
-    },
-    {
       "@id": "src:gcs-vestnesa-svyatogor-fauna",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Faunal communities of Arctic deep-water methane seeps are specialised with links to hydrothermal vents",
@@ -5030,14 +4964,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.gsf.2026.102451"
     },
     {
-      "@id": "src:gcs-barents-active-seep-inventory",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Geological and glaciological controls of 21,700 active methane seeps in the northern Norwegian Barents sea",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3389/feart.2024.1404027",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1404027"
-    },
-    {
       "@id": "src:gcs-vestnesa-glacial-seepage",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin",
@@ -5068,14 +4994,6 @@
       "schema:datePublished": 2024,
       "schema:identifier": "10.1016/j.scitotenv.2023.167788",
       "schema:sameAs": "https://doi.org/10.1016/j.scitotenv.2023.167788"
-    },
-    {
-      "@id": "src:gcs-barents-polaris-mud-volcanoes",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "A constellation of mud volcanoes originated from a buried Arctic mega-slide, Southwestern Barents Sea",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.1038/s41598-025-99578-5",
-      "schema:sameAs": "https://doi.org/10.1038/s41598-025-99578-5"
     },
     {
       "@id": "src:gcs-laptev-om-isotope-curves",
@@ -5340,14 +5258,6 @@
       "schema:datePublished": 2026,
       "schema:identifier": "10.31035/cg2025196",
       "schema:sameAs": "https://doi.org/10.31035/cg2025196"
-    },
-    {
-      "@id": "src:scs-nscs-pyrite-trace-metals",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "The process of trace metals enrichment in pyrite under methane seepage in the northern South China Sea",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.3389/fmars.2025.1653453",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1653453"
     },
     {
       "@id": "src:scs-haima-sediment-hydrate-patterns",
@@ -8278,6 +8188,222 @@
       "schema:sameAs": "https://doi.org/10.1007/s00248-026-02717-2"
     },
     {
+      "@id": "src:scs-yungan-tubeworm-microbes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial Communities in and Around the Siboglinid Tubeworms from the South Yungan East Ridge Cold Seep Offshore Southwestern Taiwan at the Northern South China Sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3390/microorganisms12122452",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms12122452"
+    },
+    {
+      "@id": "src:scs-bivalve-lipid-nutrition",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Lipid Biomarker Patterns Reflect Nutritional Strategies of Seep-Dwelling Bivalves From the South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmars.2022.831286",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.831286"
+    },
+    {
+      "@id": "src:scs-haima-methane-derived-doc",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Production of Labile Protein-Like Dissolved Organic Carbon Associated With Anaerobic Methane Oxidization in the Haima Cold Seeps, South China Sea",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.3389/fmars.2021.797084",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2021.797084"
+    },
+    {
+      "@id": "src:scs-shenhu-long-term-incubation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shifting microbial communities perform anaerobic oxidation of methane and methanogenesis in sediments from the Shenhu area of northern south China sea during long-term incubations",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/feart.2022.1014976",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2022.1014976"
+    },
+    {
+      "@id": "src:scs-nscs-pyrite-trace-metals",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The process of trace metals enrichment in pyrite under methane seepage in the northern South China Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2025.1653453",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1653453"
+    },
+    {
+      "@id": "src:gcs-svalbard-terrestrial-ice-interface",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismejo/wrae170",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrae170"
+    },
+    {
+      "@id": "src:gcs-arctic-tubeworm-symbionts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterial symbiont diversity in Arctic seep Oligobrachia siboglinids",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s42523-023-00251-x",
+      "schema:sameAs": "https://doi.org/10.1186/s42523-023-00251-x"
+    },
+    {
+      "@id": "src:gcs-arctic-seep-trophic-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Chemosynthetic and photosynthetic trophic support from cold seeps in Arctic benthic communities",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmars.2022.910558",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2022.910558"
+    },
+    {
+      "@id": "src:gcs-norskebanken-methane-dom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Elevated methane alters dissolved organic matter composition in the Arctic Ocean cold seeps",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/feart.2023.1290882",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2023.1290882"
+    },
+    {
+      "@id": "src:gcs-barents-active-seep-inventory",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Geological and glaciological controls of 21,700 active methane seeps in the northern Norwegian Barents sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/feart.2024.1404027",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1404027"
+    },
+    {
+      "@id": "src:gcs-barents-polaris-mud-volcanoes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A constellation of mud volcanoes originated from a buried Arctic mega-slide, Southwestern Barents Sea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41598-025-99578-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-025-99578-5"
+    },
+    {
+      "@id": "src:fl-vernadsky-surface-bacterioplankton-seasonality",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonality and lifestyle shape bacterioplankton communities in the Western Antarctic Peninsula",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1992301",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1992301"
+    },
+    {
+      "@id": "src:fl-livingston-moss-lichen-soil-community",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A mosaic of bacterial communities and their functional potential across Antarctic moss, lichen and soil",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1974728",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1974728"
+    },
+    {
+      "@id": "src:fl-ross-sea-araon-diatom-biomarker-sediment",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biomarkers and diatoms as tracers of phytoplankton communities and past sea ice conditions in the southwestern Ross Sea, Antarctica: drivers and variability over the last 200 years",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/bg-23-6979-2026",
+      "schema:sameAs": "https://doi.org/10.5194/bg-23-6979-2026"
+    },
+    {
+      "@id": "src:fl-jones-sound-gateway-circulation-productivity-model",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ocean circulation, sea ice, and productivity simulated in Jones Sound, Canadian Arctic Archipelago, between 2003–2016",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/os-22-187-2026",
+      "schema:sameAs": "https://doi.org/10.5194/os-22-187-2026"
+    },
+    {
+      "@id": "src:fl-dease-strait-seasonal-ice-co2-flux",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Annual carbon dioxide flux over seasonal sea ice in the Canadian Arctic",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.5194/tc-19-5317-2025",
+      "schema:sameAs": "https://doi.org/10.5194/tc-19-5317-2025"
+    },
+    {
+      "@id": "src:fl-amundsen-arctic-benthos-ice-algae-lipids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Importance of ice algae versus phytoplankton in the diet of megabenthic organisms under contrasting sea ice conditions (Canadian Arctic): a dual biochemical approach (SIA and HBIs)",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2025.1574292",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1574292"
+    },
+    {
+      "@id": "src:fl-cascadia-seep-core-metabolomic-community-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmars.2023.1197338",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2023.1197338"
+    },
+    {
+      "@id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s43247-025-03027-0",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-025-03027-0"
+    },
+    {
+      "@id": "src:fl-hikurangi-seep-transect-nematodes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2024.1486305",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2024.1486305"
+    },
+    {
+      "@id": "src:fl-bengal-u1445-methane-pyrite-proxy",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (Site U1445, Bay of Bengal)",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmars.2026.1870291",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2026.1870291"
+    },
+    {
+      "@id": "src:fl-black-sea-shallow-seep-interface-porewater",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Submarine Groundwater Discharge as a Driver of Biogeochemical Processes in Methane Seep Sediments",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/w18161997",
+      "schema:sameAs": "https://doi.org/10.3390/w18161997"
+    },
+    {
+      "@id": "src:fl-bering-strait-altimetry-geostrophic-reversals",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Chukchi Sea circulation and Bering Strait flow reversals from reprocessed satellite altimetry",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1007/s10236-025-01672-9",
+      "schema:sameAs": "https://doi.org/10.1007/s10236-025-01672-9"
+    },
+    {
+      "@id": "src:fl-mosaic-atmospheric-methane-ice-edge-context",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "New insights in atmospheric methane variability in the Arctic by ship-borne measurements during MOSAiC",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.5194/acp-25-17685-2025",
+      "schema:sameAs": "https://doi.org/10.5194/acp-25-17685-2025"
+    },
+    {
+      "@id": "src:fl-svalbard-catchment-nitrification-nitrate-budgets",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nitrification increases riverine nitrate delivery to changing Arctic fjord ecosystems",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s43247-026-03862-9",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-026-03862-9"
+    },
+    {
+      "@id": "src:fl-piccolo-weddell-phytoplankton-and-poc-export",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Spatial patterns in phytoplankton community composition and their relationship to carbon export on the northwest Weddell Sea continental shelf",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/os-22-3521-2026",
+      "schema:sameAs": "https://doi.org/10.5194/os-22-3521-2026"
+    },
+    {
+      "@id": "src:scs-qiongdongnan-iron-bound-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterizing iron-bound organic carbon in cold seep sediment cores: impacts of anaerobic oxidation of methane",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s10533-026-01334-y",
+      "schema:sameAs": "https://doi.org/10.1007/s10533-026-01334-y"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -10777,23 +10903,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-yungan-tubeworm-microbes",
-      "@type": "pkg:Claim",
-      "schema:text": "The trunk library contained one dominant symbiont phylotype; surrounding habitats included ANME-1b and abundant sulfur-oxidizing lineages.",
-      "pkg:subject": {
-        "@id": "src:scs-yungan-tubeworm-microbes"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-yungan-tubeworm-microbes"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-haima-plastic-aging",
       "@type": "pkg:Claim",
       "schema:text": "Stronger simulated seepage accelerated measured surface aging, particularly for PLA and sediment treatments, alongside changes in inorganic nutrients.",
@@ -10964,23 +11073,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-bivalve-lipid-nutrition",
-      "@type": "pkg:Claim",
-      "schema:text": "Methanotroph-hosting and thiotroph-hosting bivalves had distinct lipid signatures; matching host/symbiont isotope patterns supported substantial symbiont-derived nutrition.",
-      "pkg:subject": {
-        "@id": "src:scs-bivalve-lipid-nutrition"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-bivalve-lipid-nutrition"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-scs-six-carbon-fixation-pathways",
       "@type": "pkg:Claim",
       "schema:text": "Genes representing six carbon-fixation pathways were detected; rTCA was widespread and Wood–Ljungdahl pathway genes were concentrated in seep sediments.",
@@ -11046,23 +11138,6 @@
         "@id": "src:scs-acpsf1-archaeal-marker"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-haima-methane-derived-doc",
-      "@type": "pkg:Claim",
-      "schema:text": "Seep porewater had high DOC and strongly depleted carbon isotopes, together with more protein-like fluorescence, supporting a methane-related DOC contribution.",
-      "pkg:subject": {
-        "@id": "src:scs-haima-methane-derived-doc"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:organic-matter-degradation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-haima-methane-derived-doc"
-      },
-      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     },
     {
@@ -11695,23 +11770,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-shenhu-long-term-incubation",
-      "@type": "pkg:Claim",
-      "schema:text": "Methane transformations persisted despite undetected classical ANME and declining SEEP-SRB1; community shifts left the responsible unconventional lineages unresolved.",
-      "pkg:subject": {
-        "@id": "src:scs-shenhu-long-term-incubation"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:anaerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-shenhu-long-term-incubation"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-jiaolong-anme-metabolic-diversity",
       "@type": "pkg:Claim",
       "schema:text": "ANME genomes contained methane/carbon pathways and candidate organic-carbon biosynthesis routes, including a transcriptionally supported propanoate pathway.",
@@ -11896,23 +11954,6 @@
         "@id": "src:scs-lingtou-coastal-methane"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-qiongdongnan-iron-bound-carbon",
-      "@type": "pkg:Claim",
-      "schema:text": "Iron-bound carbon fractions generally decreased in methane-rich sediments, while isotope estimates indicated retention of some methane-related organic carbon.",
-      "pkg:subject": {
-        "@id": "src:scs-qiongdongnan-iron-bound-carbon"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:trace-metal-cycling"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-qiongdongnan-iron-bound-carbon"
-      },
-      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     },
     {
@@ -12324,23 +12365,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-svalbard-terrestrial-ice-interface",
-      "@type": "pkg:Claim",
-      "schema:text": "Sulfur-oxidizing chemolithoautotrophs dominated the water-contacting ice niche, while ANME and sulfate-reducer signals supported a proposed linked methane–sulfur cycle.",
-      "pkg:subject": {
-        "@id": "src:gcs-svalbard-terrestrial-ice-interface"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:terrestrial-methane-seep"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-svalbard-terrestrial-ice-interface"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-costa-rica-co-consortia",
       "@type": "pkg:Claim",
       "schema:text": "ANME–SRB consortia oxidized CO without methane; sulfate availability altered the electron sink, and single-cell results favored maintenance over active growth.",
@@ -12693,23 +12717,6 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:gcs-congo-fan-interface-context"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-arctic-tubeworm-symbionts",
-      "@type": "pkg:Claim",
-      "schema:text": "Sulfur-oxidizing bacterial sequences dominated the symbiont-bearing tissue, providing little support for a substantial methanotrophic symbiont population.",
-      "pkg:subject": {
-        "@id": "src:gcs-arctic-tubeworm-symbionts"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-arctic-tubeworm-symbionts"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
@@ -13225,40 +13232,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-arctic-seep-trophic-isotopes",
-      "@type": "pkg:Claim",
-      "schema:text": "Chemosymbiotic siboglinids had δ13C about −51.3 to −32.7‰, and some polychaetes and echinoderms from seeps were about −35.0 to −26.1‰, below the photosynthetic baseline used in the study.",
-      "pkg:subject": {
-        "@id": "src:gcs-arctic-seep-trophic-isotopes"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-arctic-seep-trophic-isotopes"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-norskebanken-methane-dom",
-      "@type": "pkg:Claim",
-      "schema:text": "Methane addition raised aerobic oxidation rates in both seep and non-seep water and increased DOM formula counts by up to 39%, while unamended incubations lost about 20% of formulas.",
-      "pkg:subject": {
-        "@id": "src:gcs-norskebanken-methane-dom"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:aerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-norskebanken-methane-dom"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-vestnesa-svyatogor-fauna",
       "@type": "pkg:Claim",
       "schema:text": "Both deep seeps had a specialised fauna, and several species were shared with Loki's Castle.",
@@ -13752,23 +13725,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-barents-active-seep-inventory",
-      "@type": "pkg:Claim",
-      "schema:text": "About 21,700 natural-gas seeps were mapped from exhumed, faulted and variably eroded structural highs. Every investigated high fueled a seabed release hotspot.",
-      "pkg:subject": {
-        "@id": "src:gcs-barents-active-seep-inventory"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-bottom-water"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-barents-active-seep-inventory"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-vestnesa-glacial-seepage",
       "@type": "pkg:Claim",
       "schema:text": "Seepage decreased at about 10–9 ka as fine Holocene mud accumulated. It was low to moderate in Heinrich stadial 1 and the Younger Dryas, and highest in the Bølling–Allerød and early Holocene.",
@@ -13832,23 +13788,6 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:gcs-prins-karls-forland-oil-seep"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-barents-polaris-mud-volcanoes",
-      "@type": "pkg:Claim",
-      "schema:text": "Ten Arctic mud volcanoes were found where only two had been known. They root in the fill of a buried Pleistocene mega-slide and have been active at least since Late Weichselian deglaciation. The authors informally name the area the Polaris Mud Volcano Complex.",
-      "pkg:subject": {
-        "@id": "src:gcs-barents-polaris-mud-volcanoes"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-barents-polaris-mud-volcanoes"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
@@ -14412,23 +14351,6 @@
         "@id": "src:scs-shenhu-two-stage-hydrate"
       },
       "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-nscs-pyrite-trace-metals",
-      "@type": "pkg:Claim",
-      "schema:text": "Two sulfate–methane transition intervals were placed at 181–481 and 1,101–1,401 cm below the seafloor, where chromium-reducible-sulfur δ34S became more positive, reaching −36.54‰, and Mg/Ca increased. Pyrite there was enriched in Co, Ni, Mo, and Pb and depleted in Mn, Zn, Cu, and V. The authors link that pattern to anaerobic methane oxidation, iron and manganese reduction, and separate sulfide minerals for the faster-exchanging metals.",
-      "pkg:subject": {
-        "@id": "src:scs-nscs-pyrite-trace-metals"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:anaerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-nscs-pyrite-trace-metals"
-      },
-      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     },
     {
@@ -21552,6 +21474,499 @@
         "@id": "src:fl-kgi-lake-c2020-aerobic-methanotrophy"
       },
       "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-yungan-tubeworm-microbes",
+      "@type": "pkg:Claim",
+      "schema:text": "Seventeen trunk bacterial clones represented one Sedimenticolaceae phylotype. Organ and sediment profiles were analyzed separately, with sediment results indicating ANME-1b dominance among assigned anaerobic methanotrophs.",
+      "pkg:subject": {
+        "@id": "src:scs-yungan-tubeworm-microbes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-yungan-tubeworm-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-bivalve-lipid-nutrition",
+      "@type": "pkg:Claim",
+      "schema:text": "Fatty acids in gill and foot tissue were more ¹³C depleted in Gigantidas platifrons (−75 to −59‰) and G. haimaensis (−72 to −54‰) than in the other two bivalves, consistent with different dietary carbon sources.",
+      "pkg:subject": {
+        "@id": "src:scs-bivalve-lipid-nutrition"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-bivalve-lipid-nutrition"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-haima-methane-derived-doc",
+      "@type": "pkg:Claim",
+      "schema:text": "The seep cores had shallower sulfate–methane transitions, around 120 cm in ROV1 and 30 cm in ROV5, and more ¹³C-depleted DOC than the reference. The pattern supports, but does not directly quantify, methane-associated DOC production.",
+      "pkg:subject": {
+        "@id": "src:scs-haima-methane-derived-doc"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-haima-methane-derived-doc"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-shenhu-long-term-incubation",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane accumulated even in the comparison incubations without added methane, while the labeled-methane treatments accumulated excess ¹³CO₂. The results distinguish methane production and oxidation that can occur in sediment incubations.",
+      "pkg:subject": {
+        "@id": "src:scs-shenhu-long-term-incubation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-shenhu-long-term-incubation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-nscs-pyrite-trace-metals",
+      "@type": "pkg:Claim",
+      "schema:text": "Co, Ni, Pb and Mo were enriched in the sampled pyrite relative to bulk sediment. The paper separates observed enrichment from inferred changes during past methane seepage.",
+      "pkg:subject": {
+        "@id": "src:scs-nscs-pyrite-trace-metals"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-nscs-pyrite-trace-metals"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-svalbard-terrestrial-ice-interface",
+      "@type": "pkg:Claim",
+      "schema:text": "Three sequence variants assigned to Sulfurimonas and Thiomicrorhabdus dominated the bottom-ice assemblage in contact with seep water; the reservoir and ice fractions were examined separately.",
+      "pkg:subject": {
+        "@id": "src:gcs-svalbard-terrestrial-ice-interface"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:terrestrial-methane-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-svalbard-terrestrial-ice-interface"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-arctic-tubeworm-symbionts",
+      "@type": "pkg:Claim",
+      "schema:text": "Trophosome samples were dominated by a few bacterial sequence groups, while methanotroph-assigned reads were at most 0.2% there. Electron microscopy did not reveal cells morphologically typical of methanotrophic symbionts.",
+      "pkg:subject": {
+        "@id": "src:gcs-arctic-tubeworm-symbionts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-arctic-tubeworm-symbionts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-arctic-seep-trophic-isotopes",
+      "@type": "pkg:Claim",
+      "schema:text": "The most ¹³C-depleted individuals were seep siboglinids (−51.3 to −32.7‰). Some non-chemosymbiotic seep taxa also had depleted signatures, while the broader food web retained photosynthetic support.",
+      "pkg:subject": {
+        "@id": "src:gcs-arctic-seep-trophic-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-arctic-seep-trophic-isotopes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-norskebanken-methane-dom",
+      "@type": "pkg:Claim",
+      "schema:text": "Initial methane was 83.1 nM in seep water and 5.8 nM in non-seep water. DOM molecular profiles shifted during incubation, including a distinct shift after methane addition to non-seep water.",
+      "pkg:subject": {
+        "@id": "src:gcs-norskebanken-methane-dom"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-norskebanken-methane-dom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-barents-active-seep-inventory",
+      "@type": "pkg:Claim",
+      "schema:text": "The multi-area survey found over 21,700 seep-related acoustic detections. Dominant flare alignments differed between the Storbanken and Sentralbanken highs and were associated with distinct structural features.",
+      "pkg:subject": {
+        "@id": "src:gcs-barents-active-seep-inventory"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-bottom-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-barents-active-seep-inventory"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-barents-polaris-mud-volcanoes",
+      "@type": "pkg:Claim",
+      "schema:text": "The survey mapped ten flat-topped mounds along about 65 km. Video showed localized mud pools and seep habitat, while the buried mega-slide connection was interpreted from subsurface structure.",
+      "pkg:subject": {
+        "@id": "src:gcs-barents-polaris-mud-volcanoes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-barents-polaris-mud-volcanoes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vernadsky-surface-bacterioplankton-seasonality-winter-community-separation",
+      "@type": "pkg:Claim",
+      "schema:text": "Winter samples clustered apart in community dissimilarity analyses. Candidatus Nitrosopumilus accounted for 27% of the winter community profile reported in the taxon results.",
+      "pkg:subject": {
+        "@id": "src:fl-vernadsky-surface-bacterioplankton-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vernadsky-surface-bacterioplankton-seasonality"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-moss-lichen-soil-community-lichen-bacterial-profile",
+      "@type": "pkg:Claim",
+      "schema:text": "In the lichen Usnea aurantiacoatra, 81% of assigned bacterial reads were Pseudomonadota and 17% were Cyanobacteriota; moss and soil profiles were distributed more broadly among phyla.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-moss-lichen-soil-community"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-moss-lichen-soil-community"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-sea-araon-diatom-biomarker-sediment-three-core-diatom-baselines",
+      "@type": "pkg:Claim",
+      "schema:text": "Absolute diatom abundance was relatively stable downcore in BC02 and BC03 but decreased with depth in BC04, showing that the three cores did not share one downcore pattern.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-sea-araon-diatom-biomarker-sediment"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:diatoms"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-sea-araon-diatom-biomarker-sediment"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jones-sound-gateway-circulation-productivity-model-jones-sound-gateway-partition",
+      "@type": "pkg:Claim",
+      "schema:text": "In the tidal run, approximately 71%, 14% and 14% of modeled gross exchange occurred through Lady Ann Strait, Fram Sound and Glacier Strait, respectively.",
+      "pkg:subject": {
+        "@id": "src:fl-jones-sound-gateway-circulation-productivity-model"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jones-sound-gateway-circulation-productivity-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dease-strait-seasonal-ice-co2-flux-seasonal-compensation-in-co2-budget",
+      "@type": "pkg:Claim",
+      "schema:text": "In the 2017 integration, seasonal CO₂ uptake and release nearly canceled: the net magnitude was only 6% of total absolute exchange.",
+      "pkg:subject": {
+        "@id": "src:fl-dease-strait-seasonal-ice-co2-flux"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dease-strait-seasonal-ice-co2-flux"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-arctic-benthos-ice-algae-lipids-ice-algal-markers-gut-versus-tissue",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice algae contributed a mean 80.5% of the measured isoprenoid marker composition in gut contents and 69.0% in tissues, with species- and station-level exceptions.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-arctic-benthos-ice-algae-lipids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-arctic-benthos-ice-algae-lipids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cascadia-seep-core-metabolomic-community-comparison-seep-lipid-classes-not-direct-attribution",
+      "@type": "pkg:Claim",
+      "schema:text": "Lipid and lipid-like feature classes made up a greater proportion at both sampled seep sites than at the separate slope-base control.",
+      "pkg:subject": {
+        "@id": "src:fl-cascadia-seep-core-metabolomic-community-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cascadia-seep-core-metabolomic-community-comparison"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon-gc185-vertical-methane-minimum",
+      "@type": "pkg:Claim",
+      "schema:text": "At Green Canyon 185, dissolved methane was around 60 nM near the bottom, below 1 nM near 250 m water depth, and 4.3 nM at the surface.",
+      "pkg:subject": {
+        "@id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon-shallow-lateral-delivery-versus-deep-vertical",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors interpreted some radiocarbon-depleted surface methane over the deep seep as consistent with lateral delivery from shallow sources, rather than direct vertical transfer through the overlying methane minimum.",
+      "pkg:subject": {
+        "@id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gulf-mexico-deep-shallow-seep-methane-radiocarbon"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hikurangi-seep-transect-nematodes-between-area-species-turnover",
+      "@type": "pkg:Claim",
+      "schema:text": "All three seep areas differed in nematode composition, but abundance, richness, diversity and evenness did not significantly differ between areas in the reported univariate tests.",
+      "pkg:subject": {
+        "@id": "src:fl-hikurangi-seep-transect-nematodes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hikurangi-seep-transect-nematodes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bengal-u1445-methane-pyrite-proxy-pyrite-and-organic-carbon-not-correlated",
+      "@type": "pkg:Claim",
+      "schema:text": "Neither the bulk pyrite estimate nor hand-picked pyrite content correlated significantly with bulk organic carbon; the authors used additional sulfur-isotope and stratigraphic evidence to interpret past methane influence.",
+      "pkg:subject": {
+        "@id": "src:fl-bengal-u1445-methane-pyrite-proxy"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bengal-u1445-methane-pyrite-proxy"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-black-sea-shallow-seep-interface-porewater-manganese-contrasts-across-compartments",
+      "@type": "pkg:Claim",
+      "schema:text": "The highest reported dissolved manganese values were 620 μg L⁻¹ in methane-seep porewater and 401 μg L⁻¹ in interface water associated with bacterial mats.",
+      "pkg:subject": {
+        "@id": "src:fl-black-sea-shallow-seep-interface-porewater"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-interface"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-black-sea-shallow-seep-interface-porewater"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bering-strait-altimetry-geostrophic-reversals-bering-geostrophic-flow-reversal-count",
+      "@type": "pkg:Claim",
+      "schema:text": "The satellite analysis identified 62 reversals of the along-strait geostrophic flow, with southward flow in 9.1% of the analyzed period.",
+      "pkg:subject": {
+        "@id": "src:fl-bering-strait-altimetry-geostrophic-reversals"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bering-strait-altimetry-geostrophic-reversals"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-atmospheric-methane-ice-edge-context-contrast-atmospheric-variability-edge-versus-pack",
+      "@type": "pkg:Claim",
+      "schema:text": "Atmospheric methane varied less for trajectories over extensive sea ice near the pole in leg 5 than near the Svalbard ice edge during leg 4.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-atmospheric-methane-ice-edge-context"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-atmospheric-methane-ice-edge-context"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-catchment-nitrification-nitrate-budgets-adventdalen-kongsfjorden-nitrate-gain",
+      "@type": "pkg:Claim",
+      "schema:text": "Estimated total nitrate export relative to atmospheric nitrate alone was 3.1–6.5 for the Adventdalen basin across reported years, versus a mean 1.4 across the Kongsfjorden area comparisons.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-catchment-nitrification-nitrate-budgets"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-catchment-nitrification-nitrate-budgets"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-piccolo-weddell-phytoplankton-and-poc-export-ice-associated-pigment-range",
+      "@type": "pkg:Claim",
+      "schema:text": "Six ice-associated samples spanning cores, the ice–ocean interface and brown ice contained 29–42 μg L⁻¹ of chlorophyll a.",
+      "pkg:subject": {
+        "@id": "src:fl-piccolo-weddell-phytoplankton-and-poc-export"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-piccolo-weddell-phytoplankton-and-poc-export"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-piccolo-weddell-phytoplankton-and-poc-export-composition-poc-trend-not-significant",
+      "@type": "pkg:Claim",
+      "schema:text": "The reported phytoplankton composition ratio had positive but non-significant associations with particulate carbon flux at all three trap depths; the strongest fit was at 100 m (R² = .83, p > .05).",
+      "pkg:subject": {
+        "@id": "src:fl-piccolo-weddell-phytoplankton-and-poc-export"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-piccolo-weddell-phytoplankton-and-poc-export"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-qiongdongnan-iron-bound-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "PC3 had higher reactive iron, iron-bound organic carbon concentration and iron-bound share of TOC than PC1 and PC2. Iron-bound carbon was more ¹³C depleted in PC2 and PC3 than in PC1, so mineral binding and carbon source did not vary in lockstep.",
+      "pkg:subject": {
+        "@id": "src:scs-qiongdongnan-iron-bound-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:trace-metal-cycling"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-qiongdongnan-iron-bound-carbon"
+      },
+      "pkg:evidenceType": "inferred",
       "pkg:confidence": "moderate"
     }
   ]

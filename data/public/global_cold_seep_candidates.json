@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:12:08.242534+00:00",
+  "generated_at": "2026-12-10T02:26:56.231250+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -1435,49 +1435,6 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
-      "id": "global-seep-candidate:10-1111-jeu-70115",
-      "doi": "10.1111/jeu.70115",
-      "title": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
-      "publication_date": "2026-08-17",
-      "year": 2026,
-      "authors": [
-        "Lison Hey",
-        "Chong Chen",
-        "Ting Xu",
-        "Emily Cowell",
-        "Dewi Langlet",
-        "Pierre Methou"
-      ],
-      "journal": "Journal of Eukaryotic Microbiology",
-      "collection": "global-cold-seeps",
-      "url": "https://doi.org/10.1111/jeu.70115",
-      "publication_stage": "journal_record",
-      "compartments": [
-        "symbiosis"
-      ],
-      "topics": [
-        "microeukaryotes",
-        "symbioses"
-      ],
-      "sites": [
-        "global-comparison",
-        "japan-seeps",
-        "costa-rica"
-      ],
-      "priority": "microbial",
-      "classification_basis": "Explicit inspected international comparison packet",
-      "pmid": "42608964",
-      "pmcid": "PMC13482145",
-      "matched_queries": [
-        "explicit-comparison-supplement"
-      ],
-      "discovery_source": "Inspected primary-source DOI follow-up",
-      "first_discovered_at": "2026-12-05T05:12:08.242534+00:00",
-      "last_seen_at": "2026-12-05T05:12:08.242534+00:00",
-      "discovery_scope_screen": "lexical_or_editorial",
-      "publication_date_precision": "day"
-    },
-    {
       "id": "global-seep-candidate:10-1016-j-marchem-2026-104677",
       "doi": "10.1016/j.marchem.2026.104677",
       "title": "Linking biogeochemical signatures to archaeal community structure at active methane seeps in the Tatar trough, far eastern Russia",
@@ -2029,6 +1986,96 @@
         "arctic_margins"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1111-jeu-70115",
+      "doi": "10.1111/jeu.70115",
+      "title": "Widespread Association of Ciliates Colonizing Gills of Shrimps Inhabiting Vents and Seeps Across the Pacific Ocean",
+      "publication_date": "2026-08-17",
+      "year": 2026,
+      "authors": [
+        "Lison Hey",
+        "Chong Chen",
+        "Ting Xu",
+        "Emily Cowell",
+        "Dewi Langlet",
+        "Pierre Methou"
+      ],
+      "journal": "Journal of Eukaryotic Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1111/jeu.70115",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "microeukaryotes",
+        "symbioses"
+      ],
+      "sites": [
+        "global-comparison",
+        "japan-seeps",
+        "costa-rica"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "42608964",
+      "pmcid": "PMC13482145",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-05T05:12:08.242534+00:00",
+      "last_seen_at": "2026-12-05T05:12:08.242534+00:00",
+      "discovery_scope_screen": "lexical_or_editorial",
+      "publication_date_precision": "day"
+    },
+    {
+      "id": "global-seep-candidate:10-3390-w18161997",
+      "doi": "10.3390/w18161997",
+      "title": "Submarine Groundwater Discharge as a Driver of Biogeochemical Processes in Methane Seep Sediments",
+      "publication_date": "2026-08-14",
+      "year": 2026,
+      "authors": [
+        "Darya Purgina",
+        "Yuliya Moiseeva",
+        "Tatyana Malakhova",
+        "Andrey Toropov",
+        "Andrey Grinko",
+        "Tatyana Polivanova",
+        "Eva Ugolkova",
+        "Andrey Budnikov",
+        "Elena Gershelis"
+      ],
+      "journal": "Water",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3390/w18161997",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "nitrogen",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "black-sea"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:26:56.231250+00:00",
+      "last_seen_at": "2026-12-10T02:26:56.231250+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -2830,6 +2877,49 @@
       "discovery_source": "Inspected primary-source DOI follow-up",
       "first_discovered_at": "2026-11-05T02:43:50.821956+00:00",
       "last_seen_at": "2026-11-05T02:43:50.821956+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-3389-fmars-2026-1870291",
+      "doi": "10.3389/fmars.2026.1870291",
+      "title": "Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (Site U1445, Bay of Bengal)",
+      "publication_date": "2026-07-22",
+      "year": 2026,
+      "authors": [
+        "Qiang Song",
+        "Jie Zhao",
+        "Jiasheng Wang",
+        "Thomas J. Algeo",
+        "Zhou Wang",
+        "Can Chen"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmars.2026.1870291",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "indian-ocean-seeps"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:26:56.231250+00:00",
+      "last_seen_at": "2026-12-10T02:26:56.231250+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -8620,6 +8710,44 @@
         "arctic_margins"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s43247-025-03027-0",
+      "doi": "10.1038/s43247-025-03027-0",
+      "title": "Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere",
+      "publication_date": "2025-12-15",
+      "year": 2025,
+      "authors": [
+        "DongJoo Joung",
+        "Thomas Weber",
+        "Katherine Gregory",
+        "Jesse Dugan",
+        "John Kessler"
+      ],
+      "journal": "Communications Earth & Environment",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s43247-025-03027-0",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "methane"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:26:56.231250+00:00",
+      "last_seen_at": "2026-12-10T02:26:56.231250+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -16885,6 +17013,52 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-3389-fmars-2024-1486305",
+      "doi": "10.3389/fmars.2024.1486305",
+      "title": "Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction",
+      "publication_date": "2025-01-15",
+      "year": 2025,
+      "authors": [
+        "Daniel Leduc",
+        "Ashley A. Rowden",
+        "Sarah Seabrook",
+        "David A. Bowden",
+        "Andrew R. Thurber",
+        "Jane Halliday",
+        "Cliff S. Law",
+        "Olivia S. Pereira",
+        "Bethany G. Whitten",
+        "Andrew Marriner"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmars.2024.1486305",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "hikurangi"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:26:56.231250+00:00",
+      "last_seen_at": "2026-12-10T02:26:56.231250+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-1016-j-scitotenv-2024-178299",
       "doi": "10.1016/j.scitotenv.2024.178299",
       "title": "Hydrate formation in porous media with upward-migrating methane and its implications for the evolution of deep-sea cold seep ecosystems.",
@@ -17051,18 +17225,17 @@
       "url": "https://doi.org/10.3897/zookeys.1222.134385",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "interface",
+        "sediment"
       ],
       "topics": [
-        "genomes",
-        "methane",
-        "methods"
+        "community"
       ],
       "sites": [
         "costa-rica"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39877055",
       "pmcid": "PMC11770332",
       "volume": "1222",
@@ -18936,19 +19109,16 @@
       "url": "https://doi.org/10.3897/zookeys.1214.128594",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "interface"
       ],
       "topics": [
-        "methane",
-        "carbon",
-        "cultivation"
+        "community"
       ],
       "sites": [
-        "costa-rica",
-        "global-comparison"
+        "costa-rica"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39434780",
       "pmcid": "PMC11491734",
       "volume": "1214",

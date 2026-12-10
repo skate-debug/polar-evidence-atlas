@@ -1,0 +1,417 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.3389/fmars.2023.1197338",
+      "slug": "cascadia-seep-core-metabolomic-community-comparison",
+      "title_zh": "卡斯卡迪亚冷泉沉积物的代谢物与微生物群落对比",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:northeast-pacific-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:natural-product-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1197338/full",
+      "type": [
+        "Paired seep cores with untargeted metabolomics",
+        "配对冷泉岩芯与非靶向代谢组分析"
+      ],
+      "scope": [
+        "Dagorlad and Emyn Muil on the Cascadia margin; one on-seep and one core 5 m away for each site, plus a separate slope-base comparator.",
+        "卡斯卡迪亚陆缘 Dagorlad 与 Emyn Muil 两处冷泉；每处一根泉口岩芯及一根距泉口 5 米的岩芯，另有陆坡底部对比岩芯。"
+      ],
+      "time": [
+        "E/V Nautilus cruise NA121 for the seep sites; separate cabled-array background sampling.",
+        "冷泉使用鹦鹉螺号 NA121 航次样本，背景对比样本来自另一次有缆观测区采样。"
+      ],
+      "design": [
+        "Paired LC-MS metabolite feature profiles with 16S profiles across ten sections of each of the four seep-area cores.",
+        "配对比较冷泉区四根岩芯各十个分样的液相色谱–质谱代谢特征和 16S 图谱。"
+      ],
+      "use": [
+        "Use when comparing on-seep, near-seep and separate background sediments; useful for discussing compositional evidence alongside sequence-based community data.",
+        "用于区分冷泉口、邻近冷泉及另设背景沉积物，也便于在讨论中将代谢组成与序列群落并列。"
+      ],
+      "limit": [
+        "Core sections are not independent site replicates. Predicted chemical classes are not confirmed molecules, rates or evidence linking a molecule to a particular taxon.",
+        "岩芯子样并非独立站点重复；预测化学类别不是已确认分子或速率，也不能将某分子归属于特定类群。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "northeast-pacific"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "carbon",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "seep-lipid-classes-not-direct-attribution",
+          "object": "habitat:seep-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "Lipid and lipid-like feature classes made up a greater proportion at both sampled seep sites than at the separate slope-base control.",
+            "两个冷泉站的脂质及类脂质特征类别占比高于单独的陆坡底部对照。"
+          ],
+          "basis": [
+            "Untargeted mass features given predicted compound-class labels and compared with sample origin.",
+            "对非靶向质谱特征预测化合物类别，再按样品来源比较。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.3; Results §§3.1–3.2, Figures 1–3; Discussion on annotation limits.",
+            "方法第 2.1—2.3 节；结果第 3.1—3.2 节、图 1—3；讨论中的注释局限。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-025-03027-0",
+      "slug": "gulf-mexico-deep-shallow-seep-methane-radiocarbon",
+      "title_zh": "墨西哥湾深浅冷泉水柱甲烷的放射性碳对比",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:gulf-mexico-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-water-column"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-025-03027-0",
+      "type": [
+        "Vertical methane and radiocarbon source comparison",
+        "垂向甲烷与放射性碳来源比较"
+      ],
+      "scope": [
+        "Northern Gulf of Mexico: deep Green Canyon 185, shallow shelf seep and De Soto Canyon background vertical profiles, alongside surface-only observations.",
+        "墨西哥湾北部：格林峡谷 185 深水冷泉、浅陆架冷泉和德索托峡谷背景站垂向剖面，以及仅表层观测。"
+      ],
+      "time": [
+        "Cruise-based water-column sampling at established sites; the profiles are snapshots, not a multi-season time series.",
+        "航次期间对既有站位进行水柱采样；剖面为时间快照，并非跨季序列。"
+      ],
+      "design": [
+        "Compared dissolved methane vertical distributions and radiocarbon end members and evaluated lateral delivery from shallow sources.",
+        "比较溶解甲烷的垂向分布及放射性碳端元，并评估浅水来源的侧向输运。"
+      ],
+      "use": [
+        "Use to discuss why surface methane over a deep seep need not originate from the vertical plume beneath it.",
+        "可用于说明深水冷泉上方表层甲烷不一定来自其正下方的垂向羽流。"
+      ],
+      "limit": [
+        "A small collection of profiles and end-member assumptions constrain source attribution. This study does not prove zero atmospheric contribution from all deep seeps.",
+        "来源推断受有限剖面和端元假设约束；该研究不能证明所有深水冷泉对大气贡献为零。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "gulf-mexico"
+      ],
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "gc185-vertical-methane-minimum",
+          "object": "habitat:seep-water-column",
+          "evidence": "reported",
+          "statement": [
+            "At Green Canyon 185, dissolved methane was around 60 nM near the bottom, below 1 nM near 250 m water depth, and 4.3 nM at the surface.",
+            "格林峡谷 185 的溶解甲烷浓度在近底约为 60 nM，水深 250 米附近低于 1 nM，表层为 4.3 nM。"
+          ],
+          "basis": [
+            "Measured depth profile; not a single vertically uniform plume concentration.",
+            "实测水深剖面，而非垂向均匀的羽流浓度。"
+          ],
+          "locator": [
+            "Methods and materials, Site description and Sample collection; Results and discussion, Concentration and ¹⁴C content, Figures 1–3.",
+            "方法与材料：站点与样品采集；结果与讨论：浓度及 ¹⁴C 含量，图 1—3。"
+          ]
+        },
+        {
+          "id": "shallow-lateral-delivery-versus-deep-vertical",
+          "object": "habitat:seep-water-column",
+          "evidence": "inferred",
+          "statement": [
+            "The authors interpreted some radiocarbon-depleted surface methane over the deep seep as consistent with lateral delivery from shallow sources, rather than direct vertical transfer through the overlying methane minimum.",
+            "作者认为深泉上方部分放射性碳亏损的表层甲烷符合浅水来源的侧向输运，而非直接穿过上覆甲烷低值层的垂向传输。"
+          ],
+          "basis": [
+            "Vertical concentration and radiocarbon structure interpreted with alternative sources and ocean transport.",
+            "结合垂向浓度、放射性碳结构及替代来源与海洋输运解释。"
+          ],
+          "locator": [
+            "Results and discussion, Lateral advection of CH₄ from shallow sites and Reconciling methane dynamics, Figures 2–4.",
+            "结果与讨论：浅水站甲烷侧向平流及综合解释，图 2—4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2024.1486305",
+      "slug": "hikurangi-seep-transect-nematodes",
+      "title_zh": "希库朗伊陆缘冷泉梯度上的底栖线虫",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "regions": [
+        "region:hikurangi-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1486305/full",
+      "type": [
+        "Center-to-periphery sediment fauna transects",
+        "由冷泉中心至外围的沉积物动物断面"
+      ],
+      "scope": [
+        "Maungaroa, Glendhu and Urutī South seep areas on the Hikurangi margin, eastern New Zealand.",
+        "新西兰东部希库朗伊陆缘的 Maungaroa、Glendhu 和 Urutī South 三处冷泉区。"
+      ],
+      "time": [
+        "Field survey across three areas using an initial flare map and subsequent core transects.",
+        "三处冷泉现场调查，先绘制羽流位置，再沿断面取芯。"
+      ],
+      "design": [
+        "Compared nematode composition in cores spanning center, edge and periphery, with porewater methane, sulfide and sediment properties.",
+        "比较中心、边缘与外围岩芯的线虫组成，并核对孔隙水甲烷、硫化物及沉积物性质。"
+      ],
+      "use": [
+        "Cite for species turnover between comparable seep habitats even where summary diversity metrics do not differ.",
+        "可用于论述冷泉站点多样性摘要指标相近，但物种组成仍可能周转。"
+      ],
+      "limit": [
+        "A local spatial gradient does not represent succession or responses to future hydrate extraction. Biotic correlations do not isolate methane effects from food and grain size.",
+        "局地空间梯度不代表演替或未来水合物开采响应；生物关联不能将甲烷效应与食物及粒径效应分离。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "hikurangi"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "between-area-species-turnover",
+          "object": "habitat:seep-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "All three seep areas differed in nematode composition, but abundance, richness, diversity and evenness did not significantly differ between areas in the reported univariate tests.",
+            "三处冷泉区的线虫组成均有差异，但所报告的单变量检验未发现丰度、物种数、多样性和均匀度在区间有显著差异。"
+          ],
+          "basis": [
+            "Morphological determinations, univariate community metrics and multivariate dissimilarity tests.",
+            "形态鉴定、单变量群落指标及多变量异度检验。"
+          ],
+          "locator": [
+            "Methods, Sampling and Statistical analyses; Results, Nematode communities, Figure 4 and Supplement C.",
+            "方法：采样及统计分析；结果：线虫群落，图 4 和补充材料 C。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2026.1870291",
+      "slug": "bengal-u1445-methane-pyrite-proxy",
+      "title_zh": "孟加拉湾 U1445 岩芯黄铁矿与古甲烷渗漏指标",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:indian-ocean-seeps"
+      ],
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1870291/full",
+      "type": [
+        "Paleo-seep proxy comparison in one drill core",
+        "单个钻孔岩芯古冷泉代用指标对比"
+      ],
+      "scope": [
+        "IODP Site U1445A, Bay of Bengal continental margin, 2,503 m water depth.",
+        "孟加拉湾陆缘 IODP U1445A 站，水深 2,503 米。"
+      ],
+      "time": [
+        "IODP Expedition 353, November 2014–January 2015; paper examines a roughly six-million-year interval.",
+        "IODP 第 353 航次，2014 年 11 月至 2015 年 1 月；分析约六百万年区间。"
+      ],
+      "design": [
+        "Compared pyrite morphology, content and sulfur isotopes against bulk carbon and magnetic susceptibility along the core.",
+        "沿岩芯比较黄铁矿形貌、含量与硫同位素，并与整体有机碳及磁化率对比。"
+      ],
+      "use": [
+        "Use as an Indian Ocean comparator for interpreting paleo-seep pyrite records, with source attribution separate from present activity.",
+        "用作印度洋古冷泉黄铁矿记录的对比，将来源解释与现今活动分开。"
+      ],
+      "limit": [
+        "Low magnetic susceptibility is not unique to seepage. Local diagenesis, sediment provenance and biogenic dilution can affect the same indicators.",
+        "低磁化率不是冷泉渗漏独有；局地成岩、沉积物物源及生物成分稀释均可影响相同指标。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "indian-ocean-seeps"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "pyrite-and-organic-carbon-not-correlated",
+          "object": "habitat:hydrate-bearing-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "Neither the bulk pyrite estimate nor hand-picked pyrite content correlated significantly with bulk organic carbon; the authors used additional sulfur-isotope and stratigraphic evidence to interpret past methane influence.",
+            "整体黄铁矿估计及手选黄铁矿含量均与整体有机碳无显著相关；作者结合硫同位素和地层证据解释过去的甲烷影响。"
+          ],
+          "basis": [
+            "Paired bulk and hand-picked pyrite comparisons and independent isotope context.",
+            "整体及手选黄铁矿对比，并独立结合硫同位素背景。"
+          ],
+          "locator": [
+            "Methods §§3.1–3.2; Results §§4.1–4.3 and Figures 3–4; Discussion §§5.1–5.3.",
+            "方法第 3.1—3.2 节；结果第 4.1—4.3 节及图 3—4；讨论第 5.1—5.3 节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/w18161997",
+      "slug": "black-sea-shallow-seep-interface-porewater",
+      "title_zh": "克里米亚半岛南岸浅海渗漏区的界面水与孔隙水化学",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:black-sea-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-interface",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2073-4441/18/16/1997",
+      "type": [
+        "Shallow diver-sampled hydrochemical comparison",
+        "潜水员采样的浅水水化学比较"
+      ],
+      "scope": [
+        "Two shallow methane seep localities on the southern shore of the Crimean Peninsula, Black Sea; active bubbling, visible mat and background areas.",
+        "黑海克里米亚半岛南岸两处浅海甲烷渗漏区；比较气泡逸出、可见微生物席及背景区域。"
+      ],
+      "time": [
+        "Site conditions evaluated at field sampling; the observations do not form a continuous seasonal record.",
+        "采样时划分现场条件；非连续季节观测。"
+      ],
+      "design": [
+        "Compared porewater, shallow sediment–water mixing-zone water and overlying water across visual field categories.",
+        "比较野外目视划分各区的孔隙水、近沉积物–水界面混合层水和上覆水。"
+      ],
+      "use": [
+        "Use for choosing comparison compartments in diver-based shallow seep work; keep interface mixing-zone water distinct from overlying bottom water.",
+        "可用于潜水观测浅水冷泉时划分对比介质；需区分界面混合水与上覆底水。"
+      ],
+      "limit": [
+        "Hydrochemistry suggests groundwater influence but does not directly quantify groundwater flux or bacterial activity. Visible mats are not community identifications.",
+        "水化学提示地下水影响，但未直接量化地下水通量或细菌活性；可见微生物席不是群落鉴定。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "black-sea"
+      ],
+      "compartments": [
+        "interface",
+        "sediment",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "manganese-contrasts-across-compartments",
+          "object": "habitat:seep-interface",
+          "evidence": "reported",
+          "statement": [
+            "The highest reported dissolved manganese values were 620 μg L⁻¹ in methane-seep porewater and 401 μg L⁻¹ in interface water associated with bacterial mats.",
+            "报告的溶解锰最高值分别为甲烷渗漏区孔隙水的 620 μg L⁻¹，以及细菌席相关界面水的 401 μg L⁻¹。"
+          ],
+          "basis": [
+            "Concentration measurements compared among sampling media and visual seep categories.",
+            "对不同采样介质和目视渗漏分类的浓度实测对比。"
+          ],
+          "locator": [
+            "Materials and Methods §§3.1–3.3; Results and Interpretation §4 and Discussion §5 (dissolved Mn comparison).",
+            "材料与方法第 3.1—3.3 节；结果及解释第 4 节、讨论第 5 节的溶解锰对比。"
+          ]
+        }
+      ]
+    }
+  ]
+}

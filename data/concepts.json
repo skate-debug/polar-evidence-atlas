@@ -2237,6 +2237,12 @@
     "description": "Documented sampling campaign or explicitly named multi-cruise program; vessel: RV Polarstern. Not a claim of a Sanya departure."
   },
   {
+    "id": "expedition:piccolo-sd035-2024",
+    "type": "Expedition",
+    "label": "PICCOLO expedition SD035, 2024",
+    "description": "RRS Sir David Attenborough expedition in the northwestern Weddell Sea from 17 January to 9 March 2024, including shelf, slope and sea-ice observations."
+  },
+  {
     "id": "expedition:green-edge-2016",
     "type": "Expedition",
     "label": "Green Edge ice camp, 2016",
