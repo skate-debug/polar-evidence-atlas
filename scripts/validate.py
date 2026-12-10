@@ -7,6 +7,7 @@ import json
 import calendar
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 from datetime import date
@@ -515,6 +516,22 @@ def main() -> int:
     polar_sources = [source for source in sources if source.get("collection", "polar") == "polar"]
     if polar_sources and sum(source.get("year", 0) >= 2024 for source in polar_sources) / len(polar_sources) < 0.7:
         warnings.append("fewer than 70% of curated sources are from 2024 onward")
+
+    # Search synonyms are equivalences, so a spelling may belong to one group only.
+    synonym_path = ROOT / "config" / "search_synonyms.json"
+    if synonym_path.exists():
+        claimed: dict[str, int] = {}
+        for index, group in enumerate(json.loads(synonym_path.read_text(encoding="utf-8")).get("groups", [])):
+            variants = group.get("variants", [])
+            if len(variants) < 2 or not all(isinstance(v, str) and v.strip() for v in variants):
+                errors.append(f"search synonym group {index}: needs at least two non-empty variants")
+            if group.get("concept") and group["concept"] not in concept_ids:
+                errors.append(f"search synonym group {index}: unknown concept {group['concept']}")
+            for variant in variants:
+                key = re.sub(r"[\s\-‐-―_/]+", " ", unicodedata.normalize("NFKD", str(variant)).lower()).strip()
+                if key in claimed and claimed[key] != index:
+                    errors.append(f"search synonym '{variant}' appears in groups {claimed[key]} and {index}")
+                claimed[key] = index
 
     for warning in warnings:
         print(f"WARNING: {warning}")

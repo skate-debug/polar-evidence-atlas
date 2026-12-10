@@ -10,6 +10,17 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def choose_theme(page, mode):
+    """Pick a theme through whichever control the viewport shows: the button itself,
+    or on narrow screens the single icon that steps through the themes."""
+    target = page.locator(f".site-header [data-theme-choice={mode}]")
+    for _ in range(3):
+        if page.locator("html").get_attribute("data-theme") == mode:
+            return
+        (target if target.is_visible() else page.locator(".site-header .theme-button[aria-pressed=true]")).click()
+    assert page.locator("html").get_attribute("data-theme") == mode, mode
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://127.0.0.1:8674/")
@@ -171,7 +182,7 @@ def main():
         assert page.locator("#sourceList .source-card").count() == seep_count
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
         assert page.locator("#graphScrollHint").is_visible()
-        page.click("[data-theme-choice='light']")
+        choose_theme(page, "light")
         assert page.locator("html").get_attribute("data-scheme") == "light"
         page.screenshot(path=str(shots / "mobile.png"), full_page=False)
         page.goto(args.url + "?collection=global-cold-seeps&lang=en", wait_until="networkidle")

@@ -207,6 +207,21 @@ release validator rejects duplicates and records without full-text evidence.
 完成新批次后，在版本记录中分别列出新建的全文档案、首次升级到全文核查的旧档案。
 使用小写 DOI；升级时保留档案 ID 和引用键。同日可发布多个版本，后续勘误不重复计数。
 
+### Search synonyms / 检索同义词
+
+`config/search_synonyms.json` lists groups of interchangeable search terms:
+abbreviations, British and American spellings, and Chinese equivalents. A group
+may link a concept ID, so a query also finds papers tagged with that concept.
+Add only true equivalents. Related but distinct terms stay apart (ANME and AOM,
+nitrate and nitrite), and ambiguous abbreviations are left out (FISH could mean
+fish or fluorescence in situ hybridization). `make validate` rejects unknown
+concepts and a spelling listed in two groups.
+
+`config/search_synonyms.json` 收录可互换的检索词：缩写、英美拼写及中文对应词。
+可关联概念 ID，使检索同时返回标注该概念的论文。只收录真正等价的词；相关但不同的
+术语（如 ANME 与 AOM、硝酸盐与亚硝酸盐）须分开，有歧义的缩写（如 FISH）不收录。
+`make validate` 会拒绝不存在的概念及在两个组中重复出现的词。
+
 ## Arctic voyage provenance / 北极航次来源
 
 The Arctic-voyage workflow prioritizes the last five years and retains selected

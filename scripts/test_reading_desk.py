@@ -18,6 +18,17 @@ def check_print(page, panel, content):
     page.emulate_media(media="screen")
 
 
+def choose_theme(page, mode):
+    """Pick a theme through whichever control the viewport shows: the button itself,
+    or on narrow screens the single icon that steps through the themes."""
+    target = page.locator(f".site-header [data-theme-choice={mode}]")
+    for _ in range(3):
+        if page.locator("html").get_attribute("data-theme") == mode:
+            return
+        (target if target.is_visible() else page.locator(".site-header .theme-button[aria-pressed=true]")).click()
+    assert page.locator("html").get_attribute("data-theme") == mode, mode
+
+
 def check_guide(browser, url, captures):
     """Test the built page, not copies of the HTML or a mocked atlas payload."""
     context = browser.new_context(viewport={"width": 1440, "height": 960},
@@ -89,7 +100,7 @@ def check_guide(browser, url, captures):
             ), (width, selector)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
     page.set_viewport_size({"width": 375, "height": 812})
-    page.locator("[data-theme-choice=dark]").click()
+    choose_theme(page, "dark")
     page.locator(".brand").click()
     assert page.locator("html").get_attribute("data-scheme") == "dark"
     assert "冷泉" in page.locator("#atlasTitle").inner_text()

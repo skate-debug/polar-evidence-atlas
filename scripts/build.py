@@ -483,7 +483,8 @@ def main() -> int:
     template = TEMPLATE.read_text(encoding="utf-8")
     # Keep the portable page self-contained without embedding graph exports twice.
     browser_payload = {key: payload[key] for key in ("generated_at", "review_releases", "sources", "claims", "domains", "i18n", "taxonomy", "cold_seep_libraries")}
-    browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library))
+    browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library),
+                           search_synonyms=load(ROOT / "config" / "search_synonyms.json", {"groups": []})["groups"])
     compact = json.dumps(browser_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     replacements = {
         "<!--__HABITAT_PLATE__-->": HABITAT_PLATE.read_text(encoding="utf-8").strip(),

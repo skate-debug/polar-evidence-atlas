@@ -65,6 +65,7 @@
     releaseVersion: reviewReleases.keys().next().value,
     releaseKind: "all",
     paperLimit: PAPER_PAGE_SIZE,
+    sortChosen: false,
     pinned: [],
     habitat: "ice",
     commandOpen: false,
@@ -79,7 +80,7 @@
     "reviewReleaseStatus", "browseReviewRelease", "exportReviewRelease", "shareReviewRelease",
     "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
     "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
-    "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount", "coveragePanel", "coverageBody", "copyViewLink",
+    "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount", "coveragePanel", "coverageBody", "copyViewLink", "searchNote",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
     "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "graphScrollHint", "overviewButton", "conceptFocus",
     "detailBody", "freshness", "toast", "explorer", "openSiteSearch", "metaDescription", "activeFilterBar",
@@ -213,9 +214,25 @@
     document.querySelectorAll("[data-i18n-aria]").forEach(element => {
       element.setAttribute("aria-label", t(element.dataset.i18nAria));
     });
+    document.querySelectorAll("[data-i18n-title]").forEach(element => {
+      element.setAttribute("title", t(element.dataset.i18nTitle));
+    });
+    if (typeof labelThemeButtons === "function") labelThemeButtons();
     languageButtons.forEach(button => {
       button.setAttribute("aria-pressed", String(button.dataset.languageChoice === root.dataset.language));
       button.setAttribute("aria-label", t(button.dataset.languageChoice === "en" ? "english" : "chinese"));
+    });
+  }
+
+  // On narrow screens only the active theme button shows, and it steps to the next theme.
+  const THEME_ORDER = ["system", "light", "dark"];
+  const compactTheme = matchMedia("(max-width: 480px)");
+  function labelThemeButtons() {
+    themeButtons.forEach(button => {
+      const name = t(button.dataset.themeChoice);
+      const label = compactTheme.matches ? t("theme_compact", {mode: name}) : name;
+      button.setAttribute("aria-label", label);
+      button.setAttribute("title", label);
     });
   }
 
@@ -223,6 +240,7 @@
     root.dataset.theme = mode;
     root.dataset.scheme = mode === "system" ? (systemPreference.matches ? "dark" : "light") : mode;
     themeButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.themeChoice === mode)));
+    labelThemeButtons();
     if (persist) {
       try { localStorage.setItem("polar-atlas-theme", mode); } catch (_) {}
     }
@@ -266,23 +284,317 @@
     ...(claimsBySource.get(source.id) || []).flatMap(claim => [claim.subject, claim.object]).filter(id => !id.startsWith("src:")),
   ]);
 
-  const searchText = new Map();
-  const sourceText = source => {
-    if (searchText.has(source.id)) return searchText.get(source.id);
-    const translation = translatedSource(source);
-    const translatedClaims = (claimsBySource.get(source.id) || []).map(translatedClaim);
-    const text = [
-      source.title, source.doi, source.citation_key, source.study_type,
-      source.bibliographic.authors.join(" "), source.study_profile.spatial_scope,
-      source.study_profile.temporal_scope, source.study_profile.sample_design,
-      ...(source.key_findings || []), ...(source.limitations || []), ...(source.cite_for || []),
-      ...(source.do_not_overcite || []), ...(source.study_profile.measured_or_derived || []),
-      ...sourceConcepts(source).flatMap(id => [byId.get(id)?.label || id, i18n.concepts?.[id]?.label || ""]),
-      JSON.stringify(translation), JSON.stringify(translatedClaims),
-    ].join(" ").toLowerCase();
-    searchText.set(source.id, text);
-    return text;
+  // ---- Search ----------------------------------------------------------------
+  // Text is folded (case, accents, dashes, punctuation) so "sea-ice" and "Sea ice"
+  // compare equal. Earlier query words must match whole words (or simple plurals);
+  // the last word may be a prefix because people are still typing it.
+  const CJK = /[぀-ヿ㐀-鿿豈-﫿]/;
+  const WORD = "[\\p{L}\\p{N}]";
+  const STOP_WORDS = new Set(["a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "is", "of", "on", "or", "the", "to", "with"]);
+  const SEARCH_WEIGHTS = [8, 6, 4, 2, 1]; // title, identifiers and authors, concepts, findings, other profile text
+  const foldText = value => String(value ?? "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const escapeRegExp = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const sourceIndexById = new Map(data.sources.map((source, index) => [source.id, index]));
+  const plainStrings = (value, out = []) => {
+    if (typeof value === "string") out.push(value);
+    else if (Array.isArray(value)) value.forEach(item => plainStrings(item, out));
+    else if (value && typeof value === "object") Object.entries(value).forEach(([key, item]) => { if (!key.startsWith("_")) plainStrings(item, out); });
+    return out;
   };
+  // Plural and singular forms, so "seeps" finds "seep" and "virus" finds "viruses".
+  const wordForms = token => {
+    const forms = new Set([token, token + "s", token + "es"]);
+    if (token.length >= 5 && token.endsWith("ies")) forms.add(token.slice(0, -3) + "y");
+    if (token.length >= 5 && token.endsWith("es")) forms.add(token.slice(0, -2));
+    if (token.length >= 4 && token.endsWith("s") && !token.endsWith("ss")) forms.add(token.slice(0, -1));
+    return [...forms];
+  };
+
+  let searchIndex = null;
+  function buildSearchIndex() {
+    const vocabulary = new Map(); // word -> number of papers containing it
+    const docs = data.sources.map(source => {
+      const translation = translatedSource(source);
+      const claims = claimsBySource.get(source.id) || [];
+      const profile = source.study_profile || {};
+      const conceptIds = uniq([...(source.regions || []), ...sourceConcepts(source)]);
+      const fields = [
+        [source.title, translation.title],
+        [source.doi, source.citation_key, source.bibliographic.authors.join(" "), source.bibliographic.journal, String(source.year)],
+        [...source.domains.flatMap(domain => [domain, i18n.labels?.domains?.[domain]]),
+          ...conceptIds.flatMap(id => [byId.get(id)?.label || id, i18n.concepts?.[id]?.label])],
+        [...(source.key_findings || []), ...claims.map(claim => claim.statement), ...plainStrings(translation.key_findings),
+          ...claims.flatMap(claim => plainStrings(translatedClaim(claim).statement))],
+        [source.study_type, profile.spatial_scope, profile.temporal_scope, profile.sample_design, ...(profile.measured_or_derived || []),
+          ...(source.limitations || []), ...(source.cite_for || []), ...(source.do_not_overcite || []), source.curation?.basis,
+          ...claims.flatMap(claim => [claim.scope, claim.evidence_basis, claim.locator]),
+          ...plainStrings({...translation, title: undefined, key_findings: undefined}),
+          ...claims.flatMap(claim => plainStrings({...translatedClaim(claim), statement: undefined}))],
+      ].map(parts => foldText(parts.filter(Boolean).join(" ")));
+      new Set(fields.join(" ").split(" ")).forEach(word => { if (word) vocabulary.set(word, (vocabulary.get(word) || 0) + 1); });
+      return fields.map(text => " " + text + " "); // padded for whole-word checks
+    });
+    // Each synonym group also accepts its linked concept's English and Chinese labels.
+    const groups = (data.search_synonyms || []).map(group => {
+      const variants = new Set(group.variants.map(foldText));
+      if (group.concept) [byId.get(group.concept)?.label, i18n.concepts?.[group.concept]?.label].forEach(label => label && variants.add(foldText(label)));
+      const conceptDocs = new Set();
+      if (group.concept) data.sources.forEach((source, index) => { if (sourceConcepts(source).includes(group.concept)) conceptDocs.add(index); });
+      return {variants: [...variants].filter(Boolean), shown: group.variants, concept: group.concept, conceptDocs};
+    });
+    const variantIndex = new Map();
+    groups.forEach(group => group.variants.forEach(variant => { if (!variantIndex.has(variant)) variantIndex.set(variant, group); }));
+    const longestVariant = Math.max(1, ...[...variantIndex.keys()].map(variant => variant.split(" ").length));
+    return {docs, vocabulary: [...vocabulary.keys()].sort(), docFrequency: vocabulary, groups, variantIndex, longestVariant};
+  }
+
+  // Bounded Damerau–Levenshtein distance; returns limit + 1 once it is exceeded.
+  function editDistance(a, b, limit) {
+    if (Math.abs(a.length - b.length) > limit) return limit + 1;
+    let previous2 = null, previous = Array.from({length: b.length + 1}, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const current = [i];
+      let rowMin = i;
+      for (let j = 1; j <= b.length; j++) {
+        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+        let value = Math.min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + cost);
+        if (previous2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) value = Math.min(value, previous2[j - 2] + 1);
+        current[j] = value;
+        rowMin = Math.min(rowMin, value);
+      }
+      if (rowMin > limit) return limit + 1;
+      previous2 = previous;
+      previous = current;
+    }
+    return previous[b.length];
+  }
+
+  function vocabularyHas(index, word, prefix) {
+    const words = index.vocabulary;
+    let low = 0, high = words.length;
+    while (low < high) { const mid = (low + high) >> 1; if (words[mid] < word) low = mid + 1; else high = mid; }
+    return low < words.length && (prefix ? words[low].startsWith(word) : words[low] === word);
+  }
+
+  // Only a word that matches nothing at all is corrected, so real terms that differ
+  // by one letter (nitrate and nitrite, sulfate and sulfite) never stand in for each other.
+  function correction(index, token) {
+    if (token.length < 4 || CJK.test(token) || /\d/.test(token)) return [];
+    const limit = token.length >= 8 ? 2 : 1;
+    let best = limit + 1, found = [];
+    for (const word of index.vocabulary) {
+      if (Math.abs(word.length - token.length) > limit || /\d/.test(word)) continue;
+      const distance = editDistance(token, word, limit);
+      if (distance < best) { best = distance; found = [word]; } else if (distance === best) found.push(word);
+    }
+    return best > limit ? [] : found.sort((a, b) => index.docFrequency.get(b) - index.docFrequency.get(a)).slice(0, 3);
+  }
+
+  // A clause checks one padded field. Returns match quality between 0 and 1.
+  function clauseQuality(clause, text) {
+    if (clause.kind === "cjk") return text.includes(clause.text) ? 1 : 0;
+    if (clause.kind === "phrase") return text.includes(" " + clause.text) ? 1 : 0;
+    if (clause.kind === "word") {
+      if (text.includes(" " + clause.text + " ")) return 1;
+      if (clause.forms.some(form => text.includes(" " + form + " "))) return 0.9;
+      if (clause.prefix && text.includes(" " + clause.text)) return 0.8;
+      // A corrected last word keeps prefix matching, like the word it replaces.
+      if (clause.fuzzy.some(word => text.includes(" " + word + (clause.prefix ? "" : " ")))) return 0.55;
+      return 0;
+    }
+    // Synonym group: the typed variant counts fully, the others slightly less.
+    let best = 0;
+    for (const variant of clause.group.variants) {
+      const quality = CJK.test(variant) ? (text.includes(variant) ? 1 : 0)
+        : variant.includes(" ") ? (text.includes(" " + variant) ? 1 : 0)
+        : variant.length <= 4 ? (text.includes(" " + variant + " ") ? 1 : 0)
+        : (text.includes(" " + variant) ? 1 : 0);
+      if (quality) best = Math.max(best, variant === clause.text ? 1 : 0.85);
+    }
+    return best;
+  }
+
+  function highlightPattern(clauses) {
+    const parts = [];
+    const asPhrase = text => text.split(" ").map(escapeRegExp).join("[^\\p{L}\\p{N}]+");
+    for (const clause of clauses) {
+      if (clause.kind === "cjk") parts.push(escapeRegExp(clause.text));
+      else if (clause.kind === "phrase") parts.push(`(?<!${WORD})${asPhrase(clause.text)}${WORD}*`);
+      else if (clause.kind === "word") {
+        parts.push(`(?<!${WORD})(?:${[...clause.forms, ...clause.fuzzy].map(escapeRegExp).join("|")})(?!${WORD})`);
+        if (clause.prefix) [clause.text, ...clause.fuzzy].forEach(word => parts.push(`(?<!${WORD})${escapeRegExp(word)}${WORD}*`));
+      } else {
+        for (const variant of clause.group.variants) {
+          if (CJK.test(variant)) parts.push(escapeRegExp(variant));
+          else if (variant.length <= 4 && !variant.includes(" ")) parts.push(`(?<!${WORD})${escapeRegExp(variant)}(?!${WORD})`);
+          else parts.push(`(?<!${WORD})${asPhrase(variant)}${WORD}*`);
+        }
+      }
+    }
+    return parts.length ? new RegExp(parts.sort((a, b) => b.length - a.length).join("|"), "giu") : null;
+  }
+
+  // Parse a query into clauses. Every clause must match; the score ranks papers.
+  function parseSearch(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return null;
+    const index = searchIndex ||= buildSearchIndex();
+    const doi = text.replace(/^https?:\/\/(dx\.)?doi\.org\//i, "").replace(/^doi:\s*/i, "").toLowerCase();
+    if (/^10\.\d{4,9}\/\S+$/.test(doi)) {
+      const scores = new Map();
+      data.sources.forEach((source, i) => { if (source.doi.toLowerCase() === doi) scores.set(i, 100); });
+      return {scores, pattern: new RegExp(escapeRegExp(doi), "giu"), notes: {synonyms: [], corrections: []}};
+    }
+    const clauses = [];
+    // Quoted text stays a phrase; so do codes with short parts such as ANME-2 or 2.3.4.4b.
+    let rest = text.replace(/"([^"]+)"|“([^”]+)”/g, (_, plain, curly) => {
+      const phrase = foldText(plain || curly);
+      if (phrase) clauses.push(CJK.test(phrase) && !phrase.includes(" ") ? {kind: "cjk", text: phrase} : {kind: "phrase", text: phrase});
+      return " ";
+    });
+    rest = rest.replace(/[\p{L}\p{N}]+(?:[-‐–.][\p{L}\p{N}]+)+/gu, compound => {
+      const folded = foldText(compound);
+      if (folded.split(" ").some(part => part.length <= 2) && !index.variantIndex.has(folded)) { clauses.push({kind: "phrase", text: folded}); return " "; }
+      return compound;
+    });
+    const tokens = foldText(rest).split(" ").filter(Boolean);
+    const notes = {synonyms: [], corrections: []};
+    for (let i = 0; i < tokens.length;) {
+      let matched = null;
+      for (let size = Math.min(index.longestVariant, tokens.length - i); size >= 1 && !matched; size--) {
+        const candidate = tokens.slice(i, i + size).join(" ");
+        const group = index.variantIndex.get(candidate);
+        if (group) { matched = {kind: "synonym", text: candidate, group}; i += size; }
+      }
+      if (matched) {
+        clauses.push(matched);
+        notes.synonyms.push({typed: matched.text, group: matched.group});
+        continue;
+      }
+      const token = tokens[i++];
+      if (STOP_WORDS.has(token) && tokens.length > 1) continue;
+      if (CJK.test(token)) { clauses.push({kind: "cjk", text: token}); continue; }
+      const last = i === tokens.length;
+      const clause = {kind: "word", text: token, forms: wordForms(token), prefix: last && token.length >= 3, fuzzy: []};
+      const known = clause.forms.some(form => vocabularyHas(index, form, false)) || (clause.prefix && vocabularyHas(index, token, true));
+      if (!known) {
+        clause.fuzzy = correction(index, token);
+        if (clause.fuzzy.length) notes.corrections.push({typed: token, used: clause.fuzzy});
+      }
+      clauses.push(clause);
+    }
+    if (!clauses.length) return null;
+    const phrase = tokens.length > 1 ? tokens.join(" ") : "";
+    const scores = new Map();
+    index.docs.forEach((fields, docIndex) => {
+      let total = 0;
+      for (const clause of clauses) {
+        let best = 0;
+        fields.forEach((field, bit) => {
+          const quality = clauseQuality(clause, field);
+          if (quality) best = Math.max(best, SEARCH_WEIGHTS[bit] * quality);
+        });
+        if (!best && clause.kind === "synonym" && clause.group.conceptDocs.has(docIndex)) best = SEARCH_WEIGHTS[2] * 0.9;
+        if (!best) return;
+        total += best;
+      }
+      if (phrase) total += fields[0].includes(" " + phrase) ? 6 : fields.some(field => field.includes(" " + phrase)) ? 2 : 0;
+      scores.set(docIndex, total);
+    });
+    return {scores, pattern: highlightPattern(clauses), notes};
+  }
+
+  let lastSearch = {raw: null, result: null};
+  const currentSearch = () => {
+    const raw = els.searchInput.value;
+    if (lastSearch.raw !== raw) lastSearch = {raw, result: parseSearch(raw)};
+    return lastSearch.result;
+  };
+  const searchScore = (search, source) => search?.scores.get(sourceIndexById.get(source.id)) || 0;
+
+  function highlightText(text, pattern) {
+    const value = String(text ?? "");
+    if (!pattern) return escapeHTML(value);
+    pattern.lastIndex = 0;
+    let out = "", last = 0;
+    for (const match of value.matchAll(pattern)) {
+      if (!match[0]) continue;
+      out += escapeHTML(value.slice(last, match.index)) + "<mark>" + escapeHTML(match[0]) + "</mark>";
+      last = match.index + match[0].length;
+    }
+    return out + escapeHTML(value.slice(last));
+  }
+
+  // Where a paper matched, when its title alone does not show it.
+  function searchSnippet(source, pattern) {
+    if (!pattern) return "";
+    const view = sourceView(source);
+    const claims = (claimsBySource.get(source.id) || []).map(claimView);
+    const texts = [...view.findings, ...claims.map(claim => claim.statement), view.profile.spatial_scope,
+      view.profile.sample_design, ...view.limitations, ...view.citeFor].filter(Boolean);
+    for (const text of texts) {
+      pattern.lastIndex = 0;
+      const match = pattern.exec(text);
+      if (!match) continue;
+      let start = Math.max(0, match.index - 70), end = Math.min(text.length, match.index + match[0].length + 90);
+      if (start > 0) start = text.indexOf(" ", start) + 1 || start;
+      if (end < text.length) end = text.lastIndexOf(" ", end) > match.index ? text.lastIndexOf(" ", end) : end;
+      return (start > 0 ? "…" : "") + highlightText(text.slice(start, end), pattern) + (end < text.length ? "…" : "");
+    }
+    const concept = sourceConcepts(source).map(labelFor).find(label => { pattern.lastIndex = 0; return pattern.test(label); });
+    return concept ? escapeHTML(t("matched_concept")) + " · " + highlightText(concept, pattern) : "";
+  }
+
+  // "Best match" follows the query unless the reader picked another order.
+  function syncSortToSearch() {
+    const query = els.searchInput.value.trim();
+    if (!query && els.curatedSort.value === "relevance") els.curatedSort.value = "reviewed";
+    else if (query && !state.sortChosen) els.curatedSort.value = "relevance";
+    else if (!els.curatedSort.value) els.curatedSort.value = "reviewed";
+  }
+
+  // Say when a word was corrected or synonyms widened the search.
+  function renderSearchNote() {
+    const search = currentSearch();
+    const notes = [];
+    (search?.notes.corrections || []).forEach(item => notes.push(t("search_corrected", {typed: item.typed, used: item.used.join(" / ")})));
+    const widened = uniq((search?.notes.synonyms || []).flatMap(({typed, group}) => [
+      ...group.shown.filter(variant => foldText(variant) !== typed),
+      ...(group.concept ? [t("search_tagged", {label: labelFor(group.concept)})] : []),
+    ]));
+    if (widened.length) notes.push(t("search_synonyms", {terms: widened.slice(0, 5).join(" · ")}));
+    els.searchNote.textContent = notes.join(" ");
+    els.searchNote.hidden = !notes.length;
+  }
+
+  // Discovery tables: the same folding, phrases and synonyms, without ranking.
+  const libraryText = new Map();
+  function libraryMatcher(raw) {
+    const search = String(raw || "").trim();
+    if (!search) return null;
+    const index = searchIndex ||= buildSearchIndex();
+    const clauses = [];
+    let rest = search.replace(/"([^"]+)"|“([^”]+)”/g, (_, plain, curly) => { const phrase = foldText(plain || curly); if (phrase) clauses.push({kind: "phrase", text: phrase}); return " "; });
+    const tokens = foldText(rest).split(" ").filter(Boolean);
+    for (let i = 0; i < tokens.length;) {
+      let matched = null;
+      for (let size = Math.min(index.longestVariant, tokens.length - i); size >= 1 && !matched; size--) {
+        const group = index.variantIndex.get(tokens.slice(i, i + size).join(" "));
+        if (group) { matched = {kind: "synonym", text: tokens.slice(i, i + size).join(" "), group}; i += size; }
+      }
+      if (matched) { clauses.push(matched); continue; }
+      const token = tokens[i++];
+      if (STOP_WORDS.has(token) && tokens.length > 1) continue;
+      clauses.push(CJK.test(token) ? {kind: "cjk", text: token}
+        : {kind: "word", text: token, forms: wordForms(token), prefix: i === tokens.length && token.length >= 3, fuzzy: []});
+    }
+    return (key, parts) => {
+      if (!libraryText.has(key)) libraryText.set(key, " " + foldText(parts.filter(Boolean).join(" ")) + " ");
+      const text = libraryText.get(key);
+      return clauses.every(clause => clauseQuality(clause, text) > 0);
+    };
+  }
 
   function replaceOptions(select, options) {
     const current = select.value;
@@ -312,7 +624,8 @@
     replaceOptions(els.fieldLibraryTier, [[t("all_tiers"), ""], ...["classic", "foundation", "recent", "baseline"].map(tier => [t("tier_" + tier), tier])]);
     replaceOptions(els.fieldLibraryStatus, [[t("all_review_statuses"), ""], ...["curated", "screened", "awaiting_screening"].map(status => [t("field_status_" + status), status])]);
     replaceOptions(els.fieldLibrarySort, [[t("sort_tier"), "tier"], [t("sort_citations"), "citations"], [t("sort_local"), "local"], [t("sort_newest"), "newest"], [t("sort_oldest"), "oldest"]]);
-    replaceOptions(els.curatedSort, [[t("sort_reviewed"), "reviewed"], [t("sort_recent_papers"), "year"], [t("sort_title_az"), "title"]]);
+    replaceOptions(els.curatedSort, [[t("sort_relevance"), "relevance"], [t("sort_reviewed"), "reviewed"], [t("sort_recent_papers"), "year"], [t("sort_title_az"), "title"]]);
+    syncSortToSearch();
     replaceOptions(els.domainFilter, [
       [t("all_areas"), ""],
       ...data.domains.map(domain => [mappedLabel("domains", domain), domain]),
@@ -332,7 +645,7 @@
   }
 
   function filteredSources() {
-    const terms = els.searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const search = currentSearch();
     const domain = els.domainFilter.value;
     const pole = els.poleFilter.value;
     const year = els.yearFilter.value;
@@ -341,7 +654,7 @@
       if (state.releaseFilter && !reviewReleases.get(state.releaseFilter.version)
         .memberships[state.releaseFilter.kind].has(source.id)) return false;
       if (state.fullText && !isFullText(source)) return false;
-      if (terms.length && !terms.every(term => sourceText(source).includes(term))) return false;
+      if (search && !search.scores.has(sourceIndexById.get(source.id))) return false;
       if (domain && !source.domains.includes(domain)) return false;
       if (pole && !sourceScopes(source).includes(pole)) return false;
       if (els.collectionFilter.value && !(source.collections || [source.collection]).includes(els.collectionFilter.value)) return false;
@@ -353,6 +666,7 @@
       if (state.conceptFocus && !sourceConcepts(source).includes(state.conceptFocus)) return false;
       return true;
     }).sort((a, b) => {
+      if (els.curatedSort.value === "relevance") return searchScore(search, b) - searchScore(search, a) || byReviewDate(a, b);
       if (els.curatedSort.value === "reviewed") return byReviewDate(a, b);
       const title = sourceTitle(a).localeCompare(sourceTitle(b), locale());
       return els.curatedSort.value === "title" ? title : b.year - a.year || title;
@@ -484,12 +798,15 @@
     }
     const visible = sources.slice(0, state.paperLimit);
     const remaining = Math.min(PAPER_PAGE_SIZE, sources.length - visible.length);
+    const pattern = currentSearch()?.pattern || null;
     els.sourceList.innerHTML = visible.map(source => {
       const claim = (claimsBySource.get(source.id) || [])[0];
-      const original = isChinese() && sourceTitle(source) !== source.title
-        ? `<span class="source-original-title" lang="en">${escapeHTML(source.title)}</span>` : "";
+      const title = highlightText(sourceTitle(source), pattern);
+      const originalTitle = isChinese() && sourceTitle(source) !== source.title ? highlightText(source.title, pattern) : "";
+      const original = originalTitle ? `<span class="source-original-title" lang="en">${originalTitle}</span>` : "";
+      const snippet = pattern && !(title + originalTitle).includes("<mark>") ? searchSnippet(source, pattern) : "";
       return `<button type="button" class="source-card" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
-        <span class="source-title">${escapeHTML(sourceTitle(source))}</span>${original}
+        <span class="source-title">${title}</span>${original}${snippet ? `<span class="source-snippet">${snippet}</span>` : ""}
         <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}</span>
         <span class="tags">${reviewBadge(source)}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}</span>
       </button>`;
@@ -524,7 +841,7 @@
     els.activeFilterChips.innerHTML = filters.map(filter => `<button class="filter-chip" type="button" data-filter-kind="${filter.kind}" aria-label="${escapeHTML(t("remove_filter", {label: filter.label}))}">${escapeHTML(filter.label)}</button>`).join("");
     els.activeFilterChips.querySelectorAll("[data-filter-kind]").forEach(button => button.addEventListener("click", () => {
       const kind = button.dataset.filterKind;
-      if (kind === "search") els.searchInput.value = "";
+      if (kind === "search") { els.searchInput.value = ""; syncSortToSearch(); }
       if (kind === "domain") els.domainFilter.value = "";
       if (kind === "pole") els.poleFilter.value = "";
       if (kind === "collection") els.collectionFilter.value = "";
@@ -862,6 +1179,7 @@
       return;
     }
     const view = sourceView(source);
+    const discussion = source.comparison ? (isChinese() ? source.comparison.reason_zh : source.comparison.reason) || "" : "";
     const profile = view.profile;
     const claims = claimsBySource.get(source.id) || [];
     const originalTitle = isChinese() && view.title !== source.title
@@ -905,7 +1223,7 @@
       <h3>${escapeHTML(t("do_not_overcite"))}</h3><div class="warning-box">${list(view.doNotOvercite)}</div>
       ${view.limitations.some(item => !view.doNotOvercite.includes(item)) ? `<h3>${escapeHTML(t("limitations"))}</h3>${list(view.limitations.filter(item => !view.doNotOvercite.includes(item)))}` : ""}
       ${source.collection?.includes("cold-seeps") ? `<dl class="definition-list context-classification"><dt>${escapeHTML(t("compartment"))}</dt><dd>${sourceTags(source, "compartments").map(id => escapeHTML(taxonomyLabel("compartments", id))).join(" · ")}</dd><dt>${escapeHTML(t("topic"))}</dt><dd>${sourceTags(source, "topics").map(id => escapeHTML(taxonomyLabel("topics", id))).join(" · ")}</dd><dt>${escapeHTML(t("site"))}</dt><dd>${sourceTags(source, "sites").map(id => escapeHTML(taxonomyLabel("sites", id))).join(" · ")}</dd></dl>` : ""}
-      ${source.comparison ? `<h3>${escapeHTML(t("discussion_use"))}</h3><p>${escapeHTML(isChinese() ? source.comparison.reason_zh : source.comparison.reason)}</p>` : ""}
+      ${discussion && !view.citeFor.some(item => item.trim() === discussion.trim()) ? `<h3>${escapeHTML(t("discussion_use"))}</h3><p>${escapeHTML(discussion)}</p>` : ""}
       <h3>${escapeHTML(t("data_curation"))}</h3><dl class="definition-list">
         <dt>${escapeHTML(t("accessions"))}</dt><dd>${escapeHTML(source.data_accessions.length ? source.data_accessions.join("; ") : t("none_recorded"))}</dd>
         <dt>${escapeHTML(t("checked"))}</dt><dd>${escapeHTML(source.curation.last_verified)}</dd>
@@ -1013,6 +1331,9 @@
     if (concept && data.concepts.some(item => item.id === concept)) { state.conceptFocus = concept; applied = true; }
     const view = params.get("view");
     if (["graph", "compare", "coverage"].includes(view)) { state.mode = view; applied = true; }
+    const sort = params.get("sort");
+    if (sort && els.curatedSort.value === sort) state.sortChosen = sort !== "relevance";
+    syncSortToSearch();
     return applied;
   }
 
@@ -1126,6 +1447,7 @@
     if (state.selectedSource && !sources.some(source => source.id === state.selectedSource)) state.selectedSource = null;
     const selected = state.selectedSource ? sourceById.get(state.selectedSource) : null;
     renderSourceList(sources);
+    renderSearchNote();
     renderActiveFilters();
     renderConceptFocus();
     renderFreshness();
@@ -1155,6 +1477,7 @@
     state.releaseFilter = null;
     clearReleaseURL();
     state.paperLimit = PAPER_PAGE_SIZE;
+    syncSortToSearch();
   }
 
   function reset() {
@@ -1171,7 +1494,7 @@
     els.libraryReviewExport.href = `${prefix}-review-summary.md`;
     els.libraryProfiles.href = `${prefix}-evidence-profiles.md`;
     els.libraryRefs.href = `../references/${prefix}-curated-apa7.md`;
-    const query = els.librarySearch.value.trim().toLowerCase();
+    const matcher = libraryMatcher(els.librarySearch.value);
     const papers = library.papers.filter(paper => {
       if (els.libraryCompartment.value && !paper.compartments.includes(els.libraryCompartment.value)) return false;
       if (els.libraryTopic.value && !paper.topics.includes(els.libraryTopic.value)) return false;
@@ -1179,7 +1502,7 @@
       if (els.libraryPriority.value && paper.priority !== els.libraryPriority.value) return false;
       if (els.libraryReview.value && (paper.review?.status || "awaiting_source_review") !== els.libraryReview.value) return false;
       const translatedTags = ["compartments", "topics", "sites"].flatMap(group => (paper[group] || []).map(id => taxonomyLabel(group, id)));
-      return !query || [paper.title, paper.doi, paper.journal, ...paper.authors, ...translatedTags].join(" ").toLowerCase().includes(query);
+      return !matcher || matcher(`${collection}:${paper.doi}:${root.dataset.language}`, [paper.title, paper.doi, paper.journal, ...paper.authors, ...translatedTags]);
     });
     els.libraryWindow.textContent = `${library.since} → ${library.until}`;
     els.libraryCount.textContent = t("library_count", {count: papers.length, total: library.papers.length});
@@ -1207,14 +1530,14 @@
     els.fieldLibraryWindow.textContent = `${field.since} → ${field.until}`;
     const retrieved = fieldLibrary.retrieved;
     els.fieldLibraryAsOf.textContent = !retrieved ? fieldLibrary.as_of : retrieved.from === retrieved.to ? retrieved.from : `${retrieved.from} – ${retrieved.to}`;
-    const query = els.fieldLibrarySearch.value.trim().toLowerCase();
+    const matcher = libraryMatcher(els.fieldLibrarySearch.value);
     const tier = els.fieldLibraryTier.value;
     const facet = els.fieldLibraryFacet.value;
     const status = els.fieldLibraryStatus.value;
     const members = fieldLibrary.members[field.id] || [];
     const rows = members.map(([paper, tierValue, rank, facets, local]) => ({...fieldPapers[paper], tier: tierValue, rank, facets, local: local || 0}))
       .filter(row => (!tier || row.tier === tier) && (!facet || row.facets.includes(facet)) && (!status || row.status === status)
-        && (!query || [row.title, row.doi, row.author, row.journal, String(row.year)].join(" ").toLowerCase().includes(query)));
+        && (!matcher || matcher("field:" + row.doi, [row.title, row.doi, row.author, row.journal, String(row.year)])));
     const byCitations = (a, b) => (b.citations ?? -1) - (a.citations ?? -1) || String(b.published).localeCompare(String(a.published));
     const newest = (a, b) => String(b.published).localeCompare(String(a.published)) || byCitations(a, b);
     const sorters = {
@@ -1293,10 +1616,11 @@
   }
 
   function renderCommand() {
-    const query = els.commandInput.value.trim().toLowerCase();
-    const candidates = query ? data.sources.filter(source => sourceText(source).includes(query)) : filteredSources();
+    const search = parseSearch(els.commandInput.value);
+    const candidates = search ? data.sources.filter(source => search.scores.has(sourceIndexById.get(source.id))) : filteredSources();
     state.commandMatches = candidates
-      .sort((a, b) => b.year - a.year || sourceTitle(a).localeCompare(sourceTitle(b), locale()))
+      .sort((a, b) => search ? searchScore(search, b) - searchScore(search, a) || byReviewDate(a, b)
+        : b.year - a.year || sourceTitle(a).localeCompare(sourceTitle(b), locale()))
       .slice(0, 24);
     state.commandIndex = Math.min(state.commandIndex, Math.max(0, state.commandMatches.length - 1));
     if (!state.commandMatches.length) {
@@ -1305,7 +1629,7 @@
       return;
     }
     els.commandResults.innerHTML = state.commandMatches.map((source, index) => `<button class="command-result${index === state.commandIndex ? " active" : ""}" type="button" data-command-index="${index}" aria-selected="${index === state.commandIndex}">
-      <span class="command-result-title">${escapeHTML(sourceTitle(source))}</span>
+      <span class="command-result-title">${highlightText(sourceTitle(source), search?.pattern)}</span>
       <span class="command-result-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year} · ${escapeHTML(source.doi)}</span>
     </button>`).join("");
     els.commandResults.querySelectorAll("[data-command-index]").forEach(button => {
@@ -1418,7 +1742,11 @@
     printDisclosures = [];
   });
   els.fullTextFilter.addEventListener("click", () => { state.fullText = !state.fullText; state.paperLimit = PAPER_PAGE_SIZE; render(); });
-  els.curatedSort.addEventListener("change", () => { state.paperLimit = PAPER_PAGE_SIZE; render(); });
+  els.curatedSort.addEventListener("change", () => {
+    state.sortChosen = els.curatedSort.value !== "relevance";
+    state.paperLimit = PAPER_PAGE_SIZE;
+    render();
+  });
   [els.startFullText, els.metricFullText].forEach(b => b.addEventListener("click", e => { e.preventDefault(); openRegion({}, true); }));
   els.reviewReleaseSelect.addEventListener("change", () => {
     state.releaseVersion = els.reviewReleaseSelect.value;
@@ -1491,7 +1819,13 @@
     if (op === "share") copyText(sharedLink("source", id), t("link_copied"));
   });
 
-  themeButtons.forEach(button => button.addEventListener("click", () => applyTheme(button.dataset.themeChoice)));
+  themeButtons.forEach(button => button.addEventListener("click", () => {
+    const mode = button.dataset.themeChoice;
+    const next = THEME_ORDER[(THEME_ORDER.indexOf(mode) + 1) % THEME_ORDER.length];
+    applyTheme(compactTheme.matches && root.dataset.theme === mode ? next : mode);
+    if (compactTheme.matches) themeButtons.find(item => item.getAttribute("aria-pressed") === "true")?.focus();
+  }));
+  compactTheme.addEventListener("change", labelThemeButtons);
   languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.languageChoice)));
   systemPreference.addEventListener?.("change", () => {
     if (root.dataset.theme === "system") applyTheme("system", {persist: false});
@@ -1500,6 +1834,7 @@
     control.addEventListener(control === els.searchInput ? "input" : "change", () => {
       state.selectedSource = null;
       state.paperLimit = PAPER_PAGE_SIZE;
+      if (control === els.searchInput) syncSortToSearch();
       if (control === els.collectionFilter && ["scs-cold-seeps", "global-cold-seeps"].includes(control.value)) { els.libraryCollection.value = control.value; renderLibrary(); }
       render();
       if (control === els.collectionFilter || control === els.domainFilter) syncFieldLibrary();

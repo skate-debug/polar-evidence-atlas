@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:06:39.404940+00:00",
+  "generated_at": "2026-12-10T09:25:02.063793+00:00",
   "review_releases": [
     {
       "version": "2.18.0",
@@ -191627,6 +191627,12 @@
         "coverage_empty": "No curated papers match the current filters, so there is nothing to summarize.",
         "copy_view": "Copy link to this view",
         "view_link_copied": "View link copied. It reopens these filters.",
+        "sort_relevance": "Best match",
+        "matched_concept": "Concept",
+        "search_corrected": "No exact match for “{typed}”; showing “{used}”.",
+        "search_synonyms": "Also matching {terms}.",
+        "search_tagged": "papers tagged “{label}”",
+        "theme_compact": "Color theme: {mode}. Select to change.",
         "sort_reviewed": "Latest reviewed",
         "sort_recent_papers": "Newest publication",
         "sort_title_az": "Title A–Z",
@@ -191982,6 +191988,12 @@
         "coverage_empty": "当前筛选条件下没有精选论文，无法生成统计。",
         "copy_view": "复制当前视图链接",
         "view_link_copied": "已复制视图链接，可重新打开当前筛选条件。",
+        "sort_relevance": "最相关",
+        "matched_concept": "概念",
+        "search_corrected": "未找到“{typed}”的精确匹配，已显示“{used}”的结果。",
+        "search_synonyms": "同时匹配：{terms}。",
+        "search_tagged": "标注为“{label}”的论文",
+        "theme_compact": "配色模式：{mode}。点按以切换。",
         "sort_reviewed": "按核查日期",
         "sort_recent_papers": "按发表年份",
         "sort_title_az": "按题名排序",
@@ -192112,7 +192124,7 @@
         "Concept": "概念"
       }
     },
-    "generated_at": "2026-12-10T07:03:05.099866+00:00",
+    "generated_at": "2026-12-10T07:44:51.784453+00:00",
     "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
   },
   "taxonomy": {
