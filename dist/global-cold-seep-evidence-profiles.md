@@ -1344,6 +1344,42 @@ Evidence locator / 证据位置：Methods §§2.1–2.2 and Table 1; Results §�
 
 [Inspected source / 核查来源](https://onlinelibrary.wiley.com/doi/10.1002/ece3.74597?af=R) · `src:gcs-svalbard-fjord-sgd-macrofauna` · Habitat context / 生境背景
 
+## Metagenomic insights into microbial communities of terrestrial mud volcanos: functional diversity of subsurface archaea and bacteria
+
+布尔加纳克陆地泥火山分层泥浆流体的微生物
+
+Kadnikov, V. V., Mardanov, A. V., Beletsky, A. V., & Ravin, N. V. (2026). Metagenomic insights into microbial communities of terrestrial mud volcanos: Functional diversity of subsurface archaea and bacteria. *Frontiers in Microbiology, 17*, Article 1892847. https://doi.org/10.3389/fmicb.2026.1892847
+
+**Study scope / 研究范围**: Andrusov, Tishchenko and Oldenburg mud volcanoes, Bulganak field near Kerch; fluids at three sampled depths per volcano.
+
+刻赤附近布尔加纳克泥火山场的 Andrusov、Tishchenko、Oldenburg 三座泥火山；各取三层流体。
+
+**Design / 研究设计**: Compared nine fluid samples by 16S profiling; examined functional potential and dominant lineages using three deep-sample metagenomes.
+
+以 16S 比较九份泥浆流体样品，使用三份深层宏基因组研究优势谱系及功能潜力。
+
+**Finding / 发现**: Nine 16S profiles covered three depths at each of three mud volcanoes; the genome-resolved comparison used only the three deepest samples, one per volcano.
+
+九份 16S 图谱覆盖三座泥火山各三个深度层；基因组解析仅使用三份最深的样品，每座泥火山一份。
+
+**Citation limits / 引用边界**: Depth coverage differs between amplicon and shotgun analyses. Clustering can reflect geology, geochemistry and sampling depth; genetic potential is not measured reaction velocity.
+
+扩增子与宏基因组的深度覆盖不同；聚类可同时反映地质、地球化学和深度差异。遗传潜势不代表实测反应速率。
+
+**Discussion use / 讨论用途**: Cite as a geological and microbial analogue for seep fluids, while treating mud fluids separately from marine bottom water or sediment.
+
+用作冷泉流体的地质及微生物类比，讨论时区分泥浆流体与海洋近底水和沉积物。
+
+Sampling time / 采样时间：23 September 2022; selected deep samples were used for a separate shotgun comparison. 2022 年 9 月 23 日采集；选取深层样品另作宏基因组对比。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Materials and methods, Characterization of sampling sites and Metagenome sequencing; Results and discussion, 16S community structure and MAGs, Tables 1 and 4.
+
+材料与方法：站位表征及宏基因组测序；结果与讨论：16S 群落结构及 MAG，表 1 和表 4。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1892847/full) · `src:fl-bulganak-mud-volcano-fluids-depth-community` · Regional comparison / 区域比较
+
 ## Methane dynamics in gas chimneys linking geochemical and microbial methane cycling in the Ulleung basin
 
 郁陵盆地气烟囱与非烟囱沉积物的硫酸盐—甲烷转换带
@@ -1669,6 +1705,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://doi.org/10.1002/lno.70312) · `src:gcs-svalbard-seep-substrate-imagery` · Regional comparison / 区域比较
+
+## Seasonal prokaryotic community and geochemical dynamics of an extreme environment: the Naftlije Mud Volcano, Iran
+
+伊朗 Naftlije 泥火山盐湖三个时点的微生物群落
+
+Mobashery, A., Ranjbaran, M., Safarpour, A., Karan, R., Yavari-Bafghi, M., & Amoozegar, M. A. (2026). Seasonal prokaryotic community and geochemical dynamics of an extreme environment: The naftlije mud volcano, iran. *Scientific Reports, 16*(1), Article 39525. https://doi.org/10.1038/s41598-026-65165-5
+
+**Study scope / 研究范围**: Salsa Lake at Naftlije Mud Volcano, southeastern Caspian Basin, Iran; shallow water and sediment, distinct from deep crater fluids.
+
+伊朗里海南东盆地 Naftlije 泥火山的 Salsa 盐湖；浅水及沉积物不同于深部泥火山喷口流体。
+
+**Design / 研究设计**: Profiled dissolved ions and compared prokaryotic 16S composition among visits and sample media.
+
+测定溶解离子，按采样时点和介质对比原核微生物 16S 群落。
+
+**Finding / 发现**: Pseudomonadota remained the largest phylum component on all three visits, but the highest-abundance orders differed between the November and September composite waters.
+
+三次样品中假单胞菌门均占最大比例，但 11 月与 9 月的复合水样中占比最高的目不同。
+
+**Citation limits / 引用边界**: Three visits do not replicate a seasonal cycle. Relative reads, lake color and chemistry cannot show the pathway causing a bloom or the rate of methane turnover.
+
+三个时点不是重复季节周期；相对读段、湖水颜色及化学组成不能证明造成藻华的途径或甲烷周转速率。
+
+**Discussion use / 讨论用途**: Use as a terrestrial saline mud-volcano analogue and to distinguish lake-surface communities from deep methanotrophic assemblages.
+
+可作陆地盐水泥火山类比，并将浅水湖泊群落与深部甲烷氧化群落区分。
+
+Sampling time / 采样时间：November 2022, April 2023 and September 2023, one composite water sequencing sample per visit. 2022 年 11 月、2023 年 4 月和 9 月；每次调查测序分析一份复合水样。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Materials and methods, Sample collection and experimental design; Result and discussion, Overall taxonomic distribution, Figures 5–6.
+
+材料与方法：采样与试验设计；结果与讨论：整体分类组成，图 5—6。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-026-65165-5) · `src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community` · Regional comparison / 区域比较
 
 ## Structure and Spatial Heterogeneity of Chemosynthesis‐Based Deep‐Sea Archaeal and Bacterial Communities in Western South Atlantic
 
@@ -3160,33 +3232,33 @@ Europe PMC 摘要：总汞跨陆架增加、中陆架甲基汞峰值与 hgcA。
 
 Law, C. S., Collins, C., Marriner, A., Bury, S. J., Brown, J. C. S., & Rickard, G. (2024). Dispersion and fate of methane emissions from cold seeps on Hikurangi Margin, New Zealand. *Frontiers in Earth Science, 12*, Article 1354388. https://doi.org/10.3389/feart.2024.1354388
 
-**Study scope / 研究范围**: Three southeastern Hikurangi Margin seeps, with model extrapolation to additional regional seeps.
+**Study scope / 研究范围**: Three sampled seeps on the southeastern Hikurangi Margin: Maungaroa, Glendhu Ridge, and Uruti Ridge, plus model-based extrapolation.
 
-希库朗伊陆缘东南部三处冷泉，模型另外推至其他区域冷泉。
+希库朗伊陆缘东南部的 Maungaroa、Glendhu 海脊和 Uruti 海脊三处采样冷泉，并开展模型外推。
 
-**Design / 研究设计**: Combine discrete water samples, a towed methane sensor and currents with Gerris and ROMS plume simulations.
+**Design / 研究设计**: Combined discrete water samples, calibrated towed methane measurements, and moored current observations with near- and far-field hydrodynamic simulations.
 
-将离散水样、拖曳甲烷传感器及洋流与 Gerris、ROMS 羽流模拟结合。
+结合离散水样、经校准的拖曳式甲烷观测及锚系海流记录，开展近场与远场水动力模拟。
 
-**Finding / 发现**: Modeled bottom-water plumes dispersed laterally over long distances, with isotope and rate evidence indicating mixing dominated local dissolved-methane patterns.
+**Finding / 发现**: Sampled dissolved methane maxima exceeded 2 μmol/L at Maungaroa and Uruti Ridge (Fig. 2). The highest concentrations were in bottom waters; the one-year Maungaroa dye model advected tracer about 87 km northeast.
 
-模型底层水羽流可远距离侧向扩散，同位素及速率证据表明混合主导当地溶解甲烷模式。
+Maungaroa 和 Uruti 海脊站采样的溶解甲烷峰值超过 2 微摩尔／升（图 2）。最高浓度出现在底层水；Maungaroa 的一年期染料示踪模拟显示，示踪物向东北平流输运约 87 千米。
 
-**Citation limits / 引用边界**: Plume and regional-emission estimates depend on source and transport assumptions; declining concentration is not itself microbial consumption.
+**Citation limits / 引用边界**: Sampling emphasized near-bottom water. The dye footprint is a transport scenario, not an observed methane plume at 87 km or a measure of air–sea methane flux.
 
-羽流及区域排放估计依赖源与输运假设；浓度降低本身不等于微生物消耗。
+采样侧重近底层水；染料示踪范围代表一种输运情景，并非在 87 千米处实测到甲烷羽流，也不能量化海气甲烷通量。
 
 **Discussion use / 讨论用途**: Use to distinguish dilution and advection from biological methane removal in SCS water-column gradients.
 
 用于区分南海水体梯度中的稀释、平流与生物甲烷去除。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Publisher-deposited Abstract in DOI metadata: observations and Gerris/ROMS outcomes.
+Evidence locator / 证据位置：§§2.2–2.4; §§3.1 and 3.3.1; Figs. 2 and 7; Supplementary Table S1.
 
-DOI 出版信息中提交的摘要：观测与 Gerris／ROMS 结果。
+第 2.2–2.4 节、第 3.1 和 3.3.1 节；图 2、7；补充表 S1。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1354388) · `src:gcs-hikurangi-plume-dilution` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1354388/full) · `src:gcs-hikurangi-plume-dilution` · Regional comparison / 区域比较
 
 ## Editorial: Natural methane emissions in a changing arctic – implications for climate and environment
 
@@ -3334,35 +3406,71 @@ Evidence locator / 证据位置：Materials and methods §§3.1–3.3; Results �
 
 Rasmussen, T. L., & Nielsen, T. (2024). Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin. *Frontiers in Earth Science, 12*, Article 1356341. https://doi.org/10.3389/feart.2024.1356341
 
-**Study scope / 研究范围**: Vestnesa Ridge off northwest Svalbard, including methane-seep sites.
+**Study scope / 研究范围**: Vestnesa Ridge northwest of Svalbard, including eastern active pockmarks, western weakly active or inactive pockmarks, and non-seep comparison sites.
 
-斯瓦尔巴西北外海 Vestnesa 海脊，包括甲烷冷泉站。
+斯瓦尔巴西北外海 Vestnesa 海脊，包括东部活跃麻坑、西部弱活动或不活动麻坑，以及非渗漏对照站位。
 
-**Design / 研究设计**: Forty-three sediment cores and 1,430 km of shallow seismic lines spanning about the last 130,000 years.
+**Design / 研究设计**: Integrated 43 sediment cores and 1,430 km of shallow seismic profiles; compared foraminiferal carbon-isotope records from seep and non-seep settings.
 
-43 根沉积物岩芯和 1,430 km 浅层地震测线，覆盖约最近 13 万年。
+整合 43 根沉积物岩芯和 1,430 千米浅地震剖面，并比较渗漏区与非渗漏区的有孔虫碳同位素记录。
 
-**Finding / 发现**: Seepage decreased at about 10–9 ka as fine Holocene mud accumulated. It was low to moderate in Heinrich stadial 1 and the Younger Dryas, and highest in the Bølling–Allerød and early Holocene.
+**Finding / 发现**: Eastern and western pockmark cores showed recurrent negative δ¹³C excursions, including in a laminated horizon dated to about 15 ka. The authors infer weaker seepage at western sites around 10–9 ka.
 
-全新世细泥堆积后，渗漏在约 10–9 ka 减弱。海因里希冰阶 1 和新仙女木期为低到中等，博令–阿勒罗德期和早全新世最高。
+东、西部麻坑岩芯均记录到反复的 δ¹³C 负偏移，其中一次位于约 1.5 万年前的纹层。作者推断西部站位的渗漏在约 1.0–0.9 万年前减弱。
 
-**Citation limits / 引用边界**: The timing is tied to this ridge's sedimentation. It does not replace tectonic control or give a present-day flux.
+**Citation limits / 引用边界**: Shell coatings and variable preservation affect the isotopic proxy; these records reconstruct episodes of seep influence, not a continuous methane discharge or a universally causal warming response.
 
-时间序列与该海脊的沉积作用相联系，不能替代构造控制，也不给出现今通量。
+壳体表面的自生碳酸盐包覆及保存差异会影响同位素代用指标；该记录用于重建渗漏影响事件，不能给出连续甲烷排放量，也不能证明变暖必然引起渗漏。
 
 **Discussion use / 讨论用途**: Pair glacial–interglacial sedimentation with tectonic explanations of Vestnesa seepage.
 
 把冰期–间冰期沉积与 Vestnesa 渗漏的构造解释放在一起。
 
-Sampling time / 采样时间：Most detail for the last 60,000 years; record extends about 130,000 years. 最近 6 万年的细节最多；记录延伸约 13 万年。
+Sampling time / 采样时间：Multiple expeditions; reconstruction extends to about 130,000 years ago, with the best resolved isotope excursions during the last deglaciation. 资料来自多个航次；重建最早追溯到约 13 万年前。同位素异常在末次冰消期的记录最清晰。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：§§2.1–2.2, 4.2.2; Figs. 4–5 and 9; Supplementary Figs. S3–S4 and Table S1.
 
-摘要：研究设计与主要发现。
+第 2.1–2.2 和 4.2.2 节；图 4–5、9；补充图 S3–S4 和表 S1。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1356341) · `src:gcs-vestnesa-glacial-seepage` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1356341/full) · `src:gcs-vestnesa-glacial-seepage` · Regional comparison / 区域比较
+
+## Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps
+
+美国大西洋中部陆坡冷泉带底层海洋热浪
+
+Wu, T., & He, R. (2024). Gulf stream mesoscale variabilities drive bottom marine heatwaves in northwest Atlantic continental margin methane seeps. *Communications Earth & Environment, 5*(1), Article 574. https://doi.org/10.1038/s43247-024-01742-8
+
+**Study scope / 研究范围**: Mid-Atlantic Bight upper slope, 150–1,000 m isobaths, with wider Northwest Atlantic circulation context.
+
+大西洋中部湾陆坡上部水深 150—1,000 米，结合西北大西洋大范围环流背景。
+
+**Design / 研究设计**: Identified bottom-temperature events and examined circulation drivers and possible shifts in modeled hydrate stability.
+
+识别底温极端事件，并分析环流驱动与模拟水合物稳定带可能的位移。
+
+**Finding / 发现**: Reanalysis identified about two bottom heatwaves per year in the study area. Average events lasted 13.9 days and had an intensity of 0.98 °C.
+
+重分析识别研究区平均每年约两次底层热浪；事件平均持续 13.9 天，强度为 0.98 °C。
+
+**Citation limits / 引用边界**: Regional reanalysis and inferred hydrate stability are not direct measurements of sediment warming, methane emission or community responses.
+
+区域重分析及反演的水合物稳定性，不是沉积物增温、甲烷排放或群落响应的实测。
+
+**Discussion use / 讨论用途**: Use to contextualize time-varying bottom-water temperature at seep-depth sampling stations.
+
+可用于说明冷泉水深采样站位的底层水温具有时间变化。
+
+Sampling time / 采样时间：Daily reanalysis fields, January 1993–December 2022. 1993 年 1 月至 2022 年 12 月逐日重分析场。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Methods, Northwest Atlantic Ocean reanalysis and Marine heatwaves; Results, Bottom marine heatwaves, Figure 1 and Supplementary Figure 1.
+
+方法：西北大西洋重分析及海洋热浪；结果：海底海洋热浪，图 1 和补充图 1。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s43247-024-01742-8) · `src:fl-mid-atlantic-seep-slope-bottom-heatwaves` · Regional comparison / 区域比较
 
 ## Hydroxylated GDGTs-0 in marine methane seep environments: A putative indicator for archaeal methanogenesis
 
@@ -3618,33 +3726,35 @@ Evidence locator / 证据位置：Materials and Methods, Sampling site descripti
 
 Himmler, T., Wagner, D., Sahy, D., Vadakkepuliyambatta, S., Chand, S., Martma, T., Kirsimäe, K., Mattingsdal, R., Panieri, G., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2024). Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by u–th dating of seep carbonates. *Frontiers in Earth Science, 12*, Article 1355621. https://doi.org/10.3389/feart.2024.1355621
 
-**Study scope / 研究范围**: Three active seeps at 156–383 m: Storfjordrenna, Storbanken High and Loppa High.
+**Study scope / 研究范围**: ROV-recovered seep carbonates from Storfjordrenna, Storbanken High, and Loppa High at roughly 156–383 m water depth.
 
-三处活跃冷泉，水深 156–383 m：Storfjordrenna、Storbanken 高地和 Loppa 高地。
+利用遥控潜水器在 Storfjordrenna、Storbanken 高地和 Loppa 高地约 156–383 米水深采集的冷泉碳酸盐。
 
-**Design / 研究设计**: ROV sampling and uranium–thorium dating of seep carbonates.
+**Design / 研究设计**: Combined mineralogy and stable isotope measurements with U–Th dating on 55 microdrilled subsamples; four low-quality measurements were excluded and coral dates were treated separately.
 
-ROV 采集冷泉碳酸盐并做铀–钍定年。
+将矿物学和稳定同位素测量与 55 个微钻子样的铀–钍定年结合；排除四个质量较低的测值，并将珊瑚年龄单列。
 
-**Finding / 发现**: U–Th dates from 13.5 to 1.2 ka show episodic carbonate formation from the late Pleistocene through the Holocene. Storfjordrenna hydrate-related carbonate formed between about 6 and 1.2 ka.
+**Finding / 发现**: Storfjordrenna seep cements dated from 6.3 ± 2.3 to 1.2 ± 0.1 ka; Loppa High cements ranged from 13.4 ± 0.7 to 4.1 ± 1.3 ka. Storbanken High yielded both late Pleistocene and mid-Holocene ages.
 
-铀钍年龄为 13.5 至 1.2 ka，显示晚更新世到全新世的幕式碳酸盐形成。Storfjordrenna 与水合物相关的碳酸盐形成于约 6 至 1.2 ka。
+Storfjordrenna 冷泉胶结物年龄为 6.3 ± 2.3 至 1.2 ± 0.1 千年前；Loppa 高地为 13.4 ± 0.7 至 4.1 ± 1.3 千年前；Storbanken 高地样品既有晚更新世年龄，也有全新世中期年龄。
 
-**Citation limits / 引用边界**: Carbonate ages date precipitation at three seeps. They do not measure how much methane reached the atmosphere.
+**Citation limits / 引用边界**: U–Th ages date sampled carbonate growth. They do not resolve continuous seep flux or prove that seepage stopped whenever the record lacks a dated cement.
 
-碳酸盐年龄给出的是三处冷泉的沉淀时间，不能测量有多少甲烷进入大气。
+铀–钍年龄测定的是所采样碳酸盐的生长时间，不能解析连续渗漏通量，也不能因某段时期缺少已定年的胶结物而认定渗漏停止。
 
 **Discussion use / 讨论用途**: Use for protracted post-glacial Barents seepage beside other seep-history records.
 
 与其他渗漏历史记录一起，用于巴伦支海冰后期持续渗漏。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：Four expeditions in 2016 and 2018; the dated cements archive late Pleistocene and Holocene precipitation. 样品来自 2016 年和 2018 年的四个航次；定年的胶结物记录了晚更新世至全新世的碳酸盐沉淀。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：§§2.2–2.3 and 3.1–3.2; Table 1 and Fig. 4; Supplementary Figs. S1–S6.
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1355621) · `src:gcs-barents-carbonate-uth-ages` · Regional comparison / 区域比较
+第 2.2–2.3 和 3.1–3.2 节；表 1、图 4；补充图 S1–S6。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1355621/full) · `src:gcs-barents-carbonate-uth-ages` · Regional comparison / 区域比较
 
 ## Sulfur cycling likely obscures dynamic biologically‐driven iron redox cycling in contemporary methane seep environments
 
@@ -4506,33 +4616,35 @@ Evidence locator / 证据位置：Methods §§2.1, 2.4–2.5; Results §§3.3.2�
 
 Chen, Y., Xu, C., Wu, N., Sun, Z., Liu, C., Zhen, Y., Xin, Y., Zhang, X., Geng, W., Cao, H., Zhai, B., Li, J., Qin, S., & Zhou, Y. (2022). Diversity of anaerobic methane oxidizers in the cold seep sediments of the Okinawa Trough. *Frontiers in Microbiology, 13*, Article 819187. https://doi.org/10.3389/fmicb.2022.819187
 
-**Study scope / 研究范围**: Active mid-Okinawa Trough cold-seep sediments.
+**Study scope / 研究范围**: Depth series from one 1.45 m sediment core, GC2020-02, at an active mid-Okinawa Trough seep, in 956 m water depth.
 
-冲绳海槽中部活跃冷泉沉积物。
+冲绳海槽中部活跃冷泉区一根长 1.45 米的沉积岩芯（GC2020-02）垂向样品；站位水深 956 米。
 
-**Design / 研究设计**: Profile 16S/mcrA diversity and abundance with porewater iron and sediment chemistry.
+**Design / 研究设计**: Compared depth-resolved 16S and methane-metabolism markers with porewater methane, sulfate, sulfide, and dissolved iron.
 
-分析 16S／mcrA 多样性与丰度，并结合孔隙水铁及沉积物化学。
+将按深度分析的 16S 及甲烷代谢标记与孔隙水甲烷、硫酸盐、硫化物及溶解铁相比较。
 
-**Finding / 发现**: ANME clades were vertically stratified and ANME-1a/mcrA patterns correlated with dissolved iron.
+**Finding / 发现**: ANME-3 characterized shallower samples, whereas ANME-1 was more abundant near and below the inferred sulfate–methane transition. In the reported ordination, dissolved Fe²⁺ and sulfate accounted for 25.5% and 16.0% of variation in the selected archaeal community data, respectively.
 
-ANME 支系垂向分层，ANME-1a／mcrA 模式与溶解铁相关。
+ANME-3 主要见于较浅层样品，ANME-1 在推定的硫酸盐–甲烷过渡带附近及下方更丰富。文中排序分析显示，溶解 Fe²⁺ 和硫酸盐分别解释所选古菌群落数据变异的 25.5% 和 16.0%。
 
-**Citation limits / 引用边界**: Iron correlations do not experimentally establish iron-dependent methane oxidation or its flux contribution.
+**Citation limits / 引用边界**: Depth intervals are from one core, not independent seeps. Marker abundances and iron associations do not directly demonstrate or measure iron-coupled anaerobic methane oxidation.
 
-铁相关性未通过实验确定铁依赖甲烷氧化或其通量贡献。
+各深度样品来自同一根岩芯，不能视为独立冷泉。标记基因丰度及与铁的关联既不能直接证明铁耦合厌氧甲烷氧化，也不能量化其速率。
 
 **Discussion use / 讨论用途**: Compare iron-associated ANME patterns while separating candidate Fe-AOM from direct rate evidence.
 
 比较铁相关 ANME 模式，并区分候选 Fe-AOM 与直接速率证据。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：R/V Haiyang Dizhi 9 expedition, August–September 2020. 2020 年 8–9 月海洋地质九号航次。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods: Sample collection and geochemical analyses; Results: composition and environmental drivers; Figs. 2, 4, and 7–8.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/35495656) · `src:gcs-okinawa-anme-iron-gradients` · Regional comparison / 区域比较
+方法：样品采集与地球化学分析；结果：群落组成与环境驱动；图 2、4、7–8。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.819187/full) · `src:gcs-okinawa-anme-iron-gradients` · Regional comparison / 区域比较
 
 ## Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life
 

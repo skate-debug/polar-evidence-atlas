@@ -12,6 +12,14 @@
   const sourceScopes = source => source.geographic_scopes || source.poles || [];
   const fullTextLevels = new Set(["full_text_extracts", "publisher_full_text_extracts"]);
   const isFullText = source => fullTextLevels.has(source.curation?.access_level);
+  const reviewKinds = ["all", "new", "upgraded"];
+  const reviewReleases = new Map((data.review_releases || []).map(release => {
+    const all = [...release.new, ...release.upgraded];
+    return [release.version, {...release, all, memberships: Object.fromEntries(
+      Object.entries({all, new: release.new, upgraded: release.upgraded}).map(([kind, items]) => [kind, new Set(items)])
+    )}];
+  }));
+  const validReviewKind = kind => reviewKinds.includes(kind) ? kind : "all";
   // Editorial entry points, not new scientific records. Titles, years and
   // access levels still come from the canonical profile on every rebuild.
   const plateSources = {
@@ -53,6 +61,9 @@
     conceptFocus: null,
     mode: "papers",
     fullText: false,
+    releaseFilter: null,
+    releaseVersion: reviewReleases.keys().next().value,
+    releaseKind: "all",
     paperLimit: PAPER_PAGE_SIZE,
     pinned: [],
     habitat: "ice",
@@ -64,6 +75,8 @@
 
   const ids = [
     "fieldPlate", "plateStudyMeta", "plateStudyLink", "seepLibraryPanel",
+    "updates", "reviewReleaseSelect", "reviewReleaseCounts", "reviewReleaseMeta", "reviewReleaseList",
+    "reviewReleaseStatus", "browseReviewRelease", "exportReviewRelease", "shareReviewRelease",
     "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
     "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
     "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount",
@@ -93,6 +106,7 @@
   const modeButtons = [...document.querySelectorAll("[data-desk-mode]")];
   const habitatButtons = [...document.querySelectorAll("[data-habitat-choice]")];
   const indexButtons = [...document.querySelectorAll("[data-index]")];
+  const reviewKindButtons = [...document.querySelectorAll("[data-review-kind]")];
   const systemPreference = window.matchMedia("(prefers-color-scheme: dark)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let globe;
@@ -216,6 +230,7 @@
 
   function setLanguage(language, {persist = true} = {}) {
     if (!["en", "zh-CN"].includes(language)) return;
+    els.toast.classList.remove("visible");
     root.dataset.language = language;
     root.lang = language;
     if (persist) {
@@ -229,6 +244,7 @@
     applyStaticTranslations();
     populateControls();
     renderStats();
+    renderReviewLog();
     globe?.localize();
     render();
     renderLibrary();
@@ -275,6 +291,9 @@
   }
 
   function populateControls() {
+    replaceOptions(els.reviewReleaseSelect, [...reviewReleases.values()].map(release => [
+      t("updates_meta", {version: release.version, date: viewDate(release.date)}), release.version,
+    ]));
     for (const [control, group, allKey] of [
       [els.collectionFilter, "collections", "all_collections"],
       [els.compartmentFilter, "compartments", "all_compartments"],
@@ -319,6 +338,8 @@
     const year = els.yearFilter.value;
     const evidence = els.evidenceFilter.value;
     return data.sources.filter(source => {
+      if (state.releaseFilter && !reviewReleases.get(state.releaseFilter.version)
+        .memberships[state.releaseFilter.kind].has(source.id)) return false;
       if (state.fullText && !isFullText(source)) return false;
       if (terms.length && !terms.every(term => sourceText(source).includes(term))) return false;
       if (domain && !source.domains.includes(domain)) return false;
@@ -357,6 +378,46 @@
       </button>`;
     }).join("");
     renderPlate();
+  }
+
+  const editionSources = (release, kind) => (release?.[kind] || []).map(id => sourceById.get(id));
+
+  function renderReviewLog() {
+    const release = reviewReleases.get(state.releaseVersion);
+    els.updates.hidden = !release;
+    document.querySelector('.site-nav a[href="#updates"]').hidden = !release;
+    if (!release) {
+      els.reviewStamp.removeAttribute("href");
+      return;
+    }
+    els.reviewReleaseSelect.value = release.version;
+    const kind = state.releaseKind;
+    const items = editionSources(release, kind).sort((a, b) => b.year - a.year || a.doi.localeCompare(b.doi));
+    els.reviewReleaseMeta.textContent = t("updates_meta", {version: release.version, date: viewDate(release.date)});
+    els.reviewReleaseCounts.innerHTML = ["new", "upgraded"].map(key =>
+      `<div><dt>${escapeHTML(t("updates_" + key))}</dt><dd>${number(release[key].length)}</dd></div>`).join("");
+    reviewKindButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.reviewKind === kind)));
+    const status = t("updates_status", {version: release.version, count: number(items.length), kind: t("updates_" + kind)});
+    if (els.reviewReleaseStatus.textContent !== status) els.reviewReleaseStatus.textContent = status;
+    // The preview stays compact; all papers remain available in the workbench.
+    const used = new Set();
+    const balanced = kind === "all" ? [
+      ...items.filter(source => release.memberships.new.has(source.id)).slice(0, 2),
+      ...items.filter(source => release.memberships.upgraded.has(source.id)).slice(0, 1),
+      ...items,
+    ].filter(source => { if (used.has(source.id)) return false; used.add(source.id); return true; }) : items;
+    els.reviewReleaseList.innerHTML = balanced.length ? balanced.slice(0, 3).map(source => {
+      const change = release.memberships.new.has(source.id) ? "new" : "upgraded";
+      const href = "?" + new URLSearchParams({source: source.id, lang: root.lang}) + "#paperPanel";
+      return `<li><a href="${escapeHTML(href)}" class="release-paper">
+        <div class="release-paper-meta"><span class="release-badge" data-change="${change}">${escapeHTML(t("updates_" + change + "_tag"))}</span>
+        <span>${escapeHTML(source.bibliographic.journal || source.bibliographic.author_short)} · ${source.year}</span></div>
+        <strong>${escapeHTML(sourceTitle(source))}</strong><span class="release-arrow" aria-hidden="true">↗</span></a></li>`;
+    }).join("") : `<li class="release-empty">${escapeHTML(t("updates_empty"))}</li>`;
+    els.browseReviewRelease.textContent = t("updates_browse", {count: number(items.length)});
+    els.browseReviewRelease.disabled = !items.length;
+    els.shareReviewRelease.disabled = !items.length;
+    els.exportReviewRelease.disabled = !items.length || items.some(source => !source.bibliographic.apa);
   }
 
   function renderPlate() {
@@ -455,6 +516,9 @@
     if (els.yearFilter.value) filters.push({kind: "year", label: els.yearFilter.value});
     if (els.evidenceFilter.value) filters.push({kind: "evidence", label: mappedLabel("evidence", els.evidenceFilter.value)});
     if (state.fullText) filters.push({kind: "full-text", label: t("full_text_only")});
+    if (state.releaseFilter) filters.push({kind: "release", label: t("updates_corpus", {
+      version: state.releaseFilter.version, kind: t("updates_" + state.releaseFilter.kind),
+    })});
     if (state.conceptFocus) filters.push({kind: "concept", label: labelFor(state.conceptFocus)});
     els.activeFilterBar.hidden = filters.length === 0;
     els.activeFilterChips.innerHTML = filters.map(filter => `<button class="filter-chip" type="button" data-filter-kind="${filter.kind}" aria-label="${escapeHTML(t("remove_filter", {label: filter.label}))}">${escapeHTML(filter.label)}</button>`).join("");
@@ -470,6 +534,7 @@
       if (kind === "year") els.yearFilter.value = "";
       if (kind === "evidence") els.evidenceFilter.value = "";
       if (kind === "full-text") state.fullText = false;
+      if (kind === "release") { state.releaseFilter = null; clearReleaseURL(); }
       if (kind === "concept") state.conceptFocus = null;
       state.selectedSource = null;
       state.paperLimit = PAPER_PAGE_SIZE;
@@ -906,8 +971,39 @@
     url.search = "";
     url.searchParams.set(key, value);
     url.searchParams.set("lang", root.dataset.language || "en");
-    url.hash = key === "compare" ? "comparePanel" : "paperPanel";
+    url.hash = key === "compare" ? "comparePanel" : key === "batch" ? "explorer" : "paperPanel";
     return url.href;
+  }
+
+  function releaseLink(version, kind) {
+    const url = new URL(sharedLink("batch", version));
+    if (kind !== "all") url.searchParams.set("change", kind);
+    return url;
+  }
+
+  function clearReleaseURL() {
+    const url = new URL(location.href);
+    if (!url.searchParams.has("batch") && !url.searchParams.has("change")) return;
+    url.searchParams.delete("batch");
+    url.searchParams.delete("change");
+    history.replaceState(null, "", url);
+  }
+
+  function exportRelease() {
+    const release = reviewReleases.get(state.releaseVersion);
+    const papers = editionSources(release, state.releaseKind);
+    if (!papers.length || papers.some(source => !source.bibliographic.apa)) return;
+    const citations = papers.map(source => source.bibliographic.apa).sort((a, b) => a.localeCompare(b, "en"));
+    const header = t("updates_export_title", {version: release.version});
+    const scope = t("updates_status", {version: release.version, count: number(papers.length), kind: t("updates_" + state.releaseKind)});
+    const file = new Blob([`# ${header}\n\n${scope}\n\n${citations.join("\n\n")}\n`], {type: "text/markdown;charset=utf-8"});
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(file);
+    link.download = `atlas-${release.version}-${state.releaseKind}-apa7.md`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 2000);
   }
 
   const plainAPA = s => s.bibliographic.apa.replace(/\*([^*]+)\*/g, "$1");
@@ -940,7 +1036,8 @@
     els.paperPanel.hidden = state.mode !== "papers";
     els.graphPanel.hidden = state.mode !== "graph";
     els.comparePanel.hidden = state.mode !== "compare";
-    els.fullTextFilter.setAttribute("aria-pressed", String(state.fullText));
+    els.fullTextFilter.setAttribute("aria-pressed", String(state.fullText || Boolean(state.releaseFilter)));
+    els.fullTextFilter.disabled = Boolean(state.releaseFilter);
     els.compareCount.hidden = !state.pinned.length;
     els.compareCount.textContent = number(state.pinned.length);
     modeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.deskMode === state.mode)));
@@ -957,6 +1054,8 @@
     state.selectedSource = null;
     state.conceptFocus = null;
     state.fullText = false;
+    state.releaseFilter = null;
+    clearReleaseURL();
     state.paperLimit = PAPER_PAGE_SIZE;
   }
 
@@ -1154,6 +1253,7 @@
   applyStaticTranslations();
   populateControls();
   renderStats();
+  renderReviewLog();
   globe = window.mountAtlasGlobe({
     mask: data.land_mask, translate: t,
     countFor: view => data.sources.filter(source => (!view.pole || sourceScopes(source).includes(view.pole))
@@ -1222,6 +1322,27 @@
   els.fullTextFilter.addEventListener("click", () => { state.fullText = !state.fullText; state.paperLimit = PAPER_PAGE_SIZE; render(); });
   els.curatedSort.addEventListener("change", () => { state.paperLimit = PAPER_PAGE_SIZE; render(); });
   [els.startFullText, els.metricFullText].forEach(b => b.addEventListener("click", e => { e.preventDefault(); openRegion({}, true); }));
+  els.reviewReleaseSelect.addEventListener("change", () => {
+    state.releaseVersion = els.reviewReleaseSelect.value;
+    state.releaseKind = "all";
+    renderReviewLog();
+  });
+  reviewKindButtons.forEach(button => button.addEventListener("click", () => {
+    state.releaseKind = button.dataset.reviewKind;
+    renderReviewLog();
+  }));
+  els.browseReviewRelease.addEventListener("click", () => {
+    if (!reviewReleases.has(state.releaseVersion)) return;
+    clearFilters();
+    state.releaseFilter = {version: state.releaseVersion, kind: state.releaseKind};
+    state.mode = "papers";
+    const url = releaseLink(state.releaseVersion, state.releaseKind);
+    history.replaceState(null, "", url.search + url.hash);
+    render();
+    jump(els.explorer, {focus: true});
+  });
+  els.shareReviewRelease.addEventListener("click", () => copyText(releaseLink(state.releaseVersion, state.releaseKind).href, t("link_copied")));
+  els.exportReviewRelease.addEventListener("click", exportRelease);
   els.coverageGrid.addEventListener("click", e => {
     const key = e.target.closest("[data-coverage]")?.dataset.coverage;
     if (coverageViews[key]) { globe.setView(key); openRegion(coverageViews[key]); }
@@ -1314,6 +1435,13 @@
 
   const startupParameters = new URLSearchParams(location.search);
   const startupSource = startupParameters.get("source");
+  const startupBatch = startupParameters.get("batch");
+  if (!startupSource && reviewReleases.has(startupBatch)) {
+    state.releaseVersion = startupBatch;
+    state.releaseKind = validReviewKind(startupParameters.get("change"));
+    state.releaseFilter = {version: startupBatch, kind: state.releaseKind};
+    renderReviewLog();
+  }
   state.fullText = !startupSource && startupParameters.get("review") === "full-text";
   let pins = [];
   try { pins = JSON.parse(localStorage.getItem(comparisonKey) || "[]"); } catch (_) {}
@@ -1339,7 +1467,7 @@
   const sharedPanel = state.selectedSource ? els.paperPanel : state.mode === "compare" ? els.comparePanel : null;
   const destination = sharedPanel && (!anchor || anchor === els.explorer) ? sharedPanel
     : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
-      : (els.collectionFilter.value || els.poleFilter.value || state.fullText) ? els.explorer : null);
+      : (els.collectionFilter.value || els.poleFilter.value || state.fullText || state.releaseFilter) ? els.explorer : null);
   if (destination) {
     // Older share links end in #explorer. Let the native fragment and the final
     // scroll agree so a late fragment jump cannot leave a phone at the filter rail.

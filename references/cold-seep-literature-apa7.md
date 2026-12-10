@@ -2,7 +2,7 @@
 
 Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-09.
 
-356 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 356 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+357 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 357 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 
@@ -421,6 +421,8 @@ Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional 
 Shen, W., Wang, D., Li, J., Liu, Y., Wang, Y., Yang, X., Peng, X., Xie, B., Su, L., Wei, Z., He, Q., Wang, Z., Feng, K., Du, W., & Deng, Y. (2025). Developing a microfluidic‐based epicpcr reveals diverse potential hosts of the *mcrA* gene in marine cold seep. *mLife, 4*(1), 70–82. https://doi.org/10.1002/mlf2.12159
 
 Shi, Y., Yao, G., Zhang, H., Jia, H., Xiong, P., & He, M. (2022). Proteome and transcriptome analysis of gonads reveals intersex in *Gigantidas haimaensis*. *BMC Genomics, 23*(1), Article 174. https://doi.org/10.1186/s12864-022-08407-w
+
+Song, Q., Wang, J., Algeo, T. J., Xu, L., Chen, C., Wang, Z., Cheng, C., Geng, K., & Li, Q. (2026). Ni and mo enrichment mechanisms in framboidal pyrite during methane-release events (baiyun sag, South China Sea). *Frontiers in Marine Science, 13*, Article 1771442. https://doi.org/10.3389/fmars.2026.1771442
 
 Staudigel, P., Feng, D., Peckmann, J., Bernecker, M., Davies, A., Tagliavento, M., & Fiebig, J. (2024). Resolving and correcting for kinetic biases on methane seep paleotemperature using carbonate ∆ 47 /∆ 48 analysis. *Science Advances, 10*(22), Article eadn0155. https://doi.org/10.1126/sciadv.adn0155
 

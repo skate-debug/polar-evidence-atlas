@@ -3787,6 +3787,32 @@
       "comparison_role": "regional_comparison"
     },
     {
+      "doi": "10.1038/s41598-026-65165-5",
+      "candidate_id": "global-seep-candidate:10-1038-s41598-026-65165-5",
+      "source_id": "src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-026-65165-5",
+      "locator": "Materials and methods, Sample collection and experimental design; Result and discussion, Overall taxonomic distribution, Figures 5–6.",
+      "reason": "Use as a terrestrial saline mud-volcano analogue and to distinguish lake-surface communities from deep methanotrophic assemblages.",
+      "reason_zh": "可作陆地盐水泥火山类比，并将浅水湖泊群落与深部甲烷氧化群落区分。",
+      "compartments": [
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "caspian"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1038/s43247-024-01483-8",
       "candidate_id": "global-seep-candidate:10-1038-s43247-024-01483-8",
       "source_id": "src:gcs-north-sea-tides-seasonality",
@@ -3814,6 +3840,34 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": "4171d6b53aa07c920db6377c9b29b284f31befe5a4759b67a8ea19e446c9ccc5"
+    },
+    {
+      "doi": "10.1038/s43247-024-01742-8",
+      "candidate_id": "global-seep-candidate:10-1038-s43247-024-01742-8",
+      "source_id": "src:fl-mid-atlantic-seep-slope-bottom-heatwaves",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-024-01742-8",
+      "locator": "Methods, Northwest Atlantic Ocean reanalysis and Marine heatwaves; Results, Bottom marine heatwaves, Figure 1 and Supplementary Figure 1.",
+      "reason": "Use to contextualize time-varying bottom-water temperature at seep-depth sampling stations.",
+      "reason_zh": "可用于说明冷泉水深采样站位的底层水温具有时间变化。",
+      "compartments": [
+        "bottom-water",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "disturbance"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s43247-025-03027-0",
@@ -7341,15 +7395,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2024-1354388",
       "source_id": "src:gcs-hikurangi-plume-dilution",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2024.1354388",
-      "locator": "Publisher-deposited Abstract in DOI metadata: observations and Gerris/ROMS outcomes.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1354388/full",
+      "locator": "§§2.2–2.4; §§3.1 and 3.3.1; Figs. 2 and 7; Supplementary Table S1.",
       "reason": "Use to distinguish dilution and advection from biological methane removal in SCS water-column gradients.",
       "reason_zh": "用于区分南海水体梯度中的稀释、平流与生物甲烷去除。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "water-column",
         "bottom-water"
@@ -7363,22 +7417,22 @@
         "hikurangi"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "8f80dd69684bb4457fea0765a7d2201eb817d80f7011134bd62d657c342e27b0"
     },
     {
       "doi": "10.3389/feart.2024.1355621",
       "candidate_id": "global-seep-candidate:10-3389-feart-2024-1355621",
       "source_id": "src:gcs-barents-carbonate-uth-ages",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2024.1355621",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1355621/full",
+      "locator": "§§2.2–2.3 and 3.1–3.2; Table 1 and Fig. 4; Supplementary Figs. S1–S6.",
       "reason": "Use for protracted post-glacial Barents seepage beside other seep-history records.",
       "reason_zh": "与其他渗漏历史记录一起，用于巴伦支海冰后期持续渗漏。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "carbonate"
       ],
@@ -7397,15 +7451,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2024-1356341",
       "source_id": "src:gcs-vestnesa-glacial-seepage",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2024.1356341",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1356341/full",
+      "locator": "§§2.1–2.2, 4.2.2; Figs. 4–5 and 9; Supplementary Figs. S3–S4 and Table S1.",
       "reason": "Pair glacial–interglacial sedimentation with tectonic explanations of Vestnesa seepage.",
       "reason_zh": "把冰期–间冰期沉积与 Vestnesa 渗漏的构造解释放在一起。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -7965,15 +8019,15 @@
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2022-819187",
       "source_id": "src:gcs-okinawa-anme-iron-gradients",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/35495656",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.819187/full",
+      "locator": "Methods: Sample collection and geochemical analyses; Results: composition and environmental drivers; Figs. 2, 4, and 7–8.",
       "reason": "Compare iron-associated ANME patterns while separating candidate Fe-AOM from direct rate evidence.",
       "reason_zh": "比较铁相关 ANME 模式，并区分候选 Fe-AOM 与直接速率证据。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -7986,7 +8040,7 @@
         "japan-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "9ab9b3ee93e980deded8b80b146ba1af3ad88deb521a1d2f7154203f15e320b0"
     },
     {
       "doi": "10.3389/fmicb.2022.831828",
@@ -8196,6 +8250,33 @@
       ],
       "next_action": "Use the located findings within the stated study scope.",
       "comparison_role": "contextual_habitat"
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1892847",
+      "candidate_id": "global-seep-candidate:10-3389-fmicb-2026-1892847",
+      "source_id": "src:fl-bulganak-mud-volcano-fluids-depth-community",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1892847/full",
+      "locator": "Materials and methods, Characterization of sampling sites and Metagenome sequencing; Results and discussion, 16S community structure and MAGs, Tables 1 and 4.",
+      "reason": "Cite as a geological and microbial analogue for seep fluids, while treating mud fluids separately from marine bottom water or sediment.",
+      "reason_zh": "用作冷泉流体的地质及微生物类比，讨论时区分泥浆流体与海洋近底水和沉积物。",
+      "compartments": [
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane"
+      ],
+      "sites": [
+        "black-sea"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fphys.2018.01456",

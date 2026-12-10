@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 528 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 531 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -346,6 +346,8 @@ Johansen, C., Macelloni, L., Natter, M., Silva, M., Woosley, M., Woolsey, A., Di
 
 Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere. *Communications Earth & Environment, 6*(1), Article 999. https://doi.org/10.1038/s43247-025-03027-0
 
+Kadnikov, V. V., Mardanov, A. V., Beletsky, A. V., & Ravin, N. V. (2026). Metagenomic insights into microbial communities of terrestrial mud volcanos: Functional diversity of subsurface archaea and bacteria. *Frontiers in Microbiology, 17*, Article 1892847. https://doi.org/10.3389/fmicb.2026.1892847
+
 Kaim, A., Hryniewicz, K., Little, C. T. S., & Nakrem, H. A. (2017). Gastropods from the late jurassic–early cretaceous seep deposits in Spitsbergen, Svalbard. *Zootaxa, 4329*(4), 351–374. https://doi.org/10.11646/zootaxa.4329.4.3
 
 Kalenitchenko, D., Péru, E., Contreira Pereira, L., Petetin, C., Galand, P. E., & Le Bris, N. (2018). The early conversion of deep-sea wood falls into chemosynthetic hotspots revealed by in situ monitoring. *Scientific Reports, 8*(1), Article 907. https://doi.org/10.1038/s41598-017-17463-2
@@ -569,6 +571,8 @@ Mishra, A. K., Santos, R., & Hall-Spencer, J. M. (2018). *Elevated trace element
 Miyajima, Y., Aoyagi, T., Yoshioka, H., Hori, T., Takahashi, H. A., Tanaka, M., Tsukasaki, A., Goto, S., & Suzumura, M. (2024). Impact of concurrent aerobic–anaerobic methanotrophy on methane emission from marine sediments in gas hydrate area. *Environmental Science & Technology, 58*(11), 4979–4988. https://doi.org/10.1021/acs.est.3c09484
 
 Mizuno, K., Nomaki, H., Chen, C., & Seike, K. (2022). Deep-sea infauna with calcified exoskeletons imaged in situ using a new 3D acoustic coring system (a-core-2000). *Scientific Reports, 12*(1), Article 12101. https://doi.org/10.1038/s41598-022-16356-3
+
+Mobashery, A., Ranjbaran, M., Safarpour, A., Karan, R., Yavari-Bafghi, M., & Amoozegar, M. A. (2026). Seasonal prokaryotic community and geochemical dynamics of an extreme environment: The naftlije mud volcano, iran. *Scientific Reports, 16*(1), Article 39525. https://doi.org/10.1038/s41598-026-65165-5
 
 Mohadjer, S., Aune, V., Oddone, D., Panieri, G., & Bertolotto Bianc, G. (2023). 冷泉之行. *Septentrio Educational*(2), 41–55. https://doi.org/10.7557/8.7220
 
@@ -923,6 +927,8 @@ Wieman, S. T., & Guo, W. (2026). Global high rates of anaerobic methane oxidatio
 Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
 
 Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+
+Wu, T., & He, R. (2024). Gulf stream mesoscale variabilities drive bottom marine heatwaves in northwest Atlantic continental margin methane seeps. *Communications Earth & Environment, 5*(1), Article 574. https://doi.org/10.1038/s43247-024-01742-8
 
 Wu, W., Zheng, L., Holmstrand, H., Tarbier, B., Wild, B., Shakhova, N., Kosmach, D., Semiletov, I., Brüchert, V., Xu, Y., & Gustafsson, Ö. (2026). Intensive methane seep region on the outer East Siberian Arctic shelf shows biomarker evidence for aerobic oxidation of methane. *Organic Geochemistry, 215*, Article 105171. https://doi.org/10.1016/j.orggeochem.2026.105171
 

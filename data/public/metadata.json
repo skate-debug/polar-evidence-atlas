@@ -58282,6 +58282,149 @@
       "relation": {},
       "article-number": "24593"
     },
+    "10.1038/s41598-026-65165-5": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                3
+              ]
+            ],
+            "date-time": "2026-08-03T00:00:00Z",
+            "timestamp": 1785715200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2026-11-24T00:00:00Z",
+            "timestamp": 1795478400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 113,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41598-026-65165-5",
+      "type": "journal-article",
+      "title": "Seasonal prokaryotic community and geochemical dynamics of an extreme environment: the Naftlije Mud Volcano, Iran",
+      "volume": "16",
+      "author": [
+        {
+          "given": "Amirreza",
+          "family": "Mobashery",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Mohsen",
+          "family": "Ranjbaran",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Atefeh",
+          "family": "Safarpour",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ram",
+          "family": "Karan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Maryam",
+          "family": "Yavari-Bafghi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Mohammad Ali",
+          "family": "Amoozegar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "container-title": "Scientific Reports",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41598-026-65165-5",
+      "relation": {},
+      "article-number": "39525"
+    },
     "10.1038/s42003-024-05946-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -60478,6 +60621,101 @@
       "URL": "http://dx.doi.org/10.1038/s43247-024-01484-7",
       "relation": {},
       "article-number": "324"
+    },
+    "10.1038/s43247-024-01742-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1038/s43247-024-01742-8",
+      "type": "journal-article",
+      "title": "Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps",
+      "volume": "5",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9431-120X",
+          "authenticated-orcid": false,
+          "given": "Tianning",
+          "family": "Wu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6158-2292",
+          "authenticated-orcid": false,
+          "given": "Ruoying",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "container-title": "Communications Earth &amp; Environment",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s43247-024-01742-8",
+      "relation": {},
+      "article-number": "574"
     },
     "10.1038/s43247-024-01782-0": {
       "publisher": "Springer Science and Business Media LLC",
@@ -105395,6 +105633,199 @@
       },
       "article-number": "93"
     },
+    "10.1186/s40793-026-00959-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                10
+              ]
+            ],
+            "date-time": "2026-09-10T00:00:00Z",
+            "timestamp": 1788998400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                3
+              ]
+            ],
+            "date-time": "2026-12-03T00:00:00Z",
+            "timestamp": 1796256000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 84,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1186/s40793-026-00959-8",
+      "type": "journal-article",
+      "title": "Vegetation-driven shifts in soil microbial communities and predicted carbon-cycling potential across soil depths in High-Arctic islands",
+      "volume": "21",
+      "author": [
+        {
+          "given": "Jessica",
+          "family": "Cuartero",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Joel",
+          "family": "Rüthi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Melissa",
+          "family": "Dawes",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ivan",
+          "family": "Alekseev",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Vitalii",
+          "family": "Zemlianskii",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Vasiliy",
+          "family": "Povazhnyi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Beat",
+          "family": "Stierli",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ksenia",
+          "family": "Ermokhina",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Gabriela",
+          "family": "Schaepman-Strub",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6391-3574",
+          "authenticated-orcid": false,
+          "given": "Beat",
+          "family": "Frey",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ]
+      },
+      "container-title": "Environmental Microbiome",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1186/s40793-026-00959-8",
+      "relation": {},
+      "article-number": "145"
+    },
     "10.1186/s40793-026-00968-7": {
       "publisher": "Springer Science and Business Media LLC",
       "license": [
@@ -112464,6 +112895,262 @@
         }
       ]
     },
+    "10.3389/fmars.2026.1771442": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                30
+              ]
+            ],
+            "date-time": "2026-01-30T00:00:00Z",
+            "timestamp": 1769731200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2026.1771442",
+      "type": "journal-article",
+      "title": "Ni and Mo enrichment mechanisms in framboidal pyrite during methane-release events (Baiyun Sag, South China Sea)",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Qiang",
+          "family": "Song",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiasheng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas J.",
+          "family": "Algeo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "Department of Geosciences, University of Cincinnati",
+              "place": [
+                "Cincinnati, OH, United States"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Oil and Gas Reservoir Geology and Exploitation, Chengdu University of Technology",
+              "place": [
+                "Chengdu, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Liyuan",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Can",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Geosciences, Yangtze University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhou",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cong",
+          "family": "Cheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Geosciences, Yangtze University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kunlong",
+          "family": "Geng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Qingdao Institute of Marine Geology",
+              "place": [
+                "Qingdao, Shandong, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2026.1771442",
+      "relation": {},
+      "article-number": "1771442"
+    },
     "10.3389/fmars.2026.1819754": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -112617,6 +113304,135 @@
       "URL": "https://doi.org/10.3389/fmars.2026.1819754",
       "relation": {},
       "article-number": "1819754"
+    },
+    "10.3389/fmars.2026.1844377": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                8
+              ]
+            ],
+            "date-time": "2026-10-08T00:00:00Z",
+            "timestamp": 1791417600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2026.1844377",
+      "type": "journal-article",
+      "title": [
+        "Effects of sea ice model characteristics on Arctic marine primary production"
+      ],
+      "volume": "13",
+      "author": [
+        {
+          "given": "Charlotte",
+          "family": "Walter",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Algarve",
+              "place": [
+                "Faro, Portugal"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Annette",
+          "family": "Samuelsen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Nansen Environmental and Remote Sensing Centre (NERSC) and Bjerknes Centre for Climate Research",
+              "place": [
+                "Bergen, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Heather",
+          "family": "Regan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Nansen Environmental and Remote Sensing Centre (NERSC) and Bjerknes Centre for Climate Research",
+              "place": [
+                "Bergen, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shuang",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Nansen Environmental and Remote Sensing Centre (NERSC) and Bjerknes Centre for Climate Research",
+              "place": [
+                "Bergen, Norway"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            8
+          ]
+        ]
+      },
+      "container-title": [
+        "Frontiers in Marine Science"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            8
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/fmars.2026.1844377",
+      "relation": {},
+      "article-number": "1844377"
     },
     "10.3389/fmars.2026.1870291": {
       "publisher": "Frontiers Media SA",
@@ -112810,6 +113626,136 @@
       "URL": "http://dx.doi.org/10.3389/fmars.2026.1870291",
       "relation": {},
       "article-number": "1870291"
+    },
+    "10.3389/fmars.2026.1875281": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                6
+              ]
+            ],
+            "date-time": "2026-10-06T00:00:00Z",
+            "timestamp": 1791244800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2026.1875281",
+      "type": "journal-article",
+      "title": "On the effectiveness of two universal metabarcoding primer pairs in amplifying Arctic gelatinous zooplankton DNA from tissue and environmental samples",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Ayla",
+          "family": "Murray",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "ARJEL, Benthic Ecology, Alfred Wegener Institute Helmholtz Centre for Polar and Marine Research",
+              "place": [
+                "Bremerhaven, Germany"
+              ]
+            },
+            {
+              "name": "FB2, BreMarE – Bremen Marine Ecology, Marine Zoology, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            },
+            {
+              "name": "Bioinformatics, IT & Databases, Leibniz-Institut DSMZ-Deutsche Sammlung von Mikroorganismen und Zellkulturen GmbH",
+              "place": [
+                "Braunschweig, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Annkathrin",
+          "family": "Dischereit",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ARJEL, Benthic Ecology, Alfred Wegener Institute Helmholtz Centre for Polar and Marine Research",
+              "place": [
+                "Bremerhaven, Germany"
+              ]
+            },
+            {
+              "name": "Section of Marine Living Resources, National Institute of Aquatic Resources, Technical University of Denmark",
+              "place": [
+                "Silkeborg, Denmark"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Charlotte",
+          "family": "Havermans",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ARJEL, Benthic Ecology, Alfred Wegener Institute Helmholtz Centre for Polar and Marine Research",
+              "place": [
+                "Bremerhaven, Germany"
+              ]
+            },
+            {
+              "name": "FB2, BreMarE – Bremen Marine Ecology, Marine Zoology, University of Bremen",
+              "place": [
+                "Bremen, Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            6
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            6
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2026.1875281",
+      "relation": {},
+      "article-number": "1875281"
     },
     "10.3389/fmars.2026.1900674": {
       "publisher": "Frontiers Media SA",
@@ -118427,6 +119373,131 @@
       },
       "article-number": "1877669"
     },
+    "10.3389/fmicb.2026.1892847": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                11
+              ]
+            ],
+            "date-time": "2026-08-11T00:00:00Z",
+            "timestamp": 1786406400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2026.1892847",
+      "type": "journal-article",
+      "title": "Metagenomic insights into microbial communities of terrestrial mud volcanos: functional diversity of subsurface archaea and bacteria",
+      "volume": "17",
+      "author": [
+        {
+          "given": "Vitaly V.",
+          "family": "Kadnikov",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey V.",
+          "family": "Mardanov",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexey V.",
+          "family": "Beletsky",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nikolai V.",
+          "family": "Ravin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            11
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            11
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2026.1892847",
+      "relation": {},
+      "article-number": "1892847"
+    },
     "10.3389/fmicb.2026.1921961": {
       "publisher": "Frontiers Media SA",
       "license": [
@@ -118821,6 +119892,146 @@
         ]
       },
       "article-number": "1992301"
+    },
+    "10.3390/bacteria5030049": {
+      "publisher": "MDPI AG",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                12
+              ]
+            ],
+            "date-time": "2026-08-12T00:00:00Z",
+            "timestamp": 1786492800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/bacteria5030049",
+      "type": "journal-article",
+      "page": "49",
+      "title": "Characterization of Bacterial Diversity in Antarctic Soils Using 16S rRNA Gene Amplicon Sequencing",
+      "volume": "5",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8431-4418",
+          "authenticated-orcid": false,
+          "given": "María Fernanda",
+          "family": "Pincay Cantos",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Carrera Ingeniería Ambiental (Laboratorio de Microbiología y Biotecnología Ambiental), Escuela Superior Politécnica Agropecuaria de Manabí Manuel Félix López, Calceta 130602, Ecuador"
+            },
+            {
+              "name": "Immunogenomics and Molecular Pathogenesis Group, UIC Zoonosis and Emergent Diseases ENZOEM, Department of Genetics, University of Córdoba, 14071 Cordoba, Spain"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6592-2231",
+          "authenticated-orcid": false,
+          "given": "Juan J.",
+          "family": "Garrido",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Immunogenomics and Molecular Pathogenesis Group, UIC Zoonosis and Emergent Diseases ENZOEM, Department of Genetics, University of Córdoba, 14071 Cordoba, Spain"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gabriela María",
+          "family": "Vergara-Grandes",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Carrera Ingeniería Ambiental (Laboratorio de Microbiología y Biotecnología Ambiental), Escuela Superior Politécnica Agropecuaria de Manabí Manuel Félix López, Calceta 130602, Ecuador"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7338-1559",
+          "authenticated-orcid": false,
+          "given": "José Miguel",
+          "family": "Giler-Molina",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Carrera Ingeniería Ambiental (Laboratorio de Microbiología y Biotecnología Ambiental), Escuela Superior Politécnica Agropecuaria de Manabí Manuel Félix López, Calceta 130602, Ecuador"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Angelo Geancarlos",
+          "family": "Traverso-Pincay",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Independent Researcher, Manta 130202, Ecuador"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            12
+          ]
+        ]
+      },
+      "container-title": "Bacteria",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            12
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/bacteria5030049",
+      "relation": {}
     },
     "10.3390/biology12091246": {
       "publisher": "MDPI AG",
@@ -126475,6 +127686,246 @@
       "URL": "https://doi.org/10.3390/microorganisms9112362",
       "relation": {}
     },
+    "10.3390/microplastics5040192": {
+      "publisher": "MDPI AG",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                29
+              ]
+            ],
+            "date-time": "2026-09-29T00:00:00Z",
+            "timestamp": 1790640000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                9,
+                29
+              ]
+            ],
+            "date-time": "2026-09-29T00:00:00Z",
+            "timestamp": 1790640000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/microplastics5040192",
+      "type": "journal-article",
+      "page": "192",
+      "title": "Early Microbial Colonization and Surface Oxidation of Plastics in Antarctic Coastal Waters: A Time-Series Study",
+      "volume": "5",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0003-5676-3330",
+          "authenticated-orcid": false,
+          "given": "Nathalie",
+          "family": "Bernard",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco"
+            },
+            {
+              "name": "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956, 6to Piso, Buenos Aires City 1113, Argentina"
+            },
+            {
+              "name": "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956, 6to Piso, Buenos Aires City 1113, Argentina"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6579-7071",
+          "authenticated-orcid": false,
+          "given": "João Paulo",
+          "family": "Felizardo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Geochemistry, Fluminense Federal University, Outeiro de São João Batista, s/n, Niterói 24020-141, RJ, Brazil"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0752-4774",
+          "authenticated-orcid": false,
+          "given": "Nazima",
+          "family": "Habibi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environment and Life Science Research Centre, Kuwait Institute for Scientific Research, Safat 13109, Kuwait"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2828-5194",
+          "authenticated-orcid": false,
+          "given": "Agostina",
+          "family": "Cammarata",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Instituto Antártico Argentino, 25 de Mayo 1147, San Martín 1650, Buenos Aires, Argentina"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4698-2225",
+          "authenticated-orcid": false,
+          "given": "Saif Ud",
+          "family": "Din",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Environment and Life Science Research Centre, Kuwait Institute for Scientific Research, Safat 13109, Kuwait"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Walter Patricio",
+          "family": "Mac Cormack",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956, 6to Piso, Buenos Aires City 1113, Argentina"
+            },
+            {
+              "name": "Instituto Antártico Argentino, 25 de Mayo 1147, San Martín 1650, Buenos Aires, Argentina"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3047-7016",
+          "authenticated-orcid": false,
+          "given": "Carlos",
+          "family": "Alonso Hernández",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marc",
+          "family": "Metian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "IAEA Marine Environment Laboratories, Department of Nuclear Sciences and Applications, International Atomic Energy Agency, 98000 Monaco, Monaco"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5604-772X",
+          "authenticated-orcid": false,
+          "given": "Lucas Adolfo Mauro",
+          "family": "Ruberto",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Cátedra de Biotecnología, Departamento de Microbiología, Inmunología y Biotecnología, Facultad de Farmacia y Bioquímica, Universidad de Buenos Aires, Junín 956, 6to Piso, Buenos Aires City 1113, Argentina"
+            },
+            {
+              "name": "Instituto de Nanobiotecnología (NANOBIOTEC), Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET), Universidad de Buenos Aires (UBA), Junín 956, 6to Piso, Buenos Aires City 1113, Argentina"
+            },
+            {
+              "name": "Instituto Antártico Argentino, 25 de Mayo 1147, San Martín 1650, Buenos Aires, Argentina"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ]
+      },
+      "container-title": "Microplastics",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/microplastics5040192",
+      "relation": {}
+    },
     "10.3390/min10030216": {
       "issue": "3",
       "DOI": "10.3390/min10030216",
@@ -132393,6 +133844,242 @@
             "id-type": "doi",
             "id": "10.18710/1FCVAE",
             "asserted-by": "subject"
+          }
+        ]
+      }
+    },
+    "10.5194/bg-23-3777-2026": {
+      "publisher": "Copernicus GmbH",
+      "issue": "11",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                6,
+                10
+              ]
+            ],
+            "date-time": "2026-06-10T00:00:00Z",
+            "timestamp": 1781049600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.5194/bg-23-3777-2026",
+      "type": "journal-article",
+      "page": "3777-3792",
+      "title": "Addition of brackish water to tundra soils does not inhibit methane production: implications for Arctic coastal methane production",
+      "volume": "23",
+      "author": [
+        {
+          "given": "Alexie",
+          "family": "Roy-Lafontaine",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/049jtt335",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Université du Québec à Rimouski (Rimouski, Canada)"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05wn3mp32",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Institut des sciences de la mer (Rimouski, Canada)"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/04sjchr03",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Université Laval (Québec, Canada)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Rebecca",
+          "family": "Lee",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4282-6615",
+          "authenticated-orcid": false,
+          "given": "Peter M. J.",
+          "family": "Douglas",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dustin",
+          "family": "Whalen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3588-8372",
+          "authenticated-orcid": false,
+          "given": "André",
+          "family": "Pellerin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05wn3mp32",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Institut des sciences de la mer (Rimouski, Canada)"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/049jtt335",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Université du Québec à Rimouski (Rimouski, Canada)"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/04qjh6n03",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Geotop (Montreal, Canada)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            10
+          ]
+        ]
+      },
+      "container-title": "Biogeosciences",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            10
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.5194/bg-23-3777-2026",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570",
+            "asserted-by": "object"
+          }
+        ],
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-RC1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-AC1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-RC2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-AC2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-RC1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-RC2",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-AC1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2025-2570-AC2",
+            "asserted-by": "object"
           }
         ]
       }

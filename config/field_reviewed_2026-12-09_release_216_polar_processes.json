@@ -1,0 +1,421 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1186/s40793-026-00959-8",
+      "slug": "arctic-century-island-soil-depths",
+      "title_zh": "Arctic Century 航次四岛土壤剖面的微生物群落",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1186/s40793-026-00959-8",
+      "type": [
+        "Vegetation contrast across four Arctic islands",
+        "四座北极岛屿的植被与土层对比"
+      ],
+      "scope": [
+        "Graham Bell, Komsomolets, October Revolution and Vize Islands; three pits per island across three depth intervals.",
+        "格雷厄姆贝尔、共青团员、十月革命和维泽岛；每岛三个土坑，分别采集三个土层。"
+      ],
+      "time": [
+        "Arctic Century expedition, Akademik Tryoshnikov, August 2021.",
+        "Arctic Century 科考，科学院院士特廖什尼科夫号，2021 年 8 月。"
+      ],
+      "design": [
+        "Compared soil chemistry, bacterial/archaeal and fungal marker profiles and gene copy numbers in vegetation-associated and unvegetated island soils.",
+        "比较有植被及无植被岛屿土壤的化学性质、细菌/古菌与真菌标记图谱及基因拷贝数。"
+      ],
+      "use": [
+        "Use to compare contrasting signals from fungal versus prokaryotic markers with soil depth in expedition collections.",
+        "可用于比较科考土样中真菌与原核标记随土层深度变化的不同信号。"
+      ],
+      "limit": [
+        "Vegetation was observed, not manipulated, and island identity covaries with vegetation. Marker counts and predicted traits do not measure rates of carbon turnover.",
+        "植被为观察变量而非操纵变量，并与岛屿身份共变；标记拷贝数及预测性状不代表碳周转速率。"
+      ],
+      "findings": [
+        {
+          "id": "depth-and-vegetation-marker-contrast",
+          "object": "habitat:polar-soil",
+          "evidence": "inferred",
+          "statement": [
+            "Fungal ITS copy numbers were higher in vegetated islands’ surface soils. Prokaryotic 16S copy numbers decreased below 0–2 cm on both island types but did not differ significantly by vegetation cover.",
+            "有植被岛屿表土的真菌 ITS 拷贝数较高；两类岛屿中原核 16S 拷贝数在 0—2 厘米以下下降，但植被覆盖效应不显著。"
+          ],
+          "basis": [
+            "Depth-stratified marker copy number comparisons from the same soil survey.",
+            "同一土壤调查中按深度分层对比标记基因拷贝数。"
+          ],
+          "locator": [
+            "Materials and methods, Study sites and soil sampling; Results, Higher SOM content and greater microbial biomass, Tables 1–2.",
+            "材料与方法：研究区与土壤采样；结果：较高有机质和微生物量，表 1—2。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/microplastics5040192",
+      "slug": "potter-cove-plastic-pellet-colonization",
+      "title_zh": "波特湾塑料表面微生物定殖的时间序列",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:king-george-island"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2673-8929/5/4/192",
+      "type": [
+        "Nearshore deployment and surface comparison",
+        "近岸布设与材料表面对比"
+      ],
+      "scope": [
+        "Potter Cove, King George Island, near Carlini Station; three types of virgin plastic exposed in near-surface seawater.",
+        "乔治王岛卡利尼站附近的波特湾；在近表层海水暴露三种原生塑料材料。"
+      ],
+      "time": [
+        "January–February 2024; retrievals at 7, 15, 21 and 31 days.",
+        "2024 年 1—2 月；第 7、15、21 和 31 天回收材料。"
+      ],
+      "design": [
+        "Compared 16S community profiles across times and materials and independently checked surface chemistry.",
+        "跨时间及材料比较 16S 群落图谱，并单独核查表面化学。"
+      ],
+      "use": [
+        "Cite for early time-linked colonization in a controlled Antarctic coastal deployment, not for complete plastic biodegradation.",
+        "用于论述南极近岸布放试验中早期定殖的时间变化，不用于证明塑料完全生物降解。"
+      ],
+      "limit": [
+        "One deployment system was retrieved per sampled time; time and individual deployment are not fully disentangled. Surface oxidation does not demonstrate polymer mineralization.",
+        "每个采样时点回收一个布放系统；时长与单套装置因素未完全分离。表面氧化不证明聚合物被矿化。"
+      ],
+      "findings": [
+        {
+          "id": "exposure-time-versus-polymer-type",
+          "object": "habitat:marine-water-column",
+          "evidence": "inferred",
+          "statement": [
+            "Weighted UniFrac profiles differed by exposure time in the reported test (R² = .437, p = .001). The polymer-type term was not significant (R² = .143, p = .649).",
+            "在所报告检验中，加权 UniFrac 图谱随暴露时间差异显著（R² = .437，p = .001）；聚合物种类项不显著（R² = .143，p = .649）。"
+          ],
+          "basis": [
+            "Comparison of three polymer communities across four field retrievals.",
+            "对比四次现场回收中的三种聚合物群落。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.6; Results §3, weighted UniFrac analysis and Figures 4–5 and S4.",
+            "方法第 2.1—2.6 节；结果第 3 节，加权 UniFrac 分析、图 4—5 及 S4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2026.1844377",
+      "slug": "chukchi-ice-model-light-bloom-sensitivity",
+      "title_zh": "楚科奇海初级生产对海冰透光模拟的敏感性",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1844377/full",
+      "type": [
+        "Coupled simulations of sea ice, light and productivity",
+        "海冰、光照与生产力耦合模拟"
+      ],
+      "scope": [
+        "Chukchi Sea region of a North Atlantic–Arctic coupled model.",
+        "北大西洋—北冰洋耦合模型中的楚科奇海区域。"
+      ],
+      "time": [
+        "Simulations ran 2007–2014, with primary comparisons in 2012 and 2013.",
+        "模拟 2007—2014 年，主要对比 2012 年和 2013 年。"
+      ],
+      "design": [
+        "Compared CICE with two neXtSIM configurations, including an alternative light treatment for young ice.",
+        "比较 CICE 与两种 neXtSIM 设置，其中一种采用新的年轻海冰透光方案。"
+      ],
+      "use": [
+        "Use for testing how process assumptions shift the interpretation of under-ice bloom timing and nutrient drawdown.",
+        "用于讨论过程假设如何改变对冰下藻华时间与营养盐消耗的判读。"
+      ],
+      "limit": [
+        "The productivity and onset estimates are model outputs, not measurements; the sensitivity test does not directly resolve specific algae or realized field photoacclimation.",
+        "生产力及起始时间为模拟输出，并非观测；敏感性对比不直接解析特定藻类或现场光适应。"
+      ],
+      "findings": [
+        {
+          "id": "ice-light-configuration-earlier-bloom",
+          "object": "driver:sea-ice-cover",
+          "evidence": "modeled",
+          "statement": [
+            "The neXtSIM configuration admitting light through young ice produced the earliest simulated bloom onset in both target years, but did not produce the largest summer productivity peaks.",
+            "允许光穿透年轻海冰的 neXtSIM 设置在两个对比年份的藻华起始均最早，但未产生最大的夏季生产力峰值。"
+          ],
+          "basis": [
+            "Contrasted spring onset and summer gross primary production across model configurations.",
+            "对比不同模拟设置中的春季藻华起始与夏季总初级生产力。"
+          ],
+          "locator": [
+            "Materials and methods §§2.1–2.3; Results §§3.1–3.3, Figures 4–5 and 8.",
+            "材料与方法第 2.1—2.3 节；结果第 3.1—3.3 节、图 4—5、图 8。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmars.2026.1875281",
+      "slug": "fram-gelatinous-zooplankton-marker-evaluation",
+      "title_zh": "弗拉姆海峡胶质浮游动物环境 DNA 的双标记比较",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:edna-metabarcoding"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1875281/full",
+      "type": [
+        "Field-derived mock community and barcode comparison",
+        "野外来源模拟群落及条形码比较"
+      ],
+      "scope": [
+        "Fram Strait HAUSGARTEN station HG-IX; net-caught cnidarians and ctenophores used for a defined mock community.",
+        "弗拉姆海峡 HAUSGARTEN 观测站 HG-IX；以网采刺胞动物和栉水母组成已知模拟群落。"
+      ],
+      "time": [
+        "Polarstern PS126 campaign; database coverage audited separately in 2025.",
+        "极星号 PS126 航次采样；2025 年另外复核数据库覆盖率。"
+      ],
+      "design": [
+        "Compared COI and 18S marker recovery for known specimens and the mock community and checked reference support.",
+        "对比 COI 和 18S 在已知标本及模拟群落中的检出率，并核查参考序列覆盖。"
+      ],
+      "use": [
+        "Use for interpreting why one eDNA marker can miss taxa that are present, while another detects them at coarser taxonomic resolution.",
+        "用于解释某个 eDNA 标记可能漏检实际存在的类群，而另一标记虽能检出但鉴定分辨率较低。"
+      ],
+      "limit": [
+        "The mock community was local and does not calibrate all Arctic taxa. Relative reads are not ambient abundance, and database gaps limit assignment.",
+        "模拟群落具有局地性，不能校准所有北极类群；读段相对丰度不等于环境丰度，参考数据库也限制归属。"
+      ],
+      "findings": [
+        {
+          "id": "coi-and-18s-complementary-recovery",
+          "object": "method:edna-metabarcoding",
+          "evidence": "reported",
+          "statement": [
+            "The COI mock-community analysis missed ctenophores, whereas 18S recovered them. Multiple close 18S reference matches limited some assignments to genus or family.",
+            "模拟群落分析中，COI 未检出栉水母，18S 则能检出；18S 参考序列可能存在多个近似匹配，部分归属只能到属或科。"
+          ],
+          "basis": [
+            "Mock-community detection and specimen barcode assignments against reference databases.",
+            "模拟群落检出与标本条形码的参考数据库匹配结果。"
+          ],
+          "locator": [
+            "Methods §§2.1–2.4; Results §§3.3–3.4, Figure 3 and Tables S6–S7.",
+            "方法第 2.1—2.4 节；结果第 3.3—3.4 节、图 3、补充表 S6—S7。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.5194/bg-23-3777-2026",
+      "slug": "tuktoyaktuk-coastal-soil-brackish-methane",
+      "title_zh": "图克托亚克图克海岸冻土土壤加半咸水后的甲烷产生",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://bg.copernicus.org/articles/23/3777/2026/",
+      "type": [
+        "Land-to-ocean soil and sediment incubation comparison",
+        "陆海断面土壤与沉积物培养对比"
+      ],
+      "scope": [
+        "Reindeer Point, Toker Point and the Tuktoyaktuk harbor area in the Canadian Arctic; inland, coastal and marine material.",
+        "加拿大北极图克托亚克图克附近的 Reindeer Point、Toker Point 及港区；包含内陆、海岸及海洋样本。"
+      ],
+      "time": [
+        "Field collections followed by months-long potential-rate incubations.",
+        "野外采样后进行历时数月的潜在速率培养。"
+      ],
+      "design": [
+        "Measured methane accumulation in brackish-water-amended anoxic incubations and compared potential across landforms and depths.",
+        "测定加半咸水的缺氧培养中甲烷积累，并跨地貌与深度比较潜力。"
+      ],
+      "use": [
+        "Cite for experimental persistence of methane production in sulfate-bearing brackish conditions, with production separated from net emission.",
+        "用于论述含硫酸盐的半咸水试验条件下仍可产甲烷，并将生成与净排放区分。"
+      ],
+      "limit": [
+        "This set of amended incubations does not establish a dose response against paired freshwater controls or a regional atmospheric flux. Oxidation and field transport are not included in the potential rates.",
+        "添加试验不确立与配对淡水对照相比的剂量响应，也不代表区域大气通量。潜在速率不含甲烷氧化及野外输运。"
+      ],
+      "processes": [
+        "process:methanogenesis"
+      ],
+      "findings": [
+        {
+          "id": "coastal-polygon-retained-methane-production",
+          "object": "process:methanogenesis",
+          "evidence": "reported",
+          "statement": [
+            "Methane production in amended samples ranged from undetectable to 415.4 ± 69.2 nmol cm⁻³ d⁻¹, with the maximum in shallow soil from one high-centered coastal polygon.",
+            "加半咸水样品的产甲烷速率由未检出至 415.4 ± 69.2 nmol cm⁻³ d⁻¹；最大值来自一个高中心海岸多边形地貌的浅层土壤。"
+          ],
+          "basis": [
+            "Potential rates estimated from methane accumulation in anoxic incubations.",
+            "由缺氧培养中甲烷积累估算的潜在速率。"
+          ],
+          "locator": [
+            "Methods §§2.1, 2.3–2.4; Results §3.2, Figures 4–5; Discussion §4.1.",
+            "方法第 2.1、2.3—2.4 节；结果第 3.2 节、图 4—5；讨论第 4.1 节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/bacteria5030049",
+      "slug": "south-shetlands-archived-island-soil-composites",
+      "title_zh": "南设得兰群岛四岛存档土样的细菌组成",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2674-1334/5/3/49",
+      "type": [
+        "Archived composite Antarctic soil profiles",
+        "南极存档土壤混合样图谱"
+      ],
+      "scope": [
+        "Torre, Barrientos, Greenwich and Dee Islands of the South Shetland Archipelago.",
+        "南设得兰群岛的托雷、巴里恩托斯、格林尼治与迪岛。"
+      ],
+      "time": [
+        "Soils originate from a 2014 Antarctic expedition and were archived before this analysis.",
+        "土样采自 2014 年南极科考，存档后用于本项分析。"
+      ],
+      "design": [
+        "Compared four island-level composite samples by bacterial 16S amplicon profiling.",
+        "通过细菌 16S 扩增子图谱对比四座岛屿的混合样品。"
+      ],
+      "use": [
+        "Use as an island-specific soil inventory baseline rather than evidence about differences among all South Shetland soils.",
+        "可作为具体岛屿土壤的清单基线，不能用于推断南设得兰群岛全部土壤之间的差异。"
+      ],
+      "limit": [
+        "One composite per island hides within-island variation. Date of sample collection is not date of publication; DNA does not establish activity.",
+        "每座岛屿仅一个混合样，掩盖了岛内差异。采样年份不同于发表年份，DNA 不证明活性。"
+      ],
+      "findings": [
+        {
+          "id": "island-composites-different-dominant-phyla",
+          "object": "habitat:polar-soil",
+          "evidence": "reported",
+          "statement": [
+            "Bacillota was the largest reported phylum fraction in the Greenwich and Torre composites, while Actinomycetota predominated in the Dee sample.",
+            "厚壁菌门在格林尼治与托雷岛混合样中的报告占比最高；迪岛样品以放线菌门为主。"
+          ],
+          "basis": [
+            "Relative bacterial amplicon composition in four island composites.",
+            "四岛混合样的细菌扩增子相对组成。"
+          ],
+          "locator": [
+            "Materials and Methods §§2.1–2.5; Results §§3.1–3.3, Figure 2.",
+            "材料与方法第 2.1—2.5 节；结果第 3.1—3.3 节，图 2。"
+          ]
+        }
+      ]
+    }
+  ]
+}

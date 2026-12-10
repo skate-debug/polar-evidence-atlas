@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:26:56.231250+00:00",
+  "generated_at": "2026-12-10T02:55:19.238813+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -2053,21 +2053,19 @@
       "url": "https://doi.org/10.3390/w18161997",
       "publication_stage": "journal_record",
       "compartments": [
+        "interface",
         "sediment",
-        "interface"
+        "bottom-water"
       ],
       "topics": [
         "methane",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
         "geochemistry"
       ],
       "sites": [
         "black-sea"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -2340,6 +2338,51 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-3389-fmicb-2026-1892847",
+      "doi": "10.3389/fmicb.2026.1892847",
+      "title": "Metagenomic insights into microbial communities of terrestrial mud volcanos: functional diversity of subsurface archaea and bacteria",
+      "publication_date": "2026-08-11",
+      "year": 2026,
+      "authors": [
+        "Vitaly V. Kadnikov",
+        "Andrey V. Mardanov",
+        "Alexey V. Beletsky",
+        "Nikolai V. Ravin"
+      ],
+      "journal": "Frontiers in Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.3389/fmicb.2026.1892847",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane",
+        "sulfur",
+        "nitrogen",
+        "phosphorus",
+        "symbioses",
+        "cultivation"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:55:19.238813+00:00",
+      "last_seen_at": "2026-12-10T02:55:19.238813+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-64898-2026-08-07-738775",
       "doi": "10.64898/2026.08.07.738775",
       "title": "When seeps give ANME-SRB the cold shoulder: putative role of denitrification mediated methane oxidation in an Antarctic Cold Seep",
@@ -2405,6 +2448,50 @@
         "atlantic_polar"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s41598-026-65165-5",
+      "doi": "10.1038/s41598-026-65165-5",
+      "title": "Seasonal prokaryotic community and geochemical dynamics of an extreme environment: the Naftlije Mud Volcano, Iran",
+      "publication_date": "2026-08-03",
+      "year": 2026,
+      "authors": [
+        "Amirreza Mobashery",
+        "Mohsen Ranjbaran",
+        "Atefeh Safarpour",
+        "Ram Karan",
+        "Maryam Yavari-Bafghi",
+        "Mohammad Ali Amoozegar"
+      ],
+      "journal": "Scientific Reports",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41598-026-65165-5",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:55:19.238813+00:00",
+      "last_seen_at": "2026-12-10T02:55:19.238813+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -2903,15 +2990,13 @@
       "topics": [
         "methane",
         "sulfur",
-        "phosphorus",
-        "carbon",
         "geochemistry"
       ],
       "sites": [
         "indian-ocean-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -8730,16 +8815,18 @@
       "url": "https://doi.org/10.1038/s43247-025-03027-0",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "water-column",
+        "bottom-water"
       ],
       "topics": [
-        "methane"
+        "methane",
+        "geochemistry"
       ],
       "sites": [
         "gulf-mexico"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -17040,14 +17127,13 @@
       "topics": [
         "community",
         "methane",
-        "phosphorus",
         "geochemistry"
       ],
       "sites": [
         "hikurangi"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -19341,6 +19427,41 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s43247-024-01742-8",
+      "doi": "10.1038/s43247-024-01742-8",
+      "title": "Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps",
+      "publication_date": "2024-10-09",
+      "year": 2024,
+      "authors": [
+        "Tianning Wu",
+        "Ruoying He"
+      ],
+      "journal": "Communications Earth & Environment",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s43247-024-01742-8",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "methane"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T02:55:19.238813+00:00",
+      "last_seen_at": "2026-12-10T02:55:19.238813+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -26204,16 +26325,14 @@
       ],
       "topics": [
         "community",
-        "methane",
-        "phosphorus",
-        "cultivation",
+        "carbon",
         "geochemistry"
       ],
       "sites": [
-        "global-comparison"
+        "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39268414",
       "pmcid": "PMC11392061",
       "volume": "10",

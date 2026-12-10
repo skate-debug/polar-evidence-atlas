@@ -3692,14 +3692,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.watres.2023.119732"
     },
     {
-      "@id": "src:scs-haima-oil-degrading-isolates",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Degradation potential of alkanes by diverse oil-degrading bacteria from deep-sea sediments of Haima cold seep areas, South China Sea",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3389/fmicb.2022.920067",
-      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.920067"
-    },
-    {
       "@id": "src:scs-srb-zero-valent-sulfur",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "A deep‐sea sulfate‐reducing bacterium generates zero‐valent sulfur via metabolizing thiosulfate",
@@ -4180,14 +4172,6 @@
       "schema:sameAs": "https://doi.org/10.1038/s41429-025-00812-z"
     },
     {
-      "@id": "src:scs-shenhu-organic-matter-pyrolysis",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Geochemical Characteristics and Significance of Organic Matter in Hydrate-Bearing Sediments from Shenhu Area, South China Sea",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3390/molecules27082533",
-      "schema:sameAs": "https://doi.org/10.3390/molecules27082533"
-    },
-    {
       "@id": "src:scs-shenhu-hydrate-biomarkers",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Geochemical Significance of Biomarkers in the Methane Hydrate-Bearing Sediments from the Shenhu Area, the South China Sea",
@@ -4396,14 +4380,6 @@
       "schema:sameAs": "https://doi.org/10.3390/jof11120878"
     },
     {
-      "@id": "src:gcs-okinawa-anme-iron-gradients",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Diversity of Anaerobic Methane Oxidizers in the Cold Seep Sediments of the Okinawa Trough",
-      "schema:datePublished": 2022,
-      "schema:identifier": "10.3389/fmicb.2022.819187",
-      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.819187"
-    },
-    {
       "@id": "src:gcs-black-sea-sulfur-decoupling",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Decoupling between sulfate reduction and the anaerobic oxidation of methane in the shallow methane seep of the Black sea",
@@ -4514,14 +4490,6 @@
       "schema:datePublished": 2024,
       "schema:identifier": "10.3389/feart.2024.1287226",
       "schema:sameAs": "https://doi.org/10.3389/feart.2024.1287226"
-    },
-    {
-      "@id": "src:gcs-hikurangi-plume-dilution",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Dispersion and fate of methane emissions from cold seeps on Hikurangi Margin, New Zealand",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3389/feart.2024.1354388",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1354388"
     },
     {
       "@id": "src:gcs-norway-water-carbon-dom",
@@ -4964,22 +4932,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.gsf.2026.102451"
     },
     {
-      "@id": "src:gcs-vestnesa-glacial-seepage",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3389/feart.2024.1356341",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1356341"
-    },
-    {
-      "@id": "src:gcs-barents-carbonate-uth-ages",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by U–Th dating of seep carbonates",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3389/feart.2024.1355621",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1355621"
-    },
-    {
       "@id": "src:gcs-svalbard-fjord-hydrate-om",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Submarine groundwater discharge and gas hydrate dissociation fuel organic matter formation in Arctic fjord sediments",
@@ -5164,14 +5116,6 @@
       "schema:sameAs": "https://doi.org/10.3390/jmse14181699"
     },
     {
-      "@id": "src:scs-scs-tubular-carbonate",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "The formation of tubular seep carbonate deciphered from mineralogical and geochemical characteristics: an example from the South China Sea",
-      "schema:datePublished": 2024,
-      "schema:identifier": "10.3389/fmars.2024.1451624",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2024.1451624"
-    },
-    {
       "@id": "src:scs-seep-carbonate-molybdenum",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Molybdenum Isotope Fingerprinting of Microbial Sulfate Reduction in Seep Carbonate Rocks",
@@ -5282,14 +5226,6 @@
       "schema:datePublished": 2026,
       "schema:identifier": "10.1021/acs.est.6c11347",
       "schema:sameAs": "https://doi.org/10.1021/acs.est.6c11347"
-    },
-    {
-      "@id": "src:scs-qiongdongnan-pore-pressure",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Post-Penetration Excess Pore-Pressure Evolution at Cold Seeps: Sustained Negative Responses at Active Vents",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.3390/jmse14212012",
-      "schema:sameAs": "https://doi.org/10.3390/jmse14212012"
     },
     {
       "@id": "src:scs-haima-sers-cyanide-nitrogen",
@@ -8404,6 +8340,150 @@
       "schema:sameAs": "https://doi.org/10.1007/s10533-026-01334-y"
     },
     {
+      "@id": "src:fl-arctic-century-island-soil-depths",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Vegetation-driven shifts in soil microbial communities and predicted carbon-cycling potential across soil depths in High-Arctic islands",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1186/s40793-026-00959-8",
+      "schema:sameAs": "https://doi.org/10.1186/s40793-026-00959-8"
+    },
+    {
+      "@id": "src:fl-potter-cove-plastic-pellet-colonization",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Early Microbial Colonization and Surface Oxidation of Plastics in Antarctic Coastal Waters: A Time-Series Study",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/microplastics5040192",
+      "schema:sameAs": "https://doi.org/10.3390/microplastics5040192"
+    },
+    {
+      "@id": "src:fl-chukchi-ice-model-light-bloom-sensitivity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of sea ice model characteristics on Arctic marine primary production",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmars.2026.1844377",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2026.1844377"
+    },
+    {
+      "@id": "src:fl-fram-gelatinous-zooplankton-marker-evaluation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "On the effectiveness of two universal metabarcoding primer pairs in amplifying Arctic gelatinous zooplankton DNA from tissue and environmental samples",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmars.2026.1875281",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2026.1875281"
+    },
+    {
+      "@id": "src:fl-tuktoyaktuk-coastal-soil-brackish-methane",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Addition of brackish water to tundra soils does not inhibit methane production: implications for Arctic coastal methane production",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.5194/bg-23-3777-2026",
+      "schema:sameAs": "https://doi.org/10.5194/bg-23-3777-2026"
+    },
+    {
+      "@id": "src:fl-south-shetlands-archived-island-soil-composites",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization of Bacterial Diversity in Antarctic Soils Using 16S rRNA Gene Amplicon Sequencing",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/bacteria5030049",
+      "schema:sameAs": "https://doi.org/10.3390/bacteria5030049"
+    },
+    {
+      "@id": "src:scs-haima-oil-degrading-isolates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Degradation potential of alkanes by diverse oil-degrading bacteria from deep-sea sediments of Haima cold seep areas, South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.920067",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.920067"
+    },
+    {
+      "@id": "src:scs-shenhu-organic-matter-pyrolysis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Geochemical Characteristics and Significance of Organic Matter in Hydrate-Bearing Sediments from Shenhu Area, South China Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/molecules27082533",
+      "schema:sameAs": "https://doi.org/10.3390/molecules27082533"
+    },
+    {
+      "@id": "src:scs-scs-tubular-carbonate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The formation of tubular seep carbonate deciphered from mineralogical and geochemical characteristics: an example from the South China Sea",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fmars.2024.1451624",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2024.1451624"
+    },
+    {
+      "@id": "src:scs-qiongdongnan-pore-pressure",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Post-Penetration Excess Pore-Pressure Evolution at Cold Seeps: Sustained Negative Responses at Active Vents",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/jmse14212012",
+      "schema:sameAs": "https://doi.org/10.3390/jmse14212012"
+    },
+    {
+      "@id": "src:gcs-okinawa-anme-iron-gradients",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity of Anaerobic Methane Oxidizers in the Cold Seep Sediments of the Okinawa Trough",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.819187",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.819187"
+    },
+    {
+      "@id": "src:gcs-hikurangi-plume-dilution",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Dispersion and fate of methane emissions from cold seeps on Hikurangi Margin, New Zealand",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/feart.2024.1354388",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1354388"
+    },
+    {
+      "@id": "src:gcs-vestnesa-glacial-seepage",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Glacial-interglacial sedimentation control on gas seepage exemplified by Vestnesa Ridge off NW Svalbard margin",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/feart.2024.1356341",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1356341"
+    },
+    {
+      "@id": "src:gcs-barents-carbonate-uth-ages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by U–Th dating of seep carbonates",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/feart.2024.1355621",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2024.1355621"
+    },
+    {
+      "@id": "src:fl-baiyun-pyrite-nickel-molybdenum-grains",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ni and Mo enrichment mechanisms in framboidal pyrite during methane-release events (Baiyun Sag, South China Sea)",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmars.2026.1771442",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2026.1771442"
+    },
+    {
+      "@id": "src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal prokaryotic community and geochemical dynamics of an extreme environment: the Naftlije Mud Volcano, Iran",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41598-026-65165-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-026-65165-5"
+    },
+    {
+      "@id": "src:fl-bulganak-mud-volcano-fluids-depth-community",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic insights into microbial communities of terrestrial mud volcanos: functional diversity of subsurface archaea and bacteria",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1892847",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1892847"
+    },
+    {
+      "@id": "src:fl-mid-atlantic-seep-slope-bottom-heatwaves",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s43247-024-01742-8",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-024-01742-8"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -11022,23 +11102,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-haima-oil-degrading-isolates",
-      "@type": "pkg:Claim",
-      "schema:text": "Seven isolates degraded oil in laboratory tests; degradation differed between crude oil, diesel and alkane chain-length classes.",
-      "pkg:subject": {
-        "@id": "src:scs-haima-oil-degrading-isolates"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:hydrocarbon-degradation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-haima-oil-degrading-isolates"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-srb-zero-valent-sulfur",
       "@type": "pkg:Claim",
       "schema:text": "CS1 produced zero-valent sulfur from thiosulfate; PhsA reduction followed by SQR-mediated sulfide oxidation supported the tested pathway.",
@@ -12059,23 +12122,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-shenhu-organic-matter-pyrolysis",
-      "@type": "pkg:Claim",
-      "schema:text": "Biomarkers indicated mixed marine/terrestrial/reworked organic sources and a deep-reservoir hydrocarbon contribution; local deposited organic matter had low generation potential.",
-      "pkg:subject": {
-        "@id": "src:scs-shenhu-organic-matter-pyrolysis"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:hydrate-bearing-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-shenhu-organic-matter-pyrolysis"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-shenhu-hydrate-biomarkers",
       "@type": "pkg:Claim",
       "schema:text": "Unresolved hydrocarbon mixtures and 25-norhopane supported prior biodegradation; the study did not identify a specific methanogen biomarker.",
@@ -12518,23 +12564,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-okinawa-anme-iron-gradients",
-      "@type": "pkg:Claim",
-      "schema:text": "ANME clades were vertically stratified and ANME-1a/mcrA patterns correlated with dissolved iron.",
-      "pkg:subject": {
-        "@id": "src:gcs-okinawa-anme-iron-gradients"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:metal-dependent-aom"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-okinawa-anme-iron-gradients"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-black-sea-sulfur-decoupling",
       "@type": "pkg:Claim",
       "schema:text": "Sulfate reduction rates greatly exceeded anaerobic methane oxidation, indicating additional contributors to sulfide production in the sampled sediments.",
@@ -12770,23 +12799,6 @@
         "@id": "src:gcs-svalbard-water-sediment-connectivity"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-hikurangi-plume-dilution",
-      "@type": "pkg:Claim",
-      "schema:text": "Modeled bottom-water plumes dispersed laterally over long distances, with isotope and rate evidence indicating mixing dominated local dissolved-methane patterns.",
-      "pkg:subject": {
-        "@id": "src:gcs-hikurangi-plume-dilution"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:aerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-hikurangi-plume-dilution"
-      },
-      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     },
     {
@@ -13725,40 +13737,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-vestnesa-glacial-seepage",
-      "@type": "pkg:Claim",
-      "schema:text": "Seepage decreased at about 10–9 ka as fine Holocene mud accumulated. It was low to moderate in Heinrich stadial 1 and the Younger Dryas, and highest in the Bølling–Allerød and early Holocene.",
-      "pkg:subject": {
-        "@id": "src:gcs-vestnesa-glacial-seepage"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-vestnesa-glacial-seepage"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-barents-carbonate-uth-ages",
-      "@type": "pkg:Claim",
-      "schema:text": "U–Th dates from 13.5 to 1.2 ka show episodic carbonate formation from the late Pleistocene through the Holocene. Storfjordrenna hydrate-related carbonate formed between about 6 and 1.2 ka.",
-      "pkg:subject": {
-        "@id": "src:gcs-barents-carbonate-uth-ages"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-carbonate"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-barents-carbonate-uth-ages"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-svalbard-fjord-hydrate-om",
       "@type": "pkg:Claim",
       "schema:text": "Porewater freshening was meteoric, consistent with submarine groundwater discharge, in Hornsund and Tempelfjorden, and consistent with gas-hydrate dissociation in Ekmanfjorden. Unusually low organic δ13C and δ15N were attributed partly to microbial methane use.",
@@ -14150,23 +14128,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-scs-tubular-carbonate",
-      "@type": "pkg:Claim",
-      "schema:text": "Strongly negative δ13C and positive δ18O were taken as gas-hydrate dissociation. Lack of a cerium anomaly and uranium enrichment indicated anoxic formation, and sulfate-driven AOM was inferred to intensify as the conduit narrowed.",
-      "pkg:subject": {
-        "@id": "src:scs-scs-tubular-carbonate"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-carbonate"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-scs-tubular-carbonate"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-seep-carbonate-molybdenum",
       "@type": "pkg:Claim",
       "schema:text": "The carbonate-minus-organic-matter δ98Mo offset ranged from 0.72‰ to 1.01‰ and tracked carbon isotopes, organic carbon, molybdenum and pyrite. The authors interpret this as adsorption of isotopically light molybdenum onto organic matter during sulfate reduction.",
@@ -14402,23 +14363,6 @@
         "@id": "src:scs-site-f-hydrate-bubble-sequestration"
       },
       "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-qiongdongnan-pore-pressure",
-      "@type": "pkg:Claim",
-      "schema:text": "Non-vent sites mainly dissipated positive excess pore pressure. Only the two active vents switched to sustained negative excess pore pressure, with zero-crossing times of 0.3–3.2 min and 5.6–8.7 min. Minimum values were about −22.1 to −19.8 kPa and −27.3 to −22.0 kPa. At the nearby A2 vane-shear site, sediment at 85 cm had higher peak shear strength and lower sensitivity than at 55 and 70 cm.",
-      "pkg:subject": {
-        "@id": "src:scs-qiongdongnan-pore-pressure"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-qiongdongnan-pore-pressure"
-      },
-      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     },
     {
@@ -21967,6 +21911,312 @@
         "@id": "src:scs-qiongdongnan-iron-bound-carbon"
       },
       "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-century-island-soil-depths-depth-and-vegetation-marker-contrast",
+      "@type": "pkg:Claim",
+      "schema:text": "Fungal ITS copy numbers were higher in vegetated islands’ surface soils. Prokaryotic 16S copy numbers decreased below 0–2 cm on both island types but did not differ significantly by vegetation cover.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-century-island-soil-depths"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-century-island-soil-depths"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-potter-cove-plastic-pellet-colonization-exposure-time-versus-polymer-type",
+      "@type": "pkg:Claim",
+      "schema:text": "Weighted UniFrac profiles differed by exposure time in the reported test (R² = .437, p = .001). The polymer-type term was not significant (R² = .143, p = .649).",
+      "pkg:subject": {
+        "@id": "src:fl-potter-cove-plastic-pellet-colonization"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-potter-cove-plastic-pellet-colonization"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-chukchi-ice-model-light-bloom-sensitivity-ice-light-configuration-earlier-bloom",
+      "@type": "pkg:Claim",
+      "schema:text": "The neXtSIM configuration admitting light through young ice produced the earliest simulated bloom onset in both target years, but did not produce the largest summer productivity peaks.",
+      "pkg:subject": {
+        "@id": "src:fl-chukchi-ice-model-light-bloom-sensitivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-chukchi-ice-model-light-bloom-sensitivity"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fram-gelatinous-zooplankton-marker-evaluation-coi-and-18s-complementary-recovery",
+      "@type": "pkg:Claim",
+      "schema:text": "The COI mock-community analysis missed ctenophores, whereas 18S recovered them. Multiple close 18S reference matches limited some assignments to genus or family.",
+      "pkg:subject": {
+        "@id": "src:fl-fram-gelatinous-zooplankton-marker-evaluation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:edna-metabarcoding"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fram-gelatinous-zooplankton-marker-evaluation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-tuktoyaktuk-coastal-soil-brackish-methane-coastal-polygon-retained-methane-production",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane production in amended samples ranged from undetectable to 415.4 ± 69.2 nmol cm⁻³ d⁻¹, with the maximum in shallow soil from one high-centered coastal polygon.",
+      "pkg:subject": {
+        "@id": "src:fl-tuktoyaktuk-coastal-soil-brackish-methane"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-tuktoyaktuk-coastal-soil-brackish-methane"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-shetlands-archived-island-soil-composites-island-composites-different-dominant-phyla",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacillota was the largest reported phylum fraction in the Greenwich and Torre composites, while Actinomycetota predominated in the Dee sample.",
+      "pkg:subject": {
+        "@id": "src:fl-south-shetlands-archived-island-soil-composites"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-shetlands-archived-island-soil-composites"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-haima-oil-degrading-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Figure 1 shows a shift in community composition after laboratory selection; the five source cultures followed different taxonomic trajectories. The experiments establish oil or alkane use under the tested laboratory conditions.",
+      "pkg:subject": {
+        "@id": "src:scs-haima-oil-degrading-isolates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-haima-oil-degrading-isolates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-shenhu-organic-matter-pyrolysis",
+      "@type": "pkg:Claim",
+      "schema:text": "Hydrogen-index ranges were 7–77, 16–55, and 16–45 mg hydrocarbons per g organic carbon for W01B, W02B, and W03B, respectively. Mature steranes and hopanes support an additional deep hydrocarbon contribution to the sediment extracts.",
+      "pkg:subject": {
+        "@id": "src:scs-shenhu-organic-matter-pyrolysis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-shenhu-organic-matter-pyrolysis"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-scs-tubular-carbonate",
+      "@type": "pkg:Claim",
+      "schema:text": "Carbonate mineral content declined and quartz increased toward the inside. Carbonate δ¹³C across 14 subsamples ranged from −42.6‰ to −33.2‰; the authors interpret the depleted values as evidence of a methane-derived carbon contribution.",
+      "pkg:subject": {
+        "@id": "src:scs-scs-tubular-carbonate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-scs-tubular-carbonate"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-qiongdongnan-pore-pressure",
+      "@type": "pkg:Claim",
+      "schema:text": "At visually active sites S05 and S06, initially positive excess pressure became persistently negative after probe insertion; the reported minima for individual sensors at S05 were −22.1 to −19.8 kPa, and at S06 −27.3 to −22.0 kPa.",
+      "pkg:subject": {
+        "@id": "src:scs-qiongdongnan-pore-pressure"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-qiongdongnan-pore-pressure"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-okinawa-anme-iron-gradients",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-3 characterized shallower samples, whereas ANME-1 was more abundant near and below the inferred sulfate–methane transition. In the reported ordination, dissolved Fe²⁺ and sulfate accounted for 25.5% and 16.0% of variation in the selected archaeal community data, respectively.",
+      "pkg:subject": {
+        "@id": "src:gcs-okinawa-anme-iron-gradients"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:metal-dependent-aom"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-okinawa-anme-iron-gradients"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-hikurangi-plume-dilution",
+      "@type": "pkg:Claim",
+      "schema:text": "Sampled dissolved methane maxima exceeded 2 μmol/L at Maungaroa and Uruti Ridge (Fig. 2). The highest concentrations were in bottom waters; the one-year Maungaroa dye model advected tracer about 87 km northeast.",
+      "pkg:subject": {
+        "@id": "src:gcs-hikurangi-plume-dilution"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-hikurangi-plume-dilution"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-vestnesa-glacial-seepage",
+      "@type": "pkg:Claim",
+      "schema:text": "Eastern and western pockmark cores showed recurrent negative δ¹³C excursions, including in a laminated horizon dated to about 15 ka. The authors infer weaker seepage at western sites around 10–9 ka.",
+      "pkg:subject": {
+        "@id": "src:gcs-vestnesa-glacial-seepage"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-vestnesa-glacial-seepage"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-barents-carbonate-uth-ages",
+      "@type": "pkg:Claim",
+      "schema:text": "Storfjordrenna seep cements dated from 6.3 ± 2.3 to 1.2 ± 0.1 ka; Loppa High cements ranged from 13.4 ± 0.7 to 4.1 ± 1.3 ka. Storbanken High yielded both late Pleistocene and mid-Holocene ages.",
+      "pkg:subject": {
+        "@id": "src:gcs-barents-carbonate-uth-ages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-barents-carbonate-uth-ages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-baiyun-pyrite-nickel-molybdenum-grains-nickel-and-molybdenum-correlate-with-different-textures",
+      "@type": "pkg:Claim",
+      "schema:text": "At W03B, Ni enrichment was associated with microcrystal diameter, whereas Mo enrichment was associated with framboid diameter and estimated microcrystal number.",
+      "pkg:subject": {
+        "@id": "src:fl-baiyun-pyrite-nickel-molybdenum-grains"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-baiyun-pyrite-nickel-molybdenum-grains"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-naftlije-salsa-lake-seasonal-mud-volcano-community-dominant-phylum-masks-order-turnover",
+      "@type": "pkg:Claim",
+      "schema:text": "Pseudomonadota remained the largest phylum component on all three visits, but the highest-abundance orders differed between the November and September composite waters.",
+      "pkg:subject": {
+        "@id": "src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bulganak-mud-volcano-fluids-depth-community-fluid-survey-versus-metagenome-depth-coverage",
+      "@type": "pkg:Claim",
+      "schema:text": "Nine 16S profiles covered three depths at each of three mud volcanoes; the genome-resolved comparison used only the three deepest samples, one per volcano.",
+      "pkg:subject": {
+        "@id": "src:fl-bulganak-mud-volcano-fluids-depth-community"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "method:shotgun-metagenomics"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bulganak-mud-volcano-fluids-depth-community"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mid-atlantic-seep-slope-bottom-heatwaves-reanalysis-bottom-event-duration-intensity",
+      "@type": "pkg:Claim",
+      "schema:text": "Reanalysis identified about two bottom heatwaves per year in the study area. Average events lasted 13.9 days and had an intensity of 0.98 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-mid-atlantic-seep-slope-bottom-heatwaves"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-bottom-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mid-atlantic-seep-slope-bottom-heatwaves"
+      },
+      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     }
   ]

@@ -13,7 +13,7 @@ def check_print(page, panel, content):
     page.emulate_media(media="print")
     assert page.locator(panel).is_visible() and page.locator(content).first.is_visible()
     assert not any(page.locator(s).is_visible() for s in
-                   (".site-header", "#intro", "#coverage", ".catalog-rail", "#discovery", "#project"))
+                   (".site-header", "#intro", "#updates", "#coverage", ".catalog-rail", "#discovery", "#project"))
     assert not page.locator(f"{panel} [data-desk-action=print]").is_visible()
     page.emulate_media(media="screen")
 
@@ -110,6 +110,65 @@ def check_guide(browser, url, captures):
     print("Field guide passed: keyboard habitat links, review scope, print, regional shares, index routes, translation, themes and five viewport widths.")
 
 
+def check_review_releases(browser, url, captures):
+    context = browser.new_context(viewport={"width": 1440, "height": 960},
+                                  color_scheme="light", reduced_motion="reduce", accept_downloads=True)
+    page = context.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.add_init_script("Object.defineProperty(navigator,'clipboard',{value:{writeText:async s=>{window.testCopy=s}}})")
+    page.goto(url + "?lang=en#updates")
+    payload = page.evaluate("window.POLAR_KG_DATA.review_releases")
+    assert len(payload) >= 2
+    first, prior = payload[:2]
+    assert page.locator("#reviewReleaseSelect").input_value() == first["version"]
+    assert list(map(int, page.locator("#reviewReleaseCounts dd").all_inner_texts())) == [len(first["new"]), len(first["upgraded"])]
+    assert page.locator("#reviewReleaseList .release-paper").count() >= 1
+    if captures:
+        page.locator("#updates").screenshot(path=captures / "review-releases-en.png")
+    page.locator("#reviewReleaseSelect").select_option(prior["version"])
+    upgraded = page.locator('[data-review-kind="upgraded"]')
+    upgraded.focus()
+    upgraded.press("Space")
+    assert upgraded.get_attribute("aria-pressed") == "true"
+    assert page.locator('#reviewReleaseList .release-badge:not([data-change="upgraded"])').count() == 0
+    assert str(len(prior["upgraded"])) in page.locator("#browseReviewRelease").inner_text()
+    expected_dois = set(page.evaluate("""ids => window.POLAR_KG_DATA.sources
+        .filter(p => ids.includes(p.id)).map(p => p.doi.toLowerCase())""", prior["upgraded"]))
+    with page.expect_download() as info:
+        page.locator("#exportReviewRelease").click()
+    download = info.value
+    assert download.suggested_filename == f'atlas-{prior["version"]}-upgraded-apa7.md'
+    citations = download.path().read_text(encoding="utf-8").lower()
+    assert citations.count("https://doi.org/") == len(expected_dois)
+    assert all("https://doi.org/" + doi in citations for doi in expected_dois)
+    page.locator("#shareReviewRelease").click()
+    shared = page.evaluate("window.testCopy")
+    params = parse_qs(urlparse(shared).query)
+    assert params["batch"] == [prior["version"]] and params["change"] == ["upgraded"]
+    assert urlparse(shared).fragment == "explorer"
+    page.locator("#browseReviewRelease").click()
+    assert page.locator("#sourceList [data-source-id]").count() == len(expected_dois)
+    page.goto(shared)
+    assert page.locator("#sourceList [data-source-id]").count() == len(expected_dois)
+    page.locator("#searchInput").fill(next(iter(expected_dois)))
+    assert page.locator("#sourceList [data-source-id]").count() == 1
+    page.locator("[data-filter-kind=release]").click()
+    assert "batch" not in parse_qs(urlparse(page.url).query)
+    page.locator("[data-language-choice='zh-CN']").click()
+    page.locator("[data-theme-choice=dark]").click()
+    page.set_viewport_size({"width": 375, "height": 850})
+    page.locator(".site-nav a[href='#updates']").click()
+    assert "近期核查发布" in page.locator("#updatesTitle").inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert page.locator('#reviewReleaseList .release-badge').count() == 3
+    if captures:
+        page.locator("#updates").screenshot(path=captures / "review-releases-zh-dark.png")
+    assert not errors, errors
+    context.close()
+    print("Review releases passed: dated editions, keyboard filters, shared URLs, exact APA exports and bilingual responsive layout.")
+
+
 def run(browser, url, captures=None):
     context = browser.new_context(viewport={"width": 1440, "height": 960}, reduced_motion="reduce")
     page = context.new_page()
@@ -191,6 +250,7 @@ if __name__ == "__main__":
         browser = pw.chromium.launch(executable_path=args.executable)
         try:
             check_guide(browser, args.local_url, args.captures)
+            check_review_releases(browser, args.local_url, args.captures)
             run(browser, args.local_url, args.captures)
         finally:
             browser.close()

@@ -4913,28 +4913,28 @@
       "title": "海马沉积物可培养石油降解菌及烷烃利用特征",
       "study_type": "石油降解联合体与分离株实验",
       "study_profile": {
-        "spatial_scope": "海马沉积物来源五个富集联合体及细菌分离株。",
-        "temporal_scope": "所核查摘要未说明采样日期。",
-        "sample_design": "富集石油利用群落，测试分离株生长及石油／烷烃降解。",
+        "spatial_scope": "海马冷泉 F、J、I、N、G 五个具有不同可见渗漏特征的站位表层沉积物。",
+        "temporal_scope": "2020 年 9 月海洋六号调查航次。",
+        "sample_design": "比较石油选择前后的细菌标记基因群落，并独立测定所得联合体及分离株利用石油的表现。",
         "measured_or_derived": [
           "石油与烷烃降解"
         ]
       },
       "key_findings": [
-        "七株分离菌在室内实验中降解石油，原油、柴油及不同链长烷烃的降解表现不同。"
+        "图 1 显示细菌群落组成在实验室选择前后发生变化；五个来源样品的群落变化轨迹并不相同。实验结果仅证明受测对象在特定实验条件下可利用石油或烷烃。"
       ],
       "limitations": [
-        "富集性能不能证明天然深海压力下的存活、去除速率或修复效果。"
+        "培养群落不能代表原始沉积物中的完整群落。实验室底物利用不能量化原位烃类周转，也不能证明所有检出成员均具有相应活性。"
       ],
       "cite_for": [
         "石油降解联合体与分离株实验，适用范围以采样设计为准。",
-        "七株分离菌在室内实验中降解石油，原油、柴油及不同链长烷烃的降解表现不同。"
+        "图 1 显示细菌群落组成在实验室选择前后发生变化；五个来源样品的群落变化轨迹并不相同。实验结果仅证明受测对象在特定实验条件下可利用石油或烷烃。"
       ],
       "do_not_overcite": [
-        "富集性能不能证明天然深海压力下的存活、去除速率或修复效果。"
+        "培养群落不能代表原始沉积物中的完整群落。实验室底物利用不能量化原位烃类周转，也不能证明所有检出成员均具有相应活性。"
       ],
-      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；本档案仅依据公开摘要。",
-      "_source_hash": "f0429875ca44ba6f"
+      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；全文核查范围见论断中的证据位置。",
+      "_source_hash": "b1f2e46a3a940cb7"
     },
     "src:scs-srb-zero-valent-sulfur": {
       "title": "冷泉硫酸盐还原菌通过硫代硫酸盐代谢生成零价硫",
@@ -6803,28 +6803,28 @@
       "title": "神狐水合物沉积物有机质来源与深层烃贡献",
       "study_type": "有机质热解与生物标志物",
       "study_profile": {
-        "spatial_scope": "神狐含水合物沉积物。",
-        "temporal_scope": "所核查摘要未说明采样日期。",
-        "sample_design": "采用 Rock-Eval 热解及烃类标志物，比较有机质与储层来源特征。",
+        "spatial_scope": "神狐水合物区 W01B、W02B 和 W03B 三个钻孔的沉积物样品，站位水深约 1,274–1,310 米。",
+        "temporal_scope": "2016 年 GMGS4 航次，Fugro Voyager 调查船。",
+        "sample_design": "比较三个钻探站位的 Rock-Eval 热解指标及 GC–MS 生物标志物组成。",
         "measured_or_derived": [
           "热解指数与烃类标志物"
         ]
       },
       "key_findings": [
-        "标志物指示海洋／陆源／再搬运有机质混合及深层储层烃贡献；当地沉积有机质生烃潜力较低。"
+        "W01B、W02B 和 W03B 的氢指数分别为 7–77、16–55 和 16–45 毫克烃／克有机碳；高成熟度甾烷和藿烷支持沉积物萃取物中还存在深部烃类输入。"
       ],
       "limitations": [
-        "可能的产甲烷菌标志物不能证明活跃产甲烷或当地生成水合物甲烷的比例。"
+        "源岩归属是初步解释；热解与生物标志物数据未直接测量活跃的产甲烷过程或冷泉排放速率。"
       ],
       "cite_for": [
         "有机质热解与生物标志物，适用范围以采样设计为准。",
-        "标志物指示海洋／陆源／再搬运有机质混合及深层储层烃贡献；当地沉积有机质生烃潜力较低。"
+        "W01B、W02B 和 W03B 的氢指数分别为 7–77、16–55 和 16–45 毫克烃／克有机碳；高成熟度甾烷和藿烷支持沉积物萃取物中还存在深部烃类输入。"
       ],
       "do_not_overcite": [
-        "可能的产甲烷菌标志物不能证明活跃产甲烷或当地生成水合物甲烷的比例。"
+        "源岩归属是初步解释；热解与生物标志物数据未直接测量活跃的产甲烷过程或冷泉排放速率。"
       ],
-      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；本档案仅依据公开摘要。",
-      "_source_hash": "d5d613157bbaeb01"
+      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；全文核查范围见论断中的证据位置。",
+      "_source_hash": "b3594e8e9780ded1"
     },
     "src:scs-shenhu-hydrate-biomarkers": {
       "title": "神狐水合物沉积物生物标志物与降解记录",
@@ -7748,28 +7748,28 @@
       "title": "冲绳冷泉 ANME 的垂向分布与铁梯度关联",
       "study_type": "标记丰度与地球化学剖面",
       "study_profile": {
-        "spatial_scope": "冲绳海槽中部活跃冷泉沉积物。",
-        "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "分析 16S／mcrA 多样性与丰度，并结合孔隙水铁及沉积物化学。",
+        "spatial_scope": "冲绳海槽中部活跃冷泉区一根长 1.45 米的沉积岩芯（GC2020-02）垂向样品；站位水深 956 米。",
+        "temporal_scope": "2020 年 8–9 月海洋地质九号航次。",
+        "sample_design": "将按深度分析的 16S 及甲烷代谢标记与孔隙水甲烷、硫酸盐、硫化物及溶解铁相比较。",
         "measured_or_derived": [
           "mcrA 丰度、ANME 支系与溶解铁"
         ]
       },
       "key_findings": [
-        "ANME 支系垂向分层，ANME-1a／mcrA 模式与溶解铁相关。"
+        "ANME-3 主要见于较浅层样品，ANME-1 在推定的硫酸盐–甲烷过渡带附近及下方更丰富。文中排序分析显示，溶解 Fe²⁺ 和硫酸盐分别解释所选古菌群落数据变异的 25.5% 和 16.0%。"
       ],
       "limitations": [
-        "铁相关性未通过实验确定铁依赖甲烷氧化或其通量贡献。"
+        "各深度样品来自同一根岩芯，不能视为独立冷泉。标记基因丰度及与铁的关联既不能直接证明铁耦合厌氧甲烷氧化，也不能量化其速率。"
       ],
       "cite_for": [
         "比较铁相关 ANME 模式，并区分候选 Fe-AOM 与直接速率证据。",
-        "ANME 支系垂向分层，ANME-1a／mcrA 模式与溶解铁相关。"
+        "ANME-3 主要见于较浅层样品，ANME-1 在推定的硫酸盐–甲烷过渡带附近及下方更丰富。文中排序分析显示，溶解 Fe²⁺ 和硫酸盐分别解释所选古菌群落数据变异的 25.5% 和 16.0%。"
       ],
       "do_not_overcite": [
-        "铁相关性未通过实验确定铁依赖甲烷氧化或其通量贡献。"
+        "各深度样品来自同一根岩芯，不能视为独立冷泉。标记基因丰度及与铁的关联既不能直接证明铁耦合厌氧甲烷氧化，也不能量化其速率。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "544e4e80017c7637"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "6903084ac1053fcb"
     },
     "src:gcs-black-sea-sulfur-decoupling": {
       "title": "黑海浅水冷泉硫酸盐还原与甲烷氧化的脱耦",
@@ -8234,28 +8234,28 @@
       "title": "希库朗伊冷泉溶解甲烷羽流的输运与稀释",
       "study_type": "甲烷观测与水动力模拟",
       "study_profile": {
-        "spatial_scope": "希库朗伊陆缘东南部三处冷泉，模型另外推至其他区域冷泉。",
+        "spatial_scope": "希库朗伊陆缘东南部的 Maungaroa、Glendhu 海脊和 Uruti 海脊三处采样冷泉，并开展模型外推。",
         "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "将离散水样、拖曳甲烷传感器及洋流与 Gerris、ROMS 羽流模拟结合。",
+        "sample_design": "结合离散水样、经校准的拖曳式甲烷观测及锚系海流记录，开展近场与远场水动力模拟。",
         "measured_or_derived": [
           "溶解甲烷、碳同位素与模拟羽流输运"
         ]
       },
       "key_findings": [
-        "模型底层水羽流可远距离侧向扩散，同位素及速率证据表明混合主导当地溶解甲烷模式。"
+        "Maungaroa 和 Uruti 海脊站采样的溶解甲烷峰值超过 2 微摩尔／升（图 2）。最高浓度出现在底层水；Maungaroa 的一年期染料示踪模拟显示，示踪物向东北平流输运约 87 千米。"
       ],
       "limitations": [
-        "羽流及区域排放估计依赖源与输运假设；浓度降低本身不等于微生物消耗。"
+        "采样侧重近底层水；染料示踪范围代表一种输运情景，并非在 87 千米处实测到甲烷羽流，也不能量化海气甲烷通量。"
       ],
       "cite_for": [
         "用于区分南海水体梯度中的稀释、平流与生物甲烷去除。",
-        "模型底层水羽流可远距离侧向扩散，同位素及速率证据表明混合主导当地溶解甲烷模式。"
+        "Maungaroa 和 Uruti 海脊站采样的溶解甲烷峰值超过 2 微摩尔／升（图 2）。最高浓度出现在底层水；Maungaroa 的一年期染料示踪模拟显示，示踪物向东北平流输运约 87 千米。"
       ],
       "do_not_overcite": [
-        "羽流及区域排放估计依赖源与输运假设；浓度降低本身不等于微生物消耗。"
+        "采样侧重近底层水；染料示踪范围代表一种输运情景，并非在 87 千米处实测到甲烷羽流，也不能量化海气甲烷通量。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "eda3742797ba78a8"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "d72d86b956fc45cf"
     },
     "src:gcs-norway-water-carbon-dom": {
       "title": "挪威冷泉与冷水珊瑚邻近水体的碳与 DOM",
@@ -10043,55 +10043,55 @@
       "title": "冰川–间冰期沉积对 Vestnesa 海脊气体渗漏的控制",
       "study_type": "Vestnesa 冰期–间冰期渗漏研究",
       "study_profile": {
-        "spatial_scope": "斯瓦尔巴西北外海 Vestnesa 海脊，包括甲烷冷泉站。",
-        "temporal_scope": "最近 6 万年的细节最多；记录延伸约 13 万年。",
-        "sample_design": "43 根沉积物岩芯和 1,430 km 浅层地震测线，覆盖约最近 13 万年。",
+        "spatial_scope": "斯瓦尔巴西北外海 Vestnesa 海脊，包括东部活跃麻坑、西部弱活动或不活动麻坑，以及非渗漏对照站位。",
+        "temporal_scope": "资料来自多个航次；重建最早追溯到约 13 万年前。同位素异常在末次冰消期的记录最清晰。",
+        "sample_design": "整合 43 根沉积物岩芯和 1,430 千米浅地震剖面，并比较渗漏区与非渗漏区的有孔虫碳同位素记录。",
         "measured_or_derived": [
           "渗漏时间与冰期阶段的关系"
         ]
       },
       "key_findings": [
-        "全新世细泥堆积后，渗漏在约 10–9 ka 减弱。海因里希冰阶 1 和新仙女木期为低到中等，博令–阿勒罗德期和早全新世最高。"
+        "东、西部麻坑岩芯均记录到反复的 δ¹³C 负偏移，其中一次位于约 1.5 万年前的纹层。作者推断西部站位的渗漏在约 1.0–0.9 万年前减弱。"
       ],
       "limitations": [
-        "时间序列与该海脊的沉积作用相联系，不能替代构造控制，也不给出现今通量。"
+        "壳体表面的自生碳酸盐包覆及保存差异会影响同位素代用指标；该记录用于重建渗漏影响事件，不能给出连续甲烷排放量，也不能证明变暖必然引起渗漏。"
       ],
       "cite_for": [
         "把冰期–间冰期沉积与 Vestnesa 渗漏的构造解释放在一起。",
-        "全新世细泥堆积后，渗漏在约 10–9 ka 减弱。海因里希冰阶 1 和新仙女木期为低到中等，博令–阿勒罗德期和早全新世最高。"
+        "东、西部麻坑岩芯均记录到反复的 δ¹³C 负偏移，其中一次位于约 1.5 万年前的纹层。作者推断西部站位的渗漏在约 1.0–0.9 万年前减弱。"
       ],
       "do_not_overcite": [
-        "时间序列与该海脊的沉积作用相联系，不能替代构造控制，也不给出现今通量。"
+        "壳体表面的自生碳酸盐包覆及保存差异会影响同位素代用指标；该记录用于重建渗漏影响事件，不能给出连续甲烷排放量，也不能证明变暖必然引起渗漏。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "1c492830da0cfa96"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "3a33c2021488315d"
     },
     "src:gcs-barents-carbonate-uth-ages": {
       "title": "铀钍定年显示巴伦支海冰后期持续的烃类渗漏",
       "study_type": "巴伦支冷泉碳酸盐铀钍研究",
       "study_profile": {
-        "spatial_scope": "三处活跃冷泉，水深 156–383 m：Storfjordrenna、Storbanken 高地和 Loppa 高地。",
-        "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "ROV 采集冷泉碳酸盐并做铀–钍定年。",
+        "spatial_scope": "利用遥控潜水器在 Storfjordrenna、Storbanken 高地和 Loppa 高地约 156–383 米水深采集的冷泉碳酸盐。",
+        "temporal_scope": "样品来自 2016 年和 2018 年的四个航次；定年的胶结物记录了晚更新世至全新世的碳酸盐沉淀。",
+        "sample_design": "将矿物学和稳定同位素测量与 55 个微钻子样的铀–钍定年结合；排除四个质量较低的测值，并将珊瑚年龄单列。",
         "measured_or_derived": [
           "碳酸盐铀钍年龄"
         ]
       },
       "key_findings": [
-        "铀钍年龄为 13.5 至 1.2 ka，显示晚更新世到全新世的幕式碳酸盐形成。Storfjordrenna 与水合物相关的碳酸盐形成于约 6 至 1.2 ka。"
+        "Storfjordrenna 冷泉胶结物年龄为 6.3 ± 2.3 至 1.2 ± 0.1 千年前；Loppa 高地为 13.4 ± 0.7 至 4.1 ± 1.3 千年前；Storbanken 高地样品既有晚更新世年龄，也有全新世中期年龄。"
       ],
       "limitations": [
-        "碳酸盐年龄给出的是三处冷泉的沉淀时间，不能测量有多少甲烷进入大气。"
+        "铀–钍年龄测定的是所采样碳酸盐的生长时间，不能解析连续渗漏通量，也不能因某段时期缺少已定年的胶结物而认定渗漏停止。"
       ],
       "cite_for": [
         "与其他渗漏历史记录一起，用于巴伦支海冰后期持续渗漏。",
-        "铀钍年龄为 13.5 至 1.2 ka，显示晚更新世到全新世的幕式碳酸盐形成。Storfjordrenna 与水合物相关的碳酸盐形成于约 6 至 1.2 ka。"
+        "Storfjordrenna 冷泉胶结物年龄为 6.3 ± 2.3 至 1.2 ± 0.1 千年前；Loppa 高地为 13.4 ± 0.7 至 4.1 ± 1.3 千年前；Storbanken 高地样品既有晚更新世年龄，也有全新世中期年龄。"
       ],
       "do_not_overcite": [
-        "碳酸盐年龄给出的是三处冷泉的沉淀时间，不能测量有多少甲烷进入大气。"
+        "铀–钍年龄测定的是所采样碳酸盐的生长时间，不能解析连续渗漏通量，也不能因某段时期缺少已定年的胶结物而认定渗漏停止。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "237f3a16a321ebcf"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "f17cf1b93f883066"
     },
     "src:gcs-svalbard-fjord-hydrate-om": {
       "title": "海底地下水与水合物分解供给斯瓦尔巴峡湾沉积物有机质",
@@ -10853,28 +10853,28 @@
       "title": "南海管状冷泉碳酸盐的矿物学与地球化学形成过程",
       "study_type": "南海管状冷泉碳酸盐研究",
       "study_profile": {
-        "spatial_scope": "来自南海的管状冷泉碳酸盐 SQW-65。",
-        "temporal_scope": "所核查摘要未说明采样日期。",
-        "sample_design": "从外缘到核心分析矿物、碳氧同位素、稀土元素和铀富集。",
+        "spatial_scope": "南海北部东沙陆坡约 500 米水深采集的一件管状碳酸盐（SQW-65）。",
+        "temporal_scope": "2018 年探索一号航次利用深海勇士号潜水器采集。",
+        "sample_design": "沿该管状样品从外缘到内侧比较矿物组成、元素地球化学与碳氧同位素。",
         "measured_or_derived": [
           "δ13C、δ18O、铈异常与铀富集"
         ]
       },
       "key_findings": [
-        "显著负的 δ13C 和正的 δ18O 被解释为天然气水合物分解。无明显铈异常且铀富集，指示缺氧形成；随着通道变窄，硫酸盐驱动的 AOM 被推断增强。"
+        "从外缘向内侧，碳酸盐矿物含量下降而石英含量增加。14 个子样的碳酸盐 δ¹³C 为 −42.6‰ 至 −33.2‰；作者据此推断甲烷来源碳参与了碳酸盐形成。"
       ],
       "limitations": [
-        "一件管状样品不能确定区域性水合物分解事件，AOM 增强也是根据从外缘到核心的趋势推断的。"
+        "径向剖面来自单件碳酸盐，不能视为多个独立冷泉的重复。同位素可支持来源解释，但不能量化甲烷氧化速率或区域通量。"
       ],
       "cite_for": [
         "南海管状冷泉碳酸盐研究，适用范围以采样设计为准。",
-        "显著负的 δ13C 和正的 δ18O 被解释为天然气水合物分解。无明显铈异常且铀富集，指示缺氧形成；随着通道变窄，硫酸盐驱动的 AOM 被推断增强。"
+        "从外缘向内侧，碳酸盐矿物含量下降而石英含量增加。14 个子样的碳酸盐 δ¹³C 为 −42.6‰ 至 −33.2‰；作者据此推断甲烷来源碳参与了碳酸盐形成。"
       ],
       "do_not_overcite": [
-        "一件管状样品不能确定区域性水合物分解事件，AOM 增强也是根据从外缘到核心的趋势推断的。"
+        "径向剖面来自单件碳酸盐，不能视为多个独立冷泉的重复。同位素可支持来源解释，但不能量化甲烷氧化速率或区域通量。"
       ],
-      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；本档案仅依据公开摘要。",
-      "_source_hash": "5677a07e3b72b2c3"
+      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；全文核查范围见论断中的证据位置。",
+      "_source_hash": "a8c7047d6fc34b5e"
     },
     "src:scs-seep-carbonate-molybdenum": {
       "title": "冷泉碳酸盐中微生物硫酸盐还原的钼同位素指纹",
@@ -11339,28 +11339,28 @@
       "title": "冷泉贯入后的超孔隙压力演化：活动喷口持续负压响应",
       "study_type": "原位贯入后孔隙压力研究",
       "study_profile": {
-        "spatial_scope": "南海北部琼东南冷泉区蛟龙号载人潜水器的六个站位，以及附近一个十字板剪切站。",
-        "temporal_scope": "2026 年 10 月 26 日发表。所查摘要未给出下潜日期。",
-        "sample_design": "比较非喷口与活动喷口在探头贯入后的原位超孔隙压力，并对附近沉积物做十字板剪切。",
+        "spatial_scope": "琼东南冷泉区蛟龙号载人潜水器调查的六个站位，其中两处可见流体排放，另有一处附近的十字板剪切测试站。",
+        "temporal_scope": "蛟龙号调查；监测探针贯入后的压力响应（论文发表于 2026 年）。",
+        "sample_design": "记录探针贯入浅层海床后的超额孔隙压力，并比较活动喷口与另外四个站位。",
         "measured_or_derived": [
           "贯入后超孔隙压力与十字板抗剪强度"
         ]
       },
       "key_findings": [
-        "非喷口站位主要表现为正超孔隙压力消散。只有两个活动喷口转为持续的负超孔隙压力，过零时间分别为 0.3–3.2 min 和 5.6–8.7 min，最低值约为 −22.1 至 −19.8 kPa 和 −27.3 至 −22.0 kPa。附近 A2 十字板站 85 cm 沉积物的峰值抗剪强度高于 55 cm 和 70 cm，灵敏度则更低。"
+        "在可见流体排放的 S05 和 S06 站，探针贯入后，超额孔隙压力由正转为持续负值；S05 各传感器的最低值为 −22.1 至 −19.8 千帕，S06 为 −27.3 至 −22.0 千帕。"
       ],
       "limitations": [
-        "负压路径是贯入后的短期响应，并在空间上与可见喷溢相伴。它不是区域孔隙压力定律，也不是甲烷通量。"
+        "这是局地扰动后的超额孔隙压力响应，并非贯入前压力或甲烷通量的测量。两处可见活动站位不能代表整个海盆。"
       ],
       "cite_for": [
         "原位贯入后孔隙压力研究，适用范围以采样设计为准。",
-        "非喷口站位主要表现为正超孔隙压力消散。只有两个活动喷口转为持续的负超孔隙压力，过零时间分别为 0.3–3.2 min 和 5.6–8.7 min，最低值约为 −22.1 至 −19.8 kPa 和 −27.3 至 −22.0 kPa。附近 A2 十字板站 85 cm 沉积物的峰值抗剪强度高于 55 cm 和 70 cm，灵敏度则更低。"
+        "在可见流体排放的 S05 和 S06 站，探针贯入后，超额孔隙压力由正转为持续负值；S05 各传感器的最低值为 −22.1 至 −19.8 千帕，S06 为 −27.3 至 −22.0 千帕。"
       ],
       "do_not_overcite": [
-        "负压路径是贯入后的短期响应，并在空间上与可见喷溢相伴。它不是区域孔隙压力定律，也不是甲烷通量。"
+        "这是局地扰动后的超额孔隙压力响应，并非贯入前压力或甲烷通量的测量。两处可见活动站位不能代表整个海盆。"
       ],
-      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；本档案仅依据公开摘要。",
-      "_source_hash": "f2b7db23484cc053"
+      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；全文核查范围见论断中的证据位置。",
+      "_source_hash": "18a595e3c7db3007"
     },
     "src:scs-haima-sers-cyanide-nitrogen": {
       "title": "原位深海表面增强拉曼传感器显示氰化物参与冷泉氮循环",
@@ -19507,7 +19507,7 @@
       "title": "两极水生巨型病毒的环境数据目录",
       "study_type": "环境数据二次整合目录",
       "study_profile": {
-        "spatial_scope": "复用公开海水、北极海冰及南极盐湖宏基因组；输入数量合计跨生境数据，并非平衡的双极调查。",
+        "spatial_scope": "复用公开海水、北极海冰及南极盐湖宏基因组；输入数量合计跨生境数据，并非平衡的两极调查。",
         "temporal_scope": "公开数据检索至 2026 年 1 月；整合既往调查样本。",
         "sample_design": "整合公开环境宏基因组，提供非冗余目录、输入数据来源与质量核查摘要。",
         "measured_or_derived": [
@@ -19637,7 +19637,7 @@
       "title": "南极干谷岩栖生物的露霜供水潜力",
       "study_type": "利用气象数据约束岩栖生物可获得的水分",
       "study_profile": {
-        "spatial_scope": "弗里克塞尔湖、探险者湾的低海拔干谷站及沿海马布尔角；马布尔角直接测定岩面温度。",
+        "spatial_scope": "弗里克塞尔湖、科考者湾的低海拔干谷站及沿海马布尔角；马布尔角直接测定岩面温度。",
         "temporal_scope": "按小时整理 2015—2020 年气象记录。",
         "sample_design": "用空气与岩面温度、湿度和风速评估野外可能形成露霜的时段。",
         "measured_or_derived": [
@@ -20238,6 +20238,266 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "b44097e9ef5f4bc4"
+    },
+    "src:fl-arctic-century-island-soil-depths": {
+      "title": "Arctic Century 航次四岛土壤剖面的微生物群落",
+      "study_type": "四座北极岛屿的植被与土层对比",
+      "study_profile": {
+        "spatial_scope": "格雷厄姆贝尔、共青团员、十月革命和维泽岛；每岛三个土坑，分别采集三个土层。",
+        "temporal_scope": "Arctic Century 科考，科学院院士特廖什尼科夫号，2021 年 8 月。",
+        "sample_design": "比较有植被及无植被岛屿土壤的化学性质、细菌/古菌与真菌标记图谱及基因拷贝数。",
+        "measured_or_derived": [
+          "同一土壤调查中按深度分层对比标记基因拷贝数。"
+        ]
+      },
+      "key_findings": [
+        "有植被岛屿表土的真菌 ITS 拷贝数较高；两类岛屿中原核 16S 拷贝数在 0—2 厘米以下下降，但植被覆盖效应不显著。"
+      ],
+      "limitations": [
+        "植被为观察变量而非操纵变量，并与岛屿身份共变；标记拷贝数及预测性状不代表碳周转速率。"
+      ],
+      "cite_for": [
+        "可用于比较科考土样中真菌与原核标记随土层深度变化的不同信号。"
+      ],
+      "do_not_overcite": [
+        "植被为观察变量而非操纵变量，并与岛屿身份共变；标记拷贝数及预测性状不代表碳周转速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "84dc064ecce0df82"
+    },
+    "src:fl-potter-cove-plastic-pellet-colonization": {
+      "title": "波特湾塑料表面微生物定殖的时间序列",
+      "study_type": "近岸布设与材料表面对比",
+      "study_profile": {
+        "spatial_scope": "乔治王岛卡利尼站附近的波特湾；在近表层海水暴露三种原生塑料材料。",
+        "temporal_scope": "2024 年 1—2 月；第 7、15、21 和 31 天回收材料。",
+        "sample_design": "跨时间及材料比较 16S 群落图谱，并单独核查表面化学。",
+        "measured_or_derived": [
+          "对比四次现场回收中的三种聚合物群落。"
+        ]
+      },
+      "key_findings": [
+        "在所报告检验中，加权 UniFrac 图谱随暴露时间差异显著（R² = .437，p = .001）；聚合物种类项不显著（R² = .143，p = .649）。"
+      ],
+      "limitations": [
+        "每个采样时点回收一个布放系统；时长与单套装置因素未完全分离。表面氧化不证明聚合物被矿化。"
+      ],
+      "cite_for": [
+        "用于论述南极近岸布放试验中早期定殖的时间变化，不用于证明塑料完全生物降解。"
+      ],
+      "do_not_overcite": [
+        "每个采样时点回收一个布放系统；时长与单套装置因素未完全分离。表面氧化不证明聚合物被矿化。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7213bdbcc9b5c4e5"
+    },
+    "src:fl-chukchi-ice-model-light-bloom-sensitivity": {
+      "title": "楚科奇海初级生产对海冰透光模拟的敏感性",
+      "study_type": "海冰、光照与生产力耦合模拟",
+      "study_profile": {
+        "spatial_scope": "北大西洋—北冰洋耦合模型中的楚科奇海区域。",
+        "temporal_scope": "模拟 2007—2014 年，主要对比 2012 年和 2013 年。",
+        "sample_design": "比较 CICE 与两种 neXtSIM 设置，其中一种采用新的年轻海冰透光方案。",
+        "measured_or_derived": [
+          "对比不同模拟设置中的春季藻华起始与夏季总初级生产力。"
+        ]
+      },
+      "key_findings": [
+        "允许光穿透年轻海冰的 neXtSIM 设置在两个对比年份的藻华起始均最早，但未产生最大的夏季生产力峰值。"
+      ],
+      "limitations": [
+        "生产力及起始时间为模拟输出，并非观测；敏感性对比不直接解析特定藻类或现场光适应。"
+      ],
+      "cite_for": [
+        "用于讨论过程假设如何改变对冰下藻华时间与营养盐消耗的判读。"
+      ],
+      "do_not_overcite": [
+        "生产力及起始时间为模拟输出，并非观测；敏感性对比不直接解析特定藻类或现场光适应。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ddd0190d5fa253b6"
+    },
+    "src:fl-fram-gelatinous-zooplankton-marker-evaluation": {
+      "title": "弗拉姆海峡胶质浮游动物环境 DNA 的双标记比较",
+      "study_type": "野外来源模拟群落及条形码比较",
+      "study_profile": {
+        "spatial_scope": "弗拉姆海峡 HAUSGARTEN 观测站 HG-IX；以网采刺胞动物和栉水母组成已知模拟群落。",
+        "temporal_scope": "极星号 PS126 航次采样；2025 年另外复核数据库覆盖率。",
+        "sample_design": "对比 COI 和 18S 在已知标本及模拟群落中的检出率，并核查参考序列覆盖。",
+        "measured_or_derived": [
+          "模拟群落检出与标本条形码的参考数据库匹配结果。"
+        ]
+      },
+      "key_findings": [
+        "模拟群落分析中，COI 未检出栉水母，18S 则能检出；18S 参考序列可能存在多个近似匹配，部分归属只能到属或科。"
+      ],
+      "limitations": [
+        "模拟群落具有局地性，不能校准所有北极类群；读段相对丰度不等于环境丰度，参考数据库也限制归属。"
+      ],
+      "cite_for": [
+        "用于解释某个 eDNA 标记可能漏检实际存在的类群，而另一标记虽能检出但鉴定分辨率较低。"
+      ],
+      "do_not_overcite": [
+        "模拟群落具有局地性，不能校准所有北极类群；读段相对丰度不等于环境丰度，参考数据库也限制归属。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f8731de361614e03"
+    },
+    "src:fl-tuktoyaktuk-coastal-soil-brackish-methane": {
+      "title": "图克托亚克图克海岸冻土土壤加半咸水后的甲烷产生",
+      "study_type": "陆海断面土壤与沉积物培养对比",
+      "study_profile": {
+        "spatial_scope": "加拿大北极图克托亚克图克附近的 Reindeer Point、Toker Point 及港区；包含内陆、海岸及海洋样本。",
+        "temporal_scope": "野外采样后进行历时数月的潜在速率培养。",
+        "sample_design": "测定加半咸水的缺氧培养中甲烷积累，并跨地貌与深度比较潜力。",
+        "measured_or_derived": [
+          "由缺氧培养中甲烷积累估算的潜在速率。"
+        ]
+      },
+      "key_findings": [
+        "加半咸水样品的产甲烷速率由未检出至 415.4 ± 69.2 nmol cm⁻³ d⁻¹；最大值来自一个高中心海岸多边形地貌的浅层土壤。"
+      ],
+      "limitations": [
+        "添加试验不确立与配对淡水对照相比的剂量响应，也不代表区域大气通量。潜在速率不含甲烷氧化及野外输运。"
+      ],
+      "cite_for": [
+        "用于论述含硫酸盐的半咸水试验条件下仍可产甲烷，并将生成与净排放区分。"
+      ],
+      "do_not_overcite": [
+        "添加试验不确立与配对淡水对照相比的剂量响应，也不代表区域大气通量。潜在速率不含甲烷氧化及野外输运。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b7b0bb6c57e47e4e"
+    },
+    "src:fl-south-shetlands-archived-island-soil-composites": {
+      "title": "南设得兰群岛四岛存档土样的细菌组成",
+      "study_type": "南极存档土壤混合样图谱",
+      "study_profile": {
+        "spatial_scope": "南设得兰群岛的托雷、巴里恩托斯、格林尼治与迪岛。",
+        "temporal_scope": "土样采自 2014 年南极科考，存档后用于本项分析。",
+        "sample_design": "通过细菌 16S 扩增子图谱对比四座岛屿的混合样品。",
+        "measured_or_derived": [
+          "四岛混合样的细菌扩增子相对组成。"
+        ]
+      },
+      "key_findings": [
+        "厚壁菌门在格林尼治与托雷岛混合样中的报告占比最高；迪岛样品以放线菌门为主。"
+      ],
+      "limitations": [
+        "每座岛屿仅一个混合样，掩盖了岛内差异。采样年份不同于发表年份，DNA 不证明活性。"
+      ],
+      "cite_for": [
+        "可作为具体岛屿土壤的清单基线，不能用于推断南设得兰群岛全部土壤之间的差异。"
+      ],
+      "do_not_overcite": [
+        "每座岛屿仅一个混合样，掩盖了岛内差异。采样年份不同于发表年份，DNA 不证明活性。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "faa765d61f081e9f"
+    },
+    "src:fl-baiyun-pyrite-nickel-molybdenum-grains": {
+      "title": "白云凹陷古甲烷释放记录中黄铁矿的镍、钼富集",
+      "study_type": "钻孔岩芯中显微结构与微量金属对比",
+      "study_profile": {
+        "spatial_scope": "南海北部白云凹陷；神狐两个钻孔站位 GMGS4-SC-W02B 和 GMGS4-SC-W03B。",
+        "temporal_scope": "2016 年 Fugro Voyager 号 GMGS4 航次；岩芯提供古渗漏指标。",
+        "sample_design": "比较黄铁矿显微结构和硫同位素，并将新增颗粒测量与 W03B 已发布的微量金属数据对照。",
+        "measured_or_derived": [
+          "将显微尺寸分布与 W03B 微量元素测定数据配对。"
+        ]
+      },
+      "key_findings": [
+        "在 W03B，Ni 富集与微晶直径有关，而 Mo 富集与莓球粒径及估算的微晶数量有关。"
+      ],
+      "limitations": [
+        "形态与金属的相关性不能单独证明元素进入矿物的机制；未建立细化岩芯年代模型，也未直接测量现代甲烷通量。"
+      ],
+      "cite_for": [
+        "用于讨论同一黄铁矿载体中的两种微量金属可能反映不同沉积过程。"
+      ],
+      "do_not_overcite": [
+        "形态与金属的相关性不能单独证明元素进入矿物的机制；未建立细化岩芯年代模型，也未直接测量现代甲烷通量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7bbd4706a0493b73"
+    },
+    "src:fl-naftlije-salsa-lake-seasonal-mud-volcano-community": {
+      "title": "伊朗 Naftlije 泥火山盐湖三个时点的微生物群落",
+      "study_type": "陆地泥火山盐水湖重复调查",
+      "study_profile": {
+        "spatial_scope": "伊朗里海南东盆地 Naftlije 泥火山的 Salsa 盐湖；浅水及沉积物不同于深部泥火山喷口流体。",
+        "temporal_scope": "2022 年 11 月、2023 年 4 月和 9 月；每次调查测序分析一份复合水样。",
+        "sample_design": "测定溶解离子，按采样时点和介质对比原核微生物 16S 群落。",
+        "measured_or_derived": [
+          "三次复合水样的扩增子相对丰度汇总。"
+        ]
+      },
+      "key_findings": [
+        "三次样品中假单胞菌门均占最大比例，但 11 月与 9 月的复合水样中占比最高的目不同。"
+      ],
+      "limitations": [
+        "三个时点不是重复季节周期；相对读段、湖水颜色及化学组成不能证明造成藻华的途径或甲烷周转速率。"
+      ],
+      "cite_for": [
+        "可作陆地盐水泥火山类比，并将浅水湖泊群落与深部甲烷氧化群落区分。"
+      ],
+      "do_not_overcite": [
+        "三个时点不是重复季节周期；相对读段、湖水颜色及化学组成不能证明造成藻华的途径或甲烷周转速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "dcb2f24f036d16c2"
+    },
+    "src:fl-bulganak-mud-volcano-fluids-depth-community": {
+      "title": "布尔加纳克陆地泥火山分层泥浆流体的微生物",
+      "study_type": "陆地泥火山泥浆流体群落调查",
+      "study_profile": {
+        "spatial_scope": "刻赤附近布尔加纳克泥火山场的 Andrusov、Tishchenko、Oldenburg 三座泥火山；各取三层流体。",
+        "temporal_scope": "2022 年 9 月 23 日采集；选取深层样品另作宏基因组对比。",
+        "sample_design": "以 16S 比较九份泥浆流体样品，使用三份深层宏基因组研究优势谱系及功能潜力。",
+        "measured_or_derived": [
+          "采样表及研究跨区域群落比较前所说明的覆盖范围。"
+        ]
+      },
+      "key_findings": [
+        "九份 16S 图谱覆盖三座泥火山各三个深度层；基因组解析仅使用三份最深的样品，每座泥火山一份。"
+      ],
+      "limitations": [
+        "扩增子与宏基因组的深度覆盖不同；聚类可同时反映地质、地球化学和深度差异。遗传潜势不代表实测反应速率。"
+      ],
+      "cite_for": [
+        "用作冷泉流体的地质及微生物类比，讨论时区分泥浆流体与海洋近底水和沉积物。"
+      ],
+      "do_not_overcite": [
+        "扩增子与宏基因组的深度覆盖不同；聚类可同时反映地质、地球化学和深度差异。遗传潜势不代表实测反应速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f8605651a39c0fa0"
+    },
+    "src:fl-mid-atlantic-seep-slope-bottom-heatwaves": {
+      "title": "美国大西洋中部陆坡冷泉带底层海洋热浪",
+      "study_type": "冷泉水深增温事件的海洋重分析",
+      "study_profile": {
+        "spatial_scope": "大西洋中部湾陆坡上部水深 150—1,000 米，结合西北大西洋大范围环流背景。",
+        "temporal_scope": "1993 年 1 月至 2022 年 12 月逐日重分析场。",
+        "sample_design": "识别底温极端事件，并分析环流驱动与模拟水合物稳定带可能的位移。",
+        "measured_or_derived": [
+          "按论文局地极端事件阈值对逐日底温重分析进行分类。"
+        ]
+      },
+      "key_findings": [
+        "重分析识别研究区平均每年约两次底层热浪；事件平均持续 13.9 天，强度为 0.98 °C。"
+      ],
+      "limitations": [
+        "区域重分析及反演的水合物稳定性，不是沉积物增温、甲烷排放或群落响应的实测。"
+      ],
+      "cite_for": [
+        "可用于说明冷泉水深采样站位的底层水温具有时间变化。"
+      ],
+      "do_not_overcite": [
+        "区域重分析及反演的水合物稳定性，不是沉积物增温、甲烷排放或群落响应的实测。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "147dcb1dfe2db0ab"
     }
   },
   "claims": {
@@ -21586,12 +21846,12 @@
       "_source_hash": "0eabbf890800b7bc"
     },
     "claim:scs-haima-oil-degrading-isolates": {
-      "statement": "七株分离菌在室内实验中降解石油，原油、柴油及不同链长烷烃的降解表现不同。",
-      "scope": "海马沉积物来源五个富集联合体及细菌分离株。",
-      "evidence_basis": "富集石油利用群落，测试分离株生长及石油／烷烃降解。",
-      "locator": "摘要：研究设计与主要结果。",
-      "confidence_note": "富集性能不能证明天然深海压力下的存活、去除速率或修复效果。",
-      "_source_hash": "f39bddea74525266"
+      "statement": "图 1 显示细菌群落组成在实验室选择前后发生变化；五个来源样品的群落变化轨迹并不相同。实验结果仅证明受测对象在特定实验条件下可利用石油或烷烃。",
+      "scope": "海马冷泉 F、J、I、N、G 五个具有不同可见渗漏特征的站位表层沉积物。",
+      "evidence_basis": "比较石油选择前后的细菌标记基因群落，并独立测定所得联合体及分离株利用石油的表现。",
+      "locator": "材料与方法：沉积物采集；结果与讨论：石油对细菌群落的影响，图 1–3；联合体和分离株实验。",
+      "confidence_note": "培养群落不能代表原始沉积物中的完整群落。实验室底物利用不能量化原位烃类周转，也不能证明所有检出成员均具有相应活性。",
+      "_source_hash": "07f0556ff0cd6a24"
     },
     "claim:scs-srb-zero-valent-sulfur": {
       "statement": "CS1 可由硫代硫酸盐产生零价硫；PhsA 还原后经 SQR 氧化硫化物的证据支持受测途径。",
@@ -22146,12 +22406,12 @@
       "_source_hash": "b0f67e06642b1f39"
     },
     "claim:scs-shenhu-organic-matter-pyrolysis": {
-      "statement": "标志物指示海洋／陆源／再搬运有机质混合及深层储层烃贡献；当地沉积有机质生烃潜力较低。",
-      "scope": "神狐含水合物沉积物。",
-      "evidence_basis": "采用 Rock-Eval 热解及烃类标志物，比较有机质与储层来源特征。",
-      "locator": "摘要：研究设计与主要结果。",
-      "confidence_note": "可能的产甲烷菌标志物不能证明活跃产甲烷或当地生成水合物甲烷的比例。",
-      "_source_hash": "8143c7587e1efb67"
+      "statement": "W01B、W02B 和 W03B 的氢指数分别为 7–77、16–55 和 16–45 毫克烃／克有机碳；高成熟度甾烷和藿烷支持沉积物萃取物中还存在深部烃类输入。",
+      "scope": "神狐水合物区 W01B、W02B 和 W03B 三个钻孔的沉积物样品，站位水深约 1,274–1,310 米。",
+      "evidence_basis": "比较三个钻探站位的 Rock-Eval 热解指标及 GC–MS 生物标志物组成。",
+      "locator": "第 3.1–3.2 节和第 5 节；图 3、7；补充表 S1–S2。",
+      "confidence_note": "源岩归属是初步解释；热解与生物标志物数据未直接测量活跃的产甲烷过程或冷泉排放速率。",
+      "_source_hash": "d22f2765e0bde8ca"
     },
     "claim:scs-shenhu-hydrate-biomarkers": {
       "statement": "未分辨烃混合物及 25-norhopane 支持既往生物降解；研究未识别特异产甲烷菌标志物。",
@@ -22426,12 +22686,12 @@
       "_source_hash": "f015aaa67784ffb6"
     },
     "claim:gcs-okinawa-anme-iron-gradients": {
-      "statement": "ANME 支系垂向分层，ANME-1a／mcrA 模式与溶解铁相关。",
-      "scope": "冲绳海槽中部活跃冷泉沉积物。",
-      "evidence_basis": "分析 16S／mcrA 多样性与丰度，并结合孔隙水铁及沉积物化学。",
-      "locator": "摘要：研究设计与主要发现。",
-      "confidence_note": "铁相关性未通过实验确定铁依赖甲烷氧化或其通量贡献。",
-      "_source_hash": "fee524887edc8a23"
+      "statement": "ANME-3 主要见于较浅层样品，ANME-1 在推定的硫酸盐–甲烷过渡带附近及下方更丰富。文中排序分析显示，溶解 Fe²⁺ 和硫酸盐分别解释所选古菌群落数据变异的 25.5% 和 16.0%。",
+      "scope": "冲绳海槽中部活跃冷泉区一根长 1.45 米的沉积岩芯（GC2020-02）垂向样品；站位水深 956 米。",
+      "evidence_basis": "将按深度分析的 16S 及甲烷代谢标记与孔隙水甲烷、硫酸盐、硫化物及溶解铁相比较。",
+      "locator": "方法：样品采集与地球化学分析；结果：群落组成与环境驱动；图 2、4、7–8。",
+      "confidence_note": "各深度样品来自同一根岩芯，不能视为独立冷泉。标记基因丰度及与铁的关联既不能直接证明铁耦合厌氧甲烷氧化，也不能量化其速率。",
+      "_source_hash": "480daede0d20bc75"
     },
     "claim:gcs-black-sea-sulfur-decoupling": {
       "statement": "硫酸盐还原速率远高于厌氧甲烷氧化，提示所采沉积物硫化物生成还有其他来源。",
@@ -22570,12 +22830,12 @@
       "_source_hash": "113fcd7420fc6043"
     },
     "claim:gcs-hikurangi-plume-dilution": {
-      "statement": "模型底层水羽流可远距离侧向扩散，同位素及速率证据表明混合主导当地溶解甲烷模式。",
-      "scope": "希库朗伊陆缘东南部三处冷泉，模型另外推至其他区域冷泉。",
-      "evidence_basis": "将离散水样、拖曳甲烷传感器及洋流与 Gerris、ROMS 羽流模拟结合。",
-      "locator": "DOI 出版信息中提交的摘要：观测与 Gerris／ROMS 结果。",
-      "confidence_note": "羽流及区域排放估计依赖源与输运假设；浓度降低本身不等于微生物消耗。",
-      "_source_hash": "8c41dcf50b492a36"
+      "statement": "Maungaroa 和 Uruti 海脊站采样的溶解甲烷峰值超过 2 微摩尔／升（图 2）。最高浓度出现在底层水；Maungaroa 的一年期染料示踪模拟显示，示踪物向东北平流输运约 87 千米。",
+      "scope": "希库朗伊陆缘东南部的 Maungaroa、Glendhu 海脊和 Uruti 海脊三处采样冷泉，并开展模型外推。",
+      "evidence_basis": "结合离散水样、经校准的拖曳式甲烷观测及锚系海流记录，开展近场与远场水动力模拟。",
+      "locator": "第 2.2–2.4 节、第 3.1 和 3.3.1 节；图 2、7；补充表 S1。",
+      "confidence_note": "采样侧重近底层水；染料示踪范围代表一种输运情景，并非在 87 千米处实测到甲烷羽流，也不能量化海气甲烷通量。",
+      "_source_hash": "704880b6b95d8a4f"
     },
     "claim:gcs-norway-water-carbon-dom": {
       "statement": "近冷泉水体具有较高溶解无机碳及改变的 DOM／同位素模式，并结合水动力和颗粒控制解释。",
@@ -23106,20 +23366,20 @@
       "_source_hash": "afb9061ccc1dfdba"
     },
     "claim:gcs-vestnesa-glacial-seepage": {
-      "statement": "全新世细泥堆积后，渗漏在约 10–9 ka 减弱。海因里希冰阶 1 和新仙女木期为低到中等，博令–阿勒罗德期和早全新世最高。",
-      "scope": "斯瓦尔巴西北外海 Vestnesa 海脊，包括甲烷冷泉站。",
-      "evidence_basis": "43 根沉积物岩芯和 1,430 km 浅层地震测线，覆盖约最近 13 万年。",
-      "locator": "摘要：研究设计与主要发现。",
-      "confidence_note": "时间序列与该海脊的沉积作用相联系，不能替代构造控制，也不给出现今通量。",
-      "_source_hash": "2366bf871c3e2cd9"
+      "statement": "东、西部麻坑岩芯均记录到反复的 δ¹³C 负偏移，其中一次位于约 1.5 万年前的纹层。作者推断西部站位的渗漏在约 1.0–0.9 万年前减弱。",
+      "scope": "斯瓦尔巴西北外海 Vestnesa 海脊，包括东部活跃麻坑、西部弱活动或不活动麻坑，以及非渗漏对照站位。",
+      "evidence_basis": "整合 43 根沉积物岩芯和 1,430 千米浅地震剖面，并比较渗漏区与非渗漏区的有孔虫碳同位素记录。",
+      "locator": "第 2.1–2.2 和 4.2.2 节；图 4–5、9；补充图 S3–S4 和表 S1。",
+      "confidence_note": "壳体表面的自生碳酸盐包覆及保存差异会影响同位素代用指标；该记录用于重建渗漏影响事件，不能给出连续甲烷排放量，也不能证明变暖必然引起渗漏。",
+      "_source_hash": "2b423cf14d6d18e8"
     },
     "claim:gcs-barents-carbonate-uth-ages": {
-      "statement": "铀钍年龄为 13.5 至 1.2 ka，显示晚更新世到全新世的幕式碳酸盐形成。Storfjordrenna 与水合物相关的碳酸盐形成于约 6 至 1.2 ka。",
-      "scope": "三处活跃冷泉，水深 156–383 m：Storfjordrenna、Storbanken 高地和 Loppa 高地。",
-      "evidence_basis": "ROV 采集冷泉碳酸盐并做铀–钍定年。",
-      "locator": "摘要：研究设计与主要发现。",
-      "confidence_note": "碳酸盐年龄给出的是三处冷泉的沉淀时间，不能测量有多少甲烷进入大气。",
-      "_source_hash": "cd482f131e8c761f"
+      "statement": "Storfjordrenna 冷泉胶结物年龄为 6.3 ± 2.3 至 1.2 ± 0.1 千年前；Loppa 高地为 13.4 ± 0.7 至 4.1 ± 1.3 千年前；Storbanken 高地样品既有晚更新世年龄，也有全新世中期年龄。",
+      "scope": "利用遥控潜水器在 Storfjordrenna、Storbanken 高地和 Loppa 高地约 156–383 米水深采集的冷泉碳酸盐。",
+      "evidence_basis": "将矿物学和稳定同位素测量与 55 个微钻子样的铀–钍定年结合；排除四个质量较低的测值，并将珊瑚年龄单列。",
+      "locator": "第 2.2–2.3 和 3.1–3.2 节；表 1、图 4；补充图 S1–S6。",
+      "confidence_note": "铀–钍年龄测定的是所采样碳酸盐的生长时间，不能解析连续渗漏通量，也不能因某段时期缺少已定年的胶结物而认定渗漏停止。",
+      "_source_hash": "a5b2be0d50e36b89"
     },
     "claim:gcs-svalbard-fjord-hydrate-om": {
       "statement": "Hornsund 和 Tempelfjorden 的孔隙水淡化具有大气降水特征，符合海底地下水排放；Ekmanfjorden 则符合天然气水合物分解。异常低的有机 δ13C 和 δ15N 被部分归因于微生物对甲烷的利用。",
@@ -23346,12 +23606,12 @@
       "_source_hash": "c96365acff3e2c67"
     },
     "claim:scs-scs-tubular-carbonate": {
-      "statement": "显著负的 δ13C 和正的 δ18O 被解释为天然气水合物分解。无明显铈异常且铀富集，指示缺氧形成；随着通道变窄，硫酸盐驱动的 AOM 被推断增强。",
-      "scope": "来自南海的管状冷泉碳酸盐 SQW-65。",
-      "evidence_basis": "从外缘到核心分析矿物、碳氧同位素、稀土元素和铀富集。",
-      "locator": "摘要：研究设计与主要发现。",
-      "confidence_note": "一件管状样品不能确定区域性水合物分解事件，AOM 增强也是根据从外缘到核心的趋势推断的。",
-      "_source_hash": "14c851821b9315af"
+      "statement": "从外缘向内侧，碳酸盐矿物含量下降而石英含量增加。14 个子样的碳酸盐 δ¹³C 为 −42.6‰ 至 −33.2‰；作者据此推断甲烷来源碳参与了碳酸盐形成。",
+      "scope": "南海北部东沙陆坡约 500 米水深采集的一件管状碳酸盐（SQW-65）。",
+      "evidence_basis": "沿该管状样品从外缘到内侧比较矿物组成、元素地球化学与碳氧同位素。",
+      "locator": "第 3 节材料与方法；第 4.1–4.2 节；图 2–4；补充表 S1–S2。",
+      "confidence_note": "径向剖面来自单件碳酸盐，不能视为多个独立冷泉的重复。同位素可支持来源解释，但不能量化甲烷氧化速率或区域通量。",
+      "_source_hash": "6ab2469b84bca44c"
     },
     "claim:scs-seep-carbonate-molybdenum": {
       "statement": "碳酸盐与有机质的 δ98Mo 差值为 0.72‰ 至 1.01‰，并与碳同位素、有机碳、钼和黄铁矿同步变化。作者将其解释为硫酸盐还原期间轻钼同位素被有机质吸附。",
@@ -23490,12 +23750,12 @@
       "_source_hash": "8e747b162296a21e"
     },
     "claim:scs-qiongdongnan-pore-pressure": {
-      "statement": "非喷口站位主要表现为正超孔隙压力消散。只有两个活动喷口转为持续的负超孔隙压力，过零时间分别为 0.3–3.2 min 和 5.6–8.7 min，最低值约为 −22.1 至 −19.8 kPa 和 −27.3 至 −22.0 kPa。附近 A2 十字板站 85 cm 沉积物的峰值抗剪强度高于 55 cm 和 70 cm，灵敏度则更低。",
-      "scope": "南海北部琼东南冷泉区蛟龙号载人潜水器的六个站位，以及附近一个十字板剪切站。",
-      "evidence_basis": "比较非喷口与活动喷口在探头贯入后的原位超孔隙压力，并对附近沉积物做十字板剪切。",
-      "locator": "出版方摘要：研究设计以及喷口与非喷口的压力结果。",
-      "confidence_note": "负压路径是贯入后的短期响应，并在空间上与可见喷溢相伴。它不是区域孔隙压力定律，也不是甲烷通量。",
-      "_source_hash": "d1c9428077d512d1"
+      "statement": "在可见流体排放的 S05 和 S06 站，探针贯入后，超额孔隙压力由正转为持续负值；S05 各传感器的最低值为 −22.1 至 −19.8 千帕，S06 为 −27.3 至 −22.0 千帕。",
+      "scope": "琼东南冷泉区蛟龙号载人潜水器调查的六个站位，其中两处可见流体排放，另有一处附近的十字板剪切测试站。",
+      "evidence_basis": "记录探针贯入浅层海床后的超额孔隙压力，并比较活动喷口与另外四个站位。",
+      "locator": "第 2.1 节现场研究；第 3.1–3.2 节；图 5–6。",
+      "confidence_note": "这是局地扰动后的超额孔隙压力响应，并非贯入前压力或甲烷通量的测量。两处可见活动站位不能代表整个海盆。",
+      "_source_hash": "941f5998a3e1d804"
     },
     "claim:scs-haima-sers-cyanide-nitrogen": {
       "statement": "摘要把传感器记录作为一条节能固氮途径的原位证据，并把氰化物解释为沿所测梯度被消耗的微生物“流通货币”。部署章节和图 5 将这些测试放在海马冷泉。",
@@ -26371,7 +26631,7 @@
     },
     "claim:fl-bipolar-aquatic-giant-virus-data-catalog-polar-data-coverage-and-representatives": {
       "statement": "目录从 1,198 个宏基因组汇总 1,565 个巨型病毒代表性基因组分箱。输入包括 25 份北极海冰样本和 654 份南极盐湖样本，两类样本数量并不均衡。",
-      "scope": "复用公开海水、北极海冰及南极盐湖宏基因组；输入数量合计跨生境数据，并非平衡的双极调查。",
+      "scope": "复用公开海水、北极海冰及南极盐湖宏基因组；输入数量合计跨生境数据，并非平衡的两极调查。",
       "evidence_basis": "按生境统计的输入样本数量及最终目录汇总。",
       "locator": "方法：数据收集、图 1 及补充表 1；数据记录和技术验证。",
       "confidence_note": "组装条目较多不表示感染或活动较强；生境、调查、测序和覆盖度差异使目录原始计数不能直接比较区域丰富度。",
@@ -26411,7 +26671,7 @@
     },
     "claim:fl-dry-valleys-lithobiont-dew-frost-potential-marble-point-frost-window": {
       "statement": "马布尔角仅按温度估算，每年约有 49.4 小时可能形成霜；按作者的风速、时段及降雪筛选条件，推算的生长季窗口降至每年约 0.8 小时。",
-      "scope": "弗里克塞尔湖、探险者湾的低海拔干谷站及沿海马布尔角；马布尔角直接测定岩面温度。",
+      "scope": "弗里克塞尔湖、科考者湾的低海拔干谷站及沿海马布尔角；马布尔角直接测定岩面温度。",
       "evidence_basis": "比较空气霜点与实测岩面温度，并依据环境条件筛选候选事件。",
       "locator": "材料与方法：气象测量及露霜量估算；结果：表 3。",
       "confidence_note": "估算的凝结时段并非直接测得岩栖生物水分吸收或活动；分析不涵盖所有海拔、融雪水源或避风裂隙。",
@@ -26624,6 +26884,86 @@
       "locator": "方法第 2.3—2.6 节；结果第 3.6 节，图 4。",
       "confidence_note": "色素类别并非物种清单；配对捕集器样本少，不能据此断言某浮游植物类群导致碳通量。",
       "_source_hash": "26b9f05213726165"
+    },
+    "claim:fl-arctic-century-island-soil-depths-depth-and-vegetation-marker-contrast": {
+      "statement": "有植被岛屿表土的真菌 ITS 拷贝数较高；两类岛屿中原核 16S 拷贝数在 0—2 厘米以下下降，但植被覆盖效应不显著。",
+      "scope": "格雷厄姆贝尔、共青团员、十月革命和维泽岛；每岛三个土坑，分别采集三个土层。",
+      "evidence_basis": "同一土壤调查中按深度分层对比标记基因拷贝数。",
+      "locator": "材料与方法：研究区与土壤采样；结果：较高有机质和微生物量，表 1—2。",
+      "confidence_note": "植被为观察变量而非操纵变量，并与岛屿身份共变；标记拷贝数及预测性状不代表碳周转速率。",
+      "_source_hash": "559a735615c63ba0"
+    },
+    "claim:fl-potter-cove-plastic-pellet-colonization-exposure-time-versus-polymer-type": {
+      "statement": "在所报告检验中，加权 UniFrac 图谱随暴露时间差异显著（R² = .437，p = .001）；聚合物种类项不显著（R² = .143，p = .649）。",
+      "scope": "乔治王岛卡利尼站附近的波特湾；在近表层海水暴露三种原生塑料材料。",
+      "evidence_basis": "对比四次现场回收中的三种聚合物群落。",
+      "locator": "方法第 2.1—2.6 节；结果第 3 节，加权 UniFrac 分析、图 4—5 及 S4。",
+      "confidence_note": "每个采样时点回收一个布放系统；时长与单套装置因素未完全分离。表面氧化不证明聚合物被矿化。",
+      "_source_hash": "39323a7db30da0b1"
+    },
+    "claim:fl-chukchi-ice-model-light-bloom-sensitivity-ice-light-configuration-earlier-bloom": {
+      "statement": "允许光穿透年轻海冰的 neXtSIM 设置在两个对比年份的藻华起始均最早，但未产生最大的夏季生产力峰值。",
+      "scope": "北大西洋—北冰洋耦合模型中的楚科奇海区域。",
+      "evidence_basis": "对比不同模拟设置中的春季藻华起始与夏季总初级生产力。",
+      "locator": "材料与方法第 2.1—2.3 节；结果第 3.1—3.3 节、图 4—5、图 8。",
+      "confidence_note": "生产力及起始时间为模拟输出，并非观测；敏感性对比不直接解析特定藻类或现场光适应。",
+      "_source_hash": "94d35cf7afbea8be"
+    },
+    "claim:fl-fram-gelatinous-zooplankton-marker-evaluation-coi-and-18s-complementary-recovery": {
+      "statement": "模拟群落分析中，COI 未检出栉水母，18S 则能检出；18S 参考序列可能存在多个近似匹配，部分归属只能到属或科。",
+      "scope": "弗拉姆海峡 HAUSGARTEN 观测站 HG-IX；以网采刺胞动物和栉水母组成已知模拟群落。",
+      "evidence_basis": "模拟群落检出与标本条形码的参考数据库匹配结果。",
+      "locator": "方法第 2.1—2.4 节；结果第 3.3—3.4 节、图 3、补充表 S6—S7。",
+      "confidence_note": "模拟群落具有局地性，不能校准所有北极类群；读段相对丰度不等于环境丰度，参考数据库也限制归属。",
+      "_source_hash": "df6d8403b5980eca"
+    },
+    "claim:fl-tuktoyaktuk-coastal-soil-brackish-methane-coastal-polygon-retained-methane-production": {
+      "statement": "加半咸水样品的产甲烷速率由未检出至 415.4 ± 69.2 nmol cm⁻³ d⁻¹；最大值来自一个高中心海岸多边形地貌的浅层土壤。",
+      "scope": "加拿大北极图克托亚克图克附近的 Reindeer Point、Toker Point 及港区；包含内陆、海岸及海洋样本。",
+      "evidence_basis": "由缺氧培养中甲烷积累估算的潜在速率。",
+      "locator": "方法第 2.1、2.3—2.4 节；结果第 3.2 节、图 4—5；讨论第 4.1 节。",
+      "confidence_note": "添加试验不确立与配对淡水对照相比的剂量响应，也不代表区域大气通量。潜在速率不含甲烷氧化及野外输运。",
+      "_source_hash": "24a26d70be30f463"
+    },
+    "claim:fl-south-shetlands-archived-island-soil-composites-island-composites-different-dominant-phyla": {
+      "statement": "厚壁菌门在格林尼治与托雷岛混合样中的报告占比最高；迪岛样品以放线菌门为主。",
+      "scope": "南设得兰群岛的托雷、巴里恩托斯、格林尼治与迪岛。",
+      "evidence_basis": "四岛混合样的细菌扩增子相对组成。",
+      "locator": "材料与方法第 2.1—2.5 节；结果第 3.1—3.3 节，图 2。",
+      "confidence_note": "每座岛屿仅一个混合样，掩盖了岛内差异。采样年份不同于发表年份，DNA 不证明活性。",
+      "_source_hash": "81fac3e0f70f6c36"
+    },
+    "claim:fl-baiyun-pyrite-nickel-molybdenum-grains-nickel-and-molybdenum-correlate-with-different-textures": {
+      "statement": "在 W03B，Ni 富集与微晶直径有关，而 Mo 富集与莓球粒径及估算的微晶数量有关。",
+      "scope": "南海北部白云凹陷；神狐两个钻孔站位 GMGS4-SC-W02B 和 GMGS4-SC-W03B。",
+      "evidence_basis": "将显微尺寸分布与 W03B 微量元素测定数据配对。",
+      "locator": "方法第 3.1—3.4 节；结果第 4.2—4.3 节、表 2、图 8；讨论第 5.4 节。",
+      "confidence_note": "形态与金属的相关性不能单独证明元素进入矿物的机制；未建立细化岩芯年代模型，也未直接测量现代甲烷通量。",
+      "_source_hash": "8ef1309c408c7613"
+    },
+    "claim:fl-naftlije-salsa-lake-seasonal-mud-volcano-community-dominant-phylum-masks-order-turnover": {
+      "statement": "三次样品中假单胞菌门均占最大比例，但 11 月与 9 月的复合水样中占比最高的目不同。",
+      "scope": "伊朗里海南东盆地 Naftlije 泥火山的 Salsa 盐湖；浅水及沉积物不同于深部泥火山喷口流体。",
+      "evidence_basis": "三次复合水样的扩增子相对丰度汇总。",
+      "locator": "材料与方法：采样与试验设计；结果与讨论：整体分类组成，图 5—6。",
+      "confidence_note": "三个时点不是重复季节周期；相对读段、湖水颜色及化学组成不能证明造成藻华的途径或甲烷周转速率。",
+      "_source_hash": "8193734d927e681e"
+    },
+    "claim:fl-bulganak-mud-volcano-fluids-depth-community-fluid-survey-versus-metagenome-depth-coverage": {
+      "statement": "九份 16S 图谱覆盖三座泥火山各三个深度层；基因组解析仅使用三份最深的样品，每座泥火山一份。",
+      "scope": "刻赤附近布尔加纳克泥火山场的 Andrusov、Tishchenko、Oldenburg 三座泥火山；各取三层流体。",
+      "evidence_basis": "采样表及研究跨区域群落比较前所说明的覆盖范围。",
+      "locator": "材料与方法：站位表征及宏基因组测序；结果与讨论：16S 群落结构及 MAG，表 1 和表 4。",
+      "confidence_note": "扩增子与宏基因组的深度覆盖不同；聚类可同时反映地质、地球化学和深度差异。遗传潜势不代表实测反应速率。",
+      "_source_hash": "ba17b44713e8530c"
+    },
+    "claim:fl-mid-atlantic-seep-slope-bottom-heatwaves-reanalysis-bottom-event-duration-intensity": {
+      "statement": "重分析识别研究区平均每年约两次底层热浪；事件平均持续 13.9 天，强度为 0.98 °C。",
+      "scope": "大西洋中部湾陆坡上部水深 150—1,000 米，结合西北大西洋大范围环流背景。",
+      "evidence_basis": "按论文局地极端事件阈值对逐日底温重分析进行分类。",
+      "locator": "方法：西北大西洋重分析及海洋热浪；结果：海底海洋热浪，图 1 和补充图 1。",
+      "confidence_note": "区域重分析及反演的水合物稳定性，不是沉积物增温、甲烷排放或群落响应的实测。",
+      "_source_hash": "028e0132868c648d"
     }
   },
   "concepts": {
@@ -28849,6 +29189,27 @@
       "plate_unavailable": "No reviewed example is available.",
       "stat_full_text": "Full-text reviewed",
       "review_stamp": "Latest full-text review · {date}",
+      "nav_updates": "Updates",
+      "updates_kicker": "Editorial record",
+      "updates_title": "Review releases.",
+      "updates_intro": "See what changed in each batch. Newly curated papers and records upgraded from abstract-only evidence are counted separately.",
+      "updates_release_label": "Review release",
+      "updates_kind_label": "Type of review change",
+      "updates_meta": "Release {version} · {date}",
+      "updates_all": "All",
+      "updates_new": "New profiles",
+      "updates_upgraded": "Upgrades",
+      "updates_new_tag": "New profile",
+      "updates_upgraded_tag": "Full-text upgrade",
+      "updates_browse_all": "Browse papers",
+      "updates_browse": "Browse papers ({count})",
+      "updates_export": "Download APA 7",
+      "updates_share": "Copy batch link",
+      "updates_empty": "This release has no papers in this category.",
+      "updates_export_title": "Atlas review release {version} · APA 7",
+      "updates_corpus": "Release {version} · {kind}",
+      "updates_selection": "Review release {version}",
+      "updates_status": "Release {version}: {count} papers in {kind}.",
       "coverage_kicker": "Geographic index",
       "coverage_title": "Where the studies are.",
       "coverage_summary": "Select a region to browse its papers. A study can appear in more than one region.",
@@ -29169,6 +29530,27 @@
       "plate_unavailable": "暂无已核查全文的研究案例。",
       "stat_full_text": "已核查全文",
       "review_stamp": "最近一次全文核查 · {date}",
+      "nav_updates": "更新",
+      "updates_kicker": "文献核查记录",
+      "updates_title": "近期核查发布",
+      "updates_intro": "按批次查看新增文献和核查进展。新建档的论文与从摘要核查提升为全文核查的论文分开统计。",
+      "updates_release_label": "选择发布版本",
+      "updates_kind_label": "查看的更新类型",
+      "updates_meta": "版本 {version} · {date}",
+      "updates_all": "全部",
+      "updates_new": "新建档",
+      "updates_upgraded": "补核全文",
+      "updates_new_tag": "新建档",
+      "updates_upgraded_tag": "已补核全文",
+      "updates_browse_all": "浏览论文",
+      "updates_browse": "浏览论文（{count} 篇）",
+      "updates_export": "下载 APA 7 参考文献",
+      "updates_share": "复制批次链接",
+      "updates_empty": "此批次没有这类记录。",
+      "updates_export_title": "图谱版本 {version} · APA 7 参考文献",
+      "updates_corpus": "版本 {version} · {kind}",
+      "updates_selection": "核查版本 {version}",
+      "updates_status": "版本 {version}：{kind}，共 {count} 篇。",
       "coverage_kicker": "地理索引",
       "coverage_title": "研究分布在哪里？",
       "coverage_summary": "选择区域，浏览对应的研究。同一篇论文可能涉及多个区域。",
@@ -29315,6 +29697,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-05T05:13:25.913257+00:00",
+  "generated_at": "2026-12-10T02:51:43.995979+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

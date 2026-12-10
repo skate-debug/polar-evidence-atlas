@@ -6570,116 +6570,6 @@
       "publication_stage": "journal_record"
     },
     {
-      "id": "seep-candidate:10-1093-gpbjnl-qzaf109",
-      "doi": "10.1093/gpbjnl/qzaf109",
-      "collection": "scs-cold-seeps",
-      "status": "candidate",
-      "title": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
-      "publication_date": "2025-11-25",
-      "publication_date_precision": "day",
-      "year": 2025,
-      "publication_stage": "journal_record",
-      "authors": [
-        "Hao Chen (陈浩)",
-        "Mengna Li (李梦娜)",
-        "Zhaoshan Zhong (钟兆山)",
-        "Inge Seim",
-        "Minxiao Wang (王敏晓)",
-        "Chao Lian (连超)",
-        "Lianhong Zhuo (卓联鸿)",
-        "Xinjiang Wan (宛新江)",
-        "Hao Wang (王昊)",
-        "Guanghui Han (韩广辉)",
-        "Li Zhou (周丽)",
-        "Huan Zhang (张峘)",
-        "Lei Cao (曹磊)",
-        "Chaolun Li (李超伦)"
-      ],
-      "author_records": [
-        {
-          "firstName": "Hao",
-          "lastName": "Chen (陈浩)"
-        },
-        {
-          "firstName": "Mengna",
-          "lastName": "Li (李梦娜)"
-        },
-        {
-          "firstName": "Zhaoshan",
-          "lastName": "Zhong (钟兆山)"
-        },
-        {
-          "firstName": "Inge",
-          "lastName": "Seim"
-        },
-        {
-          "firstName": "Minxiao",
-          "lastName": "Wang (王敏晓)"
-        },
-        {
-          "firstName": "Chao",
-          "lastName": "Lian (连超)"
-        },
-        {
-          "firstName": "Lianhong",
-          "lastName": "Zhuo (卓联鸿)"
-        },
-        {
-          "firstName": "Xinjiang",
-          "lastName": "Wan (宛新江)"
-        },
-        {
-          "firstName": "Hao",
-          "lastName": "Wang (王昊)"
-        },
-        {
-          "firstName": "Guanghui",
-          "lastName": "Han (韩广辉)"
-        },
-        {
-          "firstName": "Li",
-          "lastName": "Zhou (周丽)"
-        },
-        {
-          "firstName": "Huan",
-          "lastName": "Zhang (张峘)"
-        },
-        {
-          "firstName": "Lei",
-          "lastName": "Cao (曹磊)"
-        },
-        {
-          "firstName": "Chaolun",
-          "lastName": "Li (李超伦)"
-        }
-      ],
-      "journal": "Genomics, Proteomics &amp; Bioinformatics",
-      "volume": "24",
-      "issue": "1",
-      "pages": "",
-      "pmid": "41289084",
-      "pmcid": "PMC13401447",
-      "url": "https://doi.org/10.1093/gpbjnl/qzaf109",
-      "compartments": [
-        "symbiosis"
-      ],
-      "topics": [
-        "symbioses",
-        "methane"
-      ],
-      "sites": [
-        "site-f"
-      ],
-      "priority": "microbial",
-      "classification_basis": "Source-scoped classification from the inspected curation profile",
-      "matched_queries": [
-        "inspected-scs-supplement"
-      ],
-      "discovery_source": "Primary-source citation and Methods follow-up",
-      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
-      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
-    },
-    {
       "id": "seep-candidate:10-31035-cg2025196",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -6805,6 +6695,91 @@
       "discovery_source": "Crossref publisher-deposited metadata",
       "first_discovered_at": "2026-10-13T02:55:54.512669+00:00",
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
+    },
+    {
+      "id": "seep-candidate:10-3389-fmars-2026-1771442",
+      "doi": "10.3389/fmars.2026.1771442",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Ni and Mo enrichment mechanisms in framboidal pyrite during methane-release events (Baiyun Sag, South China Sea)",
+      "publication_date": "2026-01-30",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Qiang Song",
+        "Jiasheng Wang",
+        "Thomas J. Algeo",
+        "Liyuan Xu",
+        "Can Chen",
+        "Zhou Wang",
+        "Cong Cheng",
+        "Kunlong Geng",
+        "Qing Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Qiang",
+          "lastName": "Song"
+        },
+        {
+          "firstName": "Jiasheng",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Thomas J.",
+          "lastName": "Algeo"
+        },
+        {
+          "firstName": "Liyuan",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Can",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Zhou",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Cong",
+          "lastName": "Cheng"
+        },
+        {
+          "firstName": "Kunlong",
+          "lastName": "Geng"
+        },
+        {
+          "firstName": "Qing",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "Frontiers in Marine Science",
+      "volume": "13",
+      "issue": "",
+      "pages": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fmars.2026.1771442",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "shenhu"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-10T02:55:19.075623+00:00",
+      "last_seen_at": "2026-12-10T02:55:19.075623+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-marpolbul-2026-119308",
@@ -8101,6 +8076,116 @@
         "Journal Article"
       ],
       "publication_stage": "journal_record"
+    },
+    {
+      "id": "seep-candidate:10-1093-gpbjnl-qzaf109",
+      "doi": "10.1093/gpbjnl/qzaf109",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Function and Development of Deep-sea Mussel Bacteriocytes Revealed by snRNA-seq and Spatial Transcriptomics",
+      "publication_date": "2025-11-25",
+      "publication_date_precision": "day",
+      "year": 2025,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Hao Chen (陈浩)",
+        "Mengna Li (李梦娜)",
+        "Zhaoshan Zhong (钟兆山)",
+        "Inge Seim",
+        "Minxiao Wang (王敏晓)",
+        "Chao Lian (连超)",
+        "Lianhong Zhuo (卓联鸿)",
+        "Xinjiang Wan (宛新江)",
+        "Hao Wang (王昊)",
+        "Guanghui Han (韩广辉)",
+        "Li Zhou (周丽)",
+        "Huan Zhang (张峘)",
+        "Lei Cao (曹磊)",
+        "Chaolun Li (李超伦)"
+      ],
+      "author_records": [
+        {
+          "firstName": "Hao",
+          "lastName": "Chen (陈浩)"
+        },
+        {
+          "firstName": "Mengna",
+          "lastName": "Li (李梦娜)"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong (钟兆山)"
+        },
+        {
+          "firstName": "Inge",
+          "lastName": "Seim"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang (王敏晓)"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lian (连超)"
+        },
+        {
+          "firstName": "Lianhong",
+          "lastName": "Zhuo (卓联鸿)"
+        },
+        {
+          "firstName": "Xinjiang",
+          "lastName": "Wan (宛新江)"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang (王昊)"
+        },
+        {
+          "firstName": "Guanghui",
+          "lastName": "Han (韩广辉)"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Zhou (周丽)"
+        },
+        {
+          "firstName": "Huan",
+          "lastName": "Zhang (张峘)"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao (曹磊)"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li (李超伦)"
+        }
+      ],
+      "journal": "Genomics, Proteomics &amp; Bioinformatics",
+      "volume": "24",
+      "issue": "1",
+      "pages": "",
+      "pmid": "41289084",
+      "pmcid": "PMC13401447",
+      "url": "https://doi.org/10.1093/gpbjnl/qzaf109",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-05T05:12:07.517247+00:00",
+      "last_seen_at": "2026-12-05T05:12:07.517247+00:00"
     },
     {
       "id": "seep-candidate:10-3390-microorganisms13122672",

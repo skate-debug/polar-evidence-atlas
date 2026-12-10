@@ -52885,6 +52885,262 @@
       },
       "article-number": "1714180"
     },
+    "10.3389/fmars.2026.1771442": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                30
+              ]
+            ],
+            "date-time": "2026-01-30T00:00:00Z",
+            "timestamp": 1769731200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmars.2026.1771442",
+      "type": "journal-article",
+      "title": "Ni and Mo enrichment mechanisms in framboidal pyrite during methane-release events (Baiyun Sag, South China Sea)",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Qiang",
+          "family": "Song",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiasheng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas J.",
+          "family": "Algeo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "Department of Geosciences, University of Cincinnati",
+              "place": [
+                "Cincinnati, OH, United States"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Oil and Gas Reservoir Geology and Exploitation, Chengdu University of Technology",
+              "place": [
+                "Chengdu, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Liyuan",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Can",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Geosciences, Yangtze University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhou",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cong",
+          "family": "Cheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Geosciences, Yangtze University",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kunlong",
+          "family": "Geng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Hubei Key Laboratory of Marine Geological Resources & College of Marine Science and Technology, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Geomicrobiology and Environmental Changes, China University of Geosciences",
+              "place": [
+                "Wuhan, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Qingdao Institute of Marine Geology",
+              "place": [
+                "Qingdao, Shandong, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Marine Science",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            30
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmars.2026.1771442",
+      "relation": {},
+      "article-number": "1771442"
+    },
     "10.3389/fmicb.2020.01409": {
       "publisher": "Frontiers Media SA",
       "license": [

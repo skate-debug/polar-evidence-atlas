@@ -412,6 +412,18 @@ UI_EN.update({
     "plate_study_seafloor": "Sediment cores at Jiaolong F3", "plate_unavailable": "No reviewed example is available.",
     "intro_discovery": "Discovery records", "stat_full_text": "Full-text reviewed",
     "review_stamp": "Latest full-text review · {date}",
+    "nav_updates": "Updates", "updates_kicker": "Editorial record", "updates_title": "Review releases.",
+    "updates_intro": "See what changed in each batch. Newly curated papers and records upgraded from abstract-only evidence are counted separately.",
+    "updates_release_label": "Review release", "updates_kind_label": "Type of review change",
+    "updates_meta": "Release {version} · {date}", "updates_all": "All",
+    "updates_new": "New profiles", "updates_upgraded": "Upgrades",
+    "updates_new_tag": "New profile", "updates_upgraded_tag": "Full-text upgrade",
+    "updates_browse_all": "Browse papers", "updates_browse": "Browse papers ({count})",
+    "updates_export": "Download APA 7", "updates_share": "Copy batch link",
+    "updates_empty": "This release has no papers in this category.",
+    "updates_export_title": "Atlas review release {version} · APA 7",
+    "updates_corpus": "Release {version} · {kind}", "updates_selection": "Review release {version}",
+    "updates_status": "Release {version}: {count} papers in {kind}.",
     "coverage_kicker": "Geographic index", "coverage_title": "Where the studies are.",
     "coverage_summary": "Select a region to browse its papers. A study can appear in more than one region.",
     "register_region": "Research region", "register_curated": "Curated", "register_checked": "Full text",
@@ -458,6 +470,18 @@ UI_ZH.update({
     "plate_study_seafloor": "蛟龙冷泉 F3 站的沉积物岩芯", "plate_unavailable": "暂无已核查全文的研究案例。",
     "intro_discovery": "检索候选记录", "stat_full_text": "已核查全文",
     "review_stamp": "最近一次全文核查 · {date}",
+    "nav_updates": "更新", "updates_kicker": "文献核查记录", "updates_title": "近期核查发布",
+    "updates_intro": "按批次查看新增文献和核查进展。新建档的论文与从摘要核查提升为全文核查的论文分开统计。",
+    "updates_release_label": "选择发布版本", "updates_kind_label": "查看的更新类型",
+    "updates_meta": "版本 {version} · {date}", "updates_all": "全部",
+    "updates_new": "新建档", "updates_upgraded": "补核全文",
+    "updates_new_tag": "新建档", "updates_upgraded_tag": "已补核全文",
+    "updates_browse_all": "浏览论文", "updates_browse": "浏览论文（{count} 篇）",
+    "updates_export": "下载 APA 7 参考文献", "updates_share": "复制批次链接",
+    "updates_empty": "此批次没有这类记录。",
+    "updates_export_title": "图谱版本 {version} · APA 7 参考文献",
+    "updates_corpus": "版本 {version} · {kind}", "updates_selection": "核查版本 {version}",
+    "updates_status": "版本 {version}：{kind}，共 {count} 篇。",
     "coverage_kicker": "地理索引", "coverage_title": "研究分布在哪里？",
     "coverage_summary": "选择区域，浏览对应的研究。同一篇论文可能涉及多个区域。",
     "register_region": "研究区域", "register_curated": "精选论文", "register_checked": "已核查全文",
@@ -1360,7 +1384,9 @@ def main() -> int:
     translations["schema_version"] = "1.0"
     translations["language"] = "zh-CN"
     translations["source_language"] = "en"
-    translations["ui"] = {"en": UI_EN, "zh-CN": UI_ZH}
+    ui = {"en": UI_EN, "zh-CN": UI_ZH}
+    ui_stale = translations.get("ui") != ui
+    translations["ui"] = ui
     translations["labels"] = LABELS_ZH
     translations.setdefault("sources", {})
     translations.setdefault("claims", {})
@@ -1373,7 +1399,9 @@ def main() -> int:
             print("Missing: " + ", ".join(missing[:12]) + ("…" if len(missing) > 12 else ""))
         if stale:
             print("Stale: " + ", ".join(stale[:12]) + ("…" if len(stale) > 12 else ""))
-        return 1 if missing or stale else 0
+        if ui_stale:
+            print("The bundled interface translations are stale; run make translations.")
+        return 1 if missing or stale or ui_stale else 0
 
     cache: dict[str, str] = {}
     groups = (

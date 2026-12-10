@@ -1,0 +1,323 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.3389/fmars.2026.1771442",
+      "slug": "baiyun-pyrite-nickel-molybdenum-grains",
+      "title_zh": "白云凹陷古甲烷释放记录中黄铁矿的镍、钼富集",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:south-china-sea"
+      ],
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:trace-metal-analysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1771442/full",
+      "type": [
+        "Microtexture and trace-metal comparison in drill cores",
+        "钻孔岩芯中显微结构与微量金属对比"
+      ],
+      "scope": [
+        "Baiyun Sag, northern South China Sea; two Shenhu drilling sites GMGS4-SC-W02B and GMGS4-SC-W03B.",
+        "南海北部白云凹陷；神狐两个钻孔站位 GMGS4-SC-W02B 和 GMGS4-SC-W03B。"
+      ],
+      "time": [
+        "Expedition GMGS4 aboard Fugro Voyager in 2016; the core record describes past seepage indicators.",
+        "2016 年 Fugro Voyager 号 GMGS4 航次；岩芯提供古渗漏指标。"
+      ],
+      "design": [
+        "Compared pyrite textures and sulfur isotopes, and linked new grain measurements to the previously published W03B trace metal data.",
+        "比较黄铁矿显微结构和硫同位素，并将新增颗粒测量与 W03B 已发布的微量金属数据对照。"
+      ],
+      "use": [
+        "Use to discuss why two pyrite-hosted trace metals need not encode the same sedimentary process.",
+        "用于讨论同一黄铁矿载体中的两种微量金属可能反映不同沉积过程。"
+      ],
+      "limit": [
+        "Texture–metal correlations do not establish the incorporation mechanism by themselves, and there is no detailed core-based age model or direct modern methane flux measurement.",
+        "形态与金属的相关性不能单独证明元素进入矿物的机制；未建立细化岩芯年代模型，也未直接测量现代甲烷通量。"
+      ],
+      "collection": "scs-cold-seeps",
+      "sites": [
+        "shenhu"
+      ],
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "nickel-and-molybdenum-correlate-with-different-textures",
+          "object": "habitat:hydrate-bearing-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "At W03B, Ni enrichment was associated with microcrystal diameter, whereas Mo enrichment was associated with framboid diameter and estimated microcrystal number.",
+            "在 W03B，Ni 富集与微晶直径有关，而 Mo 富集与莓球粒径及估算的微晶数量有关。"
+          ],
+          "basis": [
+            "Microscopy-derived size distributions paired with W03B trace-element measurements.",
+            "将显微尺寸分布与 W03B 微量元素测定数据配对。"
+          ],
+          "locator": [
+            "Methods §§3.1–3.4; Results §§4.2–4.3, Table 2 and Figure 8; Discussion §5.4.",
+            "方法第 3.1—3.4 节；结果第 4.2—4.3 节、表 2、图 8；讨论第 5.4 节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-026-65165-5",
+      "slug": "naftlije-salsa-lake-seasonal-mud-volcano-community",
+      "title_zh": "伊朗 Naftlije 泥火山盐湖三个时点的微生物群落",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:caspian-seeps"
+      ],
+      "habitats": [
+        "habitat:lake",
+        "habitat:terrestrial-methane-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-026-65165-5",
+      "type": [
+        "Repeated brine survey at a terrestrial mud volcano",
+        "陆地泥火山盐水湖重复调查"
+      ],
+      "scope": [
+        "Salsa Lake at Naftlije Mud Volcano, southeastern Caspian Basin, Iran; shallow water and sediment, distinct from deep crater fluids.",
+        "伊朗里海南东盆地 Naftlije 泥火山的 Salsa 盐湖；浅水及沉积物不同于深部泥火山喷口流体。"
+      ],
+      "time": [
+        "November 2022, April 2023 and September 2023, one composite water sequencing sample per visit.",
+        "2022 年 11 月、2023 年 4 月和 9 月；每次调查测序分析一份复合水样。"
+      ],
+      "design": [
+        "Profiled dissolved ions and compared prokaryotic 16S composition among visits and sample media.",
+        "测定溶解离子，按采样时点和介质对比原核微生物 16S 群落。"
+      ],
+      "use": [
+        "Use as a terrestrial saline mud-volcano analogue and to distinguish lake-surface communities from deep methanotrophic assemblages.",
+        "可作陆地盐水泥火山类比，并将浅水湖泊群落与深部甲烷氧化群落区分。"
+      ],
+      "limit": [
+        "Three visits do not replicate a seasonal cycle. Relative reads, lake color and chemistry cannot show the pathway causing a bloom or the rate of methane turnover.",
+        "三个时点不是重复季节周期；相对读段、湖水颜色及化学组成不能证明造成藻华的途径或甲烷周转速率。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "caspian"
+      ],
+      "compartments": [
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "findings": [
+        {
+          "id": "dominant-phylum-masks-order-turnover",
+          "object": "habitat:lake",
+          "evidence": "reported",
+          "statement": [
+            "Pseudomonadota remained the largest phylum component on all three visits, but the highest-abundance orders differed between the November and September composite waters.",
+            "三次样品中假单胞菌门均占最大比例，但 11 月与 9 月的复合水样中占比最高的目不同。"
+          ],
+          "basis": [
+            "Amplicon relative-abundance summaries for the three composite water collections.",
+            "三次复合水样的扩增子相对丰度汇总。"
+          ],
+          "locator": [
+            "Materials and methods, Sample collection and experimental design; Result and discussion, Overall taxonomic distribution, Figures 5–6.",
+            "材料与方法：采样与试验设计；结果与讨论：整体分类组成，图 5—6。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2026.1892847",
+      "slug": "bulganak-mud-volcano-fluids-depth-community",
+      "title_zh": "布尔加纳克陆地泥火山分层泥浆流体的微生物",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:black-sea-seeps"
+      ],
+      "habitats": [
+        "habitat:terrestrial-methane-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1892847/full",
+      "type": [
+        "Terrestrial mud-volcano fluid community survey",
+        "陆地泥火山泥浆流体群落调查"
+      ],
+      "scope": [
+        "Andrusov, Tishchenko and Oldenburg mud volcanoes, Bulganak field near Kerch; fluids at three sampled depths per volcano.",
+        "刻赤附近布尔加纳克泥火山场的 Andrusov、Tishchenko、Oldenburg 三座泥火山；各取三层流体。"
+      ],
+      "time": [
+        "23 September 2022; selected deep samples were used for a separate shotgun comparison.",
+        "2022 年 9 月 23 日采集；选取深层样品另作宏基因组对比。"
+      ],
+      "design": [
+        "Compared nine fluid samples by 16S profiling; examined functional potential and dominant lineages using three deep-sample metagenomes.",
+        "以 16S 比较九份泥浆流体样品，使用三份深层宏基因组研究优势谱系及功能潜力。"
+      ],
+      "use": [
+        "Cite as a geological and microbial analogue for seep fluids, while treating mud fluids separately from marine bottom water or sediment.",
+        "用作冷泉流体的地质及微生物类比，讨论时区分泥浆流体与海洋近底水和沉积物。"
+      ],
+      "limit": [
+        "Depth coverage differs between amplicon and shotgun analyses. Clustering can reflect geology, geochemistry and sampling depth; genetic potential is not measured reaction velocity.",
+        "扩增子与宏基因组的深度覆盖不同；聚类可同时反映地质、地球化学和深度差异。遗传潜势不代表实测反应速率。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "black-sea"
+      ],
+      "compartments": [
+        "terrestrial-seep"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane"
+      ],
+      "findings": [
+        {
+          "id": "fluid-survey-versus-metagenome-depth-coverage",
+          "object": "method:shotgun-metagenomics",
+          "evidence": "reported",
+          "statement": [
+            "Nine 16S profiles covered three depths at each of three mud volcanoes; the genome-resolved comparison used only the three deepest samples, one per volcano.",
+            "九份 16S 图谱覆盖三座泥火山各三个深度层；基因组解析仅使用三份最深的样品，每座泥火山一份。"
+          ],
+          "basis": [
+            "Sampling table and coverage stated before the study’s cross-region compositional comparisons.",
+            "采样表及研究跨区域群落比较前所说明的覆盖范围。"
+          ],
+          "locator": [
+            "Materials and methods, Characterization of sampling sites and Metagenome sequencing; Results and discussion, 16S community structure and MAGs, Tables 1 and 4.",
+            "材料与方法：站位表征及宏基因组测序；结果与讨论：16S 群落结构及 MAG，表 1 和表 4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-024-01742-8",
+      "slug": "mid-atlantic-seep-slope-bottom-heatwaves",
+      "title_zh": "美国大西洋中部陆坡冷泉带底层海洋热浪",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "regions": [
+        "region:atlantic-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-bottom-water",
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43247-024-01742-8",
+      "type": [
+        "Ocean reanalysis of seep-depth warming events",
+        "冷泉水深增温事件的海洋重分析"
+      ],
+      "scope": [
+        "Mid-Atlantic Bight upper slope, 150–1,000 m isobaths, with wider Northwest Atlantic circulation context.",
+        "大西洋中部湾陆坡上部水深 150—1,000 米，结合西北大西洋大范围环流背景。"
+      ],
+      "time": [
+        "Daily reanalysis fields, January 1993–December 2022.",
+        "1993 年 1 月至 2022 年 12 月逐日重分析场。"
+      ],
+      "design": [
+        "Identified bottom-temperature events and examined circulation drivers and possible shifts in modeled hydrate stability.",
+        "识别底温极端事件，并分析环流驱动与模拟水合物稳定带可能的位移。"
+      ],
+      "use": [
+        "Use to contextualize time-varying bottom-water temperature at seep-depth sampling stations.",
+        "可用于说明冷泉水深采样站位的底层水温具有时间变化。"
+      ],
+      "limit": [
+        "Regional reanalysis and inferred hydrate stability are not direct measurements of sediment warming, methane emission or community responses.",
+        "区域重分析及反演的水合物稳定性，不是沉积物增温、甲烷排放或群落响应的实测。"
+      ],
+      "collection": "global-cold-seeps",
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "compartments": [
+        "bottom-water",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "disturbance"
+      ],
+      "findings": [
+        {
+          "id": "reanalysis-bottom-event-duration-intensity",
+          "object": "habitat:seep-bottom-water",
+          "evidence": "modeled",
+          "statement": [
+            "Reanalysis identified about two bottom heatwaves per year in the study area. Average events lasted 13.9 days and had an intensity of 0.98 °C.",
+            "重分析识别研究区平均每年约两次底层热浪；事件平均持续 13.9 天，强度为 0.98 °C。"
+          ],
+          "basis": [
+            "Daily bottom-temperature reanalysis classified with the paper’s local extreme-event thresholds.",
+            "按论文局地极端事件阈值对逐日底温重分析进行分类。"
+          ],
+          "locator": [
+            "Methods, Northwest Atlantic Ocean reanalysis and Marine heatwaves; Results, Bottom marine heatwaves, Figure 1 and Supplementary Figure 1.",
+            "方法：西北大西洋重分析及海洋热浪；结果：海底海洋热浪，图 1 和补充图 1。"
+          ]
+        }
+      ]
+    }
+  ]
+}

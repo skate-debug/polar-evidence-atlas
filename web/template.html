@@ -49,6 +49,7 @@
         </a>
         <nav class="site-nav" aria-label="Atlas sections" data-i18n-aria="site_nav">
           <a href="#intro" data-i18n="nav_intro">Overview</a>
+          <a href="#updates" data-i18n="nav_updates">Updates</a>
           <a href="#coverage" data-i18n="nav_regions">Regions</a>
           <a href="#explorer" data-i18n="nav_evidence">Evidence</a>
           <a href="#discovery" data-i18n="nav_literature">Discovery</a>
@@ -79,7 +80,7 @@
             <button class="folio-primary" id="startFullText" type="button" data-i18n="intro_explore">Browse full-text papers</button>
             <a class="folio-link" href="#coverage" data-i18n="intro_regions">Explore by region</a>
           </div>
-          <p class="folio-stamp" id="reviewStamp"></p>
+          <a class="folio-stamp" id="reviewStamp" href="#updates"></a>
         </div>
         <figure class="field-plate" id="fieldPlate" data-habitat="ice" aria-labelledby="plateTitle">
           <figcaption class="plate-cap"><strong id="plateTitle" data-i18n="plate_title">Habitat cross-section</strong><span data-i18n="plate_schematic">Different sites · not to scale</span></figcaption>
@@ -103,6 +104,34 @@
           <a class="atlas-metric" href="#fieldLibraryPanel"><strong id="statCandidates">–</strong><span data-i18n="intro_discovery">Discovery records</span></a>
         </div>
       </section>
+    </section>
+
+    <section class="review-log" id="updates" tabindex="-1" aria-labelledby="updatesTitle">
+      <div class="review-log-inner">
+        <header class="review-log-header">
+          <p class="eyebrow" data-i18n="updates_kicker">Editorial record</p>
+          <h2 id="updatesTitle" data-i18n="updates_title">Review releases.</h2>
+          <p data-i18n="updates_intro">See what changed in each batch. Newly curated papers and records upgraded from abstract-only evidence are counted separately.</p>
+          <label class="review-release-select" for="reviewReleaseSelect"><span data-i18n="updates_release_label">Review release</span><select id="reviewReleaseSelect"></select></label>
+          <dl class="review-release-counts" id="reviewReleaseCounts"></dl>
+        </header>
+        <div class="review-log-detail">
+          <div class="review-log-meta"><p id="reviewReleaseMeta"></p>
+            <div class="review-kind-switch" role="group" aria-label="Type of review change" data-i18n-aria="updates_kind_label">
+              <button type="button" data-review-kind="all" aria-pressed="true" data-i18n="updates_all">All</button>
+              <button type="button" data-review-kind="new" aria-pressed="false" data-i18n="updates_new">New profiles</button>
+              <button type="button" data-review-kind="upgraded" aria-pressed="false" data-i18n="updates_upgraded">Upgrades</button>
+            </div>
+          </div>
+          <p class="sr-only" id="reviewReleaseStatus" role="status"></p>
+          <ol class="review-log-list" id="reviewReleaseList"></ol>
+          <div class="review-log-actions">
+            <button class="folio-primary" id="browseReviewRelease" type="button" data-i18n="updates_browse_all">Browse papers</button>
+            <button class="button" id="exportReviewRelease" type="button" data-i18n="updates_export">Download APA 7</button>
+            <button class="text-button" id="shareReviewRelease" type="button" data-i18n="updates_share">Copy batch link</button>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="coverage" id="coverage" aria-labelledby="coverageTitle">

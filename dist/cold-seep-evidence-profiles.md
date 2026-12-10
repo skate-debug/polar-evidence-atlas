@@ -1734,6 +1734,48 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42346799) · `src:scs-aspergillus-anthraquinones`
 
+## Ni and Mo enrichment mechanisms in framboidal pyrite during methane-release events (Baiyun Sag, South China Sea)
+
+白云凹陷古甲烷释放记录中黄铁矿的镍、钼富集
+
+Song, Q., Wang, J., Algeo, T. J., Xu, L., Chen, C., Wang, Z., Cheng, C., Geng, K., & Li, Q. (2026). Ni and mo enrichment mechanisms in framboidal pyrite during methane-release events (baiyun sag, South China Sea). *Frontiers in Marine Science, 13*, Article 1771442. https://doi.org/10.3389/fmars.2026.1771442
+
+**Design / 研究设计**: Compared pyrite textures and sulfur isotopes, and linked new grain measurements to the previously published W03B trace metal data.
+
+比较黄铁矿显微结构和硫同位素，并将新增颗粒测量与 W03B 已发布的微量金属数据对照。
+
+**Sampling scope / 采样范围**: Baiyun Sag, northern South China Sea; two Shenhu drilling sites GMGS4-SC-W02B and GMGS4-SC-W03B.
+
+南海北部白云凹陷；神狐两个钻孔站位 GMGS4-SC-W02B 和 GMGS4-SC-W03B。
+
+**Time / 时间**: Expedition GMGS4 aboard Fugro Voyager in 2016; the core record describes past seepage indicators.
+
+2016 年 Fugro Voyager 号 GMGS4 航次；岩芯提供古渗漏指标。
+
+**Methods / 方法**: Microscopy and cell imaging; Trace-metal analysis
+
+显微观察与细胞成像；痕量金属分析
+
+**Measured or derived / 测量或推导指标**: Microscopy-derived size distributions paired with W03B trace-element measurements.
+
+将显微尺寸分布与 W03B 微量元素测定数据配对。
+
+**Findings / 发现**: At W03B, Ni enrichment was associated with microcrystal diameter, whereas Mo enrichment was associated with framboid diameter and estimated microcrystal number.
+
+在 W03B，Ni 富集与微晶直径有关，而 Mo 富集与莓球粒径及估算的微晶数量有关。
+
+**Citation limits / 引用边界**: Texture–metal correlations do not establish the incorporation mechanism by themselves, and there is no detailed core-based age model or direct modern methane flux measurement.
+
+形态与金属的相关性不能单独证明元素进入矿物的机制；未建立细化岩芯年代模型，也未直接测量现代甲烷通量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Methods §§3.1–3.4; Results §§4.2–4.3, Table 2 and Figure 8; Discussion §5.4.
+
+方法第 3.1—3.4 节；结果第 4.2—4.3 节、表 2、图 8；讨论第 5.4 节。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1771442/full) · `src:fl-baiyun-pyrite-nickel-molybdenum-grains`
+
 ## Nitrate/nitrite-driven methane oxidation enhanced N2O production in marine cold seeps
 
 海洋冷泉硝酸盐／亚硝酸盐驱动的甲烷氧化与 N₂O 产生增强
@@ -1866,17 +1908,17 @@ Evidence locator / 证据位置：Results, isolation and PPK1-mediated polyphosp
 
 Luo, S., Lu, L., Wei, W., Jiang, Z., & Li, Y. (2026). Post-penetration excess pore-pressure evolution at cold seeps: Sustained negative responses at active vents. *Journal of Marine Science and Engineering, 14*(21), Article 2012. https://doi.org/10.3390/jmse14212012
 
-**Design / 研究设计**: In situ excess pore-pressure records after probe penetration, compared between non-vent and active-vent sites, with vane-shear tests on nearby sediment.
+**Design / 研究设计**: Recorded excess pore pressure following entry of a probe into the shallow seabed and compared the active vents with the four other sites.
 
-比较非喷口与活动喷口在探头贯入后的原位超孔隙压力，并对附近沉积物做十字板剪切。
+记录探针贯入浅层海床后的超额孔隙压力，并比较活动喷口与另外四个站位。
 
-**Sampling scope / 采样范围**: Six Jiaolong submersible sites in the Qiongdongnan cold-seep area, northern South China Sea, plus a nearby vane-shear site.
+**Sampling scope / 采样范围**: Six Jiaolong submersible stations in the Qiongdongnan cold-seep area, including two sites with visible fluid discharge, plus a nearby vane-shear site.
 
-南海北部琼东南冷泉区蛟龙号载人潜水器的六个站位，以及附近一个十字板剪切站。
+琼东南冷泉区蛟龙号载人潜水器调查的六个站位，其中两处可见流体排放，另有一处附近的十字板剪切测试站。
 
-**Time / 时间**: Published 26 October 2026. The inspected abstract does not give the dive dates.
+**Time / 时间**: Jiaolong survey; pressure responses followed probe insertion (2026 publication).
 
-2026 年 10 月 26 日发表。所查摘要未给出下潜日期。
+蛟龙号调查；监测探针贯入后的压力响应（论文发表于 2026 年）。
 
 **Methods / 方法**: In situ seabed monitoring; Porewater and water geochemistry
 
@@ -1886,21 +1928,21 @@ Luo, S., Lu, L., Wei, W., Jiang, Z., & Li, Y. (2026). Post-penetration excess po
 
 贯入后超孔隙压力与十字板抗剪强度
 
-**Findings / 发现**: Non-vent sites mainly dissipated positive excess pore pressure. Only the two active vents switched to sustained negative excess pore pressure, with zero-crossing times of 0.3–3.2 min and 5.6–8.7 min. Minimum values were about −22.1 to −19.8 kPa and −27.3 to −22.0 kPa. At the nearby A2 vane-shear site, sediment at 85 cm had higher peak shear strength and lower sensitivity than at 55 and 70 cm.
+**Findings / 发现**: At visually active sites S05 and S06, initially positive excess pressure became persistently negative after probe insertion; the reported minima for individual sensors at S05 were −22.1 to −19.8 kPa, and at S06 −27.3 to −22.0 kPa.
 
-非喷口站位主要表现为正超孔隙压力消散。只有两个活动喷口转为持续的负超孔隙压力，过零时间分别为 0.3–3.2 min 和 5.6–8.7 min，最低值约为 −22.1 至 −19.8 kPa 和 −27.3 至 −22.0 kPa。附近 A2 十字板站 85 cm 沉积物的峰值抗剪强度高于 55 cm 和 70 cm，灵敏度则更低。
+在可见流体排放的 S05 和 S06 站，探针贯入后，超额孔隙压力由正转为持续负值；S05 各传感器的最低值为 −22.1 至 −19.8 千帕，S06 为 −27.3 至 −22.0 千帕。
 
-**Citation limits / 引用边界**: The negative-pressure pathway is a short-term response to penetration and is associated spatially with visible venting. It is not a regional pore-pressure law or a methane flux.
+**Citation limits / 引用边界**: This is an excess-pressure response to a local perturbation, not a measurement of pre-insertion pressure or methane flux; two visibly active sites do not establish a basin-wide pattern.
 
-负压路径是贯入后的短期响应，并在空间上与可见喷溢相伴。它不是区域孔隙压力定律，也不是甲烷通量。
+这是局地扰动后的超额孔隙压力响应，并非贯入前压力或甲烷通量的测量。两处可见活动站位不能代表整个海盆。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Publisher abstract: design and the vent versus non-vent pressure results.
+Evidence locator / 证据位置：§2.1 Field study; §§3.1–3.2; Figs. 5–6.
 
-出版方摘要：研究设计以及喷口与非喷口的压力结果。
+第 2.1 节现场研究；第 3.1–3.2 节；图 5–6。
 
-[Inspected source / 核查来源](https://doi.org/10.3390/jmse14212012) · `src:scs-qiongdongnan-pore-pressure`
+[Inspected source / 核查来源](https://www.mdpi.com/2077-1312/14/21/2012) · `src:scs-qiongdongnan-pore-pressure`
 
 ## Quantifying Thermo‐Fluid‐Chemical Coupling: Advection Governs Multi‐Phase Zonation and Self‐Sealing in a Hydrate‐Cold Seep System
 
@@ -6030,17 +6072,17 @@ Data accessions / 数据登录号：PRJNA954131
 
 Wei, J., Miao, X., Gan, K., Li, J., Li, J., Liu, X., Xu, H., Chen, S., Ta, K., Wan, Z., & Wu, T. (2024). The formation of tubular seep carbonate deciphered from mineralogical and geochemical characteristics: An example from the South China Sea. *Frontiers in Marine Science, 11*, Article 1451624. https://doi.org/10.3389/fmars.2024.1451624
 
-**Design / 研究设计**: Mineralogy, carbon and oxygen isotopes, rare-earth elements and uranium enrichment from rim to core.
+**Design / 研究设计**: Compared rim-to-interior mineralogy, elemental geochemistry, and carbon and oxygen isotopes across the tubular specimen.
 
-从外缘到核心分析矿物、碳氧同位素、稀土元素和铀富集。
+沿该管状样品从外缘到内侧比较矿物组成、元素地球化学与碳氧同位素。
 
-**Sampling scope / 采样范围**: Tubular seep carbonate SQW-65 from the South China Sea.
+**Sampling scope / 采样范围**: One tubular carbonate (SQW-65) recovered at about 500 m water depth on the Dongsha slope, northern South China Sea.
 
-来自南海的管状冷泉碳酸盐 SQW-65。
+南海北部东沙陆坡约 500 米水深采集的一件管状碳酸盐（SQW-65）。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: Collected on the 2018 Tansuoyihao expedition with the Shenhaiyongshi submersible.
 
-所核查摘要未说明采样日期。
+2018 年探索一号航次利用深海勇士号潜水器采集。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -6050,21 +6092,21 @@ Wei, J., Miao, X., Gan, K., Li, J., Li, J., Liu, X., Xu, H., Chen, S., Ta, K., W
 
 δ13C、δ18O、铈异常与铀富集
 
-**Findings / 发现**: Strongly negative δ13C and positive δ18O were taken as gas-hydrate dissociation. Lack of a cerium anomaly and uranium enrichment indicated anoxic formation, and sulfate-driven AOM was inferred to intensify as the conduit narrowed.
+**Findings / 发现**: Carbonate mineral content declined and quartz increased toward the inside. Carbonate δ¹³C across 14 subsamples ranged from −42.6‰ to −33.2‰; the authors interpret the depleted values as evidence of a methane-derived carbon contribution.
 
-显著负的 δ13C 和正的 δ18O 被解释为天然气水合物分解。无明显铈异常且铀富集，指示缺氧形成；随着通道变窄，硫酸盐驱动的 AOM 被推断增强。
+从外缘向内侧，碳酸盐矿物含量下降而石英含量增加。14 个子样的碳酸盐 δ¹³C 为 −42.6‰ 至 −33.2‰；作者据此推断甲烷来源碳参与了碳酸盐形成。
 
-**Citation limits / 引用边界**: One tubular sample does not date a regional hydrate-dissociation event, and the AOM intensification is inferred from rim-to-core trends.
+**Citation limits / 引用边界**: The radial profiles are within one carbonate rather than independent seeps. Isotopes support a source interpretation, not a methane oxidation rate or regional flux.
 
-一件管状样品不能确定区域性水合物分解事件，AOM 增强也是根据从外缘到核心的趋势推断的。
+径向剖面来自单件碳酸盐，不能视为多个独立冷泉的重复。同位素可支持来源解释，但不能量化甲烷氧化速率或区域通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：§3 Materials and methods; §§4.1–4.2; Figs. 2–4; Supplementary Tables S1–S2.
 
-摘要：研究设计与主要发现。
+第 3 节材料与方法；第 4.1–4.2 节；图 2–4；补充表 S1–S2。
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2024.1451624) · `src:scs-scs-tubular-carbonate`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1451624/full) · `src:scs-scs-tubular-carbonate`
 
 ## To live or die: “Fine-tuning” adaptation revealed by systemic analyses in symbiotic bathymodiolin mussels from diverse deep-sea extreme ecosystems
 
@@ -7828,17 +7870,17 @@ Evidence locator / 证据位置：Methods, RAD-Seq for SNP Calling; Results, Fig
 
 Lyu, L., Li, J., Chen, Y., Mai, Z., Wang, L., Li, Q., & Zhang, S. (2022). Degradation potential of alkanes by diverse oil-degrading bacteria from deep-sea sediments of Haima cold seep areas, South China Sea. *Frontiers in Microbiology, 13*, Article 920067. https://doi.org/10.3389/fmicb.2022.920067
 
-**Design / 研究设计**: Enrich oil-utilizing communities and test isolate growth and oil/alkane degradation.
+**Design / 研究设计**: Compared bacterial marker profiles before and after laboratory selection on oil and separately measured oil use by the resulting consortia and isolates.
 
-富集石油利用群落，测试分离株生长及石油／烷烃降解。
+比较石油选择前后的细菌标记基因群落，并独立测定所得联合体及分离株利用石油的表现。
 
-**Sampling scope / 采样范围**: Five enriched consortia and bacterial isolates from Haima sediments.
+**Sampling scope / 采样范围**: Five near-surface sediment sources from Haima Cold Seep stations F, J, I, N, and G, with different visible seep features.
 
-海马沉积物来源五个富集联合体及细菌分离株。
+海马冷泉 F、J、I、N、G 五个具有不同可见渗漏特征的站位表层沉积物。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2020 survey on R/V Haiyang VI.
 
-所核查摘要未说明采样日期。
+2020 年 9 月海洋六号调查航次。
 
 **Methods / 方法**: Microbial cultivation; Laboratory incubation
 
@@ -7848,21 +7890,21 @@ Lyu, L., Li, J., Chen, Y., Mai, Z., Wang, L., Li, Q., & Zhang, S. (2022). Degrad
 
 石油与烷烃降解
 
-**Findings / 发现**: Seven isolates degraded oil in laboratory tests; degradation differed between crude oil, diesel and alkane chain-length classes.
+**Findings / 发现**: Figure 1 shows a shift in community composition after laboratory selection; the five source cultures followed different taxonomic trajectories. The experiments establish oil or alkane use under the tested laboratory conditions.
 
-七株分离菌在室内实验中降解石油，原油、柴油及不同链长烷烃的降解表现不同。
+图 1 显示细菌群落组成在实验室选择前后发生变化；五个来源样品的群落变化轨迹并不相同。实验结果仅证明受测对象在特定实验条件下可利用石油或烷烃。
 
-**Citation limits / 引用边界**: Enrichment performance does not establish survival, removal rates or remediation effectiveness at native deep-sea pressure.
+**Citation limits / 引用边界**: Cultured communities are not a census of the original sediments. Laboratory substrate use does not quantify in situ hydrocarbon turnover or prove activity for all detected members.
 
-富集性能不能证明天然深海压力下的存活、去除速率或修复效果。
+培养群落不能代表原始沉积物中的完整群落。实验室底物利用不能量化原位烃类周转，也不能证明所有检出成员均具有相应活性。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and methods: Sediment collection; Results and discussion: Effects of oils on bacterial community structures, Figs. 1–3; characterization of consortia and isolate assays.
 
-摘要：研究设计与主要结果。
+材料与方法：沉积物采集；结果与讨论：石油对细菌群落的影响，图 1–3；联合体和分离株实验。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/36338091) · `src:scs-haima-oil-degrading-isolates`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.920067/full) · `src:scs-haima-oil-degrading-isolates`
 
 ## Geochemical Characteristics and Significance of Organic Matter in Hydrate-Bearing Sediments from Shenhu Area, South China Sea
 
@@ -7870,17 +7912,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Li, Y., Pang, L., Wang, Z., Meng, Q., Guan, P., Xu, X., Fang, Y., Lu, H., Ye, J., & Xie, W. (2022). Geochemical characteristics and significance of organic matter in hydrate-bearing sediments from Shenhu area, South China Sea. *Molecules, 27*(8), Article 2533. https://doi.org/10.3390/molecules27082533
 
-**Design / 研究设计**: Use Rock-Eval pyrolysis and hydrocarbon biomarkers to compare organic-matter and reservoir-source signatures.
+**Design / 研究设计**: Compared Rock-Eval pyrolysis and GC–MS biomarker profiles across the three drill sites.
 
-采用 Rock-Eval 热解及烃类标志物，比较有机质与储层来源特征。
+比较三个钻探站位的 Rock-Eval 热解指标及 GC–MS 生物标志物组成。
 
-**Sampling scope / 采样范围**: Hydrate-bearing sediments from the Shenhu area.
+**Sampling scope / 采样范围**: Sediments from boreholes W01B, W02B, and W03B in the Shenhu hydrate province, at water depths of about 1,274–1,310 m.
 
-神狐含水合物沉积物。
+神狐水合物区 W01B、W02B 和 W03B 三个钻孔的沉积物样品，站位水深约 1,274–1,310 米。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: GMGS4 expedition, 2016, aboard Fugro Voyager.
 
-所核查摘要未说明采样日期。
+2016 年 GMGS4 航次，Fugro Voyager 调查船。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -7890,21 +7932,21 @@ Li, Y., Pang, L., Wang, Z., Meng, Q., Guan, P., Xu, X., Fang, Y., Lu, H., Ye, J.
 
 热解指数与烃类标志物
 
-**Findings / 发现**: Biomarkers indicated mixed marine/terrestrial/reworked organic sources and a deep-reservoir hydrocarbon contribution; local deposited organic matter had low generation potential.
+**Findings / 发现**: Hydrogen-index ranges were 7–77, 16–55, and 16–45 mg hydrocarbons per g organic carbon for W01B, W02B, and W03B, respectively. Mature steranes and hopanes support an additional deep hydrocarbon contribution to the sediment extracts.
 
-标志物指示海洋／陆源／再搬运有机质混合及深层储层烃贡献；当地沉积有机质生烃潜力较低。
+W01B、W02B 和 W03B 的氢指数分别为 7–77、16–55 和 16–45 毫克烃／克有机碳；高成熟度甾烷和藿烷支持沉积物萃取物中还存在深部烃类输入。
 
-**Citation limits / 引用边界**: A putative methanogen biomarker does not establish active methanogenesis or the fraction of hydrate methane produced locally.
+**Citation limits / 引用边界**: Source-rock assignments are preliminary. The pyrolysis and biomarker data do not directly measure active methanogenesis or a seep discharge rate.
 
-可能的产甲烷菌标志物不能证明活跃产甲烷或当地生成水合物甲烷的比例。
+源岩归属是初步解释；热解与生物标志物数据未直接测量活跃的产甲烷过程或冷泉排放速率。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-13.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：§§3.1–3.2 and §5; Figs. 3 and 7; Supplementary Tables S1–S2.
 
-摘要：研究设计与主要结果。
+第 3.1–3.2 节和第 5 节；图 3、7；补充表 S1–S2。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/35458729) · `src:scs-shenhu-organic-matter-pyrolysis`
+[Inspected source / 核查来源](https://www.mdpi.com/1420-3049/27/8/2533) · `src:scs-shenhu-organic-matter-pyrolysis`
 
 ## Geochemical implications for gas hydrate occurrence and seepage at Sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea
 

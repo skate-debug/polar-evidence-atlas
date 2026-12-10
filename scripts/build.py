@@ -142,9 +142,12 @@ def source_concept_edges(source: dict) -> list[tuple[str, str, str]]:
 
 
 def main() -> int:
+    from review_releases import review_releases
+
     DIST.mkdir(exist_ok=True)
     REFERENCES.mkdir(exist_ok=True)
     sources = load(DATA / "sources.json", [])
+    releases = review_releases(ROOT / "config" / "review_releases.json", sources)
     concepts = load(DATA / "concepts.json", [])
     claims = load(DATA / "claims.json", [])
     locations = load(DATA / "locations.geojson", {"type": "FeatureCollection", "features": []})
@@ -333,6 +336,7 @@ def main() -> int:
             "papers": [library_paper(item) for item in inventory.get("candidates", [])]}
     payload = {
         "generated_at": generated_at,
+        "review_releases": releases,
         "sources": enriched_sources,
         "claims": claims,
         "concepts": concepts,
@@ -478,7 +482,7 @@ def main() -> int:
 
     template = TEMPLATE.read_text(encoding="utf-8")
     # Keep the portable page self-contained without embedding graph exports twice.
-    browser_payload = {key: payload[key] for key in ("generated_at", "sources", "claims", "domains", "i18n", "taxonomy", "cold_seep_libraries")}
+    browser_payload = {key: payload[key] for key in ("generated_at", "review_releases", "sources", "claims", "domains", "i18n", "taxonomy", "cold_seep_libraries")}
     browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library))
     compact = json.dumps(browser_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     replacements = {

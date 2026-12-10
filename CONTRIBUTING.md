@@ -54,7 +54,7 @@ Do not edit the generated explorer or duplicate it for another entry URL.
 `make serve` previews it on port 8000. The optional browser regression check
 `python3 scripts/verify_explorer.py --url http://127.0.0.1:8000/` needs Playwright
 and a Chrome executable (pass `--chrome` if the default macOS path is not applicable).
-The `#intro`, `#explorer`, `#fieldLibraryPanel` and source/query links are stable
+The `#intro`, `#updates`, `#explorer`, `#fieldLibraryPanel` and source/query links are stable
 public entry points. Keep the globe's reference regions separate from the
 verified sampling coordinates in `data/locations.geojson`.
 
@@ -189,6 +189,20 @@ provenance. Legacy profiles are not silently upgraded to full text.
 从现有 DOI 队列续查，逐篇核对方法、结果、证据位置及引用边界。跨领域文献只计一个来源；
 不能把标题、摘要、可获取全文或期刊状态当作全文核查。无法取得正文或版本待核查时记录
 暂缓原因，不生成图谱论断。
+
+### Review releases / 核查更新
+
+After materializing a batch, compare `data/sources.json` with the last shipped
+version. Prepend a dated version to `config/review_releases.json`: put new
+full-text profiles in `new` and existing profiles reaching full-text status for
+the first time in `upgraded`. Use lowercase DOIs and preserve profile IDs and
+citation keys on upgrades. Do not rebuild earlier batches from `last_verified`:
+multiple releases can share a date, and later corrections do not count as new
+full-text reviews. The site resolves each DOI to its existing profile and the
+release validator rejects duplicates and records without full-text evidence.
+
+完成新批次后，在版本记录中分别列出新建的全文档案、首次升级到全文核查的旧档案。
+使用小写 DOI；升级时保留档案 ID 和引用键。同日可发布多个版本，后续勘误不重复计数。
 
 ## Arctic voyage provenance / 北极航次来源
 

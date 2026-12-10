@@ -41803,6 +41803,149 @@
       "relation": {},
       "article-number": "24593"
     },
+    "10.1038/s41598-026-65165-5": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                3
+              ]
+            ],
+            "date-time": "2026-08-03T00:00:00Z",
+            "timestamp": 1785715200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                24
+              ]
+            ],
+            "date-time": "2026-11-24T00:00:00Z",
+            "timestamp": 1795478400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 113,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41598-026-65165-5",
+      "type": "journal-article",
+      "title": "Seasonal prokaryotic community and geochemical dynamics of an extreme environment: the Naftlije Mud Volcano, Iran",
+      "volume": "16",
+      "author": [
+        {
+          "given": "Amirreza",
+          "family": "Mobashery",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Mohsen",
+          "family": "Ranjbaran",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Atefeh",
+          "family": "Safarpour",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ram",
+          "family": "Karan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Maryam",
+          "family": "Yavari-Bafghi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Mohammad Ali",
+          "family": "Amoozegar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "container-title": "Scientific Reports",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            3
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41598-026-65165-5",
+      "relation": {},
+      "article-number": "39525"
+    },
     "10.1038/s43247-024-01483-8": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -42035,6 +42178,101 @@
         ]
       },
       "article-number": "368"
+    },
+    "10.1038/s43247-024-01742-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                10,
+                9
+              ]
+            ],
+            "date-time": "2024-10-09T00:00:00Z",
+            "timestamp": 1728432000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "DOI": "10.1038/s43247-024-01742-8",
+      "type": "journal-article",
+      "title": "Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps",
+      "volume": "5",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9431-120X",
+          "authenticated-orcid": false,
+          "given": "Tianning",
+          "family": "Wu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6158-2292",
+          "authenticated-orcid": false,
+          "given": "Ruoying",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "container-title": "Communications Earth &amp; Environment",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s43247-024-01742-8",
+      "relation": {},
+      "article-number": "574"
     },
     "10.1038/s43247-025-03027-0": {
       "publisher": "Springer Science and Business Media LLC",
@@ -86199,6 +86437,131 @@
         ]
       },
       "article-number": "1877669"
+    },
+    "10.3389/fmicb.2026.1892847": {
+      "publisher": "Frontiers Media SA",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                8,
+                11
+              ]
+            ],
+            "date-time": "2026-08-11T00:00:00Z",
+            "timestamp": 1786406400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3389/fmicb.2026.1892847",
+      "type": "journal-article",
+      "title": "Metagenomic insights into microbial communities of terrestrial mud volcanos: functional diversity of subsurface archaea and bacteria",
+      "volume": "17",
+      "author": [
+        {
+          "given": "Vitaly V.",
+          "family": "Kadnikov",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey V.",
+          "family": "Mardanov",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexey V.",
+          "family": "Beletsky",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nikolai V.",
+          "family": "Ravin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Bioengineering, Research Center of Biotechnology of the Russian Academy of Sciences",
+              "place": [
+                "Moscow, Russia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            11
+          ]
+        ]
+      },
+      "container-title": "Frontiers in Microbiology",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            11
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3389/fmicb.2026.1892847",
+      "relation": {},
+      "article-number": "1892847"
     },
     "10.3389/fphys.2018.01456": {
       "publisher": "Frontiers Media SA",

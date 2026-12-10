@@ -12,6 +12,7 @@ from pathlib import Path
 from datetime import date
 
 from update_zh_translations import claim_payload, concept_payload, digest, source_payload
+from review_releases import review_releases
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -72,6 +73,10 @@ def main() -> int:
     if not all(isinstance(group, list) for group in (sources, claims, concepts)):
         errors.append("sources.json, claims.json, and concepts.json must each be arrays")
         sources, claims, concepts = [], [], []
+    try:
+        review_releases(ROOT / "config" / "review_releases.json", sources)
+    except (OSError, ValueError) as exc:
+        errors.append(str(exc))
 
     source_ids = {item.get("id") for item in sources}
     concept_ids = {item.get("id") for item in concepts}

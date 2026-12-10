@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 528 active DOI records; 184 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 531 active DOI records; 187 persistent curated comparisons; 22 archived records.
 
-Access: 77 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 92 inspected full-text passages. / 核查材料：77 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，92 篇已核查相关全文段落。
+Access: 73 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 99 inspected full-text passages. / 核查材料：73 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，99 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
 | awaiting_source_review | 299 |
-| curated | 164 |
+| curated | 167 |
 | excluded | 10 |
 | version_check | 55 |
 
