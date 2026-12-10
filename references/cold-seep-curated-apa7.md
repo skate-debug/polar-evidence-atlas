@@ -1,6 +1,8 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-249 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 249 篇证据档案，核查材料及引用边界见各档案。
+250 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 250 篇证据档案，核查材料及引用边界见各档案。
+
+Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
 

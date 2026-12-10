@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-11-26–2026-11-26; 531 DOI records.
+Discovery window: 2016-11-26–2026-11-26; 532 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -923,6 +923,8 @@ Wei, J., Wu, T., Zhang, W., Deng, Y., Xie, R., Feng, J., Liang, J., Lai, P., Zho
 Weidlich, R., Bialik, O. M., Rüggeberg, A., Grobéty, B., Vennemann, T., Neuman, A., Makovsky, Y., & Foubert, A. (2023). Occurrence and genesis of cold‐seep authigenic carbonates from the south‐eastern Mediterranean sea. *The Depositional Record, 9*(4), 844–870. https://doi.org/10.1002/dep2.239
 
 Wieman, S. T., & Guo, W. (2026). Global high rates of anaerobic methane oxidation at marine cold seeps recorded by isotope bonding in seep carbonates. *Proceedings of the National Academy of Sciences, 123*(44), Article e2533639123. https://doi.org/10.1073/pnas.2533639123
+
+Wieman, S. T., Skarke, A., Beeson, J., Frates, E., Villar‐Muñoz, L., Oppo, D., Youngs, S., Kapit, J., Soto, E., Marlow, J. J., & Michel, A. P. M. (2026). Quantifying deep ocean methane along the central chilean margin. *Geophysical Research Letters, 53*(20), Article e2026GL124079. https://doi.org/10.1029/2026gl124079
 
 Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
 

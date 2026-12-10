@@ -29874,6 +29874,292 @@
       "URL": "https://doi.org/10.1029/2025jg008888",
       "article-number": "e2025JG008888"
     },
+    "10.1029/2026gl124079": {
+      "publisher": "American Geophysical Union (AGU)",
+      "issue": "20",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                12
+              ]
+            ],
+            "date-time": "2026-10-12T00:00:00Z",
+            "timestamp": 1791763200000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                12
+              ]
+            ],
+            "date-time": "2026-10-12T00:00:00Z",
+            "timestamp": 1791763200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                10,
+                12
+              ]
+            ],
+            "date-time": "2026-10-12T00:00:00Z",
+            "timestamp": 1791763200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            28
+          ]
+        ]
+      },
+      "DOI": "10.1029/2026gl124079",
+      "type": "journal-article",
+      "title": "Quantifying Deep Ocean Methane Along the Central Chilean Margin",
+      "volume": "53",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-6415-5293",
+          "authenticated-orcid": false,
+          "given": "Scott T.",
+          "family": "Wieman",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "The MIT‐WHOI Joint Program in Oceanography/Applied Ocean Science and Engineering  Woods Hole MA USA"
+            },
+            {
+              "name": "Department of Geology and Geophysics Woods Hole Oceanographic Institution  Woods Hole MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3843-5152",
+          "authenticated-orcid": false,
+          "given": "Adam",
+          "family": "Skarke",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Geosciences Mississippi State University  Mississippi State MS USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeff",
+          "family": "Beeson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Earth, Ocean, and Atmospheric Sciences Oregon State University  Corvallis OR USA"
+            },
+            {
+              "name": "Pacific Marine Environmental Laboratory National Oceanic and Atmospheric Administration  Newport OR USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Erin",
+          "family": "Frates",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Boston University  Boston MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0006-2711-3605",
+          "authenticated-orcid": false,
+          "given": "Lucía",
+          "family": "Villar‐Muñoz",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Departamento de Geofísica Facultad de Ciencias Físicas y Matemáticas Universidad de Chile  Santiago Chile"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Davide",
+          "family": "Oppo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Oceanography Texas A&amp;M University  College Station TX USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sarah",
+          "family": "Youngs",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Applied Ocean Physics and Engineering Woods Hole Oceanographic Institution  Woods Hole MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jason",
+          "family": "Kapit",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Applied Ocean Physics and Engineering Woods Hole Oceanographic Institution  Woods Hole MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1056-4494",
+          "authenticated-orcid": false,
+          "given": "Eulogio",
+          "family": "Soto",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Centro de Observación y Análisis del Océano Costero, Facultad de Ciencias del Mar y de Recursos Naturales Universidad de Valparaíso  Valparaíso Chile"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2858-8806",
+          "authenticated-orcid": false,
+          "given": "Jeffrey J.",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology Boston University  Boston MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9319-0592",
+          "authenticated-orcid": false,
+          "given": "Anna P. M.",
+          "family": "Michel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Applied Ocean Physics and Engineering Woods Hole Oceanographic Institution  Woods Hole MA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            12
+          ]
+        ]
+      },
+      "container-title": "Geophysical Research Letters",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            12
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1029/2026gl124079",
+      "relation": {},
+      "article-number": "e2026GL124079"
+    },
     "10.1029/2026jc023988": {
       "publisher": "American Geophysical Union (AGU)",
       "issue": "3",

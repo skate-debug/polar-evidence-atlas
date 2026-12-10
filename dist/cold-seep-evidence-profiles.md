@@ -468,21 +468,21 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 ## Continuous Characterization of Water-Column Velocity in Cold Seep Plumes Using Pre-Stack Allied Elastic Impedance Inversion
 
-用叠前联合弹性阻抗反演连续刻画冷泉羽流的水体速度
+神狐冷泉羽流区水体声速的叠前弹性阻抗反演
 
 Li, C., Ma, M., Wang, R., Zhang, H., Liu, Y., Chang, L., Liang, J., Chen, F., & Bao, B. (2026). Continuous characterization of water-column velocity in cold seep plumes using pre-stack allied elastic impedance inversion. *Journal of Marine Science and Engineering, 14*(18), Article 1699. https://doi.org/10.3390/jmse14181699
 
-**Design / 研究设计**: CTD-constrained two-angle allied elastic-impedance inversion of pre-stack seismic data.
+**Design / 研究设计**: Used two-angle allied elastic impedance inversion, with CTD-derived low-frequency constraints, to recover effective acoustic propagation speed in the water column.
 
-用 CTD 约束的双角度联合弹性阻抗反演处理叠前地震数据。
+采用双角度联合弹性阻抗反演，以 CTD 推得的低频背景施加约束，重建水体中的等效声速。
 
-**Sampling scope / 采样范围**: Water column over cold-seep plumes in the Shenhu area, northern South China Sea.
+**Sampling scope / 采样范围**: A multichannel seismic survey line over a plume-bearing water column in the Shenhu area, northern South China Sea, anchored to one CTD profile.
 
-南海北部神狐冷泉羽流上方的水体。
+南海北部神狐羽流区的一条多道地震测线，以一条 CTD 水文剖面提供约束。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: The CTD and seismic observations were not simultaneous; study published in 2026.
 
-所核查摘要未说明采样日期。
+CTD 与地震观测并非同步；论文发表于 2026 年。
 
 **Methods / 方法**: Marine geophysical survey
 
@@ -492,21 +492,21 @@ Li, C., Ma, M., Wang, R., Zhang, H., Liu, Y., Chang, L., Liang, J., Chen, F., & 
 
 反演水体速度
 
-**Findings / 发现**: Inverted water-column velocity was 1,460–1,560 m/s, with stronger vertical than lateral change. Within 0–1,800 ms the root-mean-square difference from CTD velocity was 18.19 m/s.
+**Findings / 发现**: Estimated acoustic velocities were mostly 1,460–1,560 m/s. The inversion resolved pronounced vertical layering and a decrease around 200–350 ms two-way travel time that broadly aligns with the thermohaline transition.
 
-反演水体速度为 1,460–1,560 m/s，垂向变化强于横向变化。在 0–1,800 ms 内，与 CTD 速度的均方根差为 18.19 m/s。
+反演声速主要为 1,460—1,560 米／秒，呈显著垂向分层；双程旅行时约 200—350 毫秒处出现下降，与温盐跃变层大致相符。
 
-**Citation limits / 引用边界**: Velocity agreement with CTD is a method check. It is not a methane flux or a bubble-dissolution rate.
+**Citation limits / 引用边界**: Velocity is sound speed, not current speed or bubble rise rate. The CTD series is a model constraint rather than an independent validation; the results do not measure methane flux.
 
-与 CTD 的速度一致性是方法检验，不是甲烷通量或气泡溶解速率。
+该速度指声速，不是海流速度或气泡上升速度。CTD 为模型约束而非独立验证，研究并未测量甲烷通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：§§3.1, 4.2, 4.5 and 5.1–5.4; Figs. 2 and 12–13.
 
-摘要：研究设计与主要发现。
+第 3.1、4.2、4.5 及 5.1—5.4 节；图 2、12—13。
 
-[Inspected source / 核查来源](https://doi.org/10.3390/jmse14181699) · `src:scs-shenhu-plume-velocity`
+[Inspected source / 核查来源](https://www.mdpi.com/2077-1312/14/18/1699) · `src:scs-shenhu-plume-velocity`
 
 ## Deciphering the environmental fate of halogenated organic compounds in cold seep sediments: Insights from non-targeted analysis and metagenomics across vertical redox gradients
 
@@ -889,6 +889,48 @@ Evidence locator / 证据位置：Materials and methods, Sample collection and e
 材料与方法：采样与体表共生菌宏基因组；结果：体表群落的生境特异性结构，图 4C—D。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13733663/pdf/) · `src:fl-formosa-ridge-squat-lobster-epibionts`
+
+## Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments
+
+海马与 F 站位活跃冷泉表层沉积物中的古老甲烷来源有机碳
+
+Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
+
+**Design / 研究设计**: Measured sedimentary organic carbon and carbon isotopes across habitats and depths; compared thermal fractions and grain sizes for selected active-site horizons.
+
+对比不同生境和深度沉积物的有机碳与碳同位素，并在选定活动站位样层比较热解组分及粒级。
+
+**Sampling scope / 采样范围**: Six push cores from distinct benthic habitats at Haima and Site F, northern South China Sea, spanning visibly active, mat-covered and waning seep settings.
+
+南海北部海马与 F 站位不同底栖生境的六根短柱样，覆盖可见活动渗漏、菌席覆盖及衰退阶段。
+
+**Time / 时间**: 2020 and 2022 expeditions aboard Haiyang VI and Dongfanghong III.
+
+2020 和 2022 年海洋六号及东方红三号航次。
+
+**Methods / 方法**: Porewater and water geochemistry
+
+孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Measured bulk sediment organic carbon and radiocarbon; the carbon-source interpretation is inferential.
+
+实测沉积物总体有机碳与放射性碳；碳源归属为推断。
+
+**Findings / 发现**: At the two visually active, mussel-associated sites (#02 and #15), surface organic carbon exceeded 2.0% and had the oldest bulk radiocarbon ages in the sampled cores: 9,970 ± 50 and 9,200 ± 40 years BP, respectively. The authors attribute the depletion partly to methane-derived carbon.
+
+两处有贻贝且可见活动渗漏的站位（#02 和 #15）表层有机碳超过 2.0%，有机碳整体的放射性碳年龄分别为距今 9,970 ± 50 年和 9,200 ± 40 年，为采样岩芯中最老。作者将这种亏损部分归因于甲烷来源碳。
+
+**Citation limits / 引用边界**: Radiocarbon ages describe the bulk carbon mixture, not depositional ages. Sites substitute for stages rather than following one seep over time; the global and annual flux terms are model estimates.
+
+放射性碳年龄反映混合有机碳，不是沉积物堆积年龄。以不同站位代替不同演替阶段，非同一冷泉的时间序列；全球量与年通量为模型估算。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Methods: Sampling and OC content and isotopic analysis; Results and Discussion: More 14C-depleted carbon signatures, Fig. 2c–d.
+
+方法：采样及有机碳含量与同位素分析；结果与讨论：表层沉积物的 ¹⁴C 亏损信号，图 2c—d。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-026-74250-2) · `src:fl-haima-site-f-old-organic-carbon`
 
 ## Enrichment of potential polyvinyl chloride and polycarbonate microplastic-degrading bacteria and their distribution characteristics in deep-sea cold seep
 
@@ -2034,17 +2076,17 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 Zhang, Y., Xi, S., Ma, L., Li, L., He, W., Du, Z., Wang, Z., Tao, J., & Zhang, X. (2026). Quantitative study of methane sequestration by hydrate-encapsulated bubbles at cold seeps: Kinetic characteristics and environmental implications. *Environmental Science & Technology, 60*(43), 30540–30550. https://doi.org/10.1021/acs.est.6c11347
 
-**Design / 研究设计**: Time-series Raman spectroscopy of methane-hydrate growth across fluid-bubble flows, followed by a field model of hydrate-encapsulated bubbles at Site F.
+**Design / 研究设计**: Compared hydrate-shell formation by time-series Raman measurements in field-derived fluids and applied the resulting kinetic model to site parameters.
 
-用时间序列拉曼光谱监测不同流体–气泡流中的甲烷水合物生长，再对 F 站水合物包壳气泡做现场模型估计。
+用时间序列拉曼测定比较现场来源流体中的水合物壳形成过程，并将所得动力学模型用于站位参数。
 
-**Sampling scope / 采样范围**: Laboratory fluid-bubble flows, with the field estimate applied to Site F in the South China Sea.
+**Sampling scope / 采样范围**: Vent fluid and adjacent near-seafloor seawater at Site F (Formosa Ridge), with hydrate formation tested in a separate laboratory system.
 
-实验室流体–气泡流，现场估计用于南海 F 站。
+F 站位（福尔摩沙海脊）的喷口流体和邻近底层海水；水合物形成则在独立的实验室体系内测试。
 
-**Time / 时间**: Published online 30 September 2026; print issue dated 3 November 2026. The inspected abstract does not give a cruise date.
+**Time / 时间**: R/V Kexue and ROV Faxian field material; 2026 publication.
 
-2026 年 9 月 30 日在线发表，纸本日期为 2026 年 11 月 3 日。所查摘要未给出航次日期。
+科学号和发现号遥控潜水器采集现场样品；论文发表于 2026 年。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -2054,21 +2096,21 @@ Zhang, Y., Xi, S., Ma, L., Li, L., He, W., Du, Z., Wang, Z., Tao, J., & Zhang, X
 
 水合物生长、笼占有率与 F 站封存估计
 
-**Findings / 发现**: In the tested cold-seep bubble flows, low salinity and small particles accelerated hydrate growth, and large-cage occupancy was 15% higher relative to small cages. The field model estimates that hydrate-encapsulated bubbles at Site F sequester about 0.34–2.77 t of methane per year, roughly 3.3–26.9% of that site's methane leakage flux.
+**Findings / 发现**: The Site F model estimated 0.34–2.77 metric tonnes of methane per year could be incorporated into hydrate shells, equivalent to about 3.3–26.9% of the input flux used in the analysis.
 
-在所测试的冷泉气泡流中，低盐度和小颗粒加快了水合物生长，大笼占有率相对小笼高 15%。现场模型估计 F 站水合物包壳气泡每年封存约 0.34–2.77 t 甲烷，大约相当于该站甲烷泄漏通量的 3.3–26.9%。
+F 站位模型估算每年约有 0.34—2.77 公吨甲烷进入水合物壳，约占分析所采用甲烷输入通量的 3.3%—26.9%。
 
-**Citation limits / 引用边界**: The Site F tonnage is a field model, not a measured bubble flux, and the cage-occupancy contrast is for the tested flows. Neither result is a South China Sea methane budget.
+**Citation limits / 引用边界**: This is a modeled physical partitioning term, not a direct annual flux measurement, a microbial sink rate, or evidence of permanent storage.
 
-F 站的吨位是现场模型，不是实测气泡通量；笼占有率差异针对所测试的流态。两者都不是南海甲烷收支。
+这是模型给出的物理相分配量，不是实测年通量、微生物消耗速率或永久封存证据。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: kinetic experiments and the Site F field estimate.
+Evidence locator / 证据位置：Sample collection and analysis; Kinetic modeling; Environmental implications for cold-seep methane sequestration; Supporting Information Text S3.
 
-摘要：动力学实验与 F 站现场估计。
+样品采集与分析；动力学模型；冷泉甲烷封存的环境意义；补充材料正文 S3。
 
-[Inspected source / 核查来源](https://doi.org/10.1021/acs.est.6c11347) · `src:scs-site-f-hydrate-bubble-sequestration`
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738783/) · `src:scs-site-f-hydrate-bubble-sequestration`
 
 ## Rapid Post-Recovery Changes in the Gill Holobiont of the Deep-Sea Mussel Gigantidas haimaensis During Short-Term Ex Situ Maintenance
 
@@ -2624,17 +2666,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Li, H., Wei, B., Kang, D., Liu, J., Qu, C., Xie, Y., Zhong, C., & Zhang, Y. (2026). Well-log-based identification and quantitative evaluation of marine gas hydrate–free gas co-existence zones in the Shenhu area, South China Sea. *Journal of Marine Science and Engineering, 14*(19), Article 1846. https://doi.org/10.3390/jmse14191846
 
-**Design / 研究设计**: Identify the vertical hydrate–free-gas pattern from the intersection of three porosity logs, then estimate coexisting gas and hydrate saturations with a core-calibrated resistivity model and neutron–density normalization.
+**Design / 研究设计**: Identified possible hydrate–free-gas intervals with porosity logs, modeled saturations, and checked hydrate estimates against pressure-core measurements over the shared interval.
 
-用三条孔隙度测井的交会识别水合物–游离气的垂向分布，再用岩芯标定的电阻率模型和中子–密度归一化估计共存带的含气与水合物饱和度。
+利用孔隙度测井识别可能的水合物与游离气共存层段，模拟饱和度，并在重叠层段利用保压岩芯测定检验水合物估计。
 
-**Sampling scope / 采样范围**: Gas-hydrate reservoirs in the Shenhu area, northern South China Sea.
+**Sampling scope / 采样范围**: Four confidential well locations in Shenhu hydrate-bearing silty clay; quantitative saturation evaluation and the pressure-core comparison are from well XX.
 
-南海北部神狐海域的天然气水合物储层。
+神狐含水合物粉砂质黏土区的四口位置未公开的钻井；定量饱和度评价及保压岩芯对比均来自 XX 井。
 
-**Time / 时间**: Published 3 October 2026. The inspected abstract does not give well names or logging dates.
+**Time / 时间**: Well logs and recovered cores analyzed in the 2026 paper; no acquisition dates used in this profile.
 
-2026 年 10 月 3 日发表。所查摘要未给出井名或测井日期。
+2026 年论文分析测井资料及回收岩芯；本档案不设定采集日期。
 
 **Methods / 方法**: Marine geophysical survey
 
@@ -2644,21 +2686,21 @@ Li, H., Wei, B., Kang, D., Liu, J., Qu, C., Xie, Y., Zhong, C., & Zhang, Y. (202
 
 测井求得的水合物与游离气饱和度
 
-**Findings / 发现**: The abstract describes hydrate at the top, free gas at the bottom and coexistence in between, and states that the log-derived hydrate saturation agreed with core experiments.
+**Findings / 发现**: At well XX the model estimated 11–35% free-gas saturation and 31–65% hydrate saturation across 144.75–163.25 m below the seafloor. Direct pressure-core comparison covered only the overlapping depth range of 144.75–158 m.
 
-摘要描述上部为水合物、下部为游离气、中部为共存带，并称测井求得的水合物饱和度与岩芯实验一致。
+XX 井海底以下 144.75—163.25 米的模型游离气饱和度为 11%—35%，水合物饱和度为 31%—65%；可与实测保压岩芯直接对比的重叠深度仅为 144.75—158 米。
 
-**Citation limits / 引用边界**: Agreement with core experiments supports the calculation for the studied Shenhu interval. The abstract gives no saturation values, well identifiers or regional resource volume, and it does not describe a microbial community.
+**Citation limits / 引用边界**: The method was calibrated in Shenhu silty clay. Material and method differ for the core check, but it was not a blind test at a different well. The lower part of the modeled interval had no direct core control.
 
-与岩芯实验一致只支持所研究神狐层段的计算。摘要没有给出饱和度数值、井号或区域资源量，也没有描述微生物群落。
+模型为神狐粉砂质黏土校准。岩芯检验采用不同样品与方法，但不是在另一口井的盲测；模型层段下部无直接岩芯约束。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Crossref-deposited publisher abstract: log identification and the core-experiment comparison.
+Evidence locator / 证据位置：§2, §§4.1–4.2 and §5; Figs. 6–7.
 
-Crossref 存缴的出版方摘要：测井识别以及与岩芯实验的比较。
+第 2 节、第 4.1—4.2 节及第 5 节；图 6—7。
 
-[Inspected source / 核查来源](https://doi.org/10.3390/jmse14191846) · `src:scs-shenhu-hydrate-free-gas-logs`
+[Inspected source / 核查来源](https://www.mdpi.com/2077-1312/14/19/1846) · `src:scs-shenhu-hydrate-free-gas-logs`
 
 ## 8 R -methoxy-9 R -hydroxyl-fumitremorgin C, a new diketopiperazine alkaloid from Haima cold seep-derived fungus Aspergillus fumigatus CYH-5
 
@@ -8764,17 +8806,17 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 Li, L., Zhang, W., Zhang, S., Song, L., Sun, Q., Zhang, H., Xiang, H., & Dong, X. (2021). Bacteria and archaea synergistically convert glycine betaine to biogenic methane in the Formosa cold seep of the South China Sea. *mSystems, 6*(5), Article e00703-21. https://doi.org/10.1128/msystems.00703-21
 
-**Design / 研究设计**: Combine substrate amendments, inhibition, metagenomics, strain isolation and defined cocultures at 18°C and 4°C.
+**Design / 研究设计**: Compared methane production in sediment microcosms across substrate amendments and used complementary community and isolate evidence to investigate sequential metabolism.
 
-结合底物添加、抑制、宏基因组、菌株分离及 18°C、4°C 的明确共培养体系。
+比较不同底物处理的沉积物微宇宙产甲烷量，并结合群落及分离株证据考察先后衔接的代谢过程。
 
-**Sampling scope / 采样范围**: Formosa seep sediment and isolated Oceanirhabdus/Methanococcoides strains.
+**Sampling scope / 采样范围**: Reduced core sediment from the active Formosa Ridge cold seep (Site F), northern South China Sea.
 
-福尔摩沙冷泉沉积物及分离的 Oceanirhabdus／Methanococcoides 菌株。
+南海北部福尔摩沙海脊（F 站位）活动冷泉的还原性岩芯沉积物。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: 2019 R/V Kexue expedition; published in 2021.
 
-所核查摘要未说明采样日期。
+2019 年科学号航次；论文发表于 2021 年。
 
 **Methods / 方法**: Microbial cultivation; Laboratory incubation; Shotgun metagenomics
 
@@ -8784,21 +8826,21 @@ Li, L., Zhang, W., Zhang, S., Song, L., Sun, Q., Zhang, H., Xiang, H., & Dong, X
 
 甲烷产生与底物转化
 
-**Findings / 发现**: A bacterial–archaeal coculture converted glycine betaine to methane; dimethylglycine addition was required for the tested 4°C coculture.
+**Findings / 发现**: In the reported microcosms, trimethylamine and glycine betaine additions yielded approximately sixfold and fourfold greater methane, respectively, than the unamended control. The paper presents a bacterial-to-archaeal substrate-transfer explanation.
 
-细菌–古菌共培养可将甘氨酸甜菜碱转化为甲烷；受测 4°C 共培养需添加二甲基甘氨酸。
+文中微宇宙实验中，三甲胺和甘氨酸甜菜碱处理的甲烷产量分别约为未添加对照的六倍和四倍。作者提出先由细菌转化、再由古菌利用中间产物的解释。
 
-**Citation limits / 引用边界**: The demonstrated route does not establish glycine betaine as the dominant methane precursor throughout natural seep sediments.
+**Citation limits / 引用边界**: The fold changes are experimental, not in situ methane-production rates. They do not establish what fraction of methane at Site F derives from glycine betaine in nature.
 
-已验证的途径不能确定甘氨酸甜菜碱是天然冷泉沉积物中占主导的甲烷前体。
+倍数变化来自实验，并非原位产甲烷速率，也不能确定天然条件下 F 站位有多少甲烷源自甘氨酸甜菜碱。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Materials and Methods: Cold seep sediment sampling; Results: Glycine betaine supports biogenic methane production, Fig. 1a–b; Discussion.
 
-摘要：研究设计与主要结果。
+材料与方法：冷泉沉积物采样；结果：甘氨酸甜菜碱支持生物产甲烷，图 1a—b；讨论。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/34491083) · `src:scs-formosa-betaine-methanogenesis`
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8547467/) · `src:scs-formosa-betaine-methanogenesis`
 
 ## Cytochalasin Derivatives from the Endozoic Curvularia verruculosa CS-129, a Fungus Isolated from the Deep-Sea Squat Lobster Shinkaia crosnieri Living in the Cold Seep Environment
 

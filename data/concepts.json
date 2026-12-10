@@ -2033,6 +2033,12 @@
     "description": "Named comparison area; exact stations and sample scope follow each source."
   },
   {
+    "id": "region:central-chile-seeps",
+    "type": "Region",
+    "label": "Central Chilean margin seeps",
+    "description": "Southeast Pacific cold-seep comparison area along the continental margin of central Chile. Survey coverage and exact seep fields follow each study."
+  },
+  {
     "id": "region:global-seeps",
     "type": "Region",
     "label": "Multiple ocean regions",

@@ -175,7 +175,10 @@ For a fully inspected polar paper missed by the search, set
 `publisher_supplement: true` and provide its day-precise first-publication date
 and publisher link. The independent DOI record must confirm that date; use
 `scripts/inspect_cold_seep_sources.py --metadata <DOI>` to cache the citation
-before materializing. The review, not the DOI deposit, supports the findings.
+before materializing. Compare the publisher's date with a day-precise publication
+field in the DOI deposit. Prefer the online date when precise; a journal may
+provide the same release date under its issue/print date instead. Never use a
+registration or update timestamp. The review, not the DOI deposit, supports the findings.
 An individually verified polar journal paper first published after the bulk
 search may also set `after_discovery_cutoff: true` if the confirmed publication
 date is no later than the review date. It is marked as an editorial supplement;

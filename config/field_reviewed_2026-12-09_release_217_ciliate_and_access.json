@@ -1,0 +1,93 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.3389/fmicb.2026.1909674",
+      "slug": "terra-nova-bay-ciliate-membrane-lipids",
+      "title_zh": "南极海域与温带来源的游仆虫膜脂组成比较",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:metabolomics"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1909674/full",
+      "type": [
+        "Comparative membrane lipid chemistry of cultured marine ciliates",
+        "海洋纤毛虫培养株膜脂化学比较"
+      ],
+      "scope": [
+        "Two Euplotes cultures originating from coastal Terra Nova Bay (Ross Sea, Antarctica), compared with two cultures of temperate Italian coastal origin.",
+        "比较两株源自南极罗斯海新地湾沿岸的游仆虫与两株源自意大利温带沿海的培养株。"
+      ],
+      "time": [
+        "Laboratory measurements of established wild-type lines; the comparison did not sample additional polar sites.",
+        "对已有野生型培养株进行实验室测定；该对比未在其他极地地点重新采样。"
+      ],
+      "design": [
+        "Compared membrane lipid classes, molecular species and unsaturation via NMR and mass-spectrometry-based assays.",
+        "采用核磁共振与质谱分析比较膜脂类别、分子种类及不饱和程度。"
+      ],
+      "use": [
+        "Use for a cultured polar protist comparison that reports differences between and within Antarctic- and temperate-origin species.",
+        "可作为培养的极地原生生物对照，讨论南极与温带来源种之间及各组内部的膜脂差异。"
+      ],
+      "limit": [
+        "The comparison confounds species identity and culture temperature; it measures lipid profiles, not in situ physiology or adaptation in all polar ciliates. Both polar lines were sampled originally in Antarctica.",
+        "物种身份与培养温度在比较中共变。测定的是膜脂图谱，并非原位生理或所有极地纤毛虫的适应性；两株极地培养物的原始采样均来自南极。"
+      ],
+      "findings": [
+        {
+          "id": "polar-lipid-classes",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "The reported phosphatidylcholine-plus-phosphatidylethanolamine shares were 96.7% and 99.4% for the Antarctic-origin species, versus 87.7% and 94.8% for the temperate comparators. Some structural lipid subtypes also differed between the two Antarctic-origin species.",
+            "文中南极来源两种游仆虫的磷脂酰胆碱与磷脂酰乙醇胺合计分别为 96.7% 和 99.4%，温带对照为 87.7% 和 94.8%；南极来源两种之间也有若干结构性膜脂亚型差异。"
+          ],
+          "basis": [
+            "Quantitative NMR lipid-class and subtype comparison.",
+            "基于定量核磁共振的膜脂类别及亚型对比。"
+          ],
+          "locator": [
+            "Materials and Methods: Cell cultures; Results: Quantitative NMR analysis, Fig. 1.",
+            "材料与方法：细胞培养；结果：定量核磁共振分析，图 1。"
+          ]
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1016/j.micres.2026.128811",
+      "decision": "needs_full_text",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42998587/",
+      "reason": [
+        "The indexed abstract was accessible, but the publisher text and a repository full-text copy were not obtained. The methods of the functional assays and the inference limits were not verified.",
+        "可查阅索引摘要，但未取得期刊正文或机构库全文，尚未核实功能实验方法及推断边界。"
+      ]
+    },
+    {
+      "doi": "10.3389/feart.2026.2007864",
+      "decision": "version_check",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.2007864/full",
+      "reason": [
+        "The publisher landing page provided an abstract but no accessible Methods or Results body, and DOI metadata did not resolve during review. Await the verified article version and inspect the survey and detection criteria.",
+        "期刊页面可见摘要，但无法查阅方法及结果正文，核查时 DOI 元数据尚未解析。待正式版本可核对后再检视调查设计及目标识别标准。"
+      ]
+    }
+  ]
+}

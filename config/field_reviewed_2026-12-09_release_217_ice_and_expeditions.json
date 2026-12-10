@@ -1,0 +1,253 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1525/elementa.2025.00132",
+      "slug": "mosaic-near-surface-seasonality",
+      "title_zh": "MOSAiC 漂流期间北冰洋中部上层水体微生物群落的季节变化",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean",
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00132/219888/Compositional-stability-and-seasonal",
+      "publisher_supplement": true,
+      "first_publication_date": "2026-12-09",
+      "date_evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00132/219888/Compositional-stability-and-seasonal",
+      "after_discovery_cutoff": true,
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "type": [
+        "Drift time series of planktonic community composition",
+        "浮游生物群落组成的漂流时间序列"
+      ],
+      "scope": [
+        "Upper central Arctic water column along the Transpolar Drift, sampled at the surface, chlorophyll maximum, and near 50 and 100 m. The samples were seawater, not melted sea ice.",
+        "北冰洋中部跨极漂流途径的上层水体，覆盖近表层、叶绿素最大值层及约 50 米和 100 米深度；样品为海水，并非融化的海冰。"
+      ],
+      "time": [
+        "MOSAiC, R/V Polarstern, 2019–2020; five expedition legs, including a relocation between legs 4 and 5.",
+        "2019—2020 年 MOSAiC 计划，极星号；共五个航段，第四至第五航段之间曾更换漂流起点。"
+      ],
+      "design": [
+        "Compared prokaryotic 16S and eukaryotic 18S community profiles by depth and season against hydrography and chlorophyll.",
+        "按水深和季节比较原核 16S 和真核 18S 群落图谱，并与水文及叶绿素观测对照。"
+      ],
+      "use": [
+        "An annual expedition-scale comparator for how near-surface prokaryotic and eukaryotic communities differ in temporal and vertical variability.",
+        "为讨论近表层水体原核与真核群落在时间与垂向变异上的差异提供全年航次对照。"
+      ],
+      "limit": [
+        "Season and geography are not fully separable along a drifting track. Some depth contrasts also had unequal dispersion. Relative marker reads are not cell counts, gene expression, or sea-ice metagenomes.",
+        "随冰漂流的航线上季节与地理位置无法完全分离；部分深度组的离散程度也不一致。相对标记序列丰度并非细胞数、基因表达量或海冰宏基因组。"
+      ],
+      "findings": [
+        {
+          "id": "prokaryote-stability-depth",
+          "object": "process:microbial-seasonality",
+          "evidence": "inferred",
+          "statement": [
+            "Near-surface prokaryotic samples clustered closely over the drift. Pairwise comparisons across 50 m found significant differences on legs 2, 4 and 5, but dispersion also differed on legs 2 and 5.",
+            "近表层原核样品在漂流期间的排序结果较集中。跨越约 50 米水深的成对比较在第二、第四和第五航段出现显著差异，但第二及第五航段亦存在离散程度差异。"
+          ],
+          "basis": [
+            "16S community dissimilarity, pairwise PERMANOVA, and a separate dispersion test.",
+            "依据 16S 群落差异、成对置换多元方差分析及独立的组内离散度检验。"
+          ],
+          "locator": [
+            "Methods: sampling and statistical analysis; Results: prokaryotic community composition, Figs. 4 and 6; Table S1.",
+            "方法：采样与统计分析；结果：原核群落组成，图 4、6 及补充表 S1。"
+          ]
+        },
+        {
+          "id": "surface-eukaryote-seasonality",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Dinoflagellate reads occasionally exceeded 75% of eukaryotic sequences in winter, then declined in summer; the winter peak particularly reflected Syndiniales in the marker profiles.",
+            "冬季甲藻标记序列偶尔占真核序列的 75% 以上，夏季占比下降；冬季峰值在标记图谱中主要体现为辛迪尼甲藻目。"
+          ],
+          "basis": [
+            "Read proportions by season and depth. Read shares are not organism abundances.",
+            "按季节和深度统计序列比例；序列比例不等同于生物丰度。"
+          ],
+          "locator": [
+            "Results: eukaryotic community composition, Fig. 5 and Supplementary Fig. S3b.",
+            "结果：真核群落组成，图 5 及补充图 S3b。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1525/elementa.2026.00037",
+      "slug": "southern-ocean-brash-ice-microbial-loop",
+      "title_zh": "南大洋夏季碎海冰中藻类、细菌与颗粒胞外聚合物的联系",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean",
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00037/219886/Effects-of-algae-bacteria-interactions-and-the",
+      "publisher_supplement": true,
+      "first_publication_date": "2026-12-09",
+      "date_evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00037/219886/Effects-of-algae-bacteria-interactions-and-the",
+      "after_discovery_cutoff": true,
+      "type": [
+        "Brash-ice microbiology and chemistry survey",
+        "碎海冰微生物及化学调查"
+      ],
+      "scope": [
+        "Two sites in the Indian sector of the Southern Ocean marginal ice zone; ten brash-ice pieces per cruise, 20 in total.",
+        "南大洋印度洋扇区边缘冰区两个站位；每航次采集 10 块碎海冰，共 20 块。"
+      ],
+      "time": [
+        "Umitaka-maru cruises UM23-07 and UM24-06, 21 January 2024 and 22 January 2025.",
+        "海鹰丸 UM23-07 和 UM24-06 航次，分别为 2024 年 1 月 21 日和 2025 年 1 月 22 日。"
+      ],
+      "design": [
+        "Compared bacteria and algae counts, chlorophyll a, particulate extracellular polymeric substances (EPS), ice properties and dissolved nutrients in individual pieces.",
+        "逐块比较细菌与藻类计数、叶绿素 a、颗粒态胞外聚合物（EPS）、海冰性质及溶解营养盐。"
+      ],
+      "use": [
+        "Cite as a field example for co-varying ice algae, bacterial abundance, and extracellular material in discrete summer brash-ice samples.",
+        "可作为夏季单块碎海冰中冰藻、细菌丰度与胞外物质协变的现场案例。"
+      ],
+      "limit": [
+        "Location, year and station are confounded at the cruise level. Correlations do not trace uptake of algal carbon by bacteria. Bacterial counts are not bacterial community composition or metagenomes.",
+        "在航次层面站位与年份共变；相关性不能追踪细菌对藻源碳的摄取。细菌计数不能代替细菌群落组成或宏基因组。"
+      ],
+      "findings": [
+        {
+          "id": "eps-and-pigment",
+          "object": "habitat:sea-ice",
+          "evidence": "reported",
+          "statement": [
+            "Chlorophyll a and EPS covaried positively among the sampled pieces; the high-chlorophyll pieces (9.5–70.3 µg/L) were dominated by diatoms. The authors interpreted the pattern as consistent with an ice-associated microbial loop.",
+            "所采碎海冰中叶绿素 a 与 EPS 呈正相关；叶绿素 a 较高（9.5—70.3 微克／升）的样品以硅藻为主。作者认为该现象与海冰微食物环相符。"
+          ],
+          "basis": [
+            "Pigment and EPS measurements, with microscopic cell identification.",
+            "叶绿素及胞外聚合物测定，并结合显微镜鉴定细胞。"
+          ],
+          "locator": [
+            "§2.1 and biogeochemical methods; Results and Discussion: ice algae and bacteria; Figs. 4–6.",
+            "第 2.1 节及生物地球化学方法；结果与讨论中关于冰藻与细菌的部分；图 4—6。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1525/elementa.2026.00004",
+      "slug": "ps138-arctic-silica-light",
+      "title_zh": "北冰洋中部浮游植物生产力对硅酸、硝酸盐与光的响应",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean",
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:primary-production-assay",
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00004/219664/Response-of-central-Arctic-primary-productivity-to",
+      "publisher_supplement": true,
+      "first_publication_date": "2026-11-02",
+      "date_evidence_url": "https://online.ucpress.edu/elementa/article/14/1/00004/219664/Response-of-central-Arctic-primary-productivity-to",
+      "type": [
+        "Expedition hydrography and shipboard nutrient uptake bioassays",
+        "航次水文观测与船载营养吸收实验"
+      ],
+      "scope": [
+        "Five chlorophyll-maximum stations from off Spitsbergen across ice-covered central Arctic waters; bioassays sampled 17–48 m.",
+        "从斯匹次卑尔根外海至北冰洋中部覆冰区的五处叶绿素最大值层站位；实验用水来自 17—48 米。"
+      ],
+      "time": [
+        "Polarstern PS138 (ArcWatch 1), August–September 2023.",
+        "极星号 PS138（ArcWatch 1）航次，2023 年 8—9 月。"
+      ],
+      "design": [
+        "Compared hydrographic and nutrient profiles with vessel-based light and dissolved silica assays and isotope-based carbon, nitrogen and silicon uptake measurements.",
+        "将水文和营养盐剖面与船载光照及溶解硅实验结合，通过同位素测定碳、氮和硅的吸收。"
+      ],
+      "use": [
+        "Use to distinguish the controls on silica incorporation from those on carbon fixation along a high-Arctic cruise.",
+        "用于区分高北极航次尺度上硅吸收与碳固定的控制因素。"
+      ],
+      "limit": [
+        "One late-summer cruise is not a year-round basin estimate. Experimental rates and ambient-rate estimates are distinct; sample screening removed some larger grazers and chain-forming diatoms.",
+        "一次夏末航次不能代表整个海盆的全年水平。实验速率与原位条件下的估算速率有别；样品预筛去除了部分大型摄食者和链状硅藻。"
+      ],
+      "findings": [
+        {
+          "id": "light-versus-silica",
+          "object": "nutrient:silicate",
+          "evidence": "inferred",
+          "statement": [
+            "Across the five bioassays, dissolved silica explained silicon uptake better than irradiance, whereas light was the stronger predictor for carbon and nitrogen uptake. The high-silica station near the North Pole was a local exception to otherwise low estimated silicon uptake.",
+            "五个站位的实验总体显示，溶解硅对硅吸收的解释力高于光照，而光照是碳、氮吸收更强的预测因子。在北极点附近的高硅站位，估算的硅吸收速率高于其他低硅站位。"
+          ],
+          "basis": [
+            "Stable-isotope uptake measurements from shipboard gradients, compared in mixed regression models.",
+            "基于船载梯度实验的稳定同位素吸收测量，并以混合回归模型比较。"
+          ],
+          "locator": [
+            "Methods: on-board bioassays; Results: uptake rates, Fig. 5, Tables 1 and 3–4.",
+            "方法：船载生物实验；结果：吸收速率，图 5、表 1 和表 3—4。"
+          ]
+        }
+      ]
+    }
+  ]
+}

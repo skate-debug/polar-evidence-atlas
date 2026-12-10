@@ -71,10 +71,15 @@ def editorial_followup(doi, row, record, candidate, library_fields):
                 "No matching date in the regional inventory: " + doi)
         provenance = "regional inventory"
     else:
-        online = (record.get("published-online") or record.get("published") or {}).get("date-parts", [[]])[0]
+        # Some journals deposit only a year under `published` but put the
+        # publisher's exact release day in `published-print`. Never infer a
+        # publication day from registration, acceptance, or update timestamps.
+        dates = [(record.get(key) or {}).get("date-parts", [[]])[0]
+                 for key in ("published-online", "published", "published-print")]
+        deposited_day = next((parts for parts in dates if len(parts) == 3), [])
         published = date.fromisoformat(first)
         require(row.get("publisher_supplement") is True and row.get("collection", "polar") == "polar"
-                and online == [published.year, published.month, published.day],
+                and deposited_day == [published.year, published.month, published.day],
                 "Publisher supplement lacks matching, day-precise DOI metadata: " + doi)
         candidate = {}
         provenance = "publisher and DOI record"

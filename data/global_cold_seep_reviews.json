@@ -2411,6 +2411,33 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.1029/2026gl124079",
+      "candidate_id": "global-seep-candidate:10-1029-2026gl124079",
+      "source_id": "src:fl-central-chile-acoustic-and-dissolved-methane",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://repository.library.noaa.gov/view/noaa/76760/noaa_76760_DS1.pdf",
+      "locator": "§§2–3.2; Figs. 1–2 and Supplementary Table S3.",
+      "reason": "Use when discussing why acoustic plume counts alone do not represent dissolved methane distribution.",
+      "reason_zh": "用于讨论为何仅凭声学气泡羽流计数无法代表溶解甲烷分布。",
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "central-chile"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1029/2026jc023988",
       "candidate_id": "global-seep-candidate:10-1029-2026jc023988",
       "source_id": "src:gcs-seep-carbonate-organic-nitrogen",
@@ -3928,15 +3955,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s43705-023-00254-4",
       "source_id": "src:gcs-mediterranean-mussel-handoffs",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/37210404",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s43705-023-00254-4",
+      "locator": "Materials and methods: Sample collection, metagenomics and omics methods; Results: Oxidation of methane and its products, Fig. 3, Supplementary Fig. S7 and Table S1.",
       "reason": "Compare SCS host-associated metabolic complements using multiple expression layers rather than gene annotation alone.",
       "reason_zh": "利用多层表达证据比较南海宿主相关代谢互补，并保留基因注释与表达的区别。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "symbiosis",
         "organic-substrate"
@@ -3951,7 +3978,7 @@
         "atlantic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "aa09b408b6ae5c4262b2ac772bcf7f72215f651c3a821e26dc3c7a03557a8568"
     },
     {
       "doi": "10.1038/srep35272",
@@ -7220,15 +7247,15 @@
       "candidate_id": "global-seep-candidate:10-3389-feart-2020-552731",
       "source_id": "src:gcs-svalbard-seep-dom",
       "status": "curated",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/feart.2020.552731",
-      "locator": "Crossref abstract: 3–5% higher DOM diversity at seeps and hydrographic nutrient control.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2020.552731/full",
+      "locator": "Methods: Study Area, Sampling and Storage and mass spectrometry; Results: Dissolved Organic Matter Molecular Composition, Figs. 6–8; Discussion: Do Cold Seeps Alter DOM Composition?",
       "reason": "Separate seep effects on DOM from hydrographic control of nutrients when comparing Arctic and SCS water columns.",
       "reason_zh": "比较北极与南海水体时，把冷泉对 DOM 的影响与水文对营养盐的控制分开。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "water-column"
       ],
@@ -7714,15 +7741,15 @@
       "candidate_id": "global-seep-candidate:10-3389-fmars-2025-1497616",
       "source_id": "src:gcs-esas-methane-acidification",
       "status": "curated",
-      "reviewed_at": "2026-11-05",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/fmars.2025.1497616",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1497616/full",
+      "locator": "§§2.2–2.4 and 3.2–3.3; Figs. 4–7.",
       "reason": "Use when linking East Siberian seep methane to water-column acidification, and keep the model assumptions visible.",
       "reason_zh": "在把东西伯利亚冷泉甲烷与水体酸化相联系时使用，并保留模型假设。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "water-column",
         "bottom-water"
@@ -7936,15 +7963,15 @@
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2020-01932",
       "source_id": "src:gcs-svalbard-mound-methane-communities",
       "status": "curated",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.3389/fmicb.2020.01932",
-      "locator": "Europe PMC abstract: no summit-to-edge gradient; ANME-1 in methane-rich mound sediments.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01932/full",
+      "locator": "Study Site and Sampling Procedure; Results: Composition Similarities; Discussion: Community Types Distribution; Figs. 1 and 4–7.",
       "reason": "Compare seep-versus-background community structure without assuming a monotonic distance gradient.",
       "reason_zh": "比较冷泉与背景群落时，不要默认存在单调的距离梯度。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],

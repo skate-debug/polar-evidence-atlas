@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:55:19.238813+00:00",
+  "generated_at": "2026-12-10T03:15:58.393615+00:00",
   "since": "2016-11-26",
   "until": "2026-11-26",
   "collection": "global-cold-seeps",
@@ -817,6 +817,52 @@
       "discovery_source": "Inspected primary-source DOI follow-up",
       "first_discovered_at": "2026-11-05T06:05:55.347576+00:00",
       "last_seen_at": "2026-11-05T06:05:55.347576+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1029-2026gl124079",
+      "doi": "10.1029/2026gl124079",
+      "title": "Quantifying Deep Ocean Methane Along the Central Chilean Margin",
+      "publication_date": "2026-10-12",
+      "year": 2026,
+      "authors": [
+        "Scott T. Wieman",
+        "Adam Skarke",
+        "Jeff Beeson",
+        "Erin Frates",
+        "Lucía Villar‐Muñoz",
+        "Davide Oppo",
+        "Sarah Youngs",
+        "Jason Kapit",
+        "Eulogio Soto",
+        "Jeffrey J. Marlow",
+        "Anna P. M. Michel"
+      ],
+      "journal": "Geophysical Research Letters",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1029/2026gl124079",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "water-column",
+        "bottom-water"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "central-chile"
+      ],
+      "priority": "context",
+      "classification_basis": "Explicit inspected international comparison packet",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-10T03:15:58.393615+00:00",
+      "last_seen_at": "2026-12-10T03:15:58.393615+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -2354,24 +2400,18 @@
       "url": "https://doi.org/10.3389/fmicb.2026.1892847",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment",
-        "symbiosis"
+        "terrestrial-seep"
       ],
       "topics": [
         "community",
         "genomes",
-        "methane",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
-        "symbioses",
-        "cultivation"
+        "methane"
       ],
       "sites": [
-        "global-unspecified"
+        "black-sea"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -2469,21 +2509,17 @@
       "url": "https://doi.org/10.1038/s41598-026-65165-5",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment"
+        "terrestrial-seep"
       ],
       "topics": [
         "community",
-        "sulfur",
-        "phosphorus",
-        "carbon",
-        "geochemistry",
-        "methods"
+        "geochemistry"
       ],
       "sites": [
-        "global-unspecified"
+        "caspian"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [
@@ -19444,16 +19480,19 @@
       "url": "https://doi.org/10.1038/s43247-024-01742-8",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "bottom-water",
+        "sediment"
       ],
       "topics": [
-        "methane"
+        "methane",
+        "geochemistry",
+        "disturbance"
       ],
       "sites": [
-        "global-unspecified"
+        "atlantic-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "",
       "pmcid": "",
       "matched_queries": [

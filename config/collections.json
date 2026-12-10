@@ -47,6 +47,7 @@
     {"id": "gulf-mexico", "label": "Gulf of Mexico", "zh": "墨西哥湾", "concept_id": "region:gulf-mexico-seeps"},
     {"id": "northeast-pacific", "label": "Northeast Pacific margins", "zh": "东北太平洋陆缘", "concept_id": "region:northeast-pacific-seeps"},
     {"id": "costa-rica", "label": "Costa Rica margin", "zh": "哥斯达黎加陆缘", "concept_id": "region:costa-rica-seeps"},
+    {"id": "central-chile", "label": "Central Chilean margin", "zh": "智利中部陆缘", "concept_id": "region:central-chile-seeps"},
     {"id": "mediterranean", "label": "Mediterranean Sea", "zh": "地中海", "concept_id": "region:mediterranean-seeps"},
     {"id": "black-sea", "label": "Black Sea and Marmara", "zh": "黑海与马尔马拉海", "concept_id": "region:black-sea-seeps"},
     {"id": "caspian", "label": "Caspian Sea", "zh": "里海", "concept_id": "region:caspian-seeps"},

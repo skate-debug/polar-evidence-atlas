@@ -2156,6 +2156,12 @@
       "schema:description": "Named comparison area; exact stations and sample scope follow each source."
     },
     {
+      "@id": "region:central-chile-seeps",
+      "@type": "pkg:Region",
+      "rdfs:label": "Central Chilean margin seeps",
+      "schema:description": "Southeast Pacific cold-seep comparison area along the continental margin of central Chile. Survey coverage and exact seep fields follow each study."
+    },
+    {
       "@id": "region:global-seeps",
       "@type": "pkg:Region",
       "rdfs:label": "Multiple ocean regions",
@@ -3716,14 +3722,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.marpolbul.2022.113458"
     },
     {
-      "@id": "src:scs-formosa-betaine-methanogenesis",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Bacteria and Archaea Synergistically Convert Glycine Betaine to Biogenic Methane in the Formosa Cold Seep of the South China Sea",
-      "schema:datePublished": 2021,
-      "schema:identifier": "10.1128/msystems.00703-21",
-      "schema:sameAs": "https://doi.org/10.1128/msystems.00703-21"
-    },
-    {
       "@id": "src:scs-mussel-sulfide-detoxification",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, Gigantidas platifrons",
@@ -4476,14 +4474,6 @@
       "schema:sameAs": "https://doi.org/10.1111/1758-2229.12909"
     },
     {
-      "@id": "src:gcs-mediterranean-mussel-handoffs",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Metabolic handoffs between multiple symbionts may benefit the deep-sea bathymodioline mussels",
-      "schema:datePublished": 2023,
-      "schema:identifier": "10.1038/s43705-023-00254-4",
-      "schema:sameAs": "https://doi.org/10.1038/s43705-023-00254-4"
-    },
-    {
       "@id": "src:gcs-svalbard-water-sediment-connectivity",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Methanotroph activity and connectivity between two seep systems north off Svalbard",
@@ -4668,14 +4658,6 @@
       "schema:sameAs": "https://doi.org/10.1038/s41598-019-46209-5"
     },
     {
-      "@id": "src:gcs-svalbard-mound-methane-communities",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "The Impact of Methane on Microbial Communities at Marine Arctic Gas Hydrate Bearing Sediment",
-      "schema:datePublished": 2020,
-      "schema:identifier": "10.3389/fmicb.2020.01932",
-      "schema:sameAs": "https://doi.org/10.3389/fmicb.2020.01932"
-    },
-    {
       "@id": "src:gcs-seep-fauna-flow-review",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Ecology of Cold Seep Sediments",
@@ -4690,14 +4672,6 @@
       "schema:datePublished": 2018,
       "schema:identifier": "10.1002/lno.10732",
       "schema:sameAs": "https://doi.org/10.1002/lno.10732"
-    },
-    {
-      "@id": "src:gcs-svalbard-seep-dom",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Compositional Differences in Dissolved Organic Matter Between Arctic Cold Seeps Versus Non-Seep Sites at the Svalbard Continental Margin and the Barents Sea",
-      "schema:datePublished": 2020,
-      "schema:identifier": "10.3389/feart.2020.552731",
-      "schema:sameAs": "https://doi.org/10.3389/feart.2020.552731"
     },
     {
       "@id": "src:gcs-vestnesa-svyatogor-fauna",
@@ -4908,14 +4882,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.marpetgeo.2024.106761"
     },
     {
-      "@id": "src:gcs-esas-methane-acidification",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Model based analysis of the methane seeping influence on the acidification in the East Siberian Arctic Shelf waters",
-      "schema:datePublished": 2025,
-      "schema:identifier": "10.3389/fmars.2025.1497616",
-      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1497616"
-    },
-    {
       "@id": "src:gcs-hornsund-shallow-seep-fauna",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Fauna of shallow water Arctic seep related to dynamic water masses",
@@ -5108,14 +5074,6 @@
       "schema:sameAs": "https://doi.org/10.1016/j.marenvres.2026.108507"
     },
     {
-      "@id": "src:scs-shenhu-plume-velocity",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Continuous Characterization of Water-Column Velocity in Cold Seep Plumes Using Pre-Stack Allied Elastic Impedance Inversion",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.3390/jmse14181699",
-      "schema:sameAs": "https://doi.org/10.3390/jmse14181699"
-    },
-    {
       "@id": "src:scs-seep-carbonate-molybdenum",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "Molybdenum Isotope Fingerprinting of Microbial Sulfate Reduction in Seep Carbonate Rocks",
@@ -5220,14 +5178,6 @@
       "schema:sameAs": "https://doi.org/10.59717/j.tiw.2026.100006"
     },
     {
-      "@id": "src:scs-site-f-hydrate-bubble-sequestration",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Quantitative Study of Methane Sequestration by Hydrate-Encapsulated Bubbles at Cold Seeps: Kinetic Characteristics and Environmental Implications",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.1021/acs.est.6c11347",
-      "schema:sameAs": "https://doi.org/10.1021/acs.est.6c11347"
-    },
-    {
       "@id": "src:scs-haima-sers-cyanide-nitrogen",
       "@type": "schema:ScholarlyArticle",
       "schema:name": "In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling",
@@ -5314,14 +5264,6 @@
       "schema:datePublished": 2026,
       "schema:identifier": "10.1126/sciadv.aei5868",
       "schema:sameAs": "https://doi.org/10.1126/sciadv.aei5868"
-    },
-    {
-      "@id": "src:scs-shenhu-hydrate-free-gas-logs",
-      "@type": "schema:ScholarlyArticle",
-      "schema:name": "Well-Log-Based Identification and Quantitative Evaluation of Marine Gas Hydrate–Free Gas Co-Existence Zones in the Shenhu Area, South China Sea",
-      "schema:datePublished": 2026,
-      "schema:identifier": "10.3390/jmse14191846",
-      "schema:sameAs": "https://doi.org/10.3390/jmse14191846"
     },
     {
       "@id": "src:gcs-anme1-diversification-mags",
@@ -8484,6 +8426,166 @@
       "schema:sameAs": "https://doi.org/10.1038/s43247-024-01742-8"
     },
     {
+      "@id": "src:fl-mosaic-near-surface-seasonality",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Compositional stability and seasonal specialization of microbial communities in the central Arctic Ocean",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1525/elementa.2025.00132",
+      "schema:sameAs": "https://doi.org/10.1525/elementa.2025.00132"
+    },
+    {
+      "@id": "src:fl-southern-ocean-brash-ice-microbial-loop",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of algae-bacteria interactions and the physicochemical environment on the microbial loop within brash sea ice in the Southern Ocean marginal ice zone during summer",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1525/elementa.2026.00037",
+      "schema:sameAs": "https://doi.org/10.1525/elementa.2026.00037"
+    },
+    {
+      "@id": "src:fl-ps138-arctic-silica-light",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Response of central Arctic primary productivity to co-limitation by silicic acid, nitrate, and light",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1525/elementa.2026.00004",
+      "schema:sameAs": "https://doi.org/10.1525/elementa.2026.00004"
+    },
+    {
+      "@id": "src:fl-haima-site-f-old-organic-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-74250-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-74250-2"
+    },
+    {
+      "@id": "src:fl-central-chile-acoustic-and-dissolved-methane",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Quantifying Deep Ocean Methane Along the Central Chilean Margin",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1029/2026gl124079",
+      "schema:sameAs": "https://doi.org/10.1029/2026gl124079"
+    },
+    {
+      "@id": "src:fl-iodp-400-northwest-greenland-hydrate-flushing",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gas hydrate dissolution triggered by subglacial groundwater flushing during deglaciation",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41561-026-01978-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41561-026-01978-3"
+    },
+    {
+      "@id": "src:fl-bylot-umiujaq-shrub-soil-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shrubification Has Limited Effects on Prokaryotic Communities in Northern Permafrost Regions",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1111/1462-2920.70497",
+      "schema:sameAs": "https://doi.org/10.1111/1462-2920.70497"
+    },
+    {
+      "@id": "src:fl-livingston-meltwater-rock-biofilms",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Beyond surface scraping to understand fluvial biofilms: an electron microscopy analysis of the rock–biofilm interface in Antarctic meltwater streams",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1016/j.bioflm.2026.100396",
+      "schema:sameAs": "https://doi.org/10.1016/j.bioflm.2026.100396"
+    },
+    {
+      "@id": "src:fl-barents-summer-copepod-functional-groups",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Functional Groups of Summer Copepod Assemblage in the Central Barents Sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/ani16213405",
+      "schema:sameAs": "https://doi.org/10.3390/ani16213405"
+    },
+    {
+      "@id": "src:fl-hook-ridge-antarctic-krill-vent-diets",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep Sea hydrothermal vent habitats support gravid Antarctic krill",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s42003-026-10780-1",
+      "schema:sameAs": "https://doi.org/10.1038/s42003-026-10780-1"
+    },
+    {
+      "@id": "src:fl-svalbard-coasts-three-matrix-edna",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Tracking biodiversity in changing Arctic waters: insights from eDNA metabarcoding in Svalbard",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s00300-026-03488-9",
+      "schema:sameAs": "https://doi.org/10.1007/s00300-026-03488-9"
+    },
+    {
+      "@id": "src:scs-formosa-betaine-methanogenesis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacteria and Archaea Synergistically Convert Glycine Betaine to Biogenic Methane in the Formosa Cold Seep of the South China Sea",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1128/msystems.00703-21",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.00703-21"
+    },
+    {
+      "@id": "src:scs-shenhu-plume-velocity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Continuous Characterization of Water-Column Velocity in Cold Seep Plumes Using Pre-Stack Allied Elastic Impedance Inversion",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/jmse14181699",
+      "schema:sameAs": "https://doi.org/10.3390/jmse14181699"
+    },
+    {
+      "@id": "src:scs-site-f-hydrate-bubble-sequestration",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Quantitative Study of Methane Sequestration by Hydrate-Encapsulated Bubbles at Cold Seeps: Kinetic Characteristics and Environmental Implications",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1021/acs.est.6c11347",
+      "schema:sameAs": "https://doi.org/10.1021/acs.est.6c11347"
+    },
+    {
+      "@id": "src:scs-shenhu-hydrate-free-gas-logs",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Well-Log-Based Identification and Quantitative Evaluation of Marine Gas Hydrate–Free Gas Co-Existence Zones in the Shenhu Area, South China Sea",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/jmse14191846",
+      "schema:sameAs": "https://doi.org/10.3390/jmse14191846"
+    },
+    {
+      "@id": "src:gcs-mediterranean-mussel-handoffs",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metabolic handoffs between multiple symbionts may benefit the deep-sea bathymodioline mussels",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s43705-023-00254-4",
+      "schema:sameAs": "https://doi.org/10.1038/s43705-023-00254-4"
+    },
+    {
+      "@id": "src:gcs-svalbard-mound-methane-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Impact of Methane on Microbial Communities at Marine Arctic Gas Hydrate Bearing Sediment",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3389/fmicb.2020.01932",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2020.01932"
+    },
+    {
+      "@id": "src:gcs-svalbard-seep-dom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Compositional Differences in Dissolved Organic Matter Between Arctic Cold Seeps Versus Non-Seep Sites at the Svalbard Continental Margin and the Barents Sea",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3389/feart.2020.552731",
+      "schema:sameAs": "https://doi.org/10.3389/feart.2020.552731"
+    },
+    {
+      "@id": "src:gcs-esas-methane-acidification",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Model based analysis of the methane seeping influence on the acidification in the East Siberian Arctic Shelf waters",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3389/fmars.2025.1497616",
+      "schema:sameAs": "https://doi.org/10.3389/fmars.2025.1497616"
+    },
+    {
+      "@id": "src:fl-terra-nova-bay-ciliate-membrane-lipids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Cold-adaptive variations in the membrane lipid composition in polar species of the ciliate Euplotes",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1909674",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1909674"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -11153,23 +11255,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-formosa-betaine-methanogenesis",
-      "@type": "pkg:Claim",
-      "schema:text": "A bacterial–archaeal coculture converted glycine betaine to methane; dimethylglycine addition was required for the tested 4°C coculture.",
-      "pkg:subject": {
-        "@id": "src:scs-formosa-betaine-methanogenesis"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:methanogenesis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-formosa-betaine-methanogenesis"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-mussel-sulfide-detoxification",
       "@type": "pkg:Claim",
       "schema:text": "Seep–vent differences and sulfide exposure involved host and symbiont sulfur-oxidation transcripts, including sqr, consistent with multiple detoxification components.",
@@ -12768,23 +12853,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-mediterranean-mussel-handoffs",
-      "@type": "pkg:Claim",
-      "schema:text": "Secondary symbionts encoded and expressed complementary methylotrophic, macromolecule and nutrient-related functions, supporting proposed metabolic handoffs.",
-      "pkg:subject": {
-        "@id": "src:gcs-mediterranean-mussel-handoffs"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:chemosynthetic-symbiosis"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-mediterranean-mussel-handoffs"
-      },
-      "pkg:evidenceType": "inferred",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-svalbard-water-sediment-connectivity",
       "@type": "pkg:Claim",
       "schema:text": "Bottom-water methane and oxidation were higher than surface-water values, and microbial similarities supported possible exchange among sediment and water habitats and between seeps.",
@@ -13176,23 +13244,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-svalbard-mound-methane-communities",
-      "@type": "pkg:Claim",
-      "schema:text": "Methane-rich sediments shared similar communities anywhere on the mounds rather than a summit-to-edge gradient, and ANME-1 was the main group linked to anaerobic methane oxidation.",
-      "pkg:subject": {
-        "@id": "src:gcs-svalbard-mound-methane-communities"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:anaerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-svalbard-mound-methane-communities"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-seep-fauna-flow-review",
       "@type": "pkg:Claim",
       "schema:text": "The verified title and subtitle present the chapter as a synthesis of how cold-seep fauna interact with fluid flow, sediment chemistry, and microbes.",
@@ -13222,23 +13273,6 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:gcs-vestnesa-benthic-oases"
-      },
-      "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:gcs-svalbard-seep-dom",
-      "@type": "pkg:Claim",
-      "schema:text": "DOM diversity was about 3–5% higher and more protein- and lipid-like near seeps, whereas nutrients, chlorophyll, and particulates followed water-column hydrography.",
-      "pkg:subject": {
-        "@id": "src:gcs-svalbard-seep-dom"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:aerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-svalbard-seep-dom"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
@@ -13686,23 +13720,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:gcs-esas-methane-acidification",
-      "@type": "pkg:Claim",
-      "schema:text": "Modeled aerobic oxidation of seep methane produced pH and oxygen anomalies consistent with observations, and the authors hypothesize aragonite saturation falling below 1.",
-      "pkg:subject": {
-        "@id": "src:gcs-esas-methane-acidification"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "process:aerobic-methane-oxidation"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:gcs-esas-methane-acidification"
-      },
-      "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:gcs-hornsund-shallow-seep-fauna",
       "@type": "pkg:Claim",
       "schema:text": "Despite colder Arctic water, the seeps lacked chemosymbiotic siboglinids. CTD salinity indicated transformed Atlantic water, and the fauna resembled background Arctic seep taxa rather than obligate seep hosts.",
@@ -14111,23 +14128,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-shenhu-plume-velocity",
-      "@type": "pkg:Claim",
-      "schema:text": "Inverted water-column velocity was 1,460–1,560 m/s, with stronger vertical than lateral change. Within 0–1,800 ms the root-mean-square difference from CTD velocity was 18.19 m/s.",
-      "pkg:subject": {
-        "@id": "src:scs-shenhu-plume-velocity"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-water-column"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-shenhu-plume-velocity"
-      },
-      "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-seep-carbonate-molybdenum",
       "@type": "pkg:Claim",
       "schema:text": "The carbonate-minus-organic-matter δ98Mo offset ranged from 0.72‰ to 1.01‰ and tracked carbon isotopes, organic carbon, molybdenum and pyrite. The authors interpret this as adsorption of isotopically light molybdenum onto organic matter during sulfate reduction.",
@@ -14349,23 +14349,6 @@
       "pkg:confidence": "moderate"
     },
     {
-      "@id": "claim:scs-site-f-hydrate-bubble-sequestration",
-      "@type": "pkg:Claim",
-      "schema:text": "In the tested cold-seep bubble flows, low salinity and small particles accelerated hydrate growth, and large-cage occupancy was 15% higher relative to small cages. The field model estimates that hydrate-encapsulated bubbles at Site F sequester about 0.34–2.77 t of methane per year, roughly 3.3–26.9% of that site's methane leakage flux.",
-      "pkg:subject": {
-        "@id": "src:scs-site-f-hydrate-bubble-sequestration"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:seep-water-column"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-site-f-hydrate-bubble-sequestration"
-      },
-      "pkg:evidenceType": "modeled",
-      "pkg:confidence": "moderate"
-    },
-    {
       "@id": "claim:scs-haima-sers-cyanide-nitrogen",
       "@type": "pkg:Claim",
       "schema:text": "The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep.",
@@ -14550,23 +14533,6 @@
         "@id": "src:gcs-bothnian-anme-aom-pathways"
       },
       "pkg:evidenceType": "reported",
-      "pkg:confidence": "moderate"
-    },
-    {
-      "@id": "claim:scs-shenhu-hydrate-free-gas-logs",
-      "@type": "pkg:Claim",
-      "schema:text": "The abstract describes hydrate at the top, free gas at the bottom and coexistence in between, and states that the log-derived hydrate saturation agreed with core experiments.",
-      "pkg:subject": {
-        "@id": "src:scs-shenhu-hydrate-free-gas-logs"
-      },
-      "pkg:predicate": "associated_with",
-      "pkg:object": {
-        "@id": "habitat:hydrate-bearing-sediment"
-      },
-      "prov:wasDerivedFrom": {
-        "@id": "src:scs-shenhu-hydrate-free-gas-logs"
-      },
-      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     },
     {
@@ -22217,6 +22183,363 @@
         "@id": "src:fl-mid-atlantic-seep-slope-bottom-heatwaves"
       },
       "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-near-surface-seasonality-prokaryote-stability-depth",
+      "@type": "pkg:Claim",
+      "schema:text": "Near-surface prokaryotic samples clustered closely over the drift. Pairwise comparisons across 50 m found significant differences on legs 2, 4 and 5, but dispersion also differed on legs 2 and 5.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-near-surface-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-near-surface-seasonality"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-near-surface-seasonality-surface-eukaryote-seasonality",
+      "@type": "pkg:Claim",
+      "schema:text": "Dinoflagellate reads occasionally exceeded 75% of eukaryotic sequences in winter, then declined in summer; the winter peak particularly reflected Syndiniales in the marker profiles.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-near-surface-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-near-surface-seasonality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-brash-ice-microbial-loop-eps-and-pigment",
+      "@type": "pkg:Claim",
+      "schema:text": "Chlorophyll a and EPS covaried positively among the sampled pieces; the high-chlorophyll pieces (9.5–70.3 µg/L) were dominated by diatoms. The authors interpreted the pattern as consistent with an ice-associated microbial loop.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-brash-ice-microbial-loop"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-brash-ice-microbial-loop"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ps138-arctic-silica-light-light-versus-silica",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the five bioassays, dissolved silica explained silicon uptake better than irradiance, whereas light was the stronger predictor for carbon and nitrogen uptake. The high-silica station near the North Pole was a local exception to otherwise low estimated silicon uptake.",
+      "pkg:subject": {
+        "@id": "src:fl-ps138-arctic-silica-light"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:silicate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ps138-arctic-silica-light"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-site-f-old-organic-carbon-active-surface-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "At the two visually active, mussel-associated sites (#02 and #15), surface organic carbon exceeded 2.0% and had the oldest bulk radiocarbon ages in the sampled cores: 9,970 ± 50 and 9,200 ± 40 years BP, respectively. The authors attribute the depletion partly to methane-derived carbon.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-site-f-old-organic-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-site-f-old-organic-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-central-chile-acoustic-and-dissolved-methane-three-seep-signatures",
+      "@type": "pkg:Claim",
+      "schema:text": "Paired observations separated three seep signatures: gas flares with elevated dissolved methane, flares without a coincident dissolved plume, and dissolved methane plumes without detected flares.",
+      "pkg:subject": {
+        "@id": "src:fl-central-chile-acoustic-and-dissolved-methane"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-central-chile-acoustic-and-dissolved-methane"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-iodp-400-northwest-greenland-hydrate-flushing-porewater-freshening",
+      "@type": "pkg:Claim",
+      "schema:text": "Freshened porewater at U1608 extended to 83.22 m below the seafloor; the fresher shallow intervals coincided with lower methane within the present hydrate stability zone. The authors interpret this pairing as consistent with past groundwater flushing and hydrate dissolution.",
+      "pkg:subject": {
+        "@id": "src:fl-iodp-400-northwest-greenland-hydrate-flushing"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-iodp-400-northwest-greenland-hydrate-flushing"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bylot-umiujaq-shrub-soil-comparison-site-depth-versus-shrubs",
+      "@type": "pkg:Claim",
+      "schema:text": "Location was the strongest predictor of Chao1 richness in the fitted model, with lower richness at Bylot than Umiujaq. Depth and bulk density also mattered, while the vegetation effect was conditional on local soil properties.",
+      "pkg:subject": {
+        "@id": "src:fl-bylot-umiujaq-shrub-soil-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bylot-umiujaq-shrub-soil-comparison"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-meltwater-rock-biofilms-hidden-rock-fraction",
+      "@type": "pkg:Claim",
+      "schema:text": "Intact sections showed cells and extracellular material in rock fissures and cavities; visible material and cells also remained attached to the surface after scraping.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-meltwater-rock-biofilms"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacier-fed-freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-meltwater-rock-biofilms"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-summer-copepod-functional-groups-abundance-versus-biomass",
+      "@type": "pkg:Claim",
+      "schema:text": "Oithona similis accounted for 30% of copepod numbers, while the genus Calanus contributed 80% of estimated dry biomass; the authors resolved four trait-based groups.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-summer-copepod-functional-groups"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-summer-copepod-functional-groups"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hook-ridge-antarctic-krill-vent-diets-vent-krill-subset",
+      "@type": "pkg:Claim",
+      "schema:text": "All four sampled Hook Ridge krill were gravid females, and three carried more than 40% Campylobacteria among gut marker reads. Active vent mat and rock samples had 92–95% Campylobacteria reads.",
+      "pkg:subject": {
+        "@id": "src:fl-hook-ridge-antarctic-krill-vent-diets"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrothermal-biofilm"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hook-ridge-antarctic-krill-vent-diets"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-coasts-three-matrix-edna-coastal-heterogeneity",
+      "@type": "pkg:Claim",
+      "schema:text": "The COI sediment comparison detected 181 reported species across 43 samples. Hydrographic grouping explained about 25% of presence–absence dissimilarity in the reported analysis, with overlap among groups.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-coasts-three-matrix-edna"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-coasts-three-matrix-edna"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-formosa-betaine-methanogenesis",
+      "@type": "pkg:Claim",
+      "schema:text": "In the reported microcosms, trimethylamine and glycine betaine additions yielded approximately sixfold and fourfold greater methane, respectively, than the unamended control. The paper presents a bacterial-to-archaeal substrate-transfer explanation.",
+      "pkg:subject": {
+        "@id": "src:scs-formosa-betaine-methanogenesis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-formosa-betaine-methanogenesis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-shenhu-plume-velocity",
+      "@type": "pkg:Claim",
+      "schema:text": "Estimated acoustic velocities were mostly 1,460–1,560 m/s. The inversion resolved pronounced vertical layering and a decrease around 200–350 ms two-way travel time that broadly aligns with the thermohaline transition.",
+      "pkg:subject": {
+        "@id": "src:scs-shenhu-plume-velocity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-shenhu-plume-velocity"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-site-f-hydrate-bubble-sequestration",
+      "@type": "pkg:Claim",
+      "schema:text": "The Site F model estimated 0.34–2.77 metric tonnes of methane per year could be incorporated into hydrate shells, equivalent to about 3.3–26.9% of the input flux used in the analysis.",
+      "pkg:subject": {
+        "@id": "src:scs-site-f-hydrate-bubble-sequestration"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-site-f-hydrate-bubble-sequestration"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:scs-shenhu-hydrate-free-gas-logs",
+      "@type": "pkg:Claim",
+      "schema:text": "At well XX the model estimated 11–35% free-gas saturation and 31–65% hydrate saturation across 144.75–163.25 m below the seafloor. Direct pressure-core comparison covered only the overlapping depth range of 144.75–158 m.",
+      "pkg:subject": {
+        "@id": "src:scs-shenhu-hydrate-free-gas-logs"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:scs-shenhu-hydrate-free-gas-logs"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-mediterranean-mussel-handoffs",
+      "@type": "pkg:Claim",
+      "schema:text": "The methane-oxidizing symbiont had RNA and protein evidence for methane monooxygenase. The Methylophagaceae symbiont lacked methane monooxygenase in its recovered genome but expressed methanol-processing machinery, consistent with, but not proving, a metabolic handoff.",
+      "pkg:subject": {
+        "@id": "src:gcs-mediterranean-mussel-handoffs"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-mediterranean-mussel-handoffs"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-svalbard-mound-methane-communities",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane-rich intervals grouped into distinct marker communities; in the sampled pingos, the analyses did not support a consistent radial community gradient away from the apex. Depth and methane availability provided better explanations for the groupings.",
+      "pkg:subject": {
+        "@id": "src:gcs-svalbard-mound-methane-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-svalbard-mound-methane-communities"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-svalbard-seep-dom",
+      "@type": "pkg:Claim",
+      "schema:text": "Station identity explained more of the reported variation in dissolved organic matter composition than seep influence alone (Jaccard PERMANOVA R² of 0.59 and 0.17, respectively). The authors did not find a direct relationship between the seep-related composition contrast and measured methane oxidation rates.",
+      "pkg:subject": {
+        "@id": "src:gcs-svalbard-seep-dom"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-svalbard-seep-dom"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:gcs-esas-methane-acidification",
+      "@type": "pkg:Claim",
+      "schema:text": "In the moderate scenario, dissolved inorganic carbon increased and pH and oxygen declined near the plume; currents displaced modeled carbonate anomalies horizontally. The model produced an effect in the water column up to about 10 km from the source under those specific assumptions.",
+      "pkg:subject": {
+        "@id": "src:gcs-esas-methane-acidification"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:gcs-esas-methane-acidification"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-terra-nova-bay-ciliate-membrane-lipids-polar-lipid-classes",
+      "@type": "pkg:Claim",
+      "schema:text": "The reported phosphatidylcholine-plus-phosphatidylethanolamine shares were 96.7% and 99.4% for the Antarctic-origin species, versus 87.7% and 94.8% for the temperate comparators. Some structural lipid subtypes also differed between the two Antarctic-origin species.",
+      "pkg:subject": {
+        "@id": "src:fl-terra-nova-bay-ciliate-membrane-lipids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-terra-nova-bay-ciliate-membrane-lipids"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

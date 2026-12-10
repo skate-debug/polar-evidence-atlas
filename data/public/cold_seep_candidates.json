@@ -3818,6 +3818,149 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1038-s41467-026-74250-2",
+      "doi": "10.1038/s41467-026-74250-2",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments",
+      "publication_date": "2026-06-17",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Rui Bao",
+        "Yangli Che",
+        "Mingzhi Liu",
+        "Naiyu Zhang",
+        "Yang Zhou",
+        "Lihua Dong",
+        "Shen Li",
+        "Owen A. Sherwood",
+        "Min Yu",
+        "Zongheng Chen",
+        "Shengxiong Yang",
+        "Nan Wang",
+        "Longhai Zhu",
+        "Jiawang Chen",
+        "Mutai Bao",
+        "Haoshuai Li",
+        "Luonan Chen",
+        "Weifeng Wu",
+        "Haiyue Ma",
+        "David J. Burdige"
+      ],
+      "author_records": [
+        {
+          "firstName": "Rui",
+          "lastName": "Bao"
+        },
+        {
+          "firstName": "Yangli",
+          "lastName": "Che"
+        },
+        {
+          "firstName": "Mingzhi",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Naiyu",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Yang",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Lihua",
+          "lastName": "Dong"
+        },
+        {
+          "firstName": "Shen",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Owen A.",
+          "lastName": "Sherwood"
+        },
+        {
+          "firstName": "Min",
+          "lastName": "Yu"
+        },
+        {
+          "firstName": "Zongheng",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Shengxiong",
+          "lastName": "Yang"
+        },
+        {
+          "firstName": "Nan",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Longhai",
+          "lastName": "Zhu"
+        },
+        {
+          "firstName": "Jiawang",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Mutai",
+          "lastName": "Bao"
+        },
+        {
+          "firstName": "Haoshuai",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Luonan",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Weifeng",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Haiyue",
+          "lastName": "Ma"
+        },
+        {
+          "firstName": "David J.",
+          "lastName": "Burdige"
+        }
+      ],
+      "journal": "Nature Communications",
+      "volume": "17",
+      "issue": "1",
+      "pages": "",
+      "pmid": "42310009",
+      "pmcid": "PMC13434663",
+      "url": "https://doi.org/10.1038/s41467-026-74250-2",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "carbon",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "haima",
+        "site-f"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-10T03:15:58.226158+00:00",
+      "last_seen_at": "2026-12-10T03:15:58.226158+00:00"
+    },
+    {
       "id": "seep-candidate:10-3390-md24060214",
       "collection": "scs-cold-seeps",
       "status": "candidate",

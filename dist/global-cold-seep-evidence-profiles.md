@@ -1636,6 +1636,42 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.ssnmr.2026.102124) · `src:gcs-aom-seep-rock-nmr` · Mechanistic precedent / 机制先例
 
+## Quantifying Deep Ocean Methane Along the Central Chilean Margin
+
+智利中部陆缘冷泉的气泡与溶解甲烷信号
+
+Wieman, S. T., Skarke, A., Beeson, J., Frates, E., Villar‐Muñoz, L., Oppo, D., Youngs, S., Kapit, J., Soto, E., Marlow, J. J., & Michel, A. P. M. (2026). Quantifying deep ocean methane along the central chilean margin. *Geophysical Research Letters, 53*(20), Article e2026GL124079. https://doi.org/10.1029/2026gl124079
+
+**Study scope / 研究范围**: Four proposed methane-seep areas of the central Chilean margin. The survey confirmed active seepage at El Quisco, Concepción and Mocha Island, at sites between 100 and 2,750 m water depth.
+
+智利中部陆缘四个拟定甲烷渗漏区；调查在 El Quisco、Concepción 和 Mocha 岛确认现今渗漏，相关站位水深 100—2,750 米。
+
+**Design / 研究设计**: Combined ship and ROV acoustics with a dissolved methane sensor and video constraints; extrapolated observed flares to estimate selected flux and storage terms.
+
+结合船载及遥控潜水器声学信号、溶解甲烷传感器与视频记录，再依据观测到的声学羽流外推部分通量和储量。
+
+**Finding / 发现**: Paired observations separated three seep signatures: gas flares with elevated dissolved methane, flares without a coincident dissolved plume, and dissolved methane plumes without detected flares.
+
+配对观测区分出三类渗漏信号：声学气泡羽流与溶解甲烷升高同时出现、仅检出气泡羽流，以及仅检出溶解甲烷羽流。
+
+**Citation limits / 引用边界**: There was no repeated seasonal coverage, and dissolved-only detections lacked a scalable source geometry. The spatial and annual estimates do not represent the entire margin or atmosphere flux.
+
+没有跨季节重复观测；只有溶解甲烷信号的地点缺乏可用于外推的源区几何参数。空间与年通量估算不代表整个陆缘，也不等同于海气通量。
+
+**Discussion use / 讨论用途**: Use when discussing why acoustic plume counts alone do not represent dissolved methane distribution.
+
+用于讨论为何仅凭声学气泡羽流计数无法代表溶解甲烷分布。
+
+Sampling time / 采样时间：October–November 2024, R/V Falkor (too), FKt241011. 2024 年 10—11 月，Falkor (too) 调查船，FKt241011 航次。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：§§2–3.2; Figs. 1–2 and Supplementary Table S3.
+
+第 2—3.2 节；图 1—2 与补充表 S3。
+
+[Inspected source / 核查来源](https://repository.library.noaa.gov/view/noaa/76760/noaa_76760_DS1.pdf) · `src:fl-central-chile-acoustic-and-dissolved-methane` · Regional comparison / 区域比较
+
 ## Seafloor chemosynthetic habitats and AOM-influenced sediment microbiome at a cold-water coral site off the Vesterålen coast, northern Norway
 
 挪威北部 Vesterålen 冷水珊瑚区的化能生境与 AOM 沉积物微生物
@@ -2708,33 +2744,35 @@ Evidence locator / 证据位置：Methods, Sampling of Specimens and stable isot
 
 Yakushev, E., Berezina, A., Shakhova, N., Bruggeman, J., Wallhead, P., Staalstrøm, A., Novikov, M., Yakubov, S., Zagovenkova, A., Ardelan, M. V., Bellerby, R., Gustafsson, Ö., & Semiletov, I. (2025). Model based analysis of the methane seeping influence on the acidification in the East Siberian Arctic shelf waters. *Frontiers in Marine Science, 12*, Article 1497616. https://doi.org/10.3389/fmars.2025.1497616
 
-**Study scope / 研究范围**: An intensive methane-seepage area of the East Siberian Arctic Shelf water column.
+**Study scope / 研究范围**: A modeled near-seep water-column transect on the East Siberian Arctic Shelf. Simulation outputs are distinct from field observations used to inform the scenario inputs.
 
-东西伯利亚北极陆架强甲烷渗漏区的水体。
+东西伯利亚北极陆架近冷泉水体的数值模拟测线；模拟输出与用于设定参数的观测记录有别。
 
-**Design / 研究设计**: A two-dimensional benthic–pelagic model with carbonate chemistry and a bubble-fate module.
+**Design / 研究设计**: Coupled transport, bubble dissolution, aerobic methane oxidation and carbonate chemistry; contrasted moderate and intensive emissions scenarios.
 
-带碳酸盐体系和气泡归宿模块的二维底栖–水体模型。
+耦合输运、气泡溶解、好氧甲烷氧化与碳酸盐体系，并对比中等与强排放情景。
 
-**Finding / 发现**: Modeled aerobic oxidation of seep methane produced pH and oxygen anomalies consistent with observations, and the authors hypothesize aragonite saturation falling below 1.
+**Finding / 发现**: In the moderate scenario, dissolved inorganic carbon increased and pH and oxygen declined near the plume; currents displaced modeled carbonate anomalies horizontally. The model produced an effect in the water column up to about 10 km from the source under those specific assumptions.
 
-模型中渗漏甲烷的有氧氧化产生了与观测相符的 pH 和溶解氧异常；作者推测文石饱和度可降到 1 以下。
+在中等情景中，羽流附近溶解无机碳增加，而 pH 和溶解氧下降；海流使模拟的碳酸盐体系异常水平偏移。在该组假设下，水体响应最远延伸至离源区约 10 千米。
 
-**Citation limits / 引用边界**: Saturation below 1 is a model hypothesis for the simulated seepage area, not a shelf-wide measured budget.
+**Citation limits / 引用边界**: The spatial extent, timescale and magnitude depend on assumed bubble sizes, release rates and transport. This is not an observed pH decline or a shelf-wide trend.
 
-饱和度低于 1 是模拟渗漏区的模型假说，不是全陆架实测收支。
+空间范围、时间尺度和变化量取决于气泡尺寸、释放速率及输运假设。不能视为实测 pH 下降或整个陆架的变化趋势。
 
 **Discussion use / 讨论用途**: Use when linking East Siberian seep methane to water-column acidification, and keep the model assumptions visible.
 
 在把东西伯利亚冷泉甲烷与水体酸化相联系时使用，并保留模型假设。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Sampling time / 采样时间：Repeated seasonal forcing reached a baseline before simulated emissions commenced on the model calendar in January 2012; this is not a documented seep onset date. 重复的季节性强迫达到基线后，模型日历从 2012 年 1 月开始施加模拟排放；这不是实地记录的渗漏起始日期。
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：§§2.2–2.4 and 3.2–3.3; Figs. 4–7.
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmars.2025.1497616) · `src:gcs-esas-methane-acidification` · Regional comparison / 区域比较
+第 2.2—2.4 及 3.2—3.3 节；图 4—7。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1497616/full) · `src:gcs-esas-methane-acidification` · Regional comparison / 区域比较
 
 ## Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy
 
@@ -4368,33 +4406,35 @@ Evidence locator / 证据位置：Methods §§2.1–2.3; Results §§3.1–3.2, 
 
 Zvi-Kedem, T., Vintila, S., Kleiner, M., Tchernov, D., & Rubin-Blum, M. (2023). Metabolic handoffs between multiple symbionts may benefit the deep-sea bathymodioline mussels. *ISME Communications, 3*(1), Article 48. https://doi.org/10.1038/s43705-023-00254-4
 
-**Study scope / 研究范围**: Idas modiolaeformis symbionts in a Mediterranean/Atlantic seep and sunken-wood host context.
+**Study scope / 研究范围**: Idas modiolaeformis mussels at the Palmahim Disturbance on the eastern Mediterranean margin: one animal from a pockmark carbonate and 14 from a brine-pool margin, processed in different assay subsets.
 
-地中海／大西洋冷泉及沉木宿主背景下 Idas modiolaeformis 的共生菌。
+东地中海 Palmahim 变形区的 Idas modiolaeformis 贻贝；一只来自麻坑碳酸盐，14 只来自卤水池边缘，不同检测使用不同样品子集。
 
-**Design / 研究设计**: Combine MAGs with genome-centered metatranscriptomes and metaproteomes to identify expressed symbiont functions.
+**Design / 研究设计**: Combined mussel gill metagenomes, transcripts, proteins and imaging to distinguish symbiont lineages and identify expressed pathways.
 
-联合 MAG、基因组中心宏转录组及宏蛋白组识别已表达共生菌功能。
+结合贻贝鳃的宏基因组、转录本、蛋白质及成像，区分共生谱系并识别表达的代谢通路。
 
-**Finding / 发现**: Secondary symbionts encoded and expressed complementary methylotrophic, macromolecule and nutrient-related functions, supporting proposed metabolic handoffs.
+**Finding / 发现**: The methane-oxidizing symbiont had RNA and protein evidence for methane monooxygenase. The Methylophagaceae symbiont lacked methane monooxygenase in its recovered genome but expressed methanol-processing machinery, consistent with, but not proving, a metabolic handoff.
 
-次级共生菌编码并表达互补的甲基营养、大分子及营养相关功能，支持所提出的代谢交接。
+甲烷氧化共生菌的甲烷单加氧酶具有转录和蛋白质证据。恢复的甲基吞噬菌科共生菌基因组未检出该酶，但有甲醇代谢组分的表达；这与代谢产物接力相符，尚不能直接证明转移。
 
-**Citation limits / 引用边界**: Co-expression suggests complementary roles without directly measuring metabolite transfer or benefit to host fitness.
+**Citation limits / 引用边界**: Transcript and protein detection do not trace specific compounds between partners or quantify a host benefit; sample sizes differ among assays and collection settings.
 
-共同表达提示互补作用，未直接测定代谢物传递或宿主适合度收益。
+检出转录本及蛋白质不能追踪特定分子在共生伙伴间的转移或量化宿主收益。各检测方式及采集环境的样本量不同。
 
 **Discussion use / 讨论用途**: Compare SCS host-associated metabolic complements using multiple expression layers rather than gene annotation alone.
 
 利用多层表达证据比较南海宿主相关代谢互补，并保留基因注释与表达的区别。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：2011 Nautilus expedition at the pockmark and 2021 Bat Galim expedition at the brine pool. 2011 年 Nautilus 航次在麻坑采集，2021 年 Bat Galim 航次在卤水池采集。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Materials and methods: Sample collection, metagenomics and omics methods; Results: Oxidation of methane and its products, Fig. 3, Supplementary Fig. S7 and Table S1.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/37210404) · `src:gcs-mediterranean-mussel-handoffs` · Regional comparison / 区域比较
+材料与方法：样品采集及各组学方法；结果：甲烷及其产物的氧化，图 3、补充图 S7 与表 S1。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s43705-023-00254-4) · `src:gcs-mediterranean-mussel-handoffs` · Regional comparison / 区域比较
 
 ## Methanogen activity and microbial diversity in Gulf of Cádiz mud volcano sediments
 
@@ -5108,35 +5148,35 @@ DOI 出版信息中提交的出版方摘要。
 
 Sert, M. F., D’Andrilli, J., Gründger, F., Niemann, H., Granskog, M. A., Pavlov, A. K., Ferré, B., & Silyakova, A. (2020). Compositional differences in dissolved organic matter between Arctic cold seeps versus non-seep sites at the Svalbard continental margin and the Barents Sea. *Frontiers in Earth Science, 8*, Article 552731. https://doi.org/10.3389/feart.2020.552731
 
-**Study scope / 研究范围**: Previously characterized seep and non-seep areas on the Svalbard margin and in the Barents Sea.
+**Study scope / 研究范围**: Water-column profiles at 18 stations across six sites on the Svalbard margin and in the Barents Sea, including seep and comparison stations.
 
-斯瓦尔巴陆缘和巴伦支海已描述的冷泉与非冷泉区域。
+斯瓦尔巴陆缘与巴伦支海六处研究区共 18 个站位的水体剖面，包括冷泉及对照站。
 
-**Design / 研究设计**: Compare dissolved methane, nutrients, chlorophyll, particulates, methane-oxidation rates, and FT-ICR MS DOM composition.
+**Design / 研究设计**: Compared dissolved organic matter formula profiles from mass spectrometry with hydrography, dissolved methane and methane oxidation measurements.
 
-比较溶解甲烷、营养盐、叶绿素、颗粒物、甲烷氧化速率和 FT-ICR MS 的 DOM 组成。
+将质谱所得溶解有机物分子式组成与水文、溶解甲烷和甲烷氧化测量对照。
 
-**Finding / 发现**: DOM diversity was about 3–5% higher and more protein- and lipid-like near seeps, whereas nutrients, chlorophyll, and particulates followed water-column hydrography.
+**Finding / 发现**: Station identity explained more of the reported variation in dissolved organic matter composition than seep influence alone (Jaccard PERMANOVA R² of 0.59 and 0.17, respectively). The authors did not find a direct relationship between the seep-related composition contrast and measured methane oxidation rates.
 
-冷泉附近 DOM 多样性约高 3–5%，且更偏蛋白质和脂质类；营养盐、叶绿素和颗粒物则跟随水体水文。
+在所报告的分析中，站位身份对溶解有机物组成差异的解释力高于有无渗漏影响（基于 Jaccard 距离的置换多元方差分析 R² 分别为 0.59 和 0.17）。作者未发现与渗漏相关的组成差异与实测甲烷氧化速率直接关联。
 
-**Citation limits / 引用边界**: A late-spring comparison does not show that seeps set nutrient or chlorophyll fields, and formula counts are not production rates.
+**Citation limits / 引用边界**: Water-mass and site effects remain possible confounders. Assigned molecular formulas do not establish molecule structures, production, or direct methane assimilation.
 
-春末比较不能说明冷泉决定营养盐或叶绿素，分子式计数也不是产生速率。
+水团和站位效应都可能混杂；归属的分子式不能确定具体结构、生成过程或直接甲烷同化。
 
 **Discussion use / 讨论用途**: Separate seep effects on DOM from hydrographic control of nutrients when comparing Arctic and SCS water columns.
 
 比较北极与南海水体时，把冷泉对 DOM 的影响与水文对营养盐的控制分开。
 
-Sampling time / 采样时间：May and June 2017. 2017 年 5 月至 6 月。
+Sampling time / 采样时间：R/V Helmer Hanssen cruises CAGE-17-1 and CAGE-17-2 in May and June 2017. 2017 年 5 月和 6 月，Helmer Hanssen 调查船 CAGE-17-1 及 CAGE-17-2 航次。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Crossref abstract: 3–5% higher DOM diversity at seeps and hydrographic nutrient control.
+Evidence locator / 证据位置：Methods: Study Area, Sampling and Storage and mass spectrometry; Results: Dissolved Organic Matter Molecular Composition, Figs. 6–8; Discussion: Do Cold Seeps Alter DOM Composition?
 
-Crossref 摘要：冷泉 DOM 多样性高 3–5%，营养盐受水文控制。
+方法：研究区、采样与保存及质谱分析；结果：溶解有机物分子组成，图 6—8；讨论：冷泉是否改变溶解有机物组成？
 
-[Inspected source / 核查来源](https://doi.org/10.3389/feart.2020.552731) · `src:gcs-svalbard-seep-dom` · Regional comparison / 区域比较
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2020.552731/full) · `src:gcs-svalbard-seep-dom` · Regional comparison / 区域比较
 
 ## Genomic and enzymatic evidence of acetogenesis by anaerobic methanotrophic archaea
 
@@ -5390,33 +5430,35 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 Carrier, V., Svenning, M. M., Gründger, F., Niemann, H., Dessandier, P.-A., Panieri, G., & Kalenitchenko, D. (2020). The impact of methane on microbial communities at marine Arctic gas hydrate bearing sediment. *Frontiers in Microbiology, 11*, Article 1932. https://doi.org/10.3389/fmicb.2020.01932
 
-**Study scope / 研究范围**: Three gas-hydrate mounds south of Svalbard, sampled from summit toward the outskirts.
+**Study scope / 研究范围**: Sediment across gas-hydrate pingos 1, 3 and 5 at approximately 390 m water depth near the mouth of Storfjordrenna, plus a reference core.
 
-斯瓦尔巴以南三座气体水合物丘，自丘顶向外侧采样。
+Storfjordrenna 槽口约 390 米水深处的 1、3 和 5 号天然气水合物丘沉积物，另有一根参考岩芯。
 
-**Design / 研究设计**: Profile prokaryotic 16S and eukaryotic 18S rRNA along distance gradients and compare methane-rich and other sediments.
+**Design / 研究设计**: Compared depth-resolved bacterial, archaeal and eukaryotic marker communities with porewater chemistry at pingo crests, margins, and a reference site.
 
-沿距离梯度分析原核 16S 和真核 18S rRNA，并比较富甲烷与其他沉积物。
+结合孔隙水化学，对比丘顶、边缘及参考站位不同深度的细菌、古菌和真核标记群落。
 
-**Finding / 发现**: Methane-rich sediments shared similar communities anywhere on the mounds rather than a summit-to-edge gradient, and ANME-1 was the main group linked to anaerobic methane oxidation.
+**Finding / 发现**: Methane-rich intervals grouped into distinct marker communities; in the sampled pingos, the analyses did not support a consistent radial community gradient away from the apex. Depth and methane availability provided better explanations for the groupings.
 
-丘体上任何位置的富甲烷沉积物群落相似，而不是丘顶到边缘的梯度；厌氧甲烷氧化主要与 ANME-1 相关。
+甲烷较高的样层形成不同的标记群落；在所采水合物丘中，结果不支持从丘顶向外的一致径向群落梯度。深度与甲烷可利用性更能解释群落分组。
 
-**Citation limits / 引用边界**: Relative 16S/18S abundances do not measure oxidation rates, and sulfate-reducing groups were abundant without a clear co-occurrence pattern with ANME-1.
+**Citation limits / 引用边界**: The study uses spatially nested cores and marker DNA. Community–chemistry associations cannot establish flux or the activity of specific taxa.
 
-16S/18S 相对丰度不是氧化速率；硫酸盐还原类群丰富，但与 ANME-1 没有清晰的共现模式。
+样品为按空间嵌套布设的柱样，数据为标记 DNA。群落与化学指标的关联不能确定通量或特定类群的原位活性。
 
 **Discussion use / 讨论用途**: Compare seep-versus-background community structure without assuming a monotonic distance gradient.
 
 比较冷泉与背景群落时，不要默认存在单调的距离梯度。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Sampling time / 采样时间：R/V Helmer Hanssen, June 2016 at pingo 3 and June 2017 at pingos 1 and 5. Helmer Hanssen 调查船，2016 年 6 月采集 3 号丘，2017 年 6 月采集 1 和 5 号丘。
 
-Evidence locator / 证据位置：Europe PMC abstract: no summit-to-edge gradient; ANME-1 in methane-rich mound sediments.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-09.
 
-Europe PMC 摘要：没有丘顶到边缘的梯度；富甲烷丘体沉积物中的 ANME-1。
+Evidence locator / 证据位置：Study Site and Sampling Procedure; Results: Composition Similarities; Discussion: Community Types Distribution; Figs. 1 and 4–7.
 
-[Inspected source / 核查来源](https://doi.org/10.3389/fmicb.2020.01932) · `src:gcs-svalbard-mound-methane-communities` · Regional comparison / 区域比较
+研究地点与采样；结果：群落组成相似性；讨论：群落类型的空间分布；图 1、4—7。
+
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.01932/full) · `src:gcs-svalbard-mound-methane-communities` · Regional comparison / 区域比较
 
 ## Thermogenic hydrocarbon biodegradation by diverse depth-stratified microbial populations at a Scotian Basin cold seep
 

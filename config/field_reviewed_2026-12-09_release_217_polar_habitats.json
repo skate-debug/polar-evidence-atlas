@@ -1,0 +1,357 @@
+{
+  "reviewed_at": "2026-12-09",
+  "papers": [
+    {
+      "doi": "10.1111/1462-2920.70497",
+      "slug": "bylot-umiujaq-shrub-soil-comparison",
+      "title_zh": "拜洛特岛与乌米乌雅克冻土区灌丛扩张及土壤原核群落",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:polar-soil",
+        "habitat:active-layer-soil",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13787968/",
+      "type": [
+        "Paired vegetation contrasts along soil profiles at two northern sites",
+        "北方两地土壤剖面的成对植被对比"
+      ],
+      "scope": [
+        "Bylot Island, Nunavut (Arctic), and Umiujaq, Québec (subarctic), Canada; three shrub-covered and three comparison soil pits per site.",
+        "加拿大努纳武特拜洛特岛（北极）及魁北克乌米乌雅克（亚北极）；每地各设三个灌丛及三个对照土坑。"
+      ],
+      "time": [
+        "July 2018 and 2019 on Bylot Island; September 2019 at Umiujaq.",
+        "拜洛特岛 2018 和 2019 年 7 月；乌米乌雅克 2019 年 9 月。"
+      ],
+      "design": [
+        "Compared prokaryotic 16S profiles and soil properties across paired vegetation settings and depths.",
+        "对比不同植被覆盖与土壤深度的原核 16S 群落和土壤性质。"
+      ],
+      "use": [
+        "Use as a counterpoint to island surveys that attribute microbial diversity primarily to vegetation differences.",
+        "可作为对比，帮助判断其他岛屿调查中的微生物多样性差异是否确由植被主导。"
+      ],
+      "limit": [
+        "Two sites differ in permafrost, vegetation and soils. The shrub contrasts are observational and do not predict a pan-Arctic response to future shrub expansion.",
+        "两地点的冻土、植被和土壤本身有差异。灌丛对比是观察性证据，不能推断泛北极未来灌丛扩张的响应。"
+      ],
+      "findings": [
+        {
+          "id": "site-depth-versus-shrubs",
+          "object": "habitat:polar-soil",
+          "evidence": "inferred",
+          "statement": [
+            "Location was the strongest predictor of Chao1 richness in the fitted model, with lower richness at Bylot than Umiujaq. Depth and bulk density also mattered, while the vegetation effect was conditional on local soil properties.",
+            "在拟合模型中，地点对 Chao1 丰富度的解释力最强；拜洛特岛低于乌米乌雅克。土层深度与容重也有影响，植被效应则取决于局地土壤条件。"
+          ],
+          "basis": [
+            "Generalized linear model fitted to amplicon-derived richness and measured soil properties.",
+            "基于标记序列推算的丰富度和实测土壤性质建立广义线性模型。"
+          ],
+          "locator": [
+            "Methods: study site and experimental design; Results: Table 1 and Fig. 2; Discussion: environmental drivers.",
+            "方法：研究地点与设计；结果：表 1、图 2；讨论：环境驱动因素。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.bioflm.2026.100396",
+      "slug": "livingston-meltwater-rock-biofilms",
+      "title_zh": "利文斯顿岛融水溪流岩石表面及内部的生物膜",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island"
+      ],
+      "habitats": [
+        "habitat:glacier-fed-freshwater",
+        "habitat:benthic-microbial-mat"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573695/",
+      "type": [
+        "Direct imaging of biofilm–rock interfaces",
+        "生物膜与岩石界面的直接成像"
+      ],
+      "scope": [
+        "Four glacial meltwater streams near Juan Carlos I Station, Livingston Island; 40 rocks selected for visible biofilm.",
+        "利文斯顿岛胡安·卡洛斯一世站附近四条冰川融水溪流；选取 40 块具可见生物膜的岩石。"
+      ],
+      "time": [
+        "Austral summer, February 2024.",
+        "2024 年 2 月，南半球夏季。"
+      ],
+      "design": [
+        "Electron microscopy of intact rock–biofilm interfaces, with a scraping comparison and structural observations in fissures and pores.",
+        "对完整岩石—生物膜界面进行电子显微观察，并与刮取处理对照，同时观察裂隙和孔隙内的结构。"
+      ],
+      "use": [
+        "Cite as evidence that a surface scraping can undersample substrate-associated biofilm material in Antarctic streams.",
+        "可用于论证表面刮取可能遗漏南极溪流中紧贴基质或位于内部的生物膜物质。"
+      ],
+      "limit": [
+        "Morphology is not sequence-based identification or a measure of metabolism. Selecting rocks with visible films limits inference about stream-wide prevalence.",
+        "形态不能代替分子鉴定或代谢测量。由于选取有明显生物膜的岩石，不能据此推断整个溪流内的普遍性。"
+      ],
+      "findings": [
+        {
+          "id": "hidden-rock-fraction",
+          "object": "habitat:glacier-fed-freshwater",
+          "evidence": "reported",
+          "statement": [
+            "Intact sections showed cells and extracellular material in rock fissures and cavities; visible material and cells also remained attached to the surface after scraping.",
+            "完整样品显示岩石裂隙及空腔内有细胞和胞外物质；刮去表层后，岩面仍有可见物质和细胞附着。"
+          ],
+          "basis": [
+            "Comparison of intact and experimentally scraped material with electron microscopy.",
+            "利用电子显微成像对比完整样品与刮取后的样品。"
+          ],
+          "locator": [
+            "Study area and sampling; Results: biofilm–rock interface and endolithic colonization, Figs. 3H–I and 4.",
+            "研究区与采样；结果：生物膜—岩石界面和岩内定殖，图 3H—I、图 4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/ani16213405",
+      "slug": "barents-summer-copepod-functional-groups",
+      "title_zh": "巴伦支海中部夏季桡足类的丰度、生物量与功能群",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.mdpi.com/2076-2615/16/21/3405",
+      "type": [
+        "Shelf plankton transect and trait-based grouping",
+        "陆架浮游动物调查与基于性状的分组"
+      ],
+      "scope": [
+        "Central Barents Sea, 45 stations; duplicate integrated tows from near the seabed to the surface.",
+        "巴伦支海中部 45 个站位；各站进行两次由近底层至表层的积分式垂直拖网。"
+      ],
+      "time": [
+        "R/V Dalnie Zelentsy, July 2015; published in 2026.",
+        "Dalnie Zelentsy 调查船，2015 年 7 月；论文发表于 2026 年。"
+      ],
+      "design": [
+        "Compared species counts, estimated dry biomass and trait-based functional groups across hydrographic settings.",
+        "在不同水文条件下比较种类计数、估算干生物量及基于性状的功能群。"
+      ],
+      "use": [
+        "Use to distinguish the organisms dominating by numbers from those dominating by biomass in a Barents Sea summer survey.",
+        "可用于区分巴伦支海夏季调查中数量占优势的类群与生物量占优势的类群。"
+      ],
+      "limit": [
+        "One summer and depth-integrated tows do not resolve seasonal change or taxon-specific depth distributions. Functional groups reflect trait assignments rather than measured feeding rates.",
+        "单个夏季及积分式拖网不能解析季节变化或特定类群的垂向分布。功能群来自性状分类，不代表实测摄食速率。"
+      ],
+      "findings": [
+        {
+          "id": "abundance-versus-biomass",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Oithona similis accounted for 30% of copepod numbers, while the genus Calanus contributed 80% of estimated dry biomass; the authors resolved four trait-based groups.",
+            "相似小剑水蚤（Oithona similis）占桡足类个体数的 30%，而哲水蚤属（Calanus）约占估算干生物量的 80%；作者划分出四个性状功能群。"
+          ],
+          "basis": [
+            "Taxon counts and biomass estimates, alongside trait-based cluster and indicator analyses.",
+            "类群计数、生物量估算，以及基于性状的聚类与指示群分析。"
+          ],
+          "locator": [
+            "§2.1; Results §§3.2–3.3, Table 3 and Fig. 4.",
+            "第 2.1 节；结果第 3.2—3.3 节、表 3 及图 4。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s42003-026-10780-1",
+      "slug": "hook-ridge-antarctic-krill-vent-diets",
+      "title_zh": "南极 Hook 海脊热液区生殖成熟的磷虾及其肠道微生物证据",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula",
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:hydrothermal-biofilm",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:microscopy"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s42003-026-10780-1",
+      "type": [
+        "ROV observations and comparative krill-gut community analysis",
+        "遥控潜水器观察与磷虾肠道群落对比"
+      ],
+      "scope": [
+        "Hydrothermal vent habitats at Hook Ridge (about 1,100 m) and Quest Caldera (about 750 m), with a non-vent comparator at Antarctic Sound. Gut results compare Hook Ridge with Antarctic Sound.",
+        "Hook 海脊（约 1,100 米）和 Quest 破火山口（约 750 米）的热液生境，以南极海峡非热液站为对照。肠道结果仅比较 Hook 海脊与南极海峡。"
+      ],
+      "time": [
+        "R/V Falkor (too), austral summer 2024–2025, cruises FKt241214 and FKt250220.",
+        "Falkor (too) 调查船，2024—2025 年南半球夏季，FKt241214 与 FKt250220 航次。"
+      ],
+      "design": [
+        "Used ROV observations, animal staging, and marker comparisons of gut contents with vent substrates and non-vent krill.",
+        "通过遥控潜水器观测、个体发育分期及分子标记，比较磷虾肠道、热液基质和非热液站磷虾。"
+      ],
+      "use": [
+        "Use as evidence of deep-vent habitat use by reproductive Antarctic krill and a field indicator of possible vent feeding.",
+        "可作为处于繁殖阶段的南极磷虾利用深海热液生境的证据，并作为可能摄食热液来源物质的现场线索。"
+      ],
+      "limit": [
+        "The vent microbiome comparison includes only four Hook Ridge specimens with different life stages from the non-vent catch. Gut DNA does not establish assimilation or a population-level dependence on vents; these were hydrothermal vents, not cold seeps.",
+        "热液站肠道比较仅有 Hook 海脊四只样本，与非热液站样本的发育阶段不同。肠道 DNA 不能证明同化或种群层面的热液依赖；采样地点是热液喷口而非冷泉。"
+      ],
+      "findings": [
+        {
+          "id": "vent-krill-subset",
+          "object": "habitat:hydrothermal-biofilm",
+          "evidence": "reported",
+          "statement": [
+            "All four sampled Hook Ridge krill were gravid females, and three carried more than 40% Campylobacteria among gut marker reads. Active vent mat and rock samples had 92–95% Campylobacteria reads.",
+            "Hook 海脊采集的四只磷虾均为卵巢成熟的雌体，其中三只肠道标记序列中弯曲杆菌纲占比超过 40%；活跃热液菌席及岩石样品该类群占 92%—95%。"
+          ],
+          "basis": [
+            "Reported developmental stages and relative marker-read shares in gut and environmental samples.",
+            "根据发育阶段记录和肠道、环境样品中标记序列的相对比例。"
+          ],
+          "locator": [
+            "Survey details; Results: demographics and gut/vent microbial composition, Fig. 3A and Table S1.",
+            "调查细节；结果：发育阶段与肠道／热液微生物组成，图 3A 和补充表 S1。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00300-026-03488-9",
+      "slug": "svalbard-coasts-three-matrix-edna",
+      "title_zh": "斯瓦尔巴沿岸三种采样材料的真核环境 DNA 比较",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:edna-metabarcoding"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://link.springer.com/article/10.1007/s00300-026-03488-9",
+      "publisher_supplement": true,
+      "first_publication_date": "2026-04-22",
+      "date_evidence_url": "https://link.springer.com/article/10.1007/s00300-026-03488-9",
+      "type": [
+        "Multi-marker comparison of water, sediment and plankton",
+        "水体、沉积物与浮游生物样品的多标记比较"
+      ],
+      "scope": [
+        "Svalbard coastal waters across warmer western and colder southeastern sites; 63 surface-water samples, 43 sediment samples and 53 plankton hauls.",
+        "斯瓦尔巴沿岸，包括较温暖的西部和较寒冷的东南部站位；采集 63 份表层水、43 份沉积物和 53 份浮游拖网样品。"
+      ],
+      "time": [
+        "13 July–2 August 2022; included the Dutch-led SEES.NL/2022 expedition and separate coastal fieldwork.",
+        "2022 年 7 月 13 日至 8 月 2 日，包含荷兰牵头的 SEES.NL/2022 航次及独立沿岸调查。"
+      ],
+      "design": [
+        "Compared animal and protistan detections across sample materials using COI and other matrix-appropriate markers, with morphology at selected reference sites.",
+        "采用 COI 及针对不同材料的其他标记比较动物和原生生物检出结果，并在部分参考站位进行形态鉴定。"
+      ],
+      "use": [
+        "Use to justify taxon- and matrix-specific choices for a Svalbard biodiversity baseline.",
+        "可用于为斯瓦尔巴生物多样性基线调查选择与目标类群和采样材料相匹配的分子标记。"
+      ],
+      "limit": [
+        "The distinct markers and sampling media have different detection filters. Marker detections or their read proportions do not quantify comparable biomass; the summer snapshot does not establish climate-driven change.",
+        "不同标记与采样介质的检出范围不同；检出或序列比例无法换算成可比生物量，单季调查也不能证明气候驱动的变化。"
+      ],
+      "findings": [
+        {
+          "id": "coastal-heterogeneity",
+          "object": "habitat:marine-sediment",
+          "evidence": "inferred",
+          "statement": [
+            "The COI sediment comparison detected 181 reported species across 43 samples. Hydrographic grouping explained about 25% of presence–absence dissimilarity in the reported analysis, with overlap among groups.",
+            "43 份沉积物的 COI 分析共报告检出 181 个物种。按水文条件分组约解释了出现／未出现差异的 25%，但不同组仍有重叠。"
+          ],
+          "basis": [
+            "Presence–absence ordination and reported between-group comparison of sediment COI data.",
+            "对沉积物 COI 数据进行出现／未出现排序与组间比较。"
+          ],
+          "locator": [
+            "Materials and methods: Fieldwork, Sediment eDNA and Statistical analyses; Results: Fig. 3 and Supplementary Fig. S4.",
+            "材料与方法：调查、沉积物环境 DNA 和统计分析；结果：图 3 与补充图 S4。"
+          ]
+        }
+      ]
+    }
+  ]
+}
