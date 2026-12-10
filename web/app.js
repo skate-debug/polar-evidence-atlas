@@ -40,8 +40,10 @@
     const entry = (data.taxonomy?.[group] || []).find(item => item.id === id);
     return entry ? (isChinese() ? entry.zh : entry.label) : id;
   };
-  const fieldLibrary = data.field_library || {fields: [], facets: {}, papers: [], members: {}};
-  const fieldPapers = (fieldLibrary.papers || []).map(row => Object.fromEntries((fieldLibrary.paper_columns || []).map((key, index) => [key, row[index]])));
+  // The page carries each discovery index's summary; its records arrive with the index
+  // (on demand when published, inline in the offline copy).
+  const fieldLibrary = data.field_library || {fields: [], facets: {}};
+  let fieldPapers = [];
   const FIELD_LIBRARY_ROW_LIMIT = 80;
   const PAPER_PAGE_SIZE = 48;
   const MAX_COMPARE = 3;
@@ -81,6 +83,7 @@
     "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
     "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
     "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount", "coveragePanel", "coverageBody", "copyViewLink", "searchNote",
+    "appShell", "resultsPanel", "resultsBlock", "resultsDock", "discovery",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
     "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "graphScrollHint", "overviewButton", "conceptFocus",
     "detailBody", "freshness", "toast", "explorer", "openSiteSearch", "metaDescription", "activeFilterBar",
@@ -677,7 +680,7 @@
     els.statSources.textContent = number(data.sources.length);
     els.statClaims.textContent = number(data.claims.length);
     els.statReviewed.textContent = number(recentFullText.length);
-    els.statCandidates.textContent = number(fieldPapers.length);
+    els.statCandidates.textContent = number(fieldLibrary.paper_count ?? fieldPapers.length);
     const latest = reviewDate(recentFullText[0]);
     els.reviewStamp.textContent = latest ? t("review_stamp", {date: viewDate(latest)}) : "";
     els.coverageGrid.innerHTML = Object.entries(coverageViews).map(([key, view]) => {
@@ -799,27 +802,42 @@
     const visible = sources.slice(0, state.paperLimit);
     const remaining = Math.min(PAPER_PAGE_SIZE, sources.length - visible.length);
     const pattern = currentSearch()?.pattern || null;
+    // Cards are links, so a modified click opens the profile in a new tab. The docked
+    // list hides the journal, finding and check date to stay compact.
     els.sourceList.innerHTML = visible.map(source => {
+      const view = sourceView(source);
       const claim = (claimsBySource.get(source.id) || [])[0];
-      const title = highlightText(sourceTitle(source), pattern);
-      const originalTitle = isChinese() && sourceTitle(source) !== source.title ? highlightText(source.title, pattern) : "";
+      const title = highlightText(view.title, pattern);
+      const originalTitle = isChinese() && view.title !== source.title ? highlightText(source.title, pattern) : "";
       const original = originalTitle ? `<span class="source-original-title" lang="en">${originalTitle}</span>` : "";
       const snippet = pattern && !(title + originalTitle).includes("<mark>") ? searchSnippet(source, pattern) : "";
-      return `<button type="button" class="source-card" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
-        <span class="source-title">${title}</span>${original}${snippet ? `<span class="source-snippet">${snippet}</span>` : ""}
-        <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}</span>
-        <span class="tags">${reviewBadge(source)}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}</span>
-      </button>`;
+      const finding = snippet ? "" : highlightText(claim ? claimView(claim).statement : view.citeFor[0] || view.studyType, pattern);
+      const journal = source.bibliographic.journal;
+      const checked = reviewDate(source);
+      const href = "?" + new URLSearchParams({source: source.id, lang: root.lang}) + "#paperPanel";
+      return `<a class="source-card" href="${escapeHTML(href)}" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
+        <span class="source-body"><span class="source-title">${title}</span>${original}
+        <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}${journal ? `<span class="source-journal"> · ${escapeHTML(journal)}</span>` : ""}</span>
+        ${snippet ? `<span class="source-snippet">${snippet}</span>` : finding ? `<span class="source-finding">${finding}</span>` : ""}</span>
+        <span class="tags">${reviewBadge(source)}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}${checked ? `<time class="source-checked" datetime="${escapeHTML(checked)}">${escapeHTML(t("checked_on", {date: viewDate(checked)}))}</time>` : ""}</span>
+      </a>`;
     }).join("") + (remaining ? `<button class="button paper-more" type="button" data-more-papers>${escapeHTML(t("paper_more", {count: number(remaining)}))}</button>` : "");
-    els.sourceList.querySelectorAll("[data-source-id]").forEach(button => button.addEventListener("click", () => {
-      openPaper(button.dataset.sourceId);
-    }));
-    els.sourceList.querySelector("[data-more-papers]")?.addEventListener("click", () => {
-      const firstNew = state.paperLimit;
-      state.paperLimit += PAPER_PAGE_SIZE;
-      renderSourceList(sources);
-      els.sourceList.querySelectorAll("[data-source-id]")[firstNew]?.focus();
-    });
+  }
+
+  // Results read in the main column. Once a paper opens, or another view takes the
+  // desk, they dock in the rail beside it.
+  function placeResults(docked) {
+    const home = docked ? els.resultsDock : els.resultsPanel;
+    if (els.resultsBlock.parentElement !== home) home.prepend(els.resultsBlock);
+    els.appShell.dataset.results = docked ? "docked" : "main";
+  }
+
+  // Keep the open paper's card in view inside the docked list.
+  function revealCurrentCard() {
+    const card = els.sourceList.querySelector('[aria-current="true"]');
+    if (!card || els.appShell.dataset.results !== "docked") return;
+    const list = els.sourceList.getBoundingClientRect(), box = card.getBoundingClientRect();
+    if (box.top < list.top || box.bottom > list.bottom) els.sourceList.scrollTop += box.top - list.top - 8;
   }
 
   function renderActiveFilters() {
@@ -1149,35 +1167,7 @@
   const action = (id, key, className = "button") =>
     `<button class="${className}" type="button" data-desk-action="${id}">${escapeHTML(t(key))}</button>`;
 
-  function renderPaperDesk(sources) {
-    const reviewed = sources.filter(isFullText).sort(byReviewDate);
-    const featured = (reviewed.length ? reviewed : sources).slice(0, 6);
-    els.detailBody.innerHTML = `<header class="paper-desk-intro">
-      <p class="eyebrow">${escapeHTML(t(reviewed.length ? "review_recent" : "curated_sources"))}</p>
-      <h2>${escapeHTML(t("review_recent_title"))}</h2><p>${escapeHTML(t("review_recent_intro"))}</p>
-    </header>
-    ${featured.length ? `<div class="review-editions">${featured.map(source => {
-      const view = sourceView(source);
-      const claim = (claimsBySource.get(source.id) || [])[0];
-      const date = reviewDate(source);
-      return `<button class="review-edition" type="button" data-desk-action="open" data-paper="${escapeHTML(source.id)}">
-        <span class="edition-status">${reviewBadge(source)}${date ? `<time datetime="${escapeHTML(date)}">${escapeHTML(viewDate(date))}</time>` : ""}</span>
-        <strong>${escapeHTML(view.title)}</strong>
-        <span class="edition-journal">${escapeHTML(source.bibliographic.journal || source.bibliographic.author_short)} · ${source.year}</span>
-        <span class="edition-finding">${escapeHTML(claim ? claimView(claim).statement : view.citeFor[0] || view.studyType)}</span></button>`;
-    }).join("")}</div>` : `<p class="desk-empty">${escapeHTML(t("review_recent_empty"))}</p>`}
-    <div class="desk-legend">
-      <h3>${escapeHTML(t("evidence_classes"))}</h3>
-      <div class="legend">${["reported", "inferred", "modeled", "synthesized"].map(key =>
-        `<div class="legend-row"><span class="dot ${key}" aria-hidden="true"></span><strong>${escapeHTML(t(key))}</strong><span>${escapeHTML(t(key + "_definition"))}</span></div>`).join("")}</div>
-    </div>`;
-  }
-
-  function renderDetail(source, sources) {
-    if (!source) {
-      renderPaperDesk(sources);
-      return;
-    }
+  function renderDetail(source) {
     const view = sourceView(source);
     const discussion = source.comparison ? (isChinese() ? source.comparison.reason_zh : source.comparison.reason) || "" : "";
     const profile = view.profile;
@@ -1282,6 +1272,7 @@
     state.selectedSource = id;
     render();
     jump(els.paperPanel, {focus: true});
+    revealCurrentCard();
   }
 
   function sharedLink(key, value) {
@@ -1446,12 +1437,15 @@
     const sources = filteredSources();
     if (state.selectedSource && !sources.some(source => source.id === state.selectedSource)) state.selectedSource = null;
     const selected = state.selectedSource ? sourceById.get(state.selectedSource) : null;
+    const docked = state.mode !== "papers" || Boolean(selected);
+    placeResults(docked);
     renderSourceList(sources);
     renderSearchNote();
     renderActiveFilters();
     renderConceptFocus();
     renderFreshness();
-    els.paperPanel.hidden = state.mode !== "papers";
+    els.resultsPanel.hidden = docked;
+    els.paperPanel.hidden = state.mode !== "papers" || !selected;
     els.graphPanel.hidden = state.mode !== "graph";
     els.comparePanel.hidden = state.mode !== "compare";
     els.coveragePanel.hidden = state.mode !== "coverage";
@@ -1460,7 +1454,7 @@
     els.compareCount.hidden = !state.pinned.length;
     els.compareCount.textContent = number(state.pinned.length);
     modeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.deskMode === state.mode)));
-    if (state.mode === "papers") renderDetail(selected, sources);
+    if (state.mode === "papers" && selected) renderDetail(selected);
     if (state.mode === "compare") { renderCompare(); updateComparisonHint(); }
     if (state.mode === "coverage") renderCoverage(sources);
     if (state.mode === "graph") {
@@ -1485,6 +1479,63 @@
     render();
   }
 
+  // ---- Discovery index ---------------------------------------------------------
+  // The field library and the cold-seep inventories are about half of the atlas's
+  // download. The published page fetches each when its panel is about to be read;
+  // the offline copy carries both inline. A script tag, unlike fetch, also works when
+  // the page is opened from disk.
+  const discovery = {fields: {status: "idle"}, seeps: {status: "idle"}};
+  const indexDataset = id => id === "seepLibraryPanel" ? "seeps" : "fields";
+  const renderDataset = key => key === "fields" ? renderFieldLibrary() : renderLibrary();
+
+  function applyDataset(key, value) {
+    if (key === "fields") {
+      Object.assign(fieldLibrary, value);
+      fieldPapers = (fieldLibrary.papers || []).map(row => Object.fromEntries(fieldLibrary.paper_columns.map((column, index) => [column, row[index]])));
+    } else {
+      Object.entries(value).forEach(([collection, library]) => Object.assign(data.cold_seep_libraries[collection] ||= {}, library));
+    }
+    discovery[key].status = "ready";
+  }
+
+  function loadDataset(key) {
+    const entry = discovery[key];
+    const src = data.discovery?.[key];
+    if (!src || !["idle", "failed"].includes(entry.status)) return;
+    entry.status = "loading";
+    const script = document.createElement("script");
+    const settle = () => {
+      script.remove();
+      const value = window.ATLAS_DISCOVERY?.[key];
+      if (value) applyDataset(key, value); else entry.status = "failed";
+      renderDataset(key);
+    };
+    script.src = src;
+    script.addEventListener("load", settle);
+    script.addEventListener("error", settle);
+    document.head.append(script);
+    renderDataset(key);
+  }
+
+  // Until its index is ready, a table shows that it is loading, or why it is empty.
+  function datasetPending(key, rows, count, more) {
+    const status = discovery[key].status;
+    if (status === "ready") return false;
+    const failed = status === "failed";
+    const message = t(failed ? "discovery_failed" : "discovery_loading");
+    if (count.textContent !== message) count.textContent = message;
+    if (more) more.hidden = true;
+    rows.innerHTML = `<tr><td colspan="5" class="discovery-state">${escapeHTML(message)}${failed
+      ? ` <button class="button" type="button" data-discovery-retry="${key}">${escapeHTML(t("discovery_retry"))}</button>` : ""}</td></tr>`;
+    return true;
+  }
+
+  // The offline copy defines both indexes before this script runs.
+  Object.keys(discovery).forEach(key => {
+    if (window.ATLAS_DISCOVERY?.[key]) applyDataset(key, window.ATLAS_DISCOVERY[key]);
+    else if (!data.discovery?.[key]) discovery[key].status = "ready";
+  });
+
   function renderLibrary() {
     const collection = els.libraryCollection.value || "scs-cold-seeps";
     const library = data.cold_seep_libraries?.[collection] || {papers: []};
@@ -1494,8 +1545,10 @@
     els.libraryReviewExport.href = `${prefix}-review-summary.md`;
     els.libraryProfiles.href = `${prefix}-evidence-profiles.md`;
     els.libraryRefs.href = `../references/${prefix}-curated-apa7.md`;
+    els.libraryWindow.textContent = `${library.since} → ${library.until}`;
+    if (datasetPending("seeps", els.libraryRows, els.libraryCount)) return;
     const matcher = libraryMatcher(els.librarySearch.value);
-    const papers = library.papers.filter(paper => {
+    const papers = (library.papers || []).filter(paper => {
       if (els.libraryCompartment.value && !paper.compartments.includes(els.libraryCompartment.value)) return false;
       if (els.libraryTopic.value && !paper.topics.includes(els.libraryTopic.value)) return false;
       if (els.librarySite.value && !paper.sites.includes(els.librarySite.value)) return false;
@@ -1504,8 +1557,7 @@
       const translatedTags = ["compartments", "topics", "sites"].flatMap(group => (paper[group] || []).map(id => taxonomyLabel(group, id)));
       return !matcher || matcher(`${collection}:${paper.doi}:${root.dataset.language}`, [paper.title, paper.doi, paper.journal, ...paper.authors, ...translatedTags]);
     });
-    els.libraryWindow.textContent = `${library.since} → ${library.until}`;
-    els.libraryCount.textContent = t("library_count", {count: papers.length, total: library.papers.length});
+    els.libraryCount.textContent = t("library_count", {count: papers.length, total: (library.papers || []).length});
     els.libraryRows.innerHTML = papers.length ? papers.map(paper => {
       const review = paper.review || {status: "awaiting_source_review"};
       const curated = review.status === "curated" ? sourceByDoi.get(paper.doi.toLowerCase()) : null;
@@ -1530,11 +1582,12 @@
     els.fieldLibraryWindow.textContent = `${field.since} → ${field.until}`;
     const retrieved = fieldLibrary.retrieved;
     els.fieldLibraryAsOf.textContent = !retrieved ? fieldLibrary.as_of : retrieved.from === retrieved.to ? retrieved.from : `${retrieved.from} – ${retrieved.to}`;
+    if (datasetPending("fields", els.fieldLibraryRows, els.fieldLibraryCount, els.fieldLibraryMore)) return;
     const matcher = libraryMatcher(els.fieldLibrarySearch.value);
     const tier = els.fieldLibraryTier.value;
     const facet = els.fieldLibraryFacet.value;
     const status = els.fieldLibraryStatus.value;
-    const members = fieldLibrary.members[field.id] || [];
+    const members = fieldLibrary.members?.[field.id] || [];
     const rows = members.map(([paper, tierValue, rank, facets, local]) => ({...fieldPapers[paper], tier: tierValue, rank, facets, local: local || 0}))
       .filter(row => (!tier || row.tier === tier) && (!facet || row.facets.includes(facet)) && (!status || row.status === status)
         && (!matcher || matcher("field:" + row.doi, [row.title, row.doi, row.author, row.journal, String(row.year)])));
@@ -1715,21 +1768,37 @@
     const mark = e.target.closest("[data-habitat-hotspot]");
     if (mark) habitatButtons.find(b => b.dataset.habitatChoice === mark.dataset.habitatHotspot)?.click();
   });
+  // Show a discovery index and start loading its records if they are not here yet.
+  function openIndex(id) {
+    if (!showIndex(id)) return false;
+    loadDataset(indexDataset(id));
+    return true;
+  }
   indexButtons.forEach(b => b.addEventListener("click", () => {
-    showIndex(b.dataset.index);
+    openIndex(b.dataset.index);
     // Keep a direct link to the visible inventory, without jumping past its switch.
     if (location.hash !== "#" + b.dataset.index) history.replaceState(null, "", "#" + b.dataset.index);
   }));
   // Reveal a hidden target before the browser follows an existing in-page link.
   document.querySelectorAll('a[href="#seepLibraryPanel"], a[href="#fieldLibraryPanel"]').forEach(a => {
     a.addEventListener("click", e => {
-      if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) showIndex(a.hash.slice(1));
+      if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) openIndex(a.hash.slice(1));
     });
   });
   addEventListener("hashchange", () => {
     const id = location.hash.slice(1);
-    if (showIndex(id)) jump(els[id], {smooth: false});
+    if (openIndex(id)) jump(els[id], {smooth: false});
   });
+  els.discovery.addEventListener("click", event => {
+    const key = event.target.closest("[data-discovery-retry]")?.dataset.discoveryRetry;
+    if (key) loadDataset(key);
+  });
+  // Scrolling the discovery section into view loads the index it shows.
+  const loadVisibleIndex = () => loadDataset(els.seepLibraryPanel.hidden ? "fields" : "seeps");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(entries => { if (entries.some(entry => entry.isIntersecting)) loadVisibleIndex(); },
+      {rootMargin: "200px 0px"}).observe(els.discovery);
+  } else addEventListener("load", loadVisibleIndex, {once: true});
   // Include evidence basis, scope and confidence in print without changing the reader's saved view.
   let printDisclosures = [];
   addEventListener("beforeprint", () => {
@@ -1774,6 +1843,20 @@
     const key = e.target.closest("[data-coverage]")?.dataset.coverage;
     if (coverageViews[key]) { globe.setView(key); openRegion(coverageViews[key]); }
   });
+  els.sourceList.addEventListener("click", event => {
+    const card = event.target.closest("[data-source-id]");
+    if (card) {
+      // A modified click keeps the link's own behavior: a new tab or window.
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      openPaper(card.dataset.sourceId);
+    } else if (event.target.closest("[data-more-papers]")) {
+      const firstNew = state.paperLimit;
+      state.paperLimit += PAPER_PAGE_SIZE;
+      renderSourceList(filteredSources());
+      els.sourceList.querySelectorAll("[data-source-id]")[firstNew]?.focus();
+    }
+  });
   els.deskStage.addEventListener("click", e => {
     const button = e.target.closest("[data-desk-action]");
     if (!button) return;
@@ -1782,7 +1865,19 @@
     const id = button.dataset.paper || state.selectedSource;
     const s = sourceById.get(id);
     if (op === "open") { openPaper(id, !filteredSources().some(p => p.id === id)); return; }
-    if (op === "overview") { state.mode = "papers"; state.selectedSource = null; render(); els.paperPanel.focus(); return; }
+    if (op === "overview") {
+      const previous = state.selectedSource;
+      state.mode = "papers";
+      state.selectedSource = null;
+      render();
+      // Return to the card of the paper just read, or to the top of the results.
+      const card = previous && els.sourceList.querySelector(`[data-source-id="${CSS.escape(previous)}"]`);
+      if (card) {
+        card.focus({preventScroll: true});
+        card.scrollIntoView({block: "center", behavior: "instant"});
+      } else jump(els.resultsPanel, {smooth: false, focus: true});
+      return;
+    }
     if (op === "coverage-cell") {
       // A pressed cell is the active filter, so selecting it again clears that filter.
       const {domain, evidence} = button.dataset;
@@ -1923,11 +2018,16 @@
   const destination = sharedPanel && (!anchor || anchor === els.explorer) ? sharedPanel
     : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
       : (startupView || els.collectionFilter.value || els.poleFilter.value || state.fullText || state.releaseFilter) ? els.explorer : null);
+  // A link into the discovery section starts its index loading with the page.
+  if ([els.discovery, els.fieldLibraryPanel, els.seepLibraryPanel].includes(destination)) loadVisibleIndex();
   if (destination) {
     // Older share links end in #explorer. Let the native fragment and the final
     // scroll agree so a late fragment jump cannot leave a phone at the filter rail.
     if (sharedPanel && anchor === els.explorer) history.replaceState(history.state, "", "#" + sharedPanel.id);
-    const arrive = () => requestAnimationFrame(() => jump(destination, {smooth: false, focus: destination === sharedPanel}));
+    const arrive = () => requestAnimationFrame(() => {
+      jump(destination, {smooth: false, focus: destination === sharedPanel});
+      revealCurrentCard();
+    });
     if (document.readyState === "complete") arrive();
     else addEventListener("pageshow", arrive, {once: true});
   }

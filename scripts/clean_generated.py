@@ -7,6 +7,9 @@ ROOT = Path(__file__).resolve().parents[1]
 TARGETS = [
     ROOT / "dist" / "polar-knowledge-graph.html",
     ROOT / "dist" / "earth-ocean-evidence-atlas.html",
+    ROOT / "dist" / "earth-ocean-evidence-atlas-offline.html",
+    ROOT / "dist" / "discovery-fields.js",
+    ROOT / "dist" / "discovery-seeps.js",
     ROOT / "dist" / "graph.json",
     ROOT / "dist" / "nodes.csv",
     ROOT / "dist" / "edges.csv",

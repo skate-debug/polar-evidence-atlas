@@ -35,7 +35,7 @@ The repository deliberately separates **curated evidence** from **automatically 
 - `data/public/candidate_archive.json` — abstract-free public archive of retired candidates, preserved for provenance and stable review-ledger joins.
 - `data/i18n.zh-CN.json` — coverage-tracked Simplified-Chinese reading translations for the interface, concepts, evidence profiles, and atomic claims. English source records remain canonical for citation.
 - `article/polar-earth-systems-introduction.md` — a citation-keyed article opening on polar geography, geology, geochemistry, nutrients, and circulation.
-- `dist/earth-ocean-evidence-atlas.html` — the portable bilingual field guide, with an illustrated habitat index, regional globe, evidence profiles and discovery inventories. Download this file to use the explorer offline. `dist/polar-knowledge-graph.html` is a small compatibility redirect.
+- `dist/earth-ocean-evidence-atlas.html` — the published bilingual field guide, with an illustrated habitat index, regional globe, evidence profiles and discovery inventories. To halve its download, it loads the discovery inventories (`dist/discovery-fields.js`, `dist/discovery-seeps.js`) only when that section is opened. `dist/earth-ocean-evidence-atlas-offline.html` is the same atlas as one self-contained file; download it to use the explorer offline. `dist/polar-knowledge-graph.html` is a small compatibility redirect.
 - `dist/nodes.csv`, `dist/edges.csv`, `dist/graph.graphml`, and `dist/kg.jsonld` — interoperable exports for Gephi, Cytoscape, Neo4j import workflows, and linked-data tools.
 - `references/polar-kg.bib` — BibTeX generated from DOI metadata and curated fallbacks.
 - `config/collections.json` — bilingual collection, compartment, topic, and site taxonomy.
@@ -130,7 +130,8 @@ Browse the libraries through **Discovery** in the site navigation, the [summary 
 
 ```bash
 make build
-open dist/earth-ocean-evidence-atlas.html
+open dist/earth-ocean-evidence-atlas.html          # loads the discovery files beside it
+open dist/earth-ocean-evidence-atlas-offline.html  # everything in one file
 ```
 
 Or serve the exports locally:
@@ -146,7 +147,7 @@ Start with a habitat or a region. The illustrated cross-section links **sea ice*
 
 Use **Updates / 核查更新** to compare review releases, browse new profiles or upgraded papers, and download APA 7 citations for the selected group as Markdown. A shared link opens the same version and group in the workbench (for example, [2.17.0 upgrades](https://skate-debug.github.io/polar-evidence-atlas/?batch=2.17.0&change=upgraded#explorer)); ordinary paper filters still apply. The review release is independent of the papers' publication dates.
 
-At the bilingual workbench, choose **Papers / 论文** to inspect methods, evidence locators and citation limits, **Connections / 关联图** to explore the graph, or **Compare / 对比** to put up to three papers side by side. **Coverage / 覆盖情况** charts the curated corpus by research area and kind of evidence, and by publication year: selecting a cell or a year filters the corpus, and selecting it again clears that filter, so empty cells show where the atlas has nothing yet. **Copy link to this view / 复制当前视图链接** shares the current filters, view and language as one URL. Search ignores case, accents and hyphens ("sea-ice" finds "sea ice"), treats the abbreviations and spellings in [`config/search_synonyms.json`](config/search_synonyms.json) as equivalent (AOM finds "anaerobic oxidation of methane"), suggests a correction only when a word matches nothing, and ranks results by **Best match**, highlighting where each paper matched. Profiles and comparisons have print views for paper or PDF. Comparison selections stay in this browser unless you copy a share link. English APA references remain available in either language. The separate **Discovery / 检索** section switches between the all-fields and cold-seep inventories; a discovery DOI is not evidence of full-text review.
+At the bilingual workbench, choose **Papers / 论文** to inspect methods, evidence locators and citation limits, **Connections / 关联图** to explore the graph, or **Compare / 对比** to put up to three papers side by side. Matching papers fill the main column with their first located finding; opening one moves the list into the side rail next to its profile, and Ctrl- or ⌘-click opens a profile in a new tab. **Coverage / 覆盖情况** charts the curated corpus by research area and kind of evidence, and by publication year: selecting a cell or a year filters the corpus, and selecting it again clears that filter, so empty cells show where the atlas has nothing yet. **Copy link to this view / 复制当前视图链接** shares the current filters, view and language as one URL. Search ignores case, accents and hyphens ("sea-ice" finds "sea ice"), treats the abbreviations and spellings in [`config/search_synonyms.json`](config/search_synonyms.json) as equivalent (AOM finds "anaerobic oxidation of methane"), suggests a correction only when a word matches nothing, and ranks results by **Best match**, highlighting where each paper matched. Profiles and comparisons have print views for paper or PDF. Comparison selections stay in this browser unless you copy a share link. English APA references remain available in either language. The separate **Discovery / 检索** section switches between the all-fields and cold-seep inventories; a discovery DOI is not evidence of full-text review.
 
 ### Where to make changes
 

@@ -177,7 +177,7 @@
         <div><p class="eyebrow" data-i18n="explorer_kicker">Research workbench</p><h2 id="explorerTitle" data-i18n="explorer_title">Evidence explorer</h2><p data-i18n="explorer_summary">Filter the curated corpus, then open a paper to inspect its methods, findings, and citation limits.</p></div>
         <div class="workspace-links"><a href="#seepLibraryPanel" data-i18n="jump_seep_library">Cold-seep library</a><a href="#fieldLibraryPanel" data-i18n="jump_field_library">Field literature</a></div>
       </header>
-      <div class="app-shell">
+      <div class="app-shell" id="appShell" data-results="main">
       <aside class="catalog-rail" aria-label="Literature catalog and filters" data-i18n-aria="catalog_aria">
 
       <section class="rail-controls" aria-label="Literature filters" data-i18n-aria="literature_filters">
@@ -205,8 +205,8 @@
         </details>
       </section>
 
-      <div class="rail-list-head"><h3 data-i18n="curated_sources">Curated sources</h3><p id="sourceCount" role="status">0 papers</p></div>
-      <div class="source-list" id="sourceList"></div>
+      <!-- The results list docks here while a paper or another view holds the desk. -->
+      <div class="results-dock" id="resultsDock"></div>
 
     </aside>
 
@@ -230,6 +230,22 @@
       </div>
 
       <section class="stage-grid" id="deskStage">
+        <section class="panel results-panel" id="resultsPanel" tabindex="-1" aria-labelledby="resultsTitle">
+          <div class="results-block" id="resultsBlock">
+            <div class="results-head"><h3 id="resultsTitle" data-i18n="curated_sources">Curated sources</h3><p id="sourceCount" role="status">0 papers</p></div>
+            <div class="source-list" id="sourceList"></div>
+          </div>
+          <div class="desk-legend">
+            <h3 data-i18n="evidence_classes">Evidence classes</h3>
+            <div class="legend">
+              <div class="legend-row"><span class="dot reported" aria-hidden="true"></span><strong data-i18n="reported">Reported</strong><span data-i18n="reported_definition"></span></div>
+              <div class="legend-row"><span class="dot inferred" aria-hidden="true"></span><strong data-i18n="inferred">Inferred</strong><span data-i18n="inferred_definition"></span></div>
+              <div class="legend-row"><span class="dot modeled" aria-hidden="true"></span><strong data-i18n="modeled">Modeled</strong><span data-i18n="modeled_definition"></span></div>
+              <div class="legend-row"><span class="dot synthesized" aria-hidden="true"></span><strong data-i18n="synthesized">Synthesized</strong><span data-i18n="synthesized_definition"></span></div>
+            </div>
+          </div>
+        </section>
+
         <section class="panel graph-panel" id="graphPanel" aria-labelledby="graphTitle" hidden>
           <div class="panel-header">
             <div><h2 id="graphTitle">Evidence structure</h2><p id="graphSubtitle">Areas connect to their most frequent study facets.</p></div>
@@ -244,7 +260,7 @@
           <div class="graph-note" id="graphNote">The graph shows leading links; wider lines mean more matching papers. Select a node to filter.</div>
         </section>
 
-        <article class="panel detail" id="paperPanel" tabindex="-1" aria-label="Source evidence profile" data-i18n-aria="evidence_profile">
+        <article class="panel detail" id="paperPanel" tabindex="-1" aria-label="Source evidence profile" data-i18n-aria="evidence_profile" hidden>
           <div class="detail-body" id="detailBody"></div>
         </article>
 
@@ -316,7 +332,7 @@
         <p class="project-summary" data-i18n="project_summary">The evidence, classification rules, and exports live in the same public repository. Discovery records are distinct from checked evidence.</p>
         <div class="project-grid">
           <div><h3 data-i18n="project_read">Reading guides</h3><a href="../article/polar-earth-systems-introduction.md" data-i18n="article_opening">Article opening</a><a href="../article/south-china-sea-cold-seep-guide.md" data-i18n="cold_seep_guide">Cold-seep guide</a><a href="../article/sanya-arctic-voyage-literature-guide.md" data-i18n="project_voyages">Arctic voyage guide</a></div>
-          <div><h3 data-i18n="project_data">Data downloads</h3><a href="graph.graphml" download data-i18n="download_graphml">GraphML</a><a href="kg.jsonld" download data-i18n="download_jsonld">JSON-LD</a><a href="../references/earth-ocean-kg.bib" download data-i18n="download_bibtex">BibTeX</a></div>
+          <div><h3 data-i18n="project_data">Data downloads</h3><a href="earth-ocean-evidence-atlas-offline.html" download data-i18n="download_offline">Offline atlas (one HTML file)</a><a href="graph.graphml" download data-i18n="download_graphml">GraphML</a><a href="kg.jsonld" download data-i18n="download_jsonld">JSON-LD</a><a href="../references/earth-ocean-kg.bib" download data-i18n="download_bibtex">BibTeX</a></div>
           <div><h3 data-i18n="project_source">Project source</h3><a href="https://github.com/skate-debug/polar-evidence-atlas" data-i18n="project_repo">GitHub repository</a><a href="https://github.com/skate-debug/polar-evidence-atlas/blob/main/CONTRIBUTING.md" data-i18n="project_contribute">Contributing guide</a><a href="field-full-text-review.md" data-i18n="field_library_full_text">Full-text reviews</a></div>
         </div>
         <footer class="project-footer"><span id="freshness"></span><div><a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/" data-i18n="globe_credit">Basemap: Natural Earth</a><a href="https://github.com/MengTo/threeui" data-i18n="interface_credit">Interface inspired by ThreeUI Community (MIT)</a></div></footer>
@@ -344,6 +360,7 @@
   </section>
 
   <script>/*__POLAR_KG_DATA__*/</script>
+  <!--__ATLAS_DISCOVERY__-->
   <script>/*__ATLAS_GEOGRAPHY__*/</script>
   <script>/*__POLAR_KG_APP__*/</script>
 </body>

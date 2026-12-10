@@ -51,9 +51,15 @@ For website-only changes, edit `web/template.html`, `web/atlas.css`, `web/app.js
 or `web/geography.js`. Put new interface strings in both UI dictionaries in
 `scripts/update_zh_translations.py`; run `make translations build translation-check`.
 Do not edit the generated explorer or duplicate it for another entry URL.
+`make build` writes the published page, the two discovery files it loads on
+demand (`dist/discovery-fields.js`, `dist/discovery-seeps.js`) and the
+single-file offline copy, all from the same template.
 `make serve` previews it on port 8000. The optional browser regression check
 `python3 scripts/verify_explorer.py --url http://127.0.0.1:8000/` needs Playwright
 and a Chrome executable (pass `--chrome` if the default macOS path is not applicable).
+`python3 scripts/test_reading_desk.py http://127.0.0.1:8000/dist/earth-ocean-evidence-atlas.html`
+covers the workbench, results docking, on-demand discovery loading and the
+offline copy (pass `--executable` for a local Chrome).
 The `#intro`, `#updates`, `#explorer`, `#fieldLibraryPanel` and source/query links are stable
 public entry points. Keep the globe's reference regions separate from the
 verified sampling coordinates in `data/locations.geojson`.

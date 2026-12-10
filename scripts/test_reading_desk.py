@@ -180,6 +180,60 @@ def check_review_releases(browser, url, captures):
     print("Review releases passed: dated editions, keyboard filters, shared URLs, exact APA exports and bilingual responsive layout.")
 
 
+def discovery_files(requests):
+    return sorted({urlparse(url).path.rsplit("/", 1)[-1] for url in requests if "/discovery-" in url})
+
+
+def check_results_and_discovery(browser, url, captures):
+    """Results take the main column and dock beside an open paper. Discovery indexes
+    load only when their panel opens; the offline copy carries them inline."""
+    context = browser.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce")
+    page = context.new_page()
+    errors, requests = [], []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("request", lambda request: requests.append(request.url))
+    page.goto(url + "?lang=en#explorer")
+    assert page.locator("#appShell").get_attribute("data-results") == "main"
+    assert page.locator("#resultsPanel #sourceList [data-source-id]").count() and page.locator("#paperPanel").is_hidden()
+    assert not discovery_files(requests), requests
+    page.locator("#searchInput").fill("sea ice")
+    card = page.locator("#sourceList [data-source-id]").nth(20)
+    picked = card.get_attribute("data-source-id")
+    assert parse_qs(urlparse(card.get_attribute("href")).query)["source"] == [picked]
+    card.click()
+    assert page.locator("#appShell").get_attribute("data-results") == "docked"
+    assert page.locator("#paperPanel").is_visible() and page.locator("#resultsPanel").is_hidden()
+    current = page.locator("#resultsDock [aria-current=true]")
+    assert current.get_attribute("data-source-id") == picked
+    assert current.evaluate("""card => { const list = card.closest('.source-list').getBoundingClientRect();
+        const box = card.getBoundingClientRect(); return box.top >= list.top - 1 && box.bottom <= list.bottom + 1; }""")
+    if captures:
+        page.screenshot(path=captures / "results-docked.png")
+    page.locator("[data-desk-action=overview]").click()
+    assert page.locator("#appShell").get_attribute("data-results") == "main"
+    assert page.evaluate("document.activeElement.dataset.sourceId") == picked
+    page.keyboard.press("Enter")
+    assert page.locator("#paperPanel").is_visible()
+    assert page.locator("#resultsDock [aria-current=true]").get_attribute("data-source-id") == picked
+    page.locator("[data-desk-action=overview]").click()
+    page.locator("a.atlas-metric[href='#fieldLibraryPanel']").click()
+    page.locator("#fieldLibraryRows a[href*='doi.org']").first.wait_for()
+    assert discovery_files(requests) == ["discovery-fields.js"], requests
+    page.locator("[data-index=seepLibraryPanel]").click()
+    page.locator("#libraryRows a[href*='doi']").first.wait_for()
+    assert discovery_files(requests) == ["discovery-fields.js", "discovery-seeps.js"], requests
+    offline = page.url.split("#")[0].split("?")[0].rsplit("/", 1)[0] + "/earth-ocean-evidence-atlas-offline.html"
+    requests.clear()
+    page.goto(offline + "?lang=en#fieldLibraryPanel")
+    page.locator("#fieldLibraryRows a[href*='doi.org']").first.wait_for()
+    page.locator("[data-index=seepLibraryPanel]").click()
+    page.locator("#libraryRows a[href*='doi']").first.wait_for()
+    assert not discovery_files(requests), requests
+    assert not errors, errors
+    context.close()
+    print("Results and discovery passed: results in the main column, docking beside a paper, on-demand indexes and the offline copy.")
+
+
 def run(browser, url, captures=None):
     context = browser.new_context(viewport={"width": 1440, "height": 960}, reduced_motion="reduce")
     page = context.new_page()
@@ -262,6 +316,7 @@ if __name__ == "__main__":
         try:
             check_guide(browser, args.local_url, args.captures)
             check_review_releases(browser, args.local_url, args.captures)
+            check_results_and_discovery(browser, args.local_url, args.captures)
             run(browser, args.local_url, args.captures)
         finally:
             browser.close()

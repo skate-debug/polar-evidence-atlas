@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import html
 import json
 import re
@@ -25,6 +26,11 @@ HABITAT_PLATE = ROOT / "web" / "habitat-plate.svg"
 GEOGRAPHY = ROOT / "web" / "geography.js"
 LAND_MASK = ROOT / "web" / "land-mask.json"
 ARTICLE = ROOT / "article" / "polar-earth-systems-introduction.md"
+PAGE = "earth-ocean-evidence-atlas.html"
+OFFLINE_PAGE = "earth-ocean-evidence-atlas-offline.html"
+# Discovery records the published page loads on demand; the offline page inlines them.
+DISCOVERY_FILES = {"fields": "discovery-fields.js", "seeps": "discovery-seeps.js"}
+DISCOVERY_MARKER = "<!--__ATLAS_DISCOVERY__-->"
 
 
 def load(path: Path, fallback=None):
@@ -482,8 +488,26 @@ def main() -> int:
 
     template = TEMPLATE.read_text(encoding="utf-8")
     # Keep the portable page self-contained without embedding graph exports twice.
-    browser_payload = {key: payload[key] for key in ("generated_at", "review_releases", "sources", "claims", "domains", "i18n", "taxonomy", "cold_seep_libraries")}
-    browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=compact_field_library(field_library),
+    browser_payload = {key: payload[key] for key in ("generated_at", "review_releases", "sources", "claims", "domains", "i18n", "taxonomy")}
+    # Discovery records are about half of the page's download. The published page keeps
+    # each index's summary and loads its records when the reader reaches them.
+    field_summary = compact_field_library(field_library)
+    discovery_bodies = {
+        "fields": {key: field_summary.pop(key) for key in ("paper_columns", "papers", "member_columns", "members")},
+        "seeps": {collection: {"papers": library["papers"]} for collection, library in payload["cold_seep_libraries"].items()},
+    }
+    field_summary["paper_count"] = len(discovery_bodies["fields"]["papers"])
+    discovery_scripts, discovery_sources = {}, {}
+    for key, name in DISCOVERY_FILES.items():
+        body = json.dumps(discovery_bodies[key], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        discovery_scripts[key] = f"(window.ATLAS_DISCOVERY||={{}}).{key}={body};"
+        (DIST / name).write_text(discovery_scripts[key] + "\n", encoding="utf-8")
+        # A content hash in the URL keeps a cached index from outliving the page that needs it.
+        discovery_sources[key] = f"{name}?v={hashlib.sha256(discovery_scripts[key].encode('utf-8')).hexdigest()[:12]}"
+    browser_payload.update(concepts=concepts + domain_nodes, land_mask=load(LAND_MASK), field_library=field_summary,
+                           cold_seep_libraries={collection: {key: value for key, value in library.items() if key != "papers"}
+                                                for collection, library in payload["cold_seep_libraries"].items()},
+                           discovery=discovery_sources,
                            search_synonyms=load(ROOT / "config" / "search_synonyms.json", {"groups": []})["groups"])
     compact = json.dumps(browser_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     replacements = {
@@ -493,12 +517,20 @@ def main() -> int:
         "/*__ATLAS_GEOGRAPHY__*/": GEOGRAPHY.read_text(encoding="utf-8"),
         "/*__POLAR_KG_APP__*/": APP.read_text(encoding="utf-8"),
     }
+    if template.count(DISCOVERY_MARKER) != 1:
+        raise SystemExit(f"Expected one {DISCOVERY_MARKER} in web/template.html")
     for marker, value in replacements.items():
         if template.count(marker) != 1:
             raise SystemExit(f"Expected one {marker} in web/template.html")
         template = template.replace(marker, value.rstrip())
-    target = "earth-ocean-evidence-atlas.html"
-    (DIST / target).write_text(template, encoding="utf-8")
+    target = PAGE
+    published, offline = template.split(DISCOVERY_MARKER)
+    (DIST / target).write_text(published.rstrip(" ") + offline.lstrip("\n"), encoding="utf-8")
+    # The offline copy is one file with every index inline; search engines should
+    # treat the published page as the original.
+    offline_page = published + "<script>" + "\n".join(discovery_scripts.values()) + "</script>" + offline
+    offline_page = offline_page.replace("<title>", f'<link rel="canonical" href="{PAGE}">\n  <title>', 1)
+    (DIST / OFFLINE_PAGE).write_text(offline_page, encoding="utf-8")
     (DIST / "polar-knowledge-graph.html").write_text(f'''<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
