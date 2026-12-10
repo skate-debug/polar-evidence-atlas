@@ -20812,6 +20812,228 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "10da3e96d6b08680"
+    },
+    "src:fl-polar-freshwater-dna-viromes": {
+      "title": "极地淡水 DNA 病毒组的多样性与分布",
+      "study_type": "北极与南极淡水水体的病毒宏基因组比较",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴群岛斯匹次卑尔根地区六个淡水水体（78°N），并与重新测序的南极 Limnopolar 湖病毒组及已发表的温带湖泊、沙漠水塘、水产养殖、再生水和北冰洋病毒组对比。",
+        "temporal_scope": "北极样品采集于 2010 年夏、2011 年夏末和 2012 年春；南极夏季样品为既往采集样品的重新测序。",
+        "sample_design": "过滤富集病毒颗粒，用 Phi29 聚合酶扩增病毒 DNA 后鸟枪法测序；通过读段分类、交叉组装与重叠群比对比较群落，并用 PHACCS 推算丰富度。",
+        "measured_or_derived": [
+          "按环境合并组装后，在 98% 及更低相似度阈值下进行的重叠群交叉比对。",
+          "对抽样病毒组进行 PHACCS 等级-丰度建模，并对 vp1 与 rep 标记基因聚类。"
+        ]
+      },
+      "key_findings": [
+        "北极与南极淡水病毒组之间有两对环状重叠群全长相似度分别为 93.8% 和 90.8%，但精细读段比对显示两极总体重叠极少。",
+        "极地病毒组的推算丰富度与多样性落在所比较的低纬度淡水病毒组范围之内，不支持病毒丰富度随纬度升高而下降。"
+      ],
+      "limitations": [
+        "Phi29 扩增偏好小型环状单链 DNA，且仅约 10% 读段可比对到已知病毒，分类比例仅为相对值。丰富度为模型推算而非直接计数；一个北极水塘与南极样品使用了不同测序平台。"
+      ],
+      "cite_for": [
+        "可引用于说明极地淡水病毒组以未分类的小型单链 DNA 病毒为主，且两极存在少数高度相似的基因组元件。"
+      ],
+      "do_not_overcite": [
+        "Phi29 扩增偏好小型环状单链 DNA，且仅约 10% 读段可比对到已知病毒，分类比例仅为相对值。丰富度为模型推算而非直接计数；一个北极水塘与南极样品使用了不同测序平台。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1e7ff2be25a5939b"
+    },
+    "src:fl-cryoconite-virus-genomes-hosts": {
+      "title": "冰尘穴病毒基因组及其宿主类群",
+      "study_type": "基于组装的冰川表面生境病毒组调查",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴新奥尔松附近两条冰川（Midtre Lovénbreen 与 Austre Brøggerbreen）及格陵兰冰盖边缘 Kangerlussuaq 附近的冰尘。",
+        "temporal_scope": "斯瓦尔巴冰尘采于 2009 年 8 月；格陵兰冰尘采于 2010 年 6 月。",
+        "sample_design": "每个站点合并约 1 公斤冰尘，测序三个病毒组并组装支架；通过将噬菌体附着位点比对转运 RNA 基因数据库推断宿主，仅保留同时携带整合酶基因的支架。",
+        "measured_or_derived": [
+          "未组装读段与参考病毒数据库的分类比对。",
+          "针对携带整合酶的支架，将附着位点比对转运 RNA 基因数据库，并结合噬菌体标记基因定位。"
+        ]
+      },
+      "key_findings": [
+        "在 0.5—0.8% 可比对到参考库的读段中，有尾噬菌体占 66—79%；三个病毒组中长尾噬菌体单独占可比对读段的 43—45%。",
+        "七条支架同时携带整合酶基因并与宿主转运 RNA 基因存在 28—60 碱基的精确匹配，指向放线菌、α-变形菌、γ-变形菌、厚壁菌及定鞭藻宿主；另有三条支架依标记基因归入蓝细菌噬菌体。"
+      ],
+      "limitations": [
+        "仅 0.5—0.8% 的读段可比对到参考病毒基因组，分类结果只反映这一小部分。宿主归属依据七条支架上的精确附着位点匹配，未经侵染实验验证；三个病毒组为单次采样的混合样品。"
+      ],
+      "cite_for": [
+        "可引用于说明冰川表面病毒组中可分类读段以有尾噬菌体为主，以及基于整合位点（而非分离株）推断的宿主归属。"
+      ],
+      "do_not_overcite": [
+        "仅 0.5—0.8% 的读段可比对到参考病毒基因组，分类结果只反映这一小部分。宿主归属依据七条支架上的精确附着位点匹配，未经侵染实验验证；三个病毒组为单次采样的混合样品。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "16f954b0fea2dc60"
+    },
+    "src:fl-lake-hazen-runoff-spillover-risk": {
+      "title": "哈森湖径流与病毒跨宿主风险",
+      "study_type": "沿径流梯度开展的病毒—宿主共系统发育分析",
+      "study_profile": {
+        "spatial_scope": "北极高纬最大容积湖泊哈森湖的土壤及配对湖底沉积物，按季节性冰川径流分为可忽略、低和高三类；沉积物站位水深 21—50 米。",
+        "temporal_scope": "每个站位采集三根沉积物岩芯及配对土壤岩芯，于同一次野外考察中完成。",
+        "sample_design": "对沉积物表层 5 厘米、土壤表层 10 厘米提取 DNA 与 RNA 测序，进行病毒与真核生物分类注释，再用 Random TaPas 重采样算法衡量病毒树与宿主树的一致性，以标准化基尼系数表示。",
+        "measured_or_derived": [
+          "基于测地距离的 Random TaPas 标准化基尼系数，Procrustes 模型结果一致，并在站位间做 Dunn 检验。"
+        ]
+      },
+      "key_findings": [
+        "湖底沉积物中跨宿主指标随径流上升：径流可忽略处中位数为 0.62—0.67，低径流为 0.71，高径流为 0.75；而土壤中该指标随径流增加由 0.75 降至 0.72。"
+      ],
+      "limitations": [
+        "此处的风险是依据序列特征计算的病毒树与宿主树不一致性指标，并非实际观测到的传播事件或速率。研究仅覆盖一个湖泊、一个季节，宿主依据数据库关联推断，未进行病毒分离或侵染验证。"
+      ],
+      "cite_for": [
+        "可引用于说明冰川径流与基于共系统发育的跨宿主风险指标之间的实测关联，以及湖底沉积物与土壤之间的差异。"
+      ],
+      "do_not_overcite": [
+        "此处的风险是依据序列特征计算的病毒树与宿主树不一致性指标，并非实际观测到的传播事件或速率。研究仅覆盖一个湖泊、一个季节，宿主依据数据库关联推断，未进行病毒分离或侵染验证。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "34ee2db33c1f66db"
+    },
+    "src:fl-giant-virus-cold-adaptation-signatures": {
+      "title": "巨病毒在低温海洋生态系统中的适应特征",
+      "study_type": "寒冷与温带海域巨病毒宏基因组组装基因组的比较",
+      "study_profile": {
+        "spatial_scope": "由南极与巴塔哥尼亚海洋宏基因组组装的巨病毒基因组，结合已发表的北冰洋与温带海洋基因组进行四组比较。",
+        "temporal_scope": "基于既有宏基因组与宏病毒组数据集组装，而非新的野外采样。",
+        "sample_design": "分箱并鉴定 Nucleocytoviricota 与 Mirusviricota 基因组，将蛋白质归入四个区域共有的直系同源组，再比较寒冷与温带基因组的氨基酸频率和注释功能。",
+        "measured_or_derived": [
+          "在包含四个海域蛋白的直系同源组之间比较氨基酸频率，并先行检验正态性。",
+          "基于直系同源数据库进行功能注释，统计在寒冷基因组中出现频率至少为温带三倍的直系同源。"
+        ]
+      },
+      "key_findings": [
+        "寒冷海域 Nucleocytoviricota 基因组蛋白与温带相比，有六种氨基酸的平均频率存在差异，其中苏氨酸和甲硫氨酸升高、亮氨酸和苯丙氨酸降低；Mirusviricota 基因组有四种氨基酸存在差异。",
+        "寒冷海域基因组中，Nucleocytoviricota 有 82 个专有及 215 个富集的基因直系同源，Mirusviricota 有 41 个专有及 102 个富集，主要集中于泛素系统、复制与修复、分子伴侣及脂类代谢。"
+      ],
+      "limitations": [
+        "比较对象是来自不同数据集的组装基因组，而非分离株或实验体系，差异属相关性结果，可能部分反映宿主组成或组装深度，且未开展生长或蛋白稳定性测定。"
+      ],
+      "cite_for": [
+        "可引用于说明寒冷与温带海洋巨病毒基因组在组成与功能上的差异，并视其为序列层面的特征。"
+      ],
+      "do_not_overcite": [
+        "比较对象是来自不同数据集的组装基因组，而非分离株或实验体系，差异属相关性结果，可能部分反映宿主组成或组装深度，且未开展生长或蛋白稳定性测定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9000f3fba055c3d5"
+    },
+    "src:fl-mackay-glacier-soil-viromes": {
+      "title": "麦凯冰川地区南极土壤病毒组的环境驱动因素",
+      "study_type": "土壤病毒组调查与实测土壤化学配对分析",
+      "study_profile": {
+        "spatial_scope": "14 个无冰土壤站点：13 个位于麦克默多干谷以北的麦凯冰川地区，1 个位于泰勒谷，海拔 156—1017 米。",
+        "temporal_scope": "土壤采集于 2014 年 1 月和 2015 年 1 月。",
+        "sample_design": "每站点三份平行提取类病毒颗粒并设空白对照，扩增并测序病毒 DNA，再通过约束排序将不依赖参考库的群落聚类与九个非冗余土壤化学变量关联。",
+        "measured_or_derived": [
+          "以九个精简土壤化学变量对病毒组组成做冗余分析，并与基于分类的聚类相互印证。",
+          "对与病毒组一并获得的宿主来源序列进行分类注释。"
+        ]
+      },
+      "key_findings": [
+        "三个 pH 6.0—6.7、海拔 156—220 米的低海拔站点形成高多样性类群，而海拔 763 与 1017 米的中等多样性站点单独聚类；第一约束轴解释样品间差异的 65.2%。",
+        "相关宿主微生物组中可分类序列约 79% 为细菌、21% 为真核生物、0.05% 为古菌，其中三个高多样性站点的古菌与真核信号较多。"
+      ],
+      "limitations": [
+        "排序结果基于同一地区 14 个站点的相关性，无法区分 pH、海拔及未测量的协变量。测序前扩增会使回收群落产生偏差，宿主归属依据序列特征而非分离株。"
+      ],
+      "cite_for": [
+        "可引用于说明南极土壤病毒群落结构与实测 pH、海拔的配对关系，以及相关宿主微生物组以细菌信号为主。"
+      ],
+      "do_not_overcite": [
+        "排序结果基于同一地区 14 个站点的相关性，无法区分 pH、海拔及未测量的协变量。测序前扩增会使回收群落产生偏差，宿主归属依据序列特征而非分离株。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "95e0aef4f6a67253"
+    },
+    "src:fl-fram-strait-polar-night-moorings": {
+      "title": "弗拉姆海峡极夜期微生物群落的季节动态",
+      "study_type": "海洋微生物组的全年锚系自主采样",
+      "study_profile": {
+        "spatial_scope": "弗拉姆海峡两套锚系：位于西斯匹次卑尔根流核心区的 F4-S-1 与位于东格陵兰流冰缘区的 EGC-3，平均采样深度分别为 40 米和 90 米。",
+        "temporal_scope": "2016 年 7 月布放、2017 年 8 月回收，贯穿极夜以周至月为间隔自动采样。",
+        "sample_design": "远程取样器在原位用氯化汞固定海水，随后将细菌、古菌与真核扩增子序列变体与卫星冰情、叶绿素记录及实测营养盐结合分析。",
+        "measured_or_derived": [
+          "两套锚系全年采样序列的扩增子序列变体组成。",
+          "扩增子序列变体相对丰度与卫星反演冰覆盖的相关分析。"
+        ]
+      },
+      "key_findings": [
+        "两套锚系的群落结构均按季节聚类，季节间组成差异最高约 60%，据此划分出春、夏、秋以及自 11 月延续至翌年 4 月中旬的冬季。",
+        "在受海冰影响的东格陵兰流，2—3 月间与海冰相关的硅藻和鞭毛藻最高占序列的 15%，SAR406 与 Colwellia 与冰覆盖相关（Spearman rho = 0.7，p < 0.0004），并持续至夏季。"
+      ],
+      "limitations": [
+        "两个定点、一个年度周期所记录的是流经锚系的水体，而非区域平均；实际采样深度随锚系摆动而变化。扩增子丰度为相对值，不能表征活性或生物量。"
+      ],
+      "cite_for": [
+        "可引用于说明北极海洋微生物群落全年原位记录的季节性，包括船基调查较少覆盖的冬季组成。"
+      ],
+      "do_not_overcite": [
+        "两个定点、一个年度周期所记录的是流经锚系的水体，而非区域平均；实际采样深度随锚系摆动而变化。扩增子丰度为相对值，不能表征活性或生物量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "53a25dc2d7b36658"
+    },
+    "src:fl-jaco-scar-serpulid-methanotroph-symbiosis": {
+      "title": "哈科疤痕冷泉缨鳃虫的甲烷营养共生",
+      "study_type": "结合同位素、显微观察与原位移植的共生关系研究",
+      "study_profile": {
+        "spatial_scope": "采自哥斯达黎加外海哈科疤痕冷泉（水深约 1800 米）与 12 号丘（约 1000 米）的龙介虫与缨鳃虫，并与 320—530 米采集的非冷泉近缘种比较。",
+        "temporal_scope": "采样于 Atlantis 号 AT37-13（2017 年 5—6 月）与 AT42-03（2018 年 10—11 月）航次；移植个体在放置 16 个月后回收。",
+        "sample_design": "测定组织碳氮同位素，通过扩增子测序与荧光显微镜鉴定共生体，并用潜水器将虫体移植至距活动渗漏 600 米与 1400 米的非活动区域。",
+        "measured_or_derived": [
+          "对解剖组织与过滤所得颗粒有机质进行同位素比值质谱测定。",
+          "对回收移植个体进行扩增子测序，并配对测定组织同位素。"
+        ]
+      },
+      "key_findings": [
+        "冷泉虫体组织碳同位素值与非冷泉近缘种明显不同，与哈科疤痕冷泉上方报道的甲烷值（−50 至 −62‰）一致，而同一底层水中颗粒有机质为 −25‰；冠部、体壁与消化组织的数值一致。",
+        "移植至距活动渗漏 600 米与 1400 米处的虫体存活 16 个月，其甲烷氧化菌型仍占细菌群落的 73—83%，组织碳同位素较留在活动区的个体略偏重。"
+      ],
+      "limitations": [
+        "仅覆盖一个冷泉体系且个体数有限；同位素值可指示甲烷来源碳，但不能量化营养占比，移植实验亦无重复对照阵列。"
+      ],
+      "cite_for": [
+        "可作为机制性实例，说明非典型化能共生类群的冷泉环节动物依赖甲烷来源营养，以及离开活动渗漏后共生体的保留。"
+      ],
+      "do_not_overcite": [
+        "仅覆盖一个冷泉体系且个体数有限；同位素值可指示甲烷来源碳，但不能量化营养占比，移植实验亦无重复对照阵列。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "aeed1cf9b3e594bb"
+    },
+    "src:fl-storfjordrenna-seep-carbonate-chronology": {
+      "title": "斯托尔峡湾海槽冷泉碳酸盐的渗漏年代学",
+      "study_type": "对海底及钻孔地下冷泉碳酸盐的铀钍测年",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴以西斯托尔峡湾海槽中直径约 700 米的两个麻坑 Lunde 与 Lomvi；包括海底样品及两根分别钻进海底以下 13.90 米和 23.95 米的岩芯。",
+        "temporal_scope": "海底碳酸盐由遥控潜水器在 2016 年航次采集；岩芯取自 Lunde 麻坑中部。",
+        "sample_design": "描述岩芯岩性与碳酸盐结构，对 58 个充填孔隙的文石胶结样品进行铀钍测年，并将年龄聚类与区域冰川历史对比。",
+        "measured_or_derived": [
+          "对来自海底及钻孔样品的 58 个充填孔隙文石胶结进行铀钍测年。",
+          "对相距约 20 米的两个钻孔所获层段进行岩芯描述与岩相学分析。"
+        ]
+      },
+      "key_findings": [
+        "文石胶结年龄集中于约 148 ± 11 千年、约 50—40 千年以及约 20—5 千年三个区间，分别对应倒数第二次冰盛期、中维赫塞尔期及末次冰盛期之后的渗漏期。",
+        "钻孔岩芯中自生碳酸盐出现在海底以下 5.75—22.53 米，包含厚达 13 厘米的块状层，表明冷泉胶结可保存在现今海底之下较深处。"
+      ],
+      "limitations": [
+        "碳酸盐年龄记录的是两个麻坑中保存下来的胶结事件，年龄空档可能反映未保存而非没有渗漏。岩芯采收率仅 26% 与 37%，且仅凭年龄无法区分冰川构造与较慢的板块构造作用。"
+      ],
+      "cite_for": [
+        "可引用于说明北极甲烷渗漏至少跨越两个冰期旋回的分期年代记录，以及渗漏期与冰川进退的关联。"
+      ],
+      "do_not_overcite": [
+        "碳酸盐年龄记录的是两个麻坑中保存下来的胶结事件，年龄空档可能反映未保存而非没有渗漏。岩芯采收率仅 26% 与 37%，且仅凭年龄无法区分冰川构造与较慢的板块构造作用。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c42dc8cf23da389e"
     }
   },
   "claims": {
@@ -27382,6 +27604,126 @@
       "locator": "材料与方法：细胞培养；结果：定量核磁共振分析，图 1。",
       "confidence_note": "物种身份与培养温度在比较中共变。测定的是膜脂图谱，并非原位生理或所有极地纤毛虫的适应性；两株极地培养物的原始采样均来自南极。",
       "_source_hash": "9f127735235ff63a"
+    },
+    "claim:fl-polar-freshwater-dna-viromes-bipolar-ssdna-contigs": {
+      "statement": "北极与南极淡水病毒组之间有两对环状重叠群全长相似度分别为 93.8% 和 90.8%，但精细读段比对显示两极总体重叠极少。",
+      "scope": "斯瓦尔巴群岛斯匹次卑尔根地区六个淡水水体（78°N），并与重新测序的南极 Limnopolar 湖病毒组及已发表的温带湖泊、沙漠水塘、水产养殖、再生水和北冰洋病毒组对比。",
+      "evidence_basis": "按环境合并组装后，在 98% 及更低相似度阈值下进行的重叠群交叉比对。",
+      "locator": "结果：\"部分单链 DNA 病毒类群呈两极分布\"；表 S3 与图 S1C。",
+      "confidence_note": "Phi29 扩增偏好小型环状单链 DNA，且仅约 10% 读段可比对到已知病毒，分类比例仅为相对值。丰富度为模型推算而非直接计数；一个北极水塘与南极样品使用了不同测序平台。",
+      "_source_hash": "11c30cc1900d68ff"
+    },
+    "claim:fl-polar-freshwater-dna-viromes-no-latitudinal-richness-decline": {
+      "statement": "极地病毒组的推算丰富度与多样性落在所比较的低纬度淡水病毒组范围之内，不支持病毒丰富度随纬度升高而下降。",
+      "scope": "斯瓦尔巴群岛斯匹次卑尔根地区六个淡水水体（78°N），并与重新测序的南极 Limnopolar 湖病毒组及已发表的温带湖泊、沙漠水塘、水产养殖、再生水和北冰洋病毒组对比。",
+      "evidence_basis": "对抽样病毒组进行 PHACCS 等级-丰度建模，并对 vp1 与 rep 标记基因聚类。",
+      "locator": "结果：\"极地淡水环境具有多样的病毒群落\"；表 2 与图 S4。",
+      "confidence_note": "Phi29 扩增偏好小型环状单链 DNA，且仅约 10% 读段可比对到已知病毒，分类比例仅为相对值。丰富度为模型推算而非直接计数；一个北极水塘与南极样品使用了不同测序平台。",
+      "_source_hash": "3d97d8ad4d5c2a1d"
+    },
+    "claim:fl-cryoconite-virus-genomes-hosts-tailed-phage-dominance": {
+      "statement": "在 0.5—0.8% 可比对到参考库的读段中，有尾噬菌体占 66—79%；三个病毒组中长尾噬菌体单独占可比对读段的 43—45%。",
+      "scope": "斯瓦尔巴新奥尔松附近两条冰川（Midtre Lovénbreen 与 Austre Brøggerbreen）及格陵兰冰盖边缘 Kangerlussuaq 附近的冰尘。",
+      "evidence_basis": "未组装读段与参考病毒数据库的分类比对。",
+      "locator": "结果：开头段落与图 1；表 2。",
+      "confidence_note": "仅 0.5—0.8% 的读段可比对到参考病毒基因组，分类结果只反映这一小部分。宿主归属依据七条支架上的精确附着位点匹配，未经侵染实验验证；三个病毒组为单次采样的混合样品。",
+      "_source_hash": "c3695fa41cc97e81"
+    },
+    "claim:fl-cryoconite-virus-genomes-hosts-integration-site-hosts": {
+      "statement": "七条支架同时携带整合酶基因并与宿主转运 RNA 基因存在 28—60 碱基的精确匹配，指向放线菌、α-变形菌、γ-变形菌、厚壁菌及定鞭藻宿主；另有三条支架依标记基因归入蓝细菌噬菌体。",
+      "scope": "斯瓦尔巴新奥尔松附近两条冰川（Midtre Lovénbreen 与 Austre Brøggerbreen）及格陵兰冰盖边缘 Kangerlussuaq 附近的冰尘。",
+      "evidence_basis": "针对携带整合酶的支架，将附着位点比对转运 RNA 基因数据库，并结合噬菌体标记基因定位。",
+      "locator": "方法：\"推断宿主归属\"；结果：\"推断宿主\"、表 4 与图 S2—S3。",
+      "confidence_note": "仅 0.5—0.8% 的读段可比对到参考病毒基因组，分类结果只反映这一小部分。宿主归属依据七条支架上的精确附着位点匹配，未经侵染实验验证；三个病毒组为单次采样的混合样品。",
+      "_source_hash": "710c4723632791e9"
+    },
+    "claim:fl-lake-hazen-runoff-spillover-risk-sediment-runoff-risk": {
+      "statement": "湖底沉积物中跨宿主指标随径流上升：径流可忽略处中位数为 0.62—0.67，低径流为 0.71，高径流为 0.75；而土壤中该指标随径流增加由 0.75 降至 0.72。",
+      "scope": "北极高纬最大容积湖泊哈森湖的土壤及配对湖底沉积物，按季节性冰川径流分为可忽略、低和高三类；沉积物站位水深 21—50 米。",
+      "evidence_basis": "基于测地距离的 Random TaPas 标准化基尼系数，Procrustes 模型结果一致，并在站位间做 Dunn 检验。",
+      "locator": "结果：\"湖底沉积物中跨宿主风险随冰川径流升高\"；图 3 与电子补充材料图 S8。",
+      "confidence_note": "此处的风险是依据序列特征计算的病毒树与宿主树不一致性指标，并非实际观测到的传播事件或速率。研究仅覆盖一个湖泊、一个季节，宿主依据数据库关联推断，未进行病毒分离或侵染验证。",
+      "_source_hash": "05ca343b014717ed"
+    },
+    "claim:fl-giant-virus-cold-adaptation-signatures-cold-amino-acid-shifts": {
+      "statement": "寒冷海域 Nucleocytoviricota 基因组蛋白与温带相比，有六种氨基酸的平均频率存在差异，其中苏氨酸和甲硫氨酸升高、亮氨酸和苯丙氨酸降低；Mirusviricota 基因组有四种氨基酸存在差异。",
+      "scope": "由南极与巴塔哥尼亚海洋宏基因组组装的巨病毒基因组，结合已发表的北冰洋与温带海洋基因组进行四组比较。",
+      "evidence_basis": "在包含四个海域蛋白的直系同源组之间比较氨基酸频率，并先行检验正态性。",
+      "locator": "结果：\"冷适应巨病毒基因组的组成变化\"；图 3A—B 与图 S5。",
+      "confidence_note": "比较对象是来自不同数据集的组装基因组，而非分离株或实验体系，差异属相关性结果，可能部分反映宿主组成或组装深度，且未开展生长或蛋白稳定性测定。",
+      "_source_hash": "dac024d9f78e24bb"
+    },
+    "claim:fl-giant-virus-cold-adaptation-signatures-cold-overrepresented-functions": {
+      "statement": "寒冷海域基因组中，Nucleocytoviricota 有 82 个专有及 215 个富集的基因直系同源，Mirusviricota 有 41 个专有及 102 个富集，主要集中于泛素系统、复制与修复、分子伴侣及脂类代谢。",
+      "scope": "由南极与巴塔哥尼亚海洋宏基因组组装的巨病毒基因组，结合已发表的北冰洋与温带海洋基因组进行四组比较。",
+      "evidence_basis": "基于直系同源数据库进行功能注释，统计在寒冷基因组中出现频率至少为温带三倍的直系同源。",
+      "locator": "结果：\"冷适应巨病毒的基因功能变化\"；图 4A—D 与表 S4。",
+      "confidence_note": "比较对象是来自不同数据集的组装基因组，而非分离株或实验体系，差异属相关性结果，可能部分反映宿主组成或组装深度，且未开展生长或蛋白稳定性测定。",
+      "_source_hash": "32a31a3bb3b991fb"
+    },
+    "claim:fl-mackay-glacier-soil-viromes-ph-elevation-grouping": {
+      "statement": "三个 pH 6.0—6.7、海拔 156—220 米的低海拔站点形成高多样性类群，而海拔 763 与 1017 米的中等多样性站点单独聚类；第一约束轴解释样品间差异的 65.2%。",
+      "scope": "14 个无冰土壤站点：13 个位于麦克默多干谷以北的麦凯冰川地区，1 个位于泰勒谷，海拔 156—1017 米。",
+      "evidence_basis": "以九个精简土壤化学变量对病毒组组成做冗余分析，并与基于分类的聚类相互印证。",
+      "locator": "结果：\"南极土壤病毒群落的非生物驱动因素\"；图 7 与附加文件 1 表 S3。",
+      "confidence_note": "排序结果基于同一地区 14 个站点的相关性，无法区分 pH、海拔及未测量的协变量。测序前扩增会使回收群落产生偏差，宿主归属依据序列特征而非分离株。",
+      "_source_hash": "cf6cdcc12ab7dfcc"
+    },
+    "claim:fl-mackay-glacier-soil-viromes-bacterial-host-signatures": {
+      "statement": "相关宿主微生物组中可分类序列约 79% 为细菌、21% 为真核生物、0.05% 为古菌，其中三个高多样性站点的古菌与真核信号较多。",
+      "scope": "14 个无冰土壤站点：13 个位于麦克默多干谷以北的麦凯冰川地区，1 个位于泰勒谷，海拔 156—1017 米。",
+      "evidence_basis": "对与病毒组一并获得的宿主来源序列进行分类注释。",
+      "locator": "结果：\"宿主微生物组多样性\"；附加文件 1 表 S4。",
+      "confidence_note": "排序结果基于同一地区 14 个站点的相关性，无法区分 pH、海拔及未测量的协变量。测序前扩增会使回收群落产生偏差，宿主归属依据序列特征而非分离株。",
+      "_source_hash": "dcffa7d984c1a55f"
+    },
+    "claim:fl-fram-strait-polar-night-moorings-seasonal-community-turnover": {
+      "statement": "两套锚系的群落结构均按季节聚类，季节间组成差异最高约 60%，据此划分出春、夏、秋以及自 11 月延续至翌年 4 月中旬的冬季。",
+      "scope": "弗拉姆海峡两套锚系：位于西斯匹次卑尔根流核心区的 F4-S-1 与位于东格陵兰流冰缘区的 EGC-3，平均采样深度分别为 40 米和 90 米。",
+      "evidence_basis": "两套锚系全年采样序列的扩增子序列变体组成。",
+      "locator": "结果与讨论：\"微生物与环境的季节性\"；图 2—4。",
+      "confidence_note": "两个定点、一个年度周期所记录的是流经锚系的水体，而非区域平均；实际采样深度随锚系摆动而变化。扩增子丰度为相对值，不能表征活性或生物量。",
+      "_source_hash": "fabdf7679613c3f8"
+    },
+    "claim:fl-fram-strait-polar-night-moorings-ice-associated-winter-taxa": {
+      "statement": "在受海冰影响的东格陵兰流，2—3 月间与海冰相关的硅藻和鞭毛藻最高占序列的 15%，SAR406 与 Colwellia 与冰覆盖相关（Spearman rho = 0.7，p < 0.0004），并持续至夏季。",
+      "scope": "弗拉姆海峡两套锚系：位于西斯匹次卑尔根流核心区的 F4-S-1 与位于东格陵兰流冰缘区的 EGC-3，平均采样深度分别为 40 米和 90 米。",
+      "evidence_basis": "扩增子序列变体相对丰度与卫星反演冰覆盖的相关分析。",
+      "locator": "结果与讨论：\"东格陵兰流中与海冰相关的微食物环\"；图 6b 与图 7a。",
+      "confidence_note": "两个定点、一个年度周期所记录的是流经锚系的水体，而非区域平均；实际采样深度随锚系摆动而变化。扩增子丰度为相对值，不能表征活性或生物量。",
+      "_source_hash": "4e7757c7fe9a0cb9"
+    },
+    "claim:fl-jaco-scar-serpulid-methanotroph-symbiosis-methane-derived-tissue-carbon": {
+      "statement": "冷泉虫体组织碳同位素值与非冷泉近缘种明显不同，与哈科疤痕冷泉上方报道的甲烷值（−50 至 −62‰）一致，而同一底层水中颗粒有机质为 −25‰；冠部、体壁与消化组织的数值一致。",
+      "scope": "采自哥斯达黎加外海哈科疤痕冷泉（水深约 1800 米）与 12 号丘（约 1000 米）的龙介虫与缨鳃虫，并与 320—530 米采集的非冷泉近缘种比较。",
+      "evidence_basis": "对解剖组织与过滤所得颗粒有机质进行同位素比值质谱测定。",
+      "locator": "结果：\"甲烷营养的同位素证据\"；图 2 与表 S1—S2。",
+      "confidence_note": "仅覆盖一个冷泉体系且个体数有限；同位素值可指示甲烷来源碳，但不能量化营养占比，移植实验亦无重复对照阵列。",
+      "_source_hash": "7c66cde60a800d34"
+    },
+    "claim:fl-jaco-scar-serpulid-methanotroph-symbiosis-transplant-symbiont-retention": {
+      "statement": "移植至距活动渗漏 600 米与 1400 米处的虫体存活 16 个月，其甲烷氧化菌型仍占细菌群落的 73—83%，组织碳同位素较留在活动区的个体略偏重。",
+      "scope": "采自哥斯达黎加外海哈科疤痕冷泉（水深约 1800 米）与 12 号丘（约 1000 米）的龙介虫与缨鳃虫，并与 320—530 米采集的非冷泉近缘种比较。",
+      "evidence_basis": "对回收移植个体进行扩增子测序，并配对测定组织同位素。",
+      "locator": "结果：\"携带甲烷氧化菌龙介虫的原位移植\"；图 2A 与表 S2。",
+      "confidence_note": "仅覆盖一个冷泉体系且个体数有限；同位素值可指示甲烷来源碳，但不能量化营养占比，移植实验亦无重复对照阵列。",
+      "_source_hash": "b4815ecb585258d8"
+    },
+    "claim:fl-storfjordrenna-seep-carbonate-chronology-glacial-cycle-seepage-episodes": {
+      "statement": "文石胶结年龄集中于约 148 ± 11 千年、约 50—40 千年以及约 20—5 千年三个区间，分别对应倒数第二次冰盛期、中维赫塞尔期及末次冰盛期之后的渗漏期。",
+      "scope": "斯瓦尔巴以西斯托尔峡湾海槽中直径约 700 米的两个麻坑 Lunde 与 Lomvi；包括海底样品及两根分别钻进海底以下 13.90 米和 23.95 米的岩芯。",
+      "evidence_basis": "对来自海底及钻孔样品的 58 个充填孔隙文石胶结进行铀钍测年。",
+      "locator": "结果：\"铀钍测年与甲烷渗漏年代学\"及\"中维赫塞尔期与末次冰盛期后的渗漏\"；图 2—3。",
+      "confidence_note": "碳酸盐年龄记录的是两个麻坑中保存下来的胶结事件，年龄空档可能反映未保存而非没有渗漏。岩芯采收率仅 26% 与 37%，且仅凭年龄无法区分冰川构造与较慢的板块构造作用。",
+      "_source_hash": "d92a5b30e049a4b7"
+    },
+    "claim:fl-storfjordrenna-seep-carbonate-chronology-subsurface-carbonate-depth": {
+      "statement": "钻孔岩芯中自生碳酸盐出现在海底以下 5.75—22.53 米，包含厚达 13 厘米的块状层，表明冷泉胶结可保存在现今海底之下较深处。",
+      "scope": "斯瓦尔巴以西斯托尔峡湾海槽中直径约 700 米的两个麻坑 Lunde 与 Lomvi；包括海底样品及两根分别钻进海底以下 13.90 米和 23.95 米的岩芯。",
+      "evidence_basis": "对相距约 20 米的两个钻孔所获层段进行岩芯描述与岩相学分析。",
+      "locator": "结果：\"海底观测、岩芯描述与碳酸盐结构\"；图 2、表 1 与图 S4—S8。",
+      "confidence_note": "碳酸盐年龄记录的是两个麻坑中保存下来的胶结事件，年龄空档可能反映未保存而非没有渗漏。岩芯采收率仅 26% 与 37%，且仅凭年龄无法区分冰川构造与较慢的板块构造作用。",
+      "_source_hash": "dc03a471d7f97c5e"
     }
   },
   "concepts": {
@@ -29649,6 +29991,20 @@
       "mode_papers": "Papers",
       "mode_graph": "Connections",
       "mode_compare": "Compare",
+      "mode_coverage": "Coverage",
+      "coverage_matrix_title": "What the evidence covers",
+      "coverage_matrix_intro": "Each cell counts curated papers that support at least one claim of that kind. Select a cell to read them; empty cells show where the atlas has nothing yet.",
+      "coverage_domain": "Research area",
+      "coverage_papers": "Papers",
+      "coverage_legend": "Deeper cells hold more papers. Selecting a cell filters the corpus; selecting it again clears that filter.",
+      "coverage_cell_label": "{count} papers in {domain} with {evidence} evidence",
+      "coverage_row_label": "{count} papers in {domain}",
+      "coverage_years_title": "Publication years",
+      "coverage_years_intro": "Bar height is the number of papers; the filled part is the share with full-text review.",
+      "coverage_year_label": "{year}: {count} papers, {reviewed} full-text reviewed",
+      "coverage_empty": "No curated papers match the current filters, so there is nothing to summarize.",
+      "copy_view": "Copy link to this view",
+      "view_link_copied": "View link copied. It reopens these filters.",
       "sort_reviewed": "Latest reviewed",
       "sort_recent_papers": "Newest publication",
       "sort_title_az": "Title A–Z",
@@ -29990,6 +30346,20 @@
       "mode_papers": "论文",
       "mode_graph": "关联图",
       "mode_compare": "对比",
+      "mode_coverage": "覆盖情况",
+      "coverage_matrix_title": "证据覆盖了什么",
+      "coverage_matrix_intro": "每个单元格统计至少支持一条该类论断的精选论文。点选单元格即可查看；空白单元格表示图谱尚无相关证据。",
+      "coverage_domain": "研究领域",
+      "coverage_papers": "论文数",
+      "coverage_legend": "颜色越深表示论文越多。点选单元格即按其筛选，再次点选取消该筛选。",
+      "coverage_cell_label": "{domain}领域中具有{evidence}证据的论文 {count} 篇",
+      "coverage_row_label": "{domain}领域论文 {count} 篇",
+      "coverage_years_title": "发表年份",
+      "coverage_years_intro": "柱高表示论文数量，填充部分为已完成全文核查的比例。",
+      "coverage_year_label": "{year} 年：论文 {count} 篇，其中已核查全文 {reviewed} 篇",
+      "coverage_empty": "当前筛选条件下没有精选论文，无法生成统计。",
+      "copy_view": "复制当前视图链接",
+      "view_link_copied": "已复制视图链接，可重新打开当前筛选条件。",
       "sort_reviewed": "按核查日期",
       "sort_recent_papers": "按发表年份",
       "sort_title_az": "按题名排序",
@@ -30120,6 +30490,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-10T03:16:56.204575+00:00",
+  "generated_at": "2026-12-10T07:03:05.099866+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

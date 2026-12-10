@@ -61345,9 +61345,7 @@
       },
       "DOI": "10.1126/sciadv.aay8562",
       "type": "journal-article",
-      "title": [
-        "Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage"
-      ],
+      "title": "Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage",
       "volume": "6",
       "author": [
         {
@@ -61548,9 +61546,7 @@
           ]
         }
       ],
-      "container-title": [
-        "Science Advances"
-      ],
+      "container-title": "Science Advances",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -61561,7 +61557,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1126/sciadv.aay8562",
+      "URL": "http://dx.doi.org/10.1126/sciadv.aay8562",
       "relation": {
         "has-preprint": [
           {

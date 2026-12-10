@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-188 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 188 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+190 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 190 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -94,6 +94,8 @@ Fallati, L., Panieri, G., Argentino, C., Varzi, A. G., Bünz, S., & Savini, A. (
 
 Ferré, B., Jansson, P. G., Moser, M., Serov, P., Portnov, A., Graves, C. A., Panieri, G., Gründger, F., Berndt, C., Lehmann, M. F., & Niemann, H. (2020). Reduced methane seepage from Arctic sediments during cold bottom-water conditions. *Nature Geoscience, 13*(2), 144–148. https://doi.org/10.1038/s41561-019-0515-3
 
+Goffredi, S. K., Tilic, E., Mullin, S. W., Dawson, K. S., Keller, A., Lee, R. W., Wu, F., Levin, L. A., Rouse, G. W., Cordes, E. E., & Orphan, V. J. (2020). Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (sabellida, Annelida) and extend the spatial influence of methane seepage. *Science Advances, 6*(14), Article eaay8562. https://doi.org/10.1126/sciadv.aay8562
+
 Gründger, F., Carrier, V., Svenning, M. M., Panieri, G., Vonnahme, T. R., Klasek, S., & Niemann, H. (2019). Methane-fuelled biofilms predominantly composed of methanotrophic ANME-1 in Arctic gas hydrate-related sediments. *Scientific Reports, 9*(1), Article 9725. https://doi.org/10.1038/s41598-019-46209-5
 
 Gründger, F., Probandt, D., Knittel, K., Carrier, V., Kalenitchenko, D., Silyakova, A., Serov, P., Ferré, B., Svenning, M. M., & Niemann, H. (2021). Seasonal shifts of microbial methane oxidation in Arctic shelf waters above gas seeps. *Limnology and Oceanography, 66*(5), 1896–1914. https://doi.org/10.1002/lno.11731
@@ -113,6 +115,8 @@ Hemmateenejad, F., Fallati, L., Panieri, G., Ribeiro, P. A., Ferré, B., Schival
 Hey, L., Chen, C., Xu, T., Cowell, E., Langlet, D., & Methou, P. (2026). Widespread association of ciliates colonizing gills of shrimps inhabiting vents and seeps across the Pacific Ocean. *Journal of Eukaryotic Microbiology, 73*(5), Article e70115. https://doi.org/10.1111/jeu.70115
 
 Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., McCartin, L., McElwee, E., & Shank, T. M. (2023). Implications of transient methane flux on associated biological communities in High-Arctic seep habitats, Storbanken, Norwegian Barents Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 201*, Article 104156. https://doi.org/10.1016/j.dsr.2023.104156
+
+Himmler, T., Sahy, D., Martma, T., Bohrmann, G., Plaza-Faverola, A., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2019). A 160,000-year-old history of tectonically controlled methane seepage in the Arctic. *Science Advances, 5*(8), Article eaaw1450. https://doi.org/10.1126/sciadv.aaw1450
 
 Himmler, T., Wagner, D., Sahy, D., Vadakkepuliyambatta, S., Chand, S., Martma, T., Kirsimäe, K., Mattingsdal, R., Panieri, G., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2024). Protracted post-glacial hydrocarbon seepage in the Barents Sea revealed by u–th dating of seep carbonates. *Frontiers in Earth Science, 12*, Article 1355621. https://doi.org/10.3389/feart.2024.1355621
 

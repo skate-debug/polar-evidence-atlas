@@ -5320,6 +5320,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/32238866) · `src:gcs-gom-seep-background-nitrogen` · Regional comparison / 区域比较
 
+## Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage
+
+哈科疤痕冷泉缨鳃虫的甲烷营养共生
+
+Goffredi, S. K., Tilic, E., Mullin, S. W., Dawson, K. S., Keller, A., Lee, R. W., Wu, F., Levin, L. A., Rouse, G. W., Cordes, E. E., & Orphan, V. J. (2020). Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (sabellida, Annelida) and extend the spatial influence of methane seepage. *Science Advances, 6*(14), Article eaay8562. https://doi.org/10.1126/sciadv.aay8562
+
+**Study scope / 研究范围**: Serpulid and sabellid annelids from the Jaco Scar seep off Costa Rica at about 1800 m and from Mound 12 at about 1000 m, compared with non-seep relatives collected at 320–530 m.
+
+采自哥斯达黎加外海哈科疤痕冷泉（水深约 1800 米）与 12 号丘（约 1000 米）的龙介虫与缨鳃虫，并与 320—530 米采集的非冷泉近缘种比较。
+
+**Design / 研究设计**: Measured tissue carbon and nitrogen isotopes, identified symbionts by amplicon sequencing and fluorescence microscopy, and transplanted worms by submersible to inactive areas 600 and 1400 m from venting.
+
+测定组织碳氮同位素，通过扩增子测序与荧光显微镜鉴定共生体，并用潜水器将虫体移植至距活动渗漏 600 米与 1400 米的非活动区域。
+
+**Finding / 发现**: Tissue carbon isotope values of the seep worms were distinct from non-seep relatives and consistent with methane reported above the Jaco Scar seeps (−50 to −62‰), while particulate organic matter in the same bottom water was −25‰; values were uniform across crown, body wall and digestive tissue. Worms transplanted 600 and 1400 m from active venting survived 16 months and retained their methanotroph phylotypes at 73–83% of the bacterial community, with tissue carbon slightly heavier than in worms left at the active site.
+
+冷泉虫体组织碳同位素值与非冷泉近缘种明显不同，与哈科疤痕冷泉上方报道的甲烷值（−50 至 −62‰）一致，而同一底层水中颗粒有机质为 −25‰；冠部、体壁与消化组织的数值一致。 移植至距活动渗漏 600 米与 1400 米处的虫体存活 16 个月，其甲烷氧化菌型仍占细菌群落的 73—83%，组织碳同位素较留在活动区的个体略偏重。
+
+**Citation limits / 引用边界**: One seep system and a limited number of individuals; isotope values indicate a methane-derived carbon source but do not quantify the share of nutrition, and the transplant had no replicated control array.
+
+仅覆盖一个冷泉体系且个体数有限；同位素值可指示甲烷来源碳，但不能量化营养占比，移植实验亦无重复对照阵列。
+
+**Discussion use / 讨论用途**: Cite as a mechanistic example of methane-derived nutrition in seep annelids that are not classic chemosymbiotic taxa, and for symbiont persistence away from active venting.
+
+可作为机制性实例，说明非典型化能共生类群的冷泉环节动物依赖甲烷来源营养，以及离开活动渗漏后共生体的保留。
+
+Sampling time / 采样时间：Collections during R/V Atlantis expeditions AT37-13 (May–June 2017) and AT42-03 (October–November 2018); transplanted worms were recovered 16 months after placement. 采样于 Atlantis 号 AT37-13（2017 年 5—6 月）与 AT42-03（2018 年 10—11 月）航次；移植个体在放置 16 个月后回收。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Results: "Isotopic evidence of methane-based nutrition"; Fig. 2 and tables S1–S2.
+
+结果："甲烷营养的同位素证据"；图 2 与表 S1—S2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7124940/) · `src:fl-jaco-scar-serpulid-methanotroph-symbiosis` · Mechanistic precedent / 机制先例
+
 ## Multi-proxy approach to unravel methane emission history of an Arctic cold seep
 
 斯托尔峡湾海槽冷泉甲烷排放历史的多指标重建
@@ -5493,6 +5529,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33203858) · `src:gcs-scotian-hydrocarbon-depth` · Regional comparison / 区域比较
+
+## A 160,000-year-old history of tectonically controlled methane seepage in the Arctic
+
+斯托尔峡湾海槽冷泉碳酸盐的渗漏年代学
+
+Himmler, T., Sahy, D., Martma, T., Bohrmann, G., Plaza-Faverola, A., Bünz, S., Condon, D. J., Knies, J., & Lepland, A. (2019). A 160,000-year-old history of tectonically controlled methane seepage in the Arctic. *Science Advances, 5*(8), Article eaaw1450. https://doi.org/10.1126/sciadv.aaw1450
+
+**Study scope / 研究范围**: Two pockmarks, Lunde and Lomvi, up to about 700 m across in Storfjordrenna off western Svalbard; seabed samples plus two seafloor drill cores reaching 13.90 and 23.95 m below seafloor.
+
+斯瓦尔巴以西斯托尔峡湾海槽中直径约 700 米的两个麻坑 Lunde 与 Lomvi；包括海底样品及两根分别钻进海底以下 13.90 米和 23.95 米的岩芯。
+
+**Design / 研究设计**: Described core lithology and carbonate fabrics, then dated 58 void-filling aragonite cement samples by uranium–thorium and compared the age clusters with regional glacial history.
+
+描述岩芯岩性与碳酸盐结构，对 58 个充填孔隙的文石胶结样品进行铀钍测年，并将年龄聚类与区域冰川历史对比。
+
+**Finding / 发现**: Aragonite cement ages clustered around 148 ± 11 thousand years, again at about 50–40 thousand years, and across roughly 20–5 thousand years, marking seepage episodes during the penultimate glacial maximum, the mid-Weichselian and after the Last Glacial Maximum. Authigenic carbonates occurred between 5.75 and 22.53 m below seafloor in the drill cores, including massive layers up to 13 cm thick, showing that seep cementation is preserved well below the present seabed.
+
+文石胶结年龄集中于约 148 ± 11 千年、约 50—40 千年以及约 20—5 千年三个区间，分别对应倒数第二次冰盛期、中维赫塞尔期及末次冰盛期之后的渗漏期。 钻孔岩芯中自生碳酸盐出现在海底以下 5.75—22.53 米，包含厚达 13 厘米的块状层，表明冷泉胶结可保存在现今海底之下较深处。
+
+**Citation limits / 引用边界**: Carbonate ages date cementation events preserved at two pockmarks, so quiet intervals may reflect non-preservation rather than absent seepage. Core recovery was 26 and 37%, and the ages alone cannot separate glacial tectonics from slower plate tectonics.
+
+碳酸盐年龄记录的是两个麻坑中保存下来的胶结事件，年龄空档可能反映未保存而非没有渗漏。岩芯采收率仅 26% 与 37%，且仅凭年龄无法区分冰川构造与较慢的板块构造作用。
+
+**Discussion use / 讨论用途**: Cite for dated, episodic Arctic methane seepage extending through at least two glacial cycles, and for the association of seepage episodes with ice advance and retreat.
+
+可引用于说明北极甲烷渗漏至少跨越两个冰期旋回的分期年代记录，以及渗漏期与冰川进退的关联。
+
+Sampling time / 采样时间：Seabed carbonates sampled by remotely operated vehicle during a 2016 research cruise; drill cores recovered from the central Lunde pockmark. 海底碳酸盐由遥控潜水器在 2016 年航次采集；岩芯取自 Lunde 麻坑中部。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-09.
+
+Evidence locator / 证据位置：Results: "U-Th dating and methane seepage chronology" and "Mid-Weichselian and post-LGM seepage"; Figs. 2–3.
+
+结果："铀钍测年与甲烷渗漏年代学"及"中维赫塞尔期与末次冰盛期后的渗漏"；图 2—3。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6685712/) · `src:fl-storfjordrenna-seep-carbonate-chronology` · Regional comparison / 区域比较
 
 ## Anaerobic Degradation of Non-Methane Alkanes by “ Candidatus Methanoliparia” in Hydrocarbon Seeps of the Gulf of Mexico
 

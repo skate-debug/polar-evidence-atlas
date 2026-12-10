@@ -217,8 +217,12 @@
           <button type="button" data-desk-mode="papers" aria-pressed="true"><span data-i18n="mode_papers">Papers</span></button>
           <button type="button" data-desk-mode="graph" aria-pressed="false"><span data-i18n="mode_graph">Connections</span></button>
           <button type="button" data-desk-mode="compare" aria-pressed="false"><span data-i18n="mode_compare">Compare</span> <span id="compareCount" class="mode-count" hidden></span></button>
+          <button type="button" data-desk-mode="coverage" aria-pressed="false"><span data-i18n="mode_coverage">Coverage</span></button>
         </div>
-        <label class="desk-sort" for="curatedSort"><span data-i18n="sort_label">Sort</span><select id="curatedSort"></select></label>
+        <div class="desk-tools">
+          <button class="text-button" type="button" id="copyViewLink" data-i18n="copy_view">Copy link to this view</button>
+          <label class="desk-sort" for="curatedSort"><span data-i18n="sort_label">Sort</span><select id="curatedSort"></select></label>
+        </div>
       </div>
       <div class="active-filter-bar" id="activeFilterBar" hidden>
         <span class="active-filter-label" data-i18n="active_filters">Active filters</span>
@@ -250,6 +254,13 @@
             <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="compareTitle" data-i18n="comparison_title">Compare evidence</h2></div>
           </header>
           <div id="compareBody"></div>
+        </section>
+
+        <section class="panel coverage-panel" id="coveragePanel" tabindex="-1" aria-labelledby="coverageMatrixTitle" hidden>
+          <header class="panel-header">
+            <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="coverageMatrixTitle" data-i18n="coverage_matrix_title">What the evidence covers</h2><p data-i18n="coverage_matrix_intro">Each cell counts curated papers that support at least one claim of that kind. Select a cell to read them; empty cells show where the atlas has nothing yet.</p></div>
+          </header>
+          <div id="coverageBody"></div>
         </section>
       </section>
     </div>

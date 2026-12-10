@@ -52226,5 +52226,581 @@
         "polar-eukaryotes"
       ]
     }
+  },
+  {
+    "id": "src:fl-polar-freshwater-dna-viromes",
+    "doi": "10.1126/sciadv.1400127",
+    "citation_key": "FLPolarFreshwaterDnaViromes",
+    "title": "Biodiversity and distribution of polar freshwater DNA viruses",
+    "year": 2015,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Arctic viruses",
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Comparative viral metagenomics of Arctic and Antarctic freshwater bodies",
+    "study_profile": {
+      "spatial_scope": "Six freshwater bodies around Spitsbergen, Svalbard (78°N), compared with a resequenced Antarctic Limnopolar Lake virome and published viromes from temperate lakes, desert ponds, aquaculture, reclaimed water and the Arctic Ocean.",
+      "temporal_scope": "Arctic samples collected in summer 2010, late summer 2011 and spring 2012; the Antarctic summer sample was resequenced from an earlier collection.",
+      "sample_design": "Filtered and concentrated virus particles, amplified viral DNA with Phi29 polymerase, then shotgun-sequenced; compared communities by read taxonomy, cross-assembly and cross-contig alignment, with richness predicted by PHACCS.",
+      "habitats": [
+        "habitat:lake",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Cross-contig alignment of per-environment pooled assemblies at 98% and lower similarity thresholds.",
+        "PHACCS rank-abundance modelling of subsampled viromes, with marker-gene clustering of vp1 and rep sequences."
+      ],
+      "focal_taxa": [
+        "taxon:caudoviricetes"
+      ],
+      "focal_processes": [
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Two pairs of circular contigs shared 93.8% and 90.8% identity across their full length between Arctic and Antarctic freshwater viromes, while fine-grained read mapping showed very little overlap between the two poles overall.",
+      "Predicted richness and diversity of the polar viromes fell within the range of the lower-latitude freshwater viromes compared, giving no support for a decline in viral richness towards the poles."
+    ],
+    "limitations": [
+      "Phi29 amplification favours small circular single-stranded DNA, and only about 10% of reads matched known viruses, so taxonomic proportions are relative, not absolute. Richness was predicted by a model, not counted, and one Arctic pond and the Antarctic samples were sequenced on different platforms."
+    ],
+    "cite_for": [
+      "Cite for the observation that polar freshwater viromes are dominated by unassigned small single-stranded DNA viruses and that a few near-identical genomic elements occur at both poles."
+    ],
+    "do_not_overcite": [
+      "Phi29 amplification favours small circular single-stranded DNA, and only about 10% of reads matched known viruses, so taxonomic proportions are relative, not absolute. Richness was predicted by a model, not counted, and one Arctic pond and the Antarctic samples were sequenced on different platforms."
+    ],
+    "data_accessions": [
+      "PRJEB5265"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640604/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "arctic-viruses",
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-cryoconite-virus-genomes-hosts",
+    "doi": "10.3389/fmicb.2015.00656",
+    "citation_key": "FLCryoconiteVirusGenomesHosts",
+    "title": "Analysis of virus genomes from glacial environments reveals novel virus groups with unusual host interactions",
+    "year": 2015,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:greenland",
+      "region:ny-alesund"
+    ],
+    "expedition_ids": [],
+    "study_type": "Assembly-based virome survey of glacier surface habitats",
+    "study_profile": {
+      "spatial_scope": "Cryoconite from two glaciers near Ny-Ålesund, Svalbard (Midtre Lovénbreen and Austre Brøggerbreen) and from the margin of the Greenland Ice Sheet near Kangerlussuaq.",
+      "temporal_scope": "Svalbard cryoconite collected in August 2009; Greenland cryoconite collected in June 2010.",
+      "sample_design": "Pooled about 1 kg of cryoconite per site, sequenced three viromes, assembled scaffolds, and assigned putative hosts by matching phage attachment sites to a transfer-RNA gene database, keeping only scaffolds that also carried an integrase gene.",
+      "habitats": [
+        "habitat:cryoconite-hole",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Taxonomic assignment of unassembled reads against a reference virus database.",
+        "Attachment-site matching against a transfer-RNA gene database, restricted to integrase-bearing scaffolds, plus phage marker-gene placement."
+      ],
+      "focal_taxa": [
+        "taxon:caudoviricetes"
+      ],
+      "focal_processes": [
+        "process:lysogeny",
+        "process:viral-defense"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Among the 0.5–0.8% of reads with a reference match, tailed phages accounted for 66–79%, and siphoviruses alone made up 43–45% of matching reads in all three viromes.",
+      "Seven scaffolds carried both an integrase gene and an exact 28–60 base-pair match to a host transfer-RNA gene, pointing to actinobacterial, alphaproteobacterial, gammaproteobacterial, firmicute and haptophyte hosts; three further scaffolds grouped with cyanophages by marker genes."
+    ],
+    "limitations": [
+      "Only 0.5–0.8% of reads matched reference viral genomes, so the taxonomic breakdown describes that small fraction. Host assignments rest on exact attachment-site matches in seven scaffolds and were not confirmed by infection experiments; the three viromes are pooled samples from single visits."
+    ],
+    "cite_for": [
+      "Cite for tailed-phage dominance among classifiable reads in glacier-surface viromes and for host assignments inferred from integration sites rather than from isolates."
+    ],
+    "do_not_overcite": [
+      "Only 0.5–0.8% of reads matched reference viral genomes, so the taxonomic breakdown describes that small fraction. Host assignments rest on exact attachment-site matches in seven scaffolds and were not confirmed by infection experiments; the three viromes are pooled samples from single visits."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490671/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-lake-hazen-runoff-spillover-risk",
+    "doi": "10.1098/rspb.2022.1073",
+    "citation_key": "FLLakeHazenRunoffSpilloverRisk",
+    "title": "Viral spillover risk increases with climate change in High Arctic lake sediments",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Cophylogenetic analysis of virus and host signatures along a runoff gradient",
+    "study_profile": {
+      "spatial_scope": "Soils and paired lake-bed sediments of Lake Hazen, the largest High Arctic lake by volume, grouped by seasonal glacial runoff into negligible, low and high regimes; sediment water depths were 21–50 m.",
+      "temporal_scope": "Three sediment cores and paired soil cores per location, collected in a single field campaign.",
+      "sample_design": "Sequenced DNA and RNA from the top 5 cm of sediment and 10 cm of soil, assigned virus and eukaryote signatures taxonomically, then measured congruence between virus and host trees with the Random TaPas resampling algorithm, summarised as a normalised Gini coefficient.",
+      "habitats": [
+        "habitat:lake",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:phylogenetics",
+        "method:metatranscriptomics"
+      ],
+      "measured_or_derived": [
+        "Normalised Gini coefficients from Random TaPas using geodesic distance, with a Procrustes model giving matching results and Dunn tests between sites."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-evolution"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In lake sediments the spillover index rose with runoff, with median values of 0.62–0.67 where runoff was negligible, 0.71 under low runoff and 0.75 under high runoff, whereas in soils the index fell from 0.75 to 0.72 as runoff increased."
+    ],
+    "limitations": [
+      "Risk here is an index of incongruence between virus and host trees from sequence signatures, not an observed transmission event or a rate. One lake was sampled in one season, hosts were inferred from database associations, and no viral isolate or infection was tested."
+    ],
+    "cite_for": [
+      "Cite for a measured association between glacial runoff and a cophylogeny-based index of spillover risk, and for the contrast between lake sediments and soils."
+    ],
+    "do_not_overcite": [
+      "Risk here is an index of incongruence between virus and host trees from sequence signatures, not an observed transmission event or a rate. One lake was sampled in one season, hosts were inferred from database associations, and no viral isolate or infection was tested."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9579761/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-giant-virus-cold-adaptation-signatures",
+    "doi": "10.1093/ismejo/wrae162",
+    "citation_key": "FLGiantVirusColdAdaptationSignatures",
+    "title": "Adaptation strategies of giant viruses to low-temperature marine ecosystems",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Antarctic viruses",
+      "Arctic viruses"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Comparative genomics of metagenome-assembled giant viruses from cold and temperate seas",
+    "study_profile": {
+      "spatial_scope": "Giant-virus genomes assembled from Antarctic and Patagonian marine metagenomes, combined with published Arctic Ocean and temperate-ocean genomes for a four-way comparison.",
+      "temporal_scope": "Assembled from existing metagenome and metavirome datasets rather than from a new sampling campaign.",
+      "sample_design": "Binned and classified Nucleocytoviricota and Mirusviricota genomes, grouped proteins into orthogroups shared across all four regions, then compared amino-acid frequencies and annotated gene functions between cold and temperate genomes.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Amino-acid frequency comparison across orthogroups containing proteins from all four marine regions, tested after checking normality.",
+        "Functional annotation against an orthology database, counting orthologs at least three times more prevalent in cold than temperate genomes."
+      ],
+      "focal_taxa": [
+        "taxon:nucleocytoviricota",
+        "taxon:mirusviricota"
+      ],
+      "focal_processes": [
+        "process:cold-adaptation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Proteins from cold-ocean Nucleocytoviricota genomes differed from temperate ones in the average frequency of six amino acids, with threonine and methionine higher and leucine and phenylalanine lower; Mirusviricota genomes differed in four amino acids.",
+      "Cold-ocean genomes carried 82 exclusive and 215 over-represented gene orthologs in Nucleocytoviricota and 41 exclusive and 102 over-represented in Mirusviricota, weighted towards the ubiquitin system, replication and repair, chaperones and lipid metabolism."
+    ],
+    "limitations": [
+      "Comparisons are between assembled genomes from different datasets, not between isolates or experiments, so the differences are correlative and may partly reflect host composition or assembly depth. No growth or protein-stability measurements were made."
+    ],
+    "cite_for": [
+      "Cite for compositional and functional differences between giant-virus genomes from cold and temperate oceans, treating them as sequence-level signatures."
+    ],
+    "do_not_overcite": [
+      "Comparisons are between assembled genomes from different datasets, not between isolates or experiments, so the differences are correlative and may partly reflect host composition or assembly depth. No growth or protein-stability measurements were made."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512752/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "antarctic-viruses",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-mackay-glacier-soil-viromes",
+    "doi": "10.1186/s40168-017-0301-7",
+    "citation_key": "FLMackayGlacierSoilViromes",
+    "title": "Environmental drivers of viral community composition in Antarctic soils identified by viromics",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:mcmurdo-dry-valleys",
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Soil virome survey paired with measured soil chemistry",
+    "study_profile": {
+      "spatial_scope": "Fourteen ice-free soil sites: thirteen in the Mackay Glacier region north of the McMurdo Dry Valleys and one in the Taylor Valley, spanning 156 to 1017 m elevation.",
+      "temporal_scope": "Soils collected in January 2014 and January 2015.",
+      "sample_design": "Extracted virus-like particles in triplicate per site with a blank control, amplified and sequenced viral DNA, then related reference-independent community clustering to nine non-redundant soil chemistry variables by constrained ordination.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:geochemistry",
+        "method:network-analysis"
+      ],
+      "measured_or_derived": [
+        "Redundancy analysis of virome composition against nine reduced soil chemistry variables, cross-checked against taxonomy-based clustering.",
+        "Taxonomic assignment of host-derived sequences recovered alongside the viromes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Three low-elevation sites with pH 6.0–6.7 and elevations of 156–220 m formed a distinct high-diversity group, while medium-diversity sites at 763 and 1017 m clustered separately; the first constrained axis explained 65.2% of between-sample difference.",
+      "Taxon-assigned sequences from the associated host microbiome were about 79% bacterial, 21% eukaryotic and 0.05% archaeal, with archaeal and eukaryotic signatures more abundant at the three high-diversity sites."
+    ],
+    "limitations": [
+      "The ordination is correlative across 14 sites in one region and cannot separate pH from elevation or from unmeasured covariates. Amplification before sequencing biases the recovered community, and host assignment rests on sequence signatures rather than isolates."
+    ],
+    "cite_for": [
+      "Cite for the pairing of Antarctic soil viral community structure with measured pH and elevation, and for the dominance of bacterial signatures in the associated host microbiome."
+    ],
+    "do_not_overcite": [
+      "The ordination is correlative across 14 sites in one region and cannot separate pH from elevation or from unmeasured covariates. Amplification before sequencing biases the recovered community, and host assignment rests on sequence signatures rather than isolates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5518109/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-fram-strait-polar-night-moorings",
+    "doi": "10.1038/s43705-021-00074-4",
+    "citation_key": "FLFramStraitPolarNightMoorings",
+    "title": "The polar night shift: seasonal dynamics and drivers of Arctic Ocean microbiomes revealed by autonomous sampling",
+    "year": 2021,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:fram-strait",
+      "region:west-spitsbergen-current",
+      "region:east-greenland-current"
+    ],
+    "expedition_ids": [],
+    "study_type": "Year-round moored autonomous sampling of a marine microbiome",
+    "study_profile": {
+      "spatial_scope": "Two Fram Strait moorings: F4-S-1 in the core West Spitsbergen Current and EGC-3 in the marginal ice zone of the East Greenland Current, sampling at mean depths of 40 m and 90 m.",
+      "temporal_scope": "Deployed July 2016 and recovered August 2017, with weekly to monthly automated sampling through the polar night.",
+      "sample_design": "Remote access samplers fixed seawater in situ with mercuric chloride; bacterial, archaeal and eukaryotic amplicon sequence variants were then analysed against satellite ice and chlorophyll records and measured nutrients.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-monitoring",
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Amplicon sequence variant composition across the annual sampling series at both moorings.",
+        "Relative abundances of amplicon sequence variants correlated with satellite-derived ice cover."
+      ],
+      "focal_taxa": [
+        "taxon:flavobacteriaceae",
+        "taxon:diatoms"
+      ],
+      "focal_processes": [
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Community structure clustered by season at both moorings, with up to about 60% compositional dissimilarity between seasons, delineating spring, summer, autumn and a winter extending from November to mid-April.",
+      "In the ice-influenced East Greenland Current, ice-associated diatoms and flagellates reached up to 15% of sequences between February and March, and SAR406 and Colwellia correlated with ice cover (Spearman's rho = 0.7, p < 0.0004), persisting into summer."
+    ],
+    "limitations": [
+      "Two fixed points over one annual cycle describe water passing the moorings, not a regional average, and actual sampling depth varied with mooring motion. Amplicon abundances are relative and do not measure activity or biomass."
+    ],
+    "cite_for": [
+      "Cite for year-round, in situ documented seasonality of Arctic marine microbial communities, including winter composition that ship surveys rarely capture."
+    ],
+    "do_not_overcite": [
+      "Two fixed points over one annual cycle describe water passing the moorings, not a regional average, and actual sampling depth varied with mooring motion. Amplicon abundances are relative and do not measure activity or biomass."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9723606/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis",
+    "doi": "10.1126/sciadv.aay8562",
+    "citation_key": "FLJacoScarSerpulidMethanotrophSymbiosis",
+    "title": "Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage",
+    "year": 2020,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep symbioses"
+    ],
+    "regions": [
+      "region:costa-rica-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Symbiosis characterization with isotopes, microscopy and an in situ transplant",
+    "compartments": [
+      "symbiosis",
+      "bottom-water"
+    ],
+    "topics": [
+      "symbioses",
+      "methane",
+      "community"
+    ],
+    "sites": [
+      "costa-rica"
+    ],
+    "study_profile": {
+      "spatial_scope": "Serpulid and sabellid annelids from the Jaco Scar seep off Costa Rica at about 1800 m and from Mound 12 at about 1000 m, compared with non-seep relatives collected at 320–530 m.",
+      "temporal_scope": "Collections during R/V Atlantis expeditions AT37-13 (May–June 2017) and AT42-03 (October–November 2018); transplanted worms were recovered 16 months after placement.",
+      "sample_design": "Measured tissue carbon and nitrogen isotopes, identified symbionts by amplicon sequencing and fluorescence microscopy, and transplanted worms by submersible to inactive areas 600 and 1400 m from venting.",
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:compound-specific-isotopes",
+        "method:amplicon-sequencing",
+        "method:fluorescence-in-situ-hybridization",
+        "method:in-situ-transplant"
+      ],
+      "measured_or_derived": [
+        "Isotope ratio mass spectrometry of dissected tissues and filtered particulate organic matter.",
+        "Amplicon sequencing of recovered transplants with paired tissue isotope measurements."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis",
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Tissue carbon isotope values of the seep worms were distinct from non-seep relatives and consistent with methane reported above the Jaco Scar seeps (−50 to −62‰), while particulate organic matter in the same bottom water was −25‰; values were uniform across crown, body wall and digestive tissue.",
+      "Worms transplanted 600 and 1400 m from active venting survived 16 months and retained their methanotroph phylotypes at 73–83% of the bacterial community, with tissue carbon slightly heavier than in worms left at the active site."
+    ],
+    "limitations": [
+      "One seep system and a limited number of individuals; isotope values indicate a methane-derived carbon source but do not quantify the share of nutrition, and the transplant had no replicated control array."
+    ],
+    "cite_for": [
+      "Cite as a mechanistic example of methane-derived nutrition in seep annelids that are not classic chemosymbiotic taxa, and for symbiont persistence away from active venting."
+    ],
+    "do_not_overcite": [
+      "One seep system and a limited number of individuals; isotope values indicate a methane-derived carbon source but do not quantify the share of nutrition, and the transplant had no replicated control array."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7124940/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-storfjordrenna-seep-carbonate-chronology",
+    "doi": "10.1126/sciadv.aaw1450",
+    "citation_key": "FLStorfjordrennaSeepCarbonateChronology",
+    "title": "A 160,000-year-old history of tectonically controlled methane seepage in the Arctic",
+    "year": 2019,
+    "collection": "global-cold-seeps",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:storfjordrenna",
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Uranium–thorium dating of seabed and drilled subsurface seep carbonates",
+    "compartments": [
+      "carbonate",
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Two pockmarks, Lunde and Lomvi, up to about 700 m across in Storfjordrenna off western Svalbard; seabed samples plus two seafloor drill cores reaching 13.90 and 23.95 m below seafloor.",
+      "temporal_scope": "Seabed carbonates sampled by remotely operated vehicle during a 2016 research cruise; drill cores recovered from the central Lunde pockmark.",
+      "sample_design": "Described core lithology and carbonate fabrics, then dated 58 void-filling aragonite cement samples by uranium–thorium and compared the age clusters with regional glacial history.",
+      "habitats": [
+        "habitat:seep-carbonate",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:marine-geophysics",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Uranium–thorium dating of 58 void-filling aragonite cements from seabed and drilled samples.",
+        "Core description and petrography of recovered intervals from two drill holes about 20 m apart."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Aragonite cement ages clustered around 148 ± 11 thousand years, again at about 50–40 thousand years, and across roughly 20–5 thousand years, marking seepage episodes during the penultimate glacial maximum, the mid-Weichselian and after the Last Glacial Maximum.",
+      "Authigenic carbonates occurred between 5.75 and 22.53 m below seafloor in the drill cores, including massive layers up to 13 cm thick, showing that seep cementation is preserved well below the present seabed."
+    ],
+    "limitations": [
+      "Carbonate ages date cementation events preserved at two pockmarks, so quiet intervals may reflect non-preservation rather than absent seepage. Core recovery was 26 and 37%, and the ages alone cannot separate glacial tectonics from slower plate tectonics."
+    ],
+    "cite_for": [
+      "Cite for dated, episodic Arctic methane seepage extending through at least two glacial cycles, and for the association of seepage episodes with ice advance and retreat."
+    ],
+    "do_not_overcite": [
+      "Carbonate ages date cementation events preserved at two pockmarks, so quiet intervals may reflect non-preservation rather than absent seepage. Core recovery was 26 and 37%, and the ages alone cannot separate glacial tectonics from slower plate tectonics."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-09",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685712/",
+      "review_packet": "config/field_reviewed_2026-12-09_release_218_virus_and_seep_classics.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
   }
 ]

@@ -79,7 +79,7 @@
     "reviewReleaseStatus", "browseReviewRelease", "exportReviewRelease", "shareReviewRelease",
     "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
     "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
-    "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount",
+    "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount", "coveragePanel", "coverageBody", "copyViewLink",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
     "graphSvg", "graphTitle", "graphSubtitle", "graphNote", "graphScrollHint", "overviewButton", "conceptFocus",
     "detailBody", "freshness", "toast", "explorer", "openSiteSearch", "metaDescription", "activeFilterBar",
@@ -975,6 +975,47 @@
     return url.href;
   }
 
+  // Filters that a shared view link carries, as URL key to control.
+  const VIEW_PARAMS = {q: "searchInput", domain: "domainFilter", pole: "poleFilter", collection: "collectionFilter",
+    compartment: "compartmentFilter", topic: "topicFilter", site: "siteFilter", year: "yearFilter",
+    evidence: "evidenceFilter", sort: "curatedSort"};
+
+  function viewLink() {
+    const url = new URL(location.protocol === "file:" ? "https://skate-debug.github.io/polar-evidence-atlas/" : location.href);
+    url.search = "";
+    Object.entries(VIEW_PARAMS).forEach(([key, id]) => { if (els[id].value) url.searchParams.set(key, els[id].value); });
+    if (state.fullText) url.searchParams.set("review", "full-text");
+    if (state.conceptFocus) url.searchParams.set("concept", state.conceptFocus);
+    if (state.mode !== "papers") url.searchParams.set("view", state.mode);
+    if (state.releaseFilter) {
+      url.searchParams.set("batch", state.releaseFilter.version);
+      if (state.releaseFilter.kind !== "all") url.searchParams.set("change", state.releaseFilter.kind);
+    }
+    url.searchParams.set("lang", root.dataset.language || "en");
+    url.hash = state.mode === "compare" ? "comparePanel" : state.mode === "coverage" ? "coveragePanel" : "explorer";
+    return url.href;
+  }
+
+  function applyViewParameters(params) {
+    let applied = false;
+    Object.entries(VIEW_PARAMS).forEach(([key, id]) => {
+      const value = params.get(key);
+      if (value === null) return;
+      // Only accept values the control actually offers, so a stale link cannot
+      // leave a filter set to something the corpus no longer has.
+      const control = els[id];
+      if (control.tagName === "INPUT" || [...control.options].some(option => option.value === value)) {
+        control.value = value;
+        applied = applied || Boolean(value);
+      }
+    });
+    const concept = params.get("concept");
+    if (concept && data.concepts.some(item => item.id === concept)) { state.conceptFocus = concept; applied = true; }
+    const view = params.get("view");
+    if (["graph", "compare", "coverage"].includes(view)) { state.mode = view; applied = true; }
+    return applied;
+  }
+
   function releaseLink(version, kind) {
     const url = new URL(sharedLink("batch", version));
     if (kind !== "all") url.searchParams.set("change", kind);
@@ -1025,6 +1066,61 @@
     els.compareBody.innerHTML = '<div class="compare-tools">' + action("print", "print_comparison") + action("compare-link", "compare_share") + (papers.every(s => s.bibliographic.apa) ? action("compare-apa", "compare_citations") : "") + '</div><p class="compare-hint">' + escapeHTML(t(papers.length === 1 ? "comparison_add_more" : "compare_scroll")) + '</p><div class="comparison-table-wrap" tabindex="0" role="region" aria-labelledby="compareTitle"><table class="comparison-table"><thead><tr><th scope="col">' + escapeHTML(t("compare_study")) + "</th>" + papers.map(s => '<th scope="col">' + escapeHTML(sourceTitle(s)) + '<small class="compare-doi" lang="en">' + escapeHTML(s.doi) + '</small><div class="compare-actions">' + paperButton(s,"open","compare_open") + paperButton(s,"remove","unpin_paper") + "</div></th>").join("") + "</tr></thead><tbody>" + rows.map(([key, cell]) => '<tr><th scope="row">' + escapeHTML(t(key)) + '</th>' + papers.map(s => "<td>" + cell(s) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>";
   }
 
+  const EVIDENCE_KINDS = ["reported", "inferred", "modeled", "synthesized"];
+
+  function evidenceKinds(source) {
+    return new Set((claimsBySource.get(source.id) || []).map(claim => claim.evidence_type));
+  }
+
+  // Papers by research domain and kind of evidence, counted over the current filters.
+  function renderCoverage(sources) {
+    if (!sources.length) {
+      els.coverageBody.innerHTML = '<div class="coverage-empty"><p>' + escapeHTML(t("coverage_empty")) + "</p>" + action("overview", "clear_all") + "</div>";
+      return;
+    }
+    const domains = uniq(sources.flatMap(source => source.domains)).sort((a, b) => a.localeCompare(b, "en"));
+    const rows = domains.map(domain => {
+      const papers = sources.filter(source => source.domains.includes(domain));
+      const kinds = papers.map(evidenceKinds);
+      return {domain, total: papers.length, cells: EVIDENCE_KINDS.map(kind => kinds.filter(set => set.has(kind)).length)};
+    });
+    const peak = Math.max(1, ...rows.flatMap(row => row.cells));
+    const peakTotal = Math.max(1, ...rows.map(row => row.total));
+    const cell = (value, share, domain, kind) => {
+      const pressed = kind ? els.domainFilter.value === domain && els.evidenceFilter.value === kind : els.domainFilter.value === domain && !els.evidenceFilter.value;
+      const label = kind ? t("coverage_cell_label", {count: value, domain: mappedLabel("domains", domain), evidence: mappedLabel("evidence", kind)})
+        : t("coverage_row_label", {count: value, domain: mappedLabel("domains", domain)});
+      return `<td${kind ? "" : ' class="matrix-total"'} style="--fill:${value ? Math.round(18 + 62 * share) : 0}">`
+        + `<button type="button" data-desk-action="coverage-cell" data-domain="${escapeHTML(domain)}" data-evidence="${escapeHTML(kind || "")}"`
+        + ` aria-pressed="${pressed}" aria-label="${escapeHTML(label)}"${value ? "" : " disabled"}>${number(value)}</button></td>`;
+    };
+    const matrix = '<div class="coverage-matrix-wrap"><table class="evidence-matrix"><thead><tr>'
+      + `<th scope="col">${escapeHTML(t("coverage_domain"))}</th><th scope="col">${escapeHTML(t("coverage_papers"))}</th>`
+      + EVIDENCE_KINDS.map(kind => `<th scope="col">${escapeHTML(mappedLabel("evidence", kind))}</th>`).join("")
+      + "</tr></thead><tbody>"
+      + rows.map(row => `<tr><th scope="row">${escapeHTML(mappedLabel("domains", row.domain))}</th>`
+        + cell(row.total, row.total / peakTotal, row.domain, "")
+        + row.cells.map((value, index) => cell(value, value / peak, row.domain, EVIDENCE_KINDS[index])).join("") + "</tr>").join("")
+      + "</tbody></table></div>"
+      + `<p class="coverage-legend"><span>${escapeHTML(t("coverage_legend"))}</span></p>`;
+
+    const years = uniq(sources.map(source => source.year)).sort((a, b) => a - b);
+    const byYear = years.map(year => {
+      const papers = sources.filter(source => source.year === year);
+      return {year, total: papers.length, reviewed: papers.filter(isFullText).length};
+    });
+    const tallest = Math.max(1, ...byYear.map(item => item.total));
+    const strip = '<section class="coverage-section"><h3>' + escapeHTML(t("coverage_years_title")) + "</h3><p>" + escapeHTML(t("coverage_years_intro")) + '</p><div class="year-strip" role="group" aria-label="' + escapeHTML(t("coverage_years_title")) + '">'
+      + byYear.map(item => {
+        const height = Math.round(12 + 96 * (item.total / tallest));
+        const share = Math.round(100 * item.reviewed / item.total);
+        return `<button type="button" data-desk-action="coverage-year" data-year="${item.year}" aria-pressed="${String(els.yearFilter.value) === String(item.year)}"`
+          + ` aria-label="${escapeHTML(t("coverage_year_label", {year: item.year, count: item.total, reviewed: item.reviewed}))}">`
+          + `<span class="year-bar" style="height:${height}px"><span style="height:${share}%"></span></span>${item.year}</button>`;
+      }).join("") + "</div></section>";
+    els.coverageBody.innerHTML = matrix + strip;
+  }
+
   function render() {
     const sources = filteredSources();
     if (state.selectedSource && !sources.some(source => source.id === state.selectedSource)) state.selectedSource = null;
@@ -1036,6 +1132,7 @@
     els.paperPanel.hidden = state.mode !== "papers";
     els.graphPanel.hidden = state.mode !== "graph";
     els.comparePanel.hidden = state.mode !== "compare";
+    els.coveragePanel.hidden = state.mode !== "coverage";
     els.fullTextFilter.setAttribute("aria-pressed", String(state.fullText || Boolean(state.releaseFilter)));
     els.fullTextFilter.disabled = Boolean(state.releaseFilter);
     els.compareCount.hidden = !state.pinned.length;
@@ -1043,6 +1140,7 @@
     modeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.deskMode === state.mode)));
     if (state.mode === "papers") renderDetail(selected, sources);
     if (state.mode === "compare") { renderCompare(); updateComparisonHint(); }
+    if (state.mode === "coverage") renderCoverage(sources);
     if (state.mode === "graph") {
       if (selected) renderSourceGraph(selected); else renderOverview(sources);
       updateGraphHint();
@@ -1343,6 +1441,7 @@
   });
   els.shareReviewRelease.addEventListener("click", () => copyText(releaseLink(state.releaseVersion, state.releaseKind).href, t("link_copied")));
   els.exportReviewRelease.addEventListener("click", exportRelease);
+  els.copyViewLink.addEventListener("click", () => copyText(viewLink(), t("view_link_copied")));
   els.coverageGrid.addEventListener("click", e => {
     const key = e.target.closest("[data-coverage]")?.dataset.coverage;
     if (coverageViews[key]) { globe.setView(key); openRegion(coverageViews[key]); }
@@ -1356,6 +1455,25 @@
     const s = sourceById.get(id);
     if (op === "open") { openPaper(id, !filteredSources().some(p => p.id === id)); return; }
     if (op === "overview") { state.mode = "papers"; state.selectedSource = null; render(); els.paperPanel.focus(); return; }
+    if (op === "coverage-cell") {
+      // A pressed cell is the active filter, so selecting it again clears that filter.
+      const {domain, evidence} = button.dataset;
+      const pressed = button.getAttribute("aria-pressed") === "true";
+      els.domainFilter.value = pressed ? "" : domain;
+      els.evidenceFilter.value = pressed ? "" : evidence;
+      state.selectedSource = null;
+      state.paperLimit = PAPER_PAGE_SIZE;
+      render();
+      return;
+    }
+    if (op === "coverage-year") {
+      const pressed = button.getAttribute("aria-pressed") === "true";
+      els.yearFilter.value = pressed ? "" : button.dataset.year;
+      state.selectedSource = null;
+      state.paperLimit = PAPER_PAGE_SIZE;
+      render();
+      return;
+    }
     if ((op === "pin" || op === "remove") && s) {
       if (state.pinned.includes(id)) state.pinned = state.pinned.filter(p => p !== id);
       else if (state.pinned.length < MAX_COMPARE) state.pinned.push(id);
@@ -1452,9 +1570,10 @@
   const startupPole = startupParameters.get("pole");
   if ([...els.poleFilter.options].some(option => option.value === startupPole)) els.poleFilter.value = startupPole;
   if (["scs-cold-seeps", "global-cold-seeps"].includes(startupCollection)) els.libraryCollection.value = startupCollection;
-  const startupView = {"scs-cold-seeps": "scs", "global-cold-seeps": "global"}[startupCollection] || {Arctic: "arctic", Antarctic: "antarctic"}[startupPole];
-  if (startupView) globe.setView(startupView, {animate: false});
+  const startupGlobe = {"scs-cold-seeps": "scs", "global-cold-seeps": "global"}[startupCollection] || {Arctic: "arctic", Antarctic: "antarctic"}[startupPole];
+  if (startupGlobe) globe.setView(startupGlobe, {animate: false});
   if (startupSource && sourceById.has(startupSource)) state.selectedSource = startupSource;
+  const startupView = applyViewParameters(startupParameters);
   const startupField = startupParameters.get("field");
   const startupFieldEntry = fieldLibrary.fields.find(field => field.id === startupField) || fieldLibrary.fields.find(field => field.collection === startupCollection);
   if (startupFieldEntry) els.fieldLibraryField.value = startupFieldEntry.id;
@@ -1464,10 +1583,11 @@
   // Shared links still reach their workbench or library directly, bypassing the intro.
   showIndex(location.hash === "#seepLibraryPanel" ? "seepLibraryPanel" : "fieldLibraryPanel");
   const anchor = document.getElementById(location.hash.slice(1));
-  const sharedPanel = state.selectedSource ? els.paperPanel : state.mode === "compare" ? els.comparePanel : null;
+  const sharedPanel = state.selectedSource ? els.paperPanel
+    : state.mode === "compare" ? els.comparePanel : state.mode === "coverage" ? els.coveragePanel : null;
   const destination = sharedPanel && (!anchor || anchor === els.explorer) ? sharedPanel
     : anchor || (fieldLibrary.fields.some(field => field.id === startupField) ? els.fieldLibraryPanel
-      : (els.collectionFilter.value || els.poleFilter.value || state.fullText || state.releaseFilter) ? els.explorer : null);
+      : (startupView || els.collectionFilter.value || els.poleFilter.value || state.fullText || state.releaseFilter) ? els.explorer : null);
   if (destination) {
     // Older share links end in #explorer. Let the native fragment and the final
     // scroll agree so a late fragment jump cannot leave a phone at the filter rail.

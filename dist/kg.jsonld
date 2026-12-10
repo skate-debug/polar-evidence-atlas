@@ -8586,6 +8586,70 @@
       "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1909674"
     },
     {
+      "@id": "src:fl-polar-freshwater-dna-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biodiversity and distribution of polar freshwater DNA viruses",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.1126/sciadv.1400127",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.1400127"
+    },
+    {
+      "@id": "src:fl-cryoconite-virus-genomes-hosts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Analysis of virus genomes from glacial environments reveals novel virus groups with unusual host interactions",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.3389/fmicb.2015.00656",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2015.00656"
+    },
+    {
+      "@id": "src:fl-lake-hazen-runoff-spillover-risk",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Viral spillover risk increases with climate change in High Arctic lake sediments",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1098/rspb.2022.1073",
+      "schema:sameAs": "https://doi.org/10.1098/rspb.2022.1073"
+    },
+    {
+      "@id": "src:fl-giant-virus-cold-adaptation-signatures",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Adaptation strategies of giant viruses to low-temperature marine ecosystems",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismejo/wrae162",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrae162"
+    },
+    {
+      "@id": "src:fl-mackay-glacier-soil-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Environmental drivers of viral community composition in Antarctic soils identified by viromics",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.1186/s40168-017-0301-7",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-017-0301-7"
+    },
+    {
+      "@id": "src:fl-fram-strait-polar-night-moorings",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The polar night shift: seasonal dynamics and drivers of Arctic Ocean microbiomes revealed by autonomous sampling",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1038/s43705-021-00074-4",
+      "schema:sameAs": "https://doi.org/10.1038/s43705-021-00074-4"
+    },
+    {
+      "@id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1126/sciadv.aay8562",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aay8562"
+    },
+    {
+      "@id": "src:fl-storfjordrenna-seep-carbonate-chronology",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A 160,000-year-old history of tectonically controlled methane seepage in the Arctic",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1126/sciadv.aaw1450",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aaw1450"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -22538,6 +22602,261 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-terra-nova-bay-ciliate-membrane-lipids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-polar-freshwater-dna-viromes-bipolar-ssdna-contigs",
+      "@type": "pkg:Claim",
+      "schema:text": "Two pairs of circular contigs shared 93.8% and 90.8% identity across their full length between Arctic and Antarctic freshwater viromes, while fine-grained read mapping showed very little overlap between the two poles overall.",
+      "pkg:subject": {
+        "@id": "src:fl-polar-freshwater-dna-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-polar-freshwater-dna-viromes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-polar-freshwater-dna-viromes-no-latitudinal-richness-decline",
+      "@type": "pkg:Claim",
+      "schema:text": "Predicted richness and diversity of the polar viromes fell within the range of the lower-latitude freshwater viromes compared, giving no support for a decline in viral richness towards the poles.",
+      "pkg:subject": {
+        "@id": "src:fl-polar-freshwater-dna-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-polar-freshwater-dna-viromes"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cryoconite-virus-genomes-hosts-tailed-phage-dominance",
+      "@type": "pkg:Claim",
+      "schema:text": "Among the 0.5–0.8% of reads with a reference match, tailed phages accounted for 66–79%, and siphoviruses alone made up 43–45% of matching reads in all three viromes.",
+      "pkg:subject": {
+        "@id": "src:fl-cryoconite-virus-genomes-hosts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:caudoviricetes"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cryoconite-virus-genomes-hosts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cryoconite-virus-genomes-hosts-integration-site-hosts",
+      "@type": "pkg:Claim",
+      "schema:text": "Seven scaffolds carried both an integrase gene and an exact 28–60 base-pair match to a host transfer-RNA gene, pointing to actinobacterial, alphaproteobacterial, gammaproteobacterial, firmicute and haptophyte hosts; three further scaffolds grouped with cyanophages by marker genes.",
+      "pkg:subject": {
+        "@id": "src:fl-cryoconite-virus-genomes-hosts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cryoconite-virus-genomes-hosts"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-hazen-runoff-spillover-risk-sediment-runoff-risk",
+      "@type": "pkg:Claim",
+      "schema:text": "In lake sediments the spillover index rose with runoff, with median values of 0.62–0.67 where runoff was negligible, 0.71 under low runoff and 0.75 under high runoff, whereas in soils the index fell from 0.75 to 0.72 as runoff increased.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-hazen-runoff-spillover-risk"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-hazen-runoff-spillover-risk"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-giant-virus-cold-adaptation-signatures-cold-amino-acid-shifts",
+      "@type": "pkg:Claim",
+      "schema:text": "Proteins from cold-ocean Nucleocytoviricota genomes differed from temperate ones in the average frequency of six amino acids, with threonine and methionine higher and leucine and phenylalanine lower; Mirusviricota genomes differed in four amino acids.",
+      "pkg:subject": {
+        "@id": "src:fl-giant-virus-cold-adaptation-signatures"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-giant-virus-cold-adaptation-signatures"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-giant-virus-cold-adaptation-signatures-cold-overrepresented-functions",
+      "@type": "pkg:Claim",
+      "schema:text": "Cold-ocean genomes carried 82 exclusive and 215 over-represented gene orthologs in Nucleocytoviricota and 41 exclusive and 102 over-represented in Mirusviricota, weighted towards the ubiquitin system, replication and repair, chaperones and lipid metabolism.",
+      "pkg:subject": {
+        "@id": "src:fl-giant-virus-cold-adaptation-signatures"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-giant-virus-cold-adaptation-signatures"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mackay-glacier-soil-viromes-ph-elevation-grouping",
+      "@type": "pkg:Claim",
+      "schema:text": "Three low-elevation sites with pH 6.0–6.7 and elevations of 156–220 m formed a distinct high-diversity group, while medium-diversity sites at 763 and 1017 m clustered separately; the first constrained axis explained 65.2% of between-sample difference.",
+      "pkg:subject": {
+        "@id": "src:fl-mackay-glacier-soil-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:ph"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mackay-glacier-soil-viromes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mackay-glacier-soil-viromes-bacterial-host-signatures",
+      "@type": "pkg:Claim",
+      "schema:text": "Taxon-assigned sequences from the associated host microbiome were about 79% bacterial, 21% eukaryotic and 0.05% archaeal, with archaeal and eukaryotic signatures more abundant at the three high-diversity sites.",
+      "pkg:subject": {
+        "@id": "src:fl-mackay-glacier-soil-viromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mackay-glacier-soil-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fram-strait-polar-night-moorings-seasonal-community-turnover",
+      "@type": "pkg:Claim",
+      "schema:text": "Community structure clustered by season at both moorings, with up to about 60% compositional dissimilarity between seasons, delineating spring, summer, autumn and a winter extending from November to mid-April.",
+      "pkg:subject": {
+        "@id": "src:fl-fram-strait-polar-night-moorings"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fram-strait-polar-night-moorings"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fram-strait-polar-night-moorings-ice-associated-winter-taxa",
+      "@type": "pkg:Claim",
+      "schema:text": "In the ice-influenced East Greenland Current, ice-associated diatoms and flagellates reached up to 15% of sequences between February and March, and SAR406 and Colwellia correlated with ice cover (Spearman's rho = 0.7, p < 0.0004), persisting into summer.",
+      "pkg:subject": {
+        "@id": "src:fl-fram-strait-polar-night-moorings"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fram-strait-polar-night-moorings"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jaco-scar-serpulid-methanotroph-symbiosis-methane-derived-tissue-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Tissue carbon isotope values of the seep worms were distinct from non-seep relatives and consistent with methane reported above the Jaco Scar seeps (−50 to −62‰), while particulate organic matter in the same bottom water was −25‰; values were uniform across crown, body wall and digestive tissue.",
+      "pkg:subject": {
+        "@id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-jaco-scar-serpulid-methanotroph-symbiosis-transplant-symbiont-retention",
+      "@type": "pkg:Claim",
+      "schema:text": "Worms transplanted 600 and 1400 m from active venting survived 16 months and retained their methanotroph phylotypes at 73–83% of the bacterial community, with tissue carbon slightly heavier than in worms left at the active site.",
+      "pkg:subject": {
+        "@id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-storfjordrenna-seep-carbonate-chronology-glacial-cycle-seepage-episodes",
+      "@type": "pkg:Claim",
+      "schema:text": "Aragonite cement ages clustered around 148 ± 11 thousand years, again at about 50–40 thousand years, and across roughly 20–5 thousand years, marking seepage episodes during the penultimate glacial maximum, the mid-Weichselian and after the Last Glacial Maximum.",
+      "pkg:subject": {
+        "@id": "src:fl-storfjordrenna-seep-carbonate-chronology"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-storfjordrenna-seep-carbonate-chronology"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-storfjordrenna-seep-carbonate-chronology-subsurface-carbonate-depth",
+      "@type": "pkg:Claim",
+      "schema:text": "Authigenic carbonates occurred between 5.75 and 22.53 m below seafloor in the drill cores, including massive layers up to 13 cm thick, showing that seep cementation is preserved well below the present seabed.",
+      "pkg:subject": {
+        "@id": "src:fl-storfjordrenna-seep-carbonate-chronology"
+      },
+      "pkg:predicate": "formed_by",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-storfjordrenna-seep-carbonate-chronology"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

@@ -7,9 +7,11 @@ As of 2026-11-26. Classics and foundations were first published before each fiel
 
 ## Antarctic viruses / 南极病毒
 
-62 classics, 30 foundations and 0 curated baselines.
+62 classics, 30 foundations and 1 curated baselines.
 
 Adriaenssens, E. M., Kramer, R., Van Goethem, M. W., Makhalanyane, T. P., Hogg, I., & Cowan, D. A. (2017). Environmental drivers of viral community composition in Antarctic soils identified by viromics. *Microbiome, 5*(1), Article 83. https://doi.org/10.1186/s40168-017-0301-7
+
+Aguirre de Cárcer, D., López-Bueno, A., Pearce, D. A., & Alcamí, A. (2015). Biodiversity and distribution of polar freshwater DNA viruses. *Science Advances, 1*(5), Article e1400127. https://doi.org/10.1126/sciadv.1400127 [Curated baseline]
 
 Andrade, A. C. D. S. P., Arantes, T. S., Rodrigues, R. A. L., Machado, T. B., Dornas, F. P., Landell, M. F., Furst, C., Borges, L. G. A., Dutra, L. A. L., Almeida, G., Trindade, G. D. S., Bergier, I., Abrahão, W., Borges, I. A., Cortines, J. R., de Oliveira, D. B., Kroon, E. G., & Abrahão, J. S. (2018). Ubiquitous giants: A plethora of giant viruses found in Brazil and Antarctica. *Virology Journal, 15*(1), Article 22. https://doi.org/10.1186/s12985-018-0930-x
 
@@ -331,11 +333,9 @@ Yu, Z.-C., Chen, X.-L., Shen, Q.-T., Zhao, D.-L., Tang, B.-L., Su, H.-N., Wu, Z.
 
 ## Antarctic prokaryotes / 南极原核生物
 
-232 classics, 55 foundations and 0 curated baselines.
+231 classics, 55 foundations and 0 curated baselines.
 
 Abell, G. C. J., & Bowman, J. P. (2005). Ecological and biogeographic relationships of class Flavobacteria in the Southern Ocean. *FEMS Microbiology Ecology, 51*(2), 265–277. https://doi.org/10.1016/j.femsec.2004.09.001
-
-Adriaenssens, E. M., Kramer, R., Van Goethem, M. W., Makhalanyane, T. P., Hogg, I., & Cowan, D. A. (2017). Environmental drivers of viral community composition in Antarctic soils identified by viromics. *Microbiome, 5*(1), Article 83. https://doi.org/10.1186/s40168-017-0301-7
 
 Aislabie, J. M., Balks, M. R., Foght, J. M., & Waterhouse, E. J. (2004). Hydrocarbon spills on Antarctic soils: Effects and management. *Environmental Science & Technology, 38*(5), 1265–1274. https://doi.org/10.1021/es0305149
 

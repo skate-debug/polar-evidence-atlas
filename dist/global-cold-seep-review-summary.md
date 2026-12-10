@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 532 active DOI records; 188 persistent curated comparisons; 22 archived records.
+Window: 2016-11-26–2026-11-26. 532 active DOI records; 190 persistent curated comparisons; 22 archived records.
 
-Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 104 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，104 篇已核查相关全文段落。
+Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 106 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，106 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 299 |
-| curated | 168 |
+| awaiting_source_review | 297 |
+| curated | 170 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -545,8 +545,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - ["Candidatus Ethanoperedens," a Thermophilic Genus of Archaea Mediating the Anaerobic Oxidation of Ethane.](https://doi.org/10.1128/mbio.00600-20) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage.](https://doi.org/10.1126/sciadv.aay8562) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Candidatus Ethanoperedens, a thermophilic genus of archaea mediating the anaerobic oxidation of ethane](https://doi.org/10.1101/2020.03.21.999862) (2020; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Siboglinidae Tubes as an Additional Niche for Microbial Communities in the Gulf of Cádiz-A Microscopical Appraisal.](https://doi.org/10.3390/microorganisms8030367) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -594,8 +592,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis.](https://doi.org/10.1371/journal.pone.0221887) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea.](https://doi.org/10.7717/peerj.7398) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [A 160,000-year-old history of tectonically controlled methane seepage in the Arctic.](https://doi.org/10.1126/sciadv.aaw1450) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Metabolic Potential of As-yet-uncultured Archaeal Lineages of Candidatus Hydrothermarchaeota Thriving in Deep-sea Metal Sulfide Deposits.](https://doi.org/10.1264/jsme2.me19021) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

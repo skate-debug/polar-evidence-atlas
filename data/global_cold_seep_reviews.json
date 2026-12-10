@@ -5545,24 +5545,57 @@
     {
       "doi": "10.1126/sciadv.aaw1450",
       "candidate_id": "global-seep-candidate:10-1126-sciadv-aaw1450",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-storfjordrenna-seep-carbonate-chronology",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685712/",
+      "locator": "Results: \"U-Th dating and methane seepage chronology\" and \"Mid-Weichselian and post-LGM seepage\"; Figs. 2–3.",
+      "reason": "Cite for dated, episodic Arctic methane seepage extending through at least two glacial cycles, and for the association of seepage episodes with ice advance and retreat.",
+      "reason_zh": "可引用于说明北极甲烷渗漏至少跨越两个冰期旋回的分期年代记录，以及渗漏期与冰川进退的关联。",
+      "compartments": [
+        "carbonate",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1126/sciadv.aay8562",
       "candidate_id": "global-seep-candidate:10-1126-sciadv-aay8562",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-jaco-scar-serpulid-methanotroph-symbiosis",
+      "status": "curated",
+      "reviewed_at": "2026-12-09",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7124940/",
+      "locator": "Results: \"Isotopic evidence of methane-based nutrition\"; Fig. 2 and tables S1–S2.",
+      "reason": "Cite as a mechanistic example of methane-derived nutrition in seep annelids that are not classic chemosymbiotic taxa, and for symbiont persistence away from active venting.",
+      "reason_zh": "可作为机制性实例，说明非典型化能共生类群的冷泉环节动物依赖甲烷来源营养，以及离开活动渗漏后共生体的保留。",
+      "compartments": [
+        "symbiosis",
+        "bottom-water"
+      ],
+      "topics": [
+        "symbioses",
+        "methane",
+        "community"
+      ],
+      "sites": [
+        "costa-rica"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1126/sciadv.add6688",
