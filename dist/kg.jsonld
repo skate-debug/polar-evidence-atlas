@@ -2540,6 +2540,42 @@
       "schema:description": "Protein identification and abundance comparison in animal tissue; distinct from community metaproteomics."
     },
     {
+      "@id": "habitat:seabird-colony",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Seabird and penguin colonies",
+      "schema:description": "Breeding and roosting colonies where birds, their feces, carcasses and nest parasites are sampled."
+    },
+    {
+      "@id": "habitat:wildlife-host",
+      "@type": "pkg:Habitat",
+      "rdfs:label": "Wild vertebrate hosts",
+      "schema:description": "Tissues, swabs, blood and feces of wild vertebrates sampled for host-associated viruses and microbes."
+    },
+    {
+      "@id": "taxon:avian-influenza-a",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Avian influenza A viruses",
+      "schema:description": "Influenza A viruses circulating in wild birds, including low- and high-pathogenicity subtypes."
+    },
+    {
+      "@id": "taxon:penguins",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Penguins (Spheniscidae)",
+      "schema:description": "Flightless seabirds of the Southern Hemisphere that breed in dense colonies on Antarctic and subantarctic coasts."
+    },
+    {
+      "@id": "taxon:pinnipeds",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Seals, sea lions and walruses (Pinnipedia)",
+      "schema:description": "Marine mammals that haul out on ice and shore, sampled as hosts and sentinels of polar pathogens."
+    },
+    {
+      "@id": "process:pathogen-spillover",
+      "@type": "pkg:Process",
+      "rdfs:label": "Pathogen spillover between hosts",
+      "schema:description": "Transmission of a virus or other pathogen from one host species or population into another."
+    },
+    {
       "@id": "domain:antarctic-prokaryotes",
       "@type": "pkg:Domain",
       "rdfs:label": "Antarctic prokaryotes",
@@ -8648,6 +8684,238 @@
       "schema:datePublished": 2019,
       "schema:identifier": "10.1126/sciadv.aaw1450",
       "schema:sameAs": "https://doi.org/10.1126/sciadv.aaw1450"
+    },
+    {
+      "@id": "src:fl-ace-lake-light-cycle-seasonality",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Influence of the polar light cycle on seasonal dynamics of an Antarctic lake microbial community",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1186/s40168-020-00889-8",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-020-00889-8"
+    },
+    {
+      "@id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ecological Importance of Viral Lysis as a Loss Factor of Phytoplankton in the Amundsen Sea",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/microorganisms10101967",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms10101967"
+    },
+    {
+      "@id": "src:fl-antarctic-endolith-virome-catalog",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Highly diverse and unknown viruses may enhance Antarctic endoliths’ adaptability",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40168-023-01554-6",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01554-6"
+    },
+    {
+      "@id": "src:fl-antarctic-influenza-persistence-reassortment",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Evidence for the Introduction, Reassortment, and Persistence of Diverse Influenza A Viruses in Antarctica",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1128/jvi.01404-16",
+      "schema:sameAs": "https://doi.org/10.1128/jvi.01404-16"
+    },
+    {
+      "@id": "src:fl-antarctic-penguin-tick-rna-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sustained RNA virome diversity in Antarctic penguins and their ticks",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1038/s41396-020-0643-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-020-0643-1"
+    },
+    {
+      "@id": "src:fl-antarctic-seabird-hpaiv-survey-2023-24",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Tracking HPAIV H5 through a geographic survey of Antarctic seabird populations",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41598-025-14651-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-025-14651-3"
+    },
+    {
+      "@id": "src:fl-arctic-micromonas-polaris-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization and Temperature Dependence of Arctic Micromonas polaris Viruses",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.3390/v9060134",
+      "schema:sameAs": "https://doi.org/10.3390/v9060134"
+    },
+    {
+      "@id": "src:fl-arctic-wildlife-california-serogroup-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Widespread Exposure to Mosquitoborne California Serogroup Viruses in Caribou, Arctic Fox, Red Fox, and Polar Bears, Canada",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3201/eid2901.220154",
+      "schema:sameAs": "https://doi.org/10.3201/eid2901.220154"
+    },
+    {
+      "@id": "src:fl-barents-sea-autumn-bacteria-viruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pelagic Bacteria and Viruses in a High Arctic Region: Environmental Control in the Autumn Period",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/biology11060845",
+      "schema:sameAs": "https://doi.org/10.3390/biology11060845"
+    },
+    {
+      "@id": "src:fl-brazil-antarctica-giant-virus-isolates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ubiquitous giants: a plethora of giant viruses found in Brazil and Antarctica",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1186/s12985-018-0930-x",
+      "schema:sameAs": "https://doi.org/10.1186/s12985-018-0930-x"
+    },
+    {
+      "@id": "src:fl-crozet-kerguelen-h5n1-elephant-seals",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Circumpolar spread of avian influenza H5N1 to southern Indian Ocean islands",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-64297-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-64297-y"
+    },
+    {
+      "@id": "src:fl-greenland-mosquito-virome-kangerlussuaq",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic analysis of mosquitoes from Kangerlussuaq, Greenland reveals a unique virome",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41598-025-01086-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-025-01086-z"
+    },
+    {
+      "@id": "src:fl-isfjorden-warming-co2-microcosms",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Warming and CO2 Enhance Arctic Heterotrophic Microbial Activity",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.3389/fmicb.2019.00494",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2019.00494"
+    },
+    {
+      "@id": "src:fl-james-ross-island-skua-h5n1-2024",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Confirmation of highly pathogenic avian influenza H5N1 in skuas, Antarctica 2024",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3389/fvets.2024.1423404",
+      "schema:sameAs": "https://doi.org/10.3389/fvets.2024.1423404"
+    },
+    {
+      "@id": "src:fl-kongsfjorden-ncldv-plankton-covariance",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Covariance of Marine Nucleocytoplasmic Large DNA Viruses with Eukaryotic Plankton Communities in the Sub-Arctic Kongsfjorden Ecosystem: A Metagenomic Analysis of Marine Microbial Ecosystems",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3390/microorganisms11010169",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms11010169"
+    },
+    {
+      "@id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Effects of environmental variation and spatial distance on Bacteria, Archaea and viruses in sub-polar and arctic waters",
+      "schema:datePublished": 2013,
+      "schema:identifier": "10.1038/ismej.2013.56",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2013.56"
+    },
+    {
+      "@id": "src:fl-modern-fossil-pithovirus-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Comparison of a Modern and FossilPithovirusReveals Its Genetic Conservation and Evolution",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1093/gbe/evw153",
+      "schema:sameAs": "https://doi.org/10.1093/gbe/evw153"
+    },
+    {
+      "@id": "src:fl-penguin-island-h11n2-phylogeography",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Influenza A(H11N2) Virus Detection in Fecal Samples from Adélie ( Pygoscelis adeliae ) and Chinstrap ( Pygoscelis antarcticus ) Penguins, Penguin Island, Antarctica",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/spectrum.01427-22",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.01427-22"
+    },
+    {
+      "@id": "src:fl-phage-antibiotic-resistance-genes-antarctic",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antibiotic Resistance Genes in Phage Particles from Antarctic and Mediterranean Seawater Ecosystems",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3390/microorganisms8091293",
+      "schema:sameAs": "https://doi.org/10.3390/microorganisms8091293"
+    },
+    {
+      "@id": "src:fl-phocine-distemper-north-pacific-sea-ice",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Viral emergence in marine mammals in the North Pacific may be linked to Arctic sea ice reduction",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1038/s41598-019-51699-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-019-51699-4"
+    },
+    {
+      "@id": "src:fl-siberian-kamchatkan-permafrost-lactamases",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic survey of the microbiome of ancient Siberian permafrost and modern Kamchatkan cryosols",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1093/femsml/uqac003",
+      "schema:sameAs": "https://doi.org/10.1093/femsml/uqac003"
+    },
+    {
+      "@id": "src:fl-snowy-sheathbill-fecal-virome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Scavengers as Prospective Sentinels of Viral Diversity: the Snowy Sheathbill Virome as a Potential Tool for Monitoring Virus Circulation, Lessons from Two Antarctic Expeditions",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1128/spectrum.03302-22",
+      "schema:sameAs": "https://doi.org/10.1128/spectrum.03302-22"
+    },
+    {
+      "@id": "src:fl-south-georgia-elephant-seal-hpaiv-decline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Highly Pathogenic Avian Influenza Viruses (HPAIV) Associated with Major Southern Elephant Seal Decline at South Georgia",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s42003-025-09014-7",
+      "schema:sameAs": "https://doi.org/10.1038/s42003-025-09014-7"
+    },
+    {
+      "@id": "src:fl-south-georgia-first-h5n1-detection",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Detection and spread of high pathogenicity avian influenza virus H5N1 in the Antarctic Region",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-51490-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-51490-8"
+    },
+    {
+      "@id": "src:fl-south-polar-skua-siadenovirus",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Full genome analysis of a novel adenovirus from the South Polar skua (Catharacta maccormicki) in Antarctica",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1016/j.virol.2011.10.008",
+      "schema:sameAs": "https://doi.org/10.1016/j.virol.2011.10.008"
+    },
+    {
+      "@id": "src:fl-svalbard-jan-mayen-hpaiv-introductions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Multiple introductions of highly pathogenic avian influenza viruses into the High Arctic: Svalbard and Jan Mayen, 2022–2025",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1099/jgv.0.002305",
+      "schema:sameAs": "https://doi.org/10.1099/jgv.0.002305"
+    },
+    {
+      "@id": "src:fl-svalbard-white-whale-pathogen-exposure",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pathogen Exposure in White Whales (Delphinapterus leucas) in Svalbard, Norway",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/pathogens12010058",
+      "schema:sameAs": "https://doi.org/10.3390/pathogens12010058"
+    },
+    {
+      "@id": "src:fl-wap-temperate-virus-seasonal-switch",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal time bombs: dominant temperate viruses affect Southern Ocean microbial dynamics",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ismej.2015.125",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2015.125"
+    },
+    {
+      "@id": "src:fl-weddell-seal-anelloviruses-recombination",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diverse and highly recombinant anelloviruses associated with Weddell seals in Antarctica",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.1093/ve/vex017",
+      "schema:sameAs": "https://doi.org/10.1093/ve/vex017"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -22857,6 +23125,941 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-storfjordrenna-seep-carbonate-chronology"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ace-lake-light-cycle-seasonality-light-and-temperature-explain-seasonality",
+      "@type": "pkg:Claim",
+      "schema:text": "Day length (P = 0.001), sunlight hours (P = 0.002) and air temperature (P = 0.001) were significant explanatory variables for the seasonal structure of the lake community; photosynthetically active radiation at 5 m was over four orders of magnitude lower in winter (0.03 μE m−2 s−1 under 1.2 m of ice) than in summer.",
+      "pkg:subject": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ace-lake-light-cycle-seasonality-chlorobium-summer-interface",
+      "@type": "pkg:Claim",
+      "schema:text": "The largest seasonal changes in alpha diversity occurred at the interface, where the Chlorobium population dominated in summer and declined significantly in winter and spring.",
+      "pkg:subject": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ace-lake-light-cycle-seasonality-viral-abundance-by-depth",
+      "@type": "pkg:Claim",
+      "schema:text": "Viral abundance varied mainly with depth and was highest in the upper, photic zone, where its peak relative abundance reached 46%.",
+      "pkg:subject": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ace-lake-light-cycle-seasonality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-polynya-phytoplankton-viral-lysis-all-populations-lysed",
+      "@type": "pkg:Claim",
+      "schema:text": "Viral lysis and grazing were measured for 13 of 16 phytoplankton populations and all of them showed viral lysis, at rates comparable to published values for Antarctic and non-Antarctic seas.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-polynya-phytoplankton-viral-lysis-lysis-equals-grazing-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Expressed as cellular carbon, viral lysis was as important a loss factor as grazing, averaging 0.6 µg C L−1 d−1 for each, although the median carbon grazed was significantly higher than the median carbon lysed; a few large lysis events can strongly affect carbon flow.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:viral-lysis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-endolith-virome-catalog-viral-catalog-novelty",
+      "@type": "pkg:Claim",
+      "schema:text": "The viral catalog held 14,796 sequences (76 complete, 341 high-quality, 1,539 medium-quality, 12,840 low-quality) including 2,695 prophages, and only 1.8% (41 of 2,286) of the viral clusters included reference sequences, which the authors read as highly diverse, novel phage populations.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-endolith-virome-catalog"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-endolith-virome-catalog"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-influenza-persistence-reassortment-h11-lineage-persists",
+      "@type": "pkg:Claim",
+      "schema:text": "An H11 virus from a snowy sheathbill in 2014 was more than 99% identical in its HA, MP and NS segments to the H11N2 viruses found in Adélie penguins in 2013, indicating that this highly divergent lineage persisted locally.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-influenza-persistence-reassortment-h5n5-reassortant-introduced",
+      "@type": "pkg:Claim",
+      "schema:text": "A novel H5N5 virus isolated from a chinstrap penguin in 2015 carried seven gene segments from North American avian lineages and an N5 segment from Eurasian lineages, consistent with a recent introduction rather than local persistence.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-influenza-persistence-reassortment-low-rna-high-antibody",
+      "@type": "pkg:Claim",
+      "schema:text": "Influenza RNA was found in only 10 of 1,089 samples (0.9%) across 2013–2015, yet 17.9% of chinstrap penguin sera (55 of 307) carried nucleoprotein antibodies.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-influenza-persistence-reassortment"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-penguin-tick-rna-viromes-penguin-bird-viruses",
+      "@type": "pkg:Claim",
+      "schema:text": "Three penguin species carried 13 likely bird-associated RNA virus species from families including Astroviridae, Caliciviridae, Paramyxoviridae, Picornaviridae and Orthomyxoviridae; the influenza A virus found in chinstraps was an H5N5 identical to one reported earlier.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-penguin-tick-rna-viromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-penguin-tick-rna-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-penguin-tick-rna-viromes-tick-nairovirus",
+      "@type": "pkg:Claim",
+      "schema:text": "Ixodes uriae ticks from the nesting sites carried nine viral species; the most abundant was a variant of Taggert virus, a nairovirus previously found in penguin ticks on subantarctic Macquarie Island.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-penguin-tick-rna-viromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seabird-colony"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-penguin-tick-rna-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-seabird-hpaiv-survey-2023-24-suspected-cases-beagle-island",
+      "@type": "pkg:Claim",
+      "schema:text": "Of 115 individuals sampled, nine were RT-PCR suspected for H5 HPAIV (eight Adélie penguins and one Antarctic cormorant), almost all at Beagle Island near the Danger Islands at the northern tip of the Antarctic Peninsula; the other 64 samples from the western Bellingshausen Sea, Amundsen Sea and Ross Sea had no suspected cases.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-seabird-hpaiv-survey-2023-24"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-seabird-hpaiv-survey-2023-24"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-micromonas-polaris-viruses-mpov-characteristics-host-range",
+      "@type": "pkg:Claim",
+      "schema:text": "The four Arctic viruses had particles of about 119–121 nm; MpoV-45T, 46T and 47T had genomes of 191 ± 3 kb, and MpoV-44T had the broadest host range, the only one infecting four Micromonas strains that grow at 8, 15 or 20 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-micromonas-polaris-viruses"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:micromonas-polaris"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-micromonas-polaris-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-micromonas-polaris-viruses-burst-size-falls-in-cold",
+      "@type": "pkg:Claim",
+      "schema:text": "For MpoV-45T infecting host TX-01, the latent period stayed at 16–24 h across 0.5, 2.5, 3.5 and 7 °C, whereas burst size differed significantly between temperatures and declined at lower temperatures, by 15% at 2.5 °C and 28% at 0.5 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-micromonas-polaris-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-micromonas-polaris-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-wildlife-california-serogroup-viruses-seroprevalence-by-species",
+      "@type": "pkg:Claim",
+      "schema:text": "Mean seroprevalence was 63% in caribou (95% CI 58–67%, n = 517), 4% in Arctic foxes (95% CI 2–7%, n = 297) and 12% in red foxes (95% CI 6–21%, n = 77); caribou were most often exposed, likely to Jamestown Canyon virus, with seroprevalence above 80% in the Northwest Territories and Nunavut.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-wildlife-california-serogroup-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-wildlife-california-serogroup-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-wildlife-california-serogroup-viruses-polar-bear-seroprevalence",
+      "@type": "pkg:Claim",
+      "schema:text": "Seroprevalence in polar bears was 28% (95% CI 24–33%, n = 377), adult females were 2.6 times (95% CI 1.6–4.2) more likely than adult males to be seropositive, and bears sampled repeatedly (3 in 1995–1998, 2 in 2015–2017) had positive titers that fell below the assay threshold at later sampling.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-wildlife-california-serogroup-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:polar-bear"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-wildlife-california-serogroup-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-autumn-bacteria-viruses-abundances-and-vbr",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial abundance ranged from 2.20 to 10.68 × 10^5 cells mL−1 (mean 4.97 × 10^5) and viral abundance from 0.86 to 14.98 × 10^6 particles mL−1 (mean 6.10 × 10^6), giving a virus-to-bacterium ratio of 1–28 (mean 11).",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-autumn-bacteria-viruses-virus-bacteria-correlation",
+      "@type": "pkg:Claim",
+      "schema:text": "Viral abundance was positively correlated with bacterial abundance and biomass, and the surface and intermediate layers held significantly higher values than other layers.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-autumn-bacteria-viruses-rda-nitrate-temperature",
+      "@type": "pkg:Claim",
+      "schema:text": "The first two redundancy-analysis axes explained 48.0% and 12.7% of the variability in the microbial parameters, and the first axis was positively correlated with nitrate and negatively with water temperature and oxygen.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:nitrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-autumn-bacteria-viruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-brazil-antarctica-giant-virus-isolates-antarctic-mimivirus-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Four of seven Antarctic samples (57%) yielded giant viruses with mimivirus-like particles of about 750 nm, the first giant amoebal viruses isolated in Antarctica; across all samples, 64 of 68 isolates were mimiviruses.",
+      "pkg:subject": {
+        "@id": "src:fl-brazil-antarctica-giant-virus-isolates"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-brazil-antarctica-giant-virus-isolates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-crozet-kerguelen-h5n1-elephant-seals-carcass-positivity",
+      "@type": "pkg:Claim",
+      "schema:text": "qRT-PCR detected H5N1 in 91% (65 of 71) of carcasses tested across the two island groups, including 88% (32 of 36) of southern elephant seals on Crozet and 100% (10 of 10) on Kerguelen.",
+      "pkg:subject": {
+        "@id": "src:fl-crozet-kerguelen-h5n1-elephant-seals"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-crozet-kerguelen-h5n1-elephant-seals"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-crozet-kerguelen-h5n1-elephant-seals-b32-genotype-and-ha-markers",
+      "@type": "pkg:Claim",
+      "schema:text": "All sequenced viruses were clade 2.3.4.4b genotype B3.2, as mostly detected in South America and south polar areas, and carried haemagglutinin substitutions S133A, S154N and T156A that earlier work linked to stronger binding to human-type receptors.",
+      "pkg:subject": {
+        "@id": "src:fl-crozet-kerguelen-h5n1-elephant-seals"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-crozet-kerguelen-h5n1-elephant-seals"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-mosquito-virome-kangerlussuaq-aedes-impiger-dominant",
+      "@type": "pkg:Claim",
+      "schema:text": "Most mosquitoes collected in 2022 were identified as Aedes impiger, with COI identities above 99% to published A. impiger and A. nigripes sequences, whereas earlier surveys in western Greenland had suggested that A. nigripes was the only species present.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-mosquito-virome-kangerlussuaq"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-mosquito-virome-kangerlussuaq"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-mosquito-virome-kangerlussuaq-novel-rna-virus-sequences",
+      "@type": "pkg:Claim",
+      "schema:text": "Virus reads mapped to many families of single-stranded and double-stranded RNA viruses and retroviruses, with the highest share of virus reads in both mosquito species in unassigned-genus Totiviridae, Chrysoviridae and Flaviviridae; phylogenetic analysis identified two novel flavi-like sequences (35% polyprotein similarity to the nearest published one), two novel orthomyxo-like sequences, and two novel phasiviruses and two novel phasmaviruses.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-mosquito-virome-kangerlussuaq"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-mosquito-virome-kangerlussuaq"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-isfjorden-warming-co2-microcosms-bacterial-production-warming-pco2",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial production increased through the experiment in all treatments and was highest at 10 °C, and it rose significantly with pCO2 at 6 and 10 °C, with a steeper slope at 10 °C; grazing rates tended to increase at 6 and 10 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-isfjorden-warming-co2-microcosms"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-isfjorden-warming-co2-microcosms"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-isfjorden-warming-co2-microcosms-lysogeny-favored-over-lysis",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that the effects of pCO2 and temperature on bacterial production are additive and that the increase in bacterial production enhanced lysogeny more than viral lysis, which would alter carbon fluxes in the microbial food web.",
+      "pkg:subject": {
+        "@id": "src:fl-isfjorden-warming-co2-microcosms"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-isfjorden-warming-co2-microcosms"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-james-ross-island-skua-h5n1-2024-dead-skuas-positive",
+      "@type": "pkg:Claim",
+      "schema:text": "Five dead skuas found near Mendel Base on James Ross Island were sampled, and all deceased skuas tested positive for clade 2.3.4.4 H5N1 with threshold-cycle values of 13–20.7, indicating high viral loads.",
+      "pkg:subject": {
+        "@id": "src:fl-james-ross-island-skua-h5n1-2024"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-james-ross-island-skua-h5n1-2024"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-james-ross-island-skua-h5n1-2024-chinstrap-carcasses-negative",
+      "@type": "pkg:Claim",
+      "schema:text": "In late February 2024, 15 chinstrap penguin carcasses observed at Elephant's Beach all tested negative for highly pathogenic avian influenza.",
+      "pkg:subject": {
+        "@id": "src:fl-james-ross-island-skua-h5n1-2024"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-james-ross-island-skua-h5n1-2024"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kongsfjorden-ncldv-plankton-covariance-april-ncldv-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "The April NCLDV group comprised Mimiviridae (31.8%), Poxviridae (25.1%), Phycodnaviridae (14.7%), Pandoraviridae (13.1%) and Iridoviridae (7.4%), and the most abundant virus was vOTU #075 (Mimivirus terra2) at a relative abundance of 7.11%.",
+      "pkg:subject": {
+        "@id": "src:fl-kongsfjorden-ncldv-plankton-covariance"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kongsfjorden-ncldv-plankton-covariance"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kongsfjorden-ncldv-plankton-covariance-ncldv-plankton-correlations",
+      "@type": "pkg:Claim",
+      "schema:text": "Forty-eight common NCLDV–eukaryotic plankton lineage pairs showed strong positive correlations (r > 0.5, p < 0.05), and NCLDV lineages correlated significantly with the known host group Dinophyceae (r = 0.65, p = 0.01).",
+      "pkg:subject": {
+        "@id": "src:fl-kongsfjorden-ncldv-plankton-covariance"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:nucleocytoviricota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kongsfjorden-ncldv-plankton-covariance"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-labrador-baffin-archipelago-prokaryote-virus-communities-unexplained-variation-rises-north",
+      "@type": "pkg:Claim",
+      "schema:text": "The fraction of variation in bacterial, archaeal and viral community composition left unexplained by the measured factors tended to increase from the Labrador Sea to Baffin Bay and the Arctic Archipelago, while environmental variables explained a significant fraction of bacterial community variation in each area and overall.",
+      "pkg:subject": {
+        "@id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:community-assembly"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-labrador-baffin-archipelago-prokaryote-virus-communities-virus-links-to-prokaryotes",
+      "@type": "pkg:Claim",
+      "schema:text": "Partial Mantel tests that corrected for environmental variation and for spatial distance linked changes in viral community composition significantly to bacterial and archaeal community composition, including in the Labrador Sea.",
+      "pkg:subject": {
+        "@id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-modern-fossil-pithovirus-comparison-shared-gene-content",
+      "@type": "pkg:Claim",
+      "schema:text": "The modern P. massiliensis genome assembled into one major scaffold of 683 kbp with a G + C content of 35%, similar to P. sibericum, and orthologous genes reached about 93.5% of the P. sibericum genome content.",
+      "pkg:subject": {
+        "@id": "src:fl-modern-fossil-pithovirus-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:pithoviridae"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-modern-fossil-pithovirus-comparison"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-modern-fossil-pithovirus-comparison-low-dnds-conservation",
+      "@type": "pkg:Claim",
+      "schema:text": "Divergence between the two strains was calibrated against the 30,000-year-old permafrost, and the mean dN/dS for Pithovirus was 0.11 (SD 0.1), which the authors read as strong genetic conservation.",
+      "pkg:subject": {
+        "@id": "src:fl-modern-fossil-pithovirus-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-evolution"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-modern-fossil-pithovirus-comparison"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-penguin-island-h11n2-phylogeography-penguin-island-positives",
+      "@type": "pkg:Claim",
+      "schema:text": "Five of seven fecal samples from Penguin Island were positive for avian influenza virus (threshold cycle values 25.9–39.2), four from the environment of a chinstrap penguin colony; this is the first detection of H11N2 on Penguin Island.",
+      "pkg:subject": {
+        "@id": "src:fl-penguin-island-h11n2-phylogeography"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-penguin-island-h11n2-phylogeography"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-penguin-island-h11n2-phylogeography-single-antarctic-h11n2-clade",
+      "@type": "pkg:Claim",
+      "schema:text": "All available Antarctic H11N2 viruses, from Adélie and chinstrap penguins, clustered in one highly supported clade in all eight gene segments (posterior probability 1.0), and seven of the eight segments showed a significant association between elapsed time and molecular divergence.",
+      "pkg:subject": {
+        "@id": "src:fl-penguin-island-h11n2-phylogeography"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-penguin-island-h11n2-phylogeography"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-phage-antibiotic-resistance-genes-antarctic-args-more-often-detected-in-antarctic",
+      "@type": "pkg:Claim",
+      "schema:text": "Resistance genes were detected in the phage DNA fraction of both Mediterranean and Antarctic seawater; for the five genes studied in both, 25–60% fewer samples were positive in the Mediterranean than in the Antarctic, and blaCTX-M-1 was found in 45% of Mediterranean but 80% of Antarctic samples.",
+      "pkg:subject": {
+        "@id": "src:fl-phage-antibiotic-resistance-genes-antarctic"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-phage-antibiotic-resistance-genes-antarctic"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-phage-antibiotic-resistance-genes-antarctic-induced-particles-carry-args",
+      "@type": "pkg:Claim",
+      "schema:text": "Induced Antarctic bacterial communities released phage particles carrying blaTEM in 100% of the lysates and particles carrying blaCTX-M-1 in 75%.",
+      "pkg:subject": {
+        "@id": "src:fl-phage-antibiotic-resistance-genes-antarctic"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-phage-antibiotic-resistance-genes-antarctic"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-phocine-distemper-north-pacific-sea-ice-open-water-route-associated-with-pdv",
+      "@type": "pkg:Claim",
+      "schema:text": "An open-water route through Arctic sea ice along the northern Russian coast after a year of closed ice was significantly associated with animals testing seropositive or PCR-positive for PDV, and following the reduced ice extent of August 2002 serology and PCR showed widespread PDV exposure and infection in Steller sea lions from 2003.",
+      "pkg:subject": {
+        "@id": "src:fl-phocine-distemper-north-pacific-sea-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-phocine-distemper-north-pacific-sea-ice"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-phocine-distemper-north-pacific-sea-ice-sea-lion-pcr-2004",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2004, 21 of 171 tested Steller sea lions (12.3%) were PCR-positive for PDV in nasal swabs from live-captured animals; no PCR samples were available for 2003.",
+      "pkg:subject": {
+        "@id": "src:fl-phocine-distemper-north-pacific-sea-ice"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-phocine-distemper-north-pacific-sea-ice"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-siberian-kamchatkan-permafrost-lactamases-lactamase-copy-numbers",
+      "@type": "pkg:Claim",
+      "schema:text": "After normalization by 120 single-copy genes, about 87% of sampled bacteria on average carried one β-lactamase gene copy, with normalized copy numbers ranging from 0.39 per bacterium (sample N, confidence interval 0.22–0.55) to 1.75 (sample K, confidence interval 1.54–1.97).",
+      "pkg:subject": {
+        "@id": "src:fl-siberian-kamchatkan-permafrost-lactamases"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-siberian-kamchatkan-permafrost-lactamases"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-siberian-kamchatkan-permafrost-lactamases-viruses-small-fraction",
+      "@type": "pkg:Claim",
+      "schema:text": "By lowest-common-ancestor assignment, viruses represented only 0.4% of the global coverage of all samples, which led the authors to re-analyse the datasets with VirSorter.",
+      "pkg:subject": {
+        "@id": "src:fl-siberian-kamchatkan-permafrost-lactamases"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-siberian-kamchatkan-permafrost-lactamases"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-snowy-sheathbill-fecal-virome-nelson-island-pcr-positives",
+      "@type": "pkg:Claim",
+      "schema:text": "During ECA57 on Nelson Island in 2020, eight samples were positive for coronavirus and eight for paramyxovirus, and all of the paramyxovirus-positive samples were positive for avulavirus 18 by RT-PCR.",
+      "pkg:subject": {
+        "@id": "src:fl-snowy-sheathbill-fecal-virome"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-snowy-sheathbill-fecal-virome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-snowy-sheathbill-fecal-virome-sheathbill-virome-families",
+      "@type": "pkg:Claim",
+      "schema:text": "The sheathbill fecal library gave 971 viral contigs of 200–8,500 nt, 142 matching known viruses, spanning 17 viral families and four groups of unclassified viruses and enriched in Ackermannviridae, Caliciviridae, Parvoviridae, Myoviridae, Nimaviridae and Picornaviridae.",
+      "pkg:subject": {
+        "@id": "src:fl-snowy-sheathbill-fecal-virome"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "realm:viruses"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-snowy-sheathbill-fecal-virome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-georgia-elephant-seal-hpaiv-decline-female-counts-fall-in-2024",
+      "@type": "pkg:Claim",
+      "schema:text": "Counts of females ashore fell by an average of 47% (SD 14.2%) between 2022 and 2024, and the 2024 numbers were 33.7% (SD 2.3%) below the 1958–2022 long-term average; peak counts in 2024 were 4,373 females at St Andrews Bay and 1,154 at Hound Bay.",
+      "pkg:subject": {
+        "@id": "src:fl-south-georgia-elephant-seal-hpaiv-decline"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-georgia-elephant-seal-hpaiv-decline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-georgia-first-h5n1-detection-first-antarctic-detection",
+      "@type": "pkg:Claim",
+      "schema:text": "Clade 2.3.4.4b H5N1 was first detected in the Antarctic region in swabs from brown skuas found dead on Bird Island, South Georgia, on 8 October 2023, followed by positives in kelp gulls, a South Georgia shag and an Antarctic tern, and by clinical disease consistent with infection in southern elephant seal and Antarctic fur seal colonies at Jason Harbour in early December.",
+      "pkg:subject": {
+        "@id": "src:fl-south-georgia-first-h5n1-detection"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-georgia-first-h5n1-detection"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-georgia-first-h5n1-detection-b32-genotype-identity",
+      "@type": "pkg:Claim",
+      "schema:text": "Genomes from South Georgia and the Falkland Islands shared 99.86–100% nucleotide identity across all eight segments and belonged to genotype B3.2, the genotype that spread from North to South America from early 2022.",
+      "pkg:subject": {
+        "@id": "src:fl-south-georgia-first-h5n1-detection"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-georgia-first-h5n1-detection"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-polar-skua-siadenovirus-siadenovirus-in-skuas",
+      "@type": "pkg:Claim",
+      "schema:text": "Adenovirus sequences were recovered from six of nine skuas; the complete 26,340-bp genome encodes 24 genes and falls in the genus Siadenovirus, with 68–75% nucleotide similarity to turkey hemorrhagic enteritis virus in the polymerase, penton and hexon genes.",
+      "pkg:subject": {
+        "@id": "src:fl-south-polar-skua-siadenovirus"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-polar-skua-siadenovirus"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-jan-mayen-hpaiv-introductions-great-skua-die-off",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2022, HPAIV was detected in seven seabirds from two species on Svalbard and Jan Mayen; a one-day survey of the Hermansenøya great skua colony recorded 27 dead great skuas with no unusual mortality in co-breeding barnacle geese, common eiders or glaucous gulls, and a great skua found dead on Jan Mayen in July 2022 carried genotype EA-2021-AB (H5N1), a third H5 genotype in the High Arctic that season.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-jan-mayen-hpaiv-introductions"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:great-skua"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-jan-mayen-hpaiv-introductions"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-jan-mayen-hpaiv-introductions-multiple-lineages-in-skuas",
+      "@type": "pkg:Claim",
+      "schema:text": "HA phylogeny placed three great skua sequences with H5N5 viruses detected in gull species, while sequences from great skuas and a great black-backed gull sampled within one week in June 2023 formed a well-supported monophyletic cluster, consistent with several separate introductions.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-jan-mayen-hpaiv-introductions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-jan-mayen-hpaiv-introductions"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-white-whale-pathogen-exposure-iav-antibody-reactors",
+      "@type": "pkg:Claim",
+      "schema:text": "Two whales reacted in the influenza A antibody ELISA, with sample-to-negative ratios of 43.0% (positive) and 45.3% (doubtful), and influenza RNA was not detected in any of 25 serum samples; the authors found no evidence of exposure to morbillivirus or Toxoplasma gondii.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-white-whale-pathogen-exposure"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-white-whale-pathogen-exposure"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wap-temperate-virus-seasonal-switch-lysogeny-falls-at-bloom",
+      "@type": "pkg:Claim",
+      "schema:text": "Inducible lysogens were 5–16% of bacteria in spring but fell to 0% at bloom initiation in late December, as lytic infection rose with bacterial abundance and production.",
+      "pkg:subject": {
+        "@id": "src:fl-wap-temperate-virus-seasonal-switch"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wap-temperate-virus-seasonal-switch"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wap-temperate-virus-seasonal-switch-summer-virome-temperate",
+      "@type": "pkg:Claim",
+      "schema:text": "The summer free-virus virome shared 82% of its sequences with the induced viromes, whereas 59% of the spring free virome was absent from them, indicating that temperate viruses dominated the roughly fourfold more abundant summer assemblage.",
+      "pkg:subject": {
+        "@id": "src:fl-wap-temperate-virus-seasonal-switch"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:lysogeny"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wap-temperate-virus-seasonal-switch"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-seal-anelloviruses-recombination-diverse-recombinant-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "PCR recovered 152 anellovirus genomes of 2,105–2,212 nt, including 74 from seal faeces, 37 from nasal swabs and 34 from vaginal swabs, all sharing more than 64% pairwise identity; about 89% of TTLwV-1 sequences carried at least one recombination event against 26% of TTLwV-2 sequences.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-seal-anelloviruses-recombination"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-seal-anelloviruses-recombination"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-seal-anelloviruses-recombination-ttlwv1-prevalence",
+      "@type": "pkg:Claim",
+      "schema:text": "In 25 seals with paired swabs, 76% (19 of 25) tested positive for TTLwV-1 in at least one sample, with 64% of nasal and 72% of vaginal swabs positive; three related genomes with more than 75% identity were also recovered from South Polar skua faeces.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-seal-anelloviruses-recombination"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-seal-anelloviruses-recombination"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

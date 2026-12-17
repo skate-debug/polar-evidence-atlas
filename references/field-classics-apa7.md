@@ -333,7 +333,7 @@ Yu, Z.-C., Chen, X.-L., Shen, Q.-T., Zhao, D.-L., Tang, B.-L., Su, H.-N., Wu, Z.
 
 ## Antarctic prokaryotes / 南极原核生物
 
-231 classics, 55 foundations and 0 curated baselines.
+230 classics, 55 foundations and 1 curated baselines.
 
 Abell, G. C. J., & Bowman, J. P. (2005). Ecological and biogeographic relationships of class Flavobacteria in the Southern Ocean. *FEMS Microbiology Ecology, 51*(2), 265–277. https://doi.org/10.1016/j.femsec.2004.09.001
 
@@ -398,8 +398,6 @@ Brambilla, E., Hippe, H., Hagelstein, A., Tindall, B. J., & Stackebrandt, E. (20
 Brinkmeyer, R., Knittel, K., Jürgens, J., Weyland, H., Amann, R., & Helmke, E. (2003). Diversity and structure of bacterial communitiesin Arctic versus Antarctic packice. *Applied and Environmental Microbiology, 69*(11), 6610–6619. https://doi.org/10.1128/aem.69.11.6610-6619.2003
 
 Brown, M. V., Lauro, F. M., DeMaere, M. Z., Muir, L., Wilkins, D., Thomas, T., Riddle, M. J., Fuhrman, J. A., Andrews‐Pfannkoch, C., Hoffman, J. M., McQuaid, J. B., Allen, A., Rintoul, S. R., & Cavicchioli, R. (2012). Global biogeography of SAR11 marine bacteria. *Molecular Systems Biology, 8*(1), Article MSB201228. https://doi.org/10.1038/msb.2012.28
-
-Brum, J. R., Hurwitz, B. L., Schofield, O., Ducklow, H. W., & Sullivan, M. B. (2015). Seasonal time bombs: Dominant temperate viruses affect Southern Ocean microbial dynamics. *The ISME Journal, 10*(2), 437–449. https://doi.org/10.1038/ismej.2015.125
 
 Brunati, M., Rojas, J. L., Sponga, F., Ciciliato, I., Losi, D., Göttlich, E., de Hoog, S., Genilloud, O., & Marinelli, F. (2009). Diversity and pharmaceutical screening of fungi from benthic mats of Antarctic lakes. *Marine Genomics, 2*(1), 43–50. https://doi.org/10.1016/j.margen.2009.04.002
 
@@ -719,6 +717,8 @@ Page, A. J., Cummins, C. A., Hunt, M., Wong, V. K., Reuter, S., Holden, M. T. G.
 
 Pakulski, J. D., Coffin, R. B., Kelley, C. A., Holder, S. L., Downer, R., Aas, P., Lyons, M. M., & Jeffrey, W. H. (1996). Iron stimulation of Antarctic bacteria. *Nature, 383*(6596), 133–134. https://doi.org/10.1038/383133b0
 
+Panwar, P., Allen, M. A., Williams, T. J., Hancock, A. M., Brazendale, S., Bevington, J., Roux, S., Páez-Espino, D., Nayfach, S., Berg, M., Schulz, F., Chen, I.-M. A., Huntemann, M., Shapiro, N., Kyrpides, N. C., Woyke, T., Eloe-Fadrosh, E. A., & Cavicchioli, R. (2020). Influence of the polar light cycle on seasonal dynamics of an Antarctic lake microbial community. *Microbiome, 8*(1), Article 116. https://doi.org/10.1186/s40168-020-00889-8 [Curated baseline]
+
 Papaleo, M. C., Fondi, M., Maida, I., Perrin, E., Lo Giudice, A., Michaud, L., Mangano, S., Bartolucci, G., Romoli, R., & Fani, R. (2012). Sponge-associated microbial Antarctic communities exhibiting antimicrobial activity against Burkholderia cepacia complex bacteria. *Biotechnology Advances, 30*(1), 272–293. https://doi.org/10.1016/j.biotechadv.2011.06.011
 
 Parks, D. H., Rinke, C., Chuvochina, M., Chaumeil, P.-A., Woodcroft, B. J., Evans, P. N., Hugenholtz, P., & Tyson, G. W. (2017). Recovery of nearly 8,000 metagenome-assembled genomes substantially expands the tree of life. *Nature Microbiology, 2*(11), 1533–1542. https://doi.org/10.1038/s41564-017-0012-7 [Foundation]
@@ -909,7 +909,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic prokaryotes / 北极原核生物
 
-185 classics, 51 foundations and 0 curated baselines.
+185 classics, 51 foundations and 1 curated baselines.
 
 Adams, H. E., Crump, B. C., & Kling, G. W. (2010). Temperature controls on aquatic bacterial production and community dynamics in arctic lakes and streams. *Environmental Microbiology, 12*(5), 1319–1333. https://doi.org/10.1111/j.1462-2920.2010.02176.x
 
@@ -1338,6 +1338,8 @@ Tveit, A., Schwacke, R., Svenning, M. M., & Urich, T. (2012). Organic carbon tra
 Vallières, C., Retamal, L., Ramlal, P., Osburn, C. L., & Vincent, W. F. (2008). Bacterial production and microbial food web structure in a large arctic river and the coastal Arctic Ocean. *Journal of Marine Systems, 74*(3-4), 756–773. https://doi.org/10.1016/j.jmarsys.2007.12.002
 
 Vandieken, V., Mußmann, M., Niemann, H., & Jørgensen, B. B. (2006). Desulfuromonas svalbardensis sp. nov. and Desulfuromusa ferrireducens sp. nov., psychrophilic, Fe(III)-reducing bacteria isolated from Arctic sediments, Svalbard. *International Journal of Systematic and Evolutionary Microbiology, 56*(5), 1133–1139. https://doi.org/10.1099/ijs.0.63639-0
+
+Vaqué, D., Lara, E., Arrieta, J. M., Holding, J., Sà, E. L., Hendriks, I. E., Coello-Camba, A., Alvarez, M., Agustí, S., Wassmann, P. F., & Duarte, C. M. (2019). Warming and CO2 enhance Arctic heterotrophic microbial activity. *Frontiers in Microbiology, 10*, Article 494. https://doi.org/10.3389/fmicb.2019.00494 [Curated baseline]
 
 Vincent, W. F. (2010). Microbial ecosystem responses to rapid climate change in the Arctic. *The ISME Journal, 4*(9), 1087–1090. https://doi.org/10.1038/ismej.2010.108
 

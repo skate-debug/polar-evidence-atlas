@@ -1,14 +1,14 @@
 # Field full-text review / 领域全文核查
 
-Discovery cutoff: 2026-11-26; latest field review: 2026-12-09. 16,608 unique DOI records including later editorial supplements; 754 atlas profiles. 269 papers received full-text profiles through this workflow, supporting 329 located claims. An older atlas profile is not necessarily full-text reviewed.
+Discovery cutoff: 2026-11-26; latest field review: 2026-12-16. 16,608 unique DOI records including later editorial supplements; 783 atlas profiles. 298 papers received full-text profiles through this workflow, supporting 384 located claims. An older atlas profile is not necessarily full-text reviewed.
 
 提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。旧档案不会因关联检索记录而自动升级；候选记录及已获取全文均不自动算作已核查。
 
 | DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |
 |---|---:|
-| Linked atlas profile / 已关联图谱档案 | 754 |
-| Journal record awaiting source review / 期刊记录待原文核查 | 14,113 |
-| Out of scope / 超出范围 | 1 |
+| Linked atlas profile / 已关联图谱档案 | 783 |
+| Journal record awaiting source review / 期刊记录待原文核查 | 14,082 |
+| Out of scope / 超出范围 | 3 |
 | Full text not obtained / 未取得全文 | 4 |
 | Non-journal record awaiting type/scope review / 非期刊记录待类型或范围核查 | 332 |
 | Preprint awaiting version review / 预印本待版本核查 | 1,401 |
@@ -16,11 +16,11 @@ Discovery cutoff: 2026-11-26; latest field review: 2026-12-09. 16,608 unique DOI
 
 | Field / 领域 | Verified in this workflow / 本流程已核查 |
 |---|---:|
-| Antarctic viruses / 南极病毒 | 16 |
-| Arctic viruses / 北极病毒 | 15 |
-| Antarctic prokaryotes / 南极原核生物 | 53 |
-| Arctic prokaryotes / 北极原核生物 | 39 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 79 |
+| Antarctic viruses / 南极病毒 | 33 |
+| Arctic viruses / 北极病毒 | 27 |
+| Antarctic prokaryotes / 南极原核生物 | 54 |
+| Arctic prokaryotes / 北极原核生物 | 43 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 82 |
 | Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 76 |
 | South China Sea cold seeps / 南海冷泉 | 47 |
 | Cold seeps across regions / 全球冷泉比较 | 39 |
@@ -1565,6 +1565,43 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 Data / 数据: PRJEB57442
 
+### Influence of the polar light cycle on seasonal dynamics of an Antarctic lake microbial community
+
+极地光周期对南极湖泊微生物群落季节动态的影响
+
+Panwar, P., Allen, M. A., Williams, T. J., Hancock, A. M., Brazendale, S., Bevington, J., Roux, S., Páez-Espino, D., Nayfach, S., Berg, M., Schulz, F., Chen, I.-M. A., Huntemann, M., Shapiro, N., Kyrpides, N. C., Woyke, T., Eloe-Fadrosh, E. A., & Cavicchioli, R. (2020). Influence of the polar light cycle on seasonal dynamics of an Antarctic lake microbial community. *Microbiome, 8*(1), Article 116. https://doi.org/10.1186/s40168-020-00889-8
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-ace-lake-light-cycle-seasonality) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7416419/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic prokaryotes / 南极原核生物; Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Ace Lake, a stratified lake in the Vestfold Hills, East Antarctica: 120 metagenomes from three filter size fractions across the upper oxic zone, the interface and the lower anoxic zone.
+
+东南极 Vestfold Hills 的 Ace 湖（分层湖泊）：来自上部有氧带、界面和下部缺氧带、三个滤膜粒径级分的 120 个宏基因组。
+
+**Sampling / 采样**: Time series from 2006 to 2015; the 2013–2015 sampling has eight time points covering a full Antarctic seasonal cycle.
+
+时间序列覆盖 2006—2015 年；2013—2015 年采样含 8 个时间点，覆盖完整的南极季节周期。
+
+**Methods / 方法**: Sequenced and annotated metagenomes from each depth zone and filter fraction, then tested community composition against day length, sunlight hours and air temperature.
+
+对各深度带与滤膜级分的宏基因组测序并注释，再检验群落组成与日长、日照时数和气温的关系。
+
+**Cite for / 引用用途**: Cite for a decade-long Antarctic lake metagenomic record showing seasonal restructuring tied to day length, light and temperature, including summer dominance of Chlorobium at the oxic–anoxic interface and depth-structured viral abundance.
+
+可引用于说明一个长达十年的南极湖泊宏基因组记录显示群落季节性重组与日长、光照和温度相关，包括夏季界面处绿菌属占优及病毒丰度的深度结构。
+
+**Limits / 局限**: One lake, and the seasonal contrasts rest on eight time points in a single year. The statistics show association with light and temperature, not mechanism, and metagenomic relative abundances do not give absolute cell or virus numbers.
+
+仅一个湖泊，季节对比仅基于单一年份的 8 个时间点；统计结果显示的是与光照和温度的关联而非机制，且宏基因组相对丰度不能给出绝对的细胞或病毒数量。
+
+- **reported**: Day length (P = 0.001), sunlight hours (P = 0.002) and air temperature (P = 0.001) were significant explanatory variables for the seasonal structure of the lake community; photosynthetically active radiation at 5 m was over four orders of magnitude lower in winter (0.03 μE m−2 s−1 under 1.2 m of ice) than in summer. (Results: "Overview of seasonal and depth variation of taxa and function" and "The importance of sunlight".)
+  日长（P = 0.001）、日照时数（P = 0.002）和气温（P = 0.001）是解释湖泊群落季节结构的显著变量；5 米深处的光合有效辐射冬季（1.2 米冰层下为 0.03 μE m−2 s−1）比夏季低四个数量级以上。（结果："Overview of seasonal and depth variation of taxa and function" 与 "The importance of sunlight"。）
+- **reported**: The largest seasonal changes in alpha diversity occurred at the interface, where the Chlorobium population dominated in summer and declined significantly in winter and spring. (Results: "Overview of seasonal and depth variation of taxa and function"; Fig. 3.)
+  α 多样性的最大季节变化出现在界面层，夏季绿菌属（Chlorobium）种群占优，冬春季显著下降。（结果："Overview of seasonal and depth variation of taxa and function"；图 3。）
+- **reported**: Viral abundance varied mainly with depth and was highest in the upper, photic zone, where its peak relative abundance reached 46%. (Results: "The influence of viruses"; Fig. 7.)
+  病毒丰度主要随深度变化，在上部透光带最高，其相对丰度峰值达 46%。（结果："The influence of viruses"；图 7。）
+
 ### Bacteriophages in Antarctic subglacial lakes reveal novel biodiversity and biogeochemical potential
 
 南极冰下湖噬菌体的多样性及生物地球化学潜力
@@ -1740,6 +1777,107 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes; P
 - **reported**: The study recovered 60 viral sequence units longer than 3 kb from its combined air and rain collections. Relative diversity at the two sites did not show a simple site contrast across collection types. (Methods §§2.1, 2.3–2.4; Results §3.1, Figures 2–3.)
   空气与雨水样品共获得 60 个长于 3 kb 的病毒序列单元。跨采样类型比较时，两站的相对多样性没有呈现单一的站位差异。（方法第 2.1、2.3—2.4 节；结果第 3.1 节，图 2—3。）
 
+### Circumpolar spread of avian influenza H5N1 to southern Indian Ocean islands
+
+禽流感 H5N1 环极地扩散至南印度洋岛屿
+
+Clessin, A., Briand, F.-X., Tornos, J., Lejeune, M., De Pasquale, C., Fischer, R., Souchaud, F., Hirchaud, E., Hong, S. L., Bralet, T., Guinet, C., McMahon, C. R., Grasland, B., Baele, G., & Boulinier, T. (2025). Circumpolar spread of avian influenza H5N1 to southern Indian Ocean islands. *Nature Communications, 16*(1), Article 8463. https://doi.org/10.1038/s41467-025-64297-y
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-crozet-kerguelen-h5n1-elephant-seals) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12479825/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Southern elephant seals, king penguins and other seabirds on Possession Island (Crozet) and Kerguelen in the southern Indian Ocean, plus archived adult elephant-seal plasma from Kerguelen.
+
+南印度洋克罗泽群岛波塞申岛与凯尔盖朗群岛的南象海豹、王企鹅及其他海鸟，另有凯尔盖朗成年南象海豹的存档血浆。
+
+**Sampling / 采样**: Abnormal mortality of elephant-seal pups was first noticed in the third week of October 2024 on Possession Island; carcasses were then sampled on Crozet and Kerguelen.
+
+2024 年 10 月第三周在波塞申岛首次发现南象海豹幼仔异常死亡；随后对克罗泽与凯尔盖朗的尸体采样。
+
+**Methods / 方法**: Brain-swab antigen tests and qRT-PCR on carcasses, whole-genome sequencing of 25 samples, phylogenetic placement, a scan of haemagglutinin markers, and competitive ELISA on plasma collected before 2024.
+
+对尸体进行脑拭子抗原检测和 qRT-PCR，对 25 份样品做全基因组测序、系统发育定位和血凝素标志位点分析，并用竞争 ELISA 检测 2024 年前采集的血浆。
+
+**Cite for / 引用用途**: Cite for H5N1 clade 2.3.4.4b mortality in southern elephant seals and seabirds on Crozet and Kerguelen in 2024, and for the viruses' B3.2 genotype shared with South American and south polar detections.
+
+可引用于 2024 年克罗泽与凯尔盖朗南象海豹和海鸟的 H5N1 2.3.4.4b 进化枝致死事件，以及这些病毒与南美和南极区域检出毒株共有的 B3.2 基因型。
+
+**Limits / 局限**: Carcass-based sampling after the outbreak began, so positivity among carcasses is not prevalence in living populations; the phylogeny has long unsampled branches, so the route and timing of arrival remain uncertain, and marker substitutions read from sequence do not establish human infection risk.
+
+采样对象为疫情开始后的尸体，因此尸体阳性率不等于活体种群的流行率；系统发育树存在长的未采样分支，传入路径和时间仍不确定；由序列读出的标志位点替换也不能确定人类感染风险。
+
+- **reported**: qRT-PCR detected H5N1 in 91% (65 of 71) of carcasses tested across the two island groups, including 88% (32 of 36) of southern elephant seals on Crozet and 100% (10 of 10) on Kerguelen. (Results: "Descriptive epidemiology"; Extended Data Table 1 and Fig. 4.)
+  qRT-PCR 在两个群岛检测的尸体中有 91%（71 份中 65 份）为 H5N1 阳性，其中克罗泽南象海豹为 88%（36 只中 32 只），凯尔盖朗为 100%（10 只中 10 只）。（结果："Descriptive epidemiology"；扩展数据表 1 与图 4。）
+- **reported**: All sequenced viruses were clade 2.3.4.4b genotype B3.2, as mostly detected in South America and south polar areas, and carried haemagglutinin substitutions S133A, S154N and T156A that earlier work linked to stronger binding to human-type receptors. (Results: "Phylogenetic analyses" and "Molecular markers".)
+  所有测序病毒均为 2.3.4.4b 进化枝 B3.2 基因型，与南美和南极区域主要检出的毒株一致，并带有 S133A、S154N、T156A 三个血凝素替换位点，既往研究显示它们可增强与人型受体的结合。（结果："Phylogenetic analyses" 与 "Molecular markers"。）
+
+### Tracking HPAIV H5 through a geographic survey of Antarctic seabird populations
+
+通过地理调查追踪南极海鸟种群中的高致病性禽流感 H5
+
+León, F., Le Bohec, C., Pizarro, E. J., Baille, L., Cristofari, R., Houstin, A., Zitterbart, D. P., Ulloa-Contreras, C., Barriga, G., Poulin, E., & Vianna, J. A. (2025). Tracking HPAIV H5 through a geographic survey of Antarctic seabird populations. *Scientific Reports, 15*(1), Article 29499. https://doi.org/10.1038/s41598-025-14651-3
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-seabird-hpaiv-survey-2023-24) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12343924/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: 115 seabirds sampled at nesting sites across the Antarctic Peninsula, Weddell Sea and West Antarctica, including the Bellingshausen, Amundsen and Ross Sea sectors.
+
+在南极半岛、威德尔海和西南极（含别林斯高晋海、阿蒙森海和罗斯海海区）的海鸟繁殖地共采样 115 只个体。
+
+**Sampling / 采样**: Surveys during December 2023 and January 2024.
+
+调查时间为 2023 年 12 月和 2024 年 1 月。
+
+**Methods / 方法**: RT-PCR screening for H5 high-pathogenicity avian influenza virus; suspected cases and randomly chosen negatives were re-run three times with a blank control in each run.
+
+对 H5 高致病性禽流感病毒进行 RT-PCR 筛查；对疑似阳性样品和随机抽取的阴性样品重复检测三次，每次均设空白对照。
+
+**Cite for / 引用用途**: Cite for suspected H5 HPAIV in Adélie penguins and an Antarctic cormorant near the northern tip of the Antarctic Peninsula in the 2023/24 summer, and for the lack of suspected cases in the 64 samples from the western Bellingshausen, Amundsen and Ross Sea sectors.
+
+可引用于 2023/24 年夏季南极半岛北端附近阿德利企鹅与南极鸬鹚中的 H5 高致病性禽流感疑似病例，以及别林斯高晋海西部、阿蒙森海和罗斯海海区 64 份样品中无疑似病例。
+
+**Limits / 局限**: Nine cases are reported as RT-PCR suspected rather than confirmed H5N1. The sample is small (115 birds) and uneven across regions, so non-detection elsewhere does not show absence.
+
+9 例仅报告为 RT-PCR 疑似，而非确诊的 H5N1；样本量小（115 只）且各区域不均衡，其他地区未检出并不代表不存在。
+
+- **reported**: Of 115 individuals sampled, nine were RT-PCR suspected for H5 HPAIV (eight Adélie penguins and one Antarctic cormorant), almost all at Beagle Island near the Danger Islands at the northern tip of the Antarctic Peninsula; the other 64 samples from the western Bellingshausen Sea, Amundsen Sea and Ross Sea had no suspected cases. (Results (suspected cases by species and region); Methods.)
+  115 只采样个体中有 9 只 RT-PCR 疑似 H5 高致病性禽流感（8 只阿德利企鹅和 1 只南极鸬鹚），几乎都在南极半岛北端 Danger 群岛附近的 Beagle 岛；别林斯高晋海西部、阿蒙森海和罗斯海的其余 64 份样品无疑似病例。（结果（按物种和区域的疑似病例）；方法。）
+
+### Highly Pathogenic Avian Influenza Viruses (HPAIV) Associated with Major Southern Elephant Seal Decline at South Georgia
+
+高致病性禽流感病毒与南乔治亚岛南象海豹的大幅减少相关
+
+Bamford, C. C. G., Fenney, N., Coleman, J., Fox-Clarke, C., Dickens, J., Fedak, M., Fretwell, P., Hückstädt, L., & Hollyman, P. (2025). Highly pathogenic avian influenza viruses (HPAIV) associated with major southern elephant seal decline at South Georgia. *Communications Biology, 8*(1), Article 1493. https://doi.org/10.1038/s42003-025-09014-7
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-south-georgia-elephant-seal-hpaiv-decline) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12615699/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒; Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Counts of female southern elephant seals ashore on the South Georgia breeding beaches, including St Andrews Bay and Hound Bay, in 2022 and 2024.
+
+南乔治亚岛繁殖海滩（含圣安德鲁斯湾和猎犬湾）2022 年与 2024 年上岸的南象海豹雌性计数。
+
+**Sampling / 采样**: Aerial surveys in 2022 and in the 2024 breeding season, with 2024 peaks counted on 21–22 October, compared with long-term counts from 1958 to 2022.
+
+2022 年和 2024 年繁殖季的航空调查，2024 年峰值计数在 10 月 21—22 日，并与 1958—2022 年的长期计数比较。
+
+**Methods / 方法**: Counted females ashore on aerial images of each beach and compared 2024 counts with 2022 counts and with the long-term average, using set comparison dates.
+
+在各海滩航空影像上统计上岸雌兽数量，并将 2024 年计数与 2022 年及长期平均值比较，采用设定的比较日期。
+
+**Cite for / 引用用途**: Cite for the size of the 2024 decline in females ashore at South Georgia, which the authors associate with highly pathogenic avian influenza.
+
+可引用于 2024 年南乔治亚岛上岸雌兽数量的下降幅度；作者将此下降与高致病性禽流感相关联。
+
+**Limits / 局限**: Only two survey years are compared, using counts of females ashore on comparison dates. The association with HPAIV in the title does not show cause from counts alone, and counts do not separate mortality from changes in breeding behaviour.
+
+仅比较两个调查年份，且为比较日期上岸雌兽的计数；标题中与高致病性禽流感的关联并不能仅凭计数证明因果，计数也无法区分死亡与繁殖行为变化。
+
+- **reported**: Counts of females ashore fell by an average of 47% (SD 14.2%) between 2022 and 2024, and the 2024 numbers were 33.7% (SD 2.3%) below the 1958–2022 long-term average; peak counts in 2024 were 4,373 females at St Andrews Bay and 1,154 at Hound Bay. (Results (comparative counts 2022 versus 2024, and against 1958–2022 averages); Fig. 1.)
+  上岸雌兽数量 2022 至 2024 年平均下降 47%（标准差 14.2%），2024 年数量比 1958—2022 年长期平均值低 33.7%（标准差 2.3%）；2024 年峰值计数在圣安德鲁斯湾为 4,373 头雌兽，猎犬湾为 1,154 头。（结果（2022 年与 2024 年及与 1958—2022 年平均值的计数比较）；图 1。）
+
 ### Temperature-induced changes in the relevance of viral lysis and microzooplankton grazing of Antarctic phytoplankton indicates future alterations in seasonal carbon flow
 
 罗瑟拉站不同夏季浮游植物裂解与摄食损失的比较
@@ -1845,6 +1983,41 @@ Tangaroa 号 TAN1810 航次，2018 年 10 月 24—29 日和 11 月 2—4 日。
 
 Data / 数据: 10.1594/PANGAEA.928087, 10.1594/PANGAEA.928088
 
+### Detection and spread of high pathogenicity avian influenza virus H5N1 in the Antarctic Region
+
+高致病性禽流感 H5N1 在南极地区的检出与传播
+
+Banyard, A. C., Bennison, A., Byrne, A. M. P., Reid, S. M., Lynton-Jenkins, J. G., Mollett, B., De Silva, D., Peers-Dent, J., Finlayson, K., Hall, R., Blockley, F., Blyth, M., Falchieri, M., Fowler, Z., Fitzcharles, E. M., Brown, I. H., & James, J. (2024). Detection and spread of high pathogenicity avian influenza virus H5N1 in the Antarctic region. *Nature Communications, 15*(1), Article 7433. https://doi.org/10.1038/s41467-024-51490-8
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-south-georgia-first-h5n1-detection) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11372179/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Dead and sick birds and mammals at Bird Island and other South Georgia sites in the Antarctic region, and carcasses on the Falkland Islands in the sub-Antarctic.
+
+南极区域南乔治亚岛 Bird 岛等地以及亚南极福克兰群岛的死亡与患病鸟类和哺乳动物。
+
+**Sampling / 采样**: First detections from brown skuas on 8 October 2023, with further positives through 6 December 2023, when an Antarctic tern tested positive.
+
+2023 年 10 月 8 日首次在棕贼鸥中检出，此后持续有阳性样品，至 12 月 6 日一只南极燕鸥检测阳性。
+
+**Methods / 方法**: Swabbed dead and sick animals for RT-PCR, attempted virus isolation from positives, and sequenced whole genomes for maximum-likelihood phylogenies against global clade 2.3.4.4b genomes.
+
+对死亡与患病动物拭子做 RT-PCR，对阳性样品尝试分离病毒，并测定全基因组，与全球 2.3.4.4b 进化枝基因组构建最大似然系统发育树。
+
+**Cite for / 引用用途**: Cite for the first detection of clade 2.3.4.4b H5N1 in the Antarctic region (South Georgia, October 2023), the species affected in the following weeks, and the virus's B3.2 genotype.
+
+可引用于南极区域（南乔治亚岛，2023 年 10 月）首次检出 2.3.4.4b 进化枝 H5N1、此后数周受影响的物种，以及该病毒的 B3.2 基因型。
+
+**Limits / 局限**: Opportunistic sampling of dead and sick animals, so counts reflect where observers were and not population prevalence; mammal cases were identified by clinical signs and PCR, and no viable virus was recovered from the mammal samples.
+
+对死亡与患病动物的机会性采样，因此计数反映观察者所在位置而非种群流行率；哺乳动物病例依据临床表现和 PCR 判定，且未能从哺乳动物样品中回收活病毒。
+
+- **reported**: Clade 2.3.4.4b H5N1 was first detected in the Antarctic region in swabs from brown skuas found dead on Bird Island, South Georgia, on 8 October 2023, followed by positives in kelp gulls, a South Georgia shag and an Antarctic tern, and by clinical disease consistent with infection in southern elephant seal and Antarctic fur seal colonies at Jason Harbour in early December. (Results: "Case description and virus detection"; Table 1 and Supplementary Table S1.)
+  2023 年 10 月 8 日，在南乔治亚岛 Bird 岛发现死亡的棕贼鸥拭子中首次于南极区域检出 2.3.4.4b 进化枝 H5N1，随后在黑背鸥、南乔治亚鸬鹚和南极燕鸥中检出阳性，12 月初 Jason 港的南象海豹和南极毛皮海狮种群出现与感染相符的临床疾病。（结果："Case description and virus detection"；表 1 与补充表 S1。）
+- **reported**: Genomes from South Georgia and the Falkland Islands shared 99.86–100% nucleotide identity across all eight segments and belonged to genotype B3.2, the genotype that spread from North to South America from early 2022. (Results: "Genomic and phylogenetic analysis"; Supplementary Fig. 1 and Table S3.)
+  南乔治亚岛和福克兰群岛的基因组八个片段的核苷酸一致性均为 99.86%—100%，属于 B3.2 基因型，该基因型自 2022 年初起由北美传入南美。（结果："Genomic and phylogenetic analysis"；补充图 1 与表 S3。）
+
 ### Adaptation strategies of giant viruses to low-temperature marine ecosystems
 
 巨病毒在低温海洋生态系统中的适应特征
@@ -1915,6 +2088,41 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes; P
 - **reported**: Viral gene-sharing cluster profiles were comparatively consistent within replicate lake-water samples but much more variable among individual Fryxell mats. (Methods, Sample collection and sequencing; Results, MDV Lake planktonic and microbial mat viral diversity; Figure 1.)
   同一湖水的重复样品病毒基因共享簇组成较一致，而 Fryxell 各微生物席之间变异较大。（方法：采样与测序；结果：湖泊水体及微生物席病毒多样性；图 1。）
 
+### Confirmation of highly pathogenic avian influenza H5N1 in skuas, Antarctica 2024
+
+2024 年南极贼鸥中高致病性禽流感 H5N1 的确认
+
+Bennett-Laso, B., Berazay, B., Muñoz, G., Ariyama, N., Enciso, N., Braun, C., Krüger, L., Barták, M., González-Aravena, M., & Neira, V. (2024). Confirmation of highly pathogenic avian influenza H5N1 in skuas, Antarctica 2024. *Frontiers in Veterinary Science, 11*, Article 1423404. https://doi.org/10.3389/fvets.2024.1423404
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-james-ross-island-skua-h5n1-2024) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11660801/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Regular surveillance of penguins, flying seabirds and marine mammals around Fildes Peninsula, King George Island, plus an investigation of dead skuas near Mendel Base on James Ross Island.
+
+乔治王岛菲尔德斯半岛周边企鹅、飞行海鸟和海洋哺乳动物的常规监测，以及对詹姆斯罗斯岛孟德尔基地附近死亡贼鸥的调查。
+
+**Sampling / 采样**: Surveillance expeditions from 16 December 2023 to 23 March 2024; the James Ross Island report arrived on 28 February 2024.
+
+监测考察自 2023 年 12 月 16 日至 2024 年 3 月 23 日；詹姆斯罗斯岛的报告于 2024 年 2 月 28 日收到。
+
+**Methods / 方法**: Collected swabs from live, freshly dead and carcass animals, processed them within 24 h at Professor Julio Escudero Base, and subtyped and pathotyped positives by RT-PCR using NVSL protocols.
+
+采集活体、新鲜死亡及尸体动物的拭子，24 小时内在 Julio Escudero 教授基地处理，并按 NVSL 方案对阳性样品做 RT-PCR 亚型和致病型鉴定。
+
+**Cite for / 引用用途**: Cite for confirmation of clade 2.3.4.4 H5N1 in dead skuas on James Ross Island in February–March 2024 and for negative results in chinstrap penguin carcasses at Elephant's Beach.
+
+可引用于 2024 年 2—3 月詹姆斯罗斯岛死亡贼鸥中确认 2.3.4.4 进化枝 H5N1，以及象岛海滩帽带企鹅尸体检测为阴性。
+
+**Limits / 局限**: A handful of carcasses and opportunistic sampling, so the results show detection in specific birds and not prevalence; viral load does not establish cause of death, and negative penguin carcasses do not show absence from penguins.
+
+仅有少量尸体且为机会性采样，结果只说明特定个体中的检出而非流行率；病毒载量不能确定死因，企鹅尸体阴性也不代表企鹅中不存在。
+
+- **reported**: Five dead skuas found near Mendel Base on James Ross Island were sampled, and all deceased skuas tested positive for clade 2.3.4.4 H5N1 with threshold-cycle values of 13–20.7, indicating high viral loads. (Introduction and Results: "Unexpected mortality case at James Ross Island".)
+  在詹姆斯罗斯岛孟德尔基地附近发现并采样了 5 只死亡贼鸥，所有死亡贼鸥的 2.3.4.4 进化枝 H5N1 检测均为阳性，阈值循环数 13—20.7，表明病毒载量很高。（引言与结果："Unexpected mortality case at James Ross Island"。）
+- **reported**: In late February 2024, 15 chinstrap penguin carcasses observed at Elephant's Beach all tested negative for highly pathogenic avian influenza. (Results (Elephant's Beach carcasses).)
+  2024 年 2 月下旬，在象岛海滩发现的 15 具帽带企鹅尸体检测高致病性禽流感均为阴性。（结果（象岛海滩的尸体）。）
+
 ### Giant Virus Infection Signatures Are Modulated by Euphotic Zone Depth Strata and Iron Regimes of the Subantarctic Southern Ocean
 
 亚南极南大洋活跃转录的巨型病毒
@@ -1949,6 +2157,76 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes; P
 
 - **inferred**: The survey detected 100 unique, transcriptionally active giant-virus genomes, contributing 0.0005–0.0335% of total reads. Half of these genomes had more than 50% of their genes detected, and four had more than 80%. (Results, Detection of the active giant virus community, Figure S4.)
   调查检出 100 个独特且转录活跃的巨型病毒基因组，占总读数的 0.0005–0.0335%。其中一半的基因组有超过 50% 的基因被检出，四个超过 80%。（结果：活跃巨型病毒群落的检出，补图 S4。）
+
+### Scavengers as Prospective Sentinels of Viral Diversity: the Snowy Sheathbill Virome as a Potential Tool for Monitoring Virus Circulation, Lessons from Two Antarctic Expeditions
+
+以食腐鸟类作为病毒多样性的潜在哨兵：白鞘嘴鸥病毒组
+
+Zamora, G., Aguilar Pierlé, S., Loncopan, J., Araos, L., Verdugo, F., Rojas-Fuentes, C., Krüger, L., Gaggero, A., & Barriga, G. P. (2023). Scavengers as prospective sentinels of viral diversity: The snowy sheathbill virome as a potential tool for monitoring virus circulation, lessons from two Antarctic expeditions. *Microbiology Spectrum, 11*(3), Article e03302-22. https://doi.org/10.1128/spectrum.03302-22
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-snowy-sheathbill-fecal-virome) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10269608/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Environmental and cloacal samples from Antarctic birds collected on Chilean Antarctic Expeditions ECA57 (2020, including Nelson Island) and ECA58, plus a metagenomic library from six snowy sheathbill fecal samples.
+
+智利南极考察 ECA57（2020 年，含纳尔逊岛）和 ECA58 期间采集的南极鸟类环境样品与泄殖腔样品，以及来自 6 份白鞘嘴鸥粪便样品的宏基因组文库。
+
+**Sampling / 采样**: In 2020, 124 direct environmental samples of Antarctic avifauna were collected; ECA58 added 105 samples, including fecal droppings from snowy sheathbills.
+
+2020 年共采集 124 份南极鸟类直接环境样品；ECA58 又采集 105 份样品，其中包括白鞘嘴鸥粪便。
+
+**Methods / 方法**: Screened samples by targeted RT-PCR for coronaviruses and paramyxoviruses, then purified virus particles from six sheathbill fecal samples and sequenced them for contig assembly and family-level annotation.
+
+用靶向 RT-PCR 筛查冠状病毒和副黏病毒，并从 6 份白鞘嘴鸥粪便中纯化病毒颗粒，测序后进行重叠群组装和科水平注释。
+
+**Cite for / 引用用途**: Cite for the range of viral families recovered from snowy sheathbill feces and for coronavirus- and paramyxovirus-positive samples from Nelson Island in 2020.
+
+可引用于白鞘嘴鸥粪便中检出的病毒科范围，以及 2020 年纳尔逊岛的冠状病毒和副黏病毒阳性样品。
+
+**Limits / 局限**: One library from six fecal samples, and only 142 of 971 contigs matched known viruses. Sequences in the feces of a scavenging bird can reflect its diet as well as infections it carries, and RT-PCR positives do not show disease.
+
+仅有一个来自 6 份粪便样品的文库，且 971 条重叠群中只有 142 条匹配已知病毒；食腐鸟类粪便中的序列既可能来自感染，也可能来自其食物，RT-PCR 阳性也不说明发病。
+
+- **reported**: During ECA57 on Nelson Island in 2020, eight samples were positive for coronavirus and eight for paramyxovirus, and all of the paramyxovirus-positive samples were positive for avulavirus 18 by RT-PCR. (Results: "Surveillance for avian viruses previously detected in Antarctica"; Fig. 2 and Table 1.)
+  2020 年 ECA57 期间纳尔逊岛有 8 份样品冠状病毒阳性、8 份副黏病毒阳性，且所有副黏病毒阳性样品经 RT-PCR 均为禽副黏病毒 18 型（avulavirus 18）阳性。（结果："Surveillance for avian viruses previously detected in Antarctica"；图 2 与表 1。）
+- **reported**: The sheathbill fecal library gave 971 viral contigs of 200–8,500 nt, 142 matching known viruses, spanning 17 viral families and four groups of unclassified viruses and enriched in Ackermannviridae, Caliciviridae, Parvoviridae, Myoviridae, Nimaviridae and Picornaviridae. (Results: "Diversity and composition of the snowy sheathbill virome"; Figs. 3–4.)
+  白鞘嘴鸥粪便文库得到 971 条 200–8,500 nt 的病毒重叠群，其中 142 条匹配已知病毒，涵盖 17 个病毒科和 4 类未分类病毒，并以 Ackermannviridae、Caliciviridae、Parvoviridae、Myoviridae、Nimaviridae 和 Picornaviridae 为主。（结果："Diversity and composition of the snowy sheathbill virome"；图 3–4。）
+
+### Highly diverse and unknown viruses may enhance Antarctic endoliths’ adaptability
+
+高度多样且未知的病毒可能增强南极岩内微生物的适应能力
+
+Ettinger, C. L., Saunders, M., Selbmann, L., Delgado-Baquerizo, M., Donati, C., Albanese, D., Roux, S., Tringe, S., Pennacchio, C., del Rio, T. G., Stajich, J. E., & Coleine, C. (2023). Highly diverse and unknown viruses may enhance Antarctic endoliths’ adaptability. *Microbiome, 11*(1), Article 103. https://doi.org/10.1186/s40168-023-01554-6
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-endolith-virome-catalog) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10165816/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes; Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: 191 rocks colonized by endolithic communities from 38 Antarctic sites, including the Antarctic Peninsula and the McMurdo Dry Valleys; sandstone (141), granite (43), quartz (5) and basalt or dolerite (2).
+
+来自 38 个南极站点、含南极半岛与麦克默多干谷的 191 块岩内群落岩石：砂岩 141 块、花岗岩 43 块、石英 5 块、玄武岩或辉绿岩 2 块。
+
+**Sampling / 采样**: The dataset combines 191 metagenomes, of which 100 were assembled in an earlier study and the rest were generated here; it is not a single sampling campaign.
+
+数据集合并了 191 个宏基因组，其中 100 个已在先前研究中组装、其余为本研究生成，并非单次采样活动。
+
+**Methods / 方法**: Assembled the metagenomes, identified and quality-graded viral sequences, clustered them at 95% similarity into viral operational taxonomic units and into viral clusters against reference genomes, and predicted hosts.
+
+组装宏基因组，识别病毒序列并分级评定质量，按 95% 相似度聚类为病毒操作分类单元，并与参考基因组一起聚类为病毒类群，同时预测宿主。
+
+**Cite for / 引用用途**: Cite for the scale of the viral catalog from Antarctic rock communities and for the very low share of viral clusters with reference genomes.
+
+可引用于南极岩石群落病毒目录的规模，以及含参考基因组的病毒类群占比极低。
+
+**Limits / 局限**: Most of the 14,796 viral sequences are low-quality fragments, only 76 are complete, and novelty is measured against reference databases, so it shows database gaps and not necessarily distinct biology; host links are computational predictions.
+
+14,796 条病毒序列大多为低质量片段，仅 76 条完整；新颖性以参考数据库为基准，反映的是数据库空缺而不一定是独特的生物学；宿主联系为计算预测。
+
+- **inferred**: The viral catalog held 14,796 sequences (76 complete, 341 high-quality, 1,539 medium-quality, 12,840 low-quality) including 2,695 prophages, and only 1.8% (41 of 2,286) of the viral clusters included reference sequences, which the authors read as highly diverse, novel phage populations. (Results and discussion; Table S2.)
+  病毒目录含 14,796 条序列（完整 76 条、高质量 341 条、中等质量 1,539 条、低质量 12,840 条），其中 2,695 条为原噬菌体；仅 1.8%（2,286 个病毒类群中的 41 个）含参考序列，作者据此认为岩石群落含高度多样且新颖的噬菌体种群。（结果与讨论；表 S2。）
 
 ### Virus-Host Interactions and Genetic Diversity of Antarctic Sea Ice Bacteriophages
 
@@ -1987,6 +2265,78 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes; P
 
 Data / 数据: MW805361, MW805362, MW805363, MW805364
 
+### Influenza A(H11N2) Virus Detection in Fecal Samples from Adélie ( Pygoscelis adeliae ) and Chinstrap ( Pygoscelis antarcticus ) Penguins, Penguin Island, Antarctica
+
+阿德利企鹅和帽带企鹅粪便中甲型流感 H11N2 病毒的检出（南极企鹅岛）
+
+Ogrzewalska, M., Couto Motta, F., Resende, P. C., Fumian, T., Fonseca da Mendonça, A. C., Appolinario Reis, L., Lima Brandao, M., Chame, M., Arantes Gomes, I. L., & Mendonca Siqueira, M. (2022). Influenza a(H11N2) virus detection in fecal samples from adélie ( *Pygoscelis adeliae* ) and chinstrap ( *Pygoscelis antarcticus* ) penguins, penguin island, Antarctica. *Microbiology Spectrum, 10*(5), Article e01427-22. https://doi.org/10.1128/spectrum.01427-22
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-penguin-island-h11n2-phylogeography) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9603087/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: 95 avian fecal samples from eight localities in the South Shetland Islands near the Antarctic Peninsula, including Comandante Ferraz Station, Potter Peninsula, Ardley Island and Penguin Island, which supplied seven samples.
+
+南极半岛附近南设得兰群岛八个地点的 95 份鸟类粪便样品，含费拉兹司令站、波特半岛、阿德利岛和企鹅岛（企鹅岛提供 7 份）。
+
+**Sampling / 采样**: Fecal samples collected in November and in January–February of the 2019–2020 breeding season during two field expeditions.
+
+粪便样品采集于 2019—2020 繁殖季的 11 月以及 1—2 月，来自两次野外考察。
+
+**Methods / 方法**: Screened feces by RT-PCR for influenza A virus, sequenced whole or partial genomes from positives, and ran Bayesian phylogeographic and molecular-clock analyses of all eight H11N2 segments.
+
+用 RT-PCR 筛查粪便中的甲型流感病毒，对阳性样品测定完整或部分基因组，并对 H11N2 的八个片段做贝叶斯系统地理与分子钟分析。
+
+**Cite for / 引用用途**: Cite for the detection of H11N2 influenza A virus in penguin feces on Penguin Island and for the single, well-supported Antarctic H11N2 clade across all eight segments.
+
+可引用于企鹅岛企鹅粪便中检出 H11N2 甲型流感病毒，以及所有南极 H11N2 在八个片段上形成单一且支持度高的分支。
+
+**Limits / 局限**: Only seven samples came from Penguin Island and four whole or partial genomes were obtained; fecal RNA detection does not show active infection or transmission, and molecular-clock estimates are limited by few Antarctic sequences.
+
+企鹅岛仅 7 份样品，仅获得 4 个完整或部分基因组；粪便 RNA 检出并不说明活动性感染或传播；分子钟估计受南极序列数量少的限制。
+
+- **reported**: Five of seven fecal samples from Penguin Island were positive for avian influenza virus (threshold cycle values 25.9–39.2), four from the environment of a chinstrap penguin colony; this is the first detection of H11N2 on Penguin Island. (Results and discussion (Penguin Island detections).)
+  企鹅岛 7 份粪便样品中有 5 份禽流感病毒阳性（阈值循环数 25.9—39.2），其中 4 份来自帽带企鹅繁殖地环境；这是企鹅岛首次检出 H11N2。（结果与讨论（企鹅岛检出情况）。）
+- **inferred**: All available Antarctic H11N2 viruses, from Adélie and chinstrap penguins, clustered in one highly supported clade in all eight gene segments (posterior probability 1.0), and seven of the eight segments showed a significant association between elapsed time and molecular divergence. (Results and discussion (phylogeographic analysis and temporal structure).)
+  所有已有的南极 H11N2 病毒（来自阿德利企鹅和帽带企鹅）在八个基因片段上均聚为一个高度支持的分支（后验概率 1.0），八个片段中有七个显示时间与分子分化之间存在显著关联。（结果与讨论（系统地理分析与时间结构）。）
+
+### Ecological Importance of Viral Lysis as a Loss Factor of Phytoplankton in the Amundsen Sea
+
+病毒裂解作为阿蒙森海浮游植物损失因子的生态重要性
+
+Eich, C., Biggs, T. E. G., van de Poll, W. H., van Manen, M., Tian, H.-A., Jung, J., Lee, Y., Middag, R., & Brussaard, C. P. D. (2022). Ecological importance of viral lysis as a loss factor of phytoplankton in the Amundsen Sea. *Microorganisms, 10*(10), Article 1967. https://doi.org/10.3390/microorganisms10101967
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-amundsen-polynya-phytoplankton-viral-lysis) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9608467/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒; Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Nine stations near the Dotson and West Getz ice shelves in the Amundsen Sea, inside and outside the Amundsen Sea Polynya, sampled from the icebreaker RV Araon.
+
+阿蒙森海 Dotson 冰架和西盖茨冰架附近的 9 个站位，分别位于阿蒙森海冰间湖内外，由破冰船 Araon 号采样。
+
+**Sampling / 采样**: Stations 31–57 sampled from 18 January to 2 February 2018.
+
+站位 31–57 采样于 2018 年 1 月 18 日至 2 月 2 日。
+
+**Methods / 方法**: Dilution series with 30 kDa and 0.45 µm filtrates separated viral lysis from grazing for individual phytoplankton populations over 24 h; losses were converted to carbon.
+
+用 30 kDa 与 0.45 µm 滤液稀释系列在 24 小时内区分各浮游植物类群的病毒裂解与摄食损失，并换算为碳损失。
+
+**Cite for / 引用用途**: Cite for measured viral lysis of Southern Ocean phytoplankton populations and for viral lysis rivalling grazing as a carbon loss in polynya waters.
+
+可引用于南大洋浮游植物类群病毒裂解的实测值，以及冰间湖水体中病毒裂解的碳损失可与摄食相当。
+
+**Limits / 局限**: Nine stations in a single summer, with 24 h incubations that can over- or underestimate lysis (reinfection within 12 h, or lysis after 24 h). Lysis and grazing were measured for only 13 of 16 populations, and the median grazed carbon exceeded the median lysed carbon.
+
+仅为单个夏季的 9 个站位；24 小时培养可能高估（12 小时内再感染）或低估（24 小时后才裂解）裂解率；16 个类群中仅 13 个测得裂解与摄食，且摄食碳的中位数高于裂解碳的中位数。
+
+- **reported**: Viral lysis and grazing were measured for 13 of 16 phytoplankton populations and all of them showed viral lysis, at rates comparable to published values for Antarctic and non-Antarctic seas. (Results: "Phytoplankton Mortality Rates"; Table 5.)
+  16 个浮游植物类群中有 13 个同时测得病毒裂解与摄食，所有类群均有病毒裂解，速率与已发表的南极及非南极海域数值相当。（结果："Phytoplankton Mortality Rates"；表 5。）
+- **reported**: Expressed as cellular carbon, viral lysis was as important a loss factor as grazing, averaging 0.6 µg C L−1 d−1 for each, although the median carbon grazed was significantly higher than the median carbon lysed; a few large lysis events can strongly affect carbon flow. (Results: "Phytoplankton Carbon Loss".)
+  以细胞碳计，病毒裂解与摄食同为重要的损失因子，二者平均均为 0.6 µg C L−1 d−1，但摄食碳的中位数显著高于裂解碳的中位数；少数大规模裂解事件即可显著影响碳流。（结果："Phytoplankton Carbon Loss"。）
+
 ### Viral lysis modifies seasonal phytoplankton dynamics and carbon flow in the Southern Ocean
 
 罗瑟拉时序站浮游植物粒径与病毒损失测定
@@ -2021,6 +2371,146 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes
 
 - **reported**: Phytoplankton of 20 µm or smaller contributed 70% (±22%, n = 13) of total chlorophyll a over the season, and 77% (±16%, n = 11) from late December to the end of the season. (Results, Specific phytoplankton viral lysis rates, Figure S4.)
   全季节中，20 微米及更小的浮游植物贡献总叶绿素 a 的 70%（±22%，n = 13）；12 月下旬至季末为 77%（±16%，n = 11）。（结果：特定浮游植物的病毒裂解速率，补图 S4。）
+
+### Sustained RNA virome diversity in Antarctic penguins and their ticks
+
+南极企鹅及其蜱虫体内持续存在的 RNA 病毒组多样性
+
+Wille, M., Harvey, E., Shi, M., Gonzalez-Acuña, D., Holmes, E. C., & Hurt, A. C. (2020). Sustained RNA virome diversity in Antarctic penguins and their ticks. *The ISME Journal, 14*(7), 1768–1782. https://doi.org/10.1038/s41396-020-0643-1
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-penguin-tick-rna-viromes) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7305176/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Cloacal swabs from gentoo, chinstrap and Adélie penguins and Ixodes uriae ticks at colonies on Kopaitik Island, Paradise Bay and King George Island, Antarctic Peninsula.
+
+南极半岛 Kopaitik 岛、天堂湾和乔治王岛繁殖地的巴布亚企鹅、帽带企鹅和阿德利企鹅泄殖腔拭子，以及 Ixodes uriae 蜱虫。
+
+**Sampling / 采样**: Gentoo, chinstrap and Adélie penguins were sampled in the 2014, 2015 and 2016 seasons respectively.
+
+巴布亚企鹅、帽带企鹅和阿德利企鹅分别采样于 2014、2015 和 2016 年度。
+
+**Methods / 方法**: Pooled swab and tick RNA libraries were sequenced, assembled and screened against nucleotide and protein databases; viruses were split into likely bird- and tick-associated groups by phylogeny.
+
+将拭子与蜱虫 RNA 混合建库测序、组装，并与核酸及蛋白数据库比对；依据系统发育将病毒划分为可能的鸟类相关与蜱虫相关类群。
+
+**Cite for / 引用用途**: Cite for the breadth of RNA viruses in Antarctic Peninsula penguins and their ticks, countering the view that penguins face little pathogen exposure.
+
+可引用于说明南极半岛企鹅及其蜱虫携带多样的 RNA 病毒，这一结果不支持企鹅病原暴露较少的观点。
+
+**Limits / 局限**: Pooled libraries from few individuals per species and site, each species in a single season; read counts give relative abundance only, and host assignment of most viruses is inferred from phylogeny.
+
+每个物种和站点仅有少量个体的混合文库，且各物种只采样一个季节；读段数只代表相对丰度，大多数病毒的宿主归属依据系统发育推断。
+
+- **reported**: Three penguin species carried 13 likely bird-associated RNA virus species from families including Astroviridae, Caliciviridae, Paramyxoviridae, Picornaviridae and Orthomyxoviridae; the influenza A virus found in chinstraps was an H5N5 identical to one reported earlier. (Results: "Substantial RNA virus diversity in Antarctic penguins" and "Avian RNA viruses previously detected in penguins"; Figs. 2–3; Discussion.)
+  三种企鹅携带 13 种可能与鸟类相关的 RNA 病毒，分属星状病毒科、杯状病毒科、副黏病毒科、小 RNA 病毒科和正黏病毒科等；帽带企鹅中的甲型流感病毒为与此前报道完全一致的 H5N5。（结果："Substantial RNA virus diversity in Antarctic penguins" 与 "Avian RNA viruses previously detected in penguins"；图 2–3；讨论。）
+- **reported**: Ixodes uriae ticks from the nesting sites carried nine viral species; the most abundant was a variant of Taggert virus, a nairovirus previously found in penguin ticks on subantarctic Macquarie Island. (Results: "Tick associated viruses"; Discussion.)
+  繁殖地的 Ixodes uriae 蜱虫携带 9 种病毒，其中最丰富的是 Taggert 病毒变体；这种内罗病毒此前见于亚南极麦夸里岛企鹅蜱虫。（结果："Tick associated viruses"；讨论。）
+
+Data / 数据: SAMN09217486-87, SAMN13567271-74, SAMN13567241-44
+
+### Antibiotic Resistance Genes in Phage Particles from Antarctic and Mediterranean Seawater Ecosystems
+
+南极与地中海海水生态系统噬菌体颗粒中的抗生素耐药基因
+
+Blanco-Picazo, P., Roscales, G., Toribio-Avedillo, D., Gómez-Gómez, C., Avila, C., Ballesté, E., Muniesa, M., & Rodríguez-Rubio, L. (2020). Antibiotic resistance genes in phage particles from Antarctic and Mediterranean seawater ecosystems. *Microorganisms, 8*(9), Article 1293. https://doi.org/10.3390/microorganisms8091293
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-phage-antibiotic-resistance-genes-antarctic) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7565065/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Ten Antarctic seawater samples from sites off Livingston Island (South Shetland Islands) and the Antarctic Peninsula, compared with 20 Mediterranean seawater samples from off Barcelona; shellfish and induced Antarctic bacterial communities were also examined.
+
+来自利文斯顿岛（南设得兰群岛）和南极半岛附近站位的 10 份南极海水样品，与巴塞罗那沿海的 20 份地中海海水样品比较；另检测了贝类样品和诱导后的南极细菌群落。
+
+**Sampling / 采样**: Mediterranean samples were taken between February and October 2019; the Antarctic set is ten seawater samples plus induced bacterial communities.
+
+地中海样品采集于 2019 年 2—10 月；南极部分为 10 份海水样品及诱导后的细菌群落。
+
+**Methods / 方法**: Isolated phage particles from seawater and from induced Antarctic bacterial communities, extracted their DNA and quantified resistance genes by qPCR; also propagated phages in bacterial cultures.
+
+从海水和诱导后的南极细菌群落中分离噬菌体颗粒，提取 DNA 并用 qPCR 定量耐药基因，同时在细菌培养物中增殖噬菌体。
+
+**Cite for / 引用用途**: Cite for the detection of antibiotic resistance genes in phage particles from Antarctic seawater and their release from induced Antarctic bacterial communities.
+
+可引用于南极海水噬菌体颗粒中检出抗生素耐药基因，以及诱导后的南极细菌群落释放携带耐药基因的噬菌体颗粒。
+
+**Limits / 局限**: Ten Antarctic samples, targeted qPCR for a small panel of genes, and presence in a phage DNA fraction does not show that the particles can transfer the genes to new hosts or that the genes are expressed.
+
+南极样品仅 10 份，只用 qPCR 检测一小组基因；噬菌体 DNA 组分中检出并不说明颗粒能将基因转移给新宿主，也不说明基因被表达。
+
+- **reported**: Resistance genes were detected in the phage DNA fraction of both Mediterranean and Antarctic seawater; for the five genes studied in both, 25–60% fewer samples were positive in the Mediterranean than in the Antarctic, and blaCTX-M-1 was found in 45% of Mediterranean but 80% of Antarctic samples. (Results: "Comparison of ARGs in the Phage DNA Fraction from Mediterranean and Antarctic seawater"; Fig. 2a.)
+  地中海和南极海水的噬菌体 DNA 组分中均检出耐药基因；在两地都检测的 5 个基因中，地中海阳性样品比南极少 25%–60%，blaCTX-M-1 在地中海样品中检出率为 45%，南极为 80%。（结果："Comparison of ARGs in the Phage DNA Fraction from Mediterranean and Antarctic seawater"；图 2a。）
+- **reported**: Induced Antarctic bacterial communities released phage particles carrying blaTEM in 100% of the lysates and particles carrying blaCTX-M-1 in 75%. (Results: "ARGs in Phage Particles Induced from Antarctic Bacterial Communities"; Fig. 3.)
+  诱导后的南极细菌群落在 100% 的裂解液中释放携带 blaTEM 的噬菌体颗粒，在 75% 的裂解液中释放携带 blaCTX-M-1 的颗粒。（结果："ARGs in Phage Particles Induced from Antarctic Bacterial Communities"；图 3。）
+
+### Ubiquitous giants: a plethora of giant viruses found in Brazil and Antarctica
+
+无处不在的巨型病毒：巴西与南极分离出的大量巨型病毒
+
+Andrade, A. C. D. S. P., Arantes, T. S., Rodrigues, R. A. L., Machado, T. B., Dornas, F. P., Landell, M. F., Furst, C., Borges, L. G. A., Dutra, L. A. L., Almeida, G., Trindade, G. D. S., Bergier, I., Abrahão, W., Borges, I. A., Cortines, J. R., de Oliveira, D. B., Kroon, E. G., & Abrahão, J. S. (2018). Ubiquitous giants: A plethora of giant viruses found in brazil and Antarctica. *Virology Journal, 15*(1), Article 22. https://doi.org/10.1186/s12985-018-0930-x
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-brazil-antarctica-giant-virus-isolates) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784613/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: 976 clinical and environmental samples, mostly from Brazil, plus seven Antarctic environmental samples collected through the Brazilian Antarctic Program.
+
+976 份临床与环境样品，主要来自巴西，另有通过巴西南极计划采集的 7 份南极环境样品。
+
+**Sampling / 采样**: Samples collected between 2014 and 2017.
+
+样品采集于 2014—2017 年。
+
+**Methods / 方法**: Inoculated samples onto Acanthamoeba cultures and identified isolates by staining, specific PCR, sequencing and electron microscopy.
+
+将样品接种于棘阿米巴培养物，通过染色、特异 PCR、测序和电子显微镜鉴定分离株。
+
+**Cite for / 引用用途**: Cite for the first giant amoebal viruses isolated from Antarctica and for mimiviruses dominating culture-based giant-virus recovery.
+
+可引用于南极首次分离出的变形虫巨型病毒，以及基于培养的巨型病毒分离以拟菌病毒为主。
+
+**Limits / 局限**: Only seven Antarctic samples, so the 57% isolation rate rests on four isolates; amoebal culture recovers only viruses that infect the laboratory hosts and says nothing about natural hosts, abundance or the Antarctic habitat sampled.
+
+南极样品仅 7 份，57% 的分离率仅基于 4 个分离株；变形虫培养只能获得可感染实验宿主的病毒，无法说明自然宿主、丰度或所采样的南极生境。
+
+- **reported**: Four of seven Antarctic samples (57%) yielded giant viruses with mimivirus-like particles of about 750 nm, the first giant amoebal viruses isolated in Antarctica; across all samples, 64 of 68 isolates were mimiviruses. (Results (isolation rate by collection region; Fig. 4d and g); Discussion.)
+  7 份南极样品中有 4 份（57%）分离出颗粒约 750 nm 的拟菌病毒样巨型病毒，为南极首次分离出的变形虫巨型病毒；全部样品的 68 个分离株中有 64 个为拟菌病毒。（结果（按采集地区的分离率；图 4d 与 4g）；讨论。）
+
+### Diverse and highly recombinant anelloviruses associated with Weddell seals in Antarctica
+
+南极威德尔海豹相关的多样且高度重组的指环病毒
+
+Fahsbender, E., Burns, J. M., Kim, S., Kraberger, S., Frankfurter, G., Eilers, A. A., Shero, M. R., Beltran, R., Kirkham, A., McCorkell, R., Berngartt, R. K., Male, M. F., Ballard, G., Ainley, D. G., Breitbart, M., & Varsani, A. (2017). Diverse and highly recombinant anelloviruses associated with weddell seals in Antarctica. *Virus Evolution, 3*(1). https://doi.org/10.1093/ve/vex017
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-weddell-seal-anelloviruses-recombination) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5518176/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Weddell seals on the fast ice of McMurdo Sound in the Ross Sea: 42 faecal samples from a diet study and paired nasal and vaginal swabs from 25 adult females, plus South Polar skua faeces.
+
+罗斯海麦克默多湾陆缘冰上的威德尔海豹：来自食性研究的 42 份粪便样品、25 头成年雌兽的成对鼻拭子与阴道拭子，另有南极贼鸥粪便。
+
+**Sampling / 采样**: Swabs collected from November 2014 to February 2015.
+
+拭子采集于 2014 年 11 月至 2015 年 2 月。
+
+**Methods / 方法**: Recovered whole circular anellovirus genomes by PCR with abutting primers, cloning and sequencing, then compared genomes by pairwise identity and tested them for recombination.
+
+用背靠背引物 PCR、克隆和测序获得完整的环状指环病毒基因组，再比较基因组两两相似度并检验重组。
+
+**Cite for / 引用用途**: Cite for a diverse, frequently recombining anellovirus group in Antarctic Weddell seals and for its high detection rate in paired nasal and vaginal swabs.
+
+可引用于南极威德尔海豹中多样且频繁重组的指环病毒类群，及其在成对鼻拭子和阴道拭子中的高检出率。
+
+**Limits / 局限**: One colony area and one season of opportunistic sampling; detection in swabs and feces does not show infection, disease or transmission route, and prevalence rests on 25 paired-swab animals.
+
+仅一个繁殖区域、一个季节的机会性采样；拭子和粪便中检出并不说明感染、致病或传播途径；流行率仅基于 25 头成对拭子个体。
+
+- **reported**: PCR recovered 152 anellovirus genomes of 2,105–2,212 nt, including 74 from seal faeces, 37 from nasal swabs and 34 from vaginal swabs, all sharing more than 64% pairwise identity; about 89% of TTLwV-1 sequences carried at least one recombination event against 26% of TTLwV-2 sequences. (Results: "Anellovirus identification and genome characterization" and "Evidence of recombination"; Figs. 1 and 5.)
+  PCR 获得 152 个 2,105–2,212 nt 的指环病毒基因组，其中粪便 74 个、鼻拭子 37 个、阴道拭子 34 个，两两相似度均高于 64%；约 89% 的 TTLwV-1 序列至少有一次重组事件，TTLwV-2 为 26%。（结果："Anellovirus identification and genome characterization" 与 "Evidence of recombination"；图 1 与图 5。）
+- **reported**: In 25 seals with paired swabs, 76% (19 of 25) tested positive for TTLwV-1 in at least one sample, with 64% of nasal and 72% of vaginal swabs positive; three related genomes with more than 75% identity were also recovered from South Polar skua faeces. (Results: "Prevalence of TTLwV in Weddell seals" and "TTLwV-1 identification in South Polar skua faeces".)
+  在 25 头有成对拭子的海豹中，76%（25 头中 19 头）至少一份样品 TTLwV-1 阳性，其中鼻拭子阳性率 64%、阴道拭子 72%；另从南极贼鸥粪便中获得 3 个相似度超过 75% 的相关基因组。（结果："Prevalence of TTLwV in Weddell seals" 与 "TTLwV-1 identification in South Polar skua faeces"。）
 
 ### Environmental drivers of viral community composition in Antarctic soils identified by viromics
 
@@ -2058,6 +2548,115 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes
   三个 pH 6.0—6.7、海拔 156—220 米的低海拔站点形成高多样性类群，而海拔 763 与 1017 米的中等多样性站点单独聚类；第一约束轴解释样品间差异的 65.2%。（结果："南极土壤病毒群落的非生物驱动因素"；图 7 与附加文件 1 表 S3。）
 - **reported**: Taxon-assigned sequences from the associated host microbiome were about 79% bacterial, 21% eukaryotic and 0.05% archaeal, with archaeal and eukaryotic signatures more abundant at the three high-diversity sites. (Results: "Host microbiome diversity"; Additional file 1: Table S4.)
   相关宿主微生物组中可分类序列约 79% 为细菌、21% 为真核生物、0.05% 为古菌，其中三个高多样性站点的古菌与真核信号较多。（结果："宿主微生物组多样性"；附加文件 1 表 S4。）
+
+### Seasonal time bombs: dominant temperate viruses affect Southern Ocean microbial dynamics
+
+季节性“定时炸弹”：优势温和病毒影响南大洋微生物动态
+
+Brum, J. R., Hurwitz, B. L., Schofield, O., Ducklow, H. W., & Sullivan, M. B. (2016). Seasonal time bombs: Dominant temperate viruses affect Southern Ocean microbial dynamics. *The ISME Journal, 10*(2), 437–449. https://doi.org/10.1038/ismej.2015.125
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-wap-temperate-virus-seasonal-switch) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4737935/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes
+
+**Scope / 范围**: Surface seawater at Palmer LTER Station B (64.8°S, 64.1°W), a coastal site on the western Antarctic Peninsula, compared with lower-latitude Pacific Ocean viromes.
+
+西南极半岛沿岸 Palmer 长期生态研究计划 B 站（64.8°S，64.1°W）的表层海水，并与低纬度太平洋病毒组比较。
+
+**Sampling / 采样**: Sampled twice weekly from 8 November 2010 to 31 January 2011, after sea-ice melt; viromes from 18 November 2010 and 29 January 2011.
+
+2010 年 11 月 8 日至 2011 年 1 月 31 日（海冰融化之后）每周采样两次；病毒组样品取自 2010 年 11 月 18 日和 2011 年 1 月 29 日。
+
+**Methods / 方法**: Tracked lysogeny by mitomycin C induction and lytic infection against bacterial abundance and production, and compared free and induced dsDNA viromes by shared-sequence analysis.
+
+以丝裂霉素 C 诱导测定溶原比例，将其与裂解性感染、细菌丰度及生产力的变化对照，并用共享序列分析比较游离与诱导的双链 DNA 病毒组。
+
+**Cite for / 引用用途**: Cite for a seasonal switch from lysogeny to lytic replication as bacterial production rises in coastal Antarctic waters, and for temperate viruses dominating the summer dsDNA virome.
+
+可引用于说明南极沿岸水体中病毒随细菌生产力升高由溶原转向裂解复制，以及夏季双链 DNA 病毒组以温和病毒为主。
+
+**Limits / 局限**: One coastal station over one spring–summer, sampled after ice melt; the viromes cover only dsDNA viruses from two dates, and only 5–7% of sequences could be taxonomically annotated.
+
+仅覆盖一个沿岸站位的一个春夏季，且在海冰融化后采样；病毒组只含两个日期的双链 DNA 病毒，仅 5%–7% 的序列可做分类注释。
+
+- **reported**: Inducible lysogens were 5–16% of bacteria in spring but fell to 0% at bloom initiation in late December, as lytic infection rose with bacterial abundance and production. (Results: "Temporal changes in viral replication strategies"; Figure 1 and Table 1.)
+  春季可诱导溶原菌占细菌的 5%–16%，至 12 月下旬水华开始时降至 0%，而裂解性感染随细菌丰度和生产力上升。（结果："Temporal changes in viral replication strategies"；图 1 与表 1。）
+- **inferred**: The summer free-virus virome shared 82% of its sequences with the induced viromes, whereas 59% of the spring free virome was absent from them, indicating that temperate viruses dominated the roughly fourfold more abundant summer assemblage. (Results: "Temporal changes in viral replication strategies"; Figure 2.)
+  夏季游离病毒组 82% 的序列与诱导病毒组共有，而春季游离病毒组有 59% 的序列不见于诱导病毒组，表明数量约为春季四倍的夏季病毒群以温和病毒为主。（结果："Temporal changes in viral replication strategies"；图 2。）
+
+### Evidence for the Introduction, Reassortment, and Persistence of Diverse Influenza A Viruses in Antarctica
+
+南极多样甲型流感病毒的传入、重配与持续存在
+
+Hurt, A. C., Su, Y. C. F., Aban, M., Peck, H., Lau, H., Baas, C., Deng, Y.-M., Spirason, N., Ellström, P., Hernandez, J., Olsen, B., Barr, I. G., Vijaykrishna, D., & Gonzalez-Acuna, D. (2016). Evidence for the introduction, reassortment, and persistence of diverse influenza a viruses in Antarctica. *Journal of Virology, 90*(21), 9674–9682. https://doi.org/10.1128/jvi.01404-16
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-influenza-persistence-reassortment) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5068520/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Penguins, skuas and snowy sheathbills at five Antarctic Peninsula sites, including Kopaitik Island, Paradise Bay, Cape Shirreff (Livingston Island) and Narebski Point (King George Island).
+
+南极半岛五个地点的企鹅、贼鸥和白鞘嘴鸥，包括 Kopaitik 岛、天堂湾、利文斯顿岛 Shirreff 角和乔治王岛 Narebski 角。
+
+**Sampling / 采样**: Cloacal swabs and feces collected 28 January–9 February 2014 and 8 January–8 February 2015; chinstrap sera in 2015.
+
+泄殖腔拭子和粪便采集于 2014 年 1 月 28 日—2 月 9 日和 2015 年 1 月 8 日—2 月 8 日；帽带企鹅血清采集于 2015 年。
+
+**Methods / 方法**: Screened samples by matrix-gene RT-PCR, isolated viruses in eggs, sequenced genomes for maximum-likelihood and molecular-clock phylogenies, and tested sera for nucleoprotein antibodies.
+
+以基质基因 RT-PCR 筛查样品，用鸡胚分离病毒，测序基因组用于最大似然与分子钟系统发育，并检测血清中的核蛋白抗体。
+
+**Cite for / 引用用途**: Cite for evidence that a distinct H11 influenza lineage persisted in Antarctica across years while a new H5N5 reassortant was introduced, supporting Antarctica as an avian-influenza evolutionary sink.
+
+可引用于说明一个独特的 H11 流感谱系在南极跨年持续存在，同时传入了新的 H5N5 重配病毒，支持南极是禽流感“进化汇”的观点。
+
+**Limits / 局限**: Very few positives from two summers at a few colonies make prevalence imprecise; divergence dates depend on molecular-clock assumptions, and only partial segments were obtained for the H11 virus.
+
+两个夏季、少数繁殖地仅检出极少阳性，流行率估计不精确；分化时间依赖分子钟假设，且 H11 病毒仅获得部分基因片段。
+
+- **inferred**: An H11 virus from a snowy sheathbill in 2014 was more than 99% identical in its HA, MP and NS segments to the H11N2 viruses found in Adélie penguins in 2013, indicating that this highly divergent lineage persisted locally. (Results: "Detection of influenza viruses" and "Phylogenetic relationships and divergence dates"; Table 1.)
+  2014 年白鞘嘴鸥中的 H11 病毒在 HA、MP 和 NS 片段上与 2013 年阿德利企鹅中的 H11N2 病毒相似度超过 99%，表明这一高度分化的谱系在当地持续存在。（结果："Detection of influenza viruses" 与 "Phylogenetic relationships and divergence dates"；表 1。）
+- **inferred**: A novel H5N5 virus isolated from a chinstrap penguin in 2015 carried seven gene segments from North American avian lineages and an N5 segment from Eurasian lineages, consistent with a recent introduction rather than local persistence. (Results: "Phylogenetic relationships and divergence dates"; Fig. 1 and supplemental Figs. S5 and S7–S12.)
+  2015 年从帽带企鹅分离到的新型 H5N5 病毒有 7 个基因片段来自北美禽类谱系、N5 片段来自欧亚谱系，符合近期传入而非本地持续存在。（结果："Phylogenetic relationships and divergence dates"；图 1 与补充图 S5、S7–S12。）
+- **reported**: Influenza RNA was found in only 10 of 1,089 samples (0.9%) across 2013–2015, yet 17.9% of chinstrap penguin sera (55 of 307) carried nucleoprotein antibodies. (Results: "Detection of influenza virus antibodies"; Discussion.)
+  2013—2015 年仅 1089 份样品中的 10 份（0.9%）检出流感病毒 RNA，但帽带企鹅血清中有 17.9%（307 份中 55 份）含核蛋白抗体。（结果："Detection of influenza virus antibodies"；讨论。）
+
+### Full genome analysis of a novel adenovirus from the South Polar skua (Catharacta maccormicki) in Antarctica
+
+南极贼鸥中新型腺病毒的全基因组分析
+
+Park, Y. M., Kim, J.-H., Gu, S. H., Lee, S. Y., Lee, M.-G., Kang, Y. K., Kang, S.-H., Kim, H. J., & Song, J.-W. (2012). Full genome analysis of a novel adenovirus from the south polar skua (catharacta maccormicki) in Antarctica. *Virology, 422*(1), 144–150. https://doi.org/10.1016/j.virol.2011.10.008
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-south-polar-skua-siadenovirus) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7111983/) · 2026-12-16
+
+**Verified classification / 核实归属**: Antarctic viruses / 南极病毒
+
+**Scope / 范围**: Frozen carcasses of nine South Polar skuas collected at Lake King Sejong near King Sejong Station (62.2°S), King George Island.
+
+在乔治王岛世宗站附近世宗湖（62.2°S）采集的 9 只南极贼鸥冷冻尸体。
+
+**Sampling / 采样**: Carcasses collected between 2007 and 2009, at ambient temperatures of −5.6 to 2.1 °C.
+
+尸体采集于 2007—2009 年，采集时气温为 −5.6 至 2.1 °C。
+
+**Methods / 方法**: PCR screening of tissues, sequencing of a complete adenovirus genome from one bird and of core genes from others, and whole-genome phylogenetic analysis.
+
+对组织进行 PCR 筛查，测定一只个体的腺病毒全基因组及其他个体的核心基因，并做全基因组系统发育分析。
+
+**Cite for / 引用用途**: Cite as the first adenovirus reported from the polar regions and for siadenovirus infection in Antarctic skuas.
+
+可作为极地首次报道的腺病毒及南极贼鸥感染唐腺病毒的依据。
+
+**Limits / 局限**: Nine carcasses without visible disease from one site; PCR detection in tissues does not show disease or transmission, and only one genome was fully sequenced.
+
+仅来自一个地点、无明显病症的 9 具尸体；组织中 PCR 检出不能说明致病或传播，且仅有一个基因组完整测序。
+
+- **reported**: Adenovirus sequences were recovered from six of nine skuas; the complete 26,340-bp genome encodes 24 genes and falls in the genus Siadenovirus, with 68–75% nucleotide similarity to turkey hemorrhagic enteritis virus in the polymerase, penton and hexon genes. (Results: "Identification of SPSAdV" and "Phylogenetic analysis"; Table 2; Discussion.)
+  9 只贼鸥中有 6 只检出腺病毒序列；26,340 bp 的完整基因组编码 24 个基因，归入唐腺病毒属，其聚合酶、五邻体和六邻体基因与火鸡出血性肠炎病毒的核苷酸相似度为 68%–75%。（结果："Identification of SPSAdV" 与 "Phylogenetic analysis"；表 2；讨论。）
+
+Data / 数据: HM585353
 
 ### Stable microbial states in an unstable Arctic landscape
 
@@ -3073,6 +3672,43 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 Data / 数据: PRJNA627250, PRJNA721720
 
+### Metagenomic survey of the microbiome of ancient Siberian permafrost and modern Kamchatkan cryosols
+
+古西伯利亚永冻土与现代堪察加冻土微生物组的宏基因组调查
+
+Rigou, S., Christo-Foroux, E., Santini, S., Goncharov, A., Strauss, J., Grosse, G., Fedorov, A. N., Labadie, K., Abergel, C., & Claverie, J.-M. (2022). Metagenomic survey of the microbiome of ancient Siberian permafrost and modern kamchatkan cryosols. *microLife, 3*, Article uqac003. https://doi.org/10.1093/femsml/uqac003
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-siberian-kamchatkan-permafrost-lactamases) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10117733/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Arctic viruses / 北极病毒
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation; Arctic and Antarctic eukaryotes
+
+**Scope / 范围**: Ancient Siberian permafrost samples, including the Stanchikovsky Yar sample B from which two live viruses were previously isolated, compared with three modern surface soils from pristine cold regions in Kamchatka.
+
+古西伯利亚永冻土样品（含此前曾分离出两种活病毒的 Stanchikovsky Yar B 样品），与堪察加原始寒区的三份现代表层土壤比较。
+
+**Sampling / 采样**: Not a time series: ancient permafrost layers are compared with modern surface soils; sample details are in the paper's Table 1.
+
+并非时间序列：对古永冻土层与现代表层土壤做比较；样品详情见论文表 1。
+
+**Methods / 方法**: Extracted DNA, sequenced and assembled the metagenomes, assigned taxa by lowest common ancestor, re-screened for viruses with VirSorter, and counted β-lactamase genes normalized to 120 single-copy genes.
+
+提取 DNA 并测序组装宏基因组，用最近共同祖先法做分类归属，用 VirSorter 复筛病毒，并按 120 个单拷贝基因标准化统计 β-内酰胺酶基因。
+
+**Cite for / 引用用途**: Cite for β-lactamase gene abundance in ancient permafrost and modern cold soils, and for viruses being a very small fraction of permafrost metagenomes.
+
+可引用于古永冻土和现代寒区土壤中 β-内酰胺酶基因的丰度，以及病毒在永冻土宏基因组中占比很小。
+
+**Limits / 局限**: Samples differ widely in DNA yield and assembly, so comparisons between samples are rough; gene presence shows resistance potential, not expression or risk, and the modern soils come from Kamchatka rather than from the same Siberian sites.
+
+样品间 DNA 产量和组装结果差异很大，样品间比较较为粗略；基因存在只表示耐药潜力，不代表表达或风险；现代土壤来自堪察加而非同一西伯利亚站点。
+
+- **reported**: After normalization by 120 single-copy genes, about 87% of sampled bacteria on average carried one β-lactamase gene copy, with normalized copy numbers ranging from 0.39 per bacterium (sample N, confidence interval 0.22–0.55) to 1.75 (sample K, confidence interval 1.54–1.97). (Results: "Bacteria carrying β-lactamase genes"; Fig. 5.)
+  以 120 个单拷贝基因标准化后，平均约 87% 的受测细菌携带一个 β-内酰胺酶基因拷贝，标准化拷贝数从每个细菌 0.39（样品 N，置信区间 0.22—0.55）到 1.75（样品 K，置信区间 1.54—1.97）不等。（结果："Bacteria carrying β-lactamase genes"；图 5。）
+- **reported**: By lowest-common-ancestor assignment, viruses represented only 0.4% of the global coverage of all samples, which led the authors to re-analyse the datasets with VirSorter. (Results: "Global species content".)
+  按最近共同祖先法归属，病毒仅占全部样品总覆盖度的 0.4%，作者因此用 VirSorter 重新分析了数据集。（结果："Global species content"。）
+
 ### Degradation pathways for organic matter of terrestrial origin are widespread and expressed in Arctic Ocean microbiomes
 
 加拿大海盆微生物组中的陆源芳香化合物降解基因
@@ -3140,6 +3776,45 @@ Sipes, K., Paul, R., Fine, A., Li, P., Liang, R., Boike, J., Onstott, T. C., Vis
   两个剖面的有机碳不同（BPF1 为 1–3.5%，BPF2 从 2.0% 降到 1.0%），活性碳为 582 ± 109 对 225 ± 31 mg 高锰酸盐可氧化碳。亮氨酸氨肽酶达到 225 nmol g−1 h−1，比其他测定的酶大约高两个数量级。（结果：碳剖面与酶速率。）
 
 Data / 数据: PRJNA649544
+
+### Pelagic Bacteria and Viruses in a High Arctic Region: Environmental Control in the Autumn Period
+
+高纬度北极区域的浮游细菌与病毒：秋季的环境控制
+
+Dvoretsky, V. G., Venger, M. P., Vashchenko, A. V., Maksimovskaya, T. M., Ishkulova, T. G., & Vodopianova, V. V. (2022). Pelagic bacteria and viruses in a High Arctic region: Environmental control in the autumn period. *Biology, 11*(6), Article 845. https://doi.org/10.3390/biology11060845
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-barents-sea-autumn-bacteria-viruses) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9220044/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Arctic viruses / 北极病毒
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation; Arctic and Antarctic eukaryotes
+
+**Scope / 范围**: Nine stations on two transects in the northeastern Barents Sea, sampled from R/V Dalnie Zelentsy across Barents Sea and Arctic water masses, from the 0–100 m layers to the bottom layer.
+
+巴伦支海东北部两条断面上的 9 个站位，由 Dalnie Zelentsy 号采样，涵盖巴伦支海水和北极水团，从 0—100 米各层到底层。
+
+**Sampling / 采样**: Samples collected 8–11 November 2020.
+
+样品采集于 2020 年 11 月 8—11 日。
+
+**Methods / 方法**: Measured temperature, salinity, nutrients, chlorophyll a, zooplankton, and bacterial and viral abundance, then related the microbial parameters to the environment with redundancy analysis and Pearson correlations.
+
+测定温度、盐度、营养盐、叶绿素 a、浮游动物及细菌和病毒丰度，再用冗余分析和 Pearson 相关分析将微生物参数与环境因子联系起来。
+
+**Cite for / 引用用途**: Cite for autumn bacterial and viral abundances, the virus-to-bacterium ratio and the environmental correlates of microbial plankton in the northeastern Barents Sea in November 2020.
+
+可引用于 2020 年 11 月巴伦支海东北部秋季的细菌和病毒丰度、病毒与细菌比值及浮游微生物的环境相关因子。
+
+**Limits / 局限**: A single four-day cruise at nine stations, so the results describe one autumn snapshot and not seasonal or interannual change; correlations with environment do not establish causes.
+
+仅为一次为期四天的航次、9 个站位，结果只反映某一秋季的快照，不能说明季节或年际变化；与环境的相关性也不能确定因果。
+
+- **reported**: Bacterial abundance ranged from 2.20 to 10.68 × 10^5 cells mL−1 (mean 4.97 × 10^5) and viral abundance from 0.86 to 14.98 × 10^6 particles mL−1 (mean 6.10 × 10^6), giving a virus-to-bacterium ratio of 1–28 (mean 11). (Results: "Spatial Variations of Microbial Plankton"; Fig. 4 and Table 2.)
+  细菌丰度为 2.20—10.68 × 10^5 个细胞 mL−1（均值 4.97 × 10^5），病毒丰度为 0.86—14.98 × 10^6 个颗粒 mL−1（均值 6.10 × 10^6），病毒与细菌比值为 1—28（均值 11）。（结果："Spatial Variations of Microbial Plankton"；图 4 与表 2。）
+- **reported**: Viral abundance was positively correlated with bacterial abundance and biomass, and the surface and intermediate layers held significantly higher values than other layers. (Results: "Spatial Variations of Microbial Plankton".)
+  病毒丰度与细菌丰度和生物量呈正相关，表层和中间层的数值显著高于其他水层。（结果："Spatial Variations of Microbial Plankton"。）
+- **reported**: The first two redundancy-analysis axes explained 48.0% and 12.7% of the variability in the microbial parameters, and the first axis was positively correlated with nitrate and negatively with water temperature and oxygen. (Results: "Environmental Control of Microbial Plankton"; Fig. 7 and Table 3.)
+  冗余分析前两个轴分别解释了微生物参数变异的 48.0% 和 12.7%，第一轴与硝酸盐呈正相关，与水温和溶解氧呈负相关。（结果："Environmental Control of Microbial Plankton"；图 7 与表 3。）
 
 ### Assessment of Hydrocarbon Degradation Potential in Microbial Communities in Arctic Sea Ice
 
@@ -3250,6 +3925,76 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 - **inferred**: In the ice-influenced East Greenland Current, ice-associated diatoms and flagellates reached up to 15% of sequences between February and March, and SAR406 and Colwellia correlated with ice cover (Spearman's rho = 0.7, p < 0.0004), persisting into summer. (Results and discussion: "An ice-related microbial loop in the EGC"; Figs. 6b and 7a.)
   在受海冰影响的东格陵兰流，2—3 月间与海冰相关的硅藻和鞭毛藻最高占序列的 15%，SAR406 与 Colwellia 与冰覆盖相关（Spearman rho = 0.7，p < 0.0004），并持续至夏季。（结果与讨论："东格陵兰流中与海冰相关的微食物环"；图 6b 与图 7a。）
 
+### Warming and CO2 Enhance Arctic Heterotrophic Microbial Activity
+
+升温与二氧化碳增强北极异养微生物活性
+
+Vaqué, D., Lara, E., Arrieta, J. M., Holding, J., Sà, E. L., Hendriks, I. E., Coello-Camba, A., Alvarez, M., Agustí, S., Wassmann, P. F., & Duarte, C. M. (2019). Warming and CO2 enhance Arctic heterotrophic microbial activity. *Frontiers in Microbiology, 10*, Article 494. https://doi.org/10.3389/fmicb.2019.00494
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-isfjorden-warming-co2-microcosms) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6436474/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Arctic viruses / 北极病毒
+
+**Scope / 范围**: Seawater collected just outside Isfjorden, Svalbard (78.08°N, 13.47°E), incubated in 18 replicated 20 L microcosms at 1, 6 and 10 °C under low and high pCO2.
+
+采自斯瓦尔巴 Isfjorden 外侧（78.08°N，13.47°E）的海水，在 18 个 20 升的重复微宇宙中于 1、6、10 °C 及低、高 pCO2 条件下培养。
+
+**Sampling / 采样**: Seawater collected on 23 June 2010 from R/V Viking Explorer; the experiment ran for 13 days.
+
+海水于 2010 年 6 月 23 日由 Viking Explorer 号采集；实验持续 13 天。
+
+**Methods / 方法**: Held microcosms at three temperatures with low or high bubbled CO2 and measured carbonate chemistry, chlorophyll, bacterial production, grazing, and lytic and lysogenic viral production over time.
+
+将微宇宙置于三个温度并分别通入低、高浓度 CO2，随时间测定碳酸盐化学、叶绿素、细菌生产力、摄食以及裂解性与溶原性病毒生产。
+
+**Cite for / 引用用途**: Cite for the combined effect of warming and elevated pCO2 on bacterial production in Arctic seawater, and for the finding that higher bacterial production favored lysogeny more than viral lysis.
+
+可引用于升温和 pCO2 升高对北极海水细菌生产力的联合效应，以及细菌生产力升高使溶原作用比病毒裂解增强得更明显。
+
+**Limits / 局限**: One water mass sampled on one date and incubated for 13 days in 20 L microcosms, so the results show short-term responses of that community, not long-term adaptation or the response of the whole food web.
+
+仅在一个日期采集一个水体并在 20 升微宇宙中培养 13 天，因此结果反映的是该群落的短期响应，而非长期适应或整个食物网的响应。
+
+- **reported**: Bacterial production increased through the experiment in all treatments and was highest at 10 °C, and it rose significantly with pCO2 at 6 and 10 °C, with a steeper slope at 10 °C; grazing rates tended to increase at 6 and 10 °C. (Results: "Effect of Warming and Elevated pCO2 on…"; Figs. 2–3 and Table 1.)
+  各处理中细菌生产力均随实验进程升高，在 10 °C 最高；在 6 和 10 °C 下它随 pCO2 显著上升，10 °C 的斜率更陡；摄食速率在 6 和 10 °C 下有升高趋势。（结果："Effect of Warming and Elevated pCO2 on…"；图 2–3 与表 1。）
+- **inferred**: The authors conclude that the effects of pCO2 and temperature on bacterial production are additive and that the increase in bacterial production enhanced lysogeny more than viral lysis, which would alter carbon fluxes in the microbial food web. (Conclusion; Results: "Relationships of the Microbial Variables".)
+  作者得出结论：pCO2 与温度对细菌生产力的影响是叠加的，细菌生产力升高使溶原作用比病毒裂解增强得更明显，这将改变微食物网中的碳通量。（结论；结果："Relationships of the Microbial Variables"。）
+
+### Effects of environmental variation and spatial distance on Bacteria, Archaea and viruses in sub-polar and arctic waters
+
+环境变化与空间距离对亚极地和北极水域细菌、古菌及病毒的影响
+
+Winter, C., Matthews, B., & Suttle, C. A. (2013). Effects of environmental variation and spatial distance on *Bacteria*, *Archaea* and viruses in sub-polar and Arctic waters. *The ISME Journal, 7*(8), 1507–1518. https://doi.org/10.1038/ismej.2013.56
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-labrador-baffin-archipelago-prokaryote-virus-communities) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721122/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Arctic viruses / 北极病毒
+
+**Scope / 范围**: Thirteen stations from the Labrador Sea (LS1–LS3) through Baffin Bay (BB1–BB5) to the Arctic Archipelago (AA1–AA5), sampled through the water column to depths of up to 1,000 m.
+
+从拉布拉多海（LS1–LS3）经巴芬湾（BB1–BB5）到北极群岛（AA1–AA5）的 13 个站位，水柱采样深度最深达 1,000 米。
+
+**Sampling / 采样**: A cruise from Halifax, Nova Scotia, to Kugluktuk, Nunavut, aboard CCGS Louis S. St-Laurent from 6 to 24 July 2007.
+
+2007 年 7 月 6—24 日，CCGS Louis S. St-Laurent 号从新斯科舍哈利法克斯航行至努纳武特库格卢克图克的航次。
+
+**Methods / 方法**: Counted prokaryotes and viruses by flow cytometry, profiled bacterial, archaeal and viral community composition by fingerprinting methods, then partitioned variation among environmental, spatial and other factors and ran partial Mantel tests.
+
+用流式细胞术计数原核生物和病毒，用指纹图谱方法分析细菌、古菌和病毒群落组成，再在环境、空间及其他因素间做方差分解并做偏 Mantel 检验。
+
+**Cite for / 引用用途**: Cite for the finding that the share of community variation left unexplained rose from the sub-polar Labrador Sea to the Arctic Archipelago, and for virus communities tracking bacterial and archaeal communities after correcting for spatial distance in the Labrador Sea.
+
+可引用于未被解释的群落变异比例从亚极地拉布拉多海向北极群岛升高，以及在校正空间距离后拉布拉多海病毒群落与细菌和古菌群落相关联。
+
+**Limits / 局限**: One summer cruise with fingerprinting-level community data, so taxa are not resolved and results do not give seasonal change; correlations between viral and prokaryotic composition do not identify host–virus pairs.
+
+仅为一个夏季航次，群落数据为指纹图谱水平，无法解析具体类群，也不能反映季节变化；病毒与原核生物组成的相关性不能确定宿主—病毒配对。
+
+- **reported**: The fraction of variation in bacterial, archaeal and viral community composition left unexplained by the measured factors tended to increase from the Labrador Sea to Baffin Bay and the Arctic Archipelago, while environmental variables explained a significant fraction of bacterial community variation in each area and overall. (Results: "Variation partitioning of bacterial, archaeal and viral community composition"; Supplementary Tables S5–S10.)
+  细菌、古菌和病毒群落组成中未被所测因素解释的变异比例从拉布拉多海到巴芬湾再到北极群岛呈上升趋势，而环境变量在各区域及整体上都解释了细菌群落变异的显著部分。（结果："Variation partitioning of bacterial, archaeal and viral community composition"；补充表 S5–S10。）
+- **reported**: Partial Mantel tests that corrected for environmental variation and for spatial distance linked changes in viral community composition significantly to bacterial and archaeal community composition, including in the Labrador Sea. (Results: "Relationships between prokaryotic and viral community composition"; Fig. 3b.)
+  校正环境变化和空间距离的偏 Mantel 检验显示，病毒群落组成的变化与细菌和古菌群落组成显著相关，包括在拉布拉多海。（结果："Relationships between prokaryotic and viral community composition"；图 3b。）
+
 ### Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems
 
 两极水生巨型病毒的环境数据目录
@@ -3317,6 +4062,76 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 - **reported**: Viral composition differed with vegetation category and soil depth. The bacterial and archaeal comparison recovered 230 genome bins using the study’s quality thresholds. (Results, Metabolic versatility in MAGs and Vegetation cover and soil depth change the soil virome; Figure 6 and Supplementary Figure 6.)
   病毒组成随植被类型及土层而异；按研究质量阈值，细菌和古菌比较获得 230 个基因组分箱。（结果：MAG 代谢多样性、植被及深度与土壤病毒组；图 6、补图 6。）
+
+### Multiple introductions of highly pathogenic avian influenza viruses into the High Arctic: Svalbard and Jan Mayen, 2022–2025
+
+高致病性禽流感病毒多次传入高纬度北极：斯瓦尔巴与扬马延岛
+
+Granstad, S., Tønnessen, R., Ytrehus, B., Descamps, S., Moe, B., Strøm, H., Gabrielsen, G. W., Hanssen, S. A., Rønning, E., Tronerud, O.-H., Loonen, M. J. J. E., Gjerset, B., Mjelde, H. K., Madslien, K., Åkerstedt, J., & Bøe, C. A. (2026). Multiple introductions of highly pathogenic avian influenza viruses into the High Arctic: Svalbard and jan mayen, 2022–2025. *Journal of General Virology, 107*(8). https://doi.org/10.1099/jgv.0.002305
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-svalbard-jan-mayen-hpaiv-introductions) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13481042/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: Seabirds and other wild birds on Svalbard, including a great skua colony on Hermansenøya northwest of Longyearbyen, and on Jan Mayen.
+
+斯瓦尔巴（含朗伊尔城西北 Hermansenøya 的大贼鸥繁殖群）和扬马延岛的海鸟及其他野生鸟类。
+
+**Sampling / 采样**: Field observations and virus detections in the 2022 and 2023 breeding seasons; 98 barnacle geese sampled in 2021 before the study period were influenza-negative.
+
+2022 和 2023 年繁殖季的野外观察与病毒检测；研究期之前 2021 年采样的 98 只白颊黑雁流感检测为阴性。
+
+**Methods / 方法**: Screened swabs for influenza A virus, sequenced whole genomes, screened them for mammalian-adaptation mutations and built phylogenies of each gene segment against global sequences.
+
+对拭子筛查甲型流感病毒，测定全基因组，筛查哺乳动物适应性突变，并将各基因片段与全球序列构建系统发育树。
+
+**Cite for / 引用用途**: Cite for HPAIV detections in seabirds on Svalbard and Jan Mayen in 2022–2023, the great skua die-off on Hermansenøya, and evidence for more than one H5 genotype in the High Arctic.
+
+可引用于 2022—2023 年斯瓦尔巴和扬马延岛海鸟中的高致病性禽流感检出、Hermansenøya 的大贼鸥大量死亡，以及高纬度北极存在不止一种 H5 基因型的证据。
+
+**Limits / 局限**: Few positive birds and sequences, so genotype assignments and the number of introductions are inferred from phylogenies; a one-day carcass count gives a minimum mortality, not a population estimate.
+
+阳性个体和序列较少，因此基因型归属和传入次数由系统发育树推断；一天的尸体计数只给出最低死亡数，而非种群估计。
+
+- **reported**: In 2022, HPAIV was detected in seven seabirds from two species on Svalbard and Jan Mayen; a one-day survey of the Hermansenøya great skua colony recorded 27 dead great skuas with no unusual mortality in co-breeding barnacle geese, common eiders or glaucous gulls, and a great skua found dead on Jan Mayen in July 2022 carried genotype EA-2021-AB (H5N1), a third H5 genotype in the High Arctic that season. (Results: "Field observations and virus detections"; Fig. 2a and Table 1.)
+  2022 年斯瓦尔巴和扬马延岛有 7 只、共 2 种海鸟检出高致病性禽流感病毒；对 Hermansenøya 大贼鸥繁殖群的一日调查记录到 27 只死亡大贼鸥，而同岛繁殖的白颊黑雁、欧绒鸭和北极鸥未见异常死亡；2022 年 7 月在扬马延岛发现的一只死亡大贼鸥携带 EA-2021-AB（H5N1）基因型，为当季高纬度北极的第三种 H5 基因型。（结果："Field observations and virus detections"；图 2a 与表 1。）
+- **inferred**: HA phylogeny placed three great skua sequences with H5N5 viruses detected in gull species, while sequences from great skuas and a great black-backed gull sampled within one week in June 2023 formed a well-supported monophyletic cluster, consistent with several separate introductions. (Results: "Phylogenetic analysis", "EA-2021-I (H5N5)" and "EA-2020-C (H5N1)".)
+  HA 系统发育将 3 条大贼鸥序列与海鸥中检出的 H5N5 病毒归为一类，而 2023 年 6 月一周内采自大贼鸥和大黑背鸥的序列形成一个支持度高的单系分支，与多次独立传入相符。（结果："Phylogenetic analysis"、"EA-2021-I (H5N5)" 与 "EA-2020-C (H5N1)"。）
+
+### Metagenomic analysis of mosquitoes from Kangerlussuaq, Greenland reveals a unique virome
+
+格陵兰 Kangerlussuaq 蚊虫宏基因组分析揭示独特的病毒组
+
+Schilling, M., Jagdev, M., Thomas, H., & Johnson, N. (2025). Metagenomic analysis of mosquitoes from kangerlussuaq, Greenland reveals a unique virome. *Scientific Reports, 15*(1), Article 17141. https://doi.org/10.1038/s41598-025-01086-z
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-greenland-mosquito-virome-kangerlussuaq) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12085661/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: Mosquitoes trapped at an open-air camp at lake Sanningasoq, about 11.5 km northeast of Kangerlussuaq (67°01′N, 50°41′W) in central-western Greenland.
+
+在格陵兰中西部 Kangerlussuaq 东北约 11.5 公里的 Sanningasoq 湖露天营地诱捕的蚊虫。
+
+**Sampling / 采样**: Specimens trapped in 2022 and 2023; in 2023, 70 mosquitoes were homogenised individually in nucleic-acid stabilizer immediately after trapping.
+
+标本诱捕于 2022 和 2023 年；2023 年诱捕后立即将 70 只蚊虫分别匀浆于核酸保存液中。
+
+**Methods / 方法**: Identified mosquitoes by morphology and COI sequencing, then sequenced total nucleic acids, mapped reads to virus families, assembled contigs and built phylogenies of novel viral sequences.
+
+通过形态和 COI 测序鉴定蚊种，再对总核酸测序，将读段比对到病毒科，组装重叠群，并为新病毒序列构建系统发育树。
+
+**Cite for / 引用用途**: Cite for a metagenomic virome of Greenland mosquitoes, including Aedes impiger as the dominant species where earlier surveys reported only A. nigripes, and several novel RNA virus sequences.
+
+可引用于格陵兰蚊虫的宏基因组病毒组，包括 Aedes impiger 为优势蚊种（此前调查仅报告 A. nigripes），以及若干新的 RNA 病毒序列。
+
+**Limits / 局限**: Poor nucleic-acid quality in the 2022 specimens meant most reads mapped to host and bacterial genomes, some contigs were short or weakly supported, and detecting viral sequences in mosquitoes does not show that the viruses infect vertebrates.
+
+2022 年标本的核酸质量较差，多数读段比对到宿主和细菌基因组，部分重叠群较短或支持度弱；在蚊虫中检出病毒序列并不说明这些病毒感染脊椎动物。
+
+- **reported**: Most mosquitoes collected in 2022 were identified as Aedes impiger, with COI identities above 99% to published A. impiger and A. nigripes sequences, whereas earlier surveys in western Greenland had suggested that A. nigripes was the only species present. (Results: "Aedes impiger was the dominant species…" and Methods: "Molecular identification of mosquitoes".)
+  2022 年采集的蚊虫多数被鉴定为 Aedes impiger，COI 序列与已发表的 A. impiger 和 A. nigripes 序列一致性均高于 99%，而此前格陵兰西部的调查认为只有 A. nigripes 一种。（结果："Aedes impiger was the dominant species…" 与方法："Molecular identification of mosquitoes"。）
+- **reported**: Virus reads mapped to many families of single-stranded and double-stranded RNA viruses and retroviruses, with the highest share of virus reads in both mosquito species in unassigned-genus Totiviridae, Chrysoviridae and Flaviviridae; phylogenetic analysis identified two novel flavi-like sequences (35% polyprotein similarity to the nearest published one), two novel orthomyxo-like sequences, and two novel phasiviruses and two novel phasmaviruses. (Results: "Virus diversity in Arctic mosquitoes" and "Phylogenetic analysis reveals…"; Figs. 2–3.)
+  病毒读段比对到许多单链和双链 RNA 病毒科及逆转录病毒，两种蚊虫中病毒读段占比最高的是未归属到属的 Totiviridae、Chrysoviridae 和 Flaviviridae；系统发育分析发现 2 条新的黄病毒样序列（多聚蛋白与最近的已发表序列相似度为 35%）、2 条新的正黏病毒样序列，以及 2 种新的 phasivirus 和 2 种新的 phasmavirus。（结果："Virus diversity in Arctic mosquitoes" 与 "Phylogenetic analysis reveals…"；图 2–3。）
 
 ### Viral niche-partitioning: comparative genomics of giant viruses across environmental gradients in a high Arctic freshwater-saltwater lake
 
@@ -3538,6 +4353,78 @@ Discovery tags not retained / 未沿用的检索标签: Arctic prokaryotes; Pola
 - **inferred**: Among vOTUs of at least 10 kb, 85.5% of the cryopeg set and 54.4% of the sea-ice-brine plus seawater set did not form genus-level clusters with database viruses. (Results, Higher novelty in CB viruses, Figure 3.)
   在不少于 10 kb 的病毒操作分类单元中，冻土卤水集合的 85.5%、海冰卤水加海水集合的 54.4% 没有与数据库病毒形成属级聚类。（结果：冻土卤水病毒的更高新颖性，图 3。）
 
+### Widespread Exposure to Mosquitoborne California Serogroup Viruses in Caribou, Arctic Fox, Red Fox, and Polar Bears, Canada
+
+加拿大北极驯鹿、北极狐、赤狐和北极熊对蚊媒加利福尼亚血清群病毒的广泛暴露
+
+Buhler, K. J., Dibernardo, A., Pilfold, N. W., Harms, N. J., Fenton, H., Carriere, S., Kelly, A., Schwantje, H., Aguilar, X. F., Leclerc, L.-M., Gouin, G. G., Lunn, N. J., Richardson, E. S., McGeachy, D., Bouchard, É., Ortiz, A. H., Samelius, G., Lindsay, L. R., Drebot, M. A., … Jenkins, E. (2023). Widespread exposure to mosquitoborne california serogroup viruses in caribou, Arctic fox, red fox, and polar bears, canada. *Emerging Infectious Diseases, 29*(1), 54–63. https://doi.org/10.3201/eid2901.220154
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-arctic-wildlife-california-serogroup-viruses) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9796188/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: Sera from 517 caribou, 297 Arctic foxes, 77 red foxes and 377 polar bears across the Canadian North, tested for antibodies to snowshoe hare virus and Jamestown Canyon virus.
+
+加拿大北部 517 头驯鹿、297 只北极狐、77 只赤狐和 377 头北极熊的血清，检测雪鞋兔病毒与杰米斯敦峡谷病毒抗体。
+
+**Sampling / 采样**: Caribou sampled 2010–2019 across Nunavik, Nunavut, Yukon, British Columbia and the Northwest Territories; polar bear samples spanned a longer timeline, including resampled bears from 1995–1998 and 2015–2017.
+
+驯鹿采样于 2010—2019 年，覆盖努纳维克、努纳武特、育空、不列颠哥伦比亚和西北地区；北极熊样品时间跨度更长，含 1995—1998 年和 2015—2017 年重复采样的个体。
+
+**Methods / 方法**: Screened sera with a competitive ELISA (inhibition above 30% counted as seropositive), confirmed subsets of 18 caribou and 4 foxes by plaque reduction neutralization tests, and related polar bear seroprevalence to biological and climatic factors.
+
+用竞争 ELISA 筛查血清（抑制率高于 30% 判为血清阳性），对 18 头驯鹿和 4 只狐狸的子集用蚀斑减少中和试验确认，并将北极熊血清阳性率与生物及气候因素关联分析。
+
+**Cite for / 引用用途**: Cite for seroprevalence of California serogroup viruses in Canadian Arctic wildlife: 63% in caribou, 28% in polar bears, 12% in red foxes and 4% in Arctic foxes.
+
+可引用于加拿大北极野生动物对加利福尼亚血清群病毒的血清阳性率：驯鹿 63%、北极熊 28%、赤狐 12%、北极狐 4%。
+
+**Limits / 局限**: Antibodies show past exposure, not current infection, and the competitive ELISA detects antibodies to related viruses; only a subset (18 caribou, 4 foxes) was checked by neutralization tests. Samples came from different programs, places and years.
+
+抗体只代表曾经暴露而非当前感染，竞争 ELISA 检测的是对相关病毒的抗体，仅一个子集（18 头驯鹿、4 只狐狸）经中和试验核对；样品来自不同项目、地点和年份。
+
+- **reported**: Mean seroprevalence was 63% in caribou (95% CI 58–67%, n = 517), 4% in Arctic foxes (95% CI 2–7%, n = 297) and 12% in red foxes (95% CI 6–21%, n = 77); caribou were most often exposed, likely to Jamestown Canyon virus, with seroprevalence above 80% in the Northwest Territories and Nunavut. (Results: "Prevalence"; Discussion.)
+  驯鹿平均血清阳性率为 63%（95% CI 58—67%，n = 517），北极狐 4%（95% CI 2—7%，n = 297），赤狐 12%（95% CI 6—21%，n = 77）；驯鹿暴露最频繁，可能为杰米斯敦峡谷病毒，西北地区和努纳武特的血清阳性率超过 80%。（结果："Prevalence"；讨论。）
+- **reported**: Seroprevalence in polar bears was 28% (95% CI 24–33%, n = 377), adult females were 2.6 times (95% CI 1.6–4.2) more likely than adult males to be seropositive, and bears sampled repeatedly (3 in 1995–1998, 2 in 2015–2017) had positive titers that fell below the assay threshold at later sampling. (Results: "Prevalence" and "Biologic, Ecologic, and Climatic Factors".)
+  北极熊血清阳性率为 28%（95% CI 24—33%，n = 377），成年雌熊血清阳性的可能性是成年雄熊的 2.6 倍（95% CI 1.6—4.2），重复采样的熊（1995—1998 年 3 头、2015—2017 年 2 头）在后续采样时阳性滴度降至检测阈值以下。（结果："Prevalence" 与 "Biologic, Ecologic, and Climatic Factors"。）
+
+### Covariance of Marine Nucleocytoplasmic Large DNA Viruses with Eukaryotic Plankton Communities in the Sub-Arctic Kongsfjorden Ecosystem: A Metagenomic Analysis of Marine Microbial Ecosystems
+
+亚北极区域海洋核质巨型 DNA 病毒与真核浮游生物群落的协变
+
+Kim, K. E., Joo, H. M., Lee, T.-K., Kim, H.-J., Kim, Y. J., Kim, B. K., Ha, S.-Y., & Jung, S. W. (2023). Covariance of marine nucleocytoplasmic large DNA viruses with eukaryotic plankton communities in the sub-Arctic Kongsfjorden ecosystem: A metagenomic analysis of marine microbial ecosystems. *Microorganisms, 11*(1), Article 169. https://doi.org/10.3390/microorganisms11010169
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-kongsfjorden-ncldv-plankton-covariance) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9862967/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒; Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Arctic prokaryotes
+
+**Scope / 范围**: Surface and bottom waters of Kongsfjorden, Svalbard, at eight sites in April 2018 and six sites in June 2018, with the April NCLDV assemblage (mean salinity 30, 0 °C) analysed in detail.
+
+斯瓦尔巴 Kongsfjorden 表层和底层水体：2018 年 4 月 8 个站位、2018 年 6 月 6 个站位，其中对 4 月（平均盐度 30、水温 0 °C）的核质巨型 DNA 病毒（NCLDV）组合做了详细分析。
+
+**Sampling / 采样**: Sampled in April 2018 from RV TEISTEN and in June 2018 from RV MS-FARM.
+
+2018 年 4 月由 TEISTEN 号、2018 年 6 月由 MS-FARM 号采样。
+
+**Methods / 方法**: Sequenced metaviromes to identify NCLDV contigs, profiled eukaryotic plankton by metabarcoding, and tested NCLDV–plankton lineage pairs by Pearson correlation with significance and coefficient thresholds.
+
+测序宏病毒组以识别 NCLDV 重叠群，用元条形码分析真核浮游生物，并以显著性和相关系数阈值对 NCLDV—浮游生物谱系对做 Pearson 相关检验。
+
+**Cite for / 引用用途**: Cite for the family-level composition of the April Kongsfjorden NCLDV community and for correlations between NCLDV lineages and eukaryotic plankton, including Dinophyceae.
+
+可引用于 4 月 Kongsfjorden NCLDV 群落的科水平组成，以及 NCLDV 谱系与真核浮游生物（含甲藻纲）之间的相关性。
+
+**Limits / 局限**: Two sampling months in one year at a handful of fjord sites; correlations between virus and plankton lineages do not show infection or host range, and metavirome relative abundances are not absolute counts.
+
+仅为单一年份的两个采样月份、少数峡湾站位；病毒与浮游生物谱系的相关性并不能说明感染关系或宿主范围，宏病毒组相对丰度也不是绝对数量。
+
+- **reported**: The April NCLDV group comprised Mimiviridae (31.8%), Poxviridae (25.1%), Phycodnaviridae (14.7%), Pandoraviridae (13.1%) and Iridoviridae (7.4%), and the most abundant virus was vOTU #075 (Mimivirus terra2) at a relative abundance of 7.11%. (Results: "Changes in NCLDVs in the Sub-Arctic Kongsfjorden"; Fig. 3.)
+  4 月的 NCLDV 类群由拟菌病毒科 Mimiviridae（31.8%）、痘病毒科 Poxviridae（25.1%）、藻 DNA 病毒科 Phycodnaviridae（14.7%）、Pandoraviridae（13.1%）和虹彩病毒科 Iridoviridae（7.4%）组成，丰度最高的病毒为 vOTU #075（Mimivirus terra2），相对丰度 7.11%。（结果："Changes in NCLDVs in the Sub-Arctic Kongsfjorden"；图 3。）
+- **reported**: Forty-eight common NCLDV–eukaryotic plankton lineage pairs showed strong positive correlations (r > 0.5, p < 0.05), and NCLDV lineages correlated significantly with the known host group Dinophyceae (r = 0.65, p = 0.01). (Results: "Potential Association between NCLDVs and the EPC"; Fig. 5 and Table S6.)
+  48 对常见的 NCLDV—真核浮游生物谱系呈强正相关（r > 0.5，p < 0.05），且 NCLDV 谱系与已知宿主类群甲藻纲显著相关（r = 0.65，p = 0.01）。（结果："Potential Association between NCLDVs and the EPC"；图 5 与表 S6。）
+
 ### Genomic Analysis of Two Cold-Active Pseudoalteromonas Phages Isolated from the Continental Shelf in the Arctic Ocean
 
 北极陆架沉积物中的两株假交替单胞菌噬菌体
@@ -3681,6 +4568,144 @@ Discovery tags not retained / 未沿用的检索标签: Arctic prokaryotes; Pola
   病毒组得到 2,290 个病毒操作分类单元，只有 150 个（6.5%）在盐跃层两侧都出现。13 米处多样性较低，是因为一个单元约占该层的 13%。（结果：盐跃层两侧的病毒群落。）
 
 Data / 数据: PRJNA781624
+
+### Pathogen Exposure in White Whales (Delphinapterus leucas) in Svalbard, Norway
+
+挪威斯瓦尔巴白鲸的病原体暴露
+
+Nymo, I. H., Siebert, U., Baechlein, C., Postel, A., Breines, E. M., Lydersen, C., Kovacs, K. M., & Tryland, M. (2022). Pathogen exposure in white whales (delphinapterus leucas) in Svalbard, Norway. *Pathogens, 12*(1), Article 58. https://doi.org/10.3390/pathogens12010058
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-svalbard-white-whale-pathogen-exposure) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9864568/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: 27 white whales live-captured at various locations in the Svalbard Archipelago, tested for influenza A virus, morbillivirus, Brucella and Toxoplasma gondii.
+
+在斯瓦尔巴群岛多处活体捕获的 27 头白鲸，检测甲型流感病毒、麻疹病毒属（morbillivirus）、布鲁氏菌和刚地弓形虫。
+
+**Sampling / 采样**: Whales captured in 2001–2006.
+
+白鲸捕获于 2001—2006 年。
+
+**Methods / 方法**: Screened sera by ELISA for antibodies against influenza A virus, morbillivirus, Brucella and T. gondii, and tested extracted RNA for influenza A and morbillivirus.
+
+用 ELISA 检测血清中针对甲型流感病毒、麻疹病毒属、布鲁氏菌和刚地弓形虫的抗体，并对提取的 RNA 检测甲型流感和麻疹病毒属病毒。
+
+**Cite for / 引用用途**: Cite as the first investigation of Svalbard white whales for exposure to influenza A virus, morbillivirus and Brucella, and for the lack of morbillivirus or T. gondii exposure and of influenza RNA in these animals.
+
+可引用于首次对斯瓦尔巴白鲸开展甲型流感病毒、麻疹病毒属和布鲁氏菌暴露调查，以及这些个体中未发现麻疹病毒属或刚地弓形虫暴露及流感病毒 RNA。
+
+**Limits / 局限**: A small sample (27 whales) captured years before publication; only two whales reacted in the influenza antibody ELISA, one of them classed as doubtful, so exposure is limited and uncertain, and antibodies do not date an infection.
+
+样本量小（27 头），且捕获时间早于发表多年；流感抗体 ELISA 仅 2 头有反应，其中 1 头为可疑，因此暴露证据有限且不确定，抗体也无法判定感染时间。
+
+- **reported**: Two whales reacted in the influenza A antibody ELISA, with sample-to-negative ratios of 43.0% (positive) and 45.3% (doubtful), and influenza RNA was not detected in any of 25 serum samples; the authors found no evidence of exposure to morbillivirus or Toxoplasma gondii. (Results (influenza antibody and RNA results); Discussion; Table 2.)
+  有 2 头白鲸在甲型流感抗体 ELISA 中出现反应，样品与阴性对照比值分别为 43.0%（阳性）和 45.3%（可疑），25 份血清样品均未检出流感病毒 RNA；作者未发现麻疹病毒属或刚地弓形虫暴露的证据。（结果（流感抗体与 RNA 结果）；讨论；表 2。）
+
+### Viral emergence in marine mammals in the North Pacific may be linked to Arctic sea ice reduction
+
+北太平洋海洋哺乳动物的病毒出现可能与北极海冰减少有关
+
+VanWormer, E., Mazet, J. A. K., Hall, A., Gill, V. A., Boveng, P. L., London, J. M., Gelatt, T., Fadely, B. S., Lander, M. E., Sterling, J., Burkanov, V. N., Ream, R. R., Brock, P. M., Rea, L. D., Smith, B. R., Jeffers, A., Henstock, M., Rehberg, M. J., Burek-Huntington, K. A., … Goldstein, T. (2019). Viral emergence in marine mammals in the north Pacific may be linked to Arctic sea ice reduction. *Scientific Reports, 9*(1), Article 15569. https://doi.org/10.1038/s41598-019-51699-4
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-phocine-distemper-north-pacific-sea-ice) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6838065/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: Samples from 2,530 live and 165 dead ice-associated seals, Steller sea lions, northern fur seals and northern sea otters in the North Pacific, analysed against Arctic sea-ice extent and satellite-tag movements.
+
+来自北太平洋 2,530 只活体和 165 只死亡的冰栖海豹、北海狮、北方海狗和北海獭的样品，并结合北极海冰范围与卫星标记的移动数据分析。
+
+**Sampling / 采样**: Steller sea lion samples were available for 13 of the 16 study years; the sea-ice minimum analysed was September 2002, with PDV detection widespread from 2003.
+
+北海狮样品覆盖 16 个研究年份中的 13 年；所分析的海冰最小值出现在 2002 年 9 月，PDV 自 2003 年起广泛检出。
+
+**Methods / 方法**: Tested serum for phocine distemper virus (PDV) and canine distemper virus antibodies and nasal swabs by PCR, scored Arctic sea-ice extent and open-water routes, and used satellite-tag data to assess seal movement; risk factors were examined in regression models.
+
+检测血清中海豹瘟热病毒（PDV）及犬瘟热病毒抗体，对鼻拭子做 PCR 检测，评估北极海冰范围与开阔水域通道，并用卫星标记数据分析海豹移动；用回归模型检验风险因素。
+
+**Cite for / 引用用途**: Cite for the temporal association between reduced Arctic sea ice, an open-water route along northern Russia in August 2002 and widespread PDV exposure and infection in North Pacific Steller sea lions from 2003.
+
+可引用于北极海冰减少、2002 年 8 月俄罗斯北部沿岸开阔水域通道与 2003 年起北太平洋北海狮 PDV 广泛暴露和感染之间的时间关联。
+
+**Limits / 局限**: The link between sea ice and exposure is statistical and the movement route is inferred from ice records and tag data, not shown by tracing the virus itself; serological detection indicates exposure, not active infection.
+
+海冰与暴露之间的联系是统计关联，移动路径由海冰记录和标记数据推断，并非追踪病毒本身得出；血清学检出表示曾暴露，不等同于活动性感染。
+
+- **inferred**: An open-water route through Arctic sea ice along the northern Russian coast after a year of closed ice was significantly associated with animals testing seropositive or PCR-positive for PDV, and following the reduced ice extent of August 2002 serology and PCR showed widespread PDV exposure and infection in Steller sea lions from 2003. (Results (sea-ice route and PDV exposure); figures showing sea-ice extent and PDV detections.)
+  北极海冰在闭合一年后沿俄罗斯北部海岸出现开阔水域通道，与动物 PDV 血清阳性或 PCR 阳性显著相关；2002 年 8 月海冰范围缩小之后，血清学和 PCR 显示北海狮自 2003 年起广泛暴露并感染 PDV。（结果（海冰通道与 PDV 暴露）；展示海冰范围和 PDV 检出的图。）
+- **reported**: In 2004, 21 of 171 tested Steller sea lions (12.3%) were PCR-positive for PDV in nasal swabs from live-captured animals; no PCR samples were available for 2003. (Results (Steller sea lion PDV and CDV exposure by year).)
+  2004 年，171 只受检北海狮中有 21 只（12.3%）的活体鼻拭子 PDV PCR 阳性；2003 年无 PCR 样品。（结果（各年份北海狮 PDV 与 CDV 暴露）。）
+
+### Characterization and Temperature Dependence of Arctic Micromonas polaris Viruses
+
+北极微小微单胞藻（Micromonas polaris）病毒的特征及其对温度的依赖
+
+Maat, D., Biggs, T., Evans, C., Van Bleijswijk, J., Van der Wel, N., Dutilh, B., & Brussaard, C. (2017). Characterization and temperature dependence of Arctic micromonas Polaris viruses. *Viruses, 9*(6), Article 134. https://doi.org/10.3390/v9060134
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-arctic-micromonas-polaris-viruses) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5490811/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: Four virus strains (MpoV-44T to 47T) isolated from waters around Spitsbergen that infect Arctic Micromonas polaris, with host strain TX-01 isolated from Kongsfjorden (78.9°N).
+
+从斯匹次卑尔根周边水域分离、可感染北极 Micromonas polaris 的 4 株病毒（MpoV-44T 至 47T），宿主 TX-01 株分离自 Kongsfjorden（78.9°N）。
+
+**Sampling / 采样**: MpoV-44T was isolated in winter 2006 and MpoV-45T to 47T in spring and summer; the host TX-01 was isolated on 19 April 2014.
+
+MpoV-44T 分离于 2006 年冬季，MpoV-45T 至 47T 分离于春夏季；宿主 TX-01 分离于 2014 年 4 月 19 日。
+
+**Methods / 方法**: Characterized particles by electron microscopy, genome size by pulsed-field gel electrophoresis and phylogeny by marker genes, tested host range and thermal stability, and followed lysis at 0.5–7 °C; metagenomes were screened for homologs.
+
+用电镜表征颗粒，用脉冲场凝胶电泳测定基因组大小，用标记基因构建系统发育，检测宿主范围与热稳定性，并在 0.5–7 °C 下追踪裂解过程；另在宏基因组中筛查同源序列。
+
+**Cite for / 引用用途**: Cite for the characteristics of Arctic Micromonas polaris viruses and for the finding that latent period stays fixed across 0.5–7 °C while burst size falls in the cold.
+
+可引用于北极 Micromonas polaris 病毒的特征，以及潜伏期在 0.5–7 °C 内保持不变而爆发量在低温下下降。
+
+**Limits / 局限**: Four isolates and a temperature series run mainly on one virus–host pair (MpoV-45T with TX-01) under culture conditions, so results do not give in situ infection rates or the share of host mortality caused by viruses.
+
+仅 4 株分离株，温度实验主要针对一对病毒—宿主（MpoV-45T 与 TX-01）并在培养条件下进行，因此结果不能给出原位感染率或病毒造成的宿主死亡占比。
+
+- **reported**: The four Arctic viruses had particles of about 119–121 nm; MpoV-45T, 46T and 47T had genomes of 191 ± 3 kb, and MpoV-44T had the broadest host range, the only one infecting four Micromonas strains that grow at 8, 15 or 20 °C. (Results: "Basic Virus Characteristics".)
+  4 株北极病毒颗粒直径约 119–121 nm；MpoV-45T、46T 和 47T 基因组为 191 ± 3 kb，MpoV-44T 宿主范围最广，是唯一能感染 4 株在 8、15 或 20 °C 下生长的 Micromonas 菌株的病毒。（结果："Basic Virus Characteristics"。）
+- **reported**: For MpoV-45T infecting host TX-01, the latent period stayed at 16–24 h across 0.5, 2.5, 3.5 and 7 °C, whereas burst size differed significantly between temperatures and declined at lower temperatures, by 15% at 2.5 °C and 28% at 0.5 °C. (Results: "Temperature Dependent Virus Production"; Fig. 5.)
+  MpoV-45T 感染宿主 TX-01 时，潜伏期在 0.5、2.5、3.5 和 7 °C 下均为 16–24 小时，而爆发量在不同温度间差异显著，且随温度降低而下降，2.5 °C 下降 15%，0.5 °C 下降 28%。（结果："Temperature Dependent Virus Production"；图 5。）
+
+### Comparison of a Modern and FossilPithovirusReveals Its Genetic Conservation and Evolution
+
+现代与化石 Pithovirus 的比较揭示其遗传保守性与进化
+
+Levasseur, A., Andreani, J., Delerce, J., Bou Khalil, J., Robert, C., La Scola, B., & Raoult, D. (2016). Comparison of a modern and fossilpithovirusreveals its genetic conservation and evolution. *Genome Biology and Evolution, 8*(8), 2333–2339. https://doi.org/10.1093/gbe/evw153
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-modern-fossil-pithovirus-comparison) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5010891/) · 2026-12-16
+
+**Verified classification / 核实归属**: Arctic viruses / 北极病毒
+
+**Scope / 范围**: A modern giant virus, Pithovirus massiliensis, isolated from sewage at La Ciotat, France, compared with the previously described P. sibericum recovered from 30,000-year-old Siberian permafrost.
+
+从法国拉西奥塔污水中分离的现代巨型病毒 Pithovirus massiliensis，与此前报道、来自 3 万年前西伯利亚永冻土的 P. sibericum 比较。
+
+**Sampling / 采样**: Nine sewage samples were taken for isolation; divergence between the strains was referenced to the 30,000-year age of the permafrost sample.
+
+采集 9 份污水样品用于分离；两个毒株间的分化以永冻土样品的 3 万年年代为时间参照。
+
+**Methods / 方法**: Isolated the modern virus in amoebae, sequenced and assembled its genome, and compared gene content, divergence and the dN/dS ratio with the permafrost virus and with other closely related microbes.
+
+在变形虫中分离现代病毒，测序并组装其基因组，再将基因组成、分化程度和 dN/dS 比值与永冻土病毒及其他近缘微生物比较。
+
+**Cite for / 引用用途**: Cite for near-identical gene content, about 93.5% orthologous genes, between a modern Pithovirus and one preserved in 30,000-year-old Siberian permafrost.
+
+可引用于现代 Pithovirus 与保存在 3 万年前西伯利亚永冻土中的 Pithovirus 基因组成高度相近，直系同源基因约占 93.5%。
+
+**Limits / 局限**: One modern and one permafrost genome. The modern isolate is not Arctic, and the divergence interpretation depends on the assumed 30,000-year age of the permafrost sample.
+
+仅有一个现代基因组和一个永冻土基因组；现代分离株并非来自北极，分化解读依赖于永冻土样品被假定的 3 万年年代。
+
+- **reported**: The modern P. massiliensis genome assembled into one major scaffold of 683 kbp with a G + C content of 35%, similar to P. sibericum, and orthologous genes reached about 93.5% of the P. sibericum genome content. (Results: "The Genomic Content of a Modern Pithovirus".)
+  现代 P. massiliensis 基因组组装为一个 683 kbp 的主要支架，G + C 含量 35%，与 P. sibericum 相近，直系同源基因约占 P. sibericum 基因组内容的 93.5%。（结果："The Genomic Content of a Modern Pithovirus"。）
+- **inferred**: Divergence between the two strains was calibrated against the 30,000-year-old permafrost, and the mean dN/dS for Pithovirus was 0.11 (SD 0.1), which the authors read as strong genetic conservation. (Results: "The Comparison between Fossil and Modern Pithovirus"; Discussion; supplementary table S2.)
+  两个毒株间的分化以 3 万年前的永冻土为时间参照，Pithovirus 的平均 dN/dS 为 0.11（标准差 0.1），作者据此认为其遗传保守性很强。（结果："The Comparison between Fossil and Modern Pithovirus"；讨论；补充表 S2。）
 
 ### Biodiversity and distribution of polar freshwater DNA viruses
 
@@ -9885,8 +10910,10 @@ Wu, D., Sun, T., Xie, R., Pan, M., Chen, X., Ye, Y., Liu, L., & Wu, N. (2019). C
 - [Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula](https://doi.org/10.1038/s41467-026-80463-2) — Version unresolved / 版本待确认; Publisher page dated 7 December and a full accepted-article PDF were inspected. The publisher marks it as an early version pending the final Version of Record; recheck Methods and figure numbering after replacement. 已核查 12 月 7 日的期刊页面和已接收文章全文；出版方标注为正式出版版前的早期版本。替换后复核方法及图号。 [Checked material / 核查材料](https://www.nature.com/articles/s41467-026-80463-2)
 - [Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs](https://doi.org/10.1038/s41561-026-02147-2) — Full text not obtained / 未取得全文; Publisher identity and DOI verified; only the public article information was available in this pass, so the circulation result was not extracted. 已核查出版社记录及 DOI；本轮只取得公开文章信息，未提取环流论断。 [Checked material / 核查材料](https://www.nature.com/articles/s41561-026-02147-2)
 - [Evolutionary diversification of methanotrophic ANME-1 archaea and their expansive virome](https://doi.org/10.1038/s41564-022-01297-4) — Out of scope / 超出范围; The sampled rocks are from the 3.7 km-deep Auka hydrothermal vent field, not a cold seep. 样品岩石来自水深 3.7 公里的 Auka 热液区，不是冷泉。 [Checked material / 核查材料](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9894754/)
+- [Transatlantic spread of highly pathogenic avian influenza H5N1 by wild birds from Europe to North America in 2021](https://doi.org/10.1038/s41598-022-13447-z) — Out of scope / 超出范围; Virus detections and sampling were on a Newfoundland exhibition farm and its wild-bird context, and the Arctic appears only as a possible migration route via Iceland and Greenland; no Arctic sample or habitat was studied, so the study falls outside the Arctic virus field. 病毒检出与采样发生在纽芬兰的一处展览农场及相关野鸟背景中，北极仅作为经冰岛和格陵兰的可能迁徙路线出现；未研究任何北极样品或生境，因此该研究超出北极病毒领域范围。 [Checked material / 核查材料](https://pmc.ncbi.nlm.nih.gov/articles/PMC9276711/)
 - [Strain-resolved HiFi assemblies reveal seep microbiome adaptive divergence and interactions with viruses](https://doi.org/10.1038/s42003-026-11347-w) — Version unresolved / 版本待确认; The publisher provides an early accepted version. Wait for the final version and verify sampled geography before classifying the evidence. 目前出版方提供提前上线的已接收稿；等待最终版并核对采样地理范围后再分类建档。 [Checked material / 核查材料](https://www.nature.com/articles/s42003-026-11347-w)
 - [10.1093/femsec/fiag133](https://doi.org/10.1093/femsec/fiag133) — Version unresolved / 版本待确认; The publisher lists an accepted manuscript dated 4 December 2026. The accessible landing page contains the abstract but no Methods or Results; check the full published article before promotion. 出版页面将其标为 2026 年 12 月 4 日的接收稿；可访问页面仅含摘要，不含方法和结果，建档前须核查完整发表版本。 [Checked material / 核查材料](https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag133/9190629)
 - [Antarctic intertidal sediments are overlooked hotspots of dimethyl sulfide production associated with Granulosicoccus-containing microbial communities](https://doi.org/10.1186/s40168-026-02568-6) — Version unresolved / 版本待确认; The publisher marks this as early accepted research. Recheck the final results before assigning incubation-based dimethyl sulfide production or attributing it to taxa. 出版方标注为提前上线的已接收文章；待正式结果上线后复核培养测得的二甲基硫产生及其类群归属。 [Checked material / 核查材料](https://link.springer.com/article/10.1186/s40168-026-02568-6)
 - [Changes in gene expression in eukaryotic phytoplankton at the Atlantic-Arctic polar front](https://doi.org/10.1186/s40168-026-02574-8) — Version unresolved / 版本待确认; The publisher landing page is flagged as an early accepted version; defer evidence promotion until the final text is available to verify seasonal and geographic contrasts. 期刊页面标注为提前上线的已接收版本；待正式正文上线后，核查季节与地理对比再纳入证据。 [Checked material / 核查材料](https://link.springer.com/article/10.1186/s40168-026-02574-8)
+- [Metagenomic Survey of Viral Diversity Obtained from Feces of Subantarctic and South American Fur Seals](https://doi.org/10.1371/journal.pone.0151921) — Out of scope / 超出范围; Fecal metagenomes came from deceased fur seals found along the coast of Rio Grande do Sul, Brazil; no Antarctic or subantarctic habitat was sampled, so the study falls outside the polar virus fields despite the species' subantarctic range. 粪便宏基因组来自巴西南里奥格兰德州沿岸发现的死亡海狗；未采集任何南极或亚南极生境样品，尽管物种分布涉及亚南极，该研究仍超出极地病毒领域范围。 [Checked material / 核查材料](https://pmc.ncbi.nlm.nih.gov/articles/PMC4795697/)
 - [10.3389/feart.2026.2007864](https://doi.org/10.3389/feart.2026.2007864) — Version unresolved / 版本待确认; The publisher landing page provided an abstract but no accessible Methods or Results body, and DOI metadata did not resolve during review. Await the verified article version and inspect the survey and detection criteria. 期刊页面可见摘要，但无法查阅方法及结果正文，核查时 DOI 元数据尚未解析。待正式版本可核对后再检视调查设计及目标识别标准。 [Checked material / 核查材料](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.2007864/full)

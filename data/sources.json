@@ -52802,5 +52802,1930 @@
         "global-cold-seeps"
       ]
     }
+  },
+  {
+    "id": "src:fl-ace-lake-light-cycle-seasonality",
+    "doi": "10.1186/s40168-020-00889-8",
+    "citation_key": "FLAceLakeLightCycleSeasonality",
+    "title": "Influence of the polar light cycle on seasonal dynamics of an Antarctic lake microbial community",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes",
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ten-year metagenomic time series with one full seasonal cycle",
+    "study_profile": {
+      "spatial_scope": "Ace Lake, a stratified lake in the Vestfold Hills, East Antarctica: 120 metagenomes from three filter size fractions across the upper oxic zone, the interface and the lower anoxic zone.",
+      "temporal_scope": "Time series from 2006 to 2015; the 2013–2015 sampling has eight time points covering a full Antarctic seasonal cycle.",
+      "sample_design": "Sequenced and annotated metagenomes from each depth zone and filter fraction, then tested community composition against day length, sunlight hours and air temperature.",
+      "habitats": [
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:size-fractionation"
+      ],
+      "measured_or_derived": [
+        "Statistical analysis of the metagenomic time series against external environmental variables, and calculated under-ice light levels.",
+        "Simpson diversity of 120 metagenomes across depth zones and seasons.",
+        "Relative abundance of viral sequences across depth zones in the metagenome time series."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Day length (P = 0.001), sunlight hours (P = 0.002) and air temperature (P = 0.001) were significant explanatory variables for the seasonal structure of the lake community; photosynthetically active radiation at 5 m was over four orders of magnitude lower in winter (0.03 μE m−2 s−1 under 1.2 m of ice) than in summer.",
+      "The largest seasonal changes in alpha diversity occurred at the interface, where the Chlorobium population dominated in summer and declined significantly in winter and spring.",
+      "Viral abundance varied mainly with depth and was highest in the upper, photic zone, where its peak relative abundance reached 46%."
+    ],
+    "limitations": [
+      "One lake, and the seasonal contrasts rest on eight time points in a single year. The statistics show association with light and temperature, not mechanism, and metagenomic relative abundances do not give absolute cell or virus numbers."
+    ],
+    "cite_for": [
+      "Cite for a decade-long Antarctic lake metagenomic record showing seasonal restructuring tied to day length, light and temperature, including summer dominance of Chlorobium at the oxic–anoxic interface and depth-structured viral abundance."
+    ],
+    "do_not_overcite": [
+      "One lake, and the seasonal contrasts rest on eight time points in a single year. The statistics show association with light and temperature, not mechanism, and metagenomic relative abundances do not give absolute cell or virus numbers."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7416419/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-prokaryotes",
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-amundsen-polynya-phytoplankton-viral-lysis",
+    "doi": "10.3390/microorganisms10101967",
+    "citation_key": "FLAmundsenPolynyaPhytoplanktonViralLysis",
+    "title": "Ecological Importance of Viral Lysis as a Loss Factor of Phytoplankton in the Amundsen Sea",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:amundsen-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Dilution-series incubations measuring viral lysis and grazing",
+    "study_profile": {
+      "spatial_scope": "Nine stations near the Dotson and West Getz ice shelves in the Amundsen Sea, inside and outside the Amundsen Sea Polynya, sampled from the icebreaker RV Araon.",
+      "temporal_scope": "Stations 31–57 sampled from 18 January to 2 February 2018.",
+      "sample_design": "Dilution series with 30 kDa and 0.45 µm filtrates separated viral lysis from grazing for individual phytoplankton populations over 24 h; losses were converted to carbon.",
+      "habitats": [
+        "habitat:coastal-polynya",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Dilution-series incubations with 30 kDa and 0.45 µm filtrates and linear-model comparison of the two series.",
+        "Cell-carbon conversion of lysis and grazing rates for each phytoplankton population."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:viral-lysis",
+        "process:microbial-predation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Viral lysis and grazing were measured for 13 of 16 phytoplankton populations and all of them showed viral lysis, at rates comparable to published values for Antarctic and non-Antarctic seas.",
+      "Expressed as cellular carbon, viral lysis was as important a loss factor as grazing, averaging 0.6 µg C L−1 d−1 for each, although the median carbon grazed was significantly higher than the median carbon lysed; a few large lysis events can strongly affect carbon flow."
+    ],
+    "limitations": [
+      "Nine stations in a single summer, with 24 h incubations that can over- or underestimate lysis (reinfection within 12 h, or lysis after 24 h). Lysis and grazing were measured for only 13 of 16 populations, and the median grazed carbon exceeded the median lysed carbon."
+    ],
+    "cite_for": [
+      "Cite for measured viral lysis of Southern Ocean phytoplankton populations and for viral lysis rivalling grazing as a carbon loss in polynya waters."
+    ],
+    "do_not_overcite": [
+      "Nine stations in a single summer, with 24 h incubations that can over- or underestimate lysis (reinfection within 12 h, or lysis after 24 h). Lysis and grazing were measured for only 13 of 16 populations, and the median grazed carbon exceeded the median lysed carbon."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608467/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-endolith-virome-catalog",
+    "doi": "10.1186/s40168-023-01554-6",
+    "citation_key": "FLAntarcticEndolithViromeCatalog",
+    "title": "Highly diverse and unknown viruses may enhance Antarctic endoliths’ adaptability",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:mcmurdo-dry-valleys",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Viral catalog from rock-community metagenomes",
+    "study_profile": {
+      "spatial_scope": "191 rocks colonized by endolithic communities from 38 Antarctic sites, including the Antarctic Peninsula and the McMurdo Dry Valleys; sandstone (141), granite (43), quartz (5) and basalt or dolerite (2).",
+      "temporal_scope": "The dataset combines 191 metagenomes, of which 100 were assembled in an earlier study and the rest were generated here; it is not a single sampling campaign.",
+      "sample_design": "Assembled the metagenomes, identified and quality-graded viral sequences, clustered them at 95% similarity into viral operational taxonomic units and into viral clusters against reference genomes, and predicted hosts.",
+      "habitats": [],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:viral-metagenomics"
+      ],
+      "measured_or_derived": [
+        "Quality grading and clustering of viral sequences from 191 metagenomes against reference viral genomes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The viral catalog held 14,796 sequences (76 complete, 341 high-quality, 1,539 medium-quality, 12,840 low-quality) including 2,695 prophages, and only 1.8% (41 of 2,286) of the viral clusters included reference sequences, which the authors read as highly diverse, novel phage populations."
+    ],
+    "limitations": [
+      "Most of the 14,796 viral sequences are low-quality fragments, only 76 are complete, and novelty is measured against reference databases, so it shows database gaps and not necessarily distinct biology; host links are computational predictions."
+    ],
+    "cite_for": [
+      "Cite for the scale of the viral catalog from Antarctic rock communities and for the very low share of viral clusters with reference genomes."
+    ],
+    "do_not_overcite": [
+      "Most of the 14,796 viral sequences are low-quality fragments, only 76 are complete, and novelty is measured against reference databases, so it shows database gaps and not necessarily distinct biology; host links are computational predictions."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10165816/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-influenza-persistence-reassortment",
+    "doi": "10.1128/jvi.01404-16",
+    "citation_key": "FLAntarcticInfluenzaPersistenceReassortment",
+    "title": "Evidence for the Introduction, Reassortment, and Persistence of Diverse Influenza A Viruses in Antarctica",
+    "year": 2016,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctic-peninsula",
+      "region:king-george-island",
+      "region:livingston-island"
+    ],
+    "expedition_ids": [],
+    "study_type": "Avian influenza surveillance with virus isolation, serology and dated phylogenies",
+    "study_profile": {
+      "spatial_scope": "Penguins, skuas and snowy sheathbills at five Antarctic Peninsula sites, including Kopaitik Island, Paradise Bay, Cape Shirreff (Livingston Island) and Narebski Point (King George Island).",
+      "temporal_scope": "Cloacal swabs and feces collected 28 January–9 February 2014 and 8 January–8 February 2015; chinstrap sera in 2015.",
+      "sample_design": "Screened samples by matrix-gene RT-PCR, isolated viruses in eggs, sequenced genomes for maximum-likelihood and molecular-clock phylogenies, and tested sera for nucleoprotein antibodies.",
+      "habitats": [
+        "habitat:seabird-colony"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:cultivation",
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Segment sequencing and phylogenetic placement against global avian influenza datasets.",
+        "Full-genome sequencing and lineage assignment of each segment.",
+        "RT-PCR screening counts and nucleoprotein antibody assays."
+      ],
+      "focal_taxa": [
+        "taxon:avian-influenza-a",
+        "taxon:penguins"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "An H11 virus from a snowy sheathbill in 2014 was more than 99% identical in its HA, MP and NS segments to the H11N2 viruses found in Adélie penguins in 2013, indicating that this highly divergent lineage persisted locally.",
+      "A novel H5N5 virus isolated from a chinstrap penguin in 2015 carried seven gene segments from North American avian lineages and an N5 segment from Eurasian lineages, consistent with a recent introduction rather than local persistence.",
+      "Influenza RNA was found in only 10 of 1,089 samples (0.9%) across 2013–2015, yet 17.9% of chinstrap penguin sera (55 of 307) carried nucleoprotein antibodies."
+    ],
+    "limitations": [
+      "Very few positives from two summers at a few colonies make prevalence imprecise; divergence dates depend on molecular-clock assumptions, and only partial segments were obtained for the H11 virus."
+    ],
+    "cite_for": [
+      "Cite for evidence that a distinct H11 influenza lineage persisted in Antarctica across years while a new H5N5 reassortant was introduced, supporting Antarctica as an avian-influenza evolutionary sink."
+    ],
+    "do_not_overcite": [
+      "Very few positives from two summers at a few colonies make prevalence imprecise; divergence dates depend on molecular-clock assumptions, and only partial segments were obtained for the H11 virus."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068520/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-penguin-tick-rna-viromes",
+    "doi": "10.1038/s41396-020-0643-1",
+    "citation_key": "FLAntarcticPenguinTickRnaViromes",
+    "title": "Sustained RNA virome diversity in Antarctic penguins and their ticks",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctic-peninsula",
+      "region:king-george-island"
+    ],
+    "expedition_ids": [],
+    "study_type": "Total-RNA virome survey of penguins and their ticks",
+    "study_profile": {
+      "spatial_scope": "Cloacal swabs from gentoo, chinstrap and Adélie penguins and Ixodes uriae ticks at colonies on Kopaitik Island, Paradise Bay and King George Island, Antarctic Peninsula.",
+      "temporal_scope": "Gentoo, chinstrap and Adélie penguins were sampled in the 2014, 2015 and 2016 seasons respectively.",
+      "sample_design": "Pooled swab and tick RNA libraries were sequenced, assembled and screened against nucleotide and protein databases; viruses were split into likely bird- and tick-associated groups by phylogeny.",
+      "habitats": [
+        "habitat:seabird-colony",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Assembly and protein-level screening of pooled cloacal-swab libraries, with phylogenetic placement of RdRp sequences.",
+        "Tick RNA libraries screened and cross-mapped against penguin libraries."
+      ],
+      "focal_taxa": [
+        "taxon:penguins",
+        "taxon:avian-influenza-a"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Three penguin species carried 13 likely bird-associated RNA virus species from families including Astroviridae, Caliciviridae, Paramyxoviridae, Picornaviridae and Orthomyxoviridae; the influenza A virus found in chinstraps was an H5N5 identical to one reported earlier.",
+      "Ixodes uriae ticks from the nesting sites carried nine viral species; the most abundant was a variant of Taggert virus, a nairovirus previously found in penguin ticks on subantarctic Macquarie Island."
+    ],
+    "limitations": [
+      "Pooled libraries from few individuals per species and site, each species in a single season; read counts give relative abundance only, and host assignment of most viruses is inferred from phylogeny."
+    ],
+    "cite_for": [
+      "Cite for the breadth of RNA viruses in Antarctic Peninsula penguins and their ticks, countering the view that penguins face little pathogen exposure."
+    ],
+    "do_not_overcite": [
+      "Pooled libraries from few individuals per species and site, each species in a single season; read counts give relative abundance only, and host assignment of most viruses is inferred from phylogeny."
+    ],
+    "data_accessions": [
+      "SAMN09217486-87",
+      "SAMN13567271-74",
+      "SAMN13567241-44"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305176/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-seabird-hpaiv-survey-2023-24",
+    "doi": "10.1038/s41598-025-14651-3",
+    "citation_key": "FLAntarcticSeabirdHpaivSurvey202324",
+    "title": "Tracking HPAIV H5 through a geographic survey of Antarctic seabird populations",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctic-peninsula",
+      "region:west-antarctica",
+      "region:amundsen-sea",
+      "region:ross-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seabird nesting-site surveillance with RT-PCR screening",
+    "study_profile": {
+      "spatial_scope": "115 seabirds sampled at nesting sites across the Antarctic Peninsula, Weddell Sea and West Antarctica, including the Bellingshausen, Amundsen and Ross Sea sectors.",
+      "temporal_scope": "Surveys during December 2023 and January 2024.",
+      "sample_design": "RT-PCR screening for H5 high-pathogenicity avian influenza virus; suspected cases and randomly chosen negatives were re-run three times with a blank control in each run.",
+      "habitats": [
+        "habitat:seabird-colony"
+      ],
+      "methods": [
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "RT-PCR screening counts by species and region, repeated three times for suspected cases."
+      ],
+      "focal_taxa": [
+        "taxon:penguins",
+        "taxon:avian-influenza-a"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Of 115 individuals sampled, nine were RT-PCR suspected for H5 HPAIV (eight Adélie penguins and one Antarctic cormorant), almost all at Beagle Island near the Danger Islands at the northern tip of the Antarctic Peninsula; the other 64 samples from the western Bellingshausen Sea, Amundsen Sea and Ross Sea had no suspected cases."
+    ],
+    "limitations": [
+      "Nine cases are reported as RT-PCR suspected rather than confirmed H5N1. The sample is small (115 birds) and uneven across regions, so non-detection elsewhere does not show absence."
+    ],
+    "cite_for": [
+      "Cite for suspected H5 HPAIV in Adélie penguins and an Antarctic cormorant near the northern tip of the Antarctic Peninsula in the 2023/24 summer, and for the lack of suspected cases in the 64 samples from the western Bellingshausen, Amundsen and Ross Sea sectors."
+    ],
+    "do_not_overcite": [
+      "Nine cases are reported as RT-PCR suspected rather than confirmed H5N1. The sample is small (115 birds) and uneven across regions, so non-detection elsewhere does not show absence."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343924/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-micromonas-polaris-viruses",
+    "doi": "10.3390/v9060134",
+    "citation_key": "FLArcticMicromonasPolarisViruses",
+    "title": "Characterization and Temperature Dependence of Arctic Micromonas polaris Viruses",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Virus isolate characterization with temperature-dependent growth experiments",
+    "study_profile": {
+      "spatial_scope": "Four virus strains (MpoV-44T to 47T) isolated from waters around Spitsbergen that infect Arctic Micromonas polaris, with host strain TX-01 isolated from Kongsfjorden (78.9°N).",
+      "temporal_scope": "MpoV-44T was isolated in winter 2006 and MpoV-45T to 47T in spring and summer; the host TX-01 was isolated on 19 April 2014.",
+      "sample_design": "Characterized particles by electron microscopy, genome size by pulsed-field gel electrophoresis and phylogeny by marker genes, tested host range and thermal stability, and followed lysis at 0.5–7 °C; metagenomes were screened for homologs.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Transmission electron microscopy, pulsed-field gel electrophoresis and host-range tests.",
+        "Lysis experiments at four temperatures with one-way ANOVA of burst sizes."
+      ],
+      "focal_taxa": [
+        "taxon:micromonas-polaris"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The four Arctic viruses had particles of about 119–121 nm; MpoV-45T, 46T and 47T had genomes of 191 ± 3 kb, and MpoV-44T had the broadest host range, the only one infecting four Micromonas strains that grow at 8, 15 or 20 °C.",
+      "For MpoV-45T infecting host TX-01, the latent period stayed at 16–24 h across 0.5, 2.5, 3.5 and 7 °C, whereas burst size differed significantly between temperatures and declined at lower temperatures, by 15% at 2.5 °C and 28% at 0.5 °C."
+    ],
+    "limitations": [
+      "Four isolates and a temperature series run mainly on one virus–host pair (MpoV-45T with TX-01) under culture conditions, so results do not give in situ infection rates or the share of host mortality caused by viruses."
+    ],
+    "cite_for": [
+      "Cite for the characteristics of Arctic Micromonas polaris viruses and for the finding that latent period stays fixed across 0.5–7 °C while burst size falls in the cold."
+    ],
+    "do_not_overcite": [
+      "Four isolates and a temperature series run mainly on one virus–host pair (MpoV-45T with TX-01) under culture conditions, so results do not give in situ infection rates or the share of host mortality caused by viruses."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490811/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-wildlife-california-serogroup-viruses",
+    "doi": "10.3201/eid2901.220154",
+    "citation_key": "FLArcticWildlifeCaliforniaSerogroupViruses",
+    "title": "Widespread Exposure to Mosquitoborne California Serogroup Viruses in Caribou, Arctic Fox, Red Fox, and Polar Bears, Canada",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Wildlife serosurvey for mosquito-borne viruses",
+    "study_profile": {
+      "spatial_scope": "Sera from 517 caribou, 297 Arctic foxes, 77 red foxes and 377 polar bears across the Canadian North, tested for antibodies to snowshoe hare virus and Jamestown Canyon virus.",
+      "temporal_scope": "Caribou sampled 2010–2019 across Nunavik, Nunavut, Yukon, British Columbia and the Northwest Territories; polar bear samples spanned a longer timeline, including resampled bears from 1995–1998 and 2015–2017.",
+      "sample_design": "Screened sera with a competitive ELISA (inhibition above 30% counted as seropositive), confirmed subsets of 18 caribou and 4 foxes by plaque reduction neutralization tests, and related polar bear seroprevalence to biological and climatic factors.",
+      "habitats": [
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:biochemical-assay"
+      ],
+      "measured_or_derived": [
+        "Competitive ELISA screening of sera with neutralization-test confirmation of subsets.",
+        "Competitive ELISA seroprevalence with regression on biological and climatic factors."
+      ],
+      "focal_taxa": [
+        "taxon:polar-bear"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Mean seroprevalence was 63% in caribou (95% CI 58–67%, n = 517), 4% in Arctic foxes (95% CI 2–7%, n = 297) and 12% in red foxes (95% CI 6–21%, n = 77); caribou were most often exposed, likely to Jamestown Canyon virus, with seroprevalence above 80% in the Northwest Territories and Nunavut.",
+      "Seroprevalence in polar bears was 28% (95% CI 24–33%, n = 377), adult females were 2.6 times (95% CI 1.6–4.2) more likely than adult males to be seropositive, and bears sampled repeatedly (3 in 1995–1998, 2 in 2015–2017) had positive titers that fell below the assay threshold at later sampling."
+    ],
+    "limitations": [
+      "Antibodies show past exposure, not current infection, and the competitive ELISA detects antibodies to related viruses; only a subset (18 caribou, 4 foxes) was checked by neutralization tests. Samples came from different programs, places and years."
+    ],
+    "cite_for": [
+      "Cite for seroprevalence of California serogroup viruses in Canadian Arctic wildlife: 63% in caribou, 28% in polar bears, 12% in red foxes and 4% in Arctic foxes."
+    ],
+    "do_not_overcite": [
+      "Antibodies show past exposure, not current infection, and the competitive ELISA detects antibodies to related viruses; only a subset (18 caribou, 4 foxes) was checked by neutralization tests. Samples came from different programs, places and years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9796188/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-barents-sea-autumn-bacteria-viruses",
+    "doi": "10.3390/biology11060845",
+    "citation_key": "FLBarentsSeaAutumnBacteriaViruses",
+    "title": "Pelagic Bacteria and Viruses in a High Arctic Region: Environmental Control in the Autumn Period",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Autumn transect survey of bacteria, viruses and environment",
+    "study_profile": {
+      "spatial_scope": "Nine stations on two transects in the northeastern Barents Sea, sampled from R/V Dalnie Zelentsy across Barents Sea and Arctic water masses, from the 0–100 m layers to the bottom layer.",
+      "temporal_scope": "Samples collected 8–11 November 2020.",
+      "sample_design": "Measured temperature, salinity, nutrients, chlorophyll a, zooplankton, and bacterial and viral abundance, then related the microbial parameters to the environment with redundancy analysis and Pearson correlations.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Counts of bacteria and viruses in samples from nine stations and several depth layers.",
+        "Pearson correlation with Benjamini–Hochberg adjustment and Kruskal–Wallis tests across layers.",
+        "Redundancy analysis of microbial parameters against environmental variables."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Bacterial abundance ranged from 2.20 to 10.68 × 10^5 cells mL−1 (mean 4.97 × 10^5) and viral abundance from 0.86 to 14.98 × 10^6 particles mL−1 (mean 6.10 × 10^6), giving a virus-to-bacterium ratio of 1–28 (mean 11).",
+      "Viral abundance was positively correlated with bacterial abundance and biomass, and the surface and intermediate layers held significantly higher values than other layers.",
+      "The first two redundancy-analysis axes explained 48.0% and 12.7% of the variability in the microbial parameters, and the first axis was positively correlated with nitrate and negatively with water temperature and oxygen."
+    ],
+    "limitations": [
+      "A single four-day cruise at nine stations, so the results describe one autumn snapshot and not seasonal or interannual change; correlations with environment do not establish causes."
+    ],
+    "cite_for": [
+      "Cite for autumn bacterial and viral abundances, the virus-to-bacterium ratio and the environmental correlates of microbial plankton in the northeastern Barents Sea in November 2020."
+    ],
+    "do_not_overcite": [
+      "A single four-day cruise at nine stations, so the results describe one autumn snapshot and not seasonal or interannual change; correlations with environment do not establish causes."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9220044/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-brazil-antarctica-giant-virus-isolates",
+    "doi": "10.1186/s12985-018-0930-x",
+    "citation_key": "FLBrazilAntarcticaGiantVirusIsolates",
+    "title": "Ubiquitous giants: a plethora of giant viruses found in Brazil and Antarctica",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Amoebal co-culture survey of giant viruses",
+    "study_profile": {
+      "spatial_scope": "976 clinical and environmental samples, mostly from Brazil, plus seven Antarctic environmental samples collected through the Brazilian Antarctic Program.",
+      "temporal_scope": "Samples collected between 2014 and 2017.",
+      "sample_design": "Inoculated samples onto Acanthamoeba cultures and identified isolates by staining, specific PCR, sequencing and electron microscopy.",
+      "habitats": [],
+      "methods": [
+        "method:cultivation",
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Isolation success per collection region, with electron microscopy and PCR identification."
+      ],
+      "focal_taxa": [
+        "taxon:nucleocytoviricota"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Four of seven Antarctic samples (57%) yielded giant viruses with mimivirus-like particles of about 750 nm, the first giant amoebal viruses isolated in Antarctica; across all samples, 64 of 68 isolates were mimiviruses."
+    ],
+    "limitations": [
+      "Only seven Antarctic samples, so the 57% isolation rate rests on four isolates; amoebal culture recovers only viruses that infect the laboratory hosts and says nothing about natural hosts, abundance or the Antarctic habitat sampled."
+    ],
+    "cite_for": [
+      "Cite for the first giant amoebal viruses isolated from Antarctica and for mimiviruses dominating culture-based giant-virus recovery."
+    ],
+    "do_not_overcite": [
+      "Only seven Antarctic samples, so the 57% isolation rate rests on four isolates; amoebal culture recovers only viruses that infect the laboratory hosts and says nothing about natural hosts, abundance or the Antarctic habitat sampled."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5784613/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-crozet-kerguelen-h5n1-elephant-seals",
+    "doi": "10.1038/s41467-025-64297-y",
+    "citation_key": "FLCrozetKerguelenH5N1ElephantSeals",
+    "title": "Circumpolar spread of avian influenza H5N1 to southern Indian Ocean islands",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Outbreak investigation with virus sequencing and serology",
+    "study_profile": {
+      "spatial_scope": "Southern elephant seals, king penguins and other seabirds on Possession Island (Crozet) and Kerguelen in the southern Indian Ocean, plus archived adult elephant-seal plasma from Kerguelen.",
+      "temporal_scope": "Abnormal mortality of elephant-seal pups was first noticed in the third week of October 2024 on Possession Island; carcasses were then sampled on Crozet and Kerguelen.",
+      "sample_design": "Brain-swab antigen tests and qRT-PCR on carcasses, whole-genome sequencing of 25 samples, phylogenetic placement, a scan of haemagglutinin markers, and competitive ELISA on plasma collected before 2024.",
+      "habitats": [
+        "habitat:wildlife-host",
+        "habitat:seabird-colony"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics",
+        "method:biochemical-assay"
+      ],
+      "measured_or_derived": [
+        "qRT-PCR on carcass samples from both island groups.",
+        "Whole-genome sequencing of 25 samples with phylogenetic genotyping and a scan of haemagglutinin markers."
+      ],
+      "focal_taxa": [
+        "taxon:h5n1-clade-2344b",
+        "taxon:pinnipeds"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "qRT-PCR detected H5N1 in 91% (65 of 71) of carcasses tested across the two island groups, including 88% (32 of 36) of southern elephant seals on Crozet and 100% (10 of 10) on Kerguelen.",
+      "All sequenced viruses were clade 2.3.4.4b genotype B3.2, as mostly detected in South America and south polar areas, and carried haemagglutinin substitutions S133A, S154N and T156A that earlier work linked to stronger binding to human-type receptors."
+    ],
+    "limitations": [
+      "Carcass-based sampling after the outbreak began, so positivity among carcasses is not prevalence in living populations; the phylogeny has long unsampled branches, so the route and timing of arrival remain uncertain, and marker substitutions read from sequence do not establish human infection risk."
+    ],
+    "cite_for": [
+      "Cite for H5N1 clade 2.3.4.4b mortality in southern elephant seals and seabirds on Crozet and Kerguelen in 2024, and for the viruses' B3.2 genotype shared with South American and south polar detections."
+    ],
+    "do_not_overcite": [
+      "Carcass-based sampling after the outbreak began, so positivity among carcasses is not prevalence in living populations; the phylogeny has long unsampled branches, so the route and timing of arrival remain uncertain, and marker substitutions read from sequence do not establish human infection risk."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479825/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-mosquito-virome-kangerlussuaq",
+    "doi": "10.1038/s41598-025-01086-z",
+    "citation_key": "FLGreenlandMosquitoViromeKangerlussuaq",
+    "title": "Metagenomic analysis of mosquitoes from Kangerlussuaq, Greenland reveals a unique virome",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metagenomic survey of Arctic mosquitoes",
+    "study_profile": {
+      "spatial_scope": "Mosquitoes trapped at an open-air camp at lake Sanningasoq, about 11.5 km northeast of Kangerlussuaq (67°01′N, 50°41′W) in central-western Greenland.",
+      "temporal_scope": "Specimens trapped in 2022 and 2023; in 2023, 70 mosquitoes were homogenised individually in nucleic-acid stabilizer immediately after trapping.",
+      "sample_design": "Identified mosquitoes by morphology and COI sequencing, then sequenced total nucleic acids, mapped reads to virus families, assembled contigs and built phylogenies of novel viral sequences.",
+      "habitats": [],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:viral-metagenomics",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Morphological identification confirmed by COI sequence comparison.",
+        "Read mapping to virus families and phylogenetic placement of assembled contigs."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Most mosquitoes collected in 2022 were identified as Aedes impiger, with COI identities above 99% to published A. impiger and A. nigripes sequences, whereas earlier surveys in western Greenland had suggested that A. nigripes was the only species present.",
+      "Virus reads mapped to many families of single-stranded and double-stranded RNA viruses and retroviruses, with the highest share of virus reads in both mosquito species in unassigned-genus Totiviridae, Chrysoviridae and Flaviviridae; phylogenetic analysis identified two novel flavi-like sequences (35% polyprotein similarity to the nearest published one), two novel orthomyxo-like sequences, and two novel phasiviruses and two novel phasmaviruses."
+    ],
+    "limitations": [
+      "Poor nucleic-acid quality in the 2022 specimens meant most reads mapped to host and bacterial genomes, some contigs were short or weakly supported, and detecting viral sequences in mosquitoes does not show that the viruses infect vertebrates."
+    ],
+    "cite_for": [
+      "Cite for a metagenomic virome of Greenland mosquitoes, including Aedes impiger as the dominant species where earlier surveys reported only A. nigripes, and several novel RNA virus sequences."
+    ],
+    "do_not_overcite": [
+      "Poor nucleic-acid quality in the 2022 specimens meant most reads mapped to host and bacterial genomes, some contigs were short or weakly supported, and detecting viral sequences in mosquitoes does not show that the viruses infect vertebrates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085661/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-isfjorden-warming-co2-microcosms",
+    "doi": "10.3389/fmicb.2019.00494",
+    "citation_key": "FLIsfjordenWarmingCo2Microcosms",
+    "title": "Warming and CO2 Enhance Arctic Heterotrophic Microbial Activity",
+    "year": 2019,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Factorial microcosm experiment on temperature and pCO2",
+    "study_profile": {
+      "spatial_scope": "Seawater collected just outside Isfjorden, Svalbard (78.08°N, 13.47°E), incubated in 18 replicated 20 L microcosms at 1, 6 and 10 °C under low and high pCO2.",
+      "temporal_scope": "Seawater collected on 23 June 2010 from R/V Viking Explorer; the experiment ran for 13 days.",
+      "sample_design": "Held microcosms at three temperatures with low or high bubbled CO2 and measured carbonate chemistry, chlorophyll, bacterial production, grazing, and lytic and lysogenic viral production over time.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:mesocosm",
+        "method:isotope-rate-assay"
+      ],
+      "measured_or_derived": [
+        "Measured bacterial production and grazing in triplicated microcosms, with analysis of covariance against pCO2 within each temperature.",
+        "Comparison of lytic and lysogenic viral production and grazing against bacterial production across treatments."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-growth",
+        "process:lysogeny",
+        "process:viral-lysis",
+        "process:microbial-predation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Bacterial production increased through the experiment in all treatments and was highest at 10 °C, and it rose significantly with pCO2 at 6 and 10 °C, with a steeper slope at 10 °C; grazing rates tended to increase at 6 and 10 °C.",
+      "The authors conclude that the effects of pCO2 and temperature on bacterial production are additive and that the increase in bacterial production enhanced lysogeny more than viral lysis, which would alter carbon fluxes in the microbial food web."
+    ],
+    "limitations": [
+      "One water mass sampled on one date and incubated for 13 days in 20 L microcosms, so the results show short-term responses of that community, not long-term adaptation or the response of the whole food web."
+    ],
+    "cite_for": [
+      "Cite for the combined effect of warming and elevated pCO2 on bacterial production in Arctic seawater, and for the finding that higher bacterial production favored lysogeny more than viral lysis."
+    ],
+    "do_not_overcite": [
+      "One water mass sampled on one date and incubated for 13 days in 20 L microcosms, so the results show short-term responses of that community, not long-term adaptation or the response of the whole food web."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6436474/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-james-ross-island-skua-h5n1-2024",
+    "doi": "10.3389/fvets.2024.1423404",
+    "citation_key": "FLJamesRossIslandSkuaH5N12024",
+    "title": "Confirmation of highly pathogenic avian influenza H5N1 in skuas, Antarctica 2024",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:king-george-island",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Wildlife surveillance and mortality-event investigation",
+    "study_profile": {
+      "spatial_scope": "Regular surveillance of penguins, flying seabirds and marine mammals around Fildes Peninsula, King George Island, plus an investigation of dead skuas near Mendel Base on James Ross Island.",
+      "temporal_scope": "Surveillance expeditions from 16 December 2023 to 23 March 2024; the James Ross Island report arrived on 28 February 2024.",
+      "sample_design": "Collected swabs from live, freshly dead and carcass animals, processed them within 24 h at Professor Julio Escudero Base, and subtyped and pathotyped positives by RT-PCR using NVSL protocols.",
+      "habitats": [
+        "habitat:seabird-colony",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "RT-PCR subtyping and pathotyping of swabs from the carcasses.",
+        "Diagnostic testing of swabs from the carcasses."
+      ],
+      "focal_taxa": [
+        "taxon:h5n1-clade-2344b",
+        "taxon:penguins"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Five dead skuas found near Mendel Base on James Ross Island were sampled, and all deceased skuas tested positive for clade 2.3.4.4 H5N1 with threshold-cycle values of 13–20.7, indicating high viral loads.",
+      "In late February 2024, 15 chinstrap penguin carcasses observed at Elephant's Beach all tested negative for highly pathogenic avian influenza."
+    ],
+    "limitations": [
+      "A handful of carcasses and opportunistic sampling, so the results show detection in specific birds and not prevalence; viral load does not establish cause of death, and negative penguin carcasses do not show absence from penguins."
+    ],
+    "cite_for": [
+      "Cite for confirmation of clade 2.3.4.4 H5N1 in dead skuas on James Ross Island in February–March 2024 and for negative results in chinstrap penguin carcasses at Elephant's Beach."
+    ],
+    "do_not_overcite": [
+      "A handful of carcasses and opportunistic sampling, so the results show detection in specific birds and not prevalence; viral load does not establish cause of death, and negative penguin carcasses do not show absence from penguins."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11660801/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-kongsfjorden-ncldv-plankton-covariance",
+    "doi": "10.3390/microorganisms11010169",
+    "citation_key": "FLKongsfjordenNcldvPlanktonCovariance",
+    "title": "Covariance of Marine Nucleocytoplasmic Large DNA Viruses with Eukaryotic Plankton Communities in the Sub-Arctic Kongsfjorden Ecosystem: A Metagenomic Analysis of Marine Microbial Ecosystems",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:ny-alesund"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metavirome and metabarcoding survey of a fjord",
+    "study_profile": {
+      "spatial_scope": "Surface and bottom waters of Kongsfjorden, Svalbard, at eight sites in April 2018 and six sites in June 2018, with the April NCLDV assemblage (mean salinity 30, 0 °C) analysed in detail.",
+      "temporal_scope": "Sampled in April 2018 from RV TEISTEN and in June 2018 from RV MS-FARM.",
+      "sample_design": "Sequenced metaviromes to identify NCLDV contigs, profiled eukaryotic plankton by metabarcoding, and tested NCLDV–plankton lineage pairs by Pearson correlation with significance and coefficient thresholds.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:edna-metabarcoding"
+      ],
+      "measured_or_derived": [
+        "Metavirome contig classification and NMDS grouping of NCLDV assemblages.",
+        "Bivariate Pearson correlations among lineages with mean relative abundance above 1%."
+      ],
+      "focal_taxa": [
+        "taxon:nucleocytoviricota"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The April NCLDV group comprised Mimiviridae (31.8%), Poxviridae (25.1%), Phycodnaviridae (14.7%), Pandoraviridae (13.1%) and Iridoviridae (7.4%), and the most abundant virus was vOTU #075 (Mimivirus terra2) at a relative abundance of 7.11%.",
+      "Forty-eight common NCLDV–eukaryotic plankton lineage pairs showed strong positive correlations (r > 0.5, p < 0.05), and NCLDV lineages correlated significantly with the known host group Dinophyceae (r = 0.65, p = 0.01)."
+    ],
+    "limitations": [
+      "Two sampling months in one year at a handful of fjord sites; correlations between virus and plankton lineages do not show infection or host range, and metavirome relative abundances are not absolute counts."
+    ],
+    "cite_for": [
+      "Cite for the family-level composition of the April Kongsfjorden NCLDV community and for correlations between NCLDV lineages and eukaryotic plankton, including Dinophyceae."
+    ],
+    "do_not_overcite": [
+      "Two sampling months in one year at a handful of fjord sites; correlations between virus and plankton lineages do not show infection or host range, and metavirome relative abundances are not absolute counts."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9862967/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-labrador-baffin-archipelago-prokaryote-virus-communities",
+    "doi": "10.1038/ismej.2013.56",
+    "citation_key": "FLLabradorBaffinArchipelagoProkaryoteVirusCommunities",
+    "title": "Effects of environmental variation and spatial distance on Bacteria, Archaea and viruses in sub-polar and arctic waters",
+    "year": 2013,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:labrador-sea",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Gradient survey with variation partitioning and Mantel tests",
+    "study_profile": {
+      "spatial_scope": "Thirteen stations from the Labrador Sea (LS1–LS3) through Baffin Bay (BB1–BB5) to the Arctic Archipelago (AA1–AA5), sampled through the water column to depths of up to 1,000 m.",
+      "temporal_scope": "A cruise from Halifax, Nova Scotia, to Kugluktuk, Nunavut, aboard CCGS Louis S. St-Laurent from 6 to 24 July 2007.",
+      "sample_design": "Counted prokaryotes and viruses by flow cytometry, profiled bacterial, archaeal and viral community composition by fingerprinting methods, then partitioned variation among environmental, spatial and other factors and ran partial Mantel tests.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:flow-cytometry"
+      ],
+      "measured_or_derived": [
+        "Variation partitioning of community composition among environmental and spatial variables for each area and overall.",
+        "Partial Mantel statistics on community distance matrices."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The fraction of variation in bacterial, archaeal and viral community composition left unexplained by the measured factors tended to increase from the Labrador Sea to Baffin Bay and the Arctic Archipelago, while environmental variables explained a significant fraction of bacterial community variation in each area and overall.",
+      "Partial Mantel tests that corrected for environmental variation and for spatial distance linked changes in viral community composition significantly to bacterial and archaeal community composition, including in the Labrador Sea."
+    ],
+    "limitations": [
+      "One summer cruise with fingerprinting-level community data, so taxa are not resolved and results do not give seasonal change; correlations between viral and prokaryotic composition do not identify host–virus pairs."
+    ],
+    "cite_for": [
+      "Cite for the finding that the share of community variation left unexplained rose from the sub-polar Labrador Sea to the Arctic Archipelago, and for virus communities tracking bacterial and archaeal communities after correcting for spatial distance in the Labrador Sea."
+    ],
+    "do_not_overcite": [
+      "One summer cruise with fingerprinting-level community data, so taxa are not resolved and results do not give seasonal change; correlations between viral and prokaryotic composition do not identify host–virus pairs."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3721122/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-modern-fossil-pithovirus-comparison",
+    "doi": "10.1093/gbe/evw153",
+    "citation_key": "FLModernFossilPithovirusComparison",
+    "title": "Comparison of a Modern and FossilPithovirusReveals Its Genetic Conservation and Evolution",
+    "year": 2016,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Comparative genomics of a modern isolate and a permafrost-derived giant virus",
+    "study_profile": {
+      "spatial_scope": "A modern giant virus, Pithovirus massiliensis, isolated from sewage at La Ciotat, France, compared with the previously described P. sibericum recovered from 30,000-year-old Siberian permafrost.",
+      "temporal_scope": "Nine sewage samples were taken for isolation; divergence between the strains was referenced to the 30,000-year age of the permafrost sample.",
+      "sample_design": "Isolated the modern virus in amoebae, sequenced and assembled its genome, and compared gene content, divergence and the dN/dS ratio with the permafrost virus and with other closely related microbes.",
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:isolate-genome-sequencing",
+        "method:cultivation",
+        "method:microscopy",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Genome sequencing and assembly of the modern isolate, with ortholog comparison against P. sibericum.",
+        "Pairwise dN/dS across orthologs, compared with 37 closely related microbial pairs, and time calibration to the permafrost age."
+      ],
+      "focal_taxa": [
+        "taxon:pithoviridae"
+      ],
+      "focal_processes": [
+        "process:microbial-evolution"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The modern P. massiliensis genome assembled into one major scaffold of 683 kbp with a G + C content of 35%, similar to P. sibericum, and orthologous genes reached about 93.5% of the P. sibericum genome content.",
+      "Divergence between the two strains was calibrated against the 30,000-year-old permafrost, and the mean dN/dS for Pithovirus was 0.11 (SD 0.1), which the authors read as strong genetic conservation."
+    ],
+    "limitations": [
+      "One modern and one permafrost genome. The modern isolate is not Arctic, and the divergence interpretation depends on the assumed 30,000-year age of the permafrost sample."
+    ],
+    "cite_for": [
+      "Cite for near-identical gene content, about 93.5% orthologous genes, between a modern Pithovirus and one preserved in 30,000-year-old Siberian permafrost."
+    ],
+    "do_not_overcite": [
+      "One modern and one permafrost genome. The modern isolate is not Arctic, and the divergence interpretation depends on the assumed 30,000-year age of the permafrost sample."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5010891/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-penguin-island-h11n2-phylogeography",
+    "doi": "10.1128/spectrum.01427-22",
+    "citation_key": "FLPenguinIslandH11N2Phylogeography",
+    "title": "Influenza A(H11N2) Virus Detection in Fecal Samples from Adélie ( Pygoscelis adeliae ) and Chinstrap ( Pygoscelis antarcticus ) Penguins, Penguin Island, Antarctica",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:king-george-island"
+    ],
+    "expedition_ids": [],
+    "study_type": "Fecal RT-PCR surveillance with phylogeographic analysis",
+    "study_profile": {
+      "spatial_scope": "95 avian fecal samples from eight localities in the South Shetland Islands near the Antarctic Peninsula, including Comandante Ferraz Station, Potter Peninsula, Ardley Island and Penguin Island, which supplied seven samples.",
+      "temporal_scope": "Fecal samples collected in November and in January–February of the 2019–2020 breeding season during two field expeditions.",
+      "sample_design": "Screened feces by RT-PCR for influenza A virus, sequenced whole or partial genomes from positives, and ran Bayesian phylogeographic and molecular-clock analyses of all eight H11N2 segments.",
+      "habitats": [
+        "habitat:seabird-colony"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "RT-PCR screening of fecal samples with threshold-cycle criteria.",
+        "Bayesian phylogeographic trees and root-to-tip temporal-structure tests for each segment."
+      ],
+      "focal_taxa": [
+        "taxon:penguins",
+        "taxon:avian-influenza-a"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Five of seven fecal samples from Penguin Island were positive for avian influenza virus (threshold cycle values 25.9–39.2), four from the environment of a chinstrap penguin colony; this is the first detection of H11N2 on Penguin Island.",
+      "All available Antarctic H11N2 viruses, from Adélie and chinstrap penguins, clustered in one highly supported clade in all eight gene segments (posterior probability 1.0), and seven of the eight segments showed a significant association between elapsed time and molecular divergence."
+    ],
+    "limitations": [
+      "Only seven samples came from Penguin Island and four whole or partial genomes were obtained; fecal RNA detection does not show active infection or transmission, and molecular-clock estimates are limited by few Antarctic sequences."
+    ],
+    "cite_for": [
+      "Cite for the detection of H11N2 influenza A virus in penguin feces on Penguin Island and for the single, well-supported Antarctic H11N2 clade across all eight segments."
+    ],
+    "do_not_overcite": [
+      "Only seven samples came from Penguin Island and four whole or partial genomes were obtained; fecal RNA detection does not show active infection or transmission, and molecular-clock estimates are limited by few Antarctic sequences."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603087/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-phage-antibiotic-resistance-genes-antarctic",
+    "doi": "10.3390/microorganisms8091293",
+    "citation_key": "FLPhageAntibioticResistanceGenesAntarctic",
+    "title": "Antibiotic Resistance Genes in Phage Particles from Antarctic and Mediterranean Seawater Ecosystems",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:livingston-island",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "qPCR survey of resistance genes in phage DNA, with induction experiments",
+    "study_profile": {
+      "spatial_scope": "Ten Antarctic seawater samples from sites off Livingston Island (South Shetland Islands) and the Antarctic Peninsula, compared with 20 Mediterranean seawater samples from off Barcelona; shellfish and induced Antarctic bacterial communities were also examined.",
+      "temporal_scope": "Mediterranean samples were taken between February and October 2019; the Antarctic set is ten seawater samples plus induced bacterial communities.",
+      "sample_design": "Isolated phage particles from seawater and from induced Antarctic bacterial communities, extracted their DNA and quantified resistance genes by qPCR; also propagated phages in bacterial cultures.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "qPCR detection of resistance genes in phage DNA from seawater, compared between the two regions.",
+        "Induction of Antarctic bacterial communities followed by qPCR of resistance genes in the phage particles produced."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:antimicrobial-resistance"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Resistance genes were detected in the phage DNA fraction of both Mediterranean and Antarctic seawater; for the five genes studied in both, 25–60% fewer samples were positive in the Mediterranean than in the Antarctic, and blaCTX-M-1 was found in 45% of Mediterranean but 80% of Antarctic samples.",
+      "Induced Antarctic bacterial communities released phage particles carrying blaTEM in 100% of the lysates and particles carrying blaCTX-M-1 in 75%."
+    ],
+    "limitations": [
+      "Ten Antarctic samples, targeted qPCR for a small panel of genes, and presence in a phage DNA fraction does not show that the particles can transfer the genes to new hosts or that the genes are expressed."
+    ],
+    "cite_for": [
+      "Cite for the detection of antibiotic resistance genes in phage particles from Antarctic seawater and their release from induced Antarctic bacterial communities."
+    ],
+    "do_not_overcite": [
+      "Ten Antarctic samples, targeted qPCR for a small panel of genes, and presence in a phage DNA fraction does not show that the particles can transfer the genes to new hosts or that the genes are expressed."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565065/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-phocine-distemper-north-pacific-sea-ice",
+    "doi": "10.1038/s41598-019-51699-4",
+    "citation_key": "FLPhocineDistemperNorthPacificSeaIce",
+    "title": "Viral emergence in marine mammals in the North Pacific may be linked to Arctic sea ice reduction",
+    "year": 2019,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Serological and molecular surveillance linked to sea-ice records and satellite tags",
+    "study_profile": {
+      "spatial_scope": "Samples from 2,530 live and 165 dead ice-associated seals, Steller sea lions, northern fur seals and northern sea otters in the North Pacific, analysed against Arctic sea-ice extent and satellite-tag movements.",
+      "temporal_scope": "Steller sea lion samples were available for 13 of the 16 study years; the sea-ice minimum analysed was September 2002, with PDV detection widespread from 2003.",
+      "sample_design": "Tested serum for phocine distemper virus (PDV) and canine distemper virus antibodies and nasal swabs by PCR, scored Arctic sea-ice extent and open-water routes, and used satellite-tag data to assess seal movement; risk factors were examined in regression models.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:animal-tracking",
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "Regression of PDV exposure and infection on sea-ice route indicators, with serology and PCR across study years.",
+        "PCR testing of nasal swabs from live-captured Steller sea lions."
+      ],
+      "focal_taxa": [
+        "taxon:pinnipeds"
+      ],
+      "focal_processes": [
+        "process:pathogen-spillover"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "An open-water route through Arctic sea ice along the northern Russian coast after a year of closed ice was significantly associated with animals testing seropositive or PCR-positive for PDV, and following the reduced ice extent of August 2002 serology and PCR showed widespread PDV exposure and infection in Steller sea lions from 2003.",
+      "In 2004, 21 of 171 tested Steller sea lions (12.3%) were PCR-positive for PDV in nasal swabs from live-captured animals; no PCR samples were available for 2003."
+    ],
+    "limitations": [
+      "The link between sea ice and exposure is statistical and the movement route is inferred from ice records and tag data, not shown by tracing the virus itself; serological detection indicates exposure, not active infection."
+    ],
+    "cite_for": [
+      "Cite for the temporal association between reduced Arctic sea ice, an open-water route along northern Russia in August 2002 and widespread PDV exposure and infection in North Pacific Steller sea lions from 2003."
+    ],
+    "do_not_overcite": [
+      "The link between sea ice and exposure is statistical and the movement route is inferred from ice records and tag data, not shown by tracing the virus itself; serological detection indicates exposure, not active infection."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6838065/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-siberian-kamchatkan-permafrost-lactamases",
+    "doi": "10.1093/femsml/uqac003",
+    "citation_key": "FLSiberianKamchatkanPermafrostLactamases",
+    "title": "Metagenomic survey of the microbiome of ancient Siberian permafrost and modern Kamchatkan cryosols",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Arctic viruses"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Shotgun metagenomic comparison of ancient permafrost and modern cold soils",
+    "study_profile": {
+      "spatial_scope": "Ancient Siberian permafrost samples, including the Stanchikovsky Yar sample B from which two live viruses were previously isolated, compared with three modern surface soils from pristine cold regions in Kamchatka.",
+      "temporal_scope": "Not a time series: ancient permafrost layers are compared with modern surface soils; sample details are in the paper's Table 1.",
+      "sample_design": "Extracted DNA, sequenced and assembled the metagenomes, assigned taxa by lowest common ancestor, re-screened for viruses with VirSorter, and counted β-lactamase genes normalized to 120 single-copy genes.",
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics"
+      ],
+      "measured_or_derived": [
+        "Metagenomic β-lactamase detection normalized to single-copy marker genes.",
+        "Taxonomic assignment of metagenomic reads and a dedicated virus-identification re-analysis."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:antimicrobial-resistance"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After normalization by 120 single-copy genes, about 87% of sampled bacteria on average carried one β-lactamase gene copy, with normalized copy numbers ranging from 0.39 per bacterium (sample N, confidence interval 0.22–0.55) to 1.75 (sample K, confidence interval 1.54–1.97).",
+      "By lowest-common-ancestor assignment, viruses represented only 0.4% of the global coverage of all samples, which led the authors to re-analyse the datasets with VirSorter."
+    ],
+    "limitations": [
+      "Samples differ widely in DNA yield and assembly, so comparisons between samples are rough; gene presence shows resistance potential, not expression or risk, and the modern soils come from Kamchatka rather than from the same Siberian sites."
+    ],
+    "cite_for": [
+      "Cite for β-lactamase gene abundance in ancient permafrost and modern cold soils, and for viruses being a very small fraction of permafrost metagenomes."
+    ],
+    "do_not_overcite": [
+      "Samples differ widely in DNA yield and assembly, so comparisons between samples are rough; gene presence shows resistance potential, not expression or risk, and the modern soils come from Kamchatka rather than from the same Siberian sites."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10117733/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-snowy-sheathbill-fecal-virome",
+    "doi": "10.1128/spectrum.03302-22",
+    "citation_key": "FLSnowySheathbillFecalVirome",
+    "title": "Scavengers as Prospective Sentinels of Viral Diversity: the Snowy Sheathbill Virome as a Potential Tool for Monitoring Virus Circulation, Lessons from Two Antarctic Expeditions",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Targeted RT-PCR surveillance with a fecal metagenome",
+    "study_profile": {
+      "spatial_scope": "Environmental and cloacal samples from Antarctic birds collected on Chilean Antarctic Expeditions ECA57 (2020, including Nelson Island) and ECA58, plus a metagenomic library from six snowy sheathbill fecal samples.",
+      "temporal_scope": "In 2020, 124 direct environmental samples of Antarctic avifauna were collected; ECA58 added 105 samples, including fecal droppings from snowy sheathbills.",
+      "sample_design": "Screened samples by targeted RT-PCR for coronaviruses and paramyxoviruses, then purified virus particles from six sheathbill fecal samples and sequenced them for contig assembly and family-level annotation.",
+      "habitats": [
+        "habitat:seabird-colony",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:viral-metagenomics"
+      ],
+      "measured_or_derived": [
+        "Targeted RT-PCR screening of avifauna samples from the expedition.",
+        "Assembly of viral contigs from purified fecal virus particles and family-level matching."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "During ECA57 on Nelson Island in 2020, eight samples were positive for coronavirus and eight for paramyxovirus, and all of the paramyxovirus-positive samples were positive for avulavirus 18 by RT-PCR.",
+      "The sheathbill fecal library gave 971 viral contigs of 200–8,500 nt, 142 matching known viruses, spanning 17 viral families and four groups of unclassified viruses and enriched in Ackermannviridae, Caliciviridae, Parvoviridae, Myoviridae, Nimaviridae and Picornaviridae."
+    ],
+    "limitations": [
+      "One library from six fecal samples, and only 142 of 971 contigs matched known viruses. Sequences in the feces of a scavenging bird can reflect its diet as well as infections it carries, and RT-PCR positives do not show disease."
+    ],
+    "cite_for": [
+      "Cite for the range of viral families recovered from snowy sheathbill feces and for coronavirus- and paramyxovirus-positive samples from Nelson Island in 2020."
+    ],
+    "do_not_overcite": [
+      "One library from six fecal samples, and only 142 of 971 contigs matched known viruses. Sequences in the feces of a scavenging bird can reflect its diet as well as infections it carries, and RT-PCR positives do not show disease."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10269608/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-south-georgia-elephant-seal-hpaiv-decline",
+    "doi": "10.1038/s42003-025-09014-7",
+    "citation_key": "FLSouthGeorgiaElephantSealHpaivDecline",
+    "title": "Highly Pathogenic Avian Influenza Viruses (HPAIV) Associated with Major Southern Elephant Seal Decline at South Georgia",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:south-georgia"
+    ],
+    "expedition_ids": [],
+    "study_type": "Aerial-survey population counts before and after a virus outbreak",
+    "study_profile": {
+      "spatial_scope": "Counts of female southern elephant seals ashore on the South Georgia breeding beaches, including St Andrews Bay and Hound Bay, in 2022 and 2024.",
+      "temporal_scope": "Aerial surveys in 2022 and in the 2024 breeding season, with 2024 peaks counted on 21–22 October, compared with long-term counts from 1958 to 2022.",
+      "sample_design": "Counted females ashore on aerial images of each beach and compared 2024 counts with 2022 counts and with the long-term average, using set comparison dates.",
+      "habitats": [
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Aerial-image counts of females ashore at each beach, compared across years and with long-term counts."
+      ],
+      "focal_taxa": [
+        "taxon:pinnipeds",
+        "taxon:h5n1-clade-2344b"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Counts of females ashore fell by an average of 47% (SD 14.2%) between 2022 and 2024, and the 2024 numbers were 33.7% (SD 2.3%) below the 1958–2022 long-term average; peak counts in 2024 were 4,373 females at St Andrews Bay and 1,154 at Hound Bay."
+    ],
+    "limitations": [
+      "Only two survey years are compared, using counts of females ashore on comparison dates. The association with HPAIV in the title does not show cause from counts alone, and counts do not separate mortality from changes in breeding behaviour."
+    ],
+    "cite_for": [
+      "Cite for the size of the 2024 decline in females ashore at South Georgia, which the authors associate with highly pathogenic avian influenza."
+    ],
+    "do_not_overcite": [
+      "Only two survey years are compared, using counts of females ashore on comparison dates. The association with HPAIV in the title does not show cause from counts alone, and counts do not separate mortality from changes in breeding behaviour."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12615699/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-south-georgia-first-h5n1-detection",
+    "doi": "10.1038/s41467-024-51490-8",
+    "citation_key": "FLSouthGeorgiaFirstH5N1Detection",
+    "title": "Detection and spread of high pathogenicity avian influenza virus H5N1 in the Antarctic Region",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:south-georgia"
+    ],
+    "expedition_ids": [],
+    "study_type": "Outbreak detection with virus isolation and phylogenetics",
+    "study_profile": {
+      "spatial_scope": "Dead and sick birds and mammals at Bird Island and other South Georgia sites in the Antarctic region, and carcasses on the Falkland Islands in the sub-Antarctic.",
+      "temporal_scope": "First detections from brown skuas on 8 October 2023, with further positives through 6 December 2023, when an Antarctic tern tested positive.",
+      "sample_design": "Swabbed dead and sick animals for RT-PCR, attempted virus isolation from positives, and sequenced whole genomes for maximum-likelihood phylogenies against global clade 2.3.4.4b genomes.",
+      "habitats": [
+        "habitat:wildlife-host",
+        "habitat:seabird-colony"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:cultivation",
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Dated RT-PCR detections by species and site, with clinical observations of mammals.",
+        "Whole-genome sequencing and maximum-likelihood phylogenies against global clade 2.3.4.4b genomes."
+      ],
+      "focal_taxa": [
+        "taxon:h5n1-clade-2344b",
+        "taxon:pinnipeds"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Clade 2.3.4.4b H5N1 was first detected in the Antarctic region in swabs from brown skuas found dead on Bird Island, South Georgia, on 8 October 2023, followed by positives in kelp gulls, a South Georgia shag and an Antarctic tern, and by clinical disease consistent with infection in southern elephant seal and Antarctic fur seal colonies at Jason Harbour in early December.",
+      "Genomes from South Georgia and the Falkland Islands shared 99.86–100% nucleotide identity across all eight segments and belonged to genotype B3.2, the genotype that spread from North to South America from early 2022."
+    ],
+    "limitations": [
+      "Opportunistic sampling of dead and sick animals, so counts reflect where observers were and not population prevalence; mammal cases were identified by clinical signs and PCR, and no viable virus was recovered from the mammal samples."
+    ],
+    "cite_for": [
+      "Cite for the first detection of clade 2.3.4.4b H5N1 in the Antarctic region (South Georgia, October 2023), the species affected in the following weeks, and the virus's B3.2 genotype."
+    ],
+    "do_not_overcite": [
+      "Opportunistic sampling of dead and sick animals, so counts reflect where observers were and not population prevalence; mammal cases were identified by clinical signs and PCR, and no viable virus was recovered from the mammal samples."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372179/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-south-polar-skua-siadenovirus",
+    "doi": "10.1016/j.virol.2011.10.008",
+    "citation_key": "FLSouthPolarSkuaSiadenovirus",
+    "title": "Full genome analysis of a novel adenovirus from the South Polar skua (Catharacta maccormicki) in Antarctica",
+    "year": 2012,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:king-george-island"
+    ],
+    "expedition_ids": [],
+    "study_type": "Virus discovery and complete genome characterization from bird carcasses",
+    "study_profile": {
+      "spatial_scope": "Frozen carcasses of nine South Polar skuas collected at Lake King Sejong near King Sejong Station (62.2°S), King George Island.",
+      "temporal_scope": "Carcasses collected between 2007 and 2009, at ambient temperatures of −5.6 to 2.1 °C.",
+      "sample_design": "PCR screening of tissues, sequencing of a complete adenovirus genome from one bird and of core genes from others, and whole-genome phylogenetic analysis.",
+      "habitats": [
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Gene sequencing from individual birds and whole-genome phylogeny."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Adenovirus sequences were recovered from six of nine skuas; the complete 26,340-bp genome encodes 24 genes and falls in the genus Siadenovirus, with 68–75% nucleotide similarity to turkey hemorrhagic enteritis virus in the polymerase, penton and hexon genes."
+    ],
+    "limitations": [
+      "Nine carcasses without visible disease from one site; PCR detection in tissues does not show disease or transmission, and only one genome was fully sequenced."
+    ],
+    "cite_for": [
+      "Cite as the first adenovirus reported from the polar regions and for siadenovirus infection in Antarctic skuas."
+    ],
+    "do_not_overcite": [
+      "Nine carcasses without visible disease from one site; PCR detection in tissues does not show disease or transmission, and only one genome was fully sequenced."
+    ],
+    "data_accessions": [
+      "HM585353"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7111983/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-svalbard-jan-mayen-hpaiv-introductions",
+    "doi": "10.1099/jgv.0.002305",
+    "citation_key": "FLSvalbardJanMayenHpaivIntroductions",
+    "title": "Multiple introductions of highly pathogenic avian influenza viruses into the High Arctic: Svalbard and Jan Mayen, 2022–2025",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Wildlife outbreak investigation with genome sequencing",
+    "study_profile": {
+      "spatial_scope": "Seabirds and other wild birds on Svalbard, including a great skua colony on Hermansenøya northwest of Longyearbyen, and on Jan Mayen.",
+      "temporal_scope": "Field observations and virus detections in the 2022 and 2023 breeding seasons; 98 barnacle geese sampled in 2021 before the study period were influenza-negative.",
+      "sample_design": "Screened swabs for influenza A virus, sequenced whole genomes, screened them for mammalian-adaptation mutations and built phylogenies of each gene segment against global sequences.",
+      "habitats": [
+        "habitat:seabird-colony",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Field mortality counts and RT-PCR detection with genotyping of positive birds.",
+        "Maximum-likelihood phylogenies of the HA segment against global sequences."
+      ],
+      "focal_taxa": [
+        "taxon:great-skua",
+        "taxon:h5n1-clade-2344b"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In 2022, HPAIV was detected in seven seabirds from two species on Svalbard and Jan Mayen; a one-day survey of the Hermansenøya great skua colony recorded 27 dead great skuas with no unusual mortality in co-breeding barnacle geese, common eiders or glaucous gulls, and a great skua found dead on Jan Mayen in July 2022 carried genotype EA-2021-AB (H5N1), a third H5 genotype in the High Arctic that season.",
+      "HA phylogeny placed three great skua sequences with H5N5 viruses detected in gull species, while sequences from great skuas and a great black-backed gull sampled within one week in June 2023 formed a well-supported monophyletic cluster, consistent with several separate introductions."
+    ],
+    "limitations": [
+      "Few positive birds and sequences, so genotype assignments and the number of introductions are inferred from phylogenies; a one-day carcass count gives a minimum mortality, not a population estimate."
+    ],
+    "cite_for": [
+      "Cite for HPAIV detections in seabirds on Svalbard and Jan Mayen in 2022–2023, the great skua die-off on Hermansenøya, and evidence for more than one H5 genotype in the High Arctic."
+    ],
+    "do_not_overcite": [
+      "Few positive birds and sequences, so genotype assignments and the number of introductions are inferred from phylogenies; a one-day carcass count gives a minimum mortality, not a population estimate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13481042/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-svalbard-white-whale-pathogen-exposure",
+    "doi": "10.3390/pathogens12010058",
+    "citation_key": "FLSvalbardWhiteWhalePathogenExposure",
+    "title": "Pathogen Exposure in White Whales (Delphinapterus leucas) in Svalbard, Norway",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Serological and RNA screening of live-captured whales",
+    "study_profile": {
+      "spatial_scope": "27 white whales live-captured at various locations in the Svalbard Archipelago, tested for influenza A virus, morbillivirus, Brucella and Toxoplasma gondii.",
+      "temporal_scope": "Whales captured in 2001–2006.",
+      "sample_design": "Screened sera by ELISA for antibodies against influenza A virus, morbillivirus, Brucella and T. gondii, and tested extracted RNA for influenza A and morbillivirus.",
+      "habitats": [
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:biochemical-assay",
+        "method:q-pcr"
+      ],
+      "measured_or_derived": [
+        "Antibody ELISA with cut-off criteria and RNA screening of serum samples."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Two whales reacted in the influenza A antibody ELISA, with sample-to-negative ratios of 43.0% (positive) and 45.3% (doubtful), and influenza RNA was not detected in any of 25 serum samples; the authors found no evidence of exposure to morbillivirus or Toxoplasma gondii."
+    ],
+    "limitations": [
+      "A small sample (27 whales) captured years before publication; only two whales reacted in the influenza antibody ELISA, one of them classed as doubtful, so exposure is limited and uncertain, and antibodies do not date an infection."
+    ],
+    "cite_for": [
+      "Cite as the first investigation of Svalbard white whales for exposure to influenza A virus, morbillivirus and Brucella, and for the lack of morbillivirus or T. gondii exposure and of influenza RNA in these animals."
+    ],
+    "do_not_overcite": [
+      "A small sample (27 whales) captured years before publication; only two whales reacted in the influenza antibody ELISA, one of them classed as doubtful, so exposure is limited and uncertain, and antibodies do not date an infection."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9864568/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-wap-temperate-virus-seasonal-switch",
+    "doi": "10.1038/ismej.2015.125",
+    "citation_key": "FLWapTemperateVirusSeasonalSwitch",
+    "title": "Seasonal time bombs: dominant temperate viruses affect Southern Ocean microbial dynamics",
+    "year": 2016,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seasonal time series of viral replication strategy with comparative viromics",
+    "study_profile": {
+      "spatial_scope": "Surface seawater at Palmer LTER Station B (64.8°S, 64.1°W), a coastal site on the western Antarctic Peninsula, compared with lower-latitude Pacific Ocean viromes.",
+      "temporal_scope": "Sampled twice weekly from 8 November 2010 to 31 January 2011, after sea-ice melt; viromes from 18 November 2010 and 29 January 2011.",
+      "sample_design": "Tracked lysogeny by mitomycin C induction and lytic infection against bacterial abundance and production, and compared free and induced dsDNA viromes by shared-sequence analysis.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Twice-weekly mitomycin C induction assays and lytic-infection estimates, correlated with bacterial abundance and production.",
+        "Shared-sequence comparison of free and mitomycin C-induced dsDNA viromes from one spring and one summer date."
+      ],
+      "focal_taxa": [
+        "taxon:caudoviricetes"
+      ],
+      "focal_processes": [
+        "process:lysogeny",
+        "process:viral-lysis",
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Inducible lysogens were 5–16% of bacteria in spring but fell to 0% at bloom initiation in late December, as lytic infection rose with bacterial abundance and production.",
+      "The summer free-virus virome shared 82% of its sequences with the induced viromes, whereas 59% of the spring free virome was absent from them, indicating that temperate viruses dominated the roughly fourfold more abundant summer assemblage."
+    ],
+    "limitations": [
+      "One coastal station over one spring–summer, sampled after ice melt; the viromes cover only dsDNA viruses from two dates, and only 5–7% of sequences could be taxonomically annotated."
+    ],
+    "cite_for": [
+      "Cite for a seasonal switch from lysogeny to lytic replication as bacterial production rises in coastal Antarctic waters, and for temperate viruses dominating the summer dsDNA virome."
+    ],
+    "do_not_overcite": [
+      "One coastal station over one spring–summer, sampled after ice melt; the viromes cover only dsDNA viruses from two dates, and only 5–7% of sequences could be taxonomically annotated."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4737935/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-weddell-seal-anelloviruses-recombination",
+    "doi": "10.1093/ve/vex017",
+    "citation_key": "FLWeddellSealAnellovirusesRecombination",
+    "title": "Diverse and highly recombinant anelloviruses associated with Weddell seals in Antarctica",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:ross-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Virus discovery from seal swabs and feces with recombination analysis",
+    "study_profile": {
+      "spatial_scope": "Weddell seals on the fast ice of McMurdo Sound in the Ross Sea: 42 faecal samples from a diet study and paired nasal and vaginal swabs from 25 adult females, plus South Polar skua faeces.",
+      "temporal_scope": "Swabs collected from November 2014 to February 2015.",
+      "sample_design": "Recovered whole circular anellovirus genomes by PCR with abutting primers, cloning and sequencing, then compared genomes by pairwise identity and tested them for recombination.",
+      "habitats": [
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:viral-whole-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Whole-genome amplification and sequencing, pairwise identity analysis and recombination testing.",
+        "Targeted PCR detection in paired nasal and vaginal swabs, and genome recovery from skua faeces."
+      ],
+      "focal_taxa": [
+        "taxon:pinnipeds"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "PCR recovered 152 anellovirus genomes of 2,105–2,212 nt, including 74 from seal faeces, 37 from nasal swabs and 34 from vaginal swabs, all sharing more than 64% pairwise identity; about 89% of TTLwV-1 sequences carried at least one recombination event against 26% of TTLwV-2 sequences.",
+      "In 25 seals with paired swabs, 76% (19 of 25) tested positive for TTLwV-1 in at least one sample, with 64% of nasal and 72% of vaginal swabs positive; three related genomes with more than 75% identity were also recovered from South Polar skua faeces."
+    ],
+    "limitations": [
+      "One colony area and one season of opportunistic sampling; detection in swabs and feces does not show infection, disease or transmission route, and prevalence rests on 25 paired-swab animals."
+    ],
+    "cite_for": [
+      "Cite for a diverse, frequently recombining anellovirus group in Antarctic Weddell seals and for its high detection rate in paired nasal and vaginal swabs."
+    ],
+    "do_not_overcite": [
+      "One colony area and one season of opportunistic sampling; detection in swabs and feces does not show infection, disease or transmission route, and prevalence rests on 25 paired-swab animals."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-16",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5518176/",
+      "review_packet": "config/field_reviewed_2026-12-16_release_219_polar_viruses_and_wildlife.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
   }
 ]

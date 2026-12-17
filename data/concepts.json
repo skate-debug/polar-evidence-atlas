@@ -2415,5 +2415,41 @@
     "type": "Method",
     "label": "Host proteomics",
     "description": "Protein identification and abundance comparison in animal tissue; distinct from community metaproteomics."
+  },
+  {
+    "id": "habitat:seabird-colony",
+    "type": "Habitat",
+    "label": "Seabird and penguin colonies",
+    "description": "Breeding and roosting colonies where birds, their feces, carcasses and nest parasites are sampled."
+  },
+  {
+    "id": "habitat:wildlife-host",
+    "type": "Habitat",
+    "label": "Wild vertebrate hosts",
+    "description": "Tissues, swabs, blood and feces of wild vertebrates sampled for host-associated viruses and microbes."
+  },
+  {
+    "id": "taxon:avian-influenza-a",
+    "type": "Taxon",
+    "label": "Avian influenza A viruses",
+    "description": "Influenza A viruses circulating in wild birds, including low- and high-pathogenicity subtypes."
+  },
+  {
+    "id": "taxon:penguins",
+    "type": "Taxon",
+    "label": "Penguins (Spheniscidae)",
+    "description": "Flightless seabirds of the Southern Hemisphere that breed in dense colonies on Antarctic and subantarctic coasts."
+  },
+  {
+    "id": "taxon:pinnipeds",
+    "type": "Taxon",
+    "label": "Seals, sea lions and walruses (Pinnipedia)",
+    "description": "Marine mammals that haul out on ice and shore, sampled as hosts and sentinels of polar pathogens."
+  },
+  {
+    "id": "process:pathogen-spillover",
+    "type": "Process",
+    "label": "Pathogen spillover between hosts",
+    "description": "Transmission of a virus or other pathogen from one host species or population into another."
   }
 ]
