@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-16",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -2685,13 +2685,29 @@
     {
       "doi": "10.1038/s41396-019-0520-y",
       "candidate_id": "global-seep-candidate:10-1038-s41396-019-0520-y",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-tubeworm-symbiont-genome-energy-versatility",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908572/",
+      "locator": "Results: \"The symbiont genome and comparative genomics\".",
+      "reason": "Cite for a near-complete symbiont genome of a South China Sea seep tubeworm and for its versatile energy use, including thiosulfate, carbon monoxide and hydrogen.",
+      "reason_zh": "可引用于南海冷泉管栖蠕虫近乎完整的共生体基因组及其多样的能量利用方式，包括硫代硫酸盐、一氧化碳和氢。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes",
+        "sulfur"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1038/s41396-020-00757-1",
@@ -2799,13 +2815,28 @@
     {
       "doi": "10.1038/s41396-021-00961-7",
       "candidate_id": "global-seep-candidate:10-1038-s41396-021-00961-7",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cold-seep-izemoplasma-strain-zrk13",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8397711/",
+      "locator": "Results: \"DNA degradation-driven isolation of the first cultured free-living representative…\" and \"Genomic characteristics and phylogenetic analysis of strain zrk13\".",
+      "reason": "Cite for the first cultured free-living representative of Candidatus Izemoplasma, isolated from a South China Sea cold seep with a DNA-degradation-driven strategy, and for its genome and growth responses.",
+      "reason_zh": "可引用于从南海冷泉用 DNA 降解驱动策略分离的首株可培养 Candidatus Izemoplasma 自由生活代表菌株，及其基因组和生长响应。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "cultivation",
+        "genomes"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1038/s41396-022-01355-z",
@@ -2848,13 +2879,29 @@
     {
       "doi": "10.1038/s41467-018-07418-0",
       "candidate_id": "global-seep-candidate:10-1038-s41467-018-07418-0",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-guaymas-basin-sediment-genomes",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258724/",
+      "locator": "Results: \"Phylogenetic diversity in Guaymas Basin…\".",
+      "reason": "Cite as mechanistic context for hydrocarbon-driven microbial metabolism in hydrocarbon-rich seafloor sediments, including genomes of many uncultured lineages and candidate alkane-oxidizing archaea.",
+      "reason_zh": "可作为富含烃类海底沉积物中烃类驱动的微生物代谢的机制背景，包括许多未培养类群的基因组及候选烷烃氧化古菌。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "carbon",
+        "methane"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1038/s41467-019-09747-0",
@@ -3463,13 +3510,28 @@
     {
       "doi": "10.1038/s41598-018-19505-9",
       "candidate_id": "global-seep-candidate:10-1038-s41598-018-19505-9",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-submarine-permafrost-anme-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5778128/",
+      "locator": "Results: \"Isotopic evidence of AOM and potential…\"; Fig. 2A.",
+      "reason": "Cite as context for anaerobic methane oxidation outside classic seeps, with isotope evidence of methane oxidation and a diverse ANME community in thawing submarine permafrost.",
+      "reason_zh": "可作为经典冷泉之外厌氧甲烷氧化的背景，提供融化的海底多年冻土中甲烷氧化的同位素证据及多样的 ANME 群落。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1038/s41598-018-23076-0",
@@ -3636,13 +3698,29 @@
     {
       "doi": "10.1038/s41598-022-05175-1",
       "candidate_id": "global-seep-candidate:10-1038-s41598-022-05175-1",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-vestnesa-ridge-foraminifera-isotopes",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782907/",
+      "locator": "Results: \"Foraminiferal isotopic signatures\"; Table S2 and Figs. 3–4.",
+      "reason": "Cite for strongly depleted δ13C in foraminifera from a Fram Strait tubeworm field, with the lowest values in empty shells, as evidence that methane-derived carbon is recorded in seep foraminifera.",
+      "reason_zh": "可引用于弗拉姆海峡管栖蠕虫区有孔虫 δ13C 明显偏负，且空壳的值最低，作为甲烷来源碳被记录于冷泉有孔虫壳体的证据。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41598-022-16356-3",
@@ -4099,13 +4177,29 @@
     {
       "doi": "10.1073/pnas.2002289117",
       "candidate_id": "global-seep-candidate:10-1073-pnas-2002289117",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245137/",
+      "locator": "Results: \"Migrated Hydrocarbons in EGoM Sediments\"; Figs. 1–2.",
+      "reason": "Cite for the abundance of Atribacteria and Aminicenantes in hydrocarbon gas-positive Gulf of Mexico sediments and for recovering their genomes as evidence of subsurface lineages reaching the seafloor with migrated hydrocarbons.",
+      "reason_zh": "可引用于墨西哥湾含烃类气体沉积物中 Atribacteria 和 Aminicenantes 的丰度及其基因组，作为地下类群随运移烃类到达海底的证据。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "geochemistry"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1073/pnas.2006857118",
@@ -4548,13 +4642,28 @@
     {
       "doi": "10.1093/molbev/msaa241",
       "candidate_id": "global-seep-candidate:10-1093-molbev-msaa241",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-haima-clam-host-genome-symbiont",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7826175/",
+      "locator": "Results: \"Host Genome Assembly\" and \"Structural Characteristics of the Host Genome\".",
+      "reason": "Cite for a chromosome-scale genome of a seep chemosymbiotic clam and for its single gammaproteobacterial gill symbiont.",
+      "reason_zh": "可引用于冷泉化能共生蛤的染色体水平基因组，及其鳃内单一的γ-变形菌共生体。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1093/molbev/msab203",
@@ -5265,13 +5374,28 @@
     {
       "doi": "10.1111/eva.12696",
       "candidate_id": "global-seep-candidate:10-1111-eva-12696",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6231483/",
+      "locator": "Results: \"Population structure and individual assignment…\"; Discussion: \"Co-occurrence of two cryptic semi-isolated lineages of B. platifrons…\".",
+      "reason": "Cite for two cryptic semi-isolated lineages of B. platifrons in the Northwest Pacific, one at the Jiaolong Ridge seep and one spanning the Okinawa Trough and Sagami Bay, with signatures of introgression at Hatoma Knoll.",
+      "reason_zh": "可引用于西北太平洋 B. platifrons 存在两个隐蔽的半隔离谱系，一个在焦龙脊冷泉，另一个分布于冲绳海槽和相模湾，并在 Hatoma 海丘存在基因渗入的信号。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "japan-seeps",
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1111/eva.70125",
@@ -6931,13 +7055,28 @@
     {
       "doi": "10.1371/journal.pone.0209273",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0209273",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-arctic-cold-seep-frenulate-symbioses",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310283/",
+      "locator": "Results: \"Hosts: Molecular data\".",
+      "reason": "Cite for frenulate hosts at Arctic and high-latitude Atlantic seeps forming a distinct crater–pingo–Laptev clade, and for their gammaproteobacterial, sulfur-oxidizing-type symbionts.",
+      "reason_zh": "可引用于北极及高纬度大西洋冷泉中的细管虫宿主形成独特的陨石坑—锥丘—拉普捷夫分支，以及其γ-变形菌类（硫氧化型）共生体。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1371/journal.pone.0211616",
@@ -7947,13 +8086,30 @@
     {
       "doi": "10.3389/fmicb.2018.02917",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2018-02917",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-anme-assimilatory-sulfate-reduction",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6286981/",
+      "locator": "Results: \"Survey of Sulfur Metabolism in ANME and…\"; Fig. 1.",
+      "reason": "Cite for assimilatory but not dissimilatory sulfate-reduction genes across ANME lineages and for the inhibitory effect of sulfite on anaerobic methane oxidation.",
+      "reason_zh": "可引用于各 ANME 谱系具有同化型而无异化型硫酸盐还原基因，以及亚硫酸盐对厌氧甲烷氧化的抑制作用。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "sulfur",
+        "methane",
+        "genomes"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.3389/fmicb.2019.00995",
@@ -9340,13 +9496,27 @@
     {
       "doi": "10.7717/peerj.9018",
       "candidate_id": "global-seep-candidate:10-7717-peerj-9018",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-laptev-sea-shallow-methane-seep-fauna",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7204824/",
+      "locator": "Results: \"Grab samples\", \"Comparison of seep and non-seep station groups\" and \"Taxa specific for methane seep sites\".",
+      "reason": "Cite for the benthic fauna of shallow Arctic methane seeps on the Laptev Sea shelf, including taxa that were more abundant at seep sites and the siboglinid Oligobrachia found only at two seep sites.",
+      "reason_zh": "可引用于拉普捷夫海陆架北极浅水甲烷冷泉的底栖动物，包括在冷泉站位更丰富的类群，以及仅见于两个冷泉站位的西伯加虫 Oligobrachia。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     }
   ]
 }

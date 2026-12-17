@@ -32792,9 +32792,7 @@
       "DOI": "10.1080/21505594.2021.1926649",
       "type": "journal-article",
       "page": "1362-1376",
-      "title": [
-        "A virulent\n                    <i>Bacillus cereus</i>\n                    strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture"
-      ],
+      "title": "A virulent\n                    <i>Bacillus cereus</i>\n                    strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture",
       "volume": "12",
       "author": [
         {
@@ -32951,9 +32949,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Virulence"
-      ],
+      "container-title": "Virulence",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -32964,7 +32960,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1080/21505594.2021.1926649",
+      "URL": "http://dx.doi.org/10.1080/21505594.2021.1926649",
       "relation": {}
     },
     "10.1080/23802359.2021.1923422": {
@@ -48157,9 +48153,7 @@
       "DOI": "10.1371/journal.pone.0242541",
       "type": "journal-article",
       "page": "e0242541",
-      "title": [
-        "The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae)"
-      ],
+      "title": "The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae)",
       "volume": "15",
       "author": [
         {
@@ -48234,9 +48228,7 @@
           ]
         ]
       },
-      "container-title": [
-        "PLOS ONE"
-      ],
+      "container-title": "PLOS ONE",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -48247,7 +48239,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1371/journal.pone.0242541",
+      "URL": "http://dx.doi.org/10.1371/journal.pone.0242541",
       "relation": {}
     },
     "10.1371/journal.pone.0319772": {

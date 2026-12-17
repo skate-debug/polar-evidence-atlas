@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-250 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 250 篇证据档案，核查材料及引用边界见各档案。
+252 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 252 篇证据档案，核查材料及引用边界见各档案。
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -69,6 +69,8 @@ Dong, G.-H., Li, X.-M., Wang, B.-G., & Meng, L.-H. (2025). Three new meroterpeno
 Dong, X., Peng, Y., Wang, M., Woods, L., Wu, W., Wang, Y., Xiao, X., Li, J., Jia, K., Greening, C., Shao, Z., & Hubert, C. R. J. (2023). Evolutionary ecology of microbial populations inhabiting deep sea sediments associated with cold seeps. *Nature Communications, 14*(1), Article 1127. https://doi.org/10.1038/s41467-023-36877-3
 
 Dong, X., Zhang, C., Peng, Y., Zhang, H.-X., Shi, L.-D., Wei, G., Hubert, C. R. J., Wang, Y., & Greening, C. (2022). Phylogenetically and catabolically diverse diazotrophs reside in deep-sea cold seep sediments. *Nature Communications, 13*(1), Article 4885. https://doi.org/10.1038/s41467-022-32503-w
+
+Du, L., Cai, S., Liu, J., Liu, R., & Zhang, H. (2020). The complete mitochondrial genome of a cold seep gastropod *Phymorhynchus buccinoides* (Neogastropoda: Conoidea: Raphitomidae). *PLOS ONE, 15*(11), Article e0242541. https://doi.org/10.1371/journal.pone.0242541
 
 Du, Z., Zhang, X., Luan, Z., Wang, M., Xi, S., Li, L., Wang, B., Cao, L., Lian, C., Li, C., & Yan, J. (2018). In situ Raman quantitative detection of the cold seep vents and fluids in the chemosynthetic communities in the South China Sea. *Geochemistry, Geophysics, Geosystems, 19*(7), 2049–2061. https://doi.org/10.1029/2018gc007496
 
@@ -475,6 +477,8 @@ Zhang, Y., Zhang, X., Zhang, N., Chen, H., Ma, J., Cui, Z., Ji, Q., Dong, X., Xi
 Zhang, Z., Feng, J.-C., Jiang, S., Wang, B., Xie, Y., Xu, L., Pan, H., Yang, Z., & Zhang, S. (2026). Content gradient of “Haima” cold seep sediments controls methane hydrate formation patterns: Multi-mechanism regulatory analysis. *Deep Sea Research Part I: Oceanographic Research Papers, 232*, Article 104745. https://doi.org/10.1016/j.dsr.2026.104745
 
 Zhao, J., Wu, X., Zhang, W., Wan, Z., Dong, Y., Xiao, X., Wu, Y., Wu, X., Feng, J., & Liang, Q. (2025). Multistage formation and geochemical response of pipe-morphology cold seep carbonate in the Qiongdongnan Basin, northern South China Sea. *Chemical Geology, 673*, Article 122524. https://doi.org/10.1016/j.chemgeo.2024.122524
+
+Zhao, Y., Jiang, S., Zhang, J., Guan, X.-L., Sun, B.-G., & Sun, L. (2021). A virulent *Bacillus cereus* strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture. *Virulence, 12*(1), 1362–1376. https://doi.org/10.1080/21505594.2021.1926649
 
 Zheng, R., Wang, C., & Sun, C. (2026). Multi-omics and cultivation reveal laminarin-degrading PVC bacteria in the deep sea. *Nature Communications, 17*(1), Article 9269. https://doi.org/10.1038/s41467-026-76253-5
 

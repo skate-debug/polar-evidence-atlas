@@ -1387,7 +1387,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-446 classics, 56 foundations and 1 curated baselines.
+445 classics, 56 foundations and 3 curated baselines.
 
 Ackley, S. F., Buck, K. R., & Taguchi, S. (1979). Standing crop of algae in the sea ice of the Weddell Sea region. *Deep Sea Research Part A. Oceanographic Research Papers, 26*(3), 269–281. https://doi.org/10.1016/0198-0149(79)90024-4
 
@@ -1577,6 +1577,8 @@ Coale, K. H., Johnson, K. S., Chavez, F. P., Buesseler, K. O., Barber, R. T., Br
 
 Coale, K. H., Wang, X., Tanner, S. J., & Johnson, K. S. (2003). Phytoplankton growth and biological response to iron and zinc addition in the Ross Sea and Antarctic Circumpolar Current along 170°W. *Deep Sea Research Part II: Topical Studies in Oceanography, 50*(3-4), 635–653. https://doi.org/10.1016/s0967-0645(02)00588-x
 
+Comeau, A. M., Li, W. K. W., Tremblay, J.-É., Carmack, E. C., & Lovejoy, C. (2011). Arctic Ocean microbial community structure before and after the 2007 record sea ice minimum. *PLoS ONE, 6*(11), Article e27492. https://doi.org/10.1371/journal.pone.0027492 [Curated baseline]
+
 Comeau, S., Gorsky, G., Jeffree, R., Teyssié, J.-L., & Gattuso, J.-P. (2009). Impact of ocean acidification on a key Arctic pelagic mollusc ( Limacina helicina ). *Biogeosciences, 6*(9), 1877–1882. https://doi.org/10.5194/bg-6-1877-2009
 
 Conlan, K., Lenihan, H., Kvitek, R., & Oliver, J. (1998). Ice scour disturbance to benthic communities in the Canadian High Arctic. *Marine Ecology Progress Series, 166*, 1–16. https://doi.org/10.3354/meps166001
@@ -1749,8 +1751,6 @@ Griffiths, H. J., Barnes, D. K. A., & Linse, K. (2008). Towards a generalized bi
 
 Griffiths, J. R., Kadin, M., Nascimento, F. J. A., Tamelander, T., Törnroos, A., Bonaglia, S., Bonsdorff, E., Brüchert, V., Gårdmark, A., Järnström, M., Kotta, J., Lindegren, M., Nordström, M. C., Norkko, A., Olsson, J., Weigel, B., Žydelis, R., Blenckner, T., Niiranen, S., & Winder, M. (2017). The importance of benthic–pelagic coupling for marine ecosystem functioning in a changing world. *Global Change Biology, 23*(6), 2179–2196. https://doi.org/10.1111/gcb.13642 [Foundation]
 
-Grzymski, J. J., Riesenfeld, C. S., Williams, T. J., Dussaq, A. M., Ducklow, H., Erickson, M., Cavicchioli, R., & Murray, A. E. (2012). A metagenomic assessment of winter and summer bacterioplankton from Antarctica Peninsula coastal surface waters. *The ISME Journal, 6*(10), 1901–1915. https://doi.org/10.1038/ismej.2012.31
-
 Guillard, R. R. L., & Ryther, J. H. (1962). Studies of marine planktonic diatoms: I. cyclotella nana hustedt, and detonula confervacea (cleve) gran. *Canadian Journal of Microbiology, 8*(2), 229–239. https://doi.org/10.1139/m62-029 [Foundation]
 
 Gutt, J. (2001). On the direct impact of ice on marine benthic communities, a review. *Polar Biology, 24*(8), 553–564. https://doi.org/10.1007/s003000100262 [Foundation]
@@ -1876,6 +1876,8 @@ Kosobokova, K. N., Hopcroft, R. R., & Hirche, H.-J. (2010). Patterns of zooplank
 Kosobokova, K., & Hirche, H.-J. (2000). Zooplankton distribution across the Lomonosov Ridge, Arctic Ocean: Species inventory, biomass and vertical structure. *Deep Sea Research Part I: Oceanographic Research Papers, 47*(11), 2029–2060. https://doi.org/10.1016/s0967-0637(00)00015-7
 
 Kosobokova, K., & Hirche, H.-J. (2009). Biomass of zooplankton in the eastern Arctic Ocean – A base line study. *Progress in Oceanography, 82*(4), 265–280. https://doi.org/10.1016/j.pocean.2009.07.006
+
+Koyama, A., Wallenstein, M. D., Simpson, R. T., & Moore, J. C. (2014). Soil bacterial community composition altered by increased nutrient availability in Arctic tundra soils. *Frontiers in Microbiology, 5*, 516. https://doi.org/10.3389/fmicb.2014.00516 [Curated baseline]
 
 Krembs, C., Eicken, H., Junge, K., & Deming, J. W. (2002). High concentrations of exopolymeric substances in Arctic winter sea ice: Implications for the polar ocean carbon cycle and cryoprotection of diatoms. *Deep Sea Research Part I: Oceanographic Research Papers, 49*(12), 2163–2181. https://doi.org/10.1016/s0967-0637(02)00122-x
 

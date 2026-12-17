@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-16",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
@@ -2805,17 +2805,28 @@
     },
     {
       "doi": "10.1080/21505594.2021.1926649",
-      "status": "screened_context",
-      "access_level": "abstract",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1080/21505594.2021.1926649",
-      "locator": "Abstract: study scope and headline results.",
-      "reason": "Abstract read: cultured-isolate infection experiments concern laboratory pathogenesis. They do not establish infection risk or prevalence in natural seep communities.",
-      "reason_zh": "已阅读摘要：分离株感染实验研究室内致病过程，不能确定天然冷泉群落的感染风险或流行程度。",
-      "next_action": "Inspect Methods and relevant results, then curate a context profile if needed.",
       "candidate_id": "seep-candidate:10-1080-21505594-2021-1926649",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-seep-crab-bacillus-cereus-pyroptosis",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143241/",
+      "locator": "Results: \"H2 is lethal to mice and fish and causes rapid pyroptosis-like cell death\"; Fig. S3.",
+      "reason": "Cite for a cold-seep crab-associated Bacillus cereus isolate that is lethal to fish and mice and induces pyroptosis-like cell death through NLRP3 inflammasome activation in cell lines.",
+      "reason_zh": "可引用于与冷泉蟹相关的蜡样芽孢杆菌分离株对鱼和小鼠致死，并在细胞系中通过激活 NLRP3 炎症小体诱导类似焦亡的细胞死亡。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "cultivation",
+        "community"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1080/23802359.2021.1923422",
@@ -4101,17 +4112,27 @@
     },
     {
       "doi": "10.1371/journal.pone.0242541",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1371/journal.pone.0242541",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1371-journal-pone-0242541",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-gastropod-mitochondrial-genome",
+      "status": "curated",
+      "reviewed_at": "2026-12-16",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7703994/",
+      "locator": "Results: \"Mitochondrial genome content and gene organization\"; Fig. 1 and Tables 1–2.",
+      "reason": "Cite for the structure of the mitochondrial genome of a Haima seep gastropod (15,764 bp, 37 genes) and its placement in Conoidea.",
+      "reason_zh": "可引用于海马冷泉腹足类线粒体基因组的结构（15,764 bp，37 个基因）及其在芋螺总科中的系统位置。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1371/journal.pone.0319772",

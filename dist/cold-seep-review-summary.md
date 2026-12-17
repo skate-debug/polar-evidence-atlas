@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-358 inventory DOI records; 250 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+358 inventory DOI records; 252 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 250 |
+| Curated evidence / 已建立证据档案 | 252 |
 | Awaiting source review / 待核查原文 | 0 |
 | Source text needed / 需获取支持性原文 | 40 |
-| Screened context / 已初筛背景文献 | 47 |
+| Screened context / 已初筛背景文献 | 45 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：107 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；129 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：107 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；131 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -174,8 +174,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [Seismic Diffraction Analysis of a Fluid Escape Pipe beneath the Submarine Gas Bubble Plume in the Haima Cold Seep Area](https://doi.org/10.1155/2021/9945548) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [A virulent Bacillus cereus strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture.](https://doi.org/10.1080/21505594.2021.1926649) (2021). Abstract read: cultured-isolate infection experiments concern laboratory pathogenesis. They do not establish infection risk or prevalence in natural seep communities. 已阅读摘要：分离株感染实验研究室内致病过程，不能确定天然冷泉群落的感染风险或流行程度。
-  Next action: Inspect Methods and relevant results, then curate a context profile if needed.
 - [A Deep Learning Model to Recognize and Quantitatively Analyze Cold Seep Substrates and the Dominant Associated Species](https://doi.org/10.3389/fmars.2021.775433) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet Bathyacmaea lactea.](https://doi.org/10.1080/23802359.2021.1923422) (2021). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
@@ -184,8 +182,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [Characterization of gas accumulation at a venting gas hydrate system in the Shenhu area, South China Sea](https://doi.org/10.1190/int-2020-0105.1) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
-- [The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae).](https://doi.org/10.1371/journal.pone.0242541) (2020). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
-  Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [A new species of Stygiopontius (Copepoda, Siphonostomatoida, Dirivultidae) from a deep-sea cold seep in the South China Sea](https://doi.org/10.1163/15685403-bja10023) (2020). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [Ecological characterization of cold-seep epifauna in the South China Sea](https://doi.org/10.1016/j.dsr.2020.103361) (2020). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。

@@ -4724,6 +4724,42 @@ Evidence locator / 证据位置：Abstract; Methods: Sample collection; Discussi
 
 Data accessions / 数据登录号：PRJNA454581, 10.1594/PANGAEA.871550
 
+## Influence of methane seepage on isotopic signatures in living deep-sea benthic foraminifera, 79° N
+
+甲烷渗漏对 79°N 活体深海底栖有孔虫同位素特征的影响
+
+Melaniuk, K., Sztybor, K., Treude, T., Sommer, S., & Rasmussen, T. L. (2022). Influence of methane seepage on isotopic signatures in living deep-sea benthic foraminifera, 79° n. *Scientific Reports, 12*(1), Article 1169. https://doi.org/10.1038/s41598-022-05175-1
+
+**Study scope / 研究范围**: Modern and dead benthic foraminifera and pore waters from the Vestnesa Ridge seep area at 1,200–1,300 m depth, about 79°N in the eastern Fram Strait northwest of Svalbard, including a Siboglinidae (tubeworm) field and a bacterial-mat field.
+
+弗拉姆海峡东部斯瓦尔巴西北约 79°N、水深 1,200—1,300 米的 Vestnesa 海脊冷泉区的现生和死亡底栖有孔虫及孔隙水，包括西伯加虫（管栖蠕虫）区和细菌席区。
+
+**Design / 研究设计**: Measured pore-water sulfide, alkalinity, sulfate and methane, rates of microbial methane oxidation and sulfate reduction, and δ13C and δ18O of Rose Bengal-stained and empty foraminiferal shells from different seep habitats.
+
+测定孔隙水中的硫化物、碱度、硫酸盐和甲烷，微生物甲烷氧化和硫酸盐还原速率，以及不同冷泉生境中经孟加拉玫瑰红染色和空壳有孔虫的 δ13C 与 δ18O。
+
+**Finding / 发现**: Rose Bengal-stained foraminifera from the Siboglinidae field (MUC 10) had the lowest δ13C values among the living specimens, for example −1.4‰ to −1.8‰ in Cassidulina neoteretis, while empty shells reached −6.5‰, −6.2‰ and −6.2‰ in Melonis barleeanus, Cibicidoides wuellerstorfi and C. neoteretis. Sediments of the Siboglinidae field showed strong indications of bio-irrigation by the tubeworms.
+
+来自西伯加虫区（MUC 10）的孟加拉玫瑰红染色有孔虫在现生标本中 δ13C 最低，例如 Cassidulina neoteretis 为 −1.4‰ 至 −1.8‰，而 Melonis barleeanus、Cibicidoides wuellerstorfi 和 C. neoteretis 的空壳分别低至 −6.5‰、−6.2‰ 和 −6.2‰。 西伯加虫区的沉积物显示出管栖蠕虫强烈生物灌溉的迹象。
+
+**Citation limits / 引用边界**: A few stations at one ridge, so differences between habitats are descriptive; empty shells may integrate signals over a longer time than living specimens, and the living foraminifera show smaller shifts than the empty shells.
+
+仅一个海脊的少数站位，因此生境间的差异仅为描述；空壳可能综合了比现生个体更长时间的信号，现生有孔虫的偏移小于空壳。
+
+**Discussion use / 讨论用途**: Cite for strongly depleted δ13C in foraminifera from a Fram Strait tubeworm field, with the lowest values in empty shells, as evidence that methane-derived carbon is recorded in seep foraminifera.
+
+可引用于弗拉姆海峡管栖蠕虫区有孔虫 δ13C 明显偏负，且空壳的值最低，作为甲烷来源碳被记录于冷泉有孔虫壳体的证据。
+
+Sampling time / 采样时间：Sediments sampled on a research cruise to Vestnesa Ridge; the paper reports measured rates of microbial methane oxidation and sulfate reduction alongside foraminiferal isotopes. 沉积物采自赴 Vestnesa 海脊的科考航次；论文在报告有孔虫同位素的同时给出实测的微生物甲烷氧化和硫酸盐还原速率。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Foraminiferal isotopic signatures"; Table S2 and Figs. 3–4.
+
+结果："Foraminiferal isotopic signatures"；表 S2 与图 3–4。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8782907/) · `src:fl-vestnesa-ridge-foraminifera-isotopes` · Regional comparison / 区域比较
+
 ## Phylogenetically and catabolically diverse diazotrophs reside in deep-sea cold seep sediments
 
 全球冷泉固氮微生物的跨谱系资源
@@ -4863,6 +4899,42 @@ Evidence locator / 证据位置：Abstract: summer-2018 sampling, methane distri
 摘要：2018 年夏季采样、甲烷分布及 pmoA/16S 证据。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33373752) · `src:gcs-av-scott-inlet-methane-microbiome` · Regional comparison / 区域比较
+
+## Characterization of the first cultured free-living representative of Candidatus Izemoplasma uncovers its unique biology
+
+首株可培养的 Candidatus Izemoplasma 自由生活代表菌株的表征
+
+Zheng, R., Liu, R., Shan, Y., Cai, R., Liu, G., & Sun, C. (2021). Characterization of the first cultured free-living representative of *Candidatus* izemoplasma uncovers its unique biology. *The ISME Journal, 15*(9), 2676–2691. https://doi.org/10.1038/s41396-021-00961-7
+
+**Study scope / 研究范围**: Deep-sea sediments from a typical cold seep in the South China Sea (about 22.1°N, 119.3°E), including six sediment samples for abundance of Tenericutes and in situ incubations from which strain zrk13 was isolated.
+
+南海一处典型冷泉（约 22.1°N，119.3°E）的深海沉积物，包括用于测定柔壁菌门丰度的六个沉积物样品，以及分离出 zrk13 菌株的原位培养样品。
+
+**Design / 研究设计**: Enriched and isolated the strain with a DNA-degradation-driven strategy using E. coli genomic DNA as the nutrient, sequenced its genome, tested growth with organic nutrients and thiosulfate, and compared transcriptomes between conditions.
+
+采用以大肠杆菌基因组 DNA 为营养源的 DNA 降解驱动策略富集并分离菌株，测序其基因组，检测有机营养和硫代硫酸盐对生长的影响，并比较不同条件下的转录组。
+
+**Finding / 发现**: Strain zrk13 was isolated with a basal medium supplemented with E. coli genomic DNA as the nutrient source, its genome is 1,958,905 bp with a G + C content of 38.2%, and the authors propose it as the type strain of a novel genus, Xianfuyuplasma coldseepsis gen. nov., sp. nov. The growth rate of the strain was promoted about three-fold in a rich medium containing 1.0 g/L yeast extract and 1.0 g/L peptone, and in the transcriptome iron-hydrogenase maturation genes (hydEFG) were up-regulated up to 30-fold and NADH-ubiquinone oxidoreductase genes up to 20-fold.
+
+zrk13 菌株是用添加大肠杆菌基因组 DNA 作为营养源的基础培养基分离的，其基因组为 1,958,905 bp，G + C 含量 38.2%，作者提议它为新属 Xianfuyuplasma coldseepsis gen. nov., sp. nov. 的模式菌株。 该菌株在含 1.0 g/L 酵母提取物和 1.0 g/L 蛋白胨的丰富培养基中生长速率提高约三倍，转录组中铁氢化酶成熟基因（hydEFG）上调多达 30 倍，NADH-泛醌氧化还原酶基因上调多达 20 倍。
+
+**Citation limits / 引用边界**: One isolate from one seep, and the proposed physiological roles rest on genome content and a limited set of growth and transcript comparisons; the thiosulfate mechanism is offered as a hypothesis, and the isolate's role in situ is not measured.
+
+仅一个冷泉的一株分离菌，所提出的生理作用依据基因组成及有限的生长和转录组比较；硫代硫酸盐的作用机制仅为假说，该菌株的原位作用也未经测量。
+
+**Discussion use / 讨论用途**: Cite for the first cultured free-living representative of Candidatus Izemoplasma, isolated from a South China Sea cold seep with a DNA-degradation-driven strategy, and for its genome and growth responses.
+
+可引用于从南海冷泉用 DNA 降解驱动策略分离的首株可培养 Candidatus Izemoplasma 自由生活代表菌株，及其基因组和生长响应。
+
+Sampling time / 采样时间：In situ incubation samples were placed at the seep for 10 days in June 2020 during the Kexue cruise. 原位培养样品于 2020 年 6 月科学号航次期间在冷泉处放置 10 天。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "DNA degradation-driven isolation of the first cultured free-living representative…" and "Genomic characteristics and phylogenetic analysis of strain zrk13".
+
+结果："DNA degradation-driven isolation of the first cultured free-living representative…" 与 "Genomic characteristics and phylogenetic analysis of strain zrk13"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8397711/) · `src:fl-cold-seep-izemoplasma-strain-zrk13` · Mechanistic precedent / 机制先例
 
 ## Contrasting influences on bacterial symbiont specificity by co‐occurring deep‐sea mussels and tubeworms
 
@@ -5072,6 +5144,42 @@ Evidence locator / 证据位置：Abstract; Methods: Sample origin and processin
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33060828) · `src:gcs-costa-rica-partner-diazotrophy` · Regional comparison / 区域比较
 
+## Host–Endosymbiont Genome Integration in a Deep-Sea Chemosymbiotic Clam
+
+深海化能共生蛤类的宿主—内共生体基因组整合
+
+Ip, J. C.-H., Xu, T., Sun, J., Li, R., Chen, C., Lan, Y., Han, Z., Zhang, H., Wei, J., Wang, H., Tao, J., Cai, Z., Qian, P.-Y., & Qiu, J.-W. (2021). Host–endosymbiont genome integration in a deep-sea chemosymbiotic clam. *Molecular Biology and Evolution, 38*(2), 502–518. https://doi.org/10.1093/molbev/msaa241
+
+**Study scope / 研究范围**: The chemosymbiotic clam Archivesica marissinica collected from the Haima cold seep (1,361 m water depth) in the South China Sea, with its gill symbiont.
+
+采自南海海马冷泉（水深 1,361 米）的化能共生蛤 Archivesica marissinica 及其鳃内共生体。
+
+**Design / 研究设计**: Assembled the host genome from second- and third-generation reads with Hi-C scaffolding, compared its structure with other clams, characterized the symbiont from 16S rRNA sequences and metagenomics, and analyzed host–symbiont metabolic interdependence and immune genes.
+
+用二代和三代读段结合 Hi-C 组装宿主基因组，与其他蛤类比较其结构，通过 16S rRNA 序列和宏基因组表征共生体，并分析宿主与共生体的代谢互依及免疫基因。
+
+**Finding / 发现**: The host genome was assembled to 1.52 Gb with 78.8% of scaffolds (94.3% of genome size) anchored to 19 linkage groups, BUSCO completeness of 93.5% of 978 universal single-copy orthologs, and 641 Mb (42.2%) of repetitive elements, more than in other imparidentian clams. Analysis of 86,641 bacterial 16S rRNA sequences from the gill tissue revealed a single gammaproteobacterial phylotype.
+
+宿主基因组组装为 1.52 Gb，78.8% 的支架（占基因组大小的 94.3%）锚定到 19 个连锁群，978 个通用单拷贝直系同源基因的 BUSCO 完整度为 93.5%，重复元件为 641 Mb（42.2%），多于其他异齿类蛤。 对鳃组织的 86,641 条细菌 16S rRNA 序列分析显示只有一个γ-变形菌系统型。
+
+**Citation limits / 引用边界**: One host species from one seep, so inferences about host–symbiont integration are specific to this clam; gene content and comparative genomics show potential interdependence, not measured metabolite exchange.
+
+仅一个冷泉的一个宿主物种，因此关于宿主—共生体整合的推断只适用于这种蛤；基因组成和比较基因组学只说明潜在的互依关系，而非实测的代谢物交换。
+
+**Discussion use / 讨论用途**: Cite for a chromosome-scale genome of a seep chemosymbiotic clam and for its single gammaproteobacterial gill symbiont.
+
+可引用于冷泉化能共生蛤的染色体水平基因组，及其鳃内单一的γ-变形菌共生体。
+
+Sampling time / 采样时间：Individuals collected at one site and sequenced for the host genome and gill symbiont community. 个体采自单一站位，用于测序宿主基因组和鳃内共生体群落。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Host Genome Assembly" and "Structural Characteristics of the Host Genome".
+
+结果："Host Genome Assembly" 与 "Structural Characteristics of the Host Genome"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7826175/) · `src:fl-haima-clam-host-genome-symbiont` · Mechanistic precedent / 机制先例
+
 ## Microbial Communities Involved in Methane, Sulfur, and Nitrogen Cycling in the Sediments of the Barents Sea
 
 巴伦支海沉积物中参与甲烷、硫和氮循环的微生物群落
@@ -5178,6 +5286,42 @@ Evidence locator / 证据位置：Methods: Study Area, Sampling and Storage and 
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2020.552731/full) · `src:gcs-svalbard-seep-dom` · Regional comparison / 区域比较
 
+## Fauna associated with shallow-water methane seeps in the Laptev Sea
+
+拉普捷夫海浅水甲烷冷泉相关的底栖动物
+
+Vedenin, A. A., Kokarev, V. N., Chikina, M. V., Basin, A. B., Galkin, S. V., & Gebruk, A. V. (2020). Fauna associated with shallow-water methane seeps in the Laptev Sea. *PeerJ, 8*, Article e9018. https://doi.org/10.7717/peerj.9018
+
+**Study scope / 研究范围**: Benthic macrofauna from grab and trawl samples on the northern Laptev Sea shelf, in an area of active methane discharge, compared between seep and non-seep station groups including the C15 and Oden sites.
+
+拉普捷夫海北部陆架活跃甲烷释放区的抓斗和拖网底栖大型动物样品，比较冷泉与非冷泉站位组，包括 C15 和 Oden 站点。
+
+**Design / 研究设计**: Sampled with Okean and van Veen grabs and a Sigsbee trawl, identified macrofauna to taxa, grouped stations by community similarity with SIMPROF and compared abundance, biomass and diversity between seep and non-seep groups.
+
+使用 Okean 和 van Veen 抓斗及 Sigsbee 拖网采样，将大型动物鉴定到分类单元，用 SIMPROF 按群落相似性对站位分组，并比较冷泉与非冷泉组的丰度、生物量和多样性。
+
+**Finding / 发现**: Grab and trawl samples contained 289 macrofaunal taxa in five significantly distinct station groups; seep sites had higher densities of the polychaetes Tharyx sp. and Cistenides hyperborea and the brittle star Ophiocten sericeum, and the siboglinid Oligobrachia sp. was present only at the C15 and Oden seep sites.
+
+抓斗和拖网样品共含 289 个大型动物分类单元，分属五个显著不同的站位组；冷泉站位的多毛类 Tharyx sp. 和 Cistenides hyperborea 及蛇尾 Ophiocten sericeum 密度更高，而西伯加虫 Oligobrachia sp. 仅见于 C15 和 Oden 冷泉站位。
+
+**Citation limits / 引用边界**: Shallow seeps on one shelf sampled in three years with few stations per group, so faunal differences are associations with seep sites and not proof that methane caused them; trawl samples are not quantitative.
+
+仅为一个陆架的浅水冷泉、三年采样且每组站位很少，因此动物差异只是与冷泉站位的关联，并不能证明由甲烷造成；拖网样品不是定量样品。
+
+**Discussion use / 讨论用途**: Cite for the benthic fauna of shallow Arctic methane seeps on the Laptev Sea shelf, including taxa that were more abundant at seep sites and the siboglinid Oligobrachia found only at two seep sites.
+
+可引用于拉普捷夫海陆架北极浅水甲烷冷泉的底栖动物，包括在冷泉站位更丰富的类群，以及仅见于两个冷泉站位的西伯加虫 Oligobrachia。
+
+Sampling time / 采样时间：Three expeditions of RV Akademik Mstislav Keldysh in 2015 (AMK-63), 2017 (AMK-69) and 2018 (AMK-72). Akademik Mstislav Keldysh 号 2015 年（AMK-63）、2017 年（AMK-69）和 2018 年（AMK-72）的三次考察。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Grab samples", "Comparison of seep and non-seep station groups" and "Taxa specific for methane seep sites".
+
+结果："Grab samples"、"Comparison of seep and non-seep station groups" 与 "Taxa specific for methane seep sites"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7204824/) · `src:fl-laptev-sea-shallow-methane-seep-fauna` · Regional comparison / 区域比较
+
 ## Genomic and enzymatic evidence of acetogenesis by anaerobic methanotrophic archaea
 
 加的斯湾来源 ANME-2a 富集体系的乙酸生成证据
@@ -5211,6 +5355,78 @@ Evidence locator / 证据位置：Results: A microbial community fueled solely b
 结果：仅由 AOM 供能的微生物群落；方法：连续高压培养与活性分析。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/32770005) · `src:gcs-cadiz-anme-acetogenesis` · Mechanistic precedent / 机制先例
+
+## Genomic, transcriptomic, and proteomic insights into the symbiosis of deep-sea tubeworm holobionts
+
+深海管栖蠕虫共生功能体的基因组、转录组与蛋白质组研究
+
+Yang, Y., Sun, J., Sun, Y., Kwan, Y. H., Wong, W. C., Zhang, Y., Xu, T., Feng, D., Zhang, Y., Qiu, J.-W., & Qian, P.-Y. (2020). Genomic, transcriptomic, and proteomic insights into the symbiosis of deep-sea tubeworm holobionts. *The ISME Journal, 14*(1), 135–150. https://doi.org/10.1038/s41396-019-0520-y
+
+**Study scope / 研究范围**: Paraescarpia echinospica tubeworms from a cold-seep area on the northern continental slope of the South China Sea at 1,147 m water depth (22.12°N, 119.29°E).
+
+南海北部陆坡一处冷泉区水深 1,147 米（22.12°N，119.29°E）的管栖蠕虫 Paraescarpia echinospica。
+
+**Design / 研究设计**: Assembled the symbiont genome from Illumina and Nanopore reads, compared it with other siboglinid symbiont genomes, sequenced the holobiont transcriptome and metaproteome by body region, and validated expression by real-time PCR.
+
+用 Illumina 和 Nanopore 读段组装共生体基因组，与其他西伯加虫科共生体基因组比较，按身体部位测序共生功能体转录组和宏蛋白质组，并用实时 PCR 验证表达。
+
+**Finding / 发现**: The symbiont draft genome assembled from Illumina and Nanopore reads was 4.06 Mb in 14 scaffolds, 97.4% complete with 2.6% contamination and 3,525 predicted coding sequences, and only one 16S rRNA gene sequence occurred among the symbiont contigs, in line with a single symbiont phylotype. The symbiont appeared highly versatile in energy use, with the potential to use thiosulfate, carbon monoxide and hydrogen; an anaerobic carbon monoxide dehydrogenase gene (cdhA) was found, and anaerobic CO oxidation had not previously been reported in siboglinid endosymbionts.
+
+用 Illumina 和 Nanopore 读段组装的共生体基因组草图长 4.06 Mb，含 14 个支架，完整度 97.4%、污染 2.6%，预测编码序列 3,525 个，共生体重叠群中仅有一条 16S rRNA 基因序列，与单一共生体系统型相符。 共生体的能量利用方式似乎十分多样，具备利用硫代硫酸盐、一氧化碳和氢的潜力；发现了厌氧一氧化碳脱氢酶基因（cdhA），而此前未见西伯加虫科内共生体厌氧 CO 氧化的报道。
+
+**Citation limits / 引用边界**: One host species from one site, and genome content shows potential energy sources, not measured use; the carbon monoxide dehydrogenase gene points to CO as a possible energy source and does not show that it is oxidized in situ.
+
+仅一个宿主物种、一个站位；基因组成只说明潜在能源，而非实测利用；一氧化碳脱氢酶基因提示 CO 可能作为能源，但不能证明其在原位被氧化。
+
+**Discussion use / 讨论用途**: Cite for a near-complete symbiont genome of a South China Sea seep tubeworm and for its versatile energy use, including thiosulfate, carbon monoxide and hydrogen.
+
+可引用于南海冷泉管栖蠕虫近乎完整的共生体基因组及其多样的能量利用方式，包括硫代硫酸盐、一氧化碳和氢。
+
+Sampling time / 采样时间：Individuals collected at one site and sequenced as holobionts; transcriptomes and proteomes were compared among body regions. 个体采自单一站位并作为共生功能体测序；对不同身体部位的转录组和蛋白质组做了比较。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "The symbiont genome and comparative genomics".
+
+结果："The symbiont genome and comparative genomics"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6908572/) · `src:fl-tubeworm-symbiont-genome-energy-versatility` · Mechanistic precedent / 机制先例
+
+## Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres
+
+深海海底烃类渗漏连接地下与海底生物圈
+
+Chakraborty, A., Ruff, S. E., Dong, X., Ellefson, E. D., Li, C., Brooks, J. M., McBee, J., Bernard, B. B., & Hubert, C. R. J. (2020). Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres. *Proceedings of the National Academy of Sciences, 117*(20), 11029–11037. https://doi.org/10.1073/pnas.2002289117
+
+**Study scope / 研究范围**: Piston cores from 172 locations in the eastern Gulf of Mexico, from 132 to 3,395 m water depth with 134 locations deeper than 2,000 m, comparing gas-positive and gas-negative sediments.
+
+墨西哥湾东部 172 个地点的活塞岩芯，水深 132—3,395 米，其中 134 个地点深于 2,000 米，比较含气与不含气沉积物。
+
+**Design / 研究设计**: Measured light hydrocarbon gases and liquid hydrocarbons at three depth intervals, compared bacterial and archaeal 16S rRNA amplicon communities between gas-positive and gas-negative locations, and sequenced metagenomes from three sediments to recover genomes.
+
+在三个深度区间测定轻烃气体和液态烃，比较含气与不含气地点的细菌和古菌 16S rRNA 扩增子群落，并对三个沉积物做宏基因组测序以获得基因组。
+
+**Finding / 发现**: Piston cores from 172 locations spanned water depths of 132 to 3,395 m, and light hydrocarbon gas concentrations ranged from 1 to 135,448 parts per million by volume across the locations. Bacterial phyla Atribacteria and Aminicenantes were significantly more abundant in the 11 gas-positive locations, and 14 metagenome-assembled genomes from a gas-positive sediment accounted for more than 25% of that metagenome's reads.
+
+172 个地点的活塞岩芯水深为 132—3,395 米，各地点轻烃气体浓度为每百万体积份 1 至 135,448。 Atribacteria 和 Aminicenantes 两个细菌门在 11 个含气地点显著更丰富，来自一个含气沉积物的 14 个宏基因组组装基因组占该宏基因组读段的 25% 以上。
+
+**Citation limits / 引用边界**: One cruise, with microbial comparisons between gas-positive and gas-negative locations and metagenomes from only three sediments; the link to migrated hydrocarbons is an association and does not prove the source of the lineages.
+
+仅一个航次，微生物比较限于含气与不含气地点，宏基因组仅来自三个沉积物；与运移烃类的联系是相关关系，并不能证明这些类群的来源。
+
+**Discussion use / 讨论用途**: Cite for the abundance of Atribacteria and Aminicenantes in hydrocarbon gas-positive Gulf of Mexico sediments and for recovering their genomes as evidence of subsurface lineages reaching the seafloor with migrated hydrocarbons.
+
+可引用于墨西哥湾含烃类气体沉积物中 Atribacteria 和 Aminicenantes 的丰度及其基因组，作为地下类群随运移烃类到达海底的证据。
+
+Sampling time / 采样时间：Sediments collected between January and March 2011 aboard RV GeoExplorer during a surface geochemical exploration program. 沉积物于 2011 年 1—3 月由 GeoExplorer 号在一项地表地球化学勘探项目中采集。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Migrated Hydrocarbons in EGoM Sediments"; Figs. 1–2.
+
+结果："Migrated Hydrocarbons in EGoM Sediments"；图 1–2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7245137/) · `src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages` · Regional comparison / 区域比较
 
 ## Intra-host symbiont diversity in eastern Pacific cold seep tubeworms identified by the 16S-V6 region, but undetected by the 16S-V4 region
 
@@ -5702,6 +5918,114 @@ Crossref 摘要：巴伦支海丘体生物膜由 ANME-1 占优。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41598-019-46209-5) · `src:gcs-barents-anme1-biofilms` · Regional comparison / 区域比较
 
+## Anaerobic methanotrophic communities thrive in deep submarine permafrost
+
+厌氧甲烷氧化群落在深部海底多年冻土中繁盛
+
+Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
+
+**Study scope / 研究范围**: Sediment cores through submarine permafrost on the Siberian Laptev Sea coast, including the Cape Mamontov Klyk core (C2, inundated for about 2,500 years) and a second core (BK2), from the thaw front down through ice-bonded permafrost.
+
+西伯利亚拉普捷夫海沿岸海底多年冻土的沉积物钻孔，包括 Mamontov Klyk 角钻孔（C2，被海水淹没约 2,500 年）和另一钻孔（BK2），自融化锋向下穿过冰胶结多年冻土。
+
+**Design / 研究设计**: Measured methane concentrations and carbon isotopes in the cores, sequenced archaeal 16S rRNA genes, built ANME-specific clone libraries, quantified the methane-cycling marker gene mcrA by qPCR, and measured methane oxidation rates.
+
+测定钻孔中的甲烷浓度和碳同位素，测序古菌 16S rRNA 基因，构建 ANME 特异的克隆文库，用 qPCR 定量甲烷循环标记基因 mcrA，并测定甲烷氧化速率。
+
+**Finding / 发现**: Methane in the ice-bonded permafrost of core BK2 had δ13C values of −71 to −53‰, typical of biological origin; above the ice-bonded permafrost δ13C ranged from −37 to −30‰ within a few metres of the thaw front and from −67 to −32‰ above 12 m below seafloor, patterns that the authors present as isotopic evidence of anaerobic methane oxidation. The two major ANME groups, ANME-2a/b and ANME-2d, showed remarkably high diversity with 23 and 17 operational taxonomic units respectively, and the upper layer of core C2 was dominated by sequences of typical marine archaeal taxa.
+
+BK2 钻孔冰胶结多年冻土中甲烷的 δ13C 为 −71 至 −53‰，属典型的生物成因；冰胶结层之上，融化锋附近数米内 δ13C 为 −37 至 −30‰，海底以下 12 米以内为 −67 至 −32‰，作者将这些特征作为厌氧甲烷氧化的同位素证据。 两个主要的 ANME 类群 ANME-2a/b 和 ANME-2d 的多样性很高，分别含 23 个和 17 个操作分类单元，C2 钻孔上层以典型的海洋古菌类群序列为主。
+
+**Citation limits / 引用边界**: Two cores from the Laptev Sea coast; submarine permafrost is not a cold seep, and isotope and gene evidence indicate methane oxidation potential without giving fluxes to the water column.
+
+仅来自拉普捷夫海沿岸的两个钻孔；海底多年冻土并非冷泉，同位素和基因证据只说明甲烷氧化的潜力，并未给出向水体的通量。
+
+**Discussion use / 讨论用途**: Cite as context for anaerobic methane oxidation outside classic seeps, with isotope evidence of methane oxidation and a diverse ANME community in thawing submarine permafrost.
+
+可作为经典冷泉之外厌氧甲烷氧化的背景，提供融化的海底多年冻土中甲烷氧化的同位素证据及多样的 ANME 群落。
+
+Sampling time / 采样时间：Cores record permafrost inundated by the sea for roughly 2,500 years in the C2 core; sampling dates are given in the paper's methods. C2 钻孔记录被海水淹没约 2,500 年的多年冻土；采样日期见论文方法部分。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Isotopic evidence of AOM and potential…"; Fig. 2A.
+
+结果："Isotopic evidence of AOM and potential…"；图 2A。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5778128/) · `src:fl-submarine-permafrost-anme-communities` · Habitat context / 生境背景
+
+## Comparative Genomics and Proteomic Analysis of Assimilatory Sulfate Reduction Pathways in Anaerobic Methanotrophic Archaea
+
+厌氧甲烷氧化古菌同化型硫酸盐还原途径的比较基因组学与蛋白质组分析
+
+Yu, H., Susanti, D., McGlynn, S. E., Skennerton, C. T., Chourey, K., Iyer, R., Scheller, S., Tavormina, P. L., Hettich, R. L., Mukhopadhyay, B., & Orphan, V. J. (2018). Comparative genomics and proteomic analysis of assimilatory sulfate reduction pathways in anaerobic methanotrophic archaea. *Frontiers in Microbiology, 9*, Article 2917. https://doi.org/10.3389/fmicb.2018.02917
+
+**Study scope / 研究范围**: Genomes of diverse ANME lineages, metaproteomes of ANME-dominated seep sediment, and long-term incubations of Hydrate Ridge sediment (sediment ID 5207, United States) with different sulfur compounds.
+
+多个 ANME 谱系的基因组、以 ANME 为主的冷泉沉积物宏蛋白质组，以及添加不同硫化合物的美国水合物脊沉积物（沉积物编号 5207）长期培养实验。
+
+**Design / 研究设计**: Searched ANME genomes for sulfur-metabolism genes, designed primers and amplified candidate genes, examined metaproteomes for expressed proteins, and tracked 13C-methane oxidation rates under sulfate, sulfite, polysulfide and other sulfur amendments.
+
+在 ANME 基因组中检索硫代谢基因，设计引物并扩增候选基因，检查宏蛋白质组中表达的蛋白，并追踪在硫酸盐、亚硫酸盐、多硫化物等硫添加条件下 13C 标记甲烷的氧化速率。
+
+**Finding / 发现**: Genomes from diverse ANME lineages contained multiple candidate genes for assimilatory but not dissimilatory sulfate reduction. Sulfite at 1.0 mM was inhibitory to ANME, causing an immediate decrease in the rate of anaerobic methane oxidation, and it also inhibited the growth of the methanogen Methanococcoides burtonii.
+
+多个 ANME 谱系的基因组含有多个同化型硫酸盐还原的候选基因，但没有异化型硫酸盐还原基因。 1.0 mM 亚硫酸盐对 ANME 有抑制作用，使厌氧甲烷氧化速率立即下降，同时也抑制产甲烷菌 Methanococcoides burtonii 的生长。
+
+**Citation limits / 引用边界**: Genomes of varying completeness and incubations of sediment from one site; a gene being present does not show that it is expressed or used for energy, and inhibition by a single sulfite concentration does not identify the intermediates exchanged with sulfate-reducing partners.
+
+基因组完整度不一，培养沉积物仅来自一个站位；基因存在并不说明其被表达或用于产能，单一亚硫酸盐浓度的抑制作用也不能确定与硫酸盐还原伙伴交换的中间产物。
+
+**Discussion use / 讨论用途**: Cite for assimilatory but not dissimilatory sulfate-reduction genes across ANME lineages and for the inhibitory effect of sulfite on anaerobic methane oxidation.
+
+可引用于各 ANME 谱系具有同化型而无异化型硫酸盐还原基因，以及亚硫酸盐对厌氧甲烷氧化的抑制作用。
+
+Sampling time / 采样时间：Long-term incubations under a methane headspace with 13C-labeled methane; sampling dates are given in the paper's supplementary tables. 在含甲烷的顶空下使用 13C 标记甲烷进行长期培养；采样日期见论文补充表。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Survey of Sulfur Metabolism in ANME and…"; Fig. 1.
+
+结果："Survey of Sulfur Metabolism in ANME and…"；图 1。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6286981/) · `src:fl-anme-assimilatory-sulfate-reduction` · Mechanistic precedent / 机制先例
+
+## Cryptic frenulates are the dominant chemosymbiotrophic fauna at Arctic and high latitude Atlantic cold seeps
+
+隐蔽的细管虫是北极与高纬度大西洋冷泉的优势化能共生动物
+
+Sen, A., Duperron, S., Hourdez, S., Piquet, B., Léger, N., Gebruk, A., Le Port, A.-S., Svenning, M. M., & Andersen, A. C. (2018). Cryptic frenulates are the dominant chemosymbiotrophic fauna at Arctic and high latitude Atlantic cold seeps. *PLOS ONE, 13*(12), Article e0209273. https://doi.org/10.1371/journal.pone.0209273
+
+**Study scope / 研究范围**: Frenulate tubeworms from gas-hydrate pingos in Storfjordrenna (380 m), craters in the Bjørnøyrenna area, the Nyegga G11 pingo (735 m), the Håkon Mosby mud volcano (1,260 m), Lofoten canyons and one Laptev Sea specimen.
+
+来自 Storfjordrenna 天然气水合物锥丘（380 米）、Bjørnøyrenna 地区陨石坑、Nyegga G11 锥丘（735 米）、Håkon Mosby 泥火山（1,260 米）、罗弗敦海底峡谷以及一件拉普捷夫海标本的细管虫。
+
+**Design / 研究设计**: Sequenced host genes for phylogeny, compared host morphology by optical and electron microscopy, and identified symbionts by 16S rRNA gene sequences and fluorescence in situ hybridization with bacterial probes.
+
+测序宿主基因以构建系统发育，用光学和电子显微镜比较宿主形态，并通过 16S rRNA 基因序列和细菌探针荧光原位杂交鉴定共生体。
+
+**Finding / 发现**: All frenulates sequenced formed one well-supported clade; specimens from the Lofoten canyons, Håkon Mosby mud volcano and Nyegga grouped with Oligobrachia haakonmosbiensis, while those from the pingos, craters and the Laptev Sea formed a distinct clade named the CPL-clade. Dominant symbiont 16S rRNA sequences clustered in a group of Gammaproteobacteria that includes sulfur-oxidizing clones from Oligobrachia haakonmosbiensis, symbionts from pingo frenulates did not separate from those of crater frenulates, and bacterial and Gammaproteobacteria FISH probes hybridized on all sections examined.
+
+所有测序的细管虫形成一个支持度高的分支；罗弗敦峡谷、Håkon Mosby 泥火山和 Nyegga 的标本与 Oligobrachia haakonmosbiensis 聚为一支，而来自锥丘、陨石坑和拉普捷夫海的标本形成独立分支，命名为 CPL 分支。 优势共生体 16S rRNA 序列聚在一类γ-变形菌中，该类包括来自 Oligobrachia haakonmosbiensis 的硫氧化克隆；锥丘细管虫的共生体与陨石坑细管虫的共生体未分开，细菌和γ-变形菌 FISH 探针在所有检查的切片上均成功杂交。
+
+**Citation limits / 引用边界**: Sequences from a limited set of specimens per site, and symbiont identity rests on 16S rRNA genes and probes, which show taxonomic affiliation but not the metabolism or the host's actual energy sources.
+
+各站位的标本数量有限，共生体鉴定依据 16S rRNA 基因和探针，只能说明分类归属，不能说明其代谢或宿主的实际能量来源。
+
+**Discussion use / 讨论用途**: Cite for frenulate hosts at Arctic and high-latitude Atlantic seeps forming a distinct crater–pingo–Laptev clade, and for their gammaproteobacterial, sulfur-oxidizing-type symbionts.
+
+可引用于北极及高纬度大西洋冷泉中的细管虫宿主形成独特的陨石坑—锥丘—拉普捷夫分支，以及其γ-变形菌类（硫氧化型）共生体。
+
+Sampling time / 采样时间：Samples at the pingo and crater sites were collected in June 2016 on cruise CAGE 16-5 aboard R/V Helmer Hanssen; other sites supplied earlier collections. 锥丘和陨石坑站位样品采于 2016 年 6 月 Helmer Hanssen 号 CAGE 16-5 航次；其他站位为较早的采集。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Hosts: Molecular data".
+
+结果："Hosts: Molecular data"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6310283/) · `src:fl-arctic-cold-seep-frenulate-symbioses` · Regional comparison / 区域比较
+
 ## Decoupling between sulfate reduction and the anaerobic oxidation of methane in the shallow methane seep of the Black sea
 
 黑海浅水冷泉硫酸盐还原与甲烷氧化的脱耦
@@ -5735,6 +6059,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 摘要：研究设计与主要发现。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/30252039) · `src:gcs-black-sea-sulfur-decoupling` · Regional comparison / 区域比较
+
+## Expansive microbial metabolic versatility and biodiversity in dynamic Guaymas Basin hydrothermal sediments
+
+瓜伊马斯盆地热液沉积物中广泛的微生物代谢多样性与生物多样性
+
+Dombrowski, N., Teske, A. P., & Baker, B. J. (2018). Expansive microbial metabolic versatility and biodiversity in dynamic Guaymas Basin hydrothermal sediments. *Nature Communications, 9*(1), Article 4999. https://doi.org/10.1038/s41467-018-07418-0
+
+**Study scope / 研究范围**: Eleven hydrothermal sediments from Guaymas Basin, Gulf of California (27°N, 111°W, about 2,000 m depth), covering different locations, depths down to 24 cm and temperatures.
+
+加利福尼亚湾瓜伊马斯盆地（27°N，111°W，水深约 2,000 米）的 11 个热液沉积物，涵盖不同地点、最深 24 厘米的不同深度和不同温度。
+
+**Design / 研究设计**: Sequenced and assembled eleven metagenomes, binned 551 medium-quality genomes (more than 50% complete, less than 10% contaminated), placed them on the tree of life and annotated carbon, hydrocarbon and respiration genes.
+
+对 11 个宏基因组测序并组装，分箱获得 551 个中等质量基因组（完整度高于 50%，污染低于 10%），将其置于生命之树并注释碳、烃类和呼吸相关基因。
+
+**Finding / 发现**: Binning produced 551 genomes (247 archaea and 304 bacteria) representing 16 cultured and 40 uncultured candidate phyla and forming 22 new lineages on the tree of life. Methyl-coenzyme M reductase (mcrA), a key enzyme for methanogenesis and anaerobic methane oxidation, was detected in Syntrophoarchaea, Methanomicrobia and a deep-branching Thermoproteales lineage, the McrA of one Syntrophoarchaeum clustered with butane oxidizers, and about 30,000 carbohydrate-active enzymes and 11,000 peptidases were found.
+
+分箱获得 551 个基因组（247 个古菌、304 个细菌），代表 16 个已培养门和 40 个未培养候选门，并在生命之树上形成 22 个新类群。 在 Syntrophoarchaea、甲烷微菌纲和一个深分支 Thermoproteales 类群中检出甲烷生成和厌氧甲烷氧化的关键酶甲基辅酶 M 还原酶（mcrA），其中一个 Syntrophoarchaeum 的 McrA 与丁烷氧化菌聚在一起，并发现约 30,000 个碳水化合物活性酶和 11,000 个肽酶。
+
+**Citation limits / 引用边界**: Hydrothermal sediments shaped by heat are not cold seeps, so findings are context for seep microbiology, not seep data; eleven samples from two years, and genes and genomes show metabolic potential rather than measured rates.
+
+受热驱动的热液沉积物不是冷泉，因此研究结果只是冷泉微生物学的背景而非冷泉数据；11 个样品来自两年，基因和基因组表示代谢潜力而非实测速率。
+
+**Discussion use / 讨论用途**: Cite as mechanistic context for hydrocarbon-driven microbial metabolism in hydrocarbon-rich seafloor sediments, including genomes of many uncultured lineages and candidate alkane-oxidizing archaea.
+
+可作为富含烃类海底沉积物中烃类驱动的微生物代谢的机制背景，包括许多未培养类群的基因组及候选烷烃氧化古菌。
+
+Sampling time / 采样时间：Sediment cores collected during four Alvin dives in 2008 and 2009. 沉积物岩芯采自 2008 和 2009 年的四次 Alvin 号潜次。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Phylogenetic diversity in Guaymas Basin…".
+
+结果："Phylogenetic diversity in Guaymas Basin…"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6258724/) · `src:fl-guaymas-basin-sediment-genomes` · Mechanistic precedent / 机制先例
 
 ## Gas hydrate dissociation off Svalbard induced by isostatic rebound rather than global warming
 
@@ -5805,6 +6165,42 @@ Evidence locator / 证据位置：OpenAlex abstract: fivefold biomass and pockma
 OpenAlex 摘要：Vestnesa 五倍生物量及麻坑动物分带。
 
 [Inspected source / 核查来源](https://doi.org/10.1002/lno.10732) · `src:gcs-vestnesa-benthic-oases` · Regional comparison / 区域比较
+
+## Population genetic structure of the deep‐sea mussel Bathymodiolus platifrons (Bivalvia: Mytilidae) in the Northwest Pacific
+
+西北太平洋深海贻贝 Bathymodiolus platifrons 的种群遗传结构
+
+Xu, T., Sun, J., Watanabe, H. K., Chen, C., Nakamura, M., Ji, R., Feng, D., Lv, J., Wang, S., Bao, Z., Qian, P.-Y., & Qiu, J.-W. (2018). Population genetic structure of the deep‐sea mussel *Bathymodiolus platifrons* (Bivalvia: Mytilidae) in the northwest Pacific. *Evolutionary Applications, 11*(10), 1915–1930. https://doi.org/10.1111/eva.12696
+
+**Study scope / 研究范围**: 110 adult Bathymodiolus platifrons from four hydrothermal vents in the Okinawa Trough (southern and middle) and two methane seeps, Jiaolong Ridge (1,122 m) in the South China Sea and Off Hatsushima (858 and 1,172 m) in Sagami Bay.
+
+来自冲绳海槽（南部和中部）四个热液喷口和两个甲烷冷泉（南海焦龙脊 1,122 米、相模湾初岛外 858 和 1,172 米）的 110 个深海贻贝 Bathymodiolus platifrons 成体。
+
+**Design / 研究设计**: Sequenced mitochondrial genes and genotyped genome-wide SNPs with 2b-RAD, identified outlier SNPs, and estimated differentiation, individual assignment, introgression and directional migration among sites.
+
+测序线粒体基因并用 2b-RAD 对全基因组 SNP 基因分型，识别离群 SNP，并估计各站点间的分化、个体归属、基因渗入和定向迁移。
+
+**Finding / 发现**: The authors resolve two cryptic semi-isolated lineages of B. platifrons in the Northwest Pacific, the JR lineage at Jiaolong Ridge and the OT-SB lineage in the Okinawa Trough and Sagami Bay, and in a second outlier-SNP dataset individuals from the southern Okinawa Trough were genetically separated from those of the middle Okinawa Trough and Sagami Bay. A signature of introgression was detected at Hatoma Knoll in the southern Okinawa Trough, which the authors suggest may be related to bathymetry and topography that trap larvae from different genetic groups.
+
+作者在西北太平洋解析出 B. platifrons 的两个隐蔽的半隔离谱系，即焦龙脊的 JR 谱系和冲绳海槽与相模湾的 OT-SB 谱系；在第二套离群 SNP 数据集中，冲绳海槽南部个体与冲绳海槽中部及相模湾个体在遗传上分开。 在冲绳海槽南部的 Hatoma 海丘检测到基因渗入的信号，作者认为这可能与水深和地形有关，这些条件可能滞留来自不同遗传群体的幼体。
+
+**Citation limits / 引用边界**: Only one South China Sea seep and a few sites per region, so lineage boundaries and the explanations offered (barriers, habitat preference, larval trapping) are inferences from genetic data and not tests of dispersal; the mussel is a seep and vent species, so results are context rather than seep-microbe data.
+
+仅有一个南海冷泉且各区域站点很少，因此谱系边界及所提出的解释（屏障、生境偏好、幼体滞留）都是基于遗传数据的推断，并非对扩散的检验；该贻贝同时见于冷泉和热液喷口，结果只是背景信息而非冷泉微生物数据。
+
+**Discussion use / 讨论用途**: Cite for two cryptic semi-isolated lineages of B. platifrons in the Northwest Pacific, one at the Jiaolong Ridge seep and one spanning the Okinawa Trough and Sagami Bay, with signatures of introgression at Hatoma Knoll.
+
+可引用于西北太平洋 B. platifrons 存在两个隐蔽的半隔离谱系，一个在焦龙脊冷泉，另一个分布于冲绳海槽和相模湾，并在 Hatoma 海丘存在基因渗入的信号。
+
+Sampling time / 采样时间：Mussels collected between 2009 and 2014. 贻贝采集于 2009—2014 年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Population structure and individual assignment…"; Discussion: "Co-occurrence of two cryptic semi-isolated lineages of B. platifrons…".
+
+结果："Population structure and individual assignment…"；讨论："Co-occurrence of two cryptic semi-isolated lineages of B. platifrons…"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231483/) · `src:fl-bathymodiolus-platifrons-northwest-pacific-lineages` · Regional comparison / 区域比较
 
 ## Comparative metagenomics of hydrocarbon and methane seeps of the Gulf of Mexico
 

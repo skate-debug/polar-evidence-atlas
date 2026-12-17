@@ -8674,6 +8674,52 @@ Evidence locator / 证据位置：Methods, Sample collecting and Morphological a
 
 Data accessions / 数据登录号：OK043837, OK043838
 
+## A virulent Bacillus cereus strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture
+
+一株来自深海冷泉的强毒蜡样芽孢杆菌以涉及 NLRP3 炎症小体的方式诱导细胞焦亡
+
+Zhao, Y., Jiang, S., Zhang, J., Guan, X.-L., Sun, B.-G., & Sun, L. (2021). A virulent *Bacillus cereus* strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture. *Virulence, 12*(1), 1362–1376. https://doi.org/10.1080/21505594.2021.1926649
+
+**Design / 研究设计**: Classified the isolate by average nucleotide identity and DNA–DNA hybridization, injected it into turbot and mice to determine lethal doses, and followed cell death, gasdermin D cleavage and interleukin-1β release in cell lines with inflammasome, JNK and reactive-oxygen-species manipulations.
+
+通过平均核苷酸一致性和 DNA—DNA 杂交对分离株分类，将其注射到大菱鲆和小鼠测定致死剂量，并在细胞系中结合炎症小体、JNK 和活性氧操作追踪细胞死亡、gasdermin D 剪切和白细胞介素 -1β 释放。
+
+**Sampling scope / 采样范围**: Bacillus cereus strain H2, isolated from the setae of galatheid crabs Shinkaia crosnieri collected at a deep-sea cold seep in the South China Sea (22°06′N, 119°17′E, 1,120 m), tested in turbot, mice and several mammalian cell lines.
+
+蜡样芽孢杆菌 H2 菌株，分离自南海深海冷泉（22°06′N，119°17′E，1,120 米）采集的 Shinkaia crosnieri 疣足蟹刚毛，并在大菱鲆、小鼠及多种哺乳动物细胞系中检测。
+
+**Time / 时间**: Not a time series; one isolate characterized with in vivo lethality assays and in vitro cell-death experiments.
+
+并非时间序列；对一株分离株做了体内致死性实验和体外细胞死亡实验。
+
+**Methods / 方法**: Microbial cultivation; Isolate genome sequencing
+
+微生物培养；分离株基因组测序
+
+**Measured or derived / 测量或推导指标**: Lethal-dose determination in turbot and mice and bacterial detection in organs.; Cell-death, immunoblotting and cytokine assays in cell lines with inhibitors and gene perturbations.
+
+在大菱鲆和小鼠中测定致死剂量，并在器官中检测细菌。；在细胞系中结合抑制剂和基因干预的细胞死亡、免疫印迹和细胞因子检测。
+
+**Findings / 发现**: Injected intramuscularly into turbot, strain H2 had an LD50 of 4.4 × 10^5 CFU, and injected intraperitoneally into mice it caused rapid mortality with an LD50 of 3.2 × 10^7 CFU; bacteria were detected in the liver, spleen and kidney of infected fish and mice. Infected cells showed typical features of pyroptosis, namely membrane bubbling, caspase-1-mediated gasdermin D cleavage and release of interleukin-1β, and the authors report that NLRP3 inflammasome activation, JNK and reactive-oxygen-species production are involved.
+
+肌肉注射大菱鲆时，H2 菌株的 LD50 为 4.4 × 10^5 CFU；腹腔注射小鼠时造成快速死亡，LD50 为 3.2 × 10^7 CFU；在感染的鱼和小鼠的肝、脾和肾中检出该菌。 被感染的细胞表现出典型的焦亡特征，即细胞膜起泡、半胱天冬酶 -1 介导的 gasdermin D 剪切和白细胞介素 -1β 的释放；作者报告 NLRP3 炎症小体激活、JNK 和活性氧的产生参与其中。
+
+**Citation limits / 引用边界**: One isolate from one crab, and the lethality and cell-death results come from laboratory infections and cell lines, so they do not show that the strain harms seep animals in situ or how common such strains are; species assignment between B. cereus and B. thuringiensis is not clear-cut by ANI and DNA–DNA hybridization.
+
+仅来自一只蟹的一株分离株，致死性和细胞死亡结果来自实验室感染和细胞系实验，不能说明该菌株在原位危害冷泉动物，也不能说明这类菌株的普遍程度；按平均核苷酸一致性和 DNA—DNA 杂交，蜡样芽孢杆菌与苏云金芽孢杆菌之间的种归属并不清晰。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "H2 is lethal to mice and fish and causes rapid pyroptosis-like cell death"; Fig. S3.
+
+结果："H2 is lethal to mice and fish and causes rapid pyroptosis-like cell death"；图 S3。
+
+Evidence locator / 证据位置：Results: "H2 induces Casp1-mediated GSDMD cleavage and IL-1β maturation and secretion", "NLRP3 inflammasome activation is involved in H2-induced cell death" and "JNK is crucial to H2-induced cell death"; Discussion.
+
+结果："H2 induces Casp1-mediated GSDMD cleavage and IL-1β maturation and secretion"、"NLRP3 inflammasome activation is involved in H2-induced cell death" 与 "JNK is crucial to H2-induced cell death"；讨论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8143241/) · `src:fl-seep-crab-bacillus-cereus-pyroptosis`
+
 ## Artificial construction of the biocoenosis of deep‐sea ecosystem via seeping methane
 
 持续甲烷释放装置构建南海深海生物群落
@@ -10041,6 +10087,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33143295) · `src:scs-haima-bivalve-gill-markers`
+
+## The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae)
+
+冷泉腹足类 Phymorhynchus buccinoides 的完整线粒体基因组
+
+Du, L., Cai, S., Liu, J., Liu, R., & Zhang, H. (2020). The complete mitochondrial genome of a cold seep gastropod *Phymorhynchus buccinoides* (Neogastropoda: Conoidea: Raphitomidae). *PLOS ONE, 15*(11), Article e0242541. https://doi.org/10.1371/journal.pone.0242541
+
+**Design / 研究设计**: Sequenced and annotated the mitochondrial genome, described its content and gene arrangement, built Bayesian and maximum-likelihood phylogenies of Conoidea, and tested for positive selection with branch models of dN/dS against 22 other Conoidea species from normal seafloor environments.
+
+测序并注释线粒体基因组，描述其组成和基因排列，构建芋螺总科的贝叶斯和最大似然系统发育树，并以 dN/dS 分支模型对照另外 22 种生活在普通海底环境的芋螺总科物种检验正选择。
+
+**Sampling scope / 采样范围**: One specimen of the cold-seep gastropod Phymorhynchus buccinoides collected at 1,388 m depth in the Haima cold seeps (16.73°N, 114.46°E), compared with other Conoidea snails from normal seafloor environments.
+
+采自海马冷泉（16.73°N，114.46°E）水深 1,388 米的冷泉腹足类 Phymorhynchus buccinoides 的一个标本，并与生活在普通海底环境的其他芋螺总科（Conoidea）螺类比较。
+
+**Time / 时间**: Specimen collected by the human-occupied vehicle ShenHaiYongShi during a 2018 expedition.
+
+标本由载人潜水器深海勇士号于 2018 年考察期间采集。
+
+**Methods / 方法**: Phylogenetic analysis
+
+系统发育分析
+
+**Measured or derived / 测量或推导指标**: Sequencing, annotation and gene-content description of the mitochondrial genome.; Bayesian and maximum-likelihood phylogenies of mitochondrial protein-coding genes from Conoidea species.
+
+线粒体基因组的测序、注释和基因组成描述。；对芋螺总科物种的线粒体蛋白编码基因构建贝叶斯和最大似然系统发育树。
+
+**Findings / 发现**: The mitochondrial genome of P. buccinoides is a 15,764 bp circular molecule with 37 genes (13 protein-coding, 2 rRNA and 22 tRNA genes) and 24 noncoding regions, the largest of which (519 bp, between trnF and cox3) was identified as the putative control region. Bayesian and maximum-likelihood trees gave similar topologies with most clades strongly supported (Bayesian posterior probabilities of at least 0.98), grouping Raphitomidae, the family of P. buccinoides, with Mangeliidae within Conoidea; the authors note that the relationship between Raphitomidae and other Conoidea families is also supported by earlier studies.
+
+P. buccinoides 的线粒体基因组为 15,764 bp 的环状分子，含 37 个基因（13 个蛋白编码基因、2 个 rRNA 基因和 22 个 tRNA 基因）和 24 个非编码区，其中最大的一个（519 bp，位于 trnF 与 cox3 之间）被鉴定为推定的控制区。 贝叶斯和最大似然树的拓扑结构相似，大多数分支得到强支持（贝叶斯后验概率不低于 0.98），P. buccinoides 所在的 Raphitomidae 科与 Mangeliidae 科在芋螺总科中聚为一支；作者指出 Raphitomidae 与芋螺总科其他科之间的关系也得到此前研究的支持。
+
+**Citation limits / 引用边界**: A single specimen and a single mitochondrial genome. The paper reports structure and phylogeny, and any signal of selection in this lineage is a statistical inference from mitochondrial genes, not evidence of how the animal adapts to methane seepage.
+
+仅一个标本、一个线粒体基因组。论文报告的是基因组结构和系统发育，该谱系中的任何选择信号都是基于线粒体基因的统计推断，不能证明该动物如何适应甲烷渗漏。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-16.
+
+Evidence locator / 证据位置：Results: "Mitochondrial genome content and gene organization"; Fig. 1 and Tables 1–2.
+
+结果："Mitochondrial genome content and gene organization"；图 1 与表 1–2。
+
+Evidence locator / 证据位置：Results: "Phylogenetic relationships".
+
+结果："Phylogenetic relationships"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703994/) · `src:fl-haima-gastropod-mitochondrial-genome`
 
 ## Using Time-Series Videos to Quantify Methane Bubbles Flux from Natural Cold Seeps in the South China Sea
 

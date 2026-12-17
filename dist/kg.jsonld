@@ -8918,6 +8918,230 @@
       "schema:sameAs": "https://doi.org/10.1093/ve/vex017"
     },
     {
+      "@id": "src:fl-alert-diesel-biopile-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic Analysis of the Bioremediation of Diesel-Contaminated Canadian High Arctic Soils",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1371/journal.pone.0030058",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0030058"
+    },
+    {
+      "@id": "src:fl-amundsen-gulf-microbes-2007-ice-minimum",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Arctic Ocean Microbial Community Structure before and after the 2007 Record Sea Ice Minimum",
+      "schema:datePublished": 2011,
+      "schema:identifier": "10.1371/journal.pone.0027492",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0027492"
+    },
+    {
+      "@id": "src:fl-anme-assimilatory-sulfate-reduction",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Comparative Genomics and Proteomic Analysis of Assimilatory Sulfate Reduction Pathways in Anaerobic Methanotrophic Archaea",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.3389/fmicb.2018.02917",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2018.02917"
+    },
+    {
+      "@id": "src:fl-arctic-cold-seep-frenulate-symbioses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Cryptic frenulates are the dominant chemosymbiotrophic fauna at Arctic and high latitude Atlantic cold seeps",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1371/journal.pone.0209273",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0209273"
+    },
+    {
+      "@id": "src:fl-arctic-red-snow-algae-bacteria-albedo",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The biogeography of red snow microbiomes and their role in melting arctic glaciers",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ncomms11968",
+      "schema:sameAs": "https://doi.org/10.1038/ncomms11968"
+    },
+    {
+      "@id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Population genetic structure of the deep‐sea mussel Bathymodiolus platifrons (Bivalvia: Mytilidae) in the Northwest Pacific",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1111/eva.12696",
+      "schema:sameAs": "https://doi.org/10.1111/eva.12696"
+    },
+    {
+      "@id": "src:fl-byers-peninsula-rhizosphere-microbiomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Source and acquisition of rhizosphere microbes in Antarctic vascular plants",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.916210",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.916210"
+    },
+    {
+      "@id": "src:fl-cold-seep-izemoplasma-strain-zrk13",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Characterization of the first cultured free-living representative of Candidatus Izemoplasma uncovers its unique biology",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1038/s41396-021-00961-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-021-00961-7"
+    },
+    {
+      "@id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1073/pnas.2002289117",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2002289117"
+    },
+    {
+      "@id": "src:fl-fildes-lake-sediment-methanotrophs-temperature",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity and Effect of Increasing Temperature on the Activity of Methanotrophs in Sediments of Fildes Peninsula Freshwater Lakes, King George Island, Antarctica",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.822552",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.822552"
+    },
+    {
+      "@id": "src:fl-guaymas-basin-sediment-genomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Expansive microbial metabolic versatility and biodiversity in dynamic Guaymas Basin hydrothermal sediments",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-018-07418-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-07418-0"
+    },
+    {
+      "@id": "src:fl-haima-clam-host-genome-symbiont",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Host–Endosymbiont Genome Integration in a Deep-Sea Chemosymbiotic Clam",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1093/molbev/msaa241",
+      "schema:sameAs": "https://doi.org/10.1093/molbev/msaa241"
+    },
+    {
+      "@id": "src:fl-haima-gastropod-mitochondrial-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The complete mitochondrial genome of a cold seep gastropod Phymorhynchus buccinoides (Neogastropoda: Conoidea: Raphitomidae)",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1371/journal.pone.0242541",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0242541"
+    },
+    {
+      "@id": "src:fl-lake-a-hydrocarbon-cycling-genomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic insights into cryptic cycles of microbial hydrocarbon production and degradation in contiguous freshwater and marine microbiomes",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40168-023-01537-7",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-023-01537-7"
+    },
+    {
+      "@id": "src:fl-laptev-sea-shallow-methane-seep-fauna",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Fauna associated with shallow-water methane seeps in the Laptev Sea",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.7717/peerj.9018",
+      "schema:sameAs": "https://doi.org/10.7717/peerj.9018"
+    },
+    {
+      "@id": "src:fl-mackay-glacier-soil-resistome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A reservoir of ‘historical’ antibiotic resistance genes in remote pristine Antarctic soils",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1186/s40168-018-0424-5",
+      "schema:sameAs": "https://doi.org/10.1186/s40168-018-0424-5"
+    },
+    {
+      "@id": "src:fl-palmer-winter-summer-bacterioplankton-metagenomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A metagenomic assessment of winter and summer bacterioplankton from Antarctica Peninsula coastal surface waters",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1038/ismej.2012.31",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2012.31"
+    },
+    {
+      "@id": "src:fl-ross-ice-shelf-cavity-microbial-community",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Phylogenetically and functionally diverse microorganisms reside under the Ross Ice Shelf",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-021-27769-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-021-27769-5"
+    },
+    {
+      "@id": "src:fl-seep-crab-bacillus-cereus-pyroptosis",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A virulent Bacillus cereus strain from deep-sea cold seep induces pyroptosis in a manner that involves NLRP3 inflammasome, JNK pathway, and lysosomal rupture",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1080/21505594.2021.1926649",
+      "schema:sameAs": "https://doi.org/10.1080/21505594.2021.1926649"
+    },
+    {
+      "@id": "src:fl-submarine-permafrost-anme-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Anaerobic methanotrophic communities thrive in deep submarine permafrost",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41598-018-19505-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-018-19505-9"
+    },
+    {
+      "@id": "src:fl-svalbard-peat-fen-metatranscriptomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Organic carbon transformations in high-Arctic peat soils: key functions and microorganisms",
+      "schema:datePublished": 2013,
+      "schema:identifier": "10.1038/ismej.2012.99",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2012.99"
+    },
+    {
+      "@id": "src:fl-toolik-fertilized-tundra-soil-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Soil bacterial community composition altered by increased nutrient availability in Arctic tundra soils",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.3389/fmicb.2014.00516",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2014.00516"
+    },
+    {
+      "@id": "src:fl-tubeworm-symbiont-genome-energy-versatility",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic, transcriptomic, and proteomic insights into the symbiosis of deep-sea tubeworm holobionts",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1038/s41396-019-0520-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-019-0520-y"
+    },
+    {
+      "@id": "src:fl-university-valley-permafrost-cold-arid-limits",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nearing the cold-arid limits of microbial life in permafrost of an upper dry valley, Antarctica",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ismej.2015.239",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2015.239"
+    },
+    {
+      "@id": "src:fl-vestnesa-ridge-foraminifera-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Influence of methane seepage on isotopic signatures in living deep-sea benthic foraminifera, 79° N",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-022-05175-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-022-05175-1"
+    },
+    {
+      "@id": "src:fl-villum-airborne-bacteria-snowstorm",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal Variation of the Atmospheric Bacterial Community in the Greenlandic High Arctic Is Influenced by Weather Events and Local and Distant Sources",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.909980",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.909980"
+    },
+    {
+      "@id": "src:fl-villum-and-alpine-permafrost-soil-microbiomes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distinct taxonomic and functional profiles of high Arctic and alpine permafrost-affected soil microbiomes",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40793-023-00509-6",
+      "schema:sameAs": "https://doi.org/10.1186/s40793-023-00509-6"
+    },
+    {
+      "@id": "src:fl-wap-depth-structured-microbial-functions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Depth drives the distribution of microbial ecological functions in the coastal western Antarctic Peninsula",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.3389/fmicb.2023.1168507",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2023.1168507"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -24060,6 +24284,924 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-weddell-seal-anelloviruses-recombination"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-alert-diesel-biopile-metagenomes-hydrocarbon-loss-and-taxa-shifts",
+      "@type": "pkg:Claim",
+      "schema:text": "Soil hydrocarbon concentration, as previously reported for this experiment, fell by 59% after one month and by 91% after one year of treatment, while Pseudomonas decreased substantially by one year and Mycobacterium and Streptomyces increased through the time course.",
+      "pkg:subject": {
+        "@id": "src:fl-alert-diesel-biopile-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:hydrocarbon-contamination"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-alert-diesel-biopile-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-alert-diesel-biopile-metagenomes-diesel-degradation-genes-change",
+      "@type": "pkg:Claim",
+      "schema:text": "There were large changes in the abundance and taxonomic affiliation of genes encoding diesel-degradation enzymes, including alkane hydroxylases and cytochrome P450s, across the treatment time course.",
+      "pkg:subject": {
+        "@id": "src:fl-alert-diesel-biopile-metagenomes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-alert-diesel-biopile-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-gulf-microbes-2007-ice-minimum-pacific-water-freshening-nitrate",
+      "@type": "pkg:Claim",
+      "schema:text": "Pacific water reaching the Amundsen Gulf had freshened consistently since 2002, and nitrate in that layer fell significantly from an average of 9.4 mmol m−3 in 2002–2004 to a minimum of 6.5 mmol m−3 in 2010.",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-gulf-microbes-2007-ice-minimum"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:nitrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-gulf-microbes-2007-ice-minimum"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amundsen-gulf-microbes-2007-ice-minimum-bacterial-richness-declines-sar11",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial richness declined significantly after 2007, with significant linear decreases in richness and evenness, while Alphaproteobacteria consistently supplied the largest proportion of OTUs, 78% of them Pelagibacter (SAR11).",
+      "pkg:subject": {
+        "@id": "src:fl-amundsen-gulf-microbes-2007-ice-minimum"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:pelagibacter"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amundsen-gulf-microbes-2007-ice-minimum"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme-assimilatory-sulfate-reduction-assimilatory-not-dissimilatory-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "Genomes from diverse ANME lineages contained multiple candidate genes for assimilatory but not dissimilatory sulfate reduction.",
+      "pkg:subject": {
+        "@id": "src:fl-anme-assimilatory-sulfate-reduction"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:sulfur-reduction"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme-assimilatory-sulfate-reduction"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme-assimilatory-sulfate-reduction-sulfite-inhibits-aom",
+      "@type": "pkg:Claim",
+      "schema:text": "Sulfite at 1.0 mM was inhibitory to ANME, causing an immediate decrease in the rate of anaerobic methane oxidation, and it also inhibited the growth of the methanogen Methanococcoides burtonii.",
+      "pkg:subject": {
+        "@id": "src:fl-anme-assimilatory-sulfate-reduction"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme-assimilatory-sulfate-reduction"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-cold-seep-frenulate-symbioses-cpl-clade-hosts",
+      "@type": "pkg:Claim",
+      "schema:text": "All frenulates sequenced formed one well-supported clade; specimens from the Lofoten canyons, Håkon Mosby mud volcano and Nyegga grouped with Oligobrachia haakonmosbiensis, while those from the pingos, craters and the Laptev Sea formed a distinct clade named the CPL-clade.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-cold-seep-frenulate-symbioses"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-cold-seep-frenulate-symbioses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-cold-seep-frenulate-symbioses-gammaproteobacterial-symbionts",
+      "@type": "pkg:Claim",
+      "schema:text": "Dominant symbiont 16S rRNA sequences clustered in a group of Gammaproteobacteria that includes sulfur-oxidizing clones from Oligobrachia haakonmosbiensis, symbionts from pingo frenulates did not separate from those of crater frenulates, and bacterial and Gammaproteobacteria FISH probes hybridized on all sections examined.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-cold-seep-frenulate-symbioses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-cold-seep-frenulate-symbioses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-red-snow-algae-bacteria-albedo-cosmopolitan-algae-local-bacteria",
+      "@type": "pkg:Claim",
+      "schema:text": "Six algal taxa made up more than 99% of algal communities, with similar relative abundances across all sites; uncultured Chlamydomonadaceae (2) was most abundant (39–75%), followed by Chloromonas polyptera (10–26%) and Chloromonas nivalis (3–13%), whereas bacterial communities differed with the local environment.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-red-snow-algae-bacteria-albedo"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:snow-algae"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-red-snow-algae-bacteria-albedo"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-red-snow-algae-bacteria-albedo-red-snow-lowers-albedo",
+      "@type": "pkg:Claim",
+      "schema:text": "Red snow reached albedo values of about 0.50–0.75 compared with 0.90 ± 0.05 for algal-free snow, and algal biomass was significantly negatively correlated with surface albedo (P = 0.008), supporting a role for red-pigmented snow algae in increasing melt.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-red-snow-algae-bacteria-albedo"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-red-snow-algae-bacteria-albedo"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bathymodiolus-platifrons-northwest-pacific-lineages-two-cryptic-lineages",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors resolve two cryptic semi-isolated lineages of B. platifrons in the Northwest Pacific, the JR lineage at Jiaolong Ridge and the OT-SB lineage in the Okinawa Trough and Sagami Bay, and in a second outlier-SNP dataset individuals from the southern Okinawa Trough were genetically separated from those of the middle Okinawa Trough and Sagami Bay.",
+      "pkg:subject": {
+        "@id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bathymodiolus-platifrons-northwest-pacific-lineages-introgression-at-hatoma-knoll",
+      "@type": "pkg:Claim",
+      "schema:text": "A signature of introgression was detected at Hatoma Knoll in the southern Okinawa Trough, which the authors suggest may be related to bathymetry and topography that trap larvae from different genetic groups.",
+      "pkg:subject": {
+        "@id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bathymodiolus-platifrons-northwest-pacific-lineages"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-byers-peninsula-rhizosphere-microbiomes-site-outweighs-plant-species",
+      "@type": "pkg:Claim",
+      "schema:text": "Sampling site explained the largest share of community variance (21.58% and 26.63% for bacteria and 6.18% and 19.55% for fungi, using Bray–Curtis and weighted UniFrac), whereas plant species explained 6.26% and 10.71% for bacteria and 1.96% and 4.1% for fungi.",
+      "pkg:subject": {
+        "@id": "src:fl-byers-peninsula-rhizosphere-microbiomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-byers-peninsula-rhizosphere-microbiomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-byers-peninsula-rhizosphere-microbiomes-few-shared-core-variants",
+      "@type": "pkg:Claim",
+      "schema:text": "For D. antarctica, only 4.7% of bacterial amplicon variants (827) and 0.3% of fungal variants (7) were shared at 100% prevalence across the six sampling sites.",
+      "pkg:subject": {
+        "@id": "src:fl-byers-peninsula-rhizosphere-microbiomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-byers-peninsula-rhizosphere-microbiomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-izemoplasma-strain-zrk13-dna-degradation-driven-isolation",
+      "@type": "pkg:Claim",
+      "schema:text": "Strain zrk13 was isolated with a basal medium supplemented with E. coli genomic DNA as the nutrient source, its genome is 1,958,905 bp with a G + C content of 38.2%, and the authors propose it as the type strain of a novel genus, Xianfuyuplasma coldseepsis gen. nov., sp. nov.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-izemoplasma-strain-zrk13"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-izemoplasma-strain-zrk13"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-izemoplasma-strain-zrk13-growth-promoted-by-nutrients",
+      "@type": "pkg:Claim",
+      "schema:text": "The growth rate of the strain was promoted about three-fold in a rich medium containing 1.0 g/L yeast extract and 1.0 g/L peptone, and in the transcriptome iron-hydrogenase maturation genes (hydEFG) were up-regulated up to 30-fold and NADH-ubiquinone oxidoreductase genes up to 20-fold.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-izemoplasma-strain-zrk13"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-izemoplasma-strain-zrk13"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages-survey-and-gas-range",
+      "@type": "pkg:Claim",
+      "schema:text": "Piston cores from 172 locations spanned water depths of 132 to 3,395 m, and light hydrocarbon gas concentrations ranged from 1 to 135,448 parts per million by volume across the locations.",
+      "pkg:subject": {
+        "@id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages-atribacteria-in-gas-positive-sediments",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial phyla Atribacteria and Aminicenantes were significantly more abundant in the 11 gas-positive locations, and 14 metagenome-assembled genomes from a gas-positive sediment accounted for more than 25% of that metagenome's reads.",
+      "pkg:subject": {
+        "@id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eastern-gulf-of-mexico-seepage-subsurface-lineages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fildes-lake-sediment-methanotrophs-temperature-oxidation-potential-rises-with-temperature",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane oxidation potential increased with temperature in all sediments, with the highest consumption around 20 °C or higher, although values at 5 and 10 °C did not differ significantly within each lake sediment.",
+      "pkg:subject": {
+        "@id": "src:fl-fildes-lake-sediment-methanotrophs-temperature"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fildes-lake-sediment-methanotrophs-temperature"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fildes-lake-sediment-methanotrophs-temperature-methanotroph-families",
+      "@type": "pkg:Claim",
+      "schema:text": "Methanotroph families included Methylococcaceae (5.8–39.9% relative abundance), Crenotrichaceae (6.6–31.3%) and Methylacidiphilaceae (1.4–75.0%), and some sequence variants grouped with the psychrophilic Methylobacter psychrophilus and Methylobacter tundripaludum.",
+      "pkg:subject": {
+        "@id": "src:fl-fildes-lake-sediment-methanotrophs-temperature"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:methylococcales"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fildes-lake-sediment-methanotrophs-temperature"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-guaymas-basin-sediment-genomes-551-genomes-22-new-lineages",
+      "@type": "pkg:Claim",
+      "schema:text": "Binning produced 551 genomes (247 archaea and 304 bacteria) representing 16 cultured and 40 uncultured candidate phyla and forming 22 new lineages on the tree of life.",
+      "pkg:subject": {
+        "@id": "src:fl-guaymas-basin-sediment-genomes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-guaymas-basin-sediment-genomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-guaymas-basin-sediment-genomes-mcra-in-diverse-lineages",
+      "@type": "pkg:Claim",
+      "schema:text": "Methyl-coenzyme M reductase (mcrA), a key enzyme for methanogenesis and anaerobic methane oxidation, was detected in Syntrophoarchaea, Methanomicrobia and a deep-branching Thermoproteales lineage, the McrA of one Syntrophoarchaeum clustered with butane oxidizers, and about 30,000 carbohydrate-active enzymes and 11,000 peptidases were found.",
+      "pkg:subject": {
+        "@id": "src:fl-guaymas-basin-sediment-genomes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-guaymas-basin-sediment-genomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-clam-host-genome-symbiont-chromosome-scale-host-genome",
+      "@type": "pkg:Claim",
+      "schema:text": "The host genome was assembled to 1.52 Gb with 78.8% of scaffolds (94.3% of genome size) anchored to 19 linkage groups, BUSCO completeness of 93.5% of 978 universal single-copy orthologs, and 641 Mb (42.2%) of repetitive elements, more than in other imparidentian clams.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-clam-host-genome-symbiont"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-clam-host-genome-symbiont"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-clam-host-genome-symbiont-single-gill-phylotype",
+      "@type": "pkg:Claim",
+      "schema:text": "Analysis of 86,641 bacterial 16S rRNA sequences from the gill tissue revealed a single gammaproteobacterial phylotype.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-clam-host-genome-symbiont"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-clam-host-genome-symbiont"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-gastropod-mitochondrial-genome-mitogenome-structure",
+      "@type": "pkg:Claim",
+      "schema:text": "The mitochondrial genome of P. buccinoides is a 15,764 bp circular molecule with 37 genes (13 protein-coding, 2 rRNA and 22 tRNA genes) and 24 noncoding regions, the largest of which (519 bp, between trnF and cox3) was identified as the putative control region.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-gastropod-mitochondrial-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-gastropod-mitochondrial-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-gastropod-mitochondrial-genome-mitogenome-phylogeny",
+      "@type": "pkg:Claim",
+      "schema:text": "Bayesian and maximum-likelihood trees gave similar topologies with most clades strongly supported (Bayesian posterior probabilities of at least 0.98), grouping Raphitomidae, the family of P. buccinoides, with Mangeliidae within Conoidea; the authors note that the relationship between Raphitomidae and other Conoidea families is also supported by earlier studies.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-gastropod-mitochondrial-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-gastropod-mitochondrial-genome"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-a-hydrocarbon-cycling-genomes-hydrocarbon-producing-and-degrading-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "No algal hydrocarbon-producing genes were detected, but up to 3,200 prokaryotic genes for hydrocarbon-producing proteins and 4,670 genes for hydrocarbon-degradation pathways were found.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-a-hydrocarbon-cycling-genomes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-a-hydrocarbon-cycling-genomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-a-hydrocarbon-cycling-genomes-short-cycle-mags-carry-n-s-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "A total of 250 metagenome-assembled genomes (more than 40% complete, less than 5% contaminated) were recovered, and 86.5% of the genomes of the hydrocarbon short-cycle populations carried inorganic nitrogen-cycling (70%) or sulfur-cycling (71%) genes.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-a-hydrocarbon-cycling-genomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-a-hydrocarbon-cycling-genomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-laptev-sea-shallow-methane-seep-fauna-seep-site-taxa",
+      "@type": "pkg:Claim",
+      "schema:text": "Grab and trawl samples contained 289 macrofaunal taxa in five significantly distinct station groups; seep sites had higher densities of the polychaetes Tharyx sp. and Cistenides hyperborea and the brittle star Ophiocten sericeum, and the siboglinid Oligobrachia sp. was present only at the C15 and Oden seep sites.",
+      "pkg:subject": {
+        "@id": "src:fl-laptev-sea-shallow-methane-seep-fauna"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-laptev-sea-shallow-methane-seep-fauna"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mackay-glacier-soil-resistome-historical-args-catalogue",
+      "@type": "pkg:Claim",
+      "schema:text": "The metagenomes contained 177 naturally occurring resistance genes that confer resistance to natural antibiotics, of which 126 (71%) belonged to Gram-negative bacteria and 35 (20%) could not be classified confidently beyond the kingdom level.",
+      "pkg:subject": {
+        "@id": "src:fl-mackay-glacier-soil-resistome"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mackay-glacier-soil-resistome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-palmer-winter-summer-bacterioplankton-metagenomes-winter-richness-exceeds-summer",
+      "@type": "pkg:Claim",
+      "schema:text": "Planktonic bacterial richness was significantly greater in winter than in summer (301 versus 183 operational taxonomic units), and only 10% of the summer OTU clusters overlapped with the winter library.",
+      "pkg:subject": {
+        "@id": "src:fl-palmer-winter-summer-bacterioplankton-metagenomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-palmer-winter-summer-bacterioplankton-metagenomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-palmer-winter-summer-bacterioplankton-metagenomes-winter-rubisco-chemolithoautotrophs",
+      "@type": "pkg:Claim",
+      "schema:text": "Seven form I RuBisCO orthologs were found, six in the winter library and one in the summer library, related to chemolithoautotrophic sulfur and hydrogen oxidizers and similar (average 92% amino-acid identity) to form IA RuBisCO sequences reported from mesopelagic Gammaproteobacteria.",
+      "pkg:subject": {
+        "@id": "src:fl-palmer-winter-summer-bacterioplankton-metagenomes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-palmer-winter-summer-bacterioplankton-metagenomes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-ice-shelf-cavity-microbial-community-cavity-community-dominant-phyla",
+      "@type": "pkg:Claim",
+      "schema:text": "Microbial cell abundance ranged from 0.9 to 1.2 × 10^5 cells mL−1, typical of the mesopelagic and upper bathypelagic open ocean, and the community was dominated by six phyla including Proteobacteria, SAR324, Crenarchaeota (mostly Nitrososphaerales), Marinisomatota and Chloroflexota.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:ice-shelf-cavity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-ice-shelf-cavity-microbial-community-nitrifiers-dominate-transcription",
+      "@type": "pkg:Claim",
+      "schema:text": "The 67 single-amplified genomes and 168 curated metagenome-assembled genomes (completeness above 50%, contamination below 5%) represented on average 50–60% of each sample's metagenomic and metatranscriptomic reads, and nitrifying archaea and bacteria dominated transcription under the shelf.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:nitrification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ross-ice-shelf-cavity-microbial-community-co-dehydrogenases-in-heterotrophs",
+      "@type": "pkg:Claim",
+      "schema:text": "Abundant heterotrophic lineages such as Marinisomatota and SAR324 also encoded carbon monoxide dehydrogenases, suggesting that inorganic energy sources help to support below-shelf heterotrophs.",
+      "pkg:subject": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:trace-gas-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ross-ice-shelf-cavity-microbial-community"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-crab-bacillus-cereus-pyroptosis-lethal-to-fish-and-mice",
+      "@type": "pkg:Claim",
+      "schema:text": "Injected intramuscularly into turbot, strain H2 had an LD50 of 4.4 × 10^5 CFU, and injected intraperitoneally into mice it caused rapid mortality with an LD50 of 3.2 × 10^7 CFU; bacteria were detected in the liver, spleen and kidney of infected fish and mice.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-crab-bacillus-cereus-pyroptosis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-crab-bacillus-cereus-pyroptosis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-crab-bacillus-cereus-pyroptosis-pyroptosis-like-cell-death",
+      "@type": "pkg:Claim",
+      "schema:text": "Infected cells showed typical features of pyroptosis, namely membrane bubbling, caspase-1-mediated gasdermin D cleavage and release of interleukin-1β, and the authors report that NLRP3 inflammasome activation, JNK and reactive-oxygen-species production are involved.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-crab-bacillus-cereus-pyroptosis"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-crab-bacillus-cereus-pyroptosis"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-submarine-permafrost-anme-communities-methane-isotopes-indicate-aom",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane in the ice-bonded permafrost of core BK2 had δ13C values of −71 to −53‰, typical of biological origin; above the ice-bonded permafrost δ13C ranged from −37 to −30‰ within a few metres of the thaw front and from −67 to −32‰ above 12 m below seafloor, patterns that the authors present as isotopic evidence of anaerobic methane oxidation.",
+      "pkg:subject": {
+        "@id": "src:fl-submarine-permafrost-anme-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-submarine-permafrost-anme-communities"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-submarine-permafrost-anme-communities-high-anme-diversity",
+      "@type": "pkg:Claim",
+      "schema:text": "The two major ANME groups, ANME-2a/b and ANME-2d, showed remarkably high diversity with 23 and 17 operational taxonomic units respectively, and the upper layer of core C2 was dominated by sequences of typical marine archaeal taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-submarine-permafrost-anme-communities"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-submarine-permafrost-anme-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-peat-fen-metatranscriptomes-peat-community-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacteria made up about 70–80% of ribo-tags in the upper layers and about 84% in the lower anoxic layer of Solvatn, eukaryotes about 15–30%, and archaea only about 0.01–0.13% in the upper layers; Proteobacteria were about 37–45% of bacterial ribo-tags, followed by Actinobacteria (~15%), Planctomycetes (9–14%), Verrucomicrobia (9–11%) and Acidobacteria (8–10%).",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-peat-fen-metatranscriptomes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:peat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-peat-fen-metatranscriptomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-peat-fen-metatranscriptomes-methanogens-increase-with-depth",
+      "@type": "pkg:Claim",
+      "schema:text": "The fraction of methanogenic archaea increased with depth, and three orders were found: Methanobacteriales, Methanomicrobiales and Methanosarcinales, of which the first two are hydrogenotrophic.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-peat-fen-metatranscriptomes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-peat-fen-metatranscriptomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-toolik-fertilized-tundra-soil-bacteria-fertilization-shifts-bacterial-phyla",
+      "@type": "pkg:Claim",
+      "schema:text": "Fertilization increased Proteobacteria (alpha-, beta- and gamma-Proteobacteria) and reduced Actinobacteria and Acidobacteria at the phylum level, an alteration supported by significant fertilization × horizon interactions in UniFrac ordination scores (P = 0.006 and 0.023 for weighted and unweighted); the 1989 site had more Proteobacteria and fewer Actinobacteria than the 2006 site.",
+      "pkg:subject": {
+        "@id": "src:fl-toolik-fertilized-tundra-soil-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:nutrient-availability"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-toolik-fertilized-tundra-soil-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-toolik-fertilized-tundra-soil-bacteria-fungal-composition-unaffected",
+      "@type": "pkg:Claim",
+      "schema:text": "Fertilization treatments did not influence fungal community composition, and none of the ordination scores had a significant main effect of fertilization.",
+      "pkg:subject": {
+        "@id": "src:fl-toolik-fertilized-tundra-soil-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-toolik-fertilized-tundra-soil-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-tubeworm-symbiont-genome-energy-versatility-symbiont-draft-genome",
+      "@type": "pkg:Claim",
+      "schema:text": "The symbiont draft genome assembled from Illumina and Nanopore reads was 4.06 Mb in 14 scaffolds, 97.4% complete with 2.6% contamination and 3,525 predicted coding sequences, and only one 16S rRNA gene sequence occurred among the symbiont contigs, in line with a single symbiont phylotype.",
+      "pkg:subject": {
+        "@id": "src:fl-tubeworm-symbiont-genome-energy-versatility"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-tubeworm-symbiont-genome-energy-versatility"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-tubeworm-symbiont-genome-energy-versatility-versatile-energy-use-co",
+      "@type": "pkg:Claim",
+      "schema:text": "The symbiont appeared highly versatile in energy use, with the potential to use thiosulfate, carbon monoxide and hydrogen; an anaerobic carbon monoxide dehydrogenase gene (cdhA) was found, and anaerobic CO oxidation had not previously been reported in siboglinid endosymbionts.",
+      "pkg:subject": {
+        "@id": "src:fl-tubeworm-symbiont-genome-energy-versatility"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:trace-gas-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-tubeworm-symbiont-genome-energy-versatility"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-university-valley-permafrost-cold-arid-limits-low-biomass-low-culturability",
+      "@type": "pkg:Claim",
+      "schema:text": "Direct counts gave only 1.4–5.7 × 10^3 cells per g in both dry and ice-cemented permafrost, two orders of magnitude fewer than in Antarctic Peninsula permafrost (1.2–4.5 × 10^5), and over 1,000 agar plates in two years yielded only 6 heterotrophic isolates.",
+      "pkg:subject": {
+        "@id": "src:fl-university-valley-permafrost-cold-arid-limits"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-university-valley-permafrost-cold-arid-limits"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-university-valley-permafrost-cold-arid-limits-no-respiration-below-zero",
+      "@type": "pkg:Claim",
+      "schema:text": "CO2 respiration in University Valley soil microcosms was not detected above abiotic background levels in any of the soils tested at sub-zero temperatures.",
+      "pkg:subject": {
+        "@id": "src:fl-university-valley-permafrost-cold-arid-limits"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-university-valley-permafrost-cold-arid-limits"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vestnesa-ridge-foraminifera-isotopes-depleted-delta13c-siboglinid-field",
+      "@type": "pkg:Claim",
+      "schema:text": "Rose Bengal-stained foraminifera from the Siboglinidae field (MUC 10) had the lowest δ13C values among the living specimens, for example −1.4‰ to −1.8‰ in Cassidulina neoteretis, while empty shells reached −6.5‰, −6.2‰ and −6.2‰ in Melonis barleeanus, Cibicidoides wuellerstorfi and C. neoteretis.",
+      "pkg:subject": {
+        "@id": "src:fl-vestnesa-ridge-foraminifera-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vestnesa-ridge-foraminifera-isotopes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vestnesa-ridge-foraminifera-isotopes-tubeworm-bio-irrigation",
+      "@type": "pkg:Claim",
+      "schema:text": "Sediments of the Siboglinidae field showed strong indications of bio-irrigation by the tubeworms.",
+      "pkg:subject": {
+        "@id": "src:fl-vestnesa-ridge-foraminifera-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vestnesa-ridge-foraminifera-isotopes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-villum-airborne-bacteria-snowstorm-asv-richness-and-dominant-phyla",
+      "@type": "pkg:Claim",
+      "schema:text": "The samples contained 2,988 unique amplicon sequence variants, from 8 to 523 per sample, and five phyla dominated the DNA- and cDNA-level snow and air bacterial communities in both spring and summer.",
+      "pkg:subject": {
+        "@id": "src:fl-villum-airborne-bacteria-snowstorm"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:coastal-aerosol"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-villum-airborne-bacteria-snowstorm"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-villum-airborne-bacteria-snowstorm-snowstorm-changed-air-community",
+      "@type": "pkg:Claim",
+      "schema:text": "During a snowstorm on 22 April, when winds shifted from southwest to northwest and rose from below 5 to 15.7 m s−1, the airborne bacterial community, which had been stable for a week, changed dramatically on the day of the storm.",
+      "pkg:subject": {
+        "@id": "src:fl-villum-airborne-bacteria-snowstorm"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-villum-airborne-bacteria-snowstorm"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-villum-and-alpine-permafrost-soil-microbiomes-contrasting-taxonomic-profiles",
+      "@type": "pkg:Claim",
+      "schema:text": "At the phylum level, alpine Val Lavirun soils were dominated by Chloroflexi (46–60% relative abundance), Acidobacteriota (8–16%) and Gemmatimonadota (4–12%), with Chloroflexi_AD3 the most abundant genus (38–53%), whereas the Villum soils held Acidobacteriota (16–20%), Actinobacteriota (13–21%) and Planctomycetota (8–16%) among others; 19–26% (Val Lavirun) and 28–32% (Villum) of bacteria were unclassified.",
+      "pkg:subject": {
+        "@id": "src:fl-villum-and-alpine-permafrost-soil-microbiomes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-villum-and-alpine-permafrost-soil-microbiomes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wap-depth-structured-microbial-functions-three-depth-clusters",
+      "@type": "pkg:Claim",
+      "schema:text": "Normalized gene coverage separated deep, medium-deep and shallow samples into three distinct clusters with minor overlap (PERMANOVA, p = 0.001), and shallower samples were the most variable.",
+      "pkg:subject": {
+        "@id": "src:fl-wap-depth-structured-microbial-functions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wap-depth-structured-microbial-functions"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wap-depth-structured-microbial-functions-dark-carbon-fixation-deeper",
+      "@type": "pkg:Claim",
+      "schema:text": "Genes associated with dark carbon fixation were significantly more abundant in deeper samples than in medium-depth samples (p = 9 × 10−7) and shallower samples (p = 0.00085).",
+      "pkg:subject": {
+        "@id": "src:fl-wap-depth-structured-microbial-functions"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wap-depth-structured-microbial-functions"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
