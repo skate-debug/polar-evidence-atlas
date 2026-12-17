@@ -2457,5 +2457,47 @@
     "type": "Taxon",
     "label": "Antarctic krill (Euphausia superba)",
     "description": "Swarming Southern Ocean crustacean that grazes phytoplankton and ice algae and is a major prey for fish, seabirds and marine mammals."
+  },
+  {
+    "id": "method:seafloor-imaging",
+    "type": "Method",
+    "label": "Seafloor image survey",
+    "description": "Photographs or video from towed cameras or remotely operated vehicles, often stitched into mosaics, used to count and compare animals and habitat across the seabed."
+  },
+  {
+    "id": "taxon:bathymodiolin-mussels",
+    "type": "Taxon",
+    "label": "Bathymodiolin mussels",
+    "description": "Deep-sea mussels (Bathymodiolinae) that dominate many cold seeps and hydrothermal vents and often host chemosynthetic bacteria in their gills."
+  },
+  {
+    "id": "taxon:vestimentiferan-tubeworms",
+    "type": "Taxon",
+    "label": "Vestimentiferan tubeworms",
+    "description": "Tube-dwelling siboglinid annelids of deep-sea seeps and vents that depend on endosymbiotic bacteria housed in a trophosome for nutrition."
+  },
+  {
+    "id": "region:bransfield-strait",
+    "type": "Region",
+    "label": "Bransfield Strait",
+    "description": "Strait between the South Shetland Islands and the Antarctic Peninsula where water from the Weddell Sea and the Bellingshausen Sea meet."
+  },
+  {
+    "id": "taxon:glacier-algae",
+    "type": "Taxon",
+    "label": "Glacier ice algae",
+    "description": "Heavily pigmented algae that bloom on melting glacier and ice-sheet surface ice, darkening it and increasing melt."
+  },
+  {
+    "id": "method:regional-climate-model",
+    "type": "Method",
+    "label": "Regional climate modeling",
+    "description": "High-resolution atmospheric simulation of one region, driven at its boundaries by reanalysis or global models, used to estimate snowfall, melt and surface energy balance."
+  },
+  {
+    "id": "method:ice-sheet-model",
+    "type": "Method",
+    "label": "Ice-sheet modeling",
+    "description": "Thermomechanical simulation of ice flow, surface mass balance and outlet-glacier behavior used to project ice-sheet mass change."
   }
 ]

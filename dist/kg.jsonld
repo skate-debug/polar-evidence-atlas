@@ -2582,6 +2582,48 @@
       "schema:description": "Swarming Southern Ocean crustacean that grazes phytoplankton and ice algae and is a major prey for fish, seabirds and marine mammals."
     },
     {
+      "@id": "method:seafloor-imaging",
+      "@type": "pkg:Method",
+      "rdfs:label": "Seafloor image survey",
+      "schema:description": "Photographs or video from towed cameras or remotely operated vehicles, often stitched into mosaics, used to count and compare animals and habitat across the seabed."
+    },
+    {
+      "@id": "taxon:bathymodiolin-mussels",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Bathymodiolin mussels",
+      "schema:description": "Deep-sea mussels (Bathymodiolinae) that dominate many cold seeps and hydrothermal vents and often host chemosynthetic bacteria in their gills."
+    },
+    {
+      "@id": "taxon:vestimentiferan-tubeworms",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Vestimentiferan tubeworms",
+      "schema:description": "Tube-dwelling siboglinid annelids of deep-sea seeps and vents that depend on endosymbiotic bacteria housed in a trophosome for nutrition."
+    },
+    {
+      "@id": "region:bransfield-strait",
+      "@type": "pkg:Region",
+      "rdfs:label": "Bransfield Strait",
+      "schema:description": "Strait between the South Shetland Islands and the Antarctic Peninsula where water from the Weddell Sea and the Bellingshausen Sea meet."
+    },
+    {
+      "@id": "taxon:glacier-algae",
+      "@type": "pkg:Taxon",
+      "rdfs:label": "Glacier ice algae",
+      "schema:description": "Heavily pigmented algae that bloom on melting glacier and ice-sheet surface ice, darkening it and increasing melt."
+    },
+    {
+      "@id": "method:regional-climate-model",
+      "@type": "pkg:Method",
+      "rdfs:label": "Regional climate modeling",
+      "schema:description": "High-resolution atmospheric simulation of one region, driven at its boundaries by reanalysis or global models, used to estimate snowfall, melt and surface energy balance."
+    },
+    {
+      "@id": "method:ice-sheet-model",
+      "@type": "pkg:Method",
+      "rdfs:label": "Ice-sheet modeling",
+      "schema:description": "Thermomechanical simulation of ice flow, surface mass balance and outlet-glacier behavior used to project ice-sheet mass change."
+    },
+    {
       "@id": "domain:antarctic-prokaryotes",
       "@type": "pkg:Domain",
       "rdfs:label": "Antarctic prokaryotes",
@@ -9394,6 +9436,238 @@
       "schema:datePublished": 2023,
       "schema:identifier": "10.1038/s41558-023-01818-x",
       "schema:sameAs": "https://doi.org/10.1038/s41558-023-01818-x"
+    },
+    {
+      "@id": "src:fl-antarctic-arthrobacter-comparative-genomics",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic and phenotypic insights into the ecology of Arthrobacter from Antarctic soils",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.1186/s12864-015-1220-2",
+      "schema:sameAs": "https://doi.org/10.1186/s12864-015-1220-2"
+    },
+    {
+      "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Interannual variations in meltwater input to the Southern Ocean from Antarctic ice shelves",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1038/s41561-020-0616-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41561-020-0616-z"
+    },
+    {
+      "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Estimating the average distribution of Antarctic krill Euphausia superba at the northern Antarctic Peninsula during austral summer and winter",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1007/s00300-022-03039-y",
+      "schema:sameAs": "https://doi.org/10.1007/s00300-022-03039-y"
+    },
+    {
+      "@id": "src:fl-antarctic-sea-ice-40-year-record",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A 40-y record reveals gradual Antarctic sea ice increases followed by decreases at rates far exceeding the rates seen in the Arctic",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1073/pnas.1906556116",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1906556116"
+    },
+    {
+      "@id": "src:fl-arctic-amplification-sea-ice-loss-co2",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Arctic amplification is caused by sea-ice loss under increasing CO2",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1038/s41467-018-07954-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-07954-9"
+    },
+    {
+      "@id": "src:fl-arctic-soil-bacterial-biogeography-ph",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biogeographical patterns in soil bacterial communities across the Arctic region",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1093/femsec/fiz128",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiz128"
+    },
+    {
+      "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Faster Atlantic currents drive poleward expansion of temperate phytoplankton in the Arctic Ocean",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1038/s41467-020-15485-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-020-15485-5"
+    },
+    {
+      "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Landscape topography structures the soil microbiome in arctic polygonal tundra",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-018-03089-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-03089-z"
+    },
+    {
+      "@id": "src:fl-bransfield-strait-microbial-diversity-gradients",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial diversity and community structure across environmental gradients in Bransfield Strait, Western Antarctic Peninsula",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.3389/fmicb.2014.00647",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2014.00647"
+    },
+    {
+      "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A vast repertoire of secondary metabolites potentially influences community dynamics and biogeochemical processes in cold seeps",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adl2281",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adl2281"
+    },
+    {
+      "@id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Does substrate matter in the deep sea? A comparison of bone, wood, and carbonate rock colonizers",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1371/journal.pone.0271635",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0271635"
+    },
+    {
+      "@id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "“ Candidatus Ethanoperedens,” a Thermophilic Genus of Archaea Mediating the Anaerobic Oxidation of Ethane",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1128/mbio.00600-20",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.00600-20"
+    },
+    {
+      "@id": "src:fl-global-cold-seep-metagenome-database",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Global Marine Cold Seep Metagenomes Reveal Diversity of Taxonomy, Metabolic Function, and Natural Products",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/gpbjnl/qzad006",
+      "schema:sameAs": "https://doi.org/10.1093/gpbjnl/qzad006"
+    },
+    {
+      "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Algal photophysiology drives darkening and melt of the Greenland Ice Sheet",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1073/pnas.1918412117",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1918412117"
+    },
+    {
+      "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Forty-six years of Greenland Ice Sheet mass balance from 1972 to 2018",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1073/pnas.1904242116",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1904242116"
+    },
+    {
+      "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Contribution of the Greenland Ice Sheet to sea level over the next millennium",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1126/sciadv.aav9396",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aav9396"
+    },
+    {
+      "@id": "src:fl-herschel-island-polygon-soil-functional-genes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial Functional Potential and Community Composition in Permafrost-Affected Soils of the NW Canadian Arctic",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1371/journal.pone.0084761",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0084761"
+    },
+    {
+      "@id": "src:fl-krill-fishery-predator-overlap-south-shetland",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Identifying Risk: Concurrent Overlap of the Antarctic Krill Fishery with Krill-Dependent Predators in the Scotia Sea",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.1371/journal.pone.0170132",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0170132"
+    },
+    {
+      "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sustained ocean changes contributed to sudden Antarctic sea ice retreat in late 2016",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1038/s41467-018-07865-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-07865-9"
+    },
+    {
+      "@id": "src:fl-livingston-forefield-rock-soil-succession",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Differential Colonization and Succession of Microbial Communities in Rock and Soil Substrates on a Maritime Antarctic Glacier Forefield",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.3389/fmicb.2020.00126",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2020.00126"
+    },
+    {
+      "@id": "src:fl-mars-oasis-soil-metagenome-alexander-island",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Metagenomic Analysis of a Southern Maritime Antarctic Soil",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.3389/fmicb.2012.00403",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2012.00403"
+    },
+    {
+      "@id": "src:fl-north-greenland-ablation-zone-expansion",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rapid ablation zone expansion amplifies north Greenland mass loss",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1126/sciadv.aaw0123",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aaw0123"
+    },
+    {
+      "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic Signatures Supporting the Symbiosis and Formation of Chitinous Tube in the Deep-Sea Tubeworm Paraescarpia echinospica",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1093/molbev/msab203",
+      "schema:sameAs": "https://doi.org/10.1093/molbev/msab203"
+    },
+    {
+      "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sulfur bacteria promote dissolution of authigenic carbonates at marine methane seeps",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1038/s41396-021-00903-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-021-00903-3"
+    },
+    {
+      "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Distinct summer and winter bacterial communities in the active layer of Svalbard permafrost revealed by DNA- and RNA-based analyses",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.3389/fmicb.2015.00399",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2015.00399"
+    },
+    {
+      "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.7717/peerj.7398",
+      "schema:sameAs": "https://doi.org/10.7717/peerj.7398"
+    },
+    {
+      "@id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the Tuscan archipelago (Italy)",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1371/journal.pone.0207305",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0207305"
+    },
+    {
+      "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Molecular characterization of Bathymodiolus mussels and gill symbionts associated with chemosynthetic habitats from the U.S. Atlantic margin",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1371/journal.pone.0211616",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0211616"
+    },
+    {
+      "@id": "src:fl-weddell-krill-growth-habitat-climate-projections",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Potential Climate Change Effects on the Habitat of Antarctic Krill in the Weddell Quadrant of the Southern Ocean",
+      "schema:datePublished": 2013,
+      "schema:identifier": "10.1371/journal.pone.0072246",
+      "schema:sameAs": "https://doi.org/10.1371/journal.pone.0072246"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -26442,6 +26716,1434 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-west-antarctic-ice-shelf-melting-projections"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-arthrobacter-comparative-genomics-arthrobacter-up-to-4-percent-actinobacteria-10-40",
+      "@type": "pkg:Claim",
+      "schema:text": "Actinobacteria made up roughly 10–40% of the bacterial community at all soil locations, and Arthrobacter made up up to 4%.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-arthrobacter-comparative-genomics-psychrophile-like-genomic-features",
+      "@type": "pkg:Claim",
+      "schema:text": "Genomes of all seven Antarctic Arthrobacter isolates contained features also seen in psychrophilic and psychrotolerant bacteria and archaea: genes for sigma factors, reactive oxygen species detoxification, osmoprotection, the cold shock response and a carotenoid biosynthesis pathway.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-arthrobacter-comparative-genomics-narrower-salinity-tolerance-than-temperate-relatives",
+      "@type": "pkg:Claim",
+      "schema:text": "Antarctic Arthrobacter isolates showed a significantly narrower salinity tolerance range than temperate Arthrobacter species (P < 0.01), and the two groups formed separate clusters in an ordination of tolerance patterns.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-arthrobacter-comparative-genomics"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-shelf-meltwater-interannual-variability-net-loss-3960-gt-and-mean-meltwater-1260-gt-per-year",
+      "@type": "pkg:Claim",
+      "schema:text": "The net mass loss from all Antarctic ice shelves from 1994 to 2018 was 3,960 ± 1,100 Gt, and the mean meltwater flux was 1,260 ± 150 Gt per year, which is 160 ± 150 Gt per year above the steady-state rate of 1,100 ± 60 Gt per year.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:ice-shelf-cavity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-shelf-meltwater-interannual-variability-meltwater-flux-rose-to-2009-then-fell",
+      "@type": "pkg:Claim",
+      "schema:text": "Meltwater flux rose by 480 ± 210 Gt per year from 1,090 ± 150 Gt per year in 1994 to 1,570 ± 140 Gt per year in 2009, then fell by 410 ± 210 Gt per year to 1,160 ± 150 Gt per year in 2018.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "habitat:ice-shelf-cavity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-shelf-meltwater-interannual-variability-amundsen-sea-shelves-highest-melt-in-late-2000s",
+      "@type": "pkg:Claim",
+      "schema:text": "Melt rates of the Amundsen Sea ice shelves varied substantially, with the highest sustained rates in the late 2000s.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:amundsen-sea"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-shelf-meltwater-interannual-variability"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-peninsula-krill-density-summer-winter-models-summer-model-salinity-shelf-break-sst-chlorophyll",
+      "@type": "pkg:Claim",
+      "schema:text": "The final summer model for krill density included salinity, distance to the shelf break, sea surface temperature and chlorophyll-a, predicting higher density where salinity and sea surface temperature were higher, in shelf waters near the shelf break, and at moderate chlorophyll-a.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:antarctic-krill"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-peninsula-krill-density-summer-winter-models-winter-model-depth-sea-level-ice-current",
+      "@type": "pkg:Claim",
+      "schema:text": "The final winter model included depth, sea-level anomaly, sea-ice concentration and current speed, predicting higher krill density with low sea-ice concentration, medium sea-level anomaly and moderate or high water velocity.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-peninsula-krill-density-summer-winter-models-winter-concentration-in-bransfield-supports-migration",
+      "@type": "pkg:Claim",
+      "schema:text": "The models support the seasonal krill migration hypothesis, because the predicted distribution of krill becomes more concentrated in the Bransfield Strait during winter.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:bransfield-strait"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-peninsula-krill-density-summer-winter-models"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-40-year-record-record-high-2014-record-low-2017",
+      "@type": "pkg:Claim",
+      "schema:text": "Yearly average Southern Ocean sea ice extent rose to a record high of 12.8 × 10^6 km² in 2014 and then fell over the next three years, giving a record low monthly average of 2.29 × 10^6 km² in February 2017 and a record low yearly average of 10.75 × 10^6 km² in 2017.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-40-year-record-decline-729000-km2-per-year-exceeds-any-4-year-period",
+      "@type": "pkg:Claim",
+      "schema:text": "The decline in yearly average Antarctic sea ice extent from 2014 to 2017 had a linear least-squares rate of −729,000 km² per year, well exceeding the rate of change for either hemisphere in any other four-year period of the 1979–2018 record.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-40-year-record-positive-40-year-trends-in-all-12-months",
+      "@type": "pkg:Claim",
+      "schema:text": "For the Southern Ocean as a whole, the 40-year trends in sea ice extent remain positive in all 12 months (November's is close to zero and not significant), yet every 40-year monthly trend is far below the trend for the 1979–2014 period.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-40-year-record-post-2014-decline-not-proof-of-reversal",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors caution that the decreases since 2014 are no assurance the overall positive trend has reversed, because the Southern Ocean and four of five sectors each had earlier periods since 1999 of three or more straight years of decrease followed by rebound.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-40-year-record"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-amplification-sea-ice-loss-co2-sea-ice-loss-june-january-but-amplification-october-april",
+      "@type": "pkg:Claim",
+      "schema:text": "In CMIP5 simulations for the 21st century, large sea-ice loss (more than 20% of the Arctic area) occurs from June to January, but large Arctic amplification exists only from October to April, peaking in November–December.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-amplification-sea-ice-loss-co2-fixed-ice-experiment-isolates-sea-ice-effect",
+      "@type": "pkg:Claim",
+      "schema:text": "From the seasonal, temporal, inter-model and spatial dependence of Arctic amplification on sea-ice loss and the difference between the CESM1 1%-CO2 and fixed-ice runs, the authors conclude that sea ice and significant sea-ice loss are necessary for large Arctic amplification under greenhouse-gas warming, and that water vapour and other feedbacks can only maintain or enhance it.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-amplification-sea-ice-loss-co2-cold-season-longwave-and-turbulent-heat-fluxes",
+      "@type": "pkg:Claim",
+      "schema:text": "In reanalysis-based historical changes, the November-minus-July difference in upward longwave radiation (about 4 W/m² per decade) and in sensible plus latent heat flux (about 1.7 W/m² per decade) may be attributed to amplified ocean surface warming from extra solar absorption in the warm season and newly opened water in the cold season.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-amplification-sea-ice-loss-co2"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-soil-bacterial-biogeography-ph-48147-otus-proteobacteria-planctomycetes-lead",
+      "@type": "pkg:Claim",
+      "schema:text": "The Arctic soils contained 48,147 bacterial OTUs, mainly Proteobacteria (20%) and Planctomycetes (15%), with Acidobacteria at 13% and Actinobacteria, Bacteroidetes, Chloroflexi and Verrucomicrobia each at 4–6%; only 135 OTUs had overall abundance above 0.1%, yet they made up 32% of all reads.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-soil-bacterial-biogeography-ph-ph-primary-factor-structuring-communities",
+      "@type": "pkg:Claim",
+      "schema:text": "Of the environmental variables measured, pH was identified as the primary factor structuring Arctic soil bacterial communities; envfit confirmed it as the key factor driving the ordination, although total organic carbon, conductivity and moisture also had some influence.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-soil-bacterial-biogeography-ph-core-microbiome-13-otus",
+      "@type": "pkg:Claim",
+      "schema:text": "A core microbiome present in over 95% of samples comprised just 13 OTUs (0.026% of the bacterial community and 2.7% of reads), mainly Proteobacteria and Acidobacteria, notably Rhizobiales and Acidobacteria subgroup 6.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-soil-bacterial-biogeography-ph"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-atlantic-currents-drive-ehux-expansion-barents-ehux-leading-edge-325-km-in-19-years",
+      "@type": "pkg:Claim",
+      "schema:text": "The north-eastward expansion of the Ehux bloom, measured as the distance reached by its leading edge, increased on average by 325 km over the last 19 years according to ocean-colour observations.",
+      "pkg:subject": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "taxon:haptophytes"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-atlantic-currents-drive-ehux-expansion-barents-particles-80-percent-within-50-km-of-blooms",
+      "@type": "pkg:Claim",
+      "schema:text": "In the Lagrangian experiment with currents and temperature, the end distribution of virtual particles matched the extent of Ehux blooms, with 80% of tracked particles ending within 50 km of a blooming location.",
+      "pkg:subject": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:atlantic-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-atlantic-currents-drive-ehux-expansion-barents-two-leading-modes-over-80-percent-and-rising-trend",
+      "@type": "pkg:Claim",
+      "schema:text": "The first two modes of sea-level-anomaly variability explained more than 80% of the non-seasonal variability, with a dipole centred on the North Atlantic Water path between the Barents and Norwegian Sea shelves, and the associated time series showed a positive linear trend over the last 24 years; the authors treat Ehux as an indicator of ongoing Atlantification of the Arctic Ocean.",
+      "pkg:subject": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:atlantification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-atlantic-currents-drive-ehux-expansion-barents"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barrow-polygonal-tundra-soil-microbiome-communities-cluster-by-polygon-type",
+      "@type": "pkg:Claim",
+      "schema:text": "Soil microbiomes clustered primarily by polygon type (ANOSIM R = 0.432, p < 0.001), the two soil horizons held phylogenetically different populations, and spatial autocorrelation was weak between polygon types (Moran's I = 0.144).",
+      "pkg:subject": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barrow-polygonal-tundra-soil-microbiome-methanogenesis-genes-differ-across-polygons",
+      "@type": "pkg:Claim",
+      "schema:text": "Genes for methanogenesis differed significantly across the polygon transect (ANOVA F2,14 = 5.34, p = 0.012), with more methanogen 16S rRNA genes in low-centered polygons, which also had more genes for fermentation and nitrogen fixation, whereas genes for nitrification and nitrate reduction were more abundant in high-centered polygons.",
+      "pkg:subject": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barrow-polygonal-tundra-soil-microbiome-33-near-complete-draft-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "Thirty-three nearly complete (>89%) draft genomes with low contamination (<15%) were binned, 2.1–7.6 Mb in size with GC content of 36–69%; half of the bins carried 16S sequences only 82–95% similar to those of previously sequenced genomes.",
+      "pkg:subject": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barrow-polygonal-tundra-soil-microbiome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bransfield-strait-microbial-diversity-gradients-1506-otus-gammaproteobacteria-35-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "Clustering reads from 30 water samples at 97% similarity gave 1,506 OTUs (172 archaeal and 1,328 bacterial); Gammaproteobacteria accounted for the largest fraction of sequences (35.1%) and Bacteroidetes was second (19.7%), mostly Flavobacteriales dominated by Polaribacter.",
+      "pkg:subject": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:gammaproteobacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bransfield-strait-microbial-diversity-gradients-deep-water-half-archaeal-thaumarchaeota",
+      "@type": "pkg:Claim",
+      "schema:text": "Nearly 50% of sequences from the deeper samples belonged to archaeal OTUs, with Thaumarchaeota at 14.6–38.6% relative abundance; the sampled deep water masses were dominated by Thaumarchaeota.",
+      "pkg:subject": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:deep-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bransfield-strait-microbial-diversity-gradients-salinity-best-correlated-with-community-composition",
+      "@type": "pkg:Claim",
+      "schema:text": "All measured environmental parameters were significantly correlated with community composition (p < 0.05), with the highest correlations for salinity (r² = 0.93), dissolved oxygen (r² = 0.83) and nitrate (r² = 0.79); surface samples were dominated by Gammaproteobacteria (19.3–76.0%), Bacteroidetes (18.3–66.1%) and Alphaproteobacteria (3.4–27.0%).",
+      "pkg:subject": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bransfield-strait-microbial-diversity-gradients"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-biosynthetic-gene-clusters-natural-products-2865-bgcs-in-2479-mags",
+      "@type": "pkg:Claim",
+      "schema:text": "Across 2,479 previously constructed cold-seep genomes (1,992 bacterial and 487 archaeal, spanning 89 phyla), 2,865 biosynthetic gene clusters longer than 10 kb were predicted: 2,627 bacterial and 238 archaeal.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-biosynthetic-gene-clusters-natural-products-core-biosynthetic-genes-expressed-by-many-phyla",
+      "@type": "pkg:Claim",
+      "schema:text": "Core biosynthetic genes of these clusters were expressed in cold-seep sediments by 38 bacterial (>73%) and 7 archaeal (>63%) phyla, as reported.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-biosynthetic-gene-clusters-natural-products-metabolome-features-mostly-depth-specific",
+      "@type": "pkg:Claim",
+      "schema:text": "In sediment metabolomes from the Qiongdongnan cold seep, 3,054 molecular features (29.9%) were shared between more than two depths and most other metabolites were depth specific.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-seep-wood-bone-carbonate-colonization-densities-lower-on-organic-substrates",
+      "@type": "pkg:Claim",
+      "schema:text": "At active sites average densities on wood (100 ± 23 individuals per 200 cm2) and bone (105 ± 3 per 200 cm2) were lower than on carbonate rock (610 ± 123 per 200 cm2).",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-organic-substrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-seep-wood-bone-carbonate-colonization-organic-fall-like-communities-at-transition-sites",
+      "@type": "pkg:Claim",
+      "schema:text": "At transition sites the community composition on wood and bone was similar to natural wood-fall and whale-fall communities that rely on decay of the organic substrate, and trophic structure shifted from transition to active sites, with lower carbon and nitrogen stable isotope values at active sites.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-organic-substrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea-gom-arc1-enriched-to-35-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "In the 50 °C ethane culture the GoM-Arc1 archaeal clade increased from under 0.1% of the original sediment to roughly 35% of all archaea, and the proposed genus Ethanoperedens grows in consortia with the sulfate-reducing partner bacterium Candidatus Desulfofervidus auxilii.",
+      "pkg:subject": {
+        "@id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea-seep-and-vent-distribution",
+      "@type": "pkg:Claim",
+      "schema:text": "Relatives of the GoM-Arc1 archaea have been found in hydrocarbon-rich marine environments including cold seeps and hot vents, such as asphalt seeps in the Gulf of Mexico and the Guaymas Basin, and the authors suggest they are likely the dominant, if not the only, organisms able to oxidize ethane anaerobically on the global seafloor.",
+      "pkg:subject": {
+        "@id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-global-cold-seep-metagenome-database-csmd-scale-and-novelty",
+      "@type": "pkg:Claim",
+      "schema:text": "The database contains 3,175 genomes meeting medium-quality standards (at least 50% complete and under 10% contaminated), clustered by 95% average nucleotide identity into 1,895 operational taxonomic units; compared with 1,688 previously published genomes, it adds 65% more genomes at the 99% identity level, including 33 new phyla, 105 new classes and 247 new orders.",
+      "pkg:subject": {
+        "@id": "src:fl-global-cold-seep-metagenome-database"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-global-cold-seep-metagenome-database"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-global-cold-seep-metagenome-database-aom-markers-and-bgc-rich-genomes",
+      "@type": "pkg:Claim",
+      "schema:text": "Thirty clusters contained marker genes for the anaerobic methane oxidation pathway; the assemblies yielded 17,968 putative biosynthetic gene clusters, and 45.92% (1,458) of genomes contained at least one, while Halobacteriota and Desulfobacterota were the dominant phyla by relative abundance in cold seeps globally.",
+      "pkg:subject": {
+        "@id": "src:fl-global-cold-seep-metagenome-database"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-global-cold-seep-metagenome-database"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-glacier-algae-pigments-darkening-melt-phenolics-raise-absorption-50-fold",
+      "@type": "pkg:Claim",
+      "schema:text": "Abundant phenolic pigmentation increased light absorption by glacier algal cells about 50-fold, and at 660 nm phenolics accounted for about 94% of the total cellular absorption cross-section.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "taxon:glacier-algae"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-glacier-algae-pigments-darkening-melt-phenolics-capture-48-percent-of-incident-light",
+      "@type": "pkg:Claim",
+      "schema:text": "After correcting for pigment packaging, phenolics captured about 48% of the irradiance incident on the cell, against minor contributions from carotenoids (1.4%) and chlorophylls (0.93%).",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-glacier-algae-pigments-darkening-melt-biomass-peak-matches-lowest-albedo-2016",
+      "@type": "pkg:Claim",
+      "schema:text": "Glacier algal biomass in surface ice peaked from mid-July to early August 2016 at three sites, matching the lowest ice-surface albedo seen by MODIS, and then fell as albedo rose, ending between 309 ng DW per mL at one site and about 1.0 × 10^4 ng DW per mL at another.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-glacier-algae-pigments-darkening-melt"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-mass-balance-1972-2018-discharge-dominates-and-mass-loss-sixfold-since-1980s",
+      "@type": "pkg:Claim",
+      "schema:text": "The 46-year reconstruction reveals that ice discharge dominates mass loss over the entire record and that mass loss has increased sixfold since the 1980s.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-mass-balance-1972-2018-largest-loss-in-nw-se-cw-and-stronger-north",
+      "@type": "pkg:Claim",
+      "schema:text": "The largest mass loss is from the NW, SE and CW sectors, which are controlled by tidewater glaciers, and north Greenland (NO and NE) has played a stronger role in total mass loss than reported previously.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-mass-balance-1972-2018-record-extends-earlier-by-20-30-years-85-percent-precision-thickness",
+      "@type": "pkg:Claim",
+      "schema:text": "The assessment extends prior records in time by 20 to 30 years and in quality by more than 20%; 85% of ice discharge is constrained with precision ice thickness and 15% from velocity-scaled reference fluxes.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-mass-balance-1972-2018"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-millennium-sea-level-scenarios-mass-loss-8-25-26-57-72-100-percent-by-scenario",
+      "@type": "pkg:Claim",
+      "schema:text": "Depending on the emission scenario, the Greenland Ice Sheet loses 8–25% (RCP 2.6), 26–57% (RCP 4.5) or 72–100% (RCP 8.5) of its present-day mass over the next millennium, contributing 0.59–1.88 m, 1.86–4.17 m or 5.23–7.28 m to global mean sea level (16th–84th percentile ranges).",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-millennium-sea-level-scenarios-rcp85-two-thirds-of-members-lose-over-90-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "For RCP 8.5, 67% of ensemble members lose more than 90% of the initial ice volume and 58% lose more than 99%, including the control simulation; the authors conclude the ice sheet would disappear within a millennium.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-ice-sheet-millennium-sea-level-scenarios-ice-discharge-2-39-cm-by-2200",
+      "@type": "pkg:Claim",
+      "schema:text": "At the start of the 21st century mass loss was roughly equally split between surface meltwater runoff and ice discharge, and ice discharge stays a major contributor in the 21st and 22nd centuries under every scenario, adding 2–39 cm to sea level by 2200 or 6–45% of total mass loss.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-ice-sheet-millennium-sea-level-scenarios"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-herschel-island-polygon-soil-functional-genes-diversity-highest-at-surface-lake-polygon-most-diverse",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial and archaeal diversity were high (Shannon H′ of 5.8 and 4.7); bacterial diversity was highest in surface samples and decreased with depth, archaeal diversity peaked at 0–15 cm, and the Lake Polygon was the most diverse (H′ 6.2 for Bacteria, 4.9 for Archaea).",
+      "pkg:subject": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-herschel-island-polygon-soil-functional-genes-functional-gene-copies-abundant-in-all-polygons",
+      "@type": "pkg:Claim",
+      "schema:text": "Copy numbers per gram of wet soil were abundant for all functional genes investigated, including pmoA, mcrA and bacterial and archaeal amoA, in all four polygons.",
+      "pkg:subject": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:methanogenesis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-herschel-island-polygon-soil-functional-genes-depth-effect-related-to-c-n-ratio",
+      "@type": "pkg:Claim",
+      "schema:text": "Depth strongly influenced microbial community structure and function, an effect related to an increase in the soil C:N ratio.",
+      "pkg:subject": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-herschel-island-polygon-soil-functional-genes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-krill-fishery-predator-overlap-south-shetland-overlap-at-every-scale-broader-predator-range",
+      "@type": "pkg:Claim",
+      "schema:text": "The combined distribution of tracked penguins and fur seals tended to be broader than that of the fishery, and concurrent overlap occurred across the entire range of spatial and temporal scales considered, with frequent overlap near Cape Shirreff.",
+      "pkg:subject": {
+        "@id": "src:fl-krill-fishery-predator-overlap-south-shetland"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:antarctic-krill"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-krill-fishery-predator-overlap-south-shetland"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-krill-fishery-predator-overlap-south-shetland-important-overlap-areas-northern-shelf-and-bransfield",
+      "@type": "pkg:Claim",
+      "schema:text": "The overlap estimates identify the northern shelf of the South Shetland Islands and the Bransfield Strait as important areas for both the krill fishery and krill-dependent predators tracked from the two field sites.",
+      "pkg:subject": {
+        "@id": "src:fl-krill-fishery-predator-overlap-south-shetland"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:bransfield-strait"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-krill-fishery-predator-overlap-south-shetland"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere-growth-rate-2000-2014-nearly-5-times-1979-1999",
+      "@type": "pkg:Claim",
+      "schema:text": "Antarctic sea ice increased at +0.57 ± 0.33 × 10^6 km² per decade from 2000 to 2014, nearly a factor of 5 faster than the +0.12 ± 0.11 × 10^6 km² per decade of 1979–1999, before the sudden decrease in September–November 2016.",
+      "pkg:subject": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere-sst-south-of-50s-flip-from-cold-to-warm-in-2016",
+      "@type": "pkg:Claim",
+      "schema:text": "Zonal mean sea surface temperatures south of 50°S were about 0.5 °C colder than the 2000–2014 average in early 2016 but anomalously warm by nearly +0.5 °C by September–November 2016, and Argo data show local upper-ocean warming of nearly 2 °C in several sectors with shallower mixed layers.",
+      "pkg:subject": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere-three-factors-behind-the-2016-retreat",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that the rapid late-2016 sea ice decrease was likely caused by three factors: a tropical Rossby-wave teleconnection that produced a record negative Southern Annular Mode and warm, moist southward winds; the associated southward Ekman transport of warmer surface water; and a decadal trend of negative wind stress curl that had moved warmer subsurface water upward.",
+      "pkg:subject": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:southern-annular-mode"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-late-2016-antarctic-sea-ice-retreat-ocean-atmosphere"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-forefield-rock-soil-succession-31-bacterial-phyla-led-by-proteobacteria-and-actinobacteria",
+      "@type": "pkg:Claim",
+      "schema:text": "Across the forefield, bacteria fell into 31 phyla, the most abundant being Proteobacteria and Actinobacteria (up to 71% of total diversity), followed by Bacteroidetes, Chloroflexi, Acidobacteria and others.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:glacier-foreland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-forefield-rock-soil-succession-deinococcales-in-rocks-gemmatimonadales-in-soils",
+      "@type": "pkg:Claim",
+      "schema:text": "Gemmatimonadales and some other orders were differentially more abundant in soil than in rock communities, whereas the order Deinococcales showed the reverse; in soils, Burkholderiales and Flavobacteriia declined along the chronosequence.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-livingston-forefield-rock-soil-succession-nine-fungal-phyla-ascomycota-47-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "Nine fungal phyla were found among 1,210 OTUs in soil and rock communities; Ascomycota was the most abundant (47%), with Lecanoromycetes and Leotiomycetes among the dominant classes.",
+      "pkg:subject": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:glacier-foreland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-livingston-forefield-rock-soil-succession"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mars-oasis-soil-metagenome-alexander-island-454-extended-genus-list-1026-new",
+      "@type": "pkg:Claim",
+      "schema:text": "The 454 data extended, rather than contradicted, the genera found in earlier clone-library studies: 140 genera were present in both, 56 only in clone-library studies and 1,026 only in this 454 study.",
+      "pkg:subject": {
+        "@id": "src:fl-mars-oasis-soil-metagenome-alexander-island"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mars-oasis-soil-metagenome-alexander-island"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mars-oasis-soil-metagenome-alexander-island-proteobacteria-48-7-percent-of-454-phylogeny",
+      "@type": "pkg:Claim",
+      "schema:text": "In the 454 phylogeny Proteobacteria were represented by 320 genera with a percentage abundance of 48.7%, followed by Actinobacteria (78 genera, 10.6%), Firmicutes (85 genera, 7.9%) and Bacteroidetes (21 genera, 5.9%).",
+      "pkg:subject": {
+        "@id": "src:fl-mars-oasis-soil-metagenome-alexander-island"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mars-oasis-soil-metagenome-alexander-island"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-north-greenland-ablation-zone-expansion-runoff-up-42-percent-and-north-sectors-up-60-70",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice-sheet mass loss is primarily driven by a 42% increase in runoff in 1991–2017 versus 1958–1990 (a trend of 6.6 ± 1.9 Gt per year squared, against 4.4 ± 0.4 for solid ice discharge); runoff rose by 33%, 60% and 70% in the SW, NW and NO sectors.",
+      "pkg:subject": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-north-greenland-ablation-zone-expansion-north-ablation-zone-plus-46-percent-bare-ice-plus-33",
+      "@type": "pkg:Claim",
+      "schema:text": "After 1990 the northern Greenland ablation zone expanded by 46%, almost twice as much as in the south (+25%), and the bare-ice zone grew by 33% in the north against 14% in the south, in good agreement with MODIS-derived bare-ice extent; the equilibrium-line altitude in the north moved up by about 200 m.",
+      "pkg:subject": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:ice-cap-surface"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-north-greenland-ablation-zone-expansion-anticyclonic-anomaly-raises-summer-cloud-5-and-10-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "A persistent high-pressure ridge produced anomalous westerly advection of warm, humid air from Baffin Bay into the NO and NW sectors, raising summer cloud content after 1991 by 5% and 10% on average and up to 20% locally.",
+      "pkg:subject": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-north-greenland-ablation-zone-expansion-summer-rainfall-up-42-percent-adds-8-percent-of-north-runoff",
+      "@type": "pkg:Claim",
+      "schema:text": "Rising temperatures and increased cloudiness in the north also raised summer rainfall by about 42%, contributing 5 Gt per year or 8% of North Greenland runoff.",
+      "pkg:subject": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-north-greenland-ablation-zone-expansion"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-paraescarpia-echinospica-tubeworm-genome-chromosome-scale-assembly-1-09-gb",
+      "@type": "pkg:Claim",
+      "schema:text": "Illumina, Oxford Nanopore and Hi-C data gave a 1.09 Gb assembly in which 7,379 contigs (85.18% of the genome size) were anchored to 14 pseudochromosomes (N50 = 67.53 Mb).",
+      "pkg:subject": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "taxon:vestimentiferan-tubeworms"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-paraescarpia-echinospica-tubeworm-genome-forty-five-expanded-gene-families-in-vestimentiferans",
+      "@type": "pkg:Claim",
+      "schema:text": "Forty-five gene families were significantly expanded in both vestimentiferans, and these were mainly involved in chitin secretion, cell–matrix adhesion, receptor-mediated endocytosis and immune response, among other processes.",
+      "pkg:subject": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-paraescarpia-echinospica-tubeworm-genome-hemoglobin-b1-26-copies-and-hemerythrin-expansion",
+      "@type": "pkg:Claim",
+      "schema:text": "The genome encodes a single copy each of the globin subunits HbA2 and HbB2 but 26 copies of HbB1, and 14 hemerythrin copies (19 in Lamellibrachia luymesi versus zero to two in other marine annelids).",
+      "pkg:subject": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "process:chemosynthetic-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-paraescarpia-echinospica-tubeworm-genome-chitin-synthase-expansion-19-copies",
+      "@type": "pkg:Claim",
+      "schema:text": "Chitin synthase genes, which lengthen the chitin chains of the noncalcareous tube, are expanded to 19 copies in P. echinospica and 12 in L. luymesi, compared with four in Capitella teleta and five in another marine annelid.",
+      "pkg:subject": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:vestimentiferan-tubeworms"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-paraescarpia-echinospica-tubeworm-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sulfur-bacteria-dissolve-seep-carbonates-thiosulfate-oxidation-speeds-aragonite-dissolution",
+      "@type": "pkg:Claim",
+      "schema:text": "In reactor experiments, sulfuric acid produced by thiosulfate oxidation raised the aragonite dissolution rate by nearly a factor of 12 compared with CO2 from organic carbon oxidation and by a factor of 7 compared with abiotic dissolution.",
+      "pkg:subject": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sulfur-bacteria-dissolve-seep-carbonates-ph-gradient-through-biofilm-on-thiosulfate",
+      "@type": "pkg:Claim",
+      "schema:text": "In biofilms grown with thiosulfate, confocal imaging showed a pH gradient from the mineral surface through the biofilm into the medium.",
+      "pkg:subject": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:sulfur-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sulfur-bacteria-dissolve-seep-carbonates-estimated-geological-lability-of-seep-carbonate-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Using mat coverage at seeps and the experimental dissolution rates, the authors estimate an annual geological lability of 3.56% (range 1.38–11.92%) of the methane-derived carbon thought to be sequestered as stable authigenic carbonate, and note considerable uncertainty.",
+      "pkg:subject": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-active-layer-summer-winter-bacteria-rrna-copies-and-transcript-gene-ratio-33",
+      "@type": "pkg:Claim",
+      "schema:text": "16S rRNA gene copy numbers ranged from 0.1 × 10^9 to 12 × 10^9 copies per gram dry soil and transcript copy numbers from 2.8 × 10^9 to 136 × 10^9; the average transcript-to-gene ratio over the study period was 33 ± 8.2 (n = 12).",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-active-layer-summer-winter-bacteria-cyanobacteria-017-to-23-percent-of-cdna",
+      "@type": "pkg:Claim",
+      "schema:text": "The relative abundance of most phyla was stable over the year, but Cyanobacteria varied strongly with season, from 0.17 ± 0.07% of the cDNA sequences in January to 23 ± 6% in the June sample.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svalbard-active-layer-summer-winter-bacteria-acidobacteria-rise-with-onset-of-freezing",
+      "@type": "pkg:Claim",
+      "schema:text": "Acidobacteria rose from 11% in October to 23% in November as Alphaproteobacteria declined, and the shifts in these two groups coincided with the onset of soil freezing; the authors conclude that the potentially active community differed between summer and winter and apparently stayed active during winter.",
+      "pkg:subject": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:active-layer-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svalbard-active-layer-summer-winter-bacteria"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svanefjell-barents-sea-seep-megafauna-imaging-seep-mosaic-more-taxa-and-individuals",
+      "@type": "pkg:Claim",
+      "schema:text": "The seep mosaic showed cnidarians, sponges, seastars and fish, while the non-seep background mosaic had clearly fewer taxa and fewer individuals overall.",
+      "pkg:subject": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svanefjell-barents-sea-seep-megafauna-imaging-sponges-269-vs-19-individuals",
+      "@type": "pkg:Claim",
+      "schema:text": "Sponges were far more numerous in the seep mosaic (269 individuals) than in the non-seep mosaic (19 individuals).",
+      "pkg:subject": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svanefjell-barents-sea-seep-megafauna-imaging-sulfide-undetectable-at-sediment-water-interface",
+      "@type": "pkg:Claim",
+      "schema:text": "Sulfide was undetectable at the sediment–water interface in all push cores and usually in the first few centimetres; in three cores it was detectable at high micromolar concentrations deeper in the sediment, reaching 176 µM at 16 cm in one core.",
+      "pkg:subject": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-interface"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-svanefjell-barents-sea-seep-megafauna-imaging-high-latitude-seep-with-higher-abundance-and-taxa",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that this southwestern Barents Sea site hosts both higher megafaunal abundance and more megafaunal taxa than the adjacent non-seep seafloor, so the common view of seeps as high-abundance but low-diversity does not hold in this high-latitude setting.",
+      "pkg:subject": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate-abiotic-methane-isotope-signature",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane at Pomonte has a carbon isotope composition (δ13C of about −18‰) much less negative than typical methane at sediment-derived hydrocarbon seeps, and the authors conclude that the gas seeps are likely due to abiotic processes in a fluid–rock system.",
+      "pkg:subject": {
+        "@id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate-high-aom-rates-in-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "Sediment incubations showed high anaerobic methane oxidation rates at emission spot 1, with a maximum of 39 µmol per litre per day in the porewater at 40 cm depth, similar whether measured with 35S or 14C tracers, whereas organoclastic sulphate reduction without added methane was very low (maximum 2.5 ± 3.8 µmol per litre per day).",
+      "pkg:subject": {
+        "@id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-us-atlantic-margin-bathymodiolus-gill-symbionts-mid-atlantic-seep-mussels-mostly-b-childressi",
+      "@type": "pkg:Claim",
+      "schema:text": "Most mussels from the mid-Atlantic seeps were Bathymodiolus childressi; molecular data also showed a single individual likely conspecific with B. mauritanicus / B. sp. B BAP at Baltimore Canyon and a single B. heckerae at Norfolk Canyon. The B. heckerae, found at 1,494 m, extends the species' known depth range, and the authors report the first co-occurrence of B. childressi with its sister species.",
+      "pkg:subject": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:bathymodiolin-mussels"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-us-atlantic-margin-bathymodiolus-gill-symbionts-methanotroph-in-all-ten-with-campylobacterota-in-four",
+      "@type": "pkg:Claim",
+      "schema:text": "A dominant gammaproteobacterial methanotroph was present in all ten mid-Atlantic seep mussels analysed (nine B. childressi and one B. cf. mauritanicus), and two phylotypes of Campylobacterota co-occurred in four of the ten.",
+      "pkg:subject": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-us-atlantic-margin-bathymodiolus-gill-symbionts-campylobacterota-clades-linked-to-sulfur-oxidation",
+      "@type": "pkg:Claim",
+      "schema:text": "One Campylobacterota phylotype fell in the same clade as those from Gulf of Mexico B. childressi, and the other belonged to a clade shared by sulfur-oxidizing Campylobacterota; the authors interpret this as evidence that B. childressi uses sulfur through thiotrophic epibionts.",
+      "pkg:subject": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:campylobacterota"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-krill-growth-habitat-climate-projections-ggp-declines-16-25-37-percent-by-scenario",
+      "@type": "pkg:Claim",
+      "schema:text": "Where at least 90% of model projections agreed on the sign of change, projected Gross Growth Potential declines with unchanged chlorophyll-a were 16%, 25% and 37% for RCP2.6, RCP4.5 and RCP8.5, with reductions in growth area of 13%, 23% and 33%.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-krill-growth-habitat-climate-projections"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "taxon:antarctic-krill"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-krill-growth-habitat-climate-projections"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-krill-growth-habitat-climate-projections-declines-concentrated-in-the-acc-band",
+      "@type": "pkg:Claim",
+      "schema:text": "Projected declines were concentrated in a band that approximates the location of the Antarctic Circumpolar Current, and under all three scenarios the projections imply decreasing habitat quality over the 21st century, particularly in that current.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-krill-growth-habitat-climate-projections"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "water:antarctic-circumpolar-current"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-krill-growth-habitat-climate-projections"
       },
       "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"

@@ -2399,7 +2399,7 @@ Zheng, H., Beamer, S. K., Matak, K. E., & Jaczynski, J. (2019). Effect of κ-car
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-912 classics, 128 foundations and 3 curated baselines.
+912 classics, 128 foundations and 5 curated baselines.
 
 A. Woodgate, R., & Peralta‐Ferriz, C. (2021). Warming and freshening of the Pacific inflow to the Arctic from 1990‐2019 implying dramatic shoaling in Pacific winter water ventilation of the Arctic water column. *Geophysical Research Letters, 48*(9), Article e2021GL092528. https://doi.org/10.1029/2021gl092528
 
@@ -3074,6 +3074,8 @@ Henley, S. F., Cavan, E. L., Fawcett, S. E., Kerr, R., Monteiro, T., Sherrell, R
 Herron, M. M., & Langway, C. C. (1980). Firn densification: An empirical model. *Journal of Glaciology, 25*(93), 373–385. https://doi.org/10.3189/s0022143000015239 [Foundation]
 
 Heuzé, C., Heywood, K. J., Stevens, D. P., & Ridley, J. K. (2013). Southern Ocean bottom water characteristics in CMIP5 models. *Geophysical Research Letters, 40*(7), 1409–1414. https://doi.org/10.1002/grl.50287
+
+Hill, S. L., Phillips, T., & Atkinson, A. (2013). Potential climate change effects on the habitat of Antarctic krill in the weddell quadrant of the Southern Ocean. *PLoS ONE, 8*(8), Article e72246. https://doi.org/10.1371/journal.pone.0072246 [Curated baseline]
 
 Hillenbrand, C.-D., Smith, J. A., Hodell, D. A., Greaves, M., Poole, C. R., Kender, S., Williams, M., Andersen, T. J., Jernas, P. E., Elderfield, H., Klages, J. P., Roberts, S. J., Gohl, K., Larter, R. D., & Kuhn, G. (2017). West Antarctic Ice Sheet retreat driven by Holocene warm water incursions. *Nature, 547*(7661), 43–48. https://doi.org/10.1038/nature22995
 
@@ -4414,6 +4416,8 @@ Wille, J. D., Favier, V., Dufour, A., Gorodetskaya, I. V., Turner, J., Agosta, C
 Wille, J. D., Favier, V., Gorodetskaya, I. V., Agosta, C., Kittel, C., Beeman, J. C., Jourdain, N. C., Lenaerts, J. T. M., & Codron, F. (2021). Antarctic atmospheric river climatology and precipitation impacts. *Journal of Geophysical Research: Atmospheres, 126*(8), Article e2020JD033788. https://doi.org/10.1029/2020jd033788
 
 Williams, G. D., Herraiz-Borreguero, L., Roquet, F., Tamura, T., Ohshima, K. I., Fukamachi, Y., Fraser, A. D., Gao, L., Chen, H., McMahon, C. R., Harcourt, R., & Hindell, M. (2016). The suppression of Antarctic bottom water formation by melting ice shelves in Prydz Bay. *Nature Communications, 7*(1), Article 12577. https://doi.org/10.1038/ncomms12577
+
+Williamson, C. J., Cook, J., Tedstone, A., Yallop, M., McCutcheon, J., Poniecka, E., Campbell, D., Irvine-Fynn, T., McQuaid, J., Tranter, M., Perkins, R., & Anesio, A. (2020). Algal photophysiology drives darkening and melt of the Greenland Ice Sheet. *Proceedings of the National Academy of Sciences, 117*(11), 5694–5705. https://doi.org/10.1073/pnas.1918412117 [Curated baseline]
 
 Wilson, P., Ainley, D., Nur, N., Jacobs, S., Barton, K., Ballard, G., & Comiso, J. (2001). Adélie penguin population change in the pacific sector of Antarctica: Relation to sea-ice extent and the Antarctic Circumpolar Current. *Marine Ecology Progress Series, 213*, 301–309. https://doi.org/10.3354/meps213301
 

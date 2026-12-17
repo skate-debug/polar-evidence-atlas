@@ -3054,6 +3054,42 @@ Evidence locator / 证据位置：Abstract: heated seep/reference sediments and 
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/39262196) · `src:gcs-av-laptev-thermospore-dispersal` · Regional comparison / 区域比较
 
+## A vast repertoire of secondary metabolites potentially influences community dynamics and biogeochemical processes in cold seeps
+
+大量次级代谢产物可能影响冷泉的群落动态和生物地球化学过程
+
+Dong, X., Zhang, T., Wu, W., Peng, Y., Liu, X., Han, Y., Chen, X., Gao, Z., Xia, J., Shao, Z., & Greening, C. (2024). A vast repertoire of secondary metabolites potentially influences community dynamics and biogeochemical processes in cold seeps. *Science Advances, 10*(17), Article eadl2281. https://doi.org/10.1126/sciadv.adl2281
+
+**Study scope / 研究范围**: Metagenome-assembled genomes and sediment samples from nine cold seeps, including 92 samples from 22 sediment cores that span the oxic sediment–water interface to anoxic layers as deep as 49 m below the seafloor.
+
+来自九处冷泉的宏基因组组装基因组和沉积物样品，包括 22 个沉积物岩心的 92 个样品，从有氧的沉积物–水界面直至海底以下 49 米的缺氧层。
+
+**Design / 研究设计**: Predicted biosynthetic gene clusters in 2,479 cold-seep genomes, checked their expression in metatranscriptomes, and profiled sediment metabolomes by untargeted mass spectrometry from the Qiongdongnan cold seep.
+
+预测 2,479 个冷泉基因组中的生物合成基因簇，用宏转录组检验其表达，并对琼东南冷泉沉积物进行非靶向质谱代谢组分析。
+
+**Finding / 发现**: Across 2,479 previously constructed cold-seep genomes (1,992 bacterial and 487 archaeal, spanning 89 phyla), 2,865 biosynthetic gene clusters longer than 10 kb were predicted: 2,627 bacterial and 238 archaeal. Core biosynthetic genes of these clusters were expressed in cold-seep sediments by 38 bacterial (>73%) and 7 archaeal (>63%) phyla, as reported. In sediment metabolomes from the Qiongdongnan cold seep, 3,054 molecular features (29.9%) were shared between more than two depths and most other metabolites were depth specific.
+
+在先前构建的 2,479 个冷泉基因组（1,992 个细菌、487 个古菌，涵盖 89 个门）中，预测到 2,865 个长度超过 10 kb 的生物合成基因簇，其中细菌 2,627 个、古菌 238 个。 这些基因簇的核心生物合成基因在冷泉沉积物中由 38 个细菌门（>73%）和 7 个古菌门（>63%）表达（据原文报告）。 在琼东南冷泉沉积物代谢组中，3,054 个分子特征（29.9%）在两个以上深度共有，其余大多数代谢物具有深度特异性。
+
+**Citation limits / 引用边界**: Gene-cluster predictions come from genomes and many clusters are incomplete at contig ends, so cluster counts and boundaries are approximate; the ecological roles of the metabolites are proposed, not tested.
+
+基因簇来自基因组预测，许多基因簇在重叠群末端不完整，因此簇的数量和边界只是近似值；代谢物的生态作用是推测的，没有经过检验。
+
+**Discussion use / 讨论用途**: Cite for the scale of the secondary-metabolite potential in cold-seep genomes and for evidence that core biosynthetic genes of these clusters are expressed in sediments by many phyla.
+
+可引用于冷泉基因组中次级代谢潜力的规模，以及这些基因簇的核心生物合成基因在沉积物中由许多门表达的证据。
+
+Sampling time / 采样时间：Sample details are listed in the paper's table S1. 样品详情见论文表 S1。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Cold seep microbiomes harbor diverse and unique BGCs" (Fig. 2, table S3).
+
+结果："Cold seep microbiomes harbor diverse and unique BGCs"（图 2，表 S3）。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11051675/) · `src:fl-cold-seep-biosynthetic-gene-clusters-natural-products` · Regional comparison / 区域比较
+
 ## An Arctic natural oil seep investigated from space to the seafloor
 
 从卫星到海底调查的一处北极天然油苗
@@ -3473,6 +3509,42 @@ Evidence locator / 证据位置：§§2.1–2.2, 4.2.2; Figs. 4–5 and 9; Suppl
 第 2.1–2.2 和 4.2.2 节；图 4–5、9；补充图 S3–S4 和表 S1。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1356341/full) · `src:gcs-vestnesa-glacial-seepage` · Regional comparison / 区域比较
+
+## Global Marine Cold Seep Metagenomes Reveal Diversity of Taxonomy, Metabolic Function, and Natural Products
+
+全球海洋冷泉宏基因组揭示分类、代谢功能与生物合成潜力的多样性
+
+Yu, T., Luo, Y., Tan, X., Zhao, D., Bi, X., Li, C., Zheng, Y., Xiang, H., & Hu, S. (2024). Global marine cold seep metagenomes reveal diversity of taxonomy, metabolic function, and natural products. *Genomics, Proteomics & Bioinformatics, 22*(2), Article qzad006. https://doi.org/10.1093/gpbjnl/qzad006
+
+**Study scope / 研究范围**: 113 metagenomic samples, proprietary and public, from cold seeps around the world covering five cold-seep types, including a 12-sample dataset from the active Haima cold seep in the South China Sea at 1,100 m depth.
+
+来自全球冷泉的 113 个宏基因组样品（自有数据和公开数据），涵盖五种冷泉类型，其中包括取自南海活跃海马冷泉 1,100 米水深的 12 个样品。
+
+**Design / 研究设计**: Assembled and quality-controlled the metagenomes, binned genomes under minimum-information standards, clustered them by average nucleotide identity, and annotated metabolic pathways and biosynthetic gene clusters.
+
+对宏基因组组装并做质量控制，按最低信息标准分箱获得基因组，按平均核苷酸一致性聚类，并注释代谢途径和生物合成基因簇。
+
+**Finding / 发现**: The database contains 3,175 genomes meeting medium-quality standards (at least 50% complete and under 10% contaminated), clustered by 95% average nucleotide identity into 1,895 operational taxonomic units; compared with 1,688 previously published genomes, it adds 65% more genomes at the 99% identity level, including 33 new phyla, 105 new classes and 247 new orders. Thirty clusters contained marker genes for the anaerobic methane oxidation pathway; the assemblies yielded 17,968 putative biosynthetic gene clusters, and 45.92% (1,458) of genomes contained at least one, while Halobacteriota and Desulfobacterota were the dominant phyla by relative abundance in cold seeps globally.
+
+该数据库包含 3,175 个达到中等质量标准（完整度至少 50%、污染低于 10%）的基因组，按 95% 平均核苷酸一致性聚为 1,895 个操作分类单元；与此前发表的 1,688 个基因组相比，在 99% 一致性水平上增加了 65% 的基因组，包括 33 个新门、105 个新纲和 247 个新目。 30 个聚类含有厌氧甲烷氧化途径的标记基因；组装结果得到 17,968 个推定的生物合成基因簇，45.92%（1,458 个）的基因组含有至少一个；在全球冷泉中，盐杆菌门（Halobacteriota）和脱硫杆菌门（Desulfobacterota）按相对丰度占优。
+
+**Citation limits / 引用边界**: A compilation from sites that were sampled unevenly, so diversity and abundance patterns reflect which seeps have been sequenced; metabolic and biosynthetic potential is inferred from genes and gene clusters and not demonstrated activity.
+
+汇编的站位采样不均，因此多样性和丰度格局反映的是哪些冷泉已被测序；代谢和生物合成潜力由基因和基因簇推断，并非已证实的活性。
+
+**Discussion use / 讨论用途**: Cite for the scale of the Cold Seep Metagenome Database (3,175 genomes, 1,895 species-level clusters), the marker genes of anaerobic methane oxidation in 30 clusters, and the biosynthetic potential of cold-seep genomes.
+
+可引用于冷泉宏基因组数据库的规模（3,175 个基因组、1,895 个种水平聚类）、30 个聚类中含有厌氧甲烷氧化标记基因，以及冷泉基因组的生物合成潜力。
+
+Sampling time / 采样时间：A compilation of samples from different studies and years, assembled for one database. 汇集不同研究和年份的样品，整合为一个数据库。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Construction of CSMD" and "Overview of microbiome composition in cold…"; Discussion.
+
+结果："Construction of CSMD" 与 "Overview of microbiome composition in cold…"；讨论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12016038/) · `src:fl-global-cold-seep-metagenome-database` · Regional comparison / 区域比较
 
 ## Gulf Stream mesoscale variabilities drive bottom marine heatwaves in Northwest Atlantic continental margin methane seeps
 
@@ -4686,6 +4758,42 @@ Evidence locator / 证据位置：Methods: Sample collection and geochemical ana
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.819187/full) · `src:gcs-okinawa-anme-iron-gradients` · Regional comparison / 区域比较
 
+## Does substrate matter in the deep sea? A comparison of bone, wood, and carbonate rock colonizers
+
+底物对深海重要吗？比较哥斯达黎加甲烷冷泉处骨头、木头和碳酸盐岩的定殖
+
+Pereira, O. S., Gonzalez, J., Mendoza, G., Le, J., McNeill, M., Ontiveros, J., Lee, R. W., Rouse, G. W., Cortés, J., & Levin, L. A. (2022). Does substrate matter in the deep sea? a comparison of bone, wood, and carbonate rock colonizers. *PLOS ONE, 17*(7), Article e0271635. https://doi.org/10.1371/journal.pone.0271635
+
+**Study scope / 研究范围**: Cow bone and Douglas fir wood blocks deployed at active-seep and transition sites on Mound 12 (about 1,000 m, off Costa Rica, 8°55.8′N, 84°18.7′W), compared with defaunated carbonate rocks deployed at the same kinds of sites.
+
+投放在哥斯达黎加外海 12 号丘（约 1,000 米，8°55.8′N，84°18.7′W）活跃渗漏区和过渡区的牛骨与花旗松木块，并与同类站位投放的去除生物的碳酸盐岩比较。
+
+**Design / 研究设计**: Deployed bone and wood blocks within 25–50 cm of each other at paired active and transition sites, recovered them after 7.4 years, and compared faunal density, community composition and carbon and nitrogen stable isotopes among substrates and between site types.
+
+在成对的活跃区和过渡区站位把骨块与木块相距 25—50 厘米投放，7.4 年后回收，并比较各底物及不同站位类型的动物密度、群落组成和碳氮稳定同位素。
+
+**Finding / 发现**: At active sites average densities on wood (100 ± 23 individuals per 200 cm2) and bone (105 ± 3 per 200 cm2) were lower than on carbonate rock (610 ± 123 per 200 cm2). At transition sites the community composition on wood and bone was similar to natural wood-fall and whale-fall communities that rely on decay of the organic substrate, and trophic structure shifted from transition to active sites, with lower carbon and nitrogen stable isotope values at active sites.
+
+在活跃站位，木头（每 200 平方厘米 100 ± 23 个个体）和骨头（每 200 平方厘米 105 ± 3 个）上的平均密度低于碳酸盐岩（每 200 平方厘米 610 ± 123 个）。 在过渡区，木头和骨头上的群落组成与依赖有机物腐解的天然沉木和鲸落群落相似；营养结构从过渡区到活跃区发生转变，活跃区的碳氮稳定同位素值较低。
+
+**Citation limits / 引用边界**: A small experiment at one mound, with few replicate substrates per site type, so differences among substrates are specific to these deployments; densities count animals per surface area and do not show biomass or the energy sources of each species.
+
+仅一个丘体上的小规模实验，各站位类型的底物重复很少，因此底物间的差异仅限于这些投放；密度按表面积统计动物个数，不能说明生物量或各物种的能量来源。
+
+**Discussion use / 讨论用途**: Cite for the much lower animal densities on wood and bone than on carbonate rock at active seep sites after 7.4 years, and for organic-fall-like communities on wood and bone at transition sites.
+
+可引用于 7.4 年后活跃冷泉站位木头和骨头上的动物密度远低于碳酸盐岩，以及过渡区木头和骨头上出现类似有机物沉落的群落。
+
+Sampling time / 采样时间：Substrates were deployed for 7.4 years and recovered with the submersible Alvin in May 2017 (cruise AT37-13). 底物投放 7.4 年，于 2017 年 5 月（AT37-13 航次）由 Alvin 号潜水器回收。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results (faunal density by substrate and site).
+
+结果（按底物和站位的动物密度）。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9299329/) · `src:fl-costa-rica-seep-wood-bone-carbonate-colonization` · Regional comparison / 区域比较
+
 ## Giant sponge grounds of Central Arctic seamounts are associated with extinct seep life
 
 中央北冰洋海山巨型海绵场与已灭绝冷泉生物遗存的联系
@@ -5144,6 +5252,42 @@ Evidence locator / 证据位置：Abstract; Methods: Sample origin and processin
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33060828) · `src:gcs-costa-rica-partner-diazotrophy` · Regional comparison / 区域比较
 
+## Genomic Signatures Supporting the Symbiosis and Formation of Chitinous Tube in the Deep-Sea Tubeworm Paraescarpia echinospica
+
+支持深海管栖蠕虫 Paraescarpia echinospica 共生及几丁质管形成的基因组特征
+
+Sun, Y., Sun, J., Yang, Y., Lan, Y., Ip, J. C.-H., Wong, W. C., Kwan, Y. H., Zhang, Y., Han, Z., Qiu, J.-W., & Qian, P.-Y. (2021). Genomic signatures supporting the symbiosis and formation of chitinous tube in the deep-sea tubeworm *Paraescarpia echinospica*. *Molecular Biology and Evolution, 38*(10), 4116–4134. https://doi.org/10.1093/molbev/msab203
+
+**Study scope / 研究范围**: The tubeworm Paraescarpia echinospica collected from the Haima cold seep in the South China Sea (16°43.80′N, 110°28.50′E, 1,390 m) with a manned submersible, compared with other annelid genomes including the vestimentiferan Lamellibrachia luymesi.
+
+用载人潜水器采自南海海马冷泉（16°43.80′N，110°28.50′E，1,390 米）的管栖蠕虫 Paraescarpia echinospica，并与包括另一种管栖蠕虫 Lamellibrachia luymesi 在内的其他环节动物基因组比较。
+
+**Design / 研究设计**: Assembled the genome from Illumina, Oxford Nanopore and Hi-C data, dated the divergence from Lamellibrachia luymesi, and compared gene families, hemoglobin and hemerythrin genes and chitin synthase genes with other marine annelids.
+
+用 Illumina、Oxford Nanopore 和 Hi-C 数据组装基因组，估算与 Lamellibrachia luymesi 的分歧时间，并把基因家族、血红蛋白与 hemerythrin 基因和几丁质合成酶基因与其他海洋环节动物比较。
+
+**Finding / 发现**: Illumina, Oxford Nanopore and Hi-C data gave a 1.09 Gb assembly in which 7,379 contigs (85.18% of the genome size) were anchored to 14 pseudochromosomes (N50 = 67.53 Mb). Forty-five gene families were significantly expanded in both vestimentiferans, and these were mainly involved in chitin secretion, cell–matrix adhesion, receptor-mediated endocytosis and immune response, among other processes. The genome encodes a single copy each of the globin subunits HbA2 and HbB2 but 26 copies of HbB1, and 14 hemerythrin copies (19 in Lamellibrachia luymesi versus zero to two in other marine annelids). Chitin synthase genes, which lengthen the chitin chains of the noncalcareous tube, are expanded to 19 copies in P. echinospica and 12 in L. luymesi, compared with four in Capitella teleta and five in another marine annelid.
+
+Illumina、Oxford Nanopore 和 Hi-C 数据得到 1.09 Gb 的组装，其中 7,379 个重叠群（占基因组大小的 85.18%）被锚定到 14 条拟染色体上（N50 = 67.53 Mb）。 45 个基因家族在两种 Vestimentifera 管栖蠕虫中均显著扩增，主要涉及几丁质分泌、细胞–基质黏附、受体介导的内吞和免疫应答等过程。 该基因组中珠蛋白亚基 HbA2 和 HbB2 各只有 1 个拷贝，而 HbB1 有 26 个拷贝；hemerythrin 有 14 个拷贝（Lamellibrachia luymesi 有 19 个，其他海洋环节动物为 0—2 个）。 催化几丁质链延伸、参与非钙质管形成的几丁质合成酶基因在 P. echinospica 中扩增到 19 个拷贝，在 L. luymesi 中为 12 个，而 Capitella teleta 为 4 个，另一种海洋环节动物为 5 个。
+
+**Citation limits / 引用边界**: Gene-copy counts are compared with only a few other annelid genomes and the functional links to symbiosis and tube building are inferred from genome content, not shown experimentally.
+
+基因拷贝数仅与少数几种环节动物基因组比较，与共生和造管的功能联系是从基因组内容推断的，没有经过实验验证。
+
+**Discussion use / 讨论用途**: Cite for the first chromosome-scale genome of this seep tubeworm and for gene-copy expansions in globin, hemerythrin and chitin synthase families.
+
+可引用于这种冷泉管栖蠕虫的首个染色体水平基因组，以及珠蛋白、hemerythrin 和几丁质合成酶基因家族的拷贝数扩增。
+
+Sampling time / 采样时间：A single genome assembly; not a time series. 单个基因组组装；不是时间序列。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Genome Assembly".
+
+结果："Genome Assembly"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8476170/) · `src:fl-paraescarpia-echinospica-tubeworm-genome` · Mechanistic precedent / 机制先例
+
 ## Host–Endosymbiont Genome Integration in a Deep-Sea Chemosymbiotic Clam
 
 深海化能共生蛤类的宿主—内共生体基因组整合
@@ -5249,6 +5393,42 @@ Evidence locator / 证据位置：Publisher-deposited Abstract in DOI metadata.
 DOI 出版信息中提交的出版方摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1002/lno.11731) · `src:gcs-arctic-water-seasonal-retention` · Regional comparison / 区域比较
+
+## Sulfur bacteria promote dissolution of authigenic carbonates at marine methane seeps
+
+硫细菌促进海洋甲烷冷泉自生碳酸盐的溶解
+
+Leprich, D. J., Flood, B. E., Schroedl, P. R., Ricci, E., Marlow, J. J., Girguis, P. R., & Bailey, J. V. (2021). Sulfur bacteria promote dissolution of authigenic carbonates at marine methane seeps. *The ISME Journal, 15*(7), 2043–2056. https://doi.org/10.1038/s41396-021-00903-3
+
+**Study scope / 研究范围**: Carbonate rock with bacterial mats from the Del Mar East Seep (about 1,032 m, off southern California), and aragonite coupons colonized in continuous-flow reactors by a sulfur-oxidizing bacterium isolated from a marine methane seep.
+
+来自 Del Mar East 冷泉（约 1,032 米，美国加州南部外海）的带细菌席碳酸盐岩，以及在连续流反应器中由一株分离自海洋甲烷冷泉的硫氧化细菌定殖的文石片。
+
+**Design / 研究设计**: Characterized the carbonate community at Del Mar, grew a seep-derived sulfur-oxidizing strain as a biofilm on aragonite in reactors with and without thiosulfate, imaged pH gradients in the biofilm by confocal microscopy, and extrapolated dissolution rates to seep carbonate coverage.
+
+分析 Del Mar 碳酸盐上的群落，让一株来自冷泉的硫氧化菌在有或无硫代硫酸盐的反应器中于文石上形成生物膜，用共聚焦显微镜成像生物膜内的 pH 梯度，并把溶解速率外推到冷泉碳酸盐覆盖面积。
+
+**Finding / 发现**: In reactor experiments, sulfuric acid produced by thiosulfate oxidation raised the aragonite dissolution rate by nearly a factor of 12 compared with CO2 from organic carbon oxidation and by a factor of 7 compared with abiotic dissolution. In biofilms grown with thiosulfate, confocal imaging showed a pH gradient from the mineral surface through the biofilm into the medium. Using mat coverage at seeps and the experimental dissolution rates, the authors estimate an annual geological lability of 3.56% (range 1.38–11.92%) of the methane-derived carbon thought to be sequestered as stable authigenic carbonate, and note considerable uncertainty.
+
+反应器实验中，硫代硫酸盐氧化产生的硫酸使文石溶解速率比有机碳氧化产生 CO2 时提高近 12 倍，比非生物溶解提高 7 倍。 在含硫代硫酸盐条件下形成的生物膜中，共聚焦成像显示 pH 从矿物表面穿过生物膜直至培养基形成梯度。 作者利用冷泉的菌席覆盖率和实验溶解速率估算：每年有 3.56%（范围 1.38—11.92%）被认为以稳定自生碳酸盐形式封存的甲烷源碳在地质上不稳定，并指出该估算不确定性很大。
+
+**Citation limits / 引用边界**: The rates come from one bacterial strain growing on aragonite in reactors and the global estimate is an extrapolation that the authors say carries considerable uncertainty, so it is not a measured seafloor dissolution flux.
+
+速率来自一株细菌在反应器中于文石上生长的结果，全球估算是外推结果，作者自己指出其不确定性很大，因此并非实测的海底溶解通量。
+
+**Discussion use / 讨论用途**: Cite for the experimental result that sulfur oxidation by a seep bacterium speeds aragonite dissolution well above abiotic dissolution, and for the authors' estimate that this could make part of the carbon in seep carbonates geologically labile.
+
+可引用于一株冷泉细菌的硫氧化作用使文石溶解速率显著高于非生物溶解这一实验结果，以及作者关于这可能使冷泉碳酸盐中部分碳在地质上变得不稳定的估算。
+
+Sampling time / 采样时间：Not applicable; a one-time sampling and laboratory experiments. 不适用；一次性采样与实验室实验。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Biofilm reactor experiments".
+
+结果："Biofilm reactor experiments"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8245480/) · `src:fl-sulfur-bacteria-dissolve-seep-carbonates` · Mechanistic precedent / 机制先例
 
 ## Compositional Differences in Dissolved Organic Matter Between Arctic Cold Seeps Versus Non-Seep Sites at the Svalbard Continental Margin and the Barents Sea
 
@@ -5746,6 +5926,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/33203858) · `src:gcs-scotian-hydrocarbon-depth` · Regional comparison / 区域比较
 
+## “ Candidatus Ethanoperedens,” a Thermophilic Genus of Archaea Mediating the Anaerobic Oxidation of Ethane
+
+“Candidatus Ethanoperedens”：介导乙烷厌氧氧化的嗜热古菌新属
+
+Hahn, C. J., Laso-Pérez, R., Vulcano, F., Vaziourakis, K.-M., Stokke, R., Steen, I. H., Teske, A., Boetius, A., Liebeke, M., Amann, R., Knittel, K., & Wegener, G. (2020). “ *Candidatus* ethanoperedens,” a thermophilic genus of *Archaea* mediating the anaerobic oxidation of ethane. *mBio, 11*(2), Article e00600-20. https://doi.org/10.1128/mbio.00600-20
+
+**Study scope / 研究范围**: Hydrocarbon-rich sediments from the Guaymas Basin vent area, Gulf of California, enriched under an ethane headspace, with environmental distribution of the archaeal clade GoM-Arc1 compared across seep and vent settings.
+
+加利福尼亚湾瓜伊马斯盆地喷口区富含烃类的沉积物，在乙烷顶空下富集，并比较古菌分支 GoM-Arc1 在冷泉和热液环境中的分布。
+
+**Design / 研究设计**: Incubated sediment with ethane at 2 atm at 37 °C and 50 °C, followed the microbial composition of the 50 °C culture, characterized the archaea with single-cell genomics and catabolic gene analysis, and surveyed the environmental distribution of the clade.
+
+在 2 个大气压乙烷下于 37 °C 和 50 °C 培养沉积物，追踪 50 °C 培养物的微生物组成，用单细胞基因组学和分解代谢基因分析表征这类古菌，并调查该分支的环境分布。
+
+**Finding / 发现**: In the 50 °C ethane culture the GoM-Arc1 archaeal clade increased from under 0.1% of the original sediment to roughly 35% of all archaea, and the proposed genus Ethanoperedens grows in consortia with the sulfate-reducing partner bacterium Candidatus Desulfofervidus auxilii. Relatives of the GoM-Arc1 archaea have been found in hydrocarbon-rich marine environments including cold seeps and hot vents, such as asphalt seeps in the Gulf of Mexico and the Guaymas Basin, and the authors suggest they are likely the dominant, if not the only, organisms able to oxidize ethane anaerobically on the global seafloor.
+
+在 50 °C 乙烷培养物中，GoM-Arc1 古菌分支由原始沉积物中不足 0.1% 升至约占全部古菌的 35%；所提出的 Ethanoperedens 属与硫酸盐还原伙伴细菌 Candidatus Desulfofervidus auxilii 形成共生聚合体共同生长。 GoM-Arc1 古菌的近缘类群见于富含烃类的海洋环境，包括冷泉和热液喷口，如墨西哥湾的沥青冷泉和瓜伊马斯盆地；作者认为它们很可能是全球海底厌氧氧化乙烷的主要（若非唯一）生物。
+
+**Citation limits / 引用边界**: An enrichment from the Guaymas Basin vent area, not a cold-seep culture; its relevance to seeps rests on GoM-Arc1 relatives found in hydrocarbon-rich seep environments, and the statement that these archaea dominate ethane oxidation on the seafloor is the authors' inference.
+
+来自瓜伊马斯盆地喷口区的富集培养，并非冷泉培养物；其与冷泉的相关性依据的是在富含烃类的冷泉环境中发现的 GoM-Arc1 近缘类群，而这些古菌主导海底乙烷氧化的说法是作者的推断。
+
+**Discussion use / 讨论用途**: Cite for an enrichment of the thermophilic ethane-oxidizing archaeon “Candidatus Ethanoperedens thermophilum”, which grows in consortia with the sulfate-reducing bacterium “Candidatus Desulfofervidus auxilii”.
+
+可引用于嗜热乙烷氧化古菌 “Candidatus Ethanoperedens thermophilum” 的富集培养，它与硫酸盐还原菌 “Candidatus Desulfofervidus auxilii” 形成共生聚合体共同生长。
+
+Sampling time / 采样时间：Sediments collected in December 2016 during R/V Atlantis cruise AT37-06 with the submersible Alvin; enrichment incubations at 37 °C and 50 °C. 沉积物采自 2016 年 12 月 Atlantis 号 AT37-06 航次，用 Alvin 号潜水器取样；富集培养在 37 °C 和 50 °C 下进行。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Microbial composition of the Ethane50 culture"; Fig. 2A; "Taxonomy of…".
+
+结果："Microbial composition of the Ethane50 culture"；图 2A；"Taxonomy of…"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7175092/) · `src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea` · Mechanistic precedent / 机制先例
+
 ## A 160,000-year-old history of tectonically controlled methane seepage in the Arctic
 
 斯托尔峡湾海槽冷泉碳酸盐的渗漏年代学
@@ -5850,6 +6066,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/30834326) · `src:gcs-gom-aom-transcripts` · Regional comparison / 区域比较
 
+## Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea
+
+基于影像的定量比较显示，巴伦支海西南部一处弱烃类渗漏点的大型底栖动物多样性和丰度更高
+
+Sen, A., Chitkara, C., Hong, W.-L., Lepland, A., Cochrane, S., di Primio, R., & Brunstad, H. (2019). Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea. *PeerJ, 7*, Article e7398. https://doi.org/10.7717/peerj.7398
+
+**Study scope / 研究范围**: The Svanefjell seep on the Barents Sea shelf off Hammerfest, northern Norway, at about 380 m depth (72°4′N, 21°48′E), compared with a non-seep background area.
+
+挪威北部哈默菲斯特外海巴伦支海陆架上约 380 米深（72°4′N，21°48′E）的 Svanefjell 冷泉，与非渗漏背景区比较。
+
+**Design / 研究设计**: Video imagery taken about 2 m above the seabed was sampled every five seconds and stitched into georeferenced mosaics of a seep area (mosaic A) and a non-seep background area (mosaic B); animals in each mosaic were counted, and four push cores from the seep were analysed for sulfide and sulfate.
+
+在距海底约 2 米处拍摄的视频每隔 5 秒取一帧，拼接成渗漏区（镶嵌图 A）和非渗漏背景区（镶嵌图 B）的地理配准镶嵌图，并对其中的动物计数；同时对渗漏区的 4 个推杆岩心分析硫化物和硫酸盐。
+
+**Finding / 发现**: The seep mosaic showed cnidarians, sponges, seastars and fish, while the non-seep background mosaic had clearly fewer taxa and fewer individuals overall. Sponges were far more numerous in the seep mosaic (269 individuals) than in the non-seep mosaic (19 individuals). Sulfide was undetectable at the sediment–water interface in all push cores and usually in the first few centimetres; in three cores it was detectable at high micromolar concentrations deeper in the sediment, reaching 176 µM at 16 cm in one core. The authors conclude that this southwestern Barents Sea site hosts both higher megafaunal abundance and more megafaunal taxa than the adjacent non-seep seafloor, so the common view of seeps as high-abundance but low-diversity does not hold in this high-latitude setting.
+
+渗漏区镶嵌图中可见刺胞动物、海绵、海星和鱼类，而非渗漏背景区镶嵌图中的类群和个体数总体上明显更少。 海绵在渗漏区镶嵌图中（269 个个体）远多于非渗漏区镶嵌图（19 个个体）。 所有推杆岩心在沉积物–水界面处均检测不到硫化物，通常在最初几厘米内也检测不到；其中三个岩心在更深处可检出高微摩尔浓度的硫化物，其中一个岩心在 16 厘米处达 176 µM。 作者认为，巴伦支海西南部这一站点的大型底栖动物丰度更高、类群也更多，超过相邻的非渗漏海底；因此，冷泉“高丰度但低多样性”的常见看法在这一高纬度环境中并不成立。
+
+**Citation limits / 引用边界**: One seep mosaic and one background mosaic at a single site in one year, so the comparison is unreplicated; counts cover animals visible in the images and do not capture infauna or small animals.
+
+单一站点、单一年份的一幅渗漏区镶嵌图与一幅背景区镶嵌图，比较没有重复；计数仅涵盖影像中可见的动物，不包括内栖动物和小型动物。
+
+**Discussion use / 讨论用途**: Cite for an Arctic shelf example in which a weakly seeping site had more megafaunal taxa and individuals than the adjacent non-seep seafloor, and for sulfide that was undetectable at the sediment–water interface.
+
+可引用于北极陆架上一个弱渗漏点的大型底栖动物类群和个体数多于相邻非渗漏海底的实例，以及沉积物–水界面处检测不到硫化物这一观测。
+
+Sampling time / 采样时间：Seafloor mosaicking surveys in 2018. 2018 年的海底影像镶嵌调查。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results (first paragraphs; Figs. 2–3, Table 1).
+
+结果（开头段落；图 2—3，表 1）。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6689391/) · `src:fl-svanefjell-barents-sea-seep-megafauna-imaging` · Regional comparison / 区域比较
+
 ## Metabolic potential of uncultured bacteria and archaea associated with petroleum seepage in deep-sea sediments
 
 东墨西哥湾石油冷泉的未培养微生物代谢潜力
@@ -5917,6 +6169,78 @@ Evidence locator / 证据位置：Crossref abstract: Barents pingo biofilms domi
 Crossref 摘要：巴伦支海丘体生物膜由 ANME-1 占优。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41598-019-46209-5) · `src:gcs-barents-anme1-biofilms` · Regional comparison / 区域比较
+
+## Molecular characterization of Bathymodiolus mussels and gill symbionts associated with chemosynthetic habitats from the U.S. Atlantic margin
+
+美国大西洋边缘化能合成生境中深海偏顶蛤及其鳃共生菌的分子特征
+
+Coykendall, D. K., Cornman, R. S., Prouty, N. G., Brooke, S., Demopoulos, A. W. J., & Morrison, C. L. (2019). Molecular characterization of *Bathymodiolus mussels* and gill symbionts associated with chemosynthetic habitats from the u.s. Atlantic margin. *PLOS ONE, 14*(3), Article e0211616. https://doi.org/10.1371/journal.pone.0211616
+
+**Study scope / 研究范围**: Bathymodiolin mussels from methane seeps near Baltimore Canyon and Norfolk Canyon (and a third mid-Atlantic seep site) off the northeastern United States, analysed alongside sequences from Gulf of Mexico and other Atlantic bathymodiolins.
+
+采自美国东北部外海巴尔的摩峡谷和诺福克峡谷附近（以及第三个中大西洋冷泉站点）甲烷冷泉的深海偏顶蛤类贻贝，并与墨西哥湾及其他大西洋深海偏顶蛤的序列一并分析。
+
+**Design / 研究设计**: Identified host species with mitochondrial genes and profiled gill symbionts with 16S metabarcode libraries from several primer sets, then placed the symbiont sequences in phylogenetic trees.
+
+用线粒体基因鉴定宿主物种，用多套引物的 16S 元条形码文库分析鳃共生菌，并把共生菌序列放入系统发育树。
+
+**Finding / 发现**: Most mussels from the mid-Atlantic seeps were Bathymodiolus childressi; molecular data also showed a single individual likely conspecific with B. mauritanicus / B. sp. B BAP at Baltimore Canyon and a single B. heckerae at Norfolk Canyon. The B. heckerae, found at 1,494 m, extends the species' known depth range, and the authors report the first co-occurrence of B. childressi with its sister species. A dominant gammaproteobacterial methanotroph was present in all ten mid-Atlantic seep mussels analysed (nine B. childressi and one B. cf. mauritanicus), and two phylotypes of Campylobacterota co-occurred in four of the ten. One Campylobacterota phylotype fell in the same clade as those from Gulf of Mexico B. childressi, and the other belonged to a clade shared by sulfur-oxidizing Campylobacterota; the authors interpret this as evidence that B. childressi uses sulfur through thiotrophic epibionts.
+
+中大西洋冷泉的贻贝大多是 Bathymodiolus childressi；分子数据还显示巴尔的摩峡谷有一个个体可能与 B. mauritanicus / B. sp. B BAP 同种，诺福克峡谷有一个 B. heckerae。该 B. heckerae 采自 1,494 米，扩展了该物种已知的深度范围；作者还报告了 B. childressi 与其姊妹种的首次共同出现。 在分析的 10 只中大西洋冷泉贻贝（9 只 B. childressi 和 1 只 B. cf. mauritanicus）中，全部含有占优势的γ-变形菌甲烷氧化菌，其中 4 只还同时含有两个 Campylobacterota 系统型。 一个 Campylobacterota 系统型与墨西哥湾 B. childressi 中的同属一支，另一个属于含硫氧化 Campylobacterota 的分支；作者据此认为 B. childressi 通过硫营养型附着菌利用硫。
+
+**Citation limits / 引用边界**: Ten mussels were analysed for symbionts, so the share of mussels with Campylobacterota rests on a small sample; the sequence data show which symbionts are present but not what each contributes to host nutrition.
+
+共分析了 10 只贻贝的共生菌，因此含 Campylobacterota 的贻贝比例基于小样本；序列数据只表明存在哪些共生菌，不能说明各自对宿主营养的贡献。
+
+**Discussion use / 讨论用途**: Cite for the first co-occurrence of Bathymodiolus childressi with its sister species on the Atlantic margin, and for thiotrophic Campylobacterota found alongside the methanotroph in B. childressi gills.
+
+可引用于大西洋边缘首次记录到 Bathymodiolus childressi 与其姊妹种共同出现，以及 B. childressi 鳃中除甲烷氧化菌外还有硫营养型 Campylobacterota。
+
+Sampling time / 采样时间：Mussels were collected in 2012, 2013 and 2017. 贻贝于 2012 年、2013 年和 2017 年采集。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results: "Presence of three…" (host identification).
+
+结果："Presence of three…"（宿主鉴定）。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417655/) · `src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts` · Regional comparison / 区域比较
+
+## Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the Tuscan archipelago (Italy)
+
+第勒尼安海非生物成因甲烷冷泉中的甲烷厌氧氧化诱导碳酸盐沉淀
+
+Meister, P., Wiedling, J., Lott, C., Bach, W., Kuhfuß, H., Wegener, G., Böttcher, M. E., Deusner, C., Lichtschlag, A., Bernasconi, S. M., & Weber, M. (2018). Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the tuscan archipelago (italy). *PLOS ONE, 13*(12), Article e0207305. https://doi.org/10.1371/journal.pone.0207305
+
+**Study scope / 研究范围**: Gas seeps of the Tuscan Archipelago in the Tyrrhenian Sea: the Pomonte seeps off western Elba, seeps near Pianosa and the islet Scoglio d'Africa about 40 km south of Elba, with sediment, porewater and gas samples.
+
+第勒尼安海托斯卡纳群岛的气体渗漏：厄尔巴岛西侧的波蒙泰冷泉、皮亚诺萨岛附近的冷泉，以及厄尔巴岛以南约 40 公里的 Scoglio d'Africa 小岛，采集沉积物、孔隙水和气体样品。
+
+**Design / 研究设计**: Mapped seep occurrence, analysed sediment composition, porewater sulphate, chloride and sulphide, and gas isotopes, and ran sediment incubations with 35S and 14C tracers to measure methane oxidation and sulphate reduction rates.
+
+绘制冷泉分布，分析沉积物组成、孔隙水硫酸盐、氯化物和硫化物及气体同位素，并用 35S 和 14C 示踪剂做沉积物培养，测定甲烷氧化和硫酸盐还原速率。
+
+**Finding / 发现**: Methane at Pomonte has a carbon isotope composition (δ13C of about −18‰) much less negative than typical methane at sediment-derived hydrocarbon seeps, and the authors conclude that the gas seeps are likely due to abiotic processes in a fluid–rock system. Sediment incubations showed high anaerobic methane oxidation rates at emission spot 1, with a maximum of 39 µmol per litre per day in the porewater at 40 cm depth, similar whether measured with 35S or 14C tracers, whereas organoclastic sulphate reduction without added methane was very low (maximum 2.5 ± 3.8 µmol per litre per day).
+
+波蒙泰甲烷的碳同位素组成（δ13C 约 −18‰）远不如沉积物来源烃类冷泉的典型甲烷偏负，作者认为这些气体渗漏很可能源于流体—岩石体系中的非生物过程。 沉积物培养显示 1 号排气点的厌氧甲烷氧化速率很高，孔隙水中 40 厘米深处最大为每天每升 39 微摩尔，用 35S 或 14C 示踪剂测得结果相近；而未添加甲烷时的有机碎屑硫酸盐还原速率很低（最大每天每升 2.5 ± 3.8 微摩尔）。
+
+**Citation limits / 引用边界**: A few emission spots in shallow water, with rates measured in sediment incubations and not in situ, so they show the potential of seep sediments rather than fluxes; the abiotic origin is inferred from gas isotopes and geological setting and is not directly demonstrated.
+
+仅浅水中少数排气点，速率在沉积物培养而非原位测得，因此反映的是冷泉沉积物的潜力而非通量；非生物成因由气体同位素和地质背景推断，并未直接证明。
+
+**Discussion use / 讨论用途**: Cite for shallow-water Mediterranean seeps whose methane is attributed to abiotic processes in a fluid–rock system, and for high rates of anaerobic methane oxidation in their sediments.
+
+可引用于甲烷被归因于流体—岩石体系非生物过程的地中海浅水冷泉，以及其沉积物中较高的厌氧甲烷氧化速率。
+
+Sampling time / 采样时间：The Pomonte seep area was investigated by SCUBA diving from 2008 to 2011 and in 2015. 波蒙泰冷泉区在 2008—2011 年和 2015 年由水肺潜水调查。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-17.
+
+Evidence locator / 证据位置：Results and discussion: "Abiotic methane seepage at Pomonte".
+
+结果与讨论："Abiotic methane seepage at Pomonte"。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6300204/) · `src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate` · Regional comparison / 区域比较
 
 ## Anaerobic methanotrophic communities thrive in deep submarine permafrost
 

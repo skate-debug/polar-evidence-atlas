@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -2741,13 +2741,28 @@
     {
       "doi": "10.1038/s41396-021-00903-3",
       "candidate_id": "global-seep-candidate:10-1038-s41396-021-00903-3",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-sulfur-bacteria-dissolve-seep-carbonates",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8245480/",
+      "locator": "Results: \"Biofilm reactor experiments\".",
+      "reason": "Cite for the experimental result that sulfur oxidation by a seep bacterium speeds aragonite dissolution well above abiotic dissolution, and for the authors' estimate that this could make part of the carbon in seep carbonates geologically labile.",
+      "reason_zh": "可引用于一株冷泉细菌的硫氧化作用使文石溶解速率显著高于非生物溶解这一实验结果，以及作者关于这可能使冷泉碳酸盐中部分碳在地质上变得不稳定的估算。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1038/s41396-021-00918-w",
@@ -4505,13 +4520,28 @@
     {
       "doi": "10.1093/gpbjnl/qzad006",
       "candidate_id": "global-seep-candidate:10-1093-gpbjnl-qzad006",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-global-cold-seep-metagenome-database",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12016038/",
+      "locator": "Results: \"Construction of CSMD\" and \"Overview of microbiome composition in cold…\"; Discussion.",
+      "reason": "Cite for the scale of the Cold Seep Metagenome Database (3,175 genomes, 1,895 species-level clusters), the marker genes of anaerobic methane oxidation in 30 clusters, and the biosynthetic potential of cold-seep genomes.",
+      "reason_zh": "可引用于冷泉宏基因组数据库的规模（3,175 个基因组、1,895 个种水平聚类）、30 个聚类中含有厌氧甲烷氧化标记基因，以及冷泉基因组的生物合成潜力。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "community"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1093/ismeco/ycaf058",
@@ -4668,13 +4698,28 @@
     {
       "doi": "10.1093/molbev/msab203",
       "candidate_id": "global-seep-candidate:10-1093-molbev-msab203",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-paraescarpia-echinospica-tubeworm-genome",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8476170/",
+      "locator": "Results: \"Genome Assembly\".",
+      "reason": "Cite for the first chromosome-scale genome of this seep tubeworm and for gene-copy expansions in globin, hemerythrin and chitin synthase families.",
+      "reason_zh": "可引用于这种冷泉管栖蠕虫的首个染色体水平基因组，以及珠蛋白、hemerythrin 和几丁质合成酶基因家族的拷贝数扩增。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1093/nargab/lqaf061",
@@ -5735,13 +5780,28 @@
     {
       "doi": "10.1126/sciadv.adl2281",
       "candidate_id": "global-seep-candidate:10-1126-sciadv-adl2281",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cold-seep-biosynthetic-gene-clusters-natural-products",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11051675/",
+      "locator": "Results: \"Cold seep microbiomes harbor diverse and unique BGCs\" (Fig. 2, table S3).",
+      "reason": "Cite for the scale of the secondary-metabolite potential in cold-seep genomes and for evidence that core biosynthetic genes of these clusters are expressed in sediments by many phyla.",
+      "reason_zh": "可引用于冷泉基因组中次级代谢潜力的规模，以及这些基因簇的核心生物合成基因在沉积物中由许多门表达的证据。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "cultivation"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1126/sciadv.adw4289",
@@ -6069,13 +6129,29 @@
     {
       "doi": "10.1128/mbio.00600-20",
       "candidate_id": "global-seep-candidate:10-1128-mbio-00600-20",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-ethanoperedens-thermophilic-ethane-oxidizing-archaea",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7175092/",
+      "locator": "Results: \"Microbial composition of the Ethane50 culture\"; Fig. 2A; \"Taxonomy of…\".",
+      "reason": "Cite for an enrichment of the thermophilic ethane-oxidizing archaeon “Candidatus Ethanoperedens thermophilum”, which grows in consortia with the sulfate-reducing bacterium “Candidatus Desulfofervidus auxilii”.",
+      "reason_zh": "可引用于嗜热乙烷氧化古菌 “Candidatus Ethanoperedens thermophilum” 的富集培养，它与硫酸盐还原菌 “Candidatus Desulfofervidus auxilii” 形成共生聚合体共同生长。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "cultivation",
+        "genomes",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1128/mbio.00992-24",
@@ -7044,13 +7120,30 @@
     {
       "doi": "10.1371/journal.pone.0207305",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0207305",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-tyrrhenian-abiotic-methane-seeps-aom-carbonate",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300204/",
+      "locator": "Results and discussion: \"Abiotic methane seepage at Pomonte\".",
+      "reason": "Cite for shallow-water Mediterranean seeps whose methane is attributed to abiotic processes in a fluid–rock system, and for high rates of anaerobic methane oxidation in their sediments.",
+      "reason_zh": "可引用于甲烷被归因于流体—岩石体系非生物过程的地中海浅水冷泉，以及其沉积物中较高的厌氧甲烷氧化速率。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1371/journal.pone.0209273",
@@ -7081,13 +7174,28 @@
     {
       "doi": "10.1371/journal.pone.0211616",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0211616",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6417655/",
+      "locator": "Results: \"Presence of three…\" (host identification).",
+      "reason": "Cite for the first co-occurrence of Bathymodiolus childressi with its sister species on the Atlantic margin, and for thiotrophic Campylobacterota found alongside the methanotroph in B. childressi gills.",
+      "reason_zh": "可引用于大西洋边缘首次记录到 Bathymodiolus childressi 与其姊妹种共同出现，以及 B. childressi 鳃中除甲烷氧化菌外还有硫营养型 Campylobacterota。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1371/journal.pone.0212433",
@@ -7141,13 +7249,28 @@
     {
       "doi": "10.1371/journal.pone.0271635",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0271635",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-costa-rica-seep-wood-bone-carbonate-colonization",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299329/",
+      "locator": "Results (faunal density by substrate and site).",
+      "reason": "Cite for the much lower animal densities on wood and bone than on carbonate rock at active seep sites after 7.4 years, and for organic-fall-like communities on wood and bone at transition sites.",
+      "reason_zh": "可引用于 7.4 年后活跃冷泉站位木头和骨头上的动物密度远低于碳酸盐岩，以及过渡区木头和骨头上出现类似有机物沉落的群落。",
+      "compartments": [
+        "organic-substrate",
+        "carbonate"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "costa-rica"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1371/journal.pone.0297961",
@@ -9485,13 +9608,29 @@
     {
       "doi": "10.7717/peerj.7398",
       "candidate_id": "global-seep-candidate:10-7717-peerj-7398",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-svanefjell-barents-sea-seep-megafauna-imaging",
+      "status": "curated",
+      "reviewed_at": "2026-12-17",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689391/",
+      "locator": "Results (first paragraphs; Figs. 2–3, Table 1).",
+      "reason": "Cite for an Arctic shelf example in which a weakly seeping site had more megafaunal taxa and individuals than the adjacent non-seep seafloor, and for sulfide that was undetectable at the sediment–water interface.",
+      "reason_zh": "可引用于北极陆架上一个弱渗漏点的大型底栖动物类群和个体数多于相邻非渗漏海底的实例，以及沉积物–水界面处检测不到硫化物这一观测。",
+      "compartments": [
+        "interface",
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.7717/peerj.9018",

@@ -1,0 +1,3293 @@
+{
+  "reviewed_at": "2026-12-17",
+  "papers": [
+    {
+      "doi": "10.1186/s12864-015-1220-2",
+      "slug": "antarctic-arthrobacter-comparative-genomics",
+      "title_zh": "南极土壤节杆菌（Arthrobacter）生态的基因组与表型研究",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:q-pcr",
+        "method:isolate-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:cold-adaptation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4326396/",
+      "type": [
+        "Comparative genomics of isolates with a qPCR soil survey",
+        "分离株比较基因组学，辅以土壤 qPCR 调查"
+      ],
+      "scope": [
+        "Seven Antarctic Arthrobacter isolates from Ross Sea Region soils compared with seven temperate Arthrobacter genomes, plus qPCR of Actinobacteria and Arthrobacter in soils from two depths at four Ross Sea Region locations.",
+        "来自罗斯海区域土壤的 7 株南极节杆菌分离株与 7 个温带节杆菌基因组的比较，并对罗斯海区域 4 个地点两个深度土壤中的放线菌门和节杆菌做 qPCR。"
+      ],
+      "time": [
+        "Not applicable; a one-time sampling and comparative analysis.",
+        "不适用；一次性采样和比较分析。"
+      ],
+      "design": [
+        "Quantified Actinobacteria and Arthrobacter in soils by qPCR, chose seven isolates that represent Arthrobacter diversity in the soils for whole-genome sequencing, and compared their genomes and growth traits with temperate relatives.",
+        "用 qPCR 定量土壤中的放线菌门和节杆菌，选择 7 株代表土壤中节杆菌多样性的分离株做全基因组测序，并把其基因组和生长特征与温带近缘种比较。"
+      ],
+      "use": [
+        "Cite for genomic features shared by Antarctic Arthrobacter isolates with other cold-adapted bacteria and for their narrower salinity tolerance than temperate relatives.",
+        "可引用于南极节杆菌分离株与其他冷适应细菌共有的基因组特征，以及其盐度耐受范围窄于温带近缘种这一结果。"
+      ],
+      "limit": [
+        "The seven genomes are drafts that are 78–98% complete, so the apparent absence of a gene must be read with caution, and the traits come from cultured isolates rather than in situ activity.",
+        "7 个基因组为草图，完整度为 78%—98%，因此某基因看似缺失时须谨慎解读；这些特征来自培养分离株，而不是原位活性。"
+      ],
+      "findings": [
+        {
+          "id": "arthrobacter-up-to-4-percent-actinobacteria-10-40",
+          "object": "habitat:polar-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Actinobacteria made up roughly 10–40% of the bacterial community at all soil locations, and Arthrobacter made up up to 4%.",
+            "放线菌门约占所有土壤地点细菌群落的 10%—40%，节杆菌最高占 4%。"
+          ],
+          "basis": [
+            "qPCR of taxon-specific markers relative to total bacteria.",
+            "以类群特异性标记基因的 qPCR 相对总细菌定量。"
+          ],
+          "locator": [
+            "Results: \"Abundance and diversity of Arthrobacter…\".",
+            "结果：\"Abundance and diversity of Arthrobacter…\"。"
+          ]
+        },
+        {
+          "id": "psychrophile-like-genomic-features",
+          "object": "process:cold-adaptation",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "Genomes of all seven Antarctic Arthrobacter isolates contained features also seen in psychrophilic and psychrotolerant bacteria and archaea: genes for sigma factors, reactive oxygen species detoxification, osmoprotection, the cold shock response and a carotenoid biosynthesis pathway.",
+            "7 株南极节杆菌分离株的基因组都含有在嗜冷和耐冷细菌与古菌中也可见的特征：σ 因子基因、活性氧解毒、渗透保护系统、冷激反应和类胡萝卜素合成途径相关基因。"
+          ],
+          "basis": [
+            "Comparative genomics of seven Antarctic and seven temperate Arthrobacter genomes.",
+            "7 个南极节杆菌与 7 个温带节杆菌基因组的比较基因组学。"
+          ],
+          "locator": [
+            "Conclusions.",
+            "结论。"
+          ]
+        },
+        {
+          "id": "narrower-salinity-tolerance-than-temperate-relatives",
+          "object": "habitat:polar-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Antarctic Arthrobacter isolates showed a significantly narrower salinity tolerance range than temperate Arthrobacter species (P < 0.01), and the two groups formed separate clusters in an ordination of tolerance patterns.",
+            "南极节杆菌分离株的盐度耐受范围显著窄于温带节杆菌（P < 0.01），在耐受模式的排序图中两组分成不同的簇。"
+          ],
+          "basis": [
+            "Growth tests across salinity gradients compared with temperate species.",
+            "在盐度梯度下的生长试验，并与温带物种比较。"
+          ],
+          "locator": [
+            "Results: \"Salinity tolerance patterns\".",
+            "结果：\"Salinity tolerance patterns\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41561-020-0616-z",
+      "slug": "antarctic-ice-shelf-meltwater-interannual-variability",
+      "title_zh": "南极冰架向南大洋输入融水的年际变化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica",
+        "region:amundsen-sea"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7500482/",
+      "type": [
+        "Satellite altimetry reconstruction of basal melt",
+        "卫星测高重建的底部融化"
+      ],
+      "scope": [
+        "All Antarctic ice shelves, with regional examples including the Ross, Filchner–Ronne and Amundsen Sea ice shelves.",
+        "南极所有冰架，区域实例包括罗斯冰架、菲尔希纳—龙尼冰架和阿蒙森海冰架。"
+      ],
+      "time": [
+        "Time series from 1994 to 2018.",
+        "1994—2018 年的时间序列。"
+      ],
+      "design": [
+        "Derived ice-shelf height changes from merged satellite altimeter records, followed them in a Lagrangian frame, and converted thickness change to basal melt rates after removing surface mass balance and steady-state effects.",
+        "由合并的卫星测高记录得到冰架高度变化，在拉格朗日框架中追踪，并在扣除表面物质平衡和稳态效应后把厚度变化换算成底部融化速率。"
+      ],
+      "use": [
+        "Cite for continent-wide ice-shelf meltwater fluxes in 1994–2018 and for their rise to 2009 followed by a decline to 2018.",
+        "可引用于 1994—2018 年全南极冰架的融水通量，以及其升至 2009 年后又降至 2018 年的变化。"
+      ],
+      "limit": [
+        "Melt rates are inferred from height changes with stated uncertainties (95% confidence), so individual shelf-year values are less certain than the continent-wide total.",
+        "融化速率是从高度变化推断的，并给出了不确定度（95% 置信区间），因此单个冰架在某一年的数值比全大陆总量更不确定。"
+      ],
+      "findings": [
+        {
+          "id": "net-loss-3960-gt-and-mean-meltwater-1260-gt-per-year",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The net mass loss from all Antarctic ice shelves from 1994 to 2018 was 3,960 ± 1,100 Gt, and the mean meltwater flux was 1,260 ± 150 Gt per year, which is 160 ± 150 Gt per year above the steady-state rate of 1,100 ± 60 Gt per year.",
+            "1994 至 2018 年南极所有冰架的净质量损失为 3,960 ± 1,100 Gt，平均融水通量为每年 1,260 ± 150 Gt，比每年 1,100 ± 60 Gt 的稳态速率高出每年 160 ± 150 Gt。"
+          ],
+          "basis": [
+            "Area-integrated basal melt from altimetry-derived thickness change.",
+            "由测高得到的厚度变化推算的面积积分底部融化。"
+          ],
+          "locator": [
+            "Results: \"Variations in ice shelf melt rates\" (Fig. 3).",
+            "结果：\"Variations in ice shelf melt rates\"（图 3）。"
+          ]
+        },
+        {
+          "id": "meltwater-flux-rose-to-2009-then-fell",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "shifts_to",
+          "evidence": "reported",
+          "statement": [
+            "Meltwater flux rose by 480 ± 210 Gt per year from 1,090 ± 150 Gt per year in 1994 to 1,570 ± 140 Gt per year in 2009, then fell by 410 ± 210 Gt per year to 1,160 ± 150 Gt per year in 2018.",
+            "融水通量从 1994 年的每年 1,090 ± 150 Gt 增加 480 ± 210 Gt 至 2009 年的每年 1,570 ± 140 Gt，随后减少 410 ± 210 Gt 至 2018 年的每年 1,160 ± 150 Gt。"
+          ],
+          "basis": [
+            "Time series of total meltwater flux.",
+            "总融水通量的时间序列。"
+          ],
+          "locator": [
+            "Results: \"Variations in ice shelf melt rates\" (Fig. 3b).",
+            "结果：\"Variations in ice shelf melt rates\"（图 3b）。"
+          ]
+        },
+        {
+          "id": "amundsen-sea-shelves-highest-melt-in-late-2000s",
+          "object": "region:amundsen-sea",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Melt rates of the Amundsen Sea ice shelves varied substantially, with the highest sustained rates in the late 2000s.",
+            "阿蒙森海冰架的融化速率变化显著，持续最高的速率出现在 2000 年代后期。"
+          ],
+          "basis": [
+            "Regional melt-rate time series.",
+            "区域融化速率时间序列。"
+          ],
+          "locator": [
+            "Results: \"Variations in ice shelf melt rates\" (Fig. 4e).",
+            "结果：\"Variations in ice shelf melt rates\"（图 4e）。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00300-022-03039-y",
+      "slug": "antarctic-peninsula-krill-density-summer-winter-models",
+      "title_zh": "估算南极半岛北部夏季和冬季南极磷虾（Euphausia superba）的平均分布",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula",
+        "region:bransfield-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [],
+      "taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9165435/",
+      "type": [
+        "Acoustic survey data with environmental habitat models",
+        "声学调查数据与环境栖息地模型"
+      ],
+      "scope": [
+        "The South Shetland Islands and northern Antarctic Peninsula region, using annual ship-based acoustic surveys of krill density.",
+        "南设得兰群岛和南极半岛北部，利用每年的船载磷虾密度声学调查。"
+      ],
+      "time": [
+        "Austral summer (January–March) surveys from 1999 to 2011 and winter (August–September) surveys from 2012 to 2016.",
+        "1999—2011 年南半球夏季（1—3 月）和 2012—2016 年冬季（8—9 月）的调查。"
+      ],
+      "design": [
+        "Gridded acoustic krill density at 4 km, related it to environmental covariates with separate summer and winter models, and predicted the average distribution in each season.",
+        "把声学磷虾密度按 4 公里网格化，用分别针对夏季和冬季的模型与环境协变量关联，并预测各季节的平均分布。"
+      ],
+      "use": [
+        "Cite for the environmental variables that best describe krill density in summer and in winter around the northern Antarctic Peninsula, and for a modelled winter concentration in the Bransfield Strait.",
+        "可引用于描述南极半岛北部夏季和冬季磷虾密度的最佳环境变量，以及模型预测的冬季磷虾在布兰斯菲尔德海峡的集中。"
+      ],
+      "limit": [
+        "The models give a temporal average pattern and ignore interannual variability, winter data are from fewer years, and the authors say the predictions must be validated with new observations, especially in winter and in unsurveyed areas.",
+        "模型给出的是时间平均格局，没有考虑年际变化，冬季数据的年份更少；作者指出预测必须用新观测验证，尤其是在冬季和未调查的区域。"
+      ],
+      "findings": [
+        {
+          "id": "summer-model-salinity-shelf-break-sst-chlorophyll",
+          "object": "taxon:antarctic-krill",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The final summer model for krill density included salinity, distance to the shelf break, sea surface temperature and chlorophyll-a, predicting higher density where salinity and sea surface temperature were higher, in shelf waters near the shelf break, and at moderate chlorophyll-a.",
+            "夏季磷虾密度的最终模型包含盐度、到陆架坡折的距离、海表温度和叶绿素 a，预测在盐度和海表温度较高、陆架坡折附近的陆架水域以及叶绿素 a 适中的区域磷虾密度较高。"
+          ],
+          "basis": [
+            "Model selection on gridded acoustic densities with environmental covariates.",
+            "对网格化声学密度与环境协变量做模型选择。"
+          ],
+          "locator": [
+            "Results: Summer.",
+            "结果：夏季。"
+          ]
+        },
+        {
+          "id": "winter-model-depth-sea-level-ice-current",
+          "object": "driver:sea-ice-cover",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The final winter model included depth, sea-level anomaly, sea-ice concentration and current speed, predicting higher krill density with low sea-ice concentration, medium sea-level anomaly and moderate or high water velocity.",
+            "冬季最终模型包含水深、海平面异常、海冰密集度和流速，预测在海冰密集度低、海平面异常适中以及流速中等或较高时磷虾密度较高。"
+          ],
+          "basis": [
+            "Model selection on gridded acoustic densities with environmental covariates.",
+            "对网格化声学密度与环境协变量做模型选择。"
+          ],
+          "locator": [
+            "Results: Winter.",
+            "结果：冬季。"
+          ]
+        },
+        {
+          "id": "winter-concentration-in-bransfield-supports-migration",
+          "object": "region:bransfield-strait",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "The models support the seasonal krill migration hypothesis, because the predicted distribution of krill becomes more concentrated in the Bransfield Strait during winter.",
+            "模型支持磷虾季节性迁移的假说，因为预测的磷虾分布在冬季更集中于布兰斯菲尔德海峡。"
+          ],
+          "basis": [
+            "Authors' comparison of the summer and winter predicted distributions.",
+            "作者对夏季和冬季预测分布的比较。"
+          ],
+          "locator": [
+            "Discussion: \"Seasonal comparison\".",
+            "讨论：\"Seasonal comparison\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.1906556116",
+      "slug": "antarctic-sea-ice-40-year-record",
+      "title_zh": "40 年记录显示南极海冰先逐渐增加、随后以远超北极的速率减少",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6642375/",
+      "type": [
+        "Satellite passive-microwave sea-ice record",
+        "卫星被动微波海冰记录"
+      ],
+      "scope": [
+        "Antarctic sea ice extent for the whole Southern Ocean and its five sectors, from 1979 to 2018.",
+        "整个南大洋及其五个扇区的南极海冰范围，时间为 1979—2018 年。"
+      ],
+      "time": [
+        "A 40-year record, 1979–2018.",
+        "40 年记录，1979—2018 年。"
+      ],
+      "design": [
+        "Summed the area of every satellite pixel with sea ice concentration of at least 15%, and analysed monthly deviations and yearly averages for trends in each region and month.",
+        "把海冰密集度不低于 15% 的所有卫星像元面积相加，并分析各区域和各月份的月偏差与年平均的趋势。"
+      ],
+      "use": [
+        "Cite for the record-high 2014 and record-low 2017 Antarctic sea ice extents and for the rate of the 2014–2017 decline compared with any other four-year period.",
+        "可引用于 2014 年创纪录高值和 2017 年创纪录低值的南极海冰范围，以及 2014—2017 年下降速率与其他任何四年期的比较。"
+      ],
+      "limit": [
+        "The record starts in 1978 and passive-microwave data give extent, not ice thickness or volume, so the trends describe ice cover only and the authors say the post-2014 decline may not be a long-term reversal.",
+        "记录始于 1978 年，被动微波数据给出的是范围，而不是冰厚或冰量，因此趋势只描述海冰覆盖；作者也指出 2014 年后的下降不一定是长期趋势的逆转。"
+      ],
+      "findings": [
+        {
+          "id": "record-high-2014-record-low-2017",
+          "object": "habitat:sea-ice",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Yearly average Southern Ocean sea ice extent rose to a record high of 12.8 × 10^6 km² in 2014 and then fell over the next three years, giving a record low monthly average of 2.29 × 10^6 km² in February 2017 and a record low yearly average of 10.75 × 10^6 km² in 2017.",
+            "南大洋年平均海冰范围在 2014 年升至创纪录的 12.8 × 10^6 km²，其后三年下降，2017 年 2 月月平均降至创纪录的 2.29 × 10^6 km²，2017 年年平均降至创纪录的 10.75 × 10^6 km²。"
+          ],
+          "basis": [
+            "Yearly averages and monthly deviations of satellite-derived extent.",
+            "卫星海冰范围的年平均和月偏差。"
+          ],
+          "locator": [
+            "Results: \"Full Southern Ocean\".",
+            "结果：\"Full Southern Ocean\"。"
+          ]
+        },
+        {
+          "id": "decline-729000-km2-per-year-exceeds-any-4-year-period",
+          "object": "habitat:sea-ice",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The decline in yearly average Antarctic sea ice extent from 2014 to 2017 had a linear least-squares rate of −729,000 km² per year, well exceeding the rate of change for either hemisphere in any other four-year period of the 1979–2018 record.",
+            "2014 至 2017 年南极年平均海冰范围的下降，线性最小二乘速率为每年 −729,000 km²，远超 1979—2018 年记录中任何其他四年期两个半球的变化速率。"
+          ],
+          "basis": [
+            "Linear least-squares fit to yearly averages.",
+            "对年平均值做线性最小二乘拟合。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        },
+        {
+          "id": "positive-40-year-trends-in-all-12-months",
+          "object": "habitat:sea-ice",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "For the Southern Ocean as a whole, the 40-year trends in sea ice extent remain positive in all 12 months (November's is close to zero and not significant), yet every 40-year monthly trend is far below the trend for the 1979–2014 period.",
+            "就整个南大洋而言，40 年海冰范围趋势在 12 个月里都为正（11 月接近零且不显著），但每个月的 40 年趋势都远低于 1979—2014 年期间的趋势。"
+          ],
+          "basis": [
+            "Monthly linear trends over 1979–2018 compared with 1979–2014.",
+            "1979—2018 年各月线性趋势与 1979—2014 年趋势的比较。"
+          ],
+          "locator": [
+            "Results: \"Trends by Month\".",
+            "结果：\"Trends by Month\"。"
+          ]
+        },
+        {
+          "id": "post-2014-decline-not-proof-of-reversal",
+          "object": "habitat:sea-ice",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "The authors caution that the decreases since 2014 are no assurance the overall positive trend has reversed, because the Southern Ocean and four of five sectors each had earlier periods since 1999 of three or more straight years of decrease followed by rebound.",
+            "作者提醒，2014 年以来的下降并不能保证总体上升趋势已经逆转，因为自 1999 年以来，南大洋及五个扇区中的四个都出现过连续三年或更长时间下降之后又反弹的时期。"
+          ],
+          "basis": [
+            "Authors' interpretation of earlier decrease-and-rebound periods.",
+            "作者对此前下降—反弹时期的解释。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-018-07954-9",
+      "slug": "arctic-amplification-sea-ice-loss-co2",
+      "title_zh": "增加的 CO2 下，北极放大由海冰损失引起",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model",
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328634/",
+      "type": [
+        "Multi-model analysis with fixed-sea-ice experiment",
+        "多模式分析与固定海冰实验"
+      ],
+      "scope": [
+        "Arctic warming (Arctic amplification, AA) and sea-ice loss in CMIP5 simulations of the 21st to 23rd centuries and in multi-century CESM1 experiments.",
+        "CMIP5 模拟的 21 至 23 世纪以及 CESM1 多世纪试验中的北极增暖（北极放大，AA）与海冰损失。"
+      ],
+      "time": [
+        "Historical analysis plus simulations covering CO2 from 284.7 to 2,950 ppm.",
+        "历史分析，加上覆盖 CO2 从 284.7 到 2,950 ppm 的模拟。"
+      ],
+      "design": [
+        "Compared the seasonality of Arctic warming and sea-ice loss across CMIP5 models, and ran two CESM1 simulations with 1%-per-year CO2 increase, one with active sea ice and one with Arctic sea-ice cover fixed in the surface-flux calculation, so that their difference isolates the effect of sea-ice loss.",
+        "比较 CMIP5 模式中北极增暖和海冰损失的季节性，并运行两个每年 CO2 增加 1% 的 CESM1 模拟：一个海冰正常演变，一个在计算地表通量时固定北极海冰，两者之差即海冰损失的作用。"
+      ],
+      "use": [
+        "Cite for the model evidence that large Arctic amplification needs sea-ice loss and occurs mainly in the cold season.",
+        "可引用于大幅北极放大需要海冰损失且主要出现在冷季的模式证据。"
+      ],
+      "limit": [
+        "The conclusion rests on climate models, including a fixed-ice experiment that is a model construct, and the 23rd-century climate is much warmer than today's, so the results may not carry over unchanged to the real Arctic.",
+        "结论依赖气候模式，其中固定海冰试验是模式构造；23 世纪气候比现在暖得多，因此结果未必原样适用于真实北极。"
+      ],
+      "findings": [
+        {
+          "id": "sea-ice-loss-june-january-but-amplification-october-april",
+          "object": "habitat:sea-ice",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "In CMIP5 simulations for the 21st century, large sea-ice loss (more than 20% of the Arctic area) occurs from June to January, but large Arctic amplification exists only from October to April, peaking in November–December.",
+            "在 CMIP5 对 21 世纪的模拟中，大幅海冰损失（超过北极面积的 20%）出现在 6 月至次年 1 月，但大幅北极放大仅出现在 10 月至次年 4 月，11—12 月达到峰值。"
+          ],
+          "basis": [
+            "Monthly Arctic warming and sea-ice loss in CMIP5 models.",
+            "CMIP5 模式中北极增暖和海冰损失的逐月变化。"
+          ],
+          "locator": [
+            "Results: \"CMIP5 model-projected changes\".",
+            "结果：\"CMIP5 model-projected changes\"。"
+          ]
+        },
+        {
+          "id": "fixed-ice-experiment-isolates-sea-ice-effect",
+          "object": "habitat:sea-ice",
+          "predicate": "drives",
+          "evidence": "inferred",
+          "statement": [
+            "From the seasonal, temporal, inter-model and spatial dependence of Arctic amplification on sea-ice loss and the difference between the CESM1 1%-CO2 and fixed-ice runs, the authors conclude that sea ice and significant sea-ice loss are necessary for large Arctic amplification under greenhouse-gas warming, and that water vapour and other feedbacks can only maintain or enhance it.",
+            "根据北极放大对海冰损失的季节、时间、模式间和空间依赖性，以及 CESM1 的 1% CO2 试验与固定海冰试验之差，作者认为在温室气体增暖下，大幅北极放大需要海冰存在并发生显著损失，水汽等其他反馈只能维持或增强北极放大。"
+          ],
+          "basis": [
+            "Authors' interpretation of the CMIP5 and CESM1 experiments.",
+            "作者对 CMIP5 和 CESM1 试验的解释。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        },
+        {
+          "id": "cold-season-longwave-and-turbulent-heat-fluxes",
+          "object": "habitat:sea-ice",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "In reanalysis-based historical changes, the November-minus-July difference in upward longwave radiation (about 4 W/m² per decade) and in sensible plus latent heat flux (about 1.7 W/m² per decade) may be attributed to amplified ocean surface warming from extra solar absorption in the warm season and newly opened water in the cold season.",
+            "在基于再分析资料的历史变化中，11 月减 7 月的向上长波辐射差（约每十年 4 W/m²）以及感热加潜热通量差（约每十年 1.7 W/m²）可归因于海洋表面增暖放大，其原因是暖季额外的太阳吸收和冷季新出现的开阔水面。"
+          ],
+          "basis": [
+            "Flux differences between November and July in reanalysis data.",
+            "再分析资料中 11 月与 7 月的通量差。"
+          ],
+          "locator": [
+            "Results: \"Historical changes\" (Fig. 1a).",
+            "结果：\"Historical changes\"（图 1a）。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiz128",
+      "slug": "arctic-soil-bacterial-biogeography-ph",
+      "title_zh": "北极地区土壤细菌群落的生物地理格局",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6736398/",
+      "type": [
+        "Pan-Arctic soil 16S amplicon survey",
+        "泛北极土壤 16S 扩增子调查"
+      ],
+      "scope": [
+        "200 independent soil samples from 43 remote sites across the Arctic region, taken under the most common vegetation at each location.",
+        "来自北极地区 43 个偏远站点的 200 个独立土壤样品，均取自各地最常见植被之下。"
+      ],
+      "time": [
+        "Samples were collected between April and September 2017.",
+        "样品采集于 2017 年 4 月至 9 月。"
+      ],
+      "design": [
+        "Collected three to five soil samples within 100 m2 at each location, measured soil properties, sequenced bacterial 16S rRNA genes with Illumina, and related community composition to space and environment.",
+        "在每个地点 100 平方米内采集 3—5 个土壤样品，测定土壤性质，用 Illumina 测序细菌 16S rRNA 基因，并把群落组成与空间和环境因子关联。"
+      ],
+      "use": [
+        "Cite for a pan-Arctic soil survey in which pH was the main measured factor structuring bacterial communities, and for the small core microbiome shared by over 95% of samples.",
+        "可引用于一项泛北极土壤调查：pH 是塑造细菌群落的主要环境因子，且超过 95% 的样品共有一个很小的核心微生物组。"
+      ],
+      "limit": [
+        "Samples come from one season (April to September 2017) and the soil variables measured are limited, so the effect of pH may partly stand in for factors that were not measured.",
+        "样品来自单一年份的一个季节（2017 年 4 月至 9 月），所测土壤变量有限，因此 pH 的作用可能部分代表了未测量的因子。"
+      ],
+      "findings": [
+        {
+          "id": "48147-otus-proteobacteria-planctomycetes-lead",
+          "object": "habitat:polar-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "The Arctic soils contained 48,147 bacterial OTUs, mainly Proteobacteria (20%) and Planctomycetes (15%), with Acidobacteria at 13% and Actinobacteria, Bacteroidetes, Chloroflexi and Verrucomicrobia each at 4–6%; only 135 OTUs had overall abundance above 0.1%, yet they made up 32% of all reads.",
+            "北极土壤含有 48,147 个细菌 OTU，主要是变形菌门（20%）和浮霉菌门（15%），酸杆菌门占 13%，放线菌门、拟杆菌门、绿弯菌门和疣微菌门各占 4%—6%；总体丰度高于 0.1% 的 OTU 仅 135 个，却占全部读数的 32%。"
+          ],
+          "basis": [
+            "Illumina 16S rRNA gene sequencing and OTU classification.",
+            "Illumina 16S rRNA 基因测序与 OTU 分类。"
+          ],
+          "locator": [
+            "Results: \"Bacterial community composition\".",
+            "结果：\"Bacterial community composition\"。"
+          ]
+        },
+        {
+          "id": "ph-primary-factor-structuring-communities",
+          "object": "habitat:polar-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Of the environmental variables measured, pH was identified as the primary factor structuring Arctic soil bacterial communities; envfit confirmed it as the key factor driving the ordination, although total organic carbon, conductivity and moisture also had some influence.",
+            "在所测的环境变量中，pH 被确定为塑造北极土壤细菌群落的首要因子；envfit 分析确认 pH 是驱动排序的关键因子，总有机碳、电导率和水分也有一定影响。"
+          ],
+          "basis": [
+            "Ordination (PCoA) of communities with environmental fitting.",
+            "对群落做 PCoA 排序并拟合环境变量。"
+          ],
+          "locator": [
+            "Results: \"pH as a key environmental factor\".",
+            "结果：\"pH as a key environmental factor\"。"
+          ]
+        },
+        {
+          "id": "core-microbiome-13-otus",
+          "object": "habitat:polar-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "A core microbiome present in over 95% of samples comprised just 13 OTUs (0.026% of the bacterial community and 2.7% of reads), mainly Proteobacteria and Acidobacteria, notably Rhizobiales and Acidobacteria subgroup 6.",
+            "存在于超过 95% 样品中的核心微生物组仅有 13 个 OTU（占细菌群落的 0.026%、读数的 2.7%），主要是变形菌门和酸杆菌门，尤其是根瘤菌目（Rhizobiales）和酸杆菌亚群 6。"
+          ],
+          "basis": [
+            "Occurrence of OTUs across all samples.",
+            "统计 OTU 在所有样品中的出现情况。"
+          ],
+          "locator": [
+            "Results: \"The core microbiome\".",
+            "结果：\"The core microbiome\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-020-15485-5",
+      "slug": "atlantic-currents-drive-ehux-expansion-barents",
+      "title_zh": "更快的大西洋洋流推动温带浮游植物向北冰洋极向扩展",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:barents-sea-opening",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:hydrodynamic-modeling"
+      ],
+      "taxa": [
+        "taxon:haptophytes"
+      ],
+      "processes": [
+        "process:atlantification",
+        "process:phytoplankton-community-shift"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136244/",
+      "type": [
+        "Satellite record with Lagrangian transport experiments",
+        "卫星记录与拉格朗日输运实验"
+      ],
+      "scope": [
+        "The coccolithophore Emiliania huxleyi (Ehux) in the Barents Sea, tracked from winter overwintering areas along the North Atlantic Water path into the Arctic domain.",
+        "巴伦支海的颗石藻 Emiliania huxleyi（Ehux），追踪其从沿北大西洋水路径的冬季越冬区进入北极区域的过程。"
+      ],
+      "time": [
+        "Ocean-colour observations of the last 19 years and sea-level anomalies from 1993 to 2016.",
+        "近 19 年的海色观测和 1993—2016 年的海平面异常。"
+      ],
+      "design": [
+        "Mapped the leading edge of Ehux blooms from satellite particulate inorganic carbon, analysed sea-level anomalies for changes in North Atlantic Water surface currents, and ran Lagrangian particle experiments to separate the roles of currents and temperature.",
+        "用卫星颗粒无机碳图确定 Ehux 水华的前沿位置，分析海平面异常以揭示北大西洋水表层流的变化，并用拉格朗日粒子实验区分洋流和温度的作用。"
+      ],
+      "use": [
+        "Cite for a satellite-based estimate of the north-eastward expansion of an Atlantic coccolithophore in the Barents Sea and for evidence that currents transport the bloom-forming cells there.",
+        "可引用于巴伦支海大西洋颗石藻向东北扩展的卫星估计，以及洋流把水华形成细胞输送到该海域的证据。"
+      ],
+      "limit": [
+        "The expansion is measured from satellite signals of particulate inorganic carbon, which track bloom extent and not cell numbers, and the particle experiments are a model of transport rather than a direct observation of cells.",
+        "扩展是由颗粒无机碳的卫星信号测得的，反映的是水华范围而不是细胞数量；粒子实验是输运模型，不是对细胞的直接观测。"
+      ],
+      "findings": [
+        {
+          "id": "ehux-leading-edge-325-km-in-19-years",
+          "object": "taxon:haptophytes",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "The north-eastward expansion of the Ehux bloom, measured as the distance reached by its leading edge, increased on average by 325 km over the last 19 years according to ocean-colour observations.",
+            "Ehux 水华向东北方向的扩展（以前沿到达的距离衡量）据海色观测在最近 19 年平均增加了 325 公里。"
+          ],
+          "basis": [
+            "Leading-edge detection from satellite-derived particulate inorganic carbon.",
+            "利用卫星颗粒无机碳检测水华前沿。"
+          ],
+          "locator": [
+            "Results: \"Increasing NAW surface currents control the poleward expansion of…\".",
+            "结果：\"Increasing NAW surface currents control the poleward expansion of…\"。"
+          ]
+        },
+        {
+          "id": "particles-80-percent-within-50-km-of-blooms",
+          "object": "driver:atlantic-water",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "In the Lagrangian experiment with currents and temperature, the end distribution of virtual particles matched the extent of Ehux blooms, with 80% of tracked particles ending within 50 km of a blooming location.",
+            "在同时考虑洋流和温度的拉格朗日实验中，虚拟粒子的最终分布与 Ehux 水华范围吻合，80% 的被追踪粒子最终落在距水华发生位置 50 公里以内。"
+          ],
+          "basis": [
+            "Virtual-particle tracking from winter overwintering areas compared with satellite bloom extent.",
+            "把从冬季越冬区释放的虚拟粒子追踪结果与卫星水华范围比较。"
+          ],
+          "locator": [
+            "Results: \"Increasing NAW surface currents control the spatial distribution of…\" (EXP1).",
+            "结果：\"Increasing NAW surface currents control the spatial distribution of…\"（EXP1）。"
+          ]
+        },
+        {
+          "id": "two-leading-modes-over-80-percent-and-rising-trend",
+          "object": "process:atlantification",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The first two modes of sea-level-anomaly variability explained more than 80% of the non-seasonal variability, with a dipole centred on the North Atlantic Water path between the Barents and Norwegian Sea shelves, and the associated time series showed a positive linear trend over the last 24 years; the authors treat Ehux as an indicator of ongoing Atlantification of the Arctic Ocean.",
+            "海平面异常的前两个模态解释了超过 80% 的非季节性变化，其偶极结构以巴伦支海与挪威海陆架之间的北大西洋水路径为中心，相关时间序列在过去 24 年呈正的线性趋势；作者把 Ehux 作为北冰洋正在发生大西洋化的指示物。"
+          ],
+          "basis": [
+            "Empirical orthogonal function analysis of sea-level anomalies, 1993–2016.",
+            "对 1993—2016 年海平面异常做经验正交函数分析。"
+          ],
+          "locator": [
+            "Results: \"Climatic modes and increasing NAW surface current velocities\" and \"A newly Atlantified and retreating marine Arctic ecosystem\".",
+            "结果：\"Climatic modes and increasing NAW surface current velocities\" 与 \"A newly Atlantified and retreating marine Arctic ecosystem\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-018-03089-z",
+      "slug": "barrow-polygonal-tundra-soil-microbiome",
+      "title_zh": "地形格局塑造北极多边形冻原的土壤微生物组",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:utqiagvik"
+      ],
+      "habitats": [
+        "habitat:active-layer-soil",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:methanogenesis",
+        "process:nitrification"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5823929/",
+      "type": [
+        "Transect metagenomics and 16S survey with flux measurements",
+        "横断面宏基因组与 16S 调查，并辅以通量测定"
+      ],
+      "scope": [
+        "The Barrow Environmental Observatory about 6 km east of Barrow (Utqiagvik), Alaska (71.3°N, 156.5°W): organic and mineral soil layers of high-centered, flat-centered and low-centered ice-wedge polygons.",
+        "阿拉斯加巴罗（Utqiagvik）以东约 6 公里的巴罗环境观测站（71.3°N，156.5°W）：高中心、平中心和低中心冰楔多边形的有机层和矿质层土壤。"
+      ],
+      "time": [
+        "Samples were collected before seasonal freeze on 24 September 2011.",
+        "样品于 2011 年 9 月 24 日季节性冻结之前采集。"
+      ],
+      "design": [
+        "Sampled organic and mineral layers along a polygon transect, profiled communities with 16S rRNA genes and metagenomes, binned genomes, and measured in situ greenhouse-gas fluxes.",
+        "沿多边形横断面采集有机层和矿质层样品，用 16S rRNA 基因和宏基因组分析群落，分箱获得基因组，并测定原位温室气体通量。"
+      ],
+      "use": [
+        "Cite for how polygon type and soil horizon structure tundra microbiomes and for more methanogen 16S rRNA genes in low-centered polygons.",
+        "可引用于多边形类型和土壤层次如何塑造冻原微生物组，以及低中心多边形中产甲烷菌 16S rRNA 基因更多。"
+      ],
+      "limit": [
+        "Samples come from one site and one date, so the polygon differences are a snapshot of the late-season state and the gene content shows potential rather than measured activity.",
+        "样品来自一个站点、一个日期，因此多边形间的差异只是季末状态的快照；基因含量反映的是潜力，而不是实测活性。"
+      ],
+      "findings": [
+        {
+          "id": "communities-cluster-by-polygon-type",
+          "object": "habitat:active-layer-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Soil microbiomes clustered primarily by polygon type (ANOSIM R = 0.432, p < 0.001), the two soil horizons held phylogenetically different populations, and spatial autocorrelation was weak between polygon types (Moran's I = 0.144).",
+            "土壤微生物组主要按多边形类型聚类（ANOSIM R = 0.432，p < 0.001），两个土壤层次的微生物群体在系统发育上不同，多边形类型之间的空间自相关较弱（Moran's I = 0.144）。"
+          ],
+          "basis": [
+            "16S rRNA gene community comparison across polygon types and horizons.",
+            "对不同多边形类型和层次的 16S rRNA 基因群落比较。"
+          ],
+          "locator": [
+            "Results: \"Microbial community composition is linked to polygon types\".",
+            "结果：\"Microbial community composition is linked to polygon types\"。"
+          ]
+        },
+        {
+          "id": "methanogenesis-genes-differ-across-polygons",
+          "object": "process:methanogenesis",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "Genes for methanogenesis differed significantly across the polygon transect (ANOVA F2,14 = 5.34, p = 0.012), with more methanogen 16S rRNA genes in low-centered polygons, which also had more genes for fermentation and nitrogen fixation, whereas genes for nitrification and nitrate reduction were more abundant in high-centered polygons.",
+            "产甲烷基因在多边形横断面上差异显著（ANOVA F2,14 = 5.34，p = 0.012），低中心多边形含有更多产甲烷菌 16S rRNA 基因，发酵和固氮基因也更多，而硝化和硝酸盐还原基因在高中心多边形中更丰富。"
+          ],
+          "basis": [
+            "Functional gene screening of metagenomes with the FOAM database.",
+            "用 FOAM 数据库对宏基因组做功能基因筛查。"
+          ],
+          "locator": [
+            "Results: \"Microbial genomic potential for GHG production\".",
+            "结果：\"Microbial genomic potential for GHG production\"。"
+          ]
+        },
+        {
+          "id": "33-near-complete-draft-genomes",
+          "object": "habitat:active-layer-soil",
+          "predicate": "catalogues",
+          "evidence": "reported",
+          "statement": [
+            "Thirty-three nearly complete (>89%) draft genomes with low contamination (<15%) were binned, 2.1–7.6 Mb in size with GC content of 36–69%; half of the bins carried 16S sequences only 82–95% similar to those of previously sequenced genomes.",
+            "分箱获得 33 个接近完整（>89%）、污染低（<15%）的基因组草图，大小为 2.1—7.6 Mb，GC 含量为 36%—69%；一半的分箱含有 16S 序列，与已测序基因组的相似度仅为 82%—95%。"
+          ],
+          "basis": [
+            "Genome binning of assembled metagenomes.",
+            "对组装后的宏基因组做基因组分箱。"
+          ],
+          "locator": [
+            "Results: \"Novel microbial genomes across the polygons\".",
+            "结果：\"Novel microbial genomes across the polygons\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2014.00647",
+      "slug": "bransfield-strait-microbial-diversity-gradients",
+      "title_zh": "西南极布兰斯菲尔德海峡环境梯度上的微生物多样性与群落结构",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:bransfield-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [
+        "taxon:gammaproteobacteria"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267279/",
+      "type": [
+        "Water-column 16S rRNA amplicon survey across stations and depths",
+        "跨站位和深度的水体 16S rRNA 扩增子调查"
+      ],
+      "scope": [
+        "Ten oceanographic stations in the Bransfield Strait, western Antarctica, with 30 water samples from the surface to deep water masses.",
+        "西南极布兰斯菲尔德海峡的 10 个海洋站位，共 30 个从表层到深层水团的水样。"
+      ],
+      "time": [
+        "Austral summer, February to March 2013.",
+        "南半球夏季，2013 年 2 月至 3 月。"
+      ],
+      "design": [
+        "Collected water with a CTD/rosette carrying Niskin bottles at ten stations, amplified the V5–V8 region of bacterial and archaeal 16S rRNA genes, and related community composition to salinity, oxygen and nutrients.",
+        "在 10 个站位用带 Niskin 采水瓶的 CTD/采水器采集水样，扩增细菌和古菌 16S rRNA 基因的 V5—V8 区，并把群落组成与盐度、溶解氧和营养盐等关联。"
+      ],
+      "use": [
+        "Cite for the depth stratification of Antarctic Peninsula-area bacterial and archaeal communities in summer, with archaea making up about half of deep-water sequences.",
+        "可引用于夏季南极半岛附近海域细菌和古菌群落的深度分层，深层水样中古菌约占序列的一半。"
+      ],
+      "limit": [
+        "One summer cruise with 30 samples and a modest read depth per sample (594–10,574 reads), so rare taxa and seasonal change are not resolved.",
+        "仅一个夏季航次、30 个样品，每个样品的读数不高（594—10,574 条），因此无法解析稀有类群和季节变化。"
+      ],
+      "findings": [
+        {
+          "id": "1506-otus-gammaproteobacteria-35-percent",
+          "object": "taxon:gammaproteobacteria",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Clustering reads from 30 water samples at 97% similarity gave 1,506 OTUs (172 archaeal and 1,328 bacterial); Gammaproteobacteria accounted for the largest fraction of sequences (35.1%) and Bacteroidetes was second (19.7%), mostly Flavobacteriales dominated by Polaribacter.",
+            "30 个水样的读数按 97% 相似度聚类得到 1,506 个 OTU（古菌 172 个、细菌 1,328 个）；γ-变形菌占序列的比例最大（35.1%），拟杆菌门居第二（19.7%），主要是以 Polaribacter 为主的黄杆菌目。"
+          ],
+          "basis": [
+            "Amplicon sequencing and OTU clustering of all samples.",
+            "对全部样品做扩增子测序和 OTU 聚类。"
+          ],
+          "locator": [
+            "Results: \"Overall diversity\".",
+            "结果：\"Overall diversity\"。"
+          ]
+        },
+        {
+          "id": "deep-water-half-archaeal-thaumarchaeota",
+          "object": "habitat:deep-ocean",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Nearly 50% of sequences from the deeper samples belonged to archaeal OTUs, with Thaumarchaeota at 14.6–38.6% relative abundance; the sampled deep water masses were dominated by Thaumarchaeota.",
+            "较深样品中近 50% 的序列属于古菌 OTU，其中奇古菌门（Thaumarchaeota）的相对丰度为 14.6%—38.6%；所采样的深层水团以奇古菌门为主。"
+          ],
+          "basis": [
+            "Relative abundance of archaeal OTUs by depth.",
+            "按深度统计古菌 OTU 的相对丰度。"
+          ],
+          "locator": [
+            "Results: \"Microbial community structure and environmental parameters\"; Discussion: \"Deep community\".",
+            "结果：\"Microbial community structure and environmental parameters\"；讨论：\"Deep community\"。"
+          ]
+        },
+        {
+          "id": "salinity-best-correlated-with-community-composition",
+          "object": "habitat:marine-water-column",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "All measured environmental parameters were significantly correlated with community composition (p < 0.05), with the highest correlations for salinity (r² = 0.93), dissolved oxygen (r² = 0.83) and nitrate (r² = 0.79); surface samples were dominated by Gammaproteobacteria (19.3–76.0%), Bacteroidetes (18.3–66.1%) and Alphaproteobacteria (3.4–27.0%).",
+            "所有测得的环境参数都与群落组成显著相关（p < 0.05），其中相关性最高的是盐度（r² = 0.93）、溶解氧（r² = 0.83）和硝酸盐（r² = 0.79）；表层样品以γ-变形菌（19.3%—76.0%）、拟杆菌门（18.3%—66.1%）和α-变形菌（3.4%—27.0%）为主。"
+          ],
+          "basis": [
+            "nMDS ordination of community composition against environmental variables.",
+            "将群落组成对环境变量做 nMDS 排序。"
+          ],
+          "locator": [
+            "Results: \"Microbial community structure and environmental parameters\".",
+            "结果：\"Microbial community structure and environmental parameters\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adl2281",
+      "slug": "cold-seep-biosynthetic-gene-clusters-natural-products",
+      "title_zh": "大量次级代谢产物可能影响冷泉的群落动态和生物地球化学过程",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep microbial resources"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "cultivation"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "regions": [
+        "region:global-seeps"
+      ],
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:metatranscriptomics",
+        "method:metabolomics"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11051675/",
+      "type": [
+        "Genome-resolved survey of biosynthetic gene clusters with metabolomics",
+        "基于基因组解析的生物合成基因簇调查，并辅以代谢组学"
+      ],
+      "scope": [
+        "Metagenome-assembled genomes and sediment samples from nine cold seeps, including 92 samples from 22 sediment cores that span the oxic sediment–water interface to anoxic layers as deep as 49 m below the seafloor.",
+        "来自九处冷泉的宏基因组组装基因组和沉积物样品，包括 22 个沉积物岩心的 92 个样品，从有氧的沉积物–水界面直至海底以下 49 米的缺氧层。"
+      ],
+      "time": [
+        "Sample details are listed in the paper's table S1.",
+        "样品详情见论文表 S1。"
+      ],
+      "design": [
+        "Predicted biosynthetic gene clusters in 2,479 cold-seep genomes, checked their expression in metatranscriptomes, and profiled sediment metabolomes by untargeted mass spectrometry from the Qiongdongnan cold seep.",
+        "预测 2,479 个冷泉基因组中的生物合成基因簇，用宏转录组检验其表达，并对琼东南冷泉沉积物进行非靶向质谱代谢组分析。"
+      ],
+      "use": [
+        "Cite for the scale of the secondary-metabolite potential in cold-seep genomes and for evidence that core biosynthetic genes of these clusters are expressed in sediments by many phyla.",
+        "可引用于冷泉基因组中次级代谢潜力的规模，以及这些基因簇的核心生物合成基因在沉积物中由许多门表达的证据。"
+      ],
+      "limit": [
+        "Gene-cluster predictions come from genomes and many clusters are incomplete at contig ends, so cluster counts and boundaries are approximate; the ecological roles of the metabolites are proposed, not tested.",
+        "基因簇来自基因组预测，许多基因簇在重叠群末端不完整，因此簇的数量和边界只是近似值；代谢物的生态作用是推测的，没有经过检验。"
+      ],
+      "findings": [
+        {
+          "id": "2865-bgcs-in-2479-mags",
+          "object": "habitat:seep-sediment",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Across 2,479 previously constructed cold-seep genomes (1,992 bacterial and 487 archaeal, spanning 89 phyla), 2,865 biosynthetic gene clusters longer than 10 kb were predicted: 2,627 bacterial and 238 archaeal.",
+            "在先前构建的 2,479 个冷泉基因组（1,992 个细菌、487 个古菌，涵盖 89 个门）中，预测到 2,865 个长度超过 10 kb 的生物合成基因簇，其中细菌 2,627 个、古菌 238 个。"
+          ],
+          "basis": [
+            "Gene-cluster prediction in genome-resolved metagenomes.",
+            "在基因组解析宏基因组中预测基因簇。"
+          ],
+          "locator": [
+            "Results: \"Cold seep microbiomes harbor diverse and unique BGCs\" (Fig. 2, table S3).",
+            "结果：\"Cold seep microbiomes harbor diverse and unique BGCs\"（图 2，表 S3）。"
+          ]
+        },
+        {
+          "id": "core-biosynthetic-genes-expressed-by-many-phyla",
+          "object": "habitat:seep-sediment",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Core biosynthetic genes of these clusters were expressed in cold-seep sediments by 38 bacterial (>73%) and 7 archaeal (>63%) phyla, as reported.",
+            "这些基因簇的核心生物合成基因在冷泉沉积物中由 38 个细菌门（>73%）和 7 个古菌门（>63%）表达（据原文报告）。"
+          ],
+          "basis": [
+            "Metatranscriptome reads mapped to biosynthetic genes of the genomes.",
+            "将宏转录组读段比对到基因组的生物合成基因上。"
+          ],
+          "locator": [
+            "Results: \"BGCs from key players in cold seeps are widely distributed, highly expressed…\".",
+            "结果：\"BGCs from key players in cold seeps are widely distributed, highly expressed…\"。"
+          ]
+        },
+        {
+          "id": "metabolome-features-mostly-depth-specific",
+          "object": "habitat:seep-sediment",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "In sediment metabolomes from the Qiongdongnan cold seep, 3,054 molecular features (29.9%) were shared between more than two depths and most other metabolites were depth specific.",
+            "在琼东南冷泉沉积物代谢组中，3,054 个分子特征（29.9%）在两个以上深度共有，其余大多数代谢物具有深度特异性。"
+          ],
+          "basis": [
+            "Untargeted mass spectrometry–based metabolomics of sediment depth layers.",
+            "对沉积物各深度层进行基于质谱的非靶向代谢组分析。"
+          ],
+          "locator": [
+            "Results: \"Sediment metabolomes confirm BGC expression and unidentified NP discovery\".",
+            "结果：\"Sediment metabolomes confirm BGC expression and unidentified NP discovery\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0271635",
+      "slug": "costa-rica-seep-wood-bone-carbonate-colonization",
+      "title_zh": "底物对深海重要吗？比较哥斯达黎加甲烷冷泉处骨头、木头和碳酸盐岩的定殖",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "organic-substrate",
+        "carbonate"
+      ],
+      "topics": [
+        "community"
+      ],
+      "sites": [
+        "costa-rica"
+      ],
+      "regions": [
+        "region:costa-rica-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-organic-substrate",
+        "habitat:seep-carbonate",
+        "habitat:cold-seep",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-transplant"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299329/",
+      "type": [
+        "Long-term in situ colonization experiment on seep substrates",
+        "冷泉底物上的长期原位定殖实验"
+      ],
+      "scope": [
+        "Cow bone and Douglas fir wood blocks deployed at active-seep and transition sites on Mound 12 (about 1,000 m, off Costa Rica, 8°55.8′N, 84°18.7′W), compared with defaunated carbonate rocks deployed at the same kinds of sites.",
+        "投放在哥斯达黎加外海 12 号丘（约 1,000 米，8°55.8′N，84°18.7′W）活跃渗漏区和过渡区的牛骨与花旗松木块，并与同类站位投放的去除生物的碳酸盐岩比较。"
+      ],
+      "time": [
+        "Substrates were deployed for 7.4 years and recovered with the submersible Alvin in May 2017 (cruise AT37-13).",
+        "底物投放 7.4 年，于 2017 年 5 月（AT37-13 航次）由 Alvin 号潜水器回收。"
+      ],
+      "design": [
+        "Deployed bone and wood blocks within 25–50 cm of each other at paired active and transition sites, recovered them after 7.4 years, and compared faunal density, community composition and carbon and nitrogen stable isotopes among substrates and between site types.",
+        "在成对的活跃区和过渡区站位把骨块与木块相距 25—50 厘米投放，7.4 年后回收，并比较各底物及不同站位类型的动物密度、群落组成和碳氮稳定同位素。"
+      ],
+      "use": [
+        "Cite for the much lower animal densities on wood and bone than on carbonate rock at active seep sites after 7.4 years, and for organic-fall-like communities on wood and bone at transition sites.",
+        "可引用于 7.4 年后活跃冷泉站位木头和骨头上的动物密度远低于碳酸盐岩，以及过渡区木头和骨头上出现类似有机物沉落的群落。"
+      ],
+      "limit": [
+        "A small experiment at one mound, with few replicate substrates per site type, so differences among substrates are specific to these deployments; densities count animals per surface area and do not show biomass or the energy sources of each species.",
+        "仅一个丘体上的小规模实验，各站位类型的底物重复很少，因此底物间的差异仅限于这些投放；密度按表面积统计动物个数，不能说明生物量或各物种的能量来源。"
+      ],
+      "findings": [
+        {
+          "id": "densities-lower-on-organic-substrates",
+          "object": "habitat:seep-organic-substrate",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "At active sites average densities on wood (100 ± 23 individuals per 200 cm2) and bone (105 ± 3 per 200 cm2) were lower than on carbonate rock (610 ± 123 per 200 cm2).",
+            "在活跃站位，木头（每 200 平方厘米 100 ± 23 个个体）和骨头（每 200 平方厘米 105 ± 3 个）上的平均密度低于碳酸盐岩（每 200 平方厘米 610 ± 123 个）。"
+          ],
+          "basis": [
+            "Counts of animals on recovered substrates per 200 cm2.",
+            "对回收底物按每 200 平方厘米统计动物个数。"
+          ],
+          "locator": [
+            "Results (faunal density by substrate and site).",
+            "结果（按底物和站位的动物密度）。"
+          ]
+        },
+        {
+          "id": "organic-fall-like-communities-at-transition-sites",
+          "object": "habitat:seep-organic-substrate",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "At transition sites the community composition on wood and bone was similar to natural wood-fall and whale-fall communities that rely on decay of the organic substrate, and trophic structure shifted from transition to active sites, with lower carbon and nitrogen stable isotope values at active sites.",
+            "在过渡区，木头和骨头上的群落组成与依赖有机物腐解的天然沉木和鲸落群落相似；营养结构从过渡区到活跃区发生转变，活跃区的碳氮稳定同位素值较低。"
+          ],
+          "basis": [
+            "Community composition and stable isotope values of animals on substrates at the two site types.",
+            "两类站位底物上动物的群落组成和稳定同位素值。"
+          ],
+          "locator": [
+            "Discussion: \"Organic-fall colonizers at seep transition…\" and \"Active seepage influence on organic-fall…\".",
+            "讨论：\"Organic-fall colonizers at seep transition…\" 与 \"Active seepage influence on organic-fall…\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1128/mbio.00600-20",
+      "slug": "ethanoperedens-thermophilic-ethane-oxidizing-archaea",
+      "title_zh": "“Candidatus Ethanoperedens”：介导乙烷厌氧氧化的嗜热古菌新属",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep microbial resources"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "mechanistic_context",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "cultivation",
+        "genomes",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "regions": [
+        "region:northeast-pacific-seeps"
+      ],
+      "habitats": [
+        "habitat:marine-sediment",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:single-cell-genomics",
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:hydrocarbon-degradation",
+        "process:sulfur-reduction"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7175092/",
+      "type": [
+        "Enrichment culture of ethane-oxidizing archaea with genomic characterization",
+        "乙烷氧化古菌的富集培养及基因组表征"
+      ],
+      "scope": [
+        "Hydrocarbon-rich sediments from the Guaymas Basin vent area, Gulf of California, enriched under an ethane headspace, with environmental distribution of the archaeal clade GoM-Arc1 compared across seep and vent settings.",
+        "加利福尼亚湾瓜伊马斯盆地喷口区富含烃类的沉积物，在乙烷顶空下富集，并比较古菌分支 GoM-Arc1 在冷泉和热液环境中的分布。"
+      ],
+      "time": [
+        "Sediments collected in December 2016 during R/V Atlantis cruise AT37-06 with the submersible Alvin; enrichment incubations at 37 °C and 50 °C.",
+        "沉积物采自 2016 年 12 月 Atlantis 号 AT37-06 航次，用 Alvin 号潜水器取样；富集培养在 37 °C 和 50 °C 下进行。"
+      ],
+      "design": [
+        "Incubated sediment with ethane at 2 atm at 37 °C and 50 °C, followed the microbial composition of the 50 °C culture, characterized the archaea with single-cell genomics and catabolic gene analysis, and surveyed the environmental distribution of the clade.",
+        "在 2 个大气压乙烷下于 37 °C 和 50 °C 培养沉积物，追踪 50 °C 培养物的微生物组成，用单细胞基因组学和分解代谢基因分析表征这类古菌，并调查该分支的环境分布。"
+      ],
+      "use": [
+        "Cite for an enrichment of the thermophilic ethane-oxidizing archaeon “Candidatus Ethanoperedens thermophilum”, which grows in consortia with the sulfate-reducing bacterium “Candidatus Desulfofervidus auxilii”.",
+        "可引用于嗜热乙烷氧化古菌 “Candidatus Ethanoperedens thermophilum” 的富集培养，它与硫酸盐还原菌 “Candidatus Desulfofervidus auxilii” 形成共生聚合体共同生长。"
+      ],
+      "limit": [
+        "An enrichment from the Guaymas Basin vent area, not a cold-seep culture; its relevance to seeps rests on GoM-Arc1 relatives found in hydrocarbon-rich seep environments, and the statement that these archaea dominate ethane oxidation on the seafloor is the authors' inference.",
+        "来自瓜伊马斯盆地喷口区的富集培养，并非冷泉培养物；其与冷泉的相关性依据的是在富含烃类的冷泉环境中发现的 GoM-Arc1 近缘类群，而这些古菌主导海底乙烷氧化的说法是作者的推断。"
+      ],
+      "findings": [
+        {
+          "id": "gom-arc1-enriched-to-35-percent",
+          "object": "process:hydrocarbon-degradation",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "In the 50 °C ethane culture the GoM-Arc1 archaeal clade increased from under 0.1% of the original sediment to roughly 35% of all archaea, and the proposed genus Ethanoperedens grows in consortia with the sulfate-reducing partner bacterium Candidatus Desulfofervidus auxilii.",
+            "在 50 °C 乙烷培养物中，GoM-Arc1 古菌分支由原始沉积物中不足 0.1% 升至约占全部古菌的 35%；所提出的 Ethanoperedens 属与硫酸盐还原伙伴细菌 Candidatus Desulfofervidus auxilii 形成共生聚合体共同生长。"
+          ],
+          "basis": [
+            "16S rRNA gene composition of the original sediment and the Ethane50 enrichment.",
+            "原始沉积物与 Ethane50 富集培养物的 16S rRNA 基因组成。"
+          ],
+          "locator": [
+            "Results: \"Microbial composition of the Ethane50 culture\"; Fig. 2A; \"Taxonomy of…\".",
+            "结果：\"Microbial composition of the Ethane50 culture\"；图 2A；\"Taxonomy of…\"。"
+          ]
+        },
+        {
+          "id": "seep-and-vent-distribution",
+          "object": "habitat:cold-seep",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Relatives of the GoM-Arc1 archaea have been found in hydrocarbon-rich marine environments including cold seeps and hot vents, such as asphalt seeps in the Gulf of Mexico and the Guaymas Basin, and the authors suggest they are likely the dominant, if not the only, organisms able to oxidize ethane anaerobically on the global seafloor.",
+            "GoM-Arc1 古菌的近缘类群见于富含烃类的海洋环境，包括冷泉和热液喷口，如墨西哥湾的沥青冷泉和瓜伊马斯盆地；作者认为它们很可能是全球海底厌氧氧化乙烷的主要（若非唯一）生物。"
+          ],
+          "basis": [
+            "Survey of the environmental distribution of the clade with comparison to published sequences.",
+            "调查该分支的环境分布，并与已发表序列比较。"
+          ],
+          "locator": [
+            "Results: \"Environmental distribution of GoM-Arc1…\"; \"Future possible applications of…\".",
+            "结果：\"Environmental distribution of GoM-Arc1…\"；\"Future possible applications of…\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/gpbjnl/qzad006",
+      "slug": "global-cold-seep-metagenome-database",
+      "title_zh": "全球海洋冷泉宏基因组揭示分类、代谢功能与生物合成潜力的多样性",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep prokaryotes",
+        "Cold-seep microbial resources"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "genomes",
+        "community"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "regions": [
+        "region:global-seeps"
+      ],
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12016038/",
+      "type": [
+        "Global compilation of cold seep metagenomes with genome-resolved analysis",
+        "全球冷泉宏基因组汇编与基因组解析分析"
+      ],
+      "scope": [
+        "113 metagenomic samples, proprietary and public, from cold seeps around the world covering five cold-seep types, including a 12-sample dataset from the active Haima cold seep in the South China Sea at 1,100 m depth.",
+        "来自全球冷泉的 113 个宏基因组样品（自有数据和公开数据），涵盖五种冷泉类型，其中包括取自南海活跃海马冷泉 1,100 米水深的 12 个样品。"
+      ],
+      "time": [
+        "A compilation of samples from different studies and years, assembled for one database.",
+        "汇集不同研究和年份的样品，整合为一个数据库。"
+      ],
+      "design": [
+        "Assembled and quality-controlled the metagenomes, binned genomes under minimum-information standards, clustered them by average nucleotide identity, and annotated metabolic pathways and biosynthetic gene clusters.",
+        "对宏基因组组装并做质量控制，按最低信息标准分箱获得基因组，按平均核苷酸一致性聚类，并注释代谢途径和生物合成基因簇。"
+      ],
+      "use": [
+        "Cite for the scale of the Cold Seep Metagenome Database (3,175 genomes, 1,895 species-level clusters), the marker genes of anaerobic methane oxidation in 30 clusters, and the biosynthetic potential of cold-seep genomes.",
+        "可引用于冷泉宏基因组数据库的规模（3,175 个基因组、1,895 个种水平聚类）、30 个聚类中含有厌氧甲烷氧化标记基因，以及冷泉基因组的生物合成潜力。"
+      ],
+      "limit": [
+        "A compilation from sites that were sampled unevenly, so diversity and abundance patterns reflect which seeps have been sequenced; metabolic and biosynthetic potential is inferred from genes and gene clusters and not demonstrated activity.",
+        "汇编的站位采样不均，因此多样性和丰度格局反映的是哪些冷泉已被测序；代谢和生物合成潜力由基因和基因簇推断，并非已证实的活性。"
+      ],
+      "findings": [
+        {
+          "id": "csmd-scale-and-novelty",
+          "object": "habitat:cold-seep",
+          "predicate": "catalogues",
+          "evidence": "reported",
+          "statement": [
+            "The database contains 3,175 genomes meeting medium-quality standards (at least 50% complete and under 10% contaminated), clustered by 95% average nucleotide identity into 1,895 operational taxonomic units; compared with 1,688 previously published genomes, it adds 65% more genomes at the 99% identity level, including 33 new phyla, 105 new classes and 247 new orders.",
+            "该数据库包含 3,175 个达到中等质量标准（完整度至少 50%、污染低于 10%）的基因组，按 95% 平均核苷酸一致性聚为 1,895 个操作分类单元；与此前发表的 1,688 个基因组相比，在 99% 一致性水平上增加了 65% 的基因组，包括 33 个新门、105 个新纲和 247 个新目。"
+          ],
+          "basis": [
+            "Genome binning, quality filtering and clustering of the compiled metagenomes, compared with published genomes.",
+            "对汇编宏基因组做基因组分箱、质量过滤和聚类，并与已发表基因组比较。"
+          ],
+          "locator": [
+            "Results: \"Construction of CSMD\" and \"Overview of microbiome composition in cold…\"; Discussion.",
+            "结果：\"Construction of CSMD\" 与 \"Overview of microbiome composition in cold…\"；讨论。"
+          ]
+        },
+        {
+          "id": "aom-markers-and-bgc-rich-genomes",
+          "object": "process:anaerobic-methane-oxidation",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "Thirty clusters contained marker genes for the anaerobic methane oxidation pathway; the assemblies yielded 17,968 putative biosynthetic gene clusters, and 45.92% (1,458) of genomes contained at least one, while Halobacteriota and Desulfobacterota were the dominant phyla by relative abundance in cold seeps globally.",
+            "30 个聚类含有厌氧甲烷氧化途径的标记基因；组装结果得到 17,968 个推定的生物合成基因簇，45.92%（1,458 个）的基因组含有至少一个；在全球冷泉中，盐杆菌门（Halobacteriota）和脱硫杆菌门（Desulfobacterota）按相对丰度占优。"
+          ],
+          "basis": [
+            "Annotation of AOM marker genes and antiSMASH detection of biosynthetic gene clusters across the database.",
+            "对数据库注释厌氧甲烷氧化标记基因，并用 antiSMASH 检测生物合成基因簇。"
+          ],
+          "locator": [
+            "Results: \"Versatile metabolic potential of the CSMD\", \"Biosynthetic potential of the CSMD\" and \"Phylogenetic distribution of BGC-rich clades\"; Discussion.",
+            "结果：\"Versatile metabolic potential of the CSMD\"、\"Biosynthetic potential of the CSMD\" 与 \"Phylogenetic distribution of BGC-rich clades\"；讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.1918412117",
+      "slug": "greenland-glacier-algae-pigments-darkening-melt",
+      "title_zh": "藻类光生理驱动格陵兰冰盖变暗与融化",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-cap-surface",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:in-situ-incubation",
+        "method:remote-sensing"
+      ],
+      "taxa": [
+        "taxon:glacier-algae"
+      ],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7084142/",
+      "type": [
+        "Field photophysiology and pigment energy budget",
+        "野外光生理与色素能量收支"
+      ],
+      "scope": [
+        "Glacier algal assemblages on the surface of the southwestern Greenland Ice Sheet, studied at an ice camp about 35 km inland (67.04°N, 49.07°W).",
+        "格陵兰冰盖西南部表面的冰川藻类群落，在内陆约 35 公里的冰上营地（67.04°N，49.07°W）开展研究。"
+      ],
+      "time": [
+        "Field work from 12 July to 20 August 2016.",
+        "野外工作于 2016 年 7 月 12 日至 8 月 20 日进行。"
+      ],
+      "design": [
+        "Measured photophysiology in situ after 24-h incubations at 100%, 50% and 0% ambient irradiance, quantified chlorophylls, carotenoids and phenolic pigments by HPLC and spectrophotometry, built a cellular light-energy budget, and combined pigment profiles with biomass estimates and MODIS albedo along the K-transect.",
+        "在 100%、50% 和 0% 环境辐照度下原位培养 24 小时后测定光生理，用 HPLC 和分光光度法定量叶绿素、类胡萝卜素和酚类色素，构建细胞光能收支，并把色素谱与生物量估计及沿 K 断面的 MODIS 反照率结合。"
+      ],
+      "use": [
+        "Cite for the quantified role of phenolic pigments in light absorption by glacier algae and for the timing of algal biomass against ice-surface albedo in the 2016 melt season.",
+        "可引用于酚类色素在冰川藻类光吸收中的量化作用，以及 2016 年消融季藻类生物量与冰面反照率的时间对应关系。"
+      ],
+      "limit": [
+        "Measurements are from one site in one melt season and the regional consequences come from a model applied to a few K-transect sites, so extrapolation to the whole ice sheet is an estimate.",
+        "测量来自一个站点、一个消融季，区域尺度的影响来自应用于 K 断面少数站点的模型，因此外推到整个冰盖只是估算。"
+      ],
+      "findings": [
+        {
+          "id": "phenolics-raise-absorption-50-fold",
+          "object": "taxon:glacier-algae",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Abundant phenolic pigmentation increased light absorption by glacier algal cells about 50-fold, and at 660 nm phenolics accounted for about 94% of the total cellular absorption cross-section.",
+            "丰富的酚类色素使冰川藻细胞的光吸收提高约 50 倍；在 660 nm 处，酚类约占细胞总吸收截面的 94%。"
+          ],
+          "basis": [
+            "Pigment extraction (HPLC and spectrophotometry) and absorption cross-sections.",
+            "色素提取（HPLC 和分光光度法）与吸收截面。"
+          ],
+          "locator": [
+            "Results: \"Secondary Phenolic Pigmentation Dominates Light Absorption\".",
+            "结果：\"Secondary Phenolic Pigmentation Dominates Light Absorption\"。"
+          ]
+        },
+        {
+          "id": "phenolics-capture-48-percent-of-incident-light",
+          "object": "driver:light",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "After correcting for pigment packaging, phenolics captured about 48% of the irradiance incident on the cell, against minor contributions from carotenoids (1.4%) and chlorophylls (0.93%).",
+            "校正色素包裹效应后，酚类捕获了入射到细胞上约 48% 的辐照度，类胡萝卜素（1.4%）和叶绿素（0.93%）的贡献很小。"
+          ],
+          "basis": [
+            "Cellular light-energy budget from absorption cross-sections.",
+            "基于吸收截面的细胞光能收支。"
+          ],
+          "locator": [
+            "Results: \"Cellular Energy Budget and Radiative Forcing\".",
+            "结果：\"Cellular Energy Budget and Radiative Forcing\"。"
+          ]
+        },
+        {
+          "id": "biomass-peak-matches-lowest-albedo-2016",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Glacier algal biomass in surface ice peaked from mid-July to early August 2016 at three sites, matching the lowest ice-surface albedo seen by MODIS, and then fell as albedo rose, ending between 309 ng DW per mL at one site and about 1.0 × 10^4 ng DW per mL at another.",
+            "2016 年 7 月中旬至 8 月上旬，三个站点表层冰中的冰川藻生物量达到峰值，与 MODIS 观测到的最低冰面反照率相对应，之后随反照率上升而下降，最终浓度在一个站点为 309 ng DW/mL，在另一个站点约为 1.0 × 10^4 ng DW/mL。"
+          ],
+          "basis": [
+            "Model combining pigment profiles with reanalysed biomass loadings, compared with MODIS albedo.",
+            "结合色素谱与再分析生物量负荷的模型，并与 MODIS 反照率比较。"
+          ],
+          "locator": [
+            "Results: \"Consequences for Darkening of the GrIS\".",
+            "结果：\"Consequences for Darkening of the GrIS\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.1904242116",
+      "slug": "greenland-ice-sheet-mass-balance-1972-2018",
+      "title_zh": "1972 至 2018 年格陵兰冰盖四十六年的质量平衡",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6511040/",
+      "type": [
+        "Mass-budget reconstruction from ice discharge and surface mass balance",
+        "基于冰排放和表面物质平衡的质量收支重建"
+      ],
+      "scope": [
+        "The Greenland Ice Sheet divided into regions and their basins, using records of ice thickness, surface elevation, ice velocity and surface mass balance.",
+        "把格陵兰冰盖划分为若干区域及其流域，利用冰厚、表面高程、冰速和表面物质平衡的记录。"
+      ],
+      "time": [
+        "A 46-year reconstruction, 1972–2018.",
+        "46 年重建，1972—2018 年。"
+      ],
+      "design": [
+        "Combined ice discharge at glacier fronts with surface mass balance from a regional climate model downscaled to 1 km, constraining most discharge with precision ice-thickness data, and converted mass to sea-level equivalent with BedMachine.",
+        "把冰川前缘的冰排放与降尺度到 1 公里的区域气候模式表面物质平衡结合，大部分冰排放以精确冰厚数据约束，并用 BedMachine 把质量换算成海平面当量。"
+      ],
+      "use": [
+        "Cite for a Greenland-wide, region-by-region mass budget that extends earlier records by 20–30 years and shows ice discharge dominating mass loss.",
+        "可引用于覆盖全格陵兰、逐区域的质量收支，它把早期记录延长了 20—30 年，并显示冰排放在质量损失中占主导。"
+      ],
+      "limit": [
+        "The authors constrain 85% of ice discharge with precision ice-thickness data and 15% with velocity-scaled reference fluxes, so the latter share is less directly constrained, and surface mass balance comes from a regional climate model.",
+        "作者用精确冰厚数据约束 85% 的冰排放，用速度标定的参考通量约束 15%，因此后一部分的约束较间接；表面物质平衡来自区域气候模式。"
+      ],
+      "findings": [
+        {
+          "id": "discharge-dominates-and-mass-loss-sixfold-since-1980s",
+          "object": "habitat:glacial-ice",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "The 46-year reconstruction reveals that ice discharge dominates mass loss over the entire record and that mass loss has increased sixfold since the 1980s.",
+            "这一 46 年重建显示，冰排放在整个记录期内主导质量损失，质量损失自 1980 年代以来增加了六倍。"
+          ],
+          "basis": [
+            "Region-by-region mass budget from discharge and surface mass balance.",
+            "由冰排放和表面物质平衡得到的逐区域质量收支。"
+          ],
+          "locator": [
+            "Conclusions.",
+            "结论。"
+          ]
+        },
+        {
+          "id": "largest-loss-in-nw-se-cw-and-stronger-north",
+          "object": "habitat:glacial-ice",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The largest mass loss is from the NW, SE and CW sectors, which are controlled by tidewater glaciers, and north Greenland (NO and NE) has played a stronger role in total mass loss than reported previously.",
+            "质量损失最大的是 NW、SE 和 CW 扇区，这些区域由入海冰川控制；格陵兰北部（NO 和 NE）在总质量损失中的作用比以往报告的更大。"
+          ],
+          "basis": [
+            "Regional mass-balance comparison.",
+            "区域质量平衡比较。"
+          ],
+          "locator": [
+            "Conclusions.",
+            "结论。"
+          ]
+        },
+        {
+          "id": "record-extends-earlier-by-20-30-years-85-percent-precision-thickness",
+          "object": "habitat:glacial-ice",
+          "predicate": "catalogues",
+          "evidence": "reported",
+          "statement": [
+            "The assessment extends prior records in time by 20 to 30 years and in quality by more than 20%; 85% of ice discharge is constrained with precision ice thickness and 15% from velocity-scaled reference fluxes.",
+            "该评估把先前的记录在时间上延长了 20 至 30 年，在质量上提高了 20% 以上；85% 的冰排放由精确冰厚数据约束，15% 由速度标定的参考通量约束。"
+          ],
+          "basis": [
+            "Description of the data used to constrain discharge.",
+            "对用于约束冰排放的数据的说明。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.aav9396",
+      "slug": "greenland-ice-sheet-millennium-sea-level-scenarios",
+      "title_zh": "未来千年格陵兰冰盖对海平面的贡献",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6584365/",
+      "type": [
+        "Ensemble ice-sheet simulations under emission scenarios",
+        "排放情景下的冰盖集合模拟"
+      ],
+      "scope": [
+        "The Greenland Ice Sheet under emission scenarios RCP 2.6, RCP 4.5 and RCP 8.5, simulated for the next thousand years.",
+        "RCP 2.6、RCP 4.5 和 RCP 8.5 排放情景下格陵兰冰盖未来千年的模拟。"
+      ],
+      "time": [
+        "Projections over the next thousand years, with results also given to 2200.",
+        "未来一千年的预估，同时给出至 2200 年的结果。"
+      ],
+      "design": [
+        "Ran an ensemble of simulations with the open-source Parallel Ice Sheet Model (PISM), partitioned mass loss between surface runoff and ice discharge, and quantified uncertainty across ensemble members.",
+        "用开源的 PISM 冰盖模式运行集合模拟，把质量损失划分为表面径流和冰排放两部分，并量化各集合成员间的不确定性。"
+      ],
+      "use": [
+        "Cite for scenario-dependent Greenland mass loss and sea-level contributions over a millennium, and for the importance of ice discharge through outlet glaciers.",
+        "可引用于随情景而异的格陵兰千年质量损失和海平面贡献，以及经由出口冰川的冰排放的重要性。"
+      ],
+      "limit": [
+        "The ranges are 16th–84th percentiles across an ensemble, and outlet-glacier retreat is strongly controlled by glacier geometry with adjacent glaciers behaving differently, so projections for individual outlet glaciers are uncertain.",
+        "范围值是集合的 16%—84% 分位数；出口冰川的退缩强烈受冰川几何形态控制，相邻冰川的行为也可能不同，因此对单个出口冰川的预估不确定。"
+      ],
+      "findings": [
+        {
+          "id": "mass-loss-8-25-26-57-72-100-percent-by-scenario",
+          "object": "habitat:glacial-ice",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Depending on the emission scenario, the Greenland Ice Sheet loses 8–25% (RCP 2.6), 26–57% (RCP 4.5) or 72–100% (RCP 8.5) of its present-day mass over the next millennium, contributing 0.59–1.88 m, 1.86–4.17 m or 5.23–7.28 m to global mean sea level (16th–84th percentile ranges).",
+            "取决于排放情景，格陵兰冰盖在未来千年中将失去目前质量的 8%—25%（RCP 2.6）、26%—57%（RCP 4.5）或 72%—100%（RCP 8.5），分别使全球平均海平面上升 0.59—1.88 米、1.86—4.17 米或 5.23—7.28 米（16%—84% 分位范围）。"
+          ],
+          "basis": [
+            "Ensemble of PISM simulations.",
+            "PISM 集合模拟。"
+          ],
+          "locator": [
+            "Results: \"Greenland in a thousand years\".",
+            "结果：\"Greenland in a thousand years\"。"
+          ]
+        },
+        {
+          "id": "rcp85-two-thirds-of-members-lose-over-90-percent",
+          "object": "habitat:glacial-ice",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "For RCP 8.5, 67% of ensemble members lose more than 90% of the initial ice volume and 58% lose more than 99%, including the control simulation; the authors conclude the ice sheet would disappear within a millennium.",
+            "在 RCP 8.5 下，67% 的集合成员失去初始冰量的 90% 以上，58% 失去 99% 以上（包括对照模拟）；作者认为冰盖将在一千年内消失。"
+          ],
+          "basis": [
+            "Ensemble statistics of final ice volume.",
+            "最终冰量的集合统计。"
+          ],
+          "locator": [
+            "Results: \"Greenland in a thousand years\"; Perspectives.",
+            "结果：\"Greenland in a thousand years\"；展望。"
+          ]
+        },
+        {
+          "id": "ice-discharge-2-39-cm-by-2200",
+          "object": "habitat:glacial-ice",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "At the start of the 21st century mass loss was roughly equally split between surface meltwater runoff and ice discharge, and ice discharge stays a major contributor in the 21st and 22nd centuries under every scenario, adding 2–39 cm to sea level by 2200 or 6–45% of total mass loss.",
+            "21 世纪初质量损失大致平均分配给表面融水径流和冰排放；在所有情景下，冰排放在 21 和 22 世纪仍是主要贡献者，到 2200 年使海平面上升 2—39 厘米，占总质量损失的 6%—45%。"
+          ],
+          "basis": [
+            "Partitioning of simulated mass loss between runoff and discharge.",
+            "对模拟的质量损失在径流和冰排放间划分。"
+          ],
+          "locator": [
+            "Results: \"Partitioning mass loss\".",
+            "结果：\"Partitioning mass loss\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0084761",
+      "slug": "herschel-island-polygon-soil-functional-genes",
+      "title_zh": "加拿大西北部北极多年冻土影响土壤中的微生物功能潜力与群落组成",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:q-pcr"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:methanogenesis",
+        "process:aerobic-methane-oxidation",
+        "process:nitrification"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3885591/",
+      "type": [
+        "Depth-resolved 16S survey with functional-gene qPCR",
+        "分层 16S 调查，并用 qPCR 测定功能基因"
+      ],
+      "scope": [
+        "Four low-center polygons on Herschel Island and the Yukon Coast in the Western Canadian Arctic, sampled in depth layers.",
+        "加拿大西部北极赫歇尔岛和育空海岸的 4 个低中心多边形，分层采样。"
+      ],
+      "time": [
+        "The sampling date is not stated in the sections reviewed; the vegetation period at the sites runs from mid-June to the end of September.",
+        "所审阅部分未说明采样日期；样地的植被期为每年 6 月中旬至 9 月底。"
+      ],
+      "design": [
+        "Sampled soil in depth layers in four polygons, amplified bacterial and archaeal 16S rRNA genes for community composition, and quantified functional genes such as pmoA, mcrA and amoA by qPCR.",
+        "在 4 个多边形中分层采集土壤，扩增细菌和古菌 16S rRNA 基因分析群落组成，并用 qPCR 定量 pmoA、mcrA、amoA 等功能基因。"
+      ],
+      "use": [
+        "Cite for the decline of bacterial diversity with depth in Arctic polygon soils and for abundant methane- and nitrogen-cycle genes in all four polygons.",
+        "可引用于北极多边形土壤中细菌多样性随深度下降，以及 4 个多边形中甲烷和氮循环基因均丰富。"
+      ],
+      "limit": [
+        "Four polygons at one region, so differences among polygons are descriptive; functional-gene copy numbers show potential, not process rates.",
+        "仅一个区域的 4 个多边形，多边形间的差异只是描述性的；功能基因拷贝数反映潜力，不是过程速率。"
+      ],
+      "findings": [
+        {
+          "id": "diversity-highest-at-surface-lake-polygon-most-diverse",
+          "object": "habitat:permafrost",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Bacterial and archaeal diversity were high (Shannon H′ of 5.8 and 4.7); bacterial diversity was highest in surface samples and decreased with depth, archaeal diversity peaked at 0–15 cm, and the Lake Polygon was the most diverse (H′ 6.2 for Bacteria, 4.9 for Archaea).",
+            "细菌和古菌多样性都较高（Shannon 指数 H′ 分别为 5.8 和 4.7）；细菌多样性在表层最高并随深度下降，古菌多样性在 0—15 厘米处最高，湖多边形（Lake Polygon）总体多样性最高（细菌 H′ 6.2，古菌 4.9）。"
+          ],
+          "basis": [
+            "Diversity indices from amplicon sequencing by depth and polygon.",
+            "按深度和多边形计算的扩增子测序多样性指数。"
+          ],
+          "locator": [
+            "Results: \"Biodiversity and richness indexes\".",
+            "结果：\"Biodiversity and richness indexes\"。"
+          ]
+        },
+        {
+          "id": "functional-gene-copies-abundant-in-all-polygons",
+          "object": "process:methanogenesis",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "Copy numbers per gram of wet soil were abundant for all functional genes investigated, including pmoA, mcrA and bacterial and archaeal amoA, in all four polygons.",
+            "在 4 个多边形中，所检测的功能基因（包括 pmoA、mcrA 以及细菌和古菌 amoA）每克湿土的拷贝数都很丰富。"
+          ],
+          "basis": [
+            "qPCR of functional genes.",
+            "功能基因的 qPCR。"
+          ],
+          "locator": [
+            "Results: \"Quantitative PCR\".",
+            "结果：\"Quantitative PCR\"。"
+          ]
+        },
+        {
+          "id": "depth-effect-related-to-c-n-ratio",
+          "object": "habitat:active-layer-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Depth strongly influenced microbial community structure and function, an effect related to an increase in the soil C:N ratio.",
+            "深度强烈影响微生物群落的结构和功能，这一效应与土壤碳氮比（C:N）的升高有关。"
+          ],
+          "basis": [
+            "Community and functional-gene patterns compared with soil properties by depth.",
+            "把群落和功能基因格局与各深度的土壤性质比较。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0170132",
+      "slug": "krill-fishery-predator-overlap-south-shetland",
+      "title_zh": "识别风险：南极磷虾渔业与斯科舍海依赖磷虾的捕食者同时重叠",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island",
+        "region:king-george-island",
+        "region:bransfield-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:animal-tracking"
+      ],
+      "taxa": [
+        "taxon:antarctic-krill",
+        "taxon:penguins",
+        "taxon:antarctic-fur-seal"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5234819/",
+      "type": [
+        "Telemetry and fishery-data overlap analysis",
+        "遥测与渔业数据的重叠分析"
+      ],
+      "scope": [
+        "Penguins and Antarctic fur seals tracked from Cape Shirreff (Livingston Island) and Admiralty Bay (King George Island), compared with krill fishing vessel hauls and krill acoustic data around the South Shetland Islands.",
+        "从 Cape Shirreff（利文斯顿岛）和 Admiralty Bay（乔治王岛）追踪的企鹅和南极海狗，与南设得兰群岛周边磷虾渔船的作业和磷虾声学数据比较。"
+      ],
+      "time": [
+        "Tracking and fishery data from 2009 to 2014.",
+        "2009—2014 年的追踪和渔业数据。"
+      ],
+      "design": [
+        "Compared at-sea locations from archival and satellite tags with haul-by-haul fishing locations and net depths, and compared dive depths with net and krill depths, across a range of spatial and temporal scales.",
+        "把档案式和卫星标签记录的海上位置与逐网次作业位置和网深比较，并把潜水深度与网深和磷虾深度比较，涵盖多种空间和时间尺度。"
+      ],
+      "use": [
+        "Cite for spatial overlap between the krill fishery and krill-dependent penguins and fur seals around the South Shetland Islands.",
+        "可引用于南设得兰群岛周边磷虾渔业与依赖磷虾的企鹅和海狗之间的空间重叠。"
+      ],
+      "limit": [
+        "Overlap is limited by the tracking data, which come from two field sites and a subset of animals, so unsampled predators and colonies are not represented.",
+        "重叠范围受追踪数据限制，数据仅来自两个野外站点的部分个体，未采样的捕食者和繁殖地没有被代表。"
+      ],
+      "findings": [
+        {
+          "id": "overlap-at-every-scale-broader-predator-range",
+          "object": "taxon:antarctic-krill",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The combined distribution of tracked penguins and fur seals tended to be broader than that of the fishery, and concurrent overlap occurred across the entire range of spatial and temporal scales considered, with frequent overlap near Cape Shirreff.",
+            "被追踪的企鹅和海狗的总体分布往往比渔业范围更广；在所考虑的全部空间和时间尺度上都出现了同时重叠，Cape Shirreff 附近重叠频繁。"
+          ],
+          "basis": [
+            "Spatial overlap of predator tracks and fishing hauls.",
+            "捕食者轨迹与捕捞作业位置的空间重叠。"
+          ],
+          "locator": [
+            "Results: \"Overlap in space\".",
+            "结果：\"Overlap in space\"。"
+          ]
+        },
+        {
+          "id": "important-overlap-areas-northern-shelf-and-bransfield",
+          "object": "region:bransfield-strait",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The overlap estimates identify the northern shelf of the South Shetland Islands and the Bransfield Strait as important areas for both the krill fishery and krill-dependent predators tracked from the two field sites.",
+            "重叠估计表明，南设得兰群岛北部陆架和布兰斯菲尔德海峡对磷虾渔业以及从两个野外站点追踪的依赖磷虾的捕食者都很重要。"
+          ],
+          "basis": [
+            "Authors' conclusion from the overlap analysis.",
+            "作者根据重叠分析得出的结论。"
+          ],
+          "locator": [
+            "Conclusions.",
+            "结论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-018-07865-9",
+      "slug": "late-2016-antarctic-sea-ice-retreat-ocean-atmosphere",
+      "title_zh": "持续的海洋变化促成了 2016 年末南极海冰的突然退缩",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6312884/",
+      "type": [
+        "Observational and reanalysis analysis with an atmospheric model experiment",
+        "观测与再分析分析，并辅以大气模式试验"
+      ],
+      "scope": [
+        "The sudden decrease of Antarctic sea ice extent in September–November 2016 (SON 2016) and the Southern Ocean changes before and after it.",
+        "2016 年 9—11 月（SON）南极海冰范围的突然减少，以及此前后南大洋的变化。"
+      ],
+      "time": [
+        "Analysis centred on 2016, with comparison to the 2000–2014 mean and to SON 2015.",
+        "以 2016 年为中心，并与 2000—2014 年平均值和 2015 年 SON 比较。"
+      ],
+      "design": [
+        "Examined sea surface temperatures, gridded Argo float temperatures, mixed-layer depths, wind stress curl and Ekman transport, and an atmospheric model experiment with specified tropical heating, to trace the causes of the 2016 retreat.",
+        "分析海表温度、格点化 Argo 浮标温度、混合层深度、风应力旋度和 Ekman 输送，并开展指定热带加热的大气模式试验，以追溯 2016 年退缩的原因。"
+      ],
+      "use": [
+        "Cite for the three-part explanation of the late-2016 Antarctic sea ice drop, combining a tropical Rossby-wave teleconnection, southward Ekman transport and decadal upward movement of warmer subsurface water.",
+        "可引用于对 2016 年末南极海冰骤降的三部分解释：热带 Rossby 波遥相关、向南的 Ekman 输送，以及年代际尺度上较暖次表层水向上移动。"
+      ],
+      "limit": [
+        "The explanation is based on one event and combines observations with a single atmospheric model experiment, and the authors state it is what the evidence indicates is likely, not a proven sequence.",
+        "解释基于单个事件，结合了观测和一个大气模式试验；作者表示这是证据显示的可能原因，而不是已证实的因果链。"
+      ],
+      "findings": [
+        {
+          "id": "growth-rate-2000-2014-nearly-5-times-1979-1999",
+          "object": "habitat:sea-ice",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Antarctic sea ice increased at +0.57 ± 0.33 × 10^6 km² per decade from 2000 to 2014, nearly a factor of 5 faster than the +0.12 ± 0.11 × 10^6 km² per decade of 1979–1999, before the sudden decrease in September–November 2016.",
+            "2000 至 2014 年南极海冰以每十年 +0.57 ± 0.33 × 10^6 km² 的速率增加，几乎是 1979—1999 年每十年 +0.12 ± 0.11 × 10^6 km² 的 5 倍，之后在 2016 年 9—11 月突然减少。"
+          ],
+          "basis": [
+            "Linear trends of sea ice extent with 5–95% confidence intervals.",
+            "带 5%—95% 置信区间的海冰范围线性趋势。"
+          ],
+          "locator": [
+            "Introduction.",
+            "引言。"
+          ]
+        },
+        {
+          "id": "sst-south-of-50s-flip-from-cold-to-warm-in-2016",
+          "object": "driver:temperature",
+          "predicate": "shifts_to",
+          "evidence": "reported",
+          "statement": [
+            "Zonal mean sea surface temperatures south of 50°S were about 0.5 °C colder than the 2000–2014 average in early 2016 but anomalously warm by nearly +0.5 °C by September–November 2016, and Argo data show local upper-ocean warming of nearly 2 °C in several sectors with shallower mixed layers.",
+            "50°S 以南的纬向平均海表温度在 2016 年初比 2000—2014 年平均值低约 0.5 °C，到 2016 年 9—11 月异常偏暖近 +0.5 °C；Argo 数据显示若干扇区上层海洋局地增暖近 2 °C，且混合层变浅。"
+          ],
+          "basis": [
+            "Zonal mean SST anomalies and gridded Argo float data.",
+            "纬向平均海表温度异常和格点化 Argo 浮标数据。"
+          ],
+          "locator": [
+            "Results: \"Tropical teleconnections…\" and \"Role of the ocean\".",
+            "结果：\"Tropical teleconnections…\" 与 \"Role of the ocean\"。"
+          ]
+        },
+        {
+          "id": "three-factors-behind-the-2016-retreat",
+          "object": "driver:southern-annular-mode",
+          "predicate": "drives",
+          "evidence": "inferred",
+          "statement": [
+            "The authors conclude that the rapid late-2016 sea ice decrease was likely caused by three factors: a tropical Rossby-wave teleconnection that produced a record negative Southern Annular Mode and warm, moist southward winds; the associated southward Ekman transport of warmer surface water; and a decadal trend of negative wind stress curl that had moved warmer subsurface water upward.",
+            "作者认为，2016 年末海冰快速减少很可能由三个因素造成：热带 Rossby 波遥相关产生了创纪录的南半球环状模负位相和温暖潮湿的偏南风；与之相关的向南 Ekman 输送将较暖的表层水带向南；以及年代际尺度上负风应力旋度趋势使较暖的次表层水上移。"
+          ],
+          "basis": [
+            "Authors' interpretation of the observations and model experiment.",
+            "作者对观测和模式试验的解释。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2020.00126",
+      "slug": "livingston-forefield-rock-soil-succession",
+      "title_zh": "海洋性南极冰川前缘岩石与土壤基质上微生物群落的差异定殖与演替",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:livingston-island"
+      ],
+      "habitats": [
+        "habitat:glacier-foreland",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:microscopy"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:primary-succession"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7018881/",
+      "type": [
+        "Chronosequence amplicon survey of bacteria, fungi and algae",
+        "细菌、真菌和藻类的时间序列扩增子调查"
+      ],
+      "scope": [
+        "The forefield of the Sally Rocks glacier tongue on Livingston Island (62°39′S, 60°21′W), South Shetland Islands, comparing moraine rocks (lithobiontic communities) with soils (edaphic communities).",
+        "南设得兰群岛利文斯顿岛（62°39′S，60°21′W）Sally Rocks 冰川舌前缘，比较冰碛岩石（石生群落）与土壤（土壤群落）。"
+      ],
+      "time": [
+        "Samples were collected in January 2014 along a chronosequence of less than 1, about 13 and 23 years since ice retreat.",
+        "2014 年 1 月沿冰川退缩后不足 1 年、约 13 年和 23 年的时间序列采样。"
+      ],
+      "design": [
+        "At each of three succession stages, 20 replicate 1 × 1 m sampling points were sampled for rocks and soils, and bacterial, fungal and algal communities were profiled by amplicon sequencing, with electron microscopy of the rock-dwelling communities.",
+        "在三个演替阶段各设 20 个 1 × 1 米重复采样点，采集岩石和土壤，用扩增子测序分析细菌、真菌和藻类群落，并对岩石生物群落做电镜观察。"
+      ],
+      "use": [
+        "Cite for a three-stage chronosequence at a Maritime Antarctic glacier front that compares rock and soil microbial communities, and for the phylum-level composition of both.",
+        "可引用于海洋性南极冰川前缘比较岩石和土壤微生物群落的三阶段时间序列，以及两类基质在门水平上的组成。"
+      ],
+      "limit": [
+        "Succession is inferred from sites of different ages at one glacier front rather than followed over time, and PCR with fungal and algal primers failed for some rock samples at the youngest stage.",
+        "演替是由同一冰川前缘不同年龄的站点推断的，而不是随时间追踪；最年轻阶段的部分岩石样品用真菌和藻类引物 PCR 扩增失败。"
+      ],
+      "findings": [
+        {
+          "id": "31-bacterial-phyla-led-by-proteobacteria-and-actinobacteria",
+          "object": "habitat:glacier-foreland",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Across the forefield, bacteria fell into 31 phyla, the most abundant being Proteobacteria and Actinobacteria (up to 71% of total diversity), followed by Bacteroidetes, Chloroflexi, Acidobacteria and others.",
+            "在整个前缘区，细菌分属 31 个门，丰度最高的是变形菌门和放线菌门（最高达总多样性的 71%），其次是拟杆菌门、绿弯菌门、酸杆菌门等。"
+          ],
+          "basis": [
+            "16S rRNA amplicon sequencing of rock and soil samples.",
+            "岩石和土壤样品的 16S rRNA 扩增子测序。"
+          ],
+          "locator": [
+            "Results: \"Microbial Diversity, Community Structure and Succession\".",
+            "结果：\"Microbial Diversity, Community Structure and Succession\"。"
+          ]
+        },
+        {
+          "id": "deinococcales-in-rocks-gemmatimonadales-in-soils",
+          "object": "habitat:polar-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Gemmatimonadales and some other orders were differentially more abundant in soil than in rock communities, whereas the order Deinococcales showed the reverse; in soils, Burkholderiales and Flavobacteriia declined along the chronosequence.",
+            "Gemmatimonadales 等一些目在土壤群落中的相对丰度高于岩石群落，而 Deinococcales 目则相反；在土壤中，Burkholderiales 和 Flavobacteriia 沿时间序列下降。"
+          ],
+          "basis": [
+            "Comparison of relative abundances between lithobiontic and edaphic communities and among stages.",
+            "比较石生群落与土壤群落之间及各阶段之间的相对丰度。"
+          ],
+          "locator": [
+            "Results: \"Microbial Diversity, Community Structure and Succession\".",
+            "结果：\"Microbial Diversity, Community Structure and Succession\"。"
+          ]
+        },
+        {
+          "id": "nine-fungal-phyla-ascomycota-47-percent",
+          "object": "habitat:glacier-foreland",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Nine fungal phyla were found among 1,210 OTUs in soil and rock communities; Ascomycota was the most abundant (47%), with Lecanoromycetes and Leotiomycetes among the dominant classes.",
+            "在土壤和岩石群落的 1,210 个 OTU 中发现 9 个真菌门；子囊菌门丰度最高（47%），茶渍纲（Lecanoromycetes）和锤舌菌纲（Leotiomycetes）等是优势类群。"
+          ],
+          "basis": [
+            "Fungal amplicon sequencing of rock and soil samples.",
+            "岩石和土壤样品的真菌扩增子测序。"
+          ],
+          "locator": [
+            "Results: \"Microbial Diversity, Community Structure and Succession\".",
+            "结果：\"Microbial Diversity, Community Structure and Succession\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2012.00403",
+      "slug": "mars-oasis-soil-metagenome-alexander-island",
+      "title_zh": "南部海洋性南极土壤的宏基因组分析",
+      "fields": [
+        "antarctic-prokaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3514609/",
+      "type": [
+        "Soil metagenome compared with earlier clone-library studies",
+        "土壤宏基因组，并与早期克隆文库研究比较"
+      ],
+      "scope": [
+        "Soil from the lower terrace of Mars Oasis, Alexander Island, on a moraine ridge formed by contact between the George VI Ice Shelf and Alexander Island.",
+        "亚历山大岛 Mars Oasis 下层台地的土壤，该台地位于乔治六世冰架与亚历山大岛接触形成的冰碛脊上。"
+      ],
+      "time": [
+        "Single soil sample; mean monthly air and soil (20 mm) temperatures at the site are 1 to 6 °C in January and −20 to −15 °C in June.",
+        "单个土壤样品；该地点月平均气温和土壤（20 毫米深）温度 1 月为 1—6 °C，6 月为 −20—−15 °C。"
+      ],
+      "design": [
+        "Sequenced soil DNA by 454 pyrosequencing, classified the reads by phylogeny and gene ontology, measured soil chemistry, and re-analysed an earlier clone library from the same oasis for comparison.",
+        "对土壤 DNA 做 454 焦磷酸测序，按系统发育和基因本体对读数分类，测定土壤化学性质，并重新分析同一绿洲早期的克隆文库作比较。"
+      ],
+      "use": [
+        "Cite for how much a pyrosequenced metagenome from one maritime Antarctic soil extended the genus list of earlier clone-library studies.",
+        "可引用于一个海洋性南极土壤的焦磷酸测序宏基因组在多大程度上扩展了早期克隆文库研究的属级名录。"
+      ],
+      "limit": [
+        "A single soil sample from one site, so the genus counts describe this soil and are not an Antarctic-wide inventory; reads were classified against reference databases.",
+        "仅来自一个地点的单个土壤样品，因此属数描述的是这份土壤，而不是整个南极的名录；读数是对照参考数据库分类的。"
+      ],
+      "findings": [
+        {
+          "id": "454-extended-genus-list-1026-new",
+          "object": "habitat:polar-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "The 454 data extended, rather than contradicted, the genera found in earlier clone-library studies: 140 genera were present in both, 56 only in clone-library studies and 1,026 only in this 454 study.",
+            "454 数据扩展而不是推翻了早期克隆文库研究发现的属：140 个属两者都有，56 个仅见于克隆文库研究，1,026 个仅见于这项 454 研究。"
+          ],
+          "basis": [
+            "Comparison of genus lists between the 454 metagenome and selected clone-library studies.",
+            "比较 454 宏基因组与选定克隆文库研究的属名录。"
+          ],
+          "locator": [
+            "Discussion: \"Biodiversity\".",
+            "讨论：\"Biodiversity\"。"
+          ]
+        },
+        {
+          "id": "proteobacteria-48-7-percent-of-454-phylogeny",
+          "object": "habitat:polar-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "In the 454 phylogeny Proteobacteria were represented by 320 genera with a percentage abundance of 48.7%, followed by Actinobacteria (78 genera, 10.6%), Firmicutes (85 genera, 7.9%) and Bacteroidetes (21 genera, 5.9%).",
+            "在 454 系统发育中，变形菌门由 320 个属代表，百分比丰度为 48.7%，其后是放线菌门（78 个属，10.6%）、厚壁菌门（85 个属，7.9%）和拟杆菌门（21 个属，5.9%）。"
+          ],
+          "basis": [
+            "Taxonomic classification of 454 reads against the SEED database.",
+            "把 454 读数对照 SEED 数据库做分类学注释。"
+          ],
+          "locator": [
+            "Results: \"Phylogeny from 454 pyrosequencing data\".",
+            "结果：\"Phylogeny from 454 pyrosequencing data\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.aaw0123",
+      "slug": "north-greenland-ablation-zone-expansion",
+      "title_zh": "消融区快速扩张加剧格陵兰岛北部的质量损失",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:regional-climate-model",
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6726448/",
+      "type": [
+        "Regional climate model analysis with satellite evaluation",
+        "区域气候模式分析，并以卫星资料评估"
+      ],
+      "scope": [
+        "The Greenland Ice Sheet, comparing its northern and southern sectors for 1991–2017 against 1958–1990.",
+        "格陵兰冰盖，比较其北部和南部扇区 1991—2017 年与 1958—1990 年的差异。"
+      ],
+      "time": [
+        "1958–2017, split into 1958–1990 and 1991–2017.",
+        "1958—2017 年，分为 1958—1990 年和 1991—2017 年两段。"
+      ],
+      "design": [
+        "Ran the regional climate model RACMO2.3p2 at 5.5 km, forced by ERA-40 and ERA-Interim reanalyses and downscaled to 1 km, and evaluated bare-ice extent against MODIS albedo observations.",
+        "在 5.5 公里分辨率下运行区域气候模式 RACMO2.3p2，以 ERA-40 和 ERA-Interim 再分析资料驱动并降尺度到 1 公里，并用 MODIS 反照率观测评估裸冰范围。"
+      ],
+      "use": [
+        "Cite for the faster ablation-zone and bare-ice growth in north Greenland than in the south and for the cloud and circulation changes behind it.",
+        "可引用于格陵兰北部消融区和裸冰区比南部扩张更快，以及背后的云量和环流变化。"
+      ],
+      "limit": [
+        "Results come from a regional model whose bare-ice extent is checked against MODIS but whose runoff cannot be observed directly, and the circulation changes are explained but not proven to persist.",
+        "结果来自区域模式，其裸冰范围经 MODIS 检验，但径流无法直接观测；环流变化得到了解释，但没有证明会持续。"
+      ],
+      "findings": [
+        {
+          "id": "runoff-up-42-percent-and-north-sectors-up-60-70",
+          "object": "process:surface-melt",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Ice-sheet mass loss is primarily driven by a 42% increase in runoff in 1991–2017 versus 1958–1990 (a trend of 6.6 ± 1.9 Gt per year squared, against 4.4 ± 0.4 for solid ice discharge); runoff rose by 33%, 60% and 70% in the SW, NW and NO sectors.",
+            "冰盖质量损失主要由 1991—2017 年径流较 1958—1990 年增加 42% 驱动（趋势为 6.6 ± 1.9 Gt/年²，而固体冰排放为 4.4 ± 0.4）；SW、NW 和 NO 扇区的径流分别增加 33%、60% 和 70%。"
+          ],
+          "basis": [
+            "RACMO2.3p2 runoff compared between two periods.",
+            "比较两个时段的 RACMO2.3p2 径流。"
+          ],
+          "locator": [
+            "Results: \"Increased runoff contribution…\".",
+            "结果：\"Increased runoff contribution…\"。"
+          ]
+        },
+        {
+          "id": "north-ablation-zone-plus-46-percent-bare-ice-plus-33",
+          "object": "habitat:ice-cap-surface",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "After 1990 the northern Greenland ablation zone expanded by 46%, almost twice as much as in the south (+25%), and the bare-ice zone grew by 33% in the north against 14% in the south, in good agreement with MODIS-derived bare-ice extent; the equilibrium-line altitude in the north moved up by about 200 m.",
+            "1990 年以后，格陵兰北部消融区扩大了 46%，几乎是南部（+25%）的两倍，裸冰区北部增长 33%、南部增长 14%，与 MODIS 得到的裸冰范围吻合良好；北部平衡线高度上升约 200 米。"
+          ],
+          "basis": [
+            "Snowline and bare-ice extent from the regional model, evaluated with MODIS.",
+            "区域模式给出的雪线和裸冰范围，并用 MODIS 评估。"
+          ],
+          "locator": [
+            "Results: \"Rapid snowline retreat amplifies…\".",
+            "结果：\"Rapid snowline retreat amplifies…\"。"
+          ]
+        },
+        {
+          "id": "anticyclonic-anomaly-raises-summer-cloud-5-and-10-percent",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "A persistent high-pressure ridge produced anomalous westerly advection of warm, humid air from Baffin Bay into the NO and NW sectors, raising summer cloud content after 1991 by 5% and 10% on average and up to 20% locally.",
+            "持续的高压脊使来自巴芬湾的暖湿空气异常西风平流进入 NO 和 NW 扇区，1991 年以后夏季云量平均分别增加 5% 和 10%，局部可达 20%。"
+          ],
+          "basis": [
+            "Circulation and cloud anomalies in the regional model, 1991–2017 minus 1958–1990.",
+            "区域模式中 1991—2017 年减 1958—1990 年的环流和云量异常。"
+          ],
+          "locator": [
+            "Results: \"Circulation change increases…\".",
+            "结果：\"Circulation change increases…\"。"
+          ]
+        },
+        {
+          "id": "summer-rainfall-up-42-percent-adds-8-percent-of-north-runoff",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Rising temperatures and increased cloudiness in the north also raised summer rainfall by about 42%, contributing 5 Gt per year or 8% of North Greenland runoff.",
+            "北部气温上升和云量增加还使夏季降雨增加约 42%，贡献了格陵兰北部径流的每年 5 Gt，即 8%。"
+          ],
+          "basis": [
+            "Rainfall contribution to runoff in the regional model.",
+            "区域模式中降雨对径流的贡献。"
+          ],
+          "locator": [
+            "Discussion.",
+            "讨论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/molbev/msab203",
+      "slug": "paraescarpia-echinospica-tubeworm-genome",
+      "title_zh": "支持深海管栖蠕虫 Paraescarpia echinospica 共生及几丁质管形成的基因组特征",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep symbioses",
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "mechanistic_context",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "regions": [
+        "region:haima-seep",
+        "region:south-china-sea"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:long-read-genome-sequencing",
+        "method:hi-c",
+        "method:phylogenetics"
+      ],
+      "taxa": [
+        "taxon:vestimentiferan-tubeworms"
+      ],
+      "processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8476170/",
+      "type": [
+        "Chromosome-scale host genome with comparative genomics",
+        "染色体水平的宿主基因组与比较基因组学"
+      ],
+      "scope": [
+        "The tubeworm Paraescarpia echinospica collected from the Haima cold seep in the South China Sea (16°43.80′N, 110°28.50′E, 1,390 m) with a manned submersible, compared with other annelid genomes including the vestimentiferan Lamellibrachia luymesi.",
+        "用载人潜水器采自南海海马冷泉（16°43.80′N，110°28.50′E，1,390 米）的管栖蠕虫 Paraescarpia echinospica，并与包括另一种管栖蠕虫 Lamellibrachia luymesi 在内的其他环节动物基因组比较。"
+      ],
+      "time": [
+        "A single genome assembly; not a time series.",
+        "单个基因组组装；不是时间序列。"
+      ],
+      "design": [
+        "Assembled the genome from Illumina, Oxford Nanopore and Hi-C data, dated the divergence from Lamellibrachia luymesi, and compared gene families, hemoglobin and hemerythrin genes and chitin synthase genes with other marine annelids.",
+        "用 Illumina、Oxford Nanopore 和 Hi-C 数据组装基因组，估算与 Lamellibrachia luymesi 的分歧时间，并把基因家族、血红蛋白与 hemerythrin 基因和几丁质合成酶基因与其他海洋环节动物比较。"
+      ],
+      "use": [
+        "Cite for the first chromosome-scale genome of this seep tubeworm and for gene-copy expansions in globin, hemerythrin and chitin synthase families.",
+        "可引用于这种冷泉管栖蠕虫的首个染色体水平基因组，以及珠蛋白、hemerythrin 和几丁质合成酶基因家族的拷贝数扩增。"
+      ],
+      "limit": [
+        "Gene-copy counts are compared with only a few other annelid genomes and the functional links to symbiosis and tube building are inferred from genome content, not shown experimentally.",
+        "基因拷贝数仅与少数几种环节动物基因组比较，与共生和造管的功能联系是从基因组内容推断的，没有经过实验验证。"
+      ],
+      "findings": [
+        {
+          "id": "chromosome-scale-assembly-1-09-gb",
+          "object": "taxon:vestimentiferan-tubeworms",
+          "predicate": "catalogues",
+          "evidence": "reported",
+          "statement": [
+            "Illumina, Oxford Nanopore and Hi-C data gave a 1.09 Gb assembly in which 7,379 contigs (85.18% of the genome size) were anchored to 14 pseudochromosomes (N50 = 67.53 Mb).",
+            "Illumina、Oxford Nanopore 和 Hi-C 数据得到 1.09 Gb 的组装，其中 7,379 个重叠群（占基因组大小的 85.18%）被锚定到 14 条拟染色体上（N50 = 67.53 Mb）。"
+          ],
+          "basis": [
+            "Genome assembly statistics.",
+            "基因组组装统计。"
+          ],
+          "locator": [
+            "Results: \"Genome Assembly\".",
+            "结果：\"Genome Assembly\"。"
+          ]
+        },
+        {
+          "id": "forty-five-expanded-gene-families-in-vestimentiferans",
+          "object": "process:chemosynthetic-symbiosis",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "Forty-five gene families were significantly expanded in both vestimentiferans, and these were mainly involved in chitin secretion, cell–matrix adhesion, receptor-mediated endocytosis and immune response, among other processes.",
+            "45 个基因家族在两种 Vestimentifera 管栖蠕虫中均显著扩增，主要涉及几丁质分泌、细胞–基质黏附、受体介导的内吞和免疫应答等过程。"
+          ],
+          "basis": [
+            "Gene-family comparison across selected metazoans and GO enrichment of the expanded families.",
+            "在选定的后生动物间比较基因家族，并对扩增的基因家族做 GO 富集分析。"
+          ],
+          "locator": [
+            "Results: \"Gene Family Expansion Enabled New Functions in Vestimentiferans\".",
+            "结果：\"Gene Family Expansion Enabled New Functions in Vestimentiferans\"。"
+          ]
+        },
+        {
+          "id": "hemoglobin-b1-26-copies-and-hemerythrin-expansion",
+          "object": "process:chemosynthetic-symbiosis",
+          "predicate": "encodes_potential_for",
+          "evidence": "reported",
+          "statement": [
+            "The genome encodes a single copy each of the globin subunits HbA2 and HbB2 but 26 copies of HbB1, and 14 hemerythrin copies (19 in Lamellibrachia luymesi versus zero to two in other marine annelids).",
+            "该基因组中珠蛋白亚基 HbA2 和 HbB2 各只有 1 个拷贝，而 HbB1 有 26 个拷贝；hemerythrin 有 14 个拷贝（Lamellibrachia luymesi 有 19 个，其他海洋环节动物为 0—2 个）。"
+          ],
+          "basis": [
+            "Gene-copy counts in the annotated genomes.",
+            "已注释基因组中的基因拷贝数。"
+          ],
+          "locator": [
+            "Results: \"Remodeling of the Host's Gaseous Transport and Sulfate Diffusion\" (Fig. 7A).",
+            "结果：\"Remodeling of the Host's Gaseous Transport and Sulfate Diffusion\"（图 7A）。"
+          ]
+        },
+        {
+          "id": "chitin-synthase-expansion-19-copies",
+          "object": "taxon:vestimentiferan-tubeworms",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Chitin synthase genes, which lengthen the chitin chains of the noncalcareous tube, are expanded to 19 copies in P. echinospica and 12 in L. luymesi, compared with four in Capitella teleta and five in another marine annelid.",
+            "催化几丁质链延伸、参与非钙质管形成的几丁质合成酶基因在 P. echinospica 中扩增到 19 个拷贝，在 L. luymesi 中为 12 个，而 Capitella teleta 为 4 个，另一种海洋环节动物为 5 个。"
+          ],
+          "basis": [
+            "Gene-copy counts of chitin synthase in annotated annelid genomes.",
+            "已注释环节动物基因组中几丁质合成酶的基因拷贝数。"
+          ],
+          "locator": [
+            "Results: \"Thick-Walled Tube Provides Better Protection and Support for Vestimentiferans\".",
+            "结果：\"Thick-Walled Tube Provides Better Protection and Support for Vestimentiferans\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41396-021-00903-3",
+      "slug": "sulfur-bacteria-dissolve-seep-carbonates",
+      "title_zh": "硫细菌促进海洋甲烷冷泉自生碳酸盐的溶解",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry",
+        "Cold-seep prokaryotes"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "mechanistic_context",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "regions": [
+        "region:northeast-pacific-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-carbonate",
+        "habitat:benthic-microbial-mat",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:microscopy"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:sulfur-oxidation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8245480/",
+      "type": [
+        "Carbonate community survey with biofilm reactor experiments",
+        "碳酸盐群落调查与生物膜反应器实验"
+      ],
+      "scope": [
+        "Carbonate rock with bacterial mats from the Del Mar East Seep (about 1,032 m, off southern California), and aragonite coupons colonized in continuous-flow reactors by a sulfur-oxidizing bacterium isolated from a marine methane seep.",
+        "来自 Del Mar East 冷泉（约 1,032 米，美国加州南部外海）的带细菌席碳酸盐岩，以及在连续流反应器中由一株分离自海洋甲烷冷泉的硫氧化细菌定殖的文石片。"
+      ],
+      "time": [
+        "Not applicable; a one-time sampling and laboratory experiments.",
+        "不适用；一次性采样与实验室实验。"
+      ],
+      "design": [
+        "Characterized the carbonate community at Del Mar, grew a seep-derived sulfur-oxidizing strain as a biofilm on aragonite in reactors with and without thiosulfate, imaged pH gradients in the biofilm by confocal microscopy, and extrapolated dissolution rates to seep carbonate coverage.",
+        "分析 Del Mar 碳酸盐上的群落，让一株来自冷泉的硫氧化菌在有或无硫代硫酸盐的反应器中于文石上形成生物膜，用共聚焦显微镜成像生物膜内的 pH 梯度，并把溶解速率外推到冷泉碳酸盐覆盖面积。"
+      ],
+      "use": [
+        "Cite for the experimental result that sulfur oxidation by a seep bacterium speeds aragonite dissolution well above abiotic dissolution, and for the authors' estimate that this could make part of the carbon in seep carbonates geologically labile.",
+        "可引用于一株冷泉细菌的硫氧化作用使文石溶解速率显著高于非生物溶解这一实验结果，以及作者关于这可能使冷泉碳酸盐中部分碳在地质上变得不稳定的估算。"
+      ],
+      "limit": [
+        "The rates come from one bacterial strain growing on aragonite in reactors and the global estimate is an extrapolation that the authors say carries considerable uncertainty, so it is not a measured seafloor dissolution flux.",
+        "速率来自一株细菌在反应器中于文石上生长的结果，全球估算是外推结果，作者自己指出其不确定性很大，因此并非实测的海底溶解通量。"
+      ],
+      "findings": [
+        {
+          "id": "thiosulfate-oxidation-speeds-aragonite-dissolution",
+          "object": "habitat:seep-carbonate",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "In reactor experiments, sulfuric acid produced by thiosulfate oxidation raised the aragonite dissolution rate by nearly a factor of 12 compared with CO2 from organic carbon oxidation and by a factor of 7 compared with abiotic dissolution.",
+            "反应器实验中，硫代硫酸盐氧化产生的硫酸使文石溶解速率比有机碳氧化产生 CO2 时提高近 12 倍，比非生物溶解提高 7 倍。"
+          ],
+          "basis": [
+            "Continuous-flow reactor runs with and without the bacterium and thiosulfate.",
+            "有无该细菌及硫代硫酸盐的连续流反应器实验。"
+          ],
+          "locator": [
+            "Results: \"Biofilm reactor experiments\".",
+            "结果：\"Biofilm reactor experiments\"。"
+          ]
+        },
+        {
+          "id": "ph-gradient-through-biofilm-on-thiosulfate",
+          "object": "process:sulfur-oxidation",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "In biofilms grown with thiosulfate, confocal imaging showed a pH gradient from the mineral surface through the biofilm into the medium.",
+            "在含硫代硫酸盐条件下形成的生物膜中，共聚焦成像显示 pH 从矿物表面穿过生物膜直至培养基形成梯度。"
+          ],
+          "basis": [
+            "Laser scanning confocal microscopy of biofilms on aragonite.",
+            "对文石上的生物膜进行激光扫描共聚焦显微成像。"
+          ],
+          "locator": [
+            "Results: \"Imaging biofilm acidification\".",
+            "结果：\"Imaging biofilm acidification\"。"
+          ]
+        },
+        {
+          "id": "estimated-geological-lability-of-seep-carbonate-carbon",
+          "object": "habitat:seep-carbonate",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Using mat coverage at seeps and the experimental dissolution rates, the authors estimate an annual geological lability of 3.56% (range 1.38–11.92%) of the methane-derived carbon thought to be sequestered as stable authigenic carbonate, and note considerable uncertainty.",
+            "作者利用冷泉的菌席覆盖率和实验溶解速率估算：每年有 3.56%（范围 1.38—11.92%）被认为以稳定自生碳酸盐形式封存的甲烷源碳在地质上不稳定，并指出该估算不确定性很大。"
+          ],
+          "basis": [
+            "Extrapolation from mat coverage and reactor dissolution rates.",
+            "基于菌席覆盖率和反应器溶解速率的外推。"
+          ],
+          "locator": [
+            "Discussion: \"Implications for the global carbon cycle\".",
+            "讨论：\"Implications for the global carbon cycle\"。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2015.00399",
+      "slug": "svalbard-active-layer-summer-winter-bacteria",
+      "title_zh": "基于 DNA 和 RNA 分析揭示斯瓦尔巴永久冻土活动层夏季与冬季不同的细菌群落",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:active-layer-soil",
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:q-pcr"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:microbial-seasonality",
+        "process:nitrogen-fixation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415418/",
+      "type": [
+        "Year-round DNA and RNA 16S survey of the active layer",
+        "活动层全年 DNA 与 RNA 的 16S 调查"
+      ],
+      "scope": [
+        "Arctic tundra in Adventdalen, Svalbard (78.172°N, 16.062°E), dominated by Salix polaris and Luzula arcuata, sampled within a 3 × 3 m area.",
+        "斯瓦尔巴 Adventdalen 的北极冻原（78.172°N，16.062°E），以极地柳（Salix polaris）和 Luzula arcuata 为主，在 3 × 3 米范围内采样。"
+      ],
+      "time": [
+        "Twelve soil cores were collected at about monthly intervals from 17 June 2010 to 31 May 2011.",
+        "2010 年 6 月 17 日至 2011 年 5 月 31 日约每月采集一个土芯，共 12 个。"
+      ],
+      "design": [
+        "Co-extracted DNA and RNA from each core, sequenced 16S rRNA genes and transcripts (cDNA), quantified their copy numbers by qPCR, and tracked the abundance of taxa over the year.",
+        "从每个土芯共提取 DNA 和 RNA，测序 16S rRNA 基因和转录本（cDNA），用 qPCR 定量其拷贝数，并追踪各类群全年丰度的变化。"
+      ],
+      "use": [
+        "Cite for a year-round record of active-layer bacteria in High-Arctic tundra, including evidence that the potentially active community kept transcribing during winter.",
+        "可引用于高北极冻原活动层细菌的全年记录，包括潜在活跃群落在冬季仍保持转录的证据。"
+      ],
+      "limit": [
+        "One 3 × 3 m plot sampled once a month for a single year, so year-to-year variation is not captured; 16S transcripts indicate potential activity and not measured rates.",
+        "单个 3 × 3 米样方、仅一年每月采样一次，不能反映年际变化；16S 转录本指示潜在活性，不等于实测速率。"
+      ],
+      "findings": [
+        {
+          "id": "rrna-copies-and-transcript-gene-ratio-33",
+          "object": "habitat:active-layer-soil",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "16S rRNA gene copy numbers ranged from 0.1 × 10^9 to 12 × 10^9 copies per gram dry soil and transcript copy numbers from 2.8 × 10^9 to 136 × 10^9; the average transcript-to-gene ratio over the study period was 33 ± 8.2 (n = 12).",
+            "16S rRNA 基因拷贝数为每克干土 0.1 × 10^9 至 12 × 10^9，转录本拷贝数为 2.8 × 10^9 至 136 × 10^9；研究期间转录本与基因拷贝数的平均比值为 33 ± 8.2（n = 12）。"
+          ],
+          "basis": [
+            "qPCR of 16S rRNA genes and transcripts.",
+            "对 16S rRNA 基因和转录本做 qPCR。"
+          ],
+          "locator": [
+            "Results: \"16s rRNA gene and transcript copy number\".",
+            "结果：\"16s rRNA gene and transcript copy number\"。"
+          ]
+        },
+        {
+          "id": "cyanobacteria-017-to-23-percent-of-cdna",
+          "object": "process:microbial-seasonality",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The relative abundance of most phyla was stable over the year, but Cyanobacteria varied strongly with season, from 0.17 ± 0.07% of the cDNA sequences in January to 23 ± 6% in the June sample.",
+            "大多数门的相对丰度全年保持稳定，但蓝细菌随季节变化显著，在 cDNA 序列中的占比从 1 月的 0.17 ± 0.07% 升至 6 月样品的 23 ± 6%。"
+          ],
+          "basis": [
+            "Relative abundance of 16S rRNA transcript sequences by month.",
+            "按月统计 16S rRNA 转录本序列的相对丰度。"
+          ],
+          "locator": [
+            "Results: \"Seasonal variation in bacterial taxa\".",
+            "结果：\"Seasonal variation in bacterial taxa\"。"
+          ]
+        },
+        {
+          "id": "acidobacteria-rise-with-onset-of-freezing",
+          "object": "habitat:active-layer-soil",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Acidobacteria rose from 11% in October to 23% in November as Alphaproteobacteria declined, and the shifts in these two groups coincided with the onset of soil freezing; the authors conclude that the potentially active community differed between summer and winter and apparently stayed active during winter.",
+            "随着 α-变形菌下降，酸杆菌门从 10 月的 11% 升至 11 月的 23%，这两类群的变化与土壤开始冻结同步；作者认为潜在活跃群落在夏季和冬季不同，并且冬季显然仍保持活性。"
+          ],
+          "basis": [
+            "Monthly 16S rRNA gene and transcript composition compared with soil freezing.",
+            "把每月 16S rRNA 基因和转录本组成与土壤冻结情况比较。"
+          ],
+          "locator": [
+            "Results: \"Seasonal variation of the potentially active bacteria\"; Conclusion.",
+            "结果：\"Seasonal variation of the potentially active bacteria\"；结论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.7717/peerj.7398",
+      "slug": "svanefjell-barents-sea-seep-megafauna-imaging",
+      "title_zh": "基于影像的定量比较显示，巴伦支海西南部一处弱烃类渗漏点的大型底栖动物多样性和丰度更高",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "interface",
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "regions": [
+        "region:arctic-nordic-seeps"
+      ],
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:benthos",
+        "habitat:seep-interface"
+      ],
+      "methods": [
+        "method:seafloor-imaging",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689391/",
+      "type": [
+        "Seafloor image survey with sediment geochemistry at a weak seep",
+        "弱渗漏点的海底影像调查与沉积物地球化学"
+      ],
+      "scope": [
+        "The Svanefjell seep on the Barents Sea shelf off Hammerfest, northern Norway, at about 380 m depth (72°4′N, 21°48′E), compared with a non-seep background area.",
+        "挪威北部哈默菲斯特外海巴伦支海陆架上约 380 米深（72°4′N，21°48′E）的 Svanefjell 冷泉，与非渗漏背景区比较。"
+      ],
+      "time": [
+        "Seafloor mosaicking surveys in 2018.",
+        "2018 年的海底影像镶嵌调查。"
+      ],
+      "design": [
+        "Video imagery taken about 2 m above the seabed was sampled every five seconds and stitched into georeferenced mosaics of a seep area (mosaic A) and a non-seep background area (mosaic B); animals in each mosaic were counted, and four push cores from the seep were analysed for sulfide and sulfate.",
+        "在距海底约 2 米处拍摄的视频每隔 5 秒取一帧，拼接成渗漏区（镶嵌图 A）和非渗漏背景区（镶嵌图 B）的地理配准镶嵌图，并对其中的动物计数；同时对渗漏区的 4 个推杆岩心分析硫化物和硫酸盐。"
+      ],
+      "use": [
+        "Cite for an Arctic shelf example in which a weakly seeping site had more megafaunal taxa and individuals than the adjacent non-seep seafloor, and for sulfide that was undetectable at the sediment–water interface.",
+        "可引用于北极陆架上一个弱渗漏点的大型底栖动物类群和个体数多于相邻非渗漏海底的实例，以及沉积物–水界面处检测不到硫化物这一观测。"
+      ],
+      "limit": [
+        "One seep mosaic and one background mosaic at a single site in one year, so the comparison is unreplicated; counts cover animals visible in the images and do not capture infauna or small animals.",
+        "单一站点、单一年份的一幅渗漏区镶嵌图与一幅背景区镶嵌图，比较没有重复；计数仅涵盖影像中可见的动物，不包括内栖动物和小型动物。"
+      ],
+      "findings": [
+        {
+          "id": "seep-mosaic-more-taxa-and-individuals",
+          "object": "habitat:cold-seep",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "The seep mosaic showed cnidarians, sponges, seastars and fish, while the non-seep background mosaic had clearly fewer taxa and fewer individuals overall.",
+            "渗漏区镶嵌图中可见刺胞动物、海绵、海星和鱼类，而非渗漏背景区镶嵌图中的类群和个体数总体上明显更少。"
+          ],
+          "basis": [
+            "Counts of animals in the two georeferenced image mosaics.",
+            "对两幅地理配准影像镶嵌图中的动物计数。"
+          ],
+          "locator": [
+            "Results (first paragraphs; Figs. 2–3, Table 1).",
+            "结果（开头段落；图 2—3，表 1）。"
+          ]
+        },
+        {
+          "id": "sponges-269-vs-19-individuals",
+          "object": "habitat:benthos",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Sponges were far more numerous in the seep mosaic (269 individuals) than in the non-seep mosaic (19 individuals).",
+            "海绵在渗漏区镶嵌图中（269 个个体）远多于非渗漏区镶嵌图（19 个个体）。"
+          ],
+          "basis": [
+            "Counts of sponge individuals in the two image mosaics.",
+            "两幅影像镶嵌图中海绵个体的计数。"
+          ],
+          "locator": [
+            "Results (sponge counts).",
+            "结果（海绵计数）。"
+          ]
+        },
+        {
+          "id": "sulfide-undetectable-at-sediment-water-interface",
+          "object": "habitat:seep-interface",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Sulfide was undetectable at the sediment–water interface in all push cores and usually in the first few centimetres; in three cores it was detectable at high micromolar concentrations deeper in the sediment, reaching 176 µM at 16 cm in one core.",
+            "所有推杆岩心在沉积物–水界面处均检测不到硫化物，通常在最初几厘米内也检测不到；其中三个岩心在更深处可检出高微摩尔浓度的硫化物，其中一个岩心在 16 厘米处达 176 µM。"
+          ],
+          "basis": [
+            "Sulfide measured along the length of the cores with the Cline method.",
+            "用 Cline 法沿岩心长度测定硫化物。"
+          ],
+          "locator": [
+            "Results (seep geochemistry; Fig. 6, Table S1).",
+            "结果（冷泉地球化学；图 6，表 S1）。"
+          ]
+        },
+        {
+          "id": "high-latitude-seep-with-higher-abundance-and-taxa",
+          "object": "habitat:cold-seep",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "The authors conclude that this southwestern Barents Sea site hosts both higher megafaunal abundance and more megafaunal taxa than the adjacent non-seep seafloor, so the common view of seeps as high-abundance but low-diversity does not hold in this high-latitude setting.",
+            "作者认为，巴伦支海西南部这一站点的大型底栖动物丰度更高、类群也更多，超过相邻的非渗漏海底；因此，冷泉“高丰度但低多样性”的常见看法在这一高纬度环境中并不成立。"
+          ],
+          "basis": [
+            "Authors' interpretation of the two-mosaic comparison.",
+            "作者对两幅镶嵌图比较结果的解释。"
+          ],
+          "locator": [
+            "Conclusions.",
+            "结论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0207305",
+      "slug": "tyrrhenian-abiotic-methane-seeps-aom-carbonate",
+      "title_zh": "第勒尼安海非生物成因甲烷冷泉中的甲烷厌氧氧化诱导碳酸盐沉淀",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep biogeochemistry"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "regions": [
+        "region:mediterranean-seeps"
+      ],
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment",
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:isotope-rate-assay",
+        "method:laboratory-incubation"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:sulfur-reduction"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300204/",
+      "type": [
+        "Shallow-water seep survey with porewater and gas geochemistry and tracer incubations",
+        "浅水冷泉调查，结合孔隙水与气体地球化学及示踪剂培养"
+      ],
+      "scope": [
+        "Gas seeps of the Tuscan Archipelago in the Tyrrhenian Sea: the Pomonte seeps off western Elba, seeps near Pianosa and the islet Scoglio d'Africa about 40 km south of Elba, with sediment, porewater and gas samples.",
+        "第勒尼安海托斯卡纳群岛的气体渗漏：厄尔巴岛西侧的波蒙泰冷泉、皮亚诺萨岛附近的冷泉，以及厄尔巴岛以南约 40 公里的 Scoglio d'Africa 小岛，采集沉积物、孔隙水和气体样品。"
+      ],
+      "time": [
+        "The Pomonte seep area was investigated by SCUBA diving from 2008 to 2011 and in 2015.",
+        "波蒙泰冷泉区在 2008—2011 年和 2015 年由水肺潜水调查。"
+      ],
+      "design": [
+        "Mapped seep occurrence, analysed sediment composition, porewater sulphate, chloride and sulphide, and gas isotopes, and ran sediment incubations with 35S and 14C tracers to measure methane oxidation and sulphate reduction rates.",
+        "绘制冷泉分布，分析沉积物组成、孔隙水硫酸盐、氯化物和硫化物及气体同位素，并用 35S 和 14C 示踪剂做沉积物培养，测定甲烷氧化和硫酸盐还原速率。"
+      ],
+      "use": [
+        "Cite for shallow-water Mediterranean seeps whose methane is attributed to abiotic processes in a fluid–rock system, and for high rates of anaerobic methane oxidation in their sediments.",
+        "可引用于甲烷被归因于流体—岩石体系非生物过程的地中海浅水冷泉，以及其沉积物中较高的厌氧甲烷氧化速率。"
+      ],
+      "limit": [
+        "A few emission spots in shallow water, with rates measured in sediment incubations and not in situ, so they show the potential of seep sediments rather than fluxes; the abiotic origin is inferred from gas isotopes and geological setting and is not directly demonstrated.",
+        "仅浅水中少数排气点，速率在沉积物培养而非原位测得，因此反映的是冷泉沉积物的潜力而非通量；非生物成因由气体同位素和地质背景推断，并未直接证明。"
+      ],
+      "findings": [
+        {
+          "id": "abiotic-methane-isotope-signature",
+          "object": "habitat:cold-seep",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "Methane at Pomonte has a carbon isotope composition (δ13C of about −18‰) much less negative than typical methane at sediment-derived hydrocarbon seeps, and the authors conclude that the gas seeps are likely due to abiotic processes in a fluid–rock system.",
+            "波蒙泰甲烷的碳同位素组成（δ13C 约 −18‰）远不如沉积物来源烃类冷泉的典型甲烷偏负，作者认为这些气体渗漏很可能源于流体—岩石体系中的非生物过程。"
+          ],
+          "basis": [
+            "Carbon isotope analysis of seep gas, interpreted against the geological setting.",
+            "对冷泉气体做碳同位素分析，并结合地质背景解释。"
+          ],
+          "locator": [
+            "Results and discussion: \"Abiotic methane seepage at Pomonte\".",
+            "结果与讨论：\"Abiotic methane seepage at Pomonte\"。"
+          ]
+        },
+        {
+          "id": "high-aom-rates-in-sediment",
+          "object": "process:anaerobic-methane-oxidation",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Sediment incubations showed high anaerobic methane oxidation rates at emission spot 1, with a maximum of 39 µmol per litre per day in the porewater at 40 cm depth, similar whether measured with 35S or 14C tracers, whereas organoclastic sulphate reduction without added methane was very low (maximum 2.5 ± 3.8 µmol per litre per day).",
+            "沉积物培养显示 1 号排气点的厌氧甲烷氧化速率很高，孔隙水中 40 厘米深处最大为每天每升 39 微摩尔，用 35S 或 14C 示踪剂测得结果相近；而未添加甲烷时的有机碎屑硫酸盐还原速率很低（最大每天每升 2.5 ± 3.8 微摩尔）。"
+          ],
+          "basis": [
+            "Tracer incubations of sediment from emission spots with and without methane.",
+            "对排气点沉积物在添加和未添加甲烷条件下做示踪剂培养。"
+          ],
+          "locator": [
+            "Results: \"Potential sulphate reduction and methane oxidation rates in seep-related…\"; Table 5.",
+            "结果：\"Potential sulphate reduction and methane oxidation rates in seep-related…\"；表 5。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0211616",
+      "slug": "us-atlantic-margin-bathymodiolus-gill-symbionts",
+      "title_zh": "美国大西洋边缘化能合成生境中深海偏顶蛤及其鳃共生菌的分子特征",
+      "fields": [
+        "global-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep symbioses",
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "collection": "global-cold-seeps",
+      "comparison_role": "regional_comparison",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "regions": [
+        "region:atlantic-seeps"
+      ],
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:phylogenetics"
+      ],
+      "taxa": [
+        "taxon:bathymodiolin-mussels",
+        "taxon:campylobacterota",
+        "taxon:gammaproteobacteria"
+      ],
+      "processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6417655/",
+      "type": [
+        "Host and gill-symbiont molecular survey",
+        "宿主与鳃共生菌的分子调查"
+      ],
+      "scope": [
+        "Bathymodiolin mussels from methane seeps near Baltimore Canyon and Norfolk Canyon (and a third mid-Atlantic seep site) off the northeastern United States, analysed alongside sequences from Gulf of Mexico and other Atlantic bathymodiolins.",
+        "采自美国东北部外海巴尔的摩峡谷和诺福克峡谷附近（以及第三个中大西洋冷泉站点）甲烷冷泉的深海偏顶蛤类贻贝，并与墨西哥湾及其他大西洋深海偏顶蛤的序列一并分析。"
+      ],
+      "time": [
+        "Mussels were collected in 2012, 2013 and 2017.",
+        "贻贝于 2012 年、2013 年和 2017 年采集。"
+      ],
+      "design": [
+        "Identified host species with mitochondrial genes and profiled gill symbionts with 16S metabarcode libraries from several primer sets, then placed the symbiont sequences in phylogenetic trees.",
+        "用线粒体基因鉴定宿主物种，用多套引物的 16S 元条形码文库分析鳃共生菌，并把共生菌序列放入系统发育树。"
+      ],
+      "use": [
+        "Cite for the first co-occurrence of Bathymodiolus childressi with its sister species on the Atlantic margin, and for thiotrophic Campylobacterota found alongside the methanotroph in B. childressi gills.",
+        "可引用于大西洋边缘首次记录到 Bathymodiolus childressi 与其姊妹种共同出现，以及 B. childressi 鳃中除甲烷氧化菌外还有硫营养型 Campylobacterota。"
+      ],
+      "limit": [
+        "Ten mussels were analysed for symbionts, so the share of mussels with Campylobacterota rests on a small sample; the sequence data show which symbionts are present but not what each contributes to host nutrition.",
+        "共分析了 10 只贻贝的共生菌，因此含 Campylobacterota 的贻贝比例基于小样本；序列数据只表明存在哪些共生菌，不能说明各自对宿主营养的贡献。"
+      ],
+      "findings": [
+        {
+          "id": "mid-atlantic-seep-mussels-mostly-b-childressi",
+          "object": "taxon:bathymodiolin-mussels",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Most mussels from the mid-Atlantic seeps were Bathymodiolus childressi; molecular data also showed a single individual likely conspecific with B. mauritanicus / B. sp. B BAP at Baltimore Canyon and a single B. heckerae at Norfolk Canyon. The B. heckerae, found at 1,494 m, extends the species' known depth range, and the authors report the first co-occurrence of B. childressi with its sister species.",
+            "中大西洋冷泉的贻贝大多是 Bathymodiolus childressi；分子数据还显示巴尔的摩峡谷有一个个体可能与 B. mauritanicus / B. sp. B BAP 同种，诺福克峡谷有一个 B. heckerae。该 B. heckerae 采自 1,494 米，扩展了该物种已知的深度范围；作者还报告了 B. childressi 与其姊妹种的首次共同出现。"
+          ],
+          "basis": [
+            "Molecular identification with two mitochondrial genes.",
+            "用两个线粒体基因进行分子鉴定。"
+          ],
+          "locator": [
+            "Results: \"Presence of three…\" (host identification).",
+            "结果：\"Presence of three…\"（宿主鉴定）。"
+          ]
+        },
+        {
+          "id": "methanotroph-in-all-ten-with-campylobacterota-in-four",
+          "object": "habitat:seep-symbiosis",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "A dominant gammaproteobacterial methanotroph was present in all ten mid-Atlantic seep mussels analysed (nine B. childressi and one B. cf. mauritanicus), and two phylotypes of Campylobacterota co-occurred in four of the ten.",
+            "在分析的 10 只中大西洋冷泉贻贝（9 只 B. childressi 和 1 只 B. cf. mauritanicus）中，全部含有占优势的γ-变形菌甲烷氧化菌，其中 4 只还同时含有两个 Campylobacterota 系统型。"
+          ],
+          "basis": [
+            "16S metabarcode libraries from the gills of ten mussels.",
+            "10 只贻贝鳃的 16S 元条形码文库。"
+          ],
+          "locator": [
+            "Results: \"Evidence of thiotrophy within MAS…\".",
+            "结果：\"Evidence of thiotrophy within MAS…\"。"
+          ]
+        },
+        {
+          "id": "campylobacterota-clades-linked-to-sulfur-oxidation",
+          "object": "taxon:campylobacterota",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "One Campylobacterota phylotype fell in the same clade as those from Gulf of Mexico B. childressi, and the other belonged to a clade shared by sulfur-oxidizing Campylobacterota; the authors interpret this as evidence that B. childressi uses sulfur through thiotrophic epibionts.",
+            "一个 Campylobacterota 系统型与墨西哥湾 B. childressi 中的同属一支，另一个属于含硫氧化 Campylobacterota 的分支；作者据此认为 B. childressi 通过硫营养型附着菌利用硫。"
+          ],
+          "basis": [
+            "Phylogenetic placement of the Campylobacterota 16S sequences; authors' interpretation.",
+            "Campylobacterota 16S 序列的系统发育定位及作者的解释。"
+          ],
+          "locator": [
+            "Results (same section) and Conclusion.",
+            "结果（同一小节）与结论。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0072246",
+      "slug": "weddell-krill-growth-habitat-climate-projections",
+      "title_zh": "气候变化对南大洋威德尔象限南极磷虾栖息地的潜在影响",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749108/",
+      "type": [
+        "Statistical growth-habitat model driven by climate projections",
+        "由气候预估驱动的统计生长栖息地模型"
+      ],
+      "scope": [
+        "Growth habitat of Antarctic krill in the Weddell quadrant of the Southern Ocean, from sea surface temperature projections under three emission scenarios (RCP2.6, RCP4.5 and RCP8.5).",
+        "南大洋威德尔象限南极磷虾的生长栖息地，基于三种排放情景（RCP2.6、RCP4.5 和 RCP8.5）的海表温度预估。"
+      ],
+      "time": [
+        "Sea surface temperature projections for 1990–2100 combined with summer chlorophyll-a observed from December 1997 to March 2010.",
+        "1990—2100 年海表温度预估，结合 1997 年 12 月至 2010 年 3 月观测到的夏季叶绿素 a。"
+      ],
+      "design": [
+        "Used a statistical model that relates krill daily growth to sea surface temperature, chlorophyll-a and body length to compute Gross Growth Potential, then drove it with CMIP5 temperature projections while holding chlorophyll-a at observed values.",
+        "用把磷虾日生长与海表温度、叶绿素 a 和体长联系起来的统计模型计算总生长潜力（Gross Growth Potential），再用 CMIP5 温度预估驱动，叶绿素 a 保持在观测值。"
+      ],
+      "use": [
+        "Cite for projected declines in krill growth habitat with warming that are largest where the Antarctic Circumpolar Current lies.",
+        "可引用于变暖背景下磷虾生长栖息地的预估下降，且下降在南极绕极流所在位置最大。"
+      ],
+      "limit": [
+        "The projections vary only sea surface temperature and keep chlorophyll-a unchanged, and the model covers growth habitat rather than krill abundance or other life stages, so the projected declines are conditional on those assumptions.",
+        "预估只改变海表温度、叶绿素 a 保持不变，且模型只覆盖生长栖息地而不是磷虾丰度或其他生活史阶段，因此预估的下降取决于这些假设。"
+      ],
+      "findings": [
+        {
+          "id": "ggp-declines-16-25-37-percent-by-scenario",
+          "object": "taxon:antarctic-krill",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Where at least 90% of model projections agreed on the sign of change, projected Gross Growth Potential declines with unchanged chlorophyll-a were 16%, 25% and 37% for RCP2.6, RCP4.5 and RCP8.5, with reductions in growth area of 13%, 23% and 33%.",
+            "在至少 90% 的模型预估对变化方向一致的网格中，保持叶绿素 a 不变时，RCP2.6、RCP4.5 和 RCP8.5 情景下总生长潜力的预估降幅分别为 16%、25% 和 37%，生长面积相应减少 13%、23% 和 33%。"
+          ],
+          "basis": [
+            "Model projections across the CMIP5 ensemble.",
+            "CMIP5 集合模式的预估结果。"
+          ],
+          "locator": [
+            "Results.",
+            "结果。"
+          ]
+        },
+        {
+          "id": "declines-concentrated-in-the-acc-band",
+          "object": "water:antarctic-circumpolar-current",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Projected declines were concentrated in a band that approximates the location of the Antarctic Circumpolar Current, and under all three scenarios the projections imply decreasing habitat quality over the 21st century, particularly in that current.",
+            "预估的下降集中在大致对应南极绕极流位置的一条带上；在三种情景下，预估均表明 21 世纪栖息地质量下降，尤其是在该洋流中。"
+          ],
+          "basis": [
+            "Spatial pattern of projected changes.",
+            "预估变化的空间格局。"
+          ],
+          "locator": [
+            "Results and Discussion.",
+            "结果与讨论。"
+          ]
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1038/s41396-018-0321-8",
+      "decision": "excluded_scope",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6461988/",
+      "reason": [
+        "Genomes and transcripts of the archaeal group MBG-D come from mangrove sediment at Mai Po Nature Reserve; the link to cold seeps is background and a meta-analysis category, not a seep sampling, so the study is held as outside the cold-seep scope.",
+        "古菌类群 MBG-D 的基因组与转录本来自米埔自然保护区的红树林沉积物；与冷泉的联系只是背景信息和元分析中的一个类别，并非冷泉采样，因此该研究暂列为超出冷泉范围。"
+      ]
+    },
+    {
+      "doi": "10.1128/mbio.00287-22",
+      "decision": "version_check",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8941918/",
+      "reason": [
+        "The paper has a linked publisher correction (10.1128/mbio.00657-22, 21 March 2022) whose content has not been read, so the profile is deferred until the correction is checked.",
+        "该论文有关联的出版社勘误（10.1128/mbio.00657-22，2022 年 3 月 21 日），勘误内容尚未核对，因此暂缓建立档案，待核对勘误后再处理。"
+      ]
+    }
+  ]
+}
