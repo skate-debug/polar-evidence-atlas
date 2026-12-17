@@ -2399,7 +2399,7 @@ Zheng, H., Beamer, S. K., Matak, K. E., & Jaczynski, J. (2019). Effect of κ-car
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-915 classics, 128 foundations and 2 curated baselines.
+912 classics, 128 foundations and 3 curated baselines.
 
 A. Woodgate, R., & Peralta‐Ferriz, C. (2021). Warming and freshening of the Pacific inflow to the Arctic from 1990‐2019 implying dramatic shoaling in Pacific winter water ventilation of the Arctic water column. *Geophysical Research Letters, 48*(9), Article e2021GL092528. https://doi.org/10.1029/2021gl092528
 
@@ -2476,8 +2476,6 @@ Asay-Davis, X. S., Cornford, S. L., Durand, G., Galton-Fenzi, B. K., Gladstone, 
 Aschwanden, A., Bueler, E., Khroulev, C., & Blatter, H. (2012). An enthalpy formulation for glaciers and ice sheets. *Journal of Glaciology, 58*(209), 441–457. https://doi.org/10.3189/2012jog11j088 [Foundation]
 
 Aschwanden, A., Fahnestock, M. A., Truffer, M., Brinkerhoff, D. J., Hock, R., Khroulev, C., Mottram, R., & Khan, S. A. (2019). Contribution of the Greenland Ice Sheet to sea level over the next millennium. *Science Advances, 5*(6), Article eaav9396. https://doi.org/10.1126/sciadv.aav9396
-
-Assmy, P., Fernández-Méndez, M., Duarte, P., Meyer, A., Randelhoff, A., Mundy, C. J., Olsen, L. M., Kauko, H. M., Bailey, A., Chierici, M., Cohen, L., Doulgeris, A. P., Ehn, J. K., Fransson, A., Gerland, S., Hop, H., Hudson, S. R., Hughes, N., Itkin, P., … Granskog, M. A. (2017). Leads in Arctic pack ice enable early phytoplankton blooms below snow-covered sea ice. *Scientific Reports, 7*(1), Article 40850. https://doi.org/10.1038/srep40850
 
 Atkinson, A., Hill, S. L., Pakhomov, E. A., Siegel, V., Reiss, C. S., Loeb, V. J., Steinberg, D. K., Schmidt, K., Tarling, G. A., Gerrish, L., & Sailley, S. F. (2019). Krill (*Euphausia superba*) distribution contracts southward during rapid regional warming. *Nature Climate Change, 9*(2), 142–147. https://doi.org/10.1038/s41558-018-0370-z [Foundation]
 
@@ -2774,8 +2772,6 @@ Dansgaard, W., Clausen, H. B., Gundestrup, N., Hammer, C. U., Johnsen, S. F., Kr
 Dansgaard, W., Johnsen, S. J., Clausen, H. B., Dahl-Jensen, D., Gundestrup, N. S., Hammer, C. U., Hvidberg, C. S., Steffensen, J. P., Sveinbjörnsdottir, A. E., Jouzel, J., & Bond, G. (1993). Evidence for general instability of past climate from a 250-kyr ice-core record. *Nature, 364*(6434), 218–220. https://doi.org/10.1038/364218a0 [Foundation]
 
 Das, S. B., Joughin, I., Behn, M. D., Howat, I. M., King, M. A., Lizarralde, D., & Bhatia, M. P. (2008). Fracture propagation to the base of the Greenland Ice Sheet during supraglacial lake drainage. *Science, 320*(5877), 778–781. https://doi.org/10.1126/science.1153360
-
-Dawson, A. L., Kawaguchi, S., King, C. K., Townsend, K. A., King, R., Huston, W. M., & Bengtson Nash, S. M. (2018). Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krill. *Nature Communications, 9*(1), Article 1001. https://doi.org/10.1038/s41467-018-03465-9
 
 Dayton, P. K., & Oliver, J. S. (1977). Antarctic soft-bottom benthos in oligotrophic and eutrophic environments. *Science, 197*(4298), 55–58. https://doi.org/10.1126/science.197.4298.55
 
@@ -3110,6 +3106,8 @@ Hood, E., Battin, T. J., Fellman, J., O'Neel, S., & Spencer, R. G. M. (2015). St
 Hopwood, M. J., Carroll, D., Dunse, T., Hodson, A., Holding, J. M., Iriarte, J. L., Ribeiro, S., Achterberg, E. P., Cantoni, C., Carlson, D. F., Chierici, M., Clarke, J. S., Cozzi, S., Fransson, A., Juul-Pedersen, T., Winding, M. H. S., & Meire, L. (2020). Review article: How does glacier discharge affect marine biogeochemistry and primary production in the Arctic?. *The Cryosphere, 14*(4), 1347–1383. https://doi.org/10.5194/tc-14-1347-2020
 
 Horner, R., & Schrader, G. C. (1982). Relative contributions of ice algae, phytoplankton, and benthic microalgae to primary production in nearshore regions of the Beaufort sea. *ARCTIC, 35*(4). https://doi.org/10.14430/arctic2356
+
+Horvat, C., Jones, D. R., Iams, S., Schroeder, D., Flocco, D., & Feltham, D. (2017). The frequency and extent of sub-ice phytoplankton blooms in the Arctic Ocean. *Science Advances, 3*(3), Article e1601191. https://doi.org/10.1126/sciadv.1601191 [Curated baseline]
 
 Hosking, J. S., Orr, A., Marshall, G. J., Turner, J., & Phillips, T. (2013). The influence of the amundsen–bellingshausen seas low on the climate of West Antarctica and its representation in coupled climate model simulations. *Journal of Climate, 26*(17), 6633–6648. https://doi.org/10.1175/jcli-d-12-00813.1
 
@@ -3870,8 +3868,6 @@ Rysgaard, S., Nielsen, T., & Hansen, B. (1999). Seasonal variation in nutrients,
 Saba, G. K., Fraser, W. R., Saba, V. S., Iannuzzi, R. A., Coleman, K. E., Doney, S. C., Ducklow, H. W., Martinson, D. G., Miles, T. N., Patterson-Fraser, D. L., Stammerjohn, S. E., Steinberg, D. K., & Schofield, O. M. (2014). Winter and spring controls on the summer food web of the coastal West Antarctic Peninsula. *Nature Communications, 5*(1), Article 4318. https://doi.org/10.1038/ncomms5318
 
 Saha, S., Moorthi, S., Wu, X., Wang, J., Nadiga, S., Tripp, P., Behringer, D., Hou, Y.-T., Chuang, H.-Y., Iredell, M., Ek, M., Meng, J., Yang, R., Mendez, M. P., van den Dool, H., Zhang, Q., Wang, W., Chen, M., & Becker, E. (2014). The NCEP climate forecast system version 2. *Journal of Climate, 27*(6), 2185–2208. https://doi.org/10.1175/jcli-d-12-00823.1 [Foundation]
-
-Sahade, R., Lagger, C., Torre, L., Momo, F., Monien, P., Schloss, I., Barnes, D. K. A., Servetto, N., Tarantelli, S., Tatián, M., Zamboni, N., & Abele, D. (2015). Climate change and glacier retreat drive shifts in an Antarctic benthic ecosystem. *Science Advances, 1*(10), Article e1500050. https://doi.org/10.1126/sciadv.1500050
 
 Sakov, P., Counillon, F., Bertino, L., Lisæter, K. A., Oke, P. R., & Korablev, A. (2012). TOPAZ4: An ocean-sea ice data assimilation system for the North Atlantic and Arctic. *Ocean Science, 8*(4), 633–656. https://doi.org/10.5194/os-8-633-2012
 

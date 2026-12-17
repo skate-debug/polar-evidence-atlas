@@ -2451,5 +2451,11 @@
     "type": "Process",
     "label": "Pathogen spillover between hosts",
     "description": "Transmission of a virus or other pathogen from one host species or population into another."
+  },
+  {
+    "id": "taxon:antarctic-krill",
+    "type": "Taxon",
+    "label": "Antarctic krill (Euphausia superba)",
+    "description": "Swarming Southern Ocean crustacean that grazes phytoplankton and ice algae and is a major prey for fish, seabirds and marine mammals."
   }
 ]

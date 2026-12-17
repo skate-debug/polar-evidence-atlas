@@ -56709,5 +56709,1996 @@
         "antarctic-prokaryotes"
       ]
     }
+  },
+  {
+    "id": "src:fl-antarctic-ice-sheet-mass-balance-1979-2017",
+    "doi": "10.1073/pnas.1812883116",
+    "citation_key": "FLAntarcticIceSheetMassBalance19792017",
+    "title": "Four decades of Antarctic Ice Sheet mass balance from 1979–2017",
+    "year": 2019,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:west-antarctica",
+      "region:east-antarctica",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ice-sheet mass budget from ice discharge and surface mass balance",
+    "study_profile": {
+      "spatial_scope": "The Antarctic Ice Sheet divided into drainage basins and sectors, covering the Antarctic Peninsula, West Antarctica and East Antarctica.",
+      "temporal_scope": "1979–2017, in time periods of about a decade (1979–1990, 1989–2000, 1999–2009 and 2009–2017).",
+      "sample_design": "Combined ice velocity, ice thickness and discharge with ice drainage and surface mass balance to compute total mass balance for each basin and sector over four decades.",
+      "habitats": [],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Input–output mass budget for each period summed over drainage basins.",
+        "Basin-by-basin mass balance with sector summaries."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Total mass loss from Antarctica rose from 40 ± 9 Gt per year in 1979–1990 to 50 ± 14 in 1989–2000, 166 ± 18 in 1999–2009 and 252 ± 26 in 2009–2017, an acceleration of 94 Gt per year per decade over 1979–2017 that increased from 48 Gt per year per decade in 1979–2001 to 134 in 2001–2017, or 280%.",
+      "The mass loss is dominated by the Amundsen Sea Embayment and Bellingshausen Sea sectors of West Antarctica, by Wilkes Land in East Antarctica, and by the western Peninsula and Larsen A and B sectors, and glaciers such as Fox and Ferrigno in the Bellingshausen Sea have doubled their mass loss to 11 Gt per year in 2017."
+    ],
+    "limitations": [
+      "The mass budget relies on velocity, thickness and surface-mass-balance inputs, each with stated uncertainties, and the totals are period averages and not annual values."
+    ],
+    "cite_for": [
+      "Cite for the acceleration of Antarctic mass loss from 40 ± 9 Gt per year in 1979–1990 to 252 ± 26 Gt per year in 2009–2017, and for the sectors that dominate it."
+    ],
+    "do_not_overcite": [
+      "The mass budget relies on velocity, thickness and surface-mass-balance inputs, each with stated uncertainties, and the totals are period averages and not annual values."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6347714/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-ice-shelf-annual-mass-budget-1997-2021",
+    "doi": "10.1126/sciadv.adi0186",
+    "citation_key": "FLAntarcticIceShelfAnnualMassBudget19972021",
+    "title": "Annual mass budget of Antarctic ice shelves from 1997 to 2021",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:amundsen-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Annual ice-shelf mass budget from satellite records and regional climate models",
+    "study_profile": {
+      "spatial_scope": "All Antarctic ice shelves, with mass change partitioned into grounding-line discharge, surface mass balance, basal melt and iceberg calving, and freshwater export to the Southern Ocean.",
+      "temporal_scope": "Annual budget for 1997–2021.",
+      "sample_design": "Combined satellite-derived grounding-line discharge and ice-shelf masks, surface mass balance from three regional climate models, basal melt and calving flux to partition ice-shelf mass change and freshwater export for each shelf.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Partitioning of annual ice-shelf mass change into discharge, surface mass balance, basal melt and calving terms.",
+        "Freshwater export computed from discharge, calving and basal melt for each ice shelf."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Pan-Antarctic ice-shelf mass decreased by 7,500 ± 1,500 Gt during 1997–2021 because of both terminus retreat (6,200 ± 700 Gt) and basal-melt-induced thinning (4,480 ± 1,420 Gt), which were partially offset by other budget terms.",
+      "Antarctic ice shelves exported 67,000 ± 3,200 Gt of freshwater to the Southern Ocean over 1997–2021, of which solid ice from calving provided 60%, and calving provided over half of the freshwater export for 72% of individual ice shelves."
+    ],
+    "limitations": [
+      "The budget is a combination of observational products and model surface mass balance with stated uncertainties, and the partitioning depends on mask and discharge-error choices; it is an annual record for 1997–2021, not a projection."
+    ],
+    "cite_for": [
+      "Cite for the pan-Antarctic ice-shelf mass loss of 7,500 ± 1,500 Gt over 1997–2021, its split between terminus retreat and basal-melt thinning, and calving's 60% share of freshwater export."
+    ],
+    "do_not_overcite": [
+      "The budget is a combination of observational products and model surface mass balance with stated uncertainties, and the partitioning depends on mask and discharge-error choices; it is an annual record for 1997–2021, not a projection."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650781/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-lake-sediment-fungal-communities",
+    "doi": "10.1038/s41598-022-12290-6",
+    "citation_key": "FLAntarcticLakeSedimentFungalCommunities",
+    "title": "Diversity, distribution and ecology of fungal communities present in Antarctic lake sediments uncovered by DNA metabarcoding",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:deception-island",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Fungal metabarcoding survey of lake sediments",
+    "study_profile": {
+      "spatial_scope": "Littoral sediments of four Antarctic lakes: Skua Lake (Elephant Island) and Soto Lake (Deception Island) in the South Shetland Islands, and Florencia and Katerina Lakes on James Ross Island, sampled at three points about 50 m apart in each lake at 20–50 cm depth.",
+      "temporal_scope": "Skua and Soto Lakes sampled in the 2016/17 austral summer and Katerina and Florencia Lakes in 2020/21.",
+      "sample_design": "Measured sediment chemistry, sequenced fungal DNA with Illumina libraries, identified amplicon sequence variants and compared diversity, richness and dominance indices among lakes.",
+      "habitats": [
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Illumina amplicon sequencing of fungal DNA with taxonomic assignment of sequence variants.",
+        "Fisher's α, Margalef's and Simpson's indices computed from read numbers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A total of 207,164 DNA reads from the sediments of the four lakes represented 218 amplicon sequence variants; unknown fungi dominated the assemblages, followed by the phyla Ascomycota, Basidiomycota, Mortierellomycota, Mucoromycota and Chytridiomycota, and rarer phyla included some rarely or never before reported from Antarctica.",
+      "Despite the extreme physicochemical conditions the assemblages showed high diversity and richness indices, and Florencia Lake had the highest number of taxa and diversity indices, followed by Katerina, Skua and Soto Lakes."
+    ],
+    "limitations": [
+      "Four lakes with three sampling points each and two different field seasons, so differences among lakes mix site and year; DNA reads show which fungi are present and not whether they are active, and a large share of reads could not be assigned to a known fungal group."
+    ],
+    "cite_for": [
+      "Cite for the fungal taxa and diversity of Antarctic lake sediments from four lakes on the South Shetland Islands and James Ross Island, including phyla rarely or never before reported from Antarctica."
+    ],
+    "do_not_overcite": [
+      "Four lakes with three sampling points each and two different field seasons, so differences among lakes mix site and year; DNA reads show which fungi are present and not whether they are active, and a large share of reads could not be assigned to a known fungal group."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120451/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-soil-bacteria-polypropylene-biodeterioration",
+    "doi": "10.3390/polym12112616",
+    "citation_key": "FLAntarcticSoilBacteriaPolypropyleneBiodeterioration",
+    "title": "Biodeterioration of Untreated Polypropylene Microplastic Particles by Antarctic Bacteria",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Laboratory culture assay of plastic utilization by soil bacterial isolates",
+    "study_profile": {
+      "spatial_scope": "Two bacterial strains, Pseudomonas sp. ADL15 and Rhodococcus sp. ADL36, isolated from fellfield soils collected in Victoria Land (Ross Sea sector, Antarctica) and grown with untreated polypropylene microplastics as the carbon source.",
+      "temporal_scope": "Weight loss of the polymer was determined after 40 days of incubation.",
+      "sample_design": "Grew each strain in medium with polypropylene microplastics, measured bacterial growth, medium pH, residual polymer weight and first-order polymer reduction rate, and examined structural changes by infrared spectroscopy, with a plastic-only control flask.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Gravimetric weight loss of residual polypropylene recovered from the cultures after 40 days."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Both strains showed positive growth in medium containing polypropylene microplastics: Pseudomonas sp. ADL15 recorded an approximate 17.33% weight loss of the neat polypropylene after 40 days and Rhodococcus sp. ADL36 a loss of 7.3%, while the polymer in the control flask kept a constant weight."
+    ],
+    "limitations": [
+      "Two isolates tested in pure culture under laboratory conditions with polypropylene as the carbon source, so weight loss shows capability and not degradation in Antarctic soils; weight loss alone does not show complete mineralisation of the polymer."
+    ],
+    "cite_for": [
+      "Cite for the ability of two Antarctic soil bacteria to grow on untreated polypropylene microplastics and reduce their weight by about 17% (Pseudomonas sp. ADL15) and 7% (Rhodococcus sp. ADL36) in 40 days."
+    ],
+    "do_not_overcite": [
+      "Two isolates tested in pure culture under laboratory conditions with polypropylene as the carbon source, so weight loss shows capability and not degradation in Antarctic soils; weight loss alone does not show complete mineralisation of the polymer."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7694613/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-ocean-amplification-cmip6",
+    "doi": "10.1126/sciadv.abn9755",
+    "citation_key": "FLArcticOceanAmplificationCmip6",
+    "title": "Arctic Ocean Amplification in a warming climate in CMIP6 models",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:fram-strait",
+      "region:barents-sea-opening"
+    ],
+    "expedition_ids": [],
+    "study_type": "Multi-model analysis of ocean warming and heat transport under a high-emission scenario",
+    "study_profile": {
+      "spatial_scope": "Historical simulations and Shared Socioeconomic Pathway 585 projections from CMIP6 climate models, with the Arctic Ocean compared against the global ocean and Atlantic Water heat transport through the Barents Sea Opening and Fram Strait.",
+      "temporal_scope": "Historical period and 21st-century SSP585 projections.",
+      "sample_design": "Defined an Arctic Ocean Amplification factor as the ratio of the Arctic Ocean warming rate to the global ocean warming rate, and decomposed ocean heat transport and surface heat release to identify drivers.",
+      "habitats": [],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Ratio of Arctic Ocean to global ocean warming rates in CMIP6 historical and SSP585 simulations.",
+        "Decomposition of ocean heat transport into and out of the Arctic in the CMIP6 projections."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The Arctic Ocean is projected to warm at a rate approximately 1.0 to 3.0 times that of the global ocean average depending on the depth range, with an amplification factor averaged over the whole 21st century of about 1.7 ± 0.6 (multimodel mean ± 1 SD) for the upper 700 m.",
+      "In the multimodel projections both ocean heat import into the Arctic and heat export from it are projected to increase continuously in the future."
+    ],
+    "limitations": [
+      "Results are projections from climate models under one high-emission scenario and carry model spread, so the amplification factors are scenario-dependent estimates and not observations."
+    ],
+    "cite_for": [
+      "Cite for the modeled Arctic Ocean warming at about 1.0 to 3.0 times the global ocean rate depending on depth, with an upper-700-m amplification factor of about 1.7 ± 0.6 over the 21st century in the multimodel mean."
+    ],
+    "do_not_overcite": [
+      "Results are projections from climate models under one high-emission scenario and carry model spread, so the amplification factors are scenario-dependent estimates and not observations."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9328679/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-sea-ice-microplastic-sink-and-transport",
+    "doi": "10.1038/s41467-018-03825-5",
+    "citation_key": "FLArcticSeaIceMicroplasticSinkAndTransport",
+    "title": "Arctic sea ice is an important temporal sink and means of transport for microplastic",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:fram-strait",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Sea-ice core microplastic survey with ice back-tracking and a growth model",
+    "study_profile": {
+      "spatial_scope": "Sea-ice cores from the pack ice of Fram Strait and other Arctic sites including the Nansen Basin, with floe trajectories traced back toward the likely areas where the ice formed.",
+      "temporal_scope": "Ice cores obtained on expeditions of the research icebreaker Polarstern in spring 2014 and summer 2015.",
+      "sample_design": "Counted and identified microplastic particles in entire ice cores with imaging FTIR microscopy and automated polymer identification, back-tracked ice drift, and used a one-dimensional ice growth model with ancillary variables.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Imaging FTIR microscopy with automated polymer identification on entire ice cores.",
+        "Interpretation of core concentrations together with ice trajectories reaching the Fram Strait through the Transpolar Drift."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The highest microplastic concentration, (1.2 ± 1.4) × 10^7 particles per m3, was found in an ice core from the pack ice of Fram Strait, while cores from two other regions, including the Nansen Basin, gave (2.9 ± 2.4) × 10^6 and (2.4 ± 1.0) × 10^6 particles per m3.",
+      "From the very high concentrations and the back-tracked ice drift, the authors conclude that Arctic sea ice can be considered a temporary sink, a source and an important transport vector of microplastic, at least to the Fram Strait and North Atlantic."
+    ],
+    "limitations": [
+      "A small set of ice cores from two expeditions, so concentrations show what was in those floes and not an Arctic-wide inventory; source areas come from modeled ice back-tracking, and concentrations in ice cannot be translated directly into export fluxes."
+    ],
+    "cite_for": [
+      "Cite for very high microplastic concentrations in Arctic sea ice, up to about 10^7 particles per m3 in Fram Strait pack ice, and for the view that sea ice is a temporary sink, source and transport vector of microplastic at least to the Fram Strait and North Atlantic."
+    ],
+    "do_not_overcite": [
+      "A small set of ice cores from two expeditions, so concentrations show what was in those floes and not an Arctic-wide inventory; source areas come from modeled ice back-tracking, and concentrations in ice cannot be translated directly into export fluxes."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5915590/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-barents-area-exceptional-warming",
+    "doi": "10.1038/s41598-022-13568-5",
+    "citation_key": "FLBarentsAreaExceptionalWarming",
+    "title": "Exceptional warming over the Barents area",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Reanalysis and station comparison of surface air temperature trends with sea-ice and sea-surface-temperature records",
+    "study_profile": {
+      "spatial_scope": "The Barents Sea area, including the eastern Svalbard stations Karl XII-øya and Edgeøya, using global and regional reanalyses, instrumental stations and remotely sensed sea-ice concentration and sea-surface temperature.",
+      "temporal_scope": "Surface air temperature trends over 1981–2020 from reanalyses and sea ice declining since 1981 across the study area.",
+      "sample_design": "Compared reanalysis temperature trends with instrumental observations, evaluated ERA5 and the CARRA regional reanalysis against stations, and related temperature trends to sea-ice concentration and sea-surface temperature.",
+      "habitats": [],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:remote-sensing",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Trend analysis of station observations compared with ERA5 and CARRA reanalyses.",
+        "Reanalysis temperature trends and satellite sea-ice-concentration trends over 1981–2020."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The authors report an unprecedented increase in annual surface air temperature of up to 2.7 °C per decade at Karl XII-øya, and CARRA and ERA5 reproduced the gross features of the observed trends, with CARRA showing more spatial detail and larger regional trends.",
+      "In the northern Barents Sea the reanalyses give annual warming rates generally between 1.2 and 2.0 °C per decade depending on the product, and sea ice has declined since 1981 across the entire Barents study area."
+    ],
+    "limitations": [
+      "Stations are few and some have gaps, and ERA5 shows larger biases where observations are missing; trends over a few decades include natural variability, and coupling to sea ice and sea-surface temperature is statistical."
+    ],
+    "cite_for": [
+      "Cite for annual surface-air-temperature warming of up to 2.7 °C per decade at Karl XII-øya in the Barents area, and for reanalysis warming rates of 1.2–2.0 °C per decade in the northern Barents Sea."
+    ],
+    "do_not_overcite": [
+      "Stations are few and some have gaps, and ERA5 shows larger biases where observations are missing; trends over a few decades include natural variability, and coupling to sea ice and sea-surface temperature is statistical."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9200822/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-barents-sea-chlorophyll-climate-drivers",
+    "doi": "10.3390/biology12010119",
+    "citation_key": "FLBarentsSeaChlorophyllClimateDrivers",
+    "title": "Effects of Climate Change on Chlorophyll a in the Barents Sea: A Long-Term Assessment",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long-term in situ chlorophyll record analysed against climate indices with additive models",
+    "study_profile": {
+      "spatial_scope": "In situ chlorophyll a measured on 27 cruises in the Barents Sea and adjacent Svalbard waters, analysed with sea-surface temperature, salinity, the North Atlantic Oscillation index, Kola Section anomalies and sea-ice extent.",
+      "temporal_scope": "Cruises from 1984 to 2021, with chlorophyll a measured by spectrophotometer from 2006 to 2021.",
+      "sample_design": "Compared in situ chlorophyll a with climate and sea-ice indicators and fitted generalized additive models to find which predictors explained chlorophyll a overall and by season.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Generalized additive models of in situ chlorophyll a against climate and ice predictors.",
+        "Seasonal generalized additive models and trends of climate indicators."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Generalized additive models showed significant trends in chlorophyll a with six key predictors, namely sea-surface temperature, the annual North Atlantic Oscillation index, temperature and salinity anomalies at the Kola Section, and sea-ice extent in April and September, with higher chlorophyll a at temperatures above about 4–6 °C and at positive NAO indices.",
+      "On a seasonal basis, significant models were obtained only for spring, when salinity anomaly and annual sea-ice coverage were considered, and positive temperature anomalies and decreasing ice extent have been noted since the 2000s."
+    ],
+    "limitations": [
+      "Cruises are unevenly spread over 1984–2021 and over seasons, and the models describe statistical associations, so a significant predictor does not isolate cause; only the spring models were significant on a seasonal basis."
+    ],
+    "cite_for": [
+      "Cite for the climate and ice predictors of in situ chlorophyll a in the Barents Sea, with higher chlorophyll at warmer temperatures and positive North Atlantic Oscillation phases."
+    ],
+    "do_not_overcite": [
+      "Cruises are unevenly spread over 1984–2021 and over seasons, and the models describe statistical associations, so a significant predictor does not isolate cause; only the spring models were significant on a seasonal basis."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9856002/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-cenozoic-sea-level-and-cryospheric-evolution",
+    "doi": "10.1126/sciadv.aaz1346",
+    "citation_key": "FLCenozoicSeaLevelAndCryosphericEvolution",
+    "title": "Cenozoic sea-level and cryospheric evolution from deep-sea geochemical and continental margin records",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Synthesis of Cenozoic sea-level estimates with a spliced benthic oxygen-isotope record",
+    "study_profile": {
+      "spatial_scope": "Global mean sea level and ice-sheet history over the Cenozoic, from the early Eocene hothouse to the Quaternary ice ages, using deep-sea oxygen-isotope records and continental-margin sea-level records.",
+      "temporal_scope": "The Cenozoic, from the Cretaceous/Paleogene boundary at about 66 Ma to the Quaternary.",
+      "sample_design": "Compared sea-level estimates from deep-sea geochemical and continental-margin records interval by interval, using a spliced benthic foraminiferal δ18O record and ice-volume benchmarks such as the sea-level equivalent of modern ice sheets.",
+      "habitats": [],
+      "methods": [
+        "method:geochemistry",
+        "method:review-synthesis"
+      ],
+      "measured_or_derived": [
+        "Comparison of reconstructed sea level with ice-volume benchmarks for the Pliocene.",
+        "Comparison of two sea-level reconstructions across the Eocene–Oligocene interval with modern ice-sheet sea-level equivalents."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "From a sea-level perspective the Pliocene is marked by three intervals with sea level well above modern, by roughly 10 to 20 m: 4.6 to 4.1, 3.9 to 3.3 and 3.3 to 2.85 Ma, and sea level rose in the Early Pliocene about 4.7 Ma to highs not consistently seen since the Miocene Climatic Optimum.",
+      "Both reconstructions show global mean sea level lowering from 40 to 50 m above present in the Eocene to near or below modern levels in the Oligocene, reflecting the development of a large East Antarctic Ice Sheet, while the modern Greenland and West Antarctic ice sheets together hold about 12 m of sea-level equivalent."
+    ],
+    "limitations": [
+      "Sea-level reconstructions from proxies carry uncertainties that grow with age, and the paper notes that some lowstands were not fully sampled so that certain falls are minimum estimates; ice-sheet attributions come from ice-volume benchmarks and are interpretations, not direct measurements of ice."
+    ],
+    "cite_for": [
+      "Cite for a long-term view of Cenozoic ice and sea-level change, including sea level about 10 to 20 m above modern in three Pliocene intervals and the lowering of global sea level from the Eocene to the Oligocene as a large East Antarctic Ice Sheet developed."
+    ],
+    "do_not_overcite": [
+      "Sea-level reconstructions from proxies carry uncertainties that grow with age, and the paper notes that some lowstands were not fully sampled so that certain falls are minimum estimates; ice-sheet attributions come from ice-volume benchmarks and are interpretations, not direct measurements of ice."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7228749/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-coastal-arctic-ports-edna-metabarcoding",
+    "doi": "10.1002/ece3.4213",
+    "citation_key": "FLCoastalArcticPortsEdnaMetabarcoding",
+    "title": "eDNA metabarcoding as a new surveillance approach for coastal Arctic biodiversity",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Environmental-DNA metabarcoding survey of two Arctic ports",
+    "study_profile": {
+      "spatial_scope": "Seawater from the Arctic ports of Churchill and Iqaluit in Canada, sampled in summer without ice cover, plus 20 near-shore samples from a single Iqaluit site in the fall.",
+      "temporal_scope": "Churchill sampled 11–14 August 2015 and Iqaluit 17–22 August 2015; the Iqaluit fall samples were taken on 18 November 2015 from water rising between ice pans at high tide.",
+      "sample_design": "Extracted eDNA, amplified a cytochrome oxidase I (COI) barcode with two primer sets, assigned reads to species against reference databases and compared detected species with a pooled list of recorded coastal Arctic metazoans (897 identified to species).",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:edna-metabarcoding"
+      ],
+      "measured_or_derived": [
+        "Species-level assignment of COI reads from the two ports with two primer sets."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The eDNA survey detected 181 species in total, 140 in Churchill and 87 in Iqaluit; 48 species were amplified with both COI primer sets, 116 with the COI1 set only and 17 with the COI2 set only, together covering ten phyla."
+    ],
+    "limitations": [
+      "Two ports, one summer, and seasonal contrast from a single Iqaluit site; eDNA detection does not show living populations or abundance, and identification is limited by the coverage of reference libraries."
+    ],
+    "cite_for": [
+      "Cite for the number of metazoan species detected by eDNA in two Canadian Arctic ports and for the complementary species recovered by two COI primer sets."
+    ],
+    "do_not_overcite": [
+      "Two ports, one summer, and seasonal contrast from a single Iqaluit site; eDNA detection does not show living populations or abundance, and identification is limited by the coverage of reference libraries."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6144963/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-elephant-island-krill-salp-faecal-pellet-flux",
+    "doi": "10.1038/s41467-021-27436-9",
+    "citation_key": "FLElephantIslandKrillSalpFaecalPelletFlux",
+    "title": "Krill and salp faecal pellets contribute equally to the carbon flux at the Antarctic Peninsula",
+    "year": 2021,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Shipboard survey of krill, salps and sinking particle flux with pellet production and respiration experiments",
+    "study_profile": {
+      "spatial_scope": "Waters off Elephant Island (61°08′S, 55°12′W) at the northern tip of the Antarctic Peninsula, where krill and salp abundances, faecal pellet production and sinking particle flux were measured down to 300 m.",
+      "temporal_scope": "Cruise PS112 of RV Polarstern in April 2018.",
+      "sample_design": "Surveyed chlorophyll, krill by hydroacoustics and salps by net hauls, measured pellet production, carbon content and microbial respiration of pellets, measured particulate organic carbon and faecal pellet flux, and estimated the potential pellet flux of krill and salps.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:laboratory-incubation"
+      ],
+      "measured_or_derived": [
+        "Measured flux of particulate organic carbon and faecal pellets at depth horizons.",
+        "Station-by-station pellet carbon fluxes of salps and krill at 200 m and 300 m."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [
+        "process:carbon-export",
+        "process:biological-carbon-pump"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Total particulate organic carbon flux averaged 110.2 ± 68.9 mg C m−2 d−1 at 200 m and 74.5 ± 17.6 mg C m−2 d−1 at 300 m, and the combined contribution of krill and salp faecal pellets to that flux ranged from 33.5% to 98% and increased with depth, accounting for 59.1 ± 18.6% at 100 m and 75.2 ± 19.4% at 300 m.",
+      "Salp faecal pellet flux ranged from 3 to 63.7 mg C m−2 d−1 at 200 m and 12.5 to 45.9 at 300 m, while krill faecal pellet flux ranged from 8.5 to 50.2 at 200 m and 13.8 to 53.2 at 300 m, and the authors conclude that the two contribute about equally to carbon flux."
+    ],
+    "limitations": [
+      "One cruise at one location and season, so the pellet shares describe that autumn in the area; pellet fluxes carry large ranges between stations, and the study does not give annual carbon export."
+    ],
+    "cite_for": [
+      "Cite for the share of krill and salp faecal pellets in the sinking carbon flux at the northern Antarctic Peninsula in autumn 2018, which rose with depth to about three-quarters of the flux at 300 m."
+    ],
+    "do_not_overcite": [
+      "One cruise at one location and season, so the pellet shares describe that autumn in the area; pellet fluxes carry large ranges between stations, and the study does not give annual carbon export."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8660819/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-fram-strait-sea-ice-thickness-regime-shift",
+    "doi": "10.1038/s41586-022-05686-x",
+    "citation_key": "FLFramStraitSeaIceThicknessRegimeShift",
+    "title": "Regime shift in Arctic Ocean sea ice thickness",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:fram-strait",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Upward-looking sonar ice-thickness record with ice-trajectory analysis and a stochastic model",
+    "study_profile": {
+      "spatial_scope": "Sea ice exiting the Arctic Ocean through Fram Strait, between north-eastern Greenland and Svalbard, with thickness from upward-looking sonar and floe trajectories traced back across the Transpolar Drift.",
+      "temporal_scope": "Monthly ice-thickness distributions from all available sonar data for 1990–2019, averaged over 1990–2006 and 2007–2019.",
+      "sample_design": "Derived ice-thickness distributions, tracked the modal peak and variance, detected regime shifts with sequential t-tests, traced floe trajectories to estimate residence time in the Arctic and used a stochastic model of dynamic ice thickening.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Sonar-derived monthly thickness distributions compared between 1990–2006 and 2007–2019 with a log-normal fit of the second peak.",
+        "Back-tracked floe trajectories, sequential t-test detection of regime shifts and a stochastic model of dynamic thickening."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:sea-ice-melt-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Ice thickness in Fram Strait is bimodal, with a thin-ice peak below 0.5 m formed near the strait and a modal peak of 1.5–3 m made up mainly of thermodynamically grown ice that has been transported to the strait; the thickness of the modal peak was reduced by approximately 1 m, from 2.7 m to 1.7 m.",
+      "Mean residence time of floes in the Arctic Ocean that reached Fram Strait shifted in two steps from 4.3 years to 2.7 years, in 2005 and 2007, coinciding with the shift in thickness distribution, and the authors explain the relationship through a dynamic ice-thickening process."
+    ],
+    "limitations": [
+      "The thickness record is from sonar moorings in one strait and the residence times come from traced trajectories, so the regime shift describes ice leaving the Arctic at Fram Strait and not every Arctic region; the explanation by dynamic thickening is the authors' model-based interpretation."
+    ],
+    "cite_for": [
+      "Cite for a step-like thinning of the modal ice thickness in Fram Strait from 2.7 m to 1.7 m, coinciding with a drop in mean ice residence time from 4.3 to 2.7 years in 2005 and 2007."
+    ],
+    "do_not_overcite": [
+      "The thickness record is from sonar moorings in one strait and the residence times come from traced trajectories, so the regime shift describes ice leaving the Arctic at Fram Strait and not every Arctic region; the explanation by dynamic thickening is the authors' model-based interpretation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10017516/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-global-permafrost-borehole-warming",
+    "doi": "10.1038/s41467-018-08240-4",
+    "citation_key": "FLGlobalPermafrostBoreholeWarming",
+    "title": "Permafrost is warming at a global scale",
+    "year": 2019,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Global compilation of permafrost borehole temperatures",
+    "study_profile": {
+      "spatial_scope": "154 permafrost boreholes in the Arctic continuous and discontinuous zones, mountain permafrost and Antarctica, of which 123 had time series adequate to calculate decadal temperature change.",
+      "temporal_scope": "Reference decade 2007–2016, after the International Polar Year (2007–2009), with earlier borehole measurements used for context.",
+      "sample_design": "Compiled borehole temperatures measured with thermistors or permanent multi-sensor cables, calculated temperature change at the depth Z* where seasonal temperature changes are 0.1 °C or less, and compared it with changes in air temperature and snow thickness.",
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Decadal change rates calculated from borehole temperature time series with confidence intervals.",
+        "Classification of each borehole's decadal temperature change against measurement accuracy."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Over the reference decade 2007–2016 the mean increase in permafrost temperature was 0.39 ± 0.15 °C per decade in the Arctic continuous zone, 0.20 ± 0.10 °C in the discontinuous zone and 0.19 ± 0.05 °C in mountain permafrost.",
+      "Of the 123 boreholes with adequate time series, permafrost warmed in 71, cooled in 12 and remained unchanged within measurement accuracy in the remaining 40 in the decade after the International Polar Year."
+    ],
+    "limitations": [
+      "Boreholes are unevenly distributed and many sites were excluded from the decadal calculation, including 57.1% of the Antarctic data set; permafrost temperature changes at depth differ from air-temperature changes, so the two are not directly comparable."
+    ],
+    "cite_for": [
+      "Cite for decade-scale permafrost warming from 2007 to 2016 across Arctic continuous, discontinuous and mountain permafrost, and for the share of boreholes that warmed."
+    ],
+    "do_not_overcite": [
+      "Boreholes are unevenly distributed and many sites were excluded from the decadal calculation, including 57.1% of the Antarctic data set; permafrost temperature changes at depth differ from air-temperature changes, so the two are not directly comparable."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335433/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-ice-sheet-supraglacial-isolates",
+    "doi": "10.1093/femsec/fiad119",
+    "citation_key": "FLGreenlandIceSheetSupraglacialIsolates",
+    "title": "Exploring microbial diversity in Greenland Ice Sheet supraglacial habitats through culturing-dependent and -independent approaches",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Culturing with in situ chips and plates combined with amplicon and metagenome sequencing",
+    "study_profile": {
+      "spatial_scope": "Dark ice surface and cryoconite holes of the Greenland Ice Sheet sampled across a 100 m × 100 m area, with snow and biofilm also yielding isolates.",
+      "temporal_scope": "In situ incubations ran from 17 July to 4 August 2021, with air temperatures between 1.15 and 8.51 °C.",
+      "sample_design": "Grew isolates on plates and in in situ culture chips and chambers, identified them by Sanger sequencing and sequenced selected genomes, and compared them with amplicon and metagenome profiles of the same environmental samples.",
+      "habitats": [
+        "habitat:cryoconite-hole",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:amplicon-sequencing",
+        "method:shotgun-metagenomics",
+        "method:isolate-genome-sequencing"
+      ],
+      "measured_or_derived": [
+        "Sanger-sequence identification of isolates by culturing method and source habitat."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sanger sequencing identified 160 isolates, 88 bacterial and 72 yeast; of the bacterial isolates 45 were cultured with in situ chips and chambers, and only two of the 72 yeast isolates came from plates, with the majority of isolates obtained from cryoconite, followed by ice, snow and biofilm."
+    ],
+    "limitations": [
+      "One 100 m × 100 m area on the ice sheet during one melt season, so the isolates and diversity describe that patch; cultured isolates are a small, selected fraction of the community and growth in a chip does not show activity on the ice."
+    ],
+    "cite_for": [
+      "Cite for a culture collection of 160 isolates, 88 bacterial and 72 yeast, from Greenland Ice Sheet supraglacial habitats, with in situ culturing supplying almost all the yeast isolates and about half of the bacterial isolates."
+    ],
+    "do_not_overcite": [
+      "One 100 m × 100 m area on the ice sheet during one melt season, so the isolates and diversity describe that patch; cultured isolates are a small, selected fraction of the community and growth in a chip does not show activity on the ice."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10580271/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-outlet-glacier-exported-microbes",
+    "doi": "10.3389/fmicb.2022.1035197",
+    "citation_key": "FLGreenlandOutletGlacierExportedMicrobes",
+    "title": "Catchment characteristics and seasonality control the composition of microbial assemblages exported from three outlet glaciers of the Greenland Ice Sheet",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Proglacial stream time series of microbial assemblages with catchment characteristics",
+    "study_profile": {
+      "spatial_scope": "Three proglacial streams draining outlet glaciers of the Greenland Ice Sheet: Isunnguata Sermia, Leverett Glacier and Russell Glacier, with glacierized and proglacial catchment areas calculated for each.",
+      "temporal_scope": "Fieldwork in June–July 2018, with water sampled for about three weeks during the rising limb of the melt season, before peak melt.",
+      "sample_design": "Sampled stream water daily, measured physical and chemical properties, sequenced 16S rRNA genes clustered into OTUs at 97% similarity, and tested diversity and temporal trends of taxa against catchment properties and discharge.",
+      "habitats": [
+        "habitat:glacier-fed-freshwater"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "16S OTU richness and Shannon diversity compared among catchments by ANOVA.",
+        "Temporal trends of OTUs against discharge and day of year in each stream."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-seasonality"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Observed OTU richness and Shannon diversity were higher in the Isunnguata Sermia stream (mean richness 849.3, range 604–1,035) and differed significantly among the three catchments (ANOVA, richness F = 191.4 and Shannon F = 326.6, both p < 0.001), which the authors relate to how far each stream interacts with the non-glaciated catchment.",
+      "The authors conclude that catchment characteristics and seasonality control the composition of the microbial assemblages exported from the three glaciers, and in Russell Glacier, where discharge changed little over the study period, no OTU had a significant association with discharge."
+    ],
+    "limitations": [
+      "Three streams over about three weeks of one early melt season, so seasonal conclusions cover only that part of the season; links to catchment cover are interpretations of differences among three sites and do not isolate cause."
+    ],
+    "cite_for": [
+      "Cite for differences in the diversity of microbial assemblages exported by three Greenland outlet glaciers, linked to how much non-glaciated catchment their streams drain."
+    ],
+    "do_not_overcite": [
+      "Three streams over about three weeks of one early melt season, so seasonal conclusions cover only that part of the season; links to catchment cover are interpretations of differences among three sites and do not isolate cause."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745319/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-kilpisjarvi-subarctic-soil-metatranscriptomes",
+    "doi": "10.1093/femsec/fiac079",
+    "citation_key": "FLKilpisjarviSubarcticSoilMetatranscriptomes",
+    "title": "The activity and functions of soil microbial communities in the Finnish sub-Arctic vary across vegetation types",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Metatranscriptomic survey of soil layers across vegetation types",
+    "study_profile": {
+      "spatial_scope": "A 3 km2 area of sub-Arctic Finland covering parts of Mount Saana (69°02′N, 20°51′E) and Mount Korkea-Jehkas and the valley between, mainly mountain heath dominated by dwarf shrubs, with organic and mineral soil layers sampled across four vegetation types.",
+      "temporal_scope": "Sampling dates are given in the paper's methods.",
+      "sample_design": "Measured soil organic matter, water content and pH, extracted RNA from organic and mineral layers, sequenced metatranscriptomes and compared genus-level community structure and functions among layers and vegetation types.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Soil physicochemical measurements and classification of small-subunit rRNA reads in the metatranscriptomes.",
+        "PERMANOVA of genus-level metatranscriptome profiles by soil layer and vegetation type."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Soil organic matter varied from 2% to 92%, gravimetric water content from 9% to 432% and pH from 3.9 to 5.8, and small-subunit rRNA made up 35 ± 2% of metatranscriptome reads, of which over 80% was bacterial, 0.1% archaeal (mostly Thaumarchaea) and 19% eukaryotic.",
+      "Genus-level community structure differed significantly between organic and mineral layers and across the four vegetation types; in the organic layer, meadow communities differed from all other vegetation types, whereas in the mineral layer communities differed only between meadow and evergreen shrub sites."
+    ],
+    "limitations": [
+      "A small area sampled in one project, so the vegetation effects mix with local soil properties, and transcript-based profiles show which organisms were active at sampling and not long-term rates or biomass."
+    ],
+    "cite_for": [
+      "Cite for the composition of the active soil community in a sub-Arctic mountain heath, in which most rRNA is bacterial, and for community differences between soil layers and among vegetation types, strongest in the organic layer of meadow sites."
+    ],
+    "do_not_overcite": [
+      "A small area sampled in one project, so the vegetation effects mix with local soil properties, and transcript-based profiles show which organisms were active at sampling and not long-term rates or biomass."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9341781/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-kolyma-ancient-permafrost-carbon-in-headwaters",
+    "doi": "10.1038/ncomms8856",
+    "citation_key": "FLKolymaAncientPermafrostCarbonInHeadwaters",
+    "title": "Utilization of ancient permafrost carbon in headwaters of Arctic fluvial networks",
+    "year": 2015,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Bioincubations of stream and river water with radiocarbon and isotope source partitioning",
+    "study_profile": {
+      "spatial_scope": "Surface water from streams and rivers of the Kolyma River network in Siberia, from thaw streams and small headwaters through minor and major tributaries to the Kolyma main stem.",
+      "temporal_scope": "Samples collected on several expeditions in 2012 and 2013; bioincubations ran for 28 days at 20 °C and at colder temperatures.",
+      "sample_design": "Incubated water and measured the dissolved organic carbon lost to microbes, determined its radiocarbon age and stable isotopes, and used an isotopic mixing model to apportion contemporary terrestrial, permafrost-derived and in situ sources.",
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Dissolved organic carbon measured before and after bioincubations at several temperatures.",
+        "Radiocarbon age of the carbon lost during incubations, compared across stream types, with an isotopic mixing model."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A large share of thaw-stream dissolved organic carbon was used by microorganisms during short-term incubations (28 days, 20 °C), 47 ± 8%, and total carbon loss was lower at colder incubation temperatures (mean Q10 = 1.21 ± 0.07).",
+      "The authors conclude that Pleistocene-age organic carbon (11,300 to more than 50,000 radiocarbon years) is intrinsically biologically labile and immediately available for microbial metabolism after mobilization to freshwaters, and note that microbial communities can also preferentially use an older carbon fraction of up to 10,000 radiocarbon years."
+    ],
+    "limitations": [
+      "Laboratory incubations of water from one river network on a few expeditions, so the results show which carbon microbes can use under incubation conditions, not in-stream respiration rates or basin-wide fluxes; source partitioning depends on assumed end-members."
+    ],
+    "cite_for": [
+      "Cite for the high microbial utilization of thaw-stream dissolved organic carbon in 28-day incubations and for evidence that Pleistocene-age permafrost carbon is rapidly metabolised after release to freshwaters."
+    ],
+    "do_not_overcite": [
+      "Laboratory incubations of water from one river network on a few expeditions, so the results show which carbon microbes can use under incubation conditions, not in-stream respiration rates or basin-wide fluxes; source partitioning depends on assumed end-members."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525200/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-krill-digestive-fragmentation-of-microplastics",
+    "doi": "10.1038/s41467-018-03465-9",
+    "citation_key": "FLKrillDigestiveFragmentationOfMicroplastics",
+    "title": "Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krill",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Laboratory feeding experiments with fluorescent plastic microbeads",
+    "study_profile": {
+      "spatial_scope": "Mixed-sex Antarctic krill collected in the Southern Ocean at 66.33°S, 59.34°E and fed fluorescent polyethylene beads (mean diameter 31.5 µm) mixed with non-viable algae.",
+      "temporal_scope": "Krill collected in the austral summer of 2014/2015; in the egestion experiment krill ate low-dose plastic for 10 days before being switched to 100% algae.",
+      "sample_design": "Exposed krill to a low plastic diet (20% plastic, 80% algae) or a high plastic diet (80% plastic, 20% algae), measured the size of particles inside krill and in faeces, located fragments in tissues and followed egestion after a switch to algae.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Size measurements of beads in the exposure suspension, in krill and in faecal material.",
+        "Counts of whole beads under two diets and microscopy of krill tissues."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Beads in the stock suspension had a mean diameter of 31.5 µm (± 7.6 SD), whereas particles isolated from within the krill were on average 78% smaller than the original beads and particles from faecal material averaged 6.0 µm (± 5.0 SD).",
+      "Krill held more whole beads on the high plastic diet than on the low plastic diet (χ² = 323, N = 67,476, p < 0.001), and microplastics were observed in the oesophagus, stomach, digestive gland and midgut of deceased krill."
+    ],
+    "limitations": [
+      "Laboratory exposure of captive krill to one polymer (polyethylene) in uniform beads at designed doses, so it does not give the plastic krill meet or the fragmentation they would cause in the ocean; the term nanoplastics rests on the authors' size measurements of fragments."
+    ],
+    "cite_for": [
+      "Cite for evidence that Antarctic krill physically fragment ingested microplastic beads in their digestive tract, with fragments recovered from tissues and faeces."
+    ],
+    "do_not_overcite": [
+      "Laboratory exposure of captive krill to one polymer (polyethylene) in uniform beads at designed doses, so it does not give the plastic krill meet or the fragmentation they would cause in the ocean; the term nanoplastics rests on the authors' size measurements of fragments."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843626/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-krill-vertical-migration-fishing-vessel-acoustics",
+    "doi": "10.1098/rsos.230520",
+    "citation_key": "FLKrillVerticalMigrationFishingVesselAcoustics",
+    "title": "Plasticity and seasonality of the vertical migration behaviour of Antarctic krill using acoustic data from fishing vessels",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Continuous acoustic record from a krill fishing vessel with behaviour classification",
+    "study_profile": {
+      "spatial_scope": "Antarctic krill swarms recorded along the track of the fishing vessel FV Antarctic Endurance, from the shelf slope of the South Orkney Islands to the Bransfield and Gerlache Straits.",
+      "temporal_scope": "Eight months of continuous recordings from December 2020 to July 2021; surface chlorophyll a was available only until 25 April 2021 because winter darkness prevents ocean-colour measurement.",
+      "sample_design": "Recorded echoes with an ES80 echosounder, classified observed krill behaviour into seven qualitative categories after visual inspection and compared behaviours across season, region, depth, surface chlorophyll and sea-surface temperature.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Visual classification of echograms from the continuous acoustic record.",
+        "Echogram interpretation matched with chlorophyll and position along the vessel track."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Krill behaviour in the eight-month record was classified into seven qualitative categories, and the summer months were dominated by four behaviours ('diffuse surface', 'DVM-100m', 'DVM-150m' and 'DVM 12h'), with December to mid-March characterized by three distinct behaviours.",
+      "Krill swarms showing 'DVM 12h' behaviour alternated between about 50 and 180 m, often with a distinctive secondary ascent at noon, whereas swarms met in the Bransfield Strait in late December and early January showed 'diffuse surface' behaviour under surface chlorophyll a of about 0.8 mg m−3."
+    ],
+    "limitations": [
+      "A single vessel's track in one season, so behaviour is confounded with where the fishery operated; behaviours were classified visually into qualitative categories, and chlorophyll covers only part of the record."
+    ],
+    "cite_for": [
+      "Cite for the variety of vertical migration behaviours of Antarctic krill across a summer-to-autumn fishing season, including a 12-hour pattern alternating between about 50 and 180 m."
+    ],
+    "do_not_overcite": [
+      "A single vessel's track in one season, so behaviour is confounded with where the fishery operated; behaviours were classified visually into qualitative categories, and chlorophyll covers only part of the record."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523065/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-n-ice2015-under-ice-phaeocystis-bloom",
+    "doi": "10.1038/srep40850",
+    "citation_key": "FLNIce2015UnderIcePhaeocystisBloom",
+    "title": "Leads in Arctic pack ice enable early phytoplankton blooms below snow-covered sea ice",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Drifting-floe observations of an under-ice phytoplankton bloom",
+    "study_profile": {
+      "spatial_scope": "Ice floes 3 and 4 drifting in the Arctic Ocean north of Svalbard, from early spring to early summer, with a bloom met over the Yermak Plateau about 80 km north of the ice edge.",
+      "temporal_scope": "The Norwegian young sea ICE expedition (N-ICE2015) ran from 11 January to 24 June 2015; chlorophyll stayed low until 25 May, when the floe drifted into the bloom.",
+      "sample_design": "Measured chlorophyll, nutrients and carbon chemistry in the water column, phytoplankton composition and biomass, sediment-trap export, light under snow and ice and ice and snow thickness, and applied a simple primary-production model.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:microscopy",
+        "method:pigment-analysis"
+      ],
+      "measured_or_derived": [
+        "Water-column chlorophyll time series along the floe drift with microscopic phytoplankton counts and biomass.",
+        "Under-ice light measurements, ice-type area fractions and nitrate inventories along the floe drift."
+      ],
+      "focal_taxa": [
+        "taxon:haptophytes"
+      ],
+      "focal_processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Chlorophyll a concentrations in the water column were below 0.5 µg L−1 until 25 May, when the drifting floe entered an under-ice phytoplankton bloom over the Yermak Plateau 80 km north of the ice edge; the bloom was dominated by Phaeocystis pouchetii, which made up 55–92% of phytoplankton abundance and 12–93% of biomass.",
+      "Snow-covered thick ice transmitted on average under 1% of incident photosynthetically active radiation, leads and thin new ice covered 1–33% of the area during the bloom period, and the under-ice bloom, 10–80 km from open water, nearly depleted the surface nitrate inventory."
+    ],
+    "limitations": [
+      "One drifting-floe campaign in one year, and the bloom was met at a single place and time; how general such blooms are is not shown by these observations, and the role of leads in supplying light is the authors' interpretation of light and ice data."
+    ],
+    "cite_for": [
+      "Cite for observations of a Phaeocystis-dominated phytoplankton bloom under snow-covered pack ice north of Svalbard in late May 2015, which nearly exhausted surface nitrate even though thick snow-covered ice transmitted under 1% of incident light."
+    ],
+    "do_not_overcite": [
+      "One drifting-floe campaign in one year, and the bloom was met at a single place and time; how general such blooms are is not shown by these observations, and the role of leads in supplying light is the authors' interpretation of light and ice data."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5244362/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-northern-soil-bacterial-optimum-temperature-warming",
+    "doi": "10.1111/gcb.16342",
+    "citation_key": "FLNorthernSoilBacterialOptimumTemperatureWarming",
+    "title": "Optimal growth temperature of Arctic soil bacterial communities increases under experimental warming",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Laboratory warming incubations with temperature–growth relationships of soil bacteria",
+    "study_profile": {
+      "spatial_scope": "Eight soil types from Arctic and sub-Arctic sites, including two Andosols (grassland and forest) from the FORHOT research site in Iceland (64°N, 21°W) and soils from a climate manipulation experiment near Abisko in northern Sweden (68°N, 19°E).",
+      "temporal_scope": "Soils were incubated at different temperatures, with samples taken between 15 and 285 days and all jars also sampled after 100 days.",
+      "sample_design": "Incubated soils at a range of temperatures, measured the temperature dependence of bacterial growth to derive the optimum temperature for growth (Topt), characterised bacterial communities and tested which taxa responded to warming.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Mixed-effects models of the optimum temperature for growth against incubation temperature."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-growth"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The optimum growth temperature of the bacterial communities increased linearly with incubation temperature, and the increase was significantly greater in samples taken after 100 days (0.27 ± 0.039 °C per °C of incubation temperature) than in those sampled between 15 and 285 days at other temperatures (0.07 ± 0.028 °C per °C)."
+    ],
+    "limitations": [
+      "Laboratory incubations of eight soils under constant temperatures, with few assay temperatures fitted to the linear part of the growth model, which limits the accuracy of the fitted optimum temperature; the results do not show how field communities will respond over years."
+    ],
+    "cite_for": [
+      "Cite for evidence that the optimum growth temperature of northern soil bacterial communities rises with incubation temperature, by about 0.27 °C per °C in samples taken after 100 days of incubation."
+    ],
+    "do_not_overcite": [
+      "Laboratory incubations of eight soils under constant temperatures, with few assay temperatures fitted to the linear part of the growth model, which limits the accuracy of the fitted optimum temperature; the results do not show how field communities will respond over years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546092/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-observationally-constrained-ice-free-arctic",
+    "doi": "10.1038/s41467-023-38511-8",
+    "citation_key": "FLObservationallyConstrainedIceFreeArctic",
+    "title": "Observationally-constrained projections of an ice-free Arctic even under a low emission scenario",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Attribution of observed sea-ice decline and observationally constrained projections",
+    "study_profile": {
+      "spatial_scope": "Monthly Arctic sea-ice area from three satellite sea-ice-concentration data sets, compared with CMIP6 historical simulations and four Shared Socioeconomic Pathway projections.",
+      "temporal_scope": "Observations for 1979–2019, then projections of sea-ice area under SSP1-2.6, SSP2-4.5, SSP3-7.0 and SSP5-8.5 to estimate sea-ice-free years.",
+      "sample_design": "Used optimal fingerprinting to attribute observed Arctic sea-ice-area changes in each calendar month to forcing, and used the resulting scaling to constrain the multimodel-mean projections and estimate when ice-free conditions (area below 1 × 10^6 km2) are reached.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model",
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Comparison of unconstrained and observationally constrained multimodel-mean projections of sea-ice area.",
+        "Optimal fingerprinting regression of observed sea-ice-area changes on simulated forcing responses."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The observationally constrained projections of Arctic sea-ice area decline faster than the raw time series in all four scenarios, whereas in the unconstrained projections sea-ice area passes the ice-free threshold of 1 × 10^6 km2 around the 2050s–2060s in all scenarios except SSP1-2.6, which does not reach it.",
+      "In most of the detected cases the 90% range of scaling factors includes unity, indicating that the models' simulated response is consistent in amplitude with the observed sea-ice decline over 1979–2019."
+    ],
+    "limitations": [
+      "The constraint rests on how well model-simulated forcing responses scale to the observed 1979–2019 record; the ice-free threshold is a convention, and the estimates are probabilistic projections and not observations."
+    ],
+    "cite_for": [
+      "Cite for the finding that observationally constrained projections of Arctic sea-ice area decline faster than raw CMIP6 projections in every scenario, so that an ice-free Arctic is projected even under a low-emission scenario."
+    ],
+    "do_not_overcite": [
+      "The constraint rests on how well model-simulated forcing responses scale to the observed 1979–2019 record; the ice-free threshold is a convention, and the estimates are probabilistic projections and not observations."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244426/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-potter-cove-glacier-retreat-benthos",
+    "doi": "10.1126/sciadv.1500050",
+    "citation_key": "FLPotterCoveGlacierRetreatBenthos",
+    "title": "Climate change and glacier retreat drive shifts in an Antarctic benthic ecosystem",
+    "year": 2015,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:king-george-island",
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long-term photographic survey of benthic assemblages with mathematical modeling",
+    "study_profile": {
+      "spatial_scope": "Benthic assemblages at three stations in Potter Cove, an Antarctic fjord on King George/25 de Mayo Island, that differ in glacial influence and in sediment input from meltwater streams.",
+      "temporal_scope": "Photographic surveys in 1994, 1998 and 2010; suspended particulate matter and sedimentation records cover the last two decades.",
+      "sample_design": "Compared assemblage structure among stations, depths and years with nMDS, related it to suspended-matter and sedimentation records, and used a conceptual and mathematical model of community collapse and recovery.",
+      "habitats": [
+        "habitat:benthos",
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Photographic surveys in 1994, 1998 and 2010 analysed by nMDS of assemblage structure.",
+        "Suspended particulate matter measurements in Potter Cove over two decades.",
+        "Comparison of community change with sediment records, physiological responses of taxa and a mathematical model."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-benthos"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Between 1998 and 2010, macroalgae were replaced by a fauna similar to that of the Inner Station, dominated by the pennatulid Malacobelemnon daytoni, ascidians and sponges; the nMDS grouped the Outer Station and shallower Middle Station samples together across all sampled years.",
+      "Concentrations of suspended particulate matter in the inner cove increased significantly over the last two decades, with mean values rising from 7.5 mg per litre to about 15 mg per litre.",
+      "The authors conclude that increased sedimentation driven by glacier retreat, itself caused by the rapid warming of the Antarctic Peninsula, appears the most likely forcing factor explaining the observed benthic changes, and ascidians, the taxon most reduced in abundance, showed higher sensitivity to sedimentation than other taxa."
+    ],
+    "limitations": [
+      "One cove with three stations and three survey years, so the attribution to sedimentation rests on association and a model rather than a manipulation; other factors in a warming region cannot be excluded."
+    ],
+    "cite_for": [
+      "Cite for a documented shift in an Antarctic benthic community between 1998 and 2010 alongside rising suspended sediment in a retreating-glacier cove, and for the authors' attribution of the shift to glacier-driven sedimentation."
+    ],
+    "do_not_overcite": [
+      "One cove with three stations and three survey years, so the attribution to sedimentation rests on association and a model rather than a manipulation; other factors in a warming region cannot be excluded."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4681327/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-biodiversity-data-synthesis",
+    "doi": "10.1371/journal.pone.0011683",
+    "citation_key": "FLSouthernOceanBiodiversityDataSynthesis",
+    "title": "Antarctic Marine Biodiversity – What Do We Know About the Distribution of Life in the Southern Ocean?",
+    "year": 2010,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Synthesis of Southern Ocean biodiversity knowledge and database holdings",
+    "study_profile": {
+      "spatial_scope": "Marine life of the Southern Ocean, with the georeferenced distribution records held in SCAR-MarBIN and the compiled database of Antarctic marine records drawn from over 100 contributing databases, and the history of Antarctic marine exploration.",
+      "temporal_scope": "Records date from the early scientific expeditions of the nineteenth century to the 2007–2009 International Polar Year and Census of Antarctic Marine Life cruises.",
+      "sample_design": "Reviewed the biological structure of the Southern Ocean, the history of species discovery, sampling intensity and which taxa are well or poorly sampled, using the compiled distribution database.",
+      "habitats": [
+        "habitat:benthos",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "measured_or_derived": [
+        "Description of the database holdings and their sources.",
+        "Assessment of sampling intensity across areas and of the taxonomic coverage of the database."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The compiled database of Antarctic marine georeferenced records, drawn from over 100 contributing databases, was described as the largest repository of its kind to date, and SCAR-MarBIN held over 1 million distribution records representing over 5,200 species validated by taxonomic experts.",
+      "The author reports that poorly sampled areas include the western Weddell Sea and the eastern Ross Sea, which are hostile to marine sampling because of sea ice, and that some taxa are considerably better studied than others, with several groups lacking data or possibly sampled but not yet digitized."
+    ],
+    "limitations": [
+      "A review of data holdings as of about 2010, so record counts and knowledge gaps have changed since; database coverage reflects where scientists sampled and not where species occur, and some taxa lack records because data have not yet been digitized."
+    ],
+    "cite_for": [
+      "Cite as a 2010 synthesis of what was known about Southern Ocean biodiversity, including the scale of distribution records in SCAR-MarBIN and the uneven sampling across areas and taxa."
+    ],
+    "do_not_overcite": [
+      "A review of data holdings as of about 2010, so record counts and knowledge gaps have changed since; database coverage reflects where scientists sampled and not where species occur, and some taxa lack records because data have not yet been digitized."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2914006/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-manganese-limitation-model",
+    "doi": "10.1029/2022gb007382",
+    "citation_key": "FLSouthernOceanManganeseLimitationModel",
+    "title": "Manganese Limitation of Phytoplankton Physiology and Productivity in the Southern Ocean",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ocean biogeochemical model with manganese growth limitation and single-cell metal analysis",
+    "study_profile": {
+      "spatial_scope": "The Southern Ocean as simulated by the PISCES-BYONIC model, which adds manganese growth limitation and competition between manganese and zinc for transporter binding sites, with phytoplankton manganese requirements drawn from culture work and single-cell X-ray fluorescence.",
+      "temporal_scope": "Model experiments with seasonal cycles; not tied to a field sampling date.",
+      "sample_design": "Estimated the minimum manganese requirement of photosynthesis, simulated manganese and iron limitation across the Southern Ocean and its seasonal phasing, and compared runs with changed iron and manganese supply.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model",
+        "method:trace-metal-analysis"
+      ],
+      "measured_or_derived": [
+        "Estimation of the minimum manganese requirement from culture data for photosynthesis.",
+        "Model simulations of manganese and iron limitation and their effect on carbon export."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:trace-metal-cycling",
+        "process:biological-carbon-pump"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "For phytoplankton grown at low irradiance under both low and high iron availability, the model predicts a relatively narrow range of photosynthetic manganese requirement of 2.85 ± 0.53 µmol Mn per mol C.",
+      "Although the model simulates greater prevalence and intensity of iron limitation than manganese limitation across the Southern Ocean, local hotspots of manganese limitation reduce the strength of the biological carbon pump by 20% in all Southern Ocean sectors and by up to 30% in the Subantarctic Pacific."
+    ],
+    "limitations": [
+      "Results come from a model, so the predicted footprints of manganese limitation and the effect on the carbon pump are model estimates, not measurements."
+    ],
+    "cite_for": [
+      "Cite for a modeled estimate that iron limitation is more prevalent and intense than manganese limitation in the same Southern Ocean regions, while local hotspots of manganese limitation reduce the biological carbon pump by 20% in all sectors and by up to 30% in the Subantarctic Pacific."
+    ],
+    "do_not_overcite": [
+      "Results come from a model, so the predicted footprints of manganese limitation and the effect on the carbon pump are model estimates, not measurements."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10078217/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-sub-ice-bloom-critical-depth-model",
+    "doi": "10.1126/sciadv.1601191",
+    "citation_key": "FLSubIceBloomCriticalDepthModel",
+    "title": "The frequency and extent of sub-ice phytoplankton blooms in the Arctic Ocean",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Critical-depth model applied to Arctic ice and melt-pond conditions",
+    "study_profile": {
+      "spatial_scope": "The Arctic Ocean, starting from conditions observed on a 2011 cruise in the Chukchi Sea and extended with a representative Arctic Basin ice cycle for 2000–2012, a melt-pond cycle from a sea-ice model, and satellite and model records of thinning ice and melt ponds.",
+      "temporal_scope": "A single-season analysis using values representative of a 2011 Chukchi cruise, followed by an assessment for recent years in June and July using satellite and model records of thinning ice and melt ponds.",
+      "sample_design": "Built a sub-ice critical depth model, a variant of the Sverdrup critical depth hypothesis that includes ponded ice cover, and used it to evaluate whether light would allow net phytoplankton growth under ice.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:melt-pond",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "measured_or_derived": [
+        "Critical-depth calculations with observed 2011 values, a seasonal ice-thickness record and modeled melt-pond fraction, compared across recent years."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Using the sub-ice critical depth model, the authors find that conditions allowing a sub-ice bloom may have existed over about 30% of the Arctic in recent years in June and July, with changes driven primarily by declining sea ice thickness."
+    ],
+    "limitations": [
+      "A simple model driven by observed and modeled ice and melt-pond properties and parameterized with values representative of one 2011 Chukchi cruise, so the 30% figure shows where light conditions may permit blooms, not where blooms occurred; plankton losses are represented by a constant mean loss rate."
+    ],
+    "cite_for": [
+      "Cite for a modeled estimate that conditions for sub-ice phytoplankton blooms may have existed over about 30% of the Arctic in June and July of recent years, driven mainly by thinner sea ice."
+    ],
+    "do_not_overcite": [
+      "A simple model driven by observed and modeled ice and melt-pond properties and parameterized with values representative of one 2011 Chukchi cruise, so the 30% figure shows where light conditions may permit blooms, not where blooms occurred; plankton losses are represented by a constant mean loss rate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371420/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-svalbard-surface-subsurface-microplastics-2014",
+    "doi": "10.1038/srep14947",
+    "citation_key": "FLSvalbardSurfaceSubsurfaceMicroplastics2014",
+    "title": "Microplastics in Arctic polar waters: the first reported values of particles in surface and sub-surface samples",
+    "year": 2015,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Cruise survey of microplastics in surface and sub-surface water",
+    "study_profile": {
+      "spatial_scope": "21 surface samples collected with a manta trawl and 75 sub-surface samples collected with a sub-surface sampling system southwest of Svalbard, up to 78.07°N.",
+      "temporal_scope": "Samples collected on RV G.O. Sars between 5 and 15 June 2014, departing Tromsø, Norway.",
+      "sample_design": "Sampled surface water with a manta trawl and sub-surface water with a sub-surface sampling system, identified and classified particles visually and applied contamination controls.",
+      "habitats": [
+        "habitat:surface-ocean",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Counts of particles per sample with visual identification under contamination control.",
+        "Manta-trawl counts standardised by sampled volume and compared with published values."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Microplastics were found in 20 of 21 (95%) surface samples and in 93% of the 75 sub-surface samples, and 665 particles were identified visually, 261 from the surface and 404 from the sub-surface samples.",
+      "Surface microplastic abundance ranged from 0 to 1.31 particles per m3 and averaged 0.34 (± 0.31 SD) particles per m3, of the same order of magnitude as values from the North Pacific and North Atlantic."
+    ],
+    "limitations": [
+      "One cruise of about ten days in one sector, and the manta trawl and sub-surface system gave very different standardised values, so counts from the two are not directly comparable; microplastic counts depend on the sampling and identification methods used."
+    ],
+    "cite_for": [
+      "Cite for early quantitative evidence of microplastics in Arctic waters southwest of Svalbard, found in 95% of surface samples and 93% of sub-surface samples."
+    ],
+    "do_not_overcite": [
+      "One cruise of about ten days in one sector, and the manta trawl and sub-surface system gave very different standardised values, so counts from the two are not directly comparable; microplastic counts depend on the sampling and identification methods used."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4597356/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-taymyr-tundra-soil-organic-matter-priming",
+    "doi": "10.1016/j.soilbio.2014.04.014",
+    "citation_key": "FLTaymyrTundraSoilOrganicMatterPriming",
+    "title": "Input of easily available organic C and N stimulates microbial decomposition of soil organic matter in arctic permafrost soil",
+    "year": 2014,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Soil incubation with 13C-labelled substrates and microbial community markers",
+    "study_profile": {
+      "spatial_scope": "Soils from shrubby moss tundra on the Taymyr peninsula in the central Siberian Arctic (72°29.57′N, 101°38.62′E), sampled by horizon, including a cryoturbated horizon.",
+      "temporal_scope": "Respiration was measured on days 0 to 6 for glucose and amino-acid amendments and on days 0 to 10 for cellulose and protein.",
+      "sample_design": "Amended soils with 13C-labelled glucose, amino acids, cellulose or protein, separated substrate-derived respiration from respiration of soil organic matter, and profiled the microbial community with phospholipid fatty acids.",
+      "habitats": [
+        "habitat:active-layer-soil"
+      ],
+      "methods": [
+        "method:laboratory-incubation",
+        "method:stable-isotope-probing",
+        "method:lipid-biomarker-analysis"
+      ],
+      "measured_or_derived": [
+        "13C-partitioned respiration of amended and control microcosms.",
+        "Basal respiration compared among soil horizons."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "All four amendments (glucose, amino acids, cellulose and protein) increased soil-organic-matter-derived respiration two- to threefold, indicating strong priming of soil organic matter decomposition by every substrate.",
+      "Basal respiration in the cryoturbated horizon (0.547 ± 0.043 µmol CO2 per g soil C per hour) was only 14% of the topsoil rate, indicating slower decomposition of cryoturbated organic matter."
+    ],
+    "limitations": [
+      "Laboratory microcosms from one tundra site with added substrates in short incubations, so they show potential priming and not rates under field conditions or over seasons; the study does not establish how much carbon would be lost from the permafrost-region pool."
+    ],
+    "cite_for": [
+      "Cite for evidence that added labile carbon and nitrogen substrates stimulate decomposition of soil organic matter in Siberian tundra soil, raising its respiration two- to threefold, and for slower decomposition in the cryoturbated horizon."
+    ],
+    "do_not_overcite": [
+      "Laboratory microcosms from one tundra site with added substrates in short incubations, so they show potential priming and not rates under field conditions or over seasons; the study does not establish how much carbon would be lost from the permafrost-region pool."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4064687/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-thores-lake-glacier-outflow-bacteria",
+    "doi": "10.1038/s43705-023-00313-w",
+    "citation_key": "FLThoresLakeGlacierOutflowBacteria",
+    "title": "Arctic bacterial diversity and connectivity in the coastal margin of the Last Ice Area",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "16S amplicon survey along a glacier–lake–outflow system",
+    "study_profile": {
+      "spatial_scope": "The Thores glacier–lake–outflow system on Ellesmere Island, Nunavut, Canada: Thores Lake (82.65°N, 73.66°W), an ultraoligotrophic, unstratified proglacial lake in Quttinirpaaq National Park, with 14 samples from glacial, lake and downstream habitats.",
+      "temporal_scope": "Samples collected in triplicate in summer (July–August) 2018 and 2019.",
+      "sample_design": "Amplified 16S rRNA genes, assigned taxonomy with SILVA, removed chloroplast sequences, compared communities among habitats and identified taxa that discriminate habitat types and are shared across the system.",
+      "habitats": [
+        "habitat:lake",
+        "habitat:glacier-fed-freshwater",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "SILVA-based taxonomy of amplicon sequence variants and core-microbiome analysis.",
+        "Ordination and adonis test of community composition by habitat type."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After removing chloroplast sequences the 14 samples contained 6,785 different amplicon sequence variants, and the core microbiome across the glacier–lake–outflow system comprised 141 variants, about a tenth of them Comamonadaceae.",
+      "Habitat type explained 46.3% of the variation in community composition (adonis P = 0.001), with cryosphere-associated samples clustering together, and the planktonic communities in Thores Lake differed strikingly from the glacial communities."
+    ],
+    "limitations": [
+      "Fourteen samples from one system in two summers, so the results describe this system and not the Last Ice Area as a whole; amplicons give relative composition, and shared ASVs show potential connectivity, not demonstrated transport."
+    ],
+    "cite_for": [
+      "Cite for a High Arctic glacier–lake bacterial survey in which habitat type explains almost half of community variation and the lake plankton differ strikingly from glacial communities."
+    ],
+    "do_not_overcite": [
+      "Fourteen samples from one system in two summers, so the results describe this system and not the Last Ice Area as a whole; amplicons give relative composition, and shared ASVs show potential connectivity, not demonstrated transport."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10522646/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-wap-phytoplankton-biomass-sea-ice-decline",
+    "doi": "10.1038/s41467-024-50381-2",
+    "citation_key": "FLWapPhytoplanktonBiomassSeaIceDecline",
+    "title": "Climate change is associated with higher phytoplankton biomass and longer blooms in the West Antarctic Peninsula",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite chlorophyll time series with regional clustering and driver analysis",
+    "study_profile": {
+      "spatial_scope": "Surface chlorophyll along the Antarctic Peninsula, grouped by hierarchical clustering into five marine subregions with distinct seasonal phytoplankton patterns, from the southern Drake Passage and Bransfield Strait southward, supported by in situ data.",
+      "temporal_scope": "Satellite record analysed for 1998–2022, comparing the decades 2001–2010 and 2011–2020 and austral spring to autumn (September to April).",
+      "sample_design": "Clustered pixels with coherent phytoplankton seasonality, derived bloom phenology and tested trends in chlorophyll a by linear analysis, then related changes to sea-ice decline and the Southern Annular Mode.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Linear trend analysis of satellite chlorophyll a in clustered subregions.",
+        "Comparison of biomass and phenology changes with sea-ice and climate-index records."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Mean phytoplankton biomass from September to April increased significantly between 1998 and 2022 in the western Antarctic Peninsula, particularly in the Bransfield Strait (p < 0.05), mainly in early spring and early autumn; in September chlorophyll a rose by 0.003 mg m−3 per year in the southern Drake Passage area and by 0.009 mg m−3 per year in the Bransfield Strait.",
+      "The authors attribute the changes in spring and autumn phytoplankton biomass and bloom dynamics mainly to the long-term decline in sea-ice coverage along the western Antarctic Peninsula, while the Southern Annular Mode contributes to regional variability."
+    ],
+    "limitations": [
+      "The eastern sector of the Peninsula has few satellite observations, so it is unclear whether biomass changed there; the link to sea ice and the Southern Annular Mode is statistical, and SAM does not explain every regional pattern, such as why the most significant trends are in the northernmost and offshore areas."
+    ],
+    "cite_for": [
+      "Cite for the statistically significant 1998–2022 rise in spring-to-autumn phytoplankton biomass along the western Antarctic Peninsula, concentrated in early spring and early autumn, and for the authors' attribution of bloom changes mainly to declining sea ice."
+    ],
+    "do_not_overcite": [
+      "The eastern sector of the Peninsula has few satellite observations, so it is unclear whether biomass changed there; the link to sea ice and the Southern Annular Mode is statistical, and SAM does not explain every regional pattern, such as why the most significant trends are in the northernmost and offshore areas."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297178/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-west-antarctic-ice-shelf-melting-projections",
+    "doi": "10.1038/s41558-023-01818-x",
+    "citation_key": "FLWestAntarcticIceShelfMeltingProjections",
+    "title": "Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:west-antarctica",
+      "region:amundsen-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ice–ocean simulations of the Amundsen Sea under several emission scenarios",
+    "study_profile": {
+      "spatial_scope": "The Amundsen Sea continental shelf and the ice shelves of the West Antarctic Ice Sheet, with mid-depth (200–700 m) ocean temperature as the water that reaches the ice-shelf cavities.",
+      "temporal_scope": "Historical period 1920–2005 following observed forcing, then scenarios for 2006–2100 including the Paris 1.5 °C and Paris 2 °C stabilization scenarios and higher-emission scenarios.",
+      "sample_design": "Ran regional ice–ocean simulations with bias-corrected open boundaries for each scenario, analysed mid-depth temperature and ice-shelf melt, and ran buttressing simulations to link melting to sea-level relevance.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling",
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Ice–ocean simulations under each scenario analysed for mid-depth temperature trends and melting.",
+        "Melt rates compared across ice-shelf classes defined by buttressing, with buttressing simulations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "All scenarios exhibit significant and widespread future warming of the Amundsen Sea and increased melting of its ice shelves, with ensemble-mean future warming trends of 0.8 to 1.4 °C per century, markedly stronger than historical trends.",
+      "The future scenarios show increased melting of all ice-shelf classes, including the most glaciologically important classes (BFRN above 10%)."
+    ],
+    "limitations": [
+      "Results come from one regional model driven by climate-model output with bias correction, so the magnitudes depend on the model and scenarios; the paper states warming and melting increases, not a measured future."
+    ],
+    "cite_for": [
+      "Cite for modeled warming of the Amundsen Sea and increased melting of its ice shelves in all scenarios, including scenarios that stabilise global warming at 1.5 or 2 °C, at rates markedly above historical trends."
+    ],
+    "do_not_overcite": [
+      "Results come from one regional model driven by climate-model output with bias correction, so the magnitudes depend on the model and scenarios; the paper states warming and melting increases, not a measured future."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-17",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538064/",
+      "review_packet": "config/field_reviewed_2026-12-17_release_221_polar_ecosystems_and_earth_system.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
   }
 ]

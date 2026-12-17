@@ -1,27 +1,27 @@
 # Field full-text review / 领域全文核查
 
-Discovery cutoff: 2026-11-26; latest field review: 2026-12-16. 16,608 unique DOI records including later editorial supplements; 811 atlas profiles. 326 papers received full-text profiles through this workflow, supporting 438 located claims. An older atlas profile is not necessarily full-text reviewed.
+Discovery cutoff: 2026-11-26; latest field review: 2026-12-17. 16,608 unique DOI records including later editorial supplements; 842 atlas profiles. 357 papers received full-text profiles through this workflow, supporting 496 located claims. An older atlas profile is not necessarily full-text reviewed.
 
 提取以实际核查的期刊原文段落为依据。每个 DOI 只计一次；一篇论文可属于多个经核实领域。旧档案不会因关联检索记录而自动升级；候选记录及已获取全文均不自动算作已核查。
 
 | DOI disposition / DOI 处理状态 | Unique records / 唯一记录 |
 |---|---:|
-| Linked atlas profile / 已关联图谱档案 | 811 |
-| Journal record awaiting source review / 期刊记录待原文核查 | 14,053 |
+| Linked atlas profile / 已关联图谱档案 | 842 |
+| Journal record awaiting source review / 期刊记录待原文核查 | 14,021 |
 | Out of scope / 超出范围 | 3 |
 | Full text not obtained / 未取得全文 | 4 |
 | Non-journal record awaiting type/scope review / 非期刊记录待类型或范围核查 | 332 |
 | Preprint awaiting version review / 预印本待版本核查 | 1,401 |
-| Version unresolved / 版本待确认 | 4 |
+| Version unresolved / 版本待确认 | 5 |
 
 | Field / 领域 | Verified in this workflow / 本流程已核查 |
 |---|---:|
 | Antarctic viruses / 南极病毒 | 33 |
 | Arctic viruses / 北极病毒 | 27 |
-| Antarctic prokaryotes / 南极原核生物 | 61 |
-| Arctic prokaryotes / 北极原核生物 | 51 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 86 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 76 |
+| Antarctic prokaryotes / 南极原核生物 | 62 |
+| Arctic prokaryotes / 北极原核生物 | 58 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 99 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 93 |
 | South China Sea cold seeps / 南海冷泉 | 49 |
 | Cold seeps across regions / 全球冷泉比较 | 50 |
 
@@ -1749,6 +1749,39 @@ Panwar, P., Allen, M. A., Williams, T. J., Hancock, A. M., Brazendale, S., Bevin
   α 多样性的最大季节变化出现在界面层，夏季绿菌属（Chlorobium）种群占优，冬春季显著下降。（结果："Overview of seasonal and depth variation of taxa and function"；图 3。）
 - **reported**: Viral abundance varied mainly with depth and was highest in the upper, photic zone, where its peak relative abundance reached 46%. (Results: "The influence of viruses"; Fig. 7.)
   病毒丰度主要随深度变化，在上部透光带最高，其相对丰度峰值达 46%。（结果："The influence of viruses"；图 7。）
+
+### Biodeterioration of Untreated Polypropylene Microplastic Particles by Antarctic Bacteria
+
+南极细菌对未处理聚丙烯微塑料颗粒的生物降解
+
+Habib, S., Iruthayam, A., Abd Shukor, M. Y., Alias, S. A., Smykla, J., & Yasid, N. A. (2020). Biodeterioration of untreated polypropylene microplastic particles by Antarctic bacteria. *Polymers, 12*(11), Article 2616. https://doi.org/10.3390/polym12112616
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-soil-bacteria-polypropylene-biodeterioration) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7694613/) · 2026-12-17
+
+**Verified classification / 核实归属**: Antarctic prokaryotes / 南极原核生物
+
+**Scope / 范围**: Two bacterial strains, Pseudomonas sp. ADL15 and Rhodococcus sp. ADL36, isolated from fellfield soils collected in Victoria Land (Ross Sea sector, Antarctica) and grown with untreated polypropylene microplastics as the carbon source.
+
+两株细菌 Pseudomonas sp. ADL15 和 Rhodococcus sp. ADL36，分离自南极罗斯海扇区维多利亚地的荒原土壤，以未处理的聚丙烯微塑料为碳源培养。
+
+**Sampling / 采样**: Weight loss of the polymer was determined after 40 days of incubation.
+
+聚合物的失重在培养 40 天后测定。
+
+**Methods / 方法**: Grew each strain in medium with polypropylene microplastics, measured bacterial growth, medium pH, residual polymer weight and first-order polymer reduction rate, and examined structural changes by infrared spectroscopy, with a plastic-only control flask.
+
+将各菌株培养于含聚丙烯微塑料的培养基中，测定细菌生长、培养基 pH、残余聚合物重量和一级聚合物减少速率，用红外光谱检查结构变化，并设仅含塑料的对照瓶。
+
+**Cite for / 引用用途**: Cite for the ability of two Antarctic soil bacteria to grow on untreated polypropylene microplastics and reduce their weight by about 17% (Pseudomonas sp. ADL15) and 7% (Rhodococcus sp. ADL36) in 40 days.
+
+可引用于两株南极土壤细菌可在未处理的聚丙烯微塑料上生长，并在 40 天内使其重量分别减少约 17%（Pseudomonas sp. ADL15）和 7%（Rhodococcus sp. ADL36）。
+
+**Limits / 局限**: Two isolates tested in pure culture under laboratory conditions with polypropylene as the carbon source, so weight loss shows capability and not degradation in Antarctic soils; weight loss alone does not show complete mineralisation of the polymer.
+
+仅在实验室条件下以聚丙烯为碳源对两株分离株做纯培养测试，因此失重只说明能力，并不代表在南极土壤中的降解；单凭失重也不能证明聚合物被完全矿化。
+
+- **reported**: Both strains showed positive growth in medium containing polypropylene microplastics: Pseudomonas sp. ADL15 recorded an approximate 17.33% weight loss of the neat polypropylene after 40 days and Rhodococcus sp. ADL36 a loss of 7.3%, while the polymer in the control flask kept a constant weight. (Results: "Growth of Bacteria on PP-Supplemented…"; Conclusions.)
+  两株菌在含聚丙烯微塑料的培养基中均呈现正生长：Pseudomonas sp. ADL15 在 40 天后使纯聚丙烯失重约 17.33%，Rhodococcus sp. ADL36 失重 7.3%，而对照瓶中的聚合物重量保持不变。（结果："Growth of Bacteria on PP-Supplemented…"；结论。）
 
 ### A reservoir of ‘historical’ antibiotic resistance genes in remote pristine Antarctic soils
 
@@ -3853,6 +3886,78 @@ Shiozaki, T., Nishimura, Y., Yoshizawa, S., Takami, H., Hamasaki, K., Fujiwara, 
 - **reported**: Arc-UCYN-A2, Arc-Alpha and Alpha-04 were detected by qPCR on each of the three cruises, whereas Arc-Bactero, Arc-Gamma-01, C. chwakensis and Alpha-02 were not detected in those samples. North of 70°N, nitrogenous nutrients were generally below 0.1 µM, with sporadic values above 1 µM in the Bering Strait. (Results, nifH gene abundance among diazotroph MAGs; Supplementary Table S8.)
   Arc-UCYN-A2、Arc-Alpha 和 Alpha-04 在三个航次的定量 PCR 中均被检出，而 Arc-Bactero、Arc-Gamma-01、C. chwakensis 和 Alpha-02 在这些样品中未检出。70°N 以北的含氮营养盐一般低于 0.1 µM，白令海峡偶发高于 1 µM。（结果：固氮菌组装基因组的 nifH 丰度；补表 S8。）
 
+### Arctic bacterial diversity and connectivity in the coastal margin of the Last Ice Area
+
+最后冰区沿海边缘的北极细菌多样性与连通性
+
+Girard, C., Vincent, W. F., & Culley, A. I. (2023). Arctic bacterial diversity and connectivity in the coastal margin of the last ice area. *ISME Communications, 3*(1), Article 105. https://doi.org/10.1038/s43705-023-00313-w
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-thores-lake-glacier-outflow-bacteria) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10522646/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: The Thores glacier–lake–outflow system on Ellesmere Island, Nunavut, Canada: Thores Lake (82.65°N, 73.66°W), an ultraoligotrophic, unstratified proglacial lake in Quttinirpaaq National Park, with 14 samples from glacial, lake and downstream habitats.
+
+加拿大努纳武特埃尔斯米尔岛的 Thores 冰川—湖泊—出流系统：位于 Quttinirpaaq 国家公园内的 Thores 湖（82.65°N，73.66°W）是一个超贫营养、无分层的冰前湖，14 个样品来自冰川、湖泊和下游生境。
+
+**Sampling / 采样**: Samples collected in triplicate in summer (July–August) 2018 and 2019.
+
+样品于 2018 和 2019 年夏季（7—8 月）一式三份采集。
+
+**Methods / 方法**: Amplified 16S rRNA genes, assigned taxonomy with SILVA, removed chloroplast sequences, compared communities among habitats and identified taxa that discriminate habitat types and are shared across the system.
+
+扩增 16S rRNA 基因，以 SILVA 做分类归属并去除叶绿体序列，比较各生境的群落，并识别区分生境类型和在系统中共有的类群。
+
+**Cite for / 引用用途**: Cite for a High Arctic glacier–lake bacterial survey in which habitat type explains almost half of community variation and the lake plankton differ strikingly from glacial communities.
+
+可引用于高纬度北极冰川—湖泊细菌调查：生境类型解释了近一半的群落变异，湖泊浮游群落与冰川群落差异悬殊。
+
+**Limits / 局限**: Fourteen samples from one system in two summers, so the results describe this system and not the Last Ice Area as a whole; amplicons give relative composition, and shared ASVs show potential connectivity, not demonstrated transport.
+
+来自一个系统、两个夏季的 14 个样品，因此结果只描述该系统而非整个最后冰区；扩增子给出相对组成，共有 ASV 只表明潜在的连通性，并非已证实的输送。
+
+- **reported**: After removing chloroplast sequences the 14 samples contained 6,785 different amplicon sequence variants, and the core microbiome across the glacier–lake–outflow system comprised 141 variants, about a tenth of them Comamonadaceae. (Methods: "Sequence processing and statistical analyses"; Results: "Cryohabitat diversity and bacterial…".)
+  去除叶绿体序列后，14 个样品共含 6,785 个不同的扩增子序列变体，冰川—湖泊—出流系统的核心微生物组包含 141 个变体，其中约十分之一属于丛毛单胞菌科。（方法："Sequence processing and statistical analyses"；结果："Cryohabitat diversity and bacterial…"。）
+- **reported**: Habitat type explained 46.3% of the variation in community composition (adonis P = 0.001), with cryosphere-associated samples clustering together, and the planktonic communities in Thores Lake differed strikingly from the glacial communities. (Results: "Distinct community composition in downstream…" and "Bacterial connectivity between habitats"; Fig. 4.)
+  生境类型解释了群落组成变异的 46.3%（adonis P = 0.001），与冰冻圈相关的样品聚在一起，Thores 湖的浮游群落与冰川群落差异悬殊。（结果："Distinct community composition in downstream…" 与 "Bacterial connectivity between habitats"；图 4。）
+
+### Exploring microbial diversity in Greenland Ice Sheet supraglacial habitats through culturing-dependent and -independent approaches
+
+通过依赖培养与非依赖培养方法探究格陵兰冰盖冰上生境的微生物多样性
+
+Jaarsma, A. H., Sipes, K., Zervas, A., Jiménez, F. C., Ellegaard-Jensen, L., Thøgersen, M. S., Stougaard, P., Benning, L. G., Tranter, M., & Anesio, A. M. (2023). Exploring microbial diversity in Greenland Ice Sheet supraglacial habitats through culturing-dependent and -independent approaches. *FEMS Microbiology Ecology, 99*(11), Article fiad119. https://doi.org/10.1093/femsec/fiad119
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-greenland-ice-sheet-supraglacial-isolates) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10580271/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Dark ice surface and cryoconite holes of the Greenland Ice Sheet sampled across a 100 m × 100 m area, with snow and biofilm also yielding isolates.
+
+格陵兰冰盖暗冰表面和冰尘穴，在 100 米 × 100 米区域内采样，雪和生物膜也获得了分离株。
+
+**Sampling / 采样**: In situ incubations ran from 17 July to 4 August 2021, with air temperatures between 1.15 and 8.51 °C.
+
+原位培养于 2021 年 7 月 17 日至 8 月 4 日进行，气温在 1.15 至 8.51 °C 之间。
+
+**Methods / 方法**: Grew isolates on plates and in in situ culture chips and chambers, identified them by Sanger sequencing and sequenced selected genomes, and compared them with amplicon and metagenome profiles of the same environmental samples.
+
+在平板以及原位培养芯片和培养室中培养分离株，经 Sanger 测序鉴定并对选定菌株测序基因组，再与同一环境样品的扩增子和宏基因组谱比较。
+
+**Cite for / 引用用途**: Cite for a culture collection of 160 isolates, 88 bacterial and 72 yeast, from Greenland Ice Sheet supraglacial habitats, with in situ culturing supplying almost all the yeast isolates and about half of the bacterial isolates.
+
+可引用于来自格陵兰冰盖冰上生境的 160 株分离株（88 株细菌、72 株酵母）的培养物库，其中原位培养获得了几乎全部酵母分离株和约一半的细菌分离株。
+
+**Limits / 局限**: One 100 m × 100 m area on the ice sheet during one melt season, so the isolates and diversity describe that patch; cultured isolates are a small, selected fraction of the community and growth in a chip does not show activity on the ice.
+
+仅冰盖上一块 100 米 × 100 米的区域和一个融化季，因此分离株和多样性只描述该地块；可培养分离株只占群落中很小的、经选择的一部分，在芯片中生长也不代表在冰上有活性。
+
+- **reported**: Sanger sequencing identified 160 isolates, 88 bacterial and 72 yeast; of the bacterial isolates 45 were cultured with in situ chips and chambers, and only two of the 72 yeast isolates came from plates, with the majority of isolates obtained from cryoconite, followed by ice, snow and biofilm. (Results: "Cultured isolates".)
+  Sanger 测序鉴定了 160 株分离株，其中细菌 88 株、酵母 72 株；45 株细菌分离株来自原位培养芯片和培养室，72 株酵母中仅 2 株来自平板，分离株多数来自冰尘，其次为冰、雪和生物膜。（结果："Cultured isolates"。）
+
 ### Genomic insights into cryptic cycles of microbial hydrocarbon production and degradation in contiguous freshwater and marine microbiomes
 
 毗连水体中微生物烃类生产与降解隐蔽循环的基因组学认识
@@ -3997,6 +4102,43 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 Data / 数据: PRJNA627250, PRJNA721720
 
+### The activity and functions of soil microbial communities in the Finnish sub-Arctic vary across vegetation types
+
+芬兰亚北极土壤微生物群落的活性与功能随植被类型而异
+
+Viitamäki, S., Pessi, I. S., Virkkala, A.-M., Niittynen, P., Kemppinen, J., Eronen-Rasimus, E., Luoto, M., & Hultman, J. (2022). The activity and functions of soil microbial communities in the finnish sub-Arctic vary across vegetation types. *FEMS Microbiology Ecology, 98*(8), Article fiac079. https://doi.org/10.1093/femsec/fiac079
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-kilpisjarvi-subarctic-soil-metatranscriptomes) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9341781/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: A 3 km2 area of sub-Arctic Finland covering parts of Mount Saana (69°02′N, 20°51′E) and Mount Korkea-Jehkas and the valley between, mainly mountain heath dominated by dwarf shrubs, with organic and mineral soil layers sampled across four vegetation types.
+
+芬兰亚北极一处 3 平方公里的区域，涵盖 Saana 山（69°02′N，20°51′E）和 Korkea-Jehkas 山的部分地段及两山之间的谷地，主要为矮灌木占优的山地荒原，按四种植被类型采集有机层和矿质层土壤。
+
+**Sampling / 采样**: Sampling dates are given in the paper's methods.
+
+采样日期见论文方法部分。
+
+**Methods / 方法**: Measured soil organic matter, water content and pH, extracted RNA from organic and mineral layers, sequenced metatranscriptomes and compared genus-level community structure and functions among layers and vegetation types.
+
+测定土壤有机质、含水量和 pH，从有机层和矿质层提取 RNA，测序宏转录组，并比较各土层和植被类型的属水平群落结构与功能。
+
+**Cite for / 引用用途**: Cite for the composition of the active soil community in a sub-Arctic mountain heath, in which most rRNA is bacterial, and for community differences between soil layers and among vegetation types, strongest in the organic layer of meadow sites.
+
+可引用于亚北极山地荒原土壤活跃群落的组成（rRNA 以细菌为主），以及土层间和植被类型间的群落差异，其中草甸样点有机层的差异最明显。
+
+**Limits / 局限**: A small area sampled in one project, so the vegetation effects mix with local soil properties, and transcript-based profiles show which organisms were active at sampling and not long-term rates or biomass.
+
+仅一个项目在小范围内采样，因此植被效应与局地土壤性质混杂；基于转录本的谱只反映采样时哪些生物活跃，而非长期速率或生物量。
+
+- **reported**: Soil organic matter varied from 2% to 92%, gravimetric water content from 9% to 432% and pH from 3.9 to 5.8, and small-subunit rRNA made up 35 ± 2% of metatranscriptome reads, of which over 80% was bacterial, 0.1% archaeal (mostly Thaumarchaea) and 19% eukaryotic. (Results: "Soil properties across vegetation types" and "Microbial community composition along the…"; Fig. 1f.)
+  土壤有机质含量为 2%—92%，重量含水量为 9%—432%，pH 为 3.9—5.8；小亚基 rRNA 占宏转录组读段的 35 ± 2%，其中 80% 以上来自细菌，0.1% 来自古菌（多为奇古菌），19% 来自真核生物。（结果："Soil properties across vegetation types" 与 "Microbial community composition along the…"；图 1f。）
+- **reported**: Genus-level community structure differed significantly between organic and mineral layers and across the four vegetation types; in the organic layer, meadow communities differed from all other vegetation types, whereas in the mineral layer communities differed only between meadow and evergreen shrub sites. (Results: "Differences in microbial community…".)
+  属水平群落结构在有机层与矿质层之间以及四种植被类型之间均有显著差异；在有机层中，草甸群落不同于所有其他植被类型，而在矿质层中仅草甸与常绿灌丛样点之间存在差异。（结果："Differences in microbial community…"。）
+
 ### Metagenomic survey of the microbiome of ancient Siberian permafrost and modern Kamchatkan cryosols
 
 古西伯利亚永冻土与现代堪察加冻土微生物组的宏基因组调查
@@ -4033,6 +4175,41 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
   以 120 个单拷贝基因标准化后，平均约 87% 的受测细菌携带一个 β-内酰胺酶基因拷贝，标准化拷贝数从每个细菌 0.39（样品 N，置信区间 0.22—0.55）到 1.75（样品 K，置信区间 1.54—1.97）不等。（结果："Bacteria carrying β-lactamase genes"；图 5。）
 - **reported**: By lowest-common-ancestor assignment, viruses represented only 0.4% of the global coverage of all samples, which led the authors to re-analyse the datasets with VirSorter. (Results: "Global species content".)
   按最近共同祖先法归属，病毒仅占全部样品总覆盖度的 0.4%，作者因此用 VirSorter 重新分析了数据集。（结果："Global species content"。）
+
+### Optimal growth temperature of Arctic soil bacterial communities increases under experimental warming
+
+北极土壤细菌群落的最适生长温度在实验升温下升高
+
+Rijkers, R., Rousk, J., Aerts, R., Sigurdsson, B. D., & Weedon, J. T. (2022). Optimal growth temperature of Arctic soil bacterial communities increases under experimental warming. *Global Change Biology, 28*(20), 6050–6064. https://doi.org/10.1111/gcb.16342
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-northern-soil-bacterial-optimum-temperature-warming) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546092/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Eight soil types from Arctic and sub-Arctic sites, including two Andosols (grassland and forest) from the FORHOT research site in Iceland (64°N, 21°W) and soils from a climate manipulation experiment near Abisko in northern Sweden (68°N, 19°E).
+
+来自北极和亚北极站点的八种土壤类型，包括冰岛 FORHOT 研究站的两种火山灰土（草地和森林，64°N，21°W）及瑞典北部 Abisko 附近气候操纵实验的土壤（68°N，19°E）。
+
+**Sampling / 采样**: Soils were incubated at different temperatures, with samples taken between 15 and 285 days and all jars also sampled after 100 days.
+
+土壤在不同温度下培养，在第 15 至 285 天取样，所有培养瓶还在第 100 天取样。
+
+**Methods / 方法**: Incubated soils at a range of temperatures, measured the temperature dependence of bacterial growth to derive the optimum temperature for growth (Topt), characterised bacterial communities and tested which taxa responded to warming.
+
+在一系列温度下培养土壤，测定细菌生长的温度依赖性以得出最适生长温度（Topt），表征细菌群落，并检验哪些类群对升温有响应。
+
+**Cite for / 引用用途**: Cite for evidence that the optimum growth temperature of northern soil bacterial communities rises with incubation temperature, by about 0.27 °C per °C in samples taken after 100 days of incubation.
+
+可引用于北方土壤细菌群落的最适生长温度随培养温度升高，在培养 100 天的样品中约每升高 1 °C 增加 0.27 °C 的证据。
+
+**Limits / 局限**: Laboratory incubations of eight soils under constant temperatures, with few assay temperatures fitted to the linear part of the growth model, which limits the accuracy of the fitted optimum temperature; the results do not show how field communities will respond over years.
+
+对八种土壤做恒温实验室培养，拟合生长模型线性部分的测定温度很少，限制了最适温度拟合的准确性；结果也不能说明野外群落数年后的响应。
+
+- **reported**: The optimum growth temperature of the bacterial communities increased linearly with incubation temperature, and the increase was significantly greater in samples taken after 100 days (0.27 ± 0.039 °C per °C of incubation temperature) than in those sampled between 15 and 285 days at other temperatures (0.07 ± 0.028 °C per °C). (Results: "Linear change in temperature–growth relationships…"; Fig. 2.)
+  细菌群落的最适生长温度随培养温度线性升高，在培养 100 天取样的样品中升幅（每升高 1 °C 培养温度增加 0.27 ± 0.039 °C）显著大于在其他温度下第 15 至 285 天取样的样品（每 °C 增加 0.07 ± 0.028 °C）。（结果："Linear change in temperature–growth relationships…"；图 2。）
 
 ### Degradation pathways for organic matter of terrestrial origin are widespread and expressed in Arctic Ocean microbiomes
 
@@ -4101,6 +4278,43 @@ Sipes, K., Paul, R., Fine, A., Li, P., Liang, R., Boike, J., Onstott, T. C., Vis
   两个剖面的有机碳不同（BPF1 为 1–3.5%，BPF2 从 2.0% 降到 1.0%），活性碳为 582 ± 109 对 225 ± 31 mg 高锰酸盐可氧化碳。亮氨酸氨肽酶达到 225 nmol g−1 h−1，比其他测定的酶大约高两个数量级。（结果：碳剖面与酶速率。）
 
 Data / 数据: PRJNA649544
+
+### Catchment characteristics and seasonality control the composition of microbial assemblages exported from three outlet glaciers of the Greenland Ice Sheet
+
+集水区特征与季节性控制格陵兰冰盖三条出口冰川输出的微生物组合
+
+Vrbická, K., Kohler, T. J., Falteisek, L., Hawkings, J. R., Vinšová, P., Bulínová, M., Lamarche-Gagnon, G., Hofer, S., Kellerman, A. M., Holt, A. D., Cameron, K. A., Schön, M., Wadham, J. L., & Stibal, M. (2022). Catchment characteristics and seasonality control the composition of microbial assemblages exported from three outlet glaciers of the Greenland Ice Sheet. *Frontiers in Microbiology, 13*, Article 1035197. https://doi.org/10.3389/fmicb.2022.1035197
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-greenland-outlet-glacier-exported-microbes) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9745319/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Three proglacial streams draining outlet glaciers of the Greenland Ice Sheet: Isunnguata Sermia, Leverett Glacier and Russell Glacier, with glacierized and proglacial catchment areas calculated for each.
+
+排泄格陵兰冰盖出口冰川的三条冰前溪流：Isunnguata Sermia、Leverett 冰川和 Russell 冰川，并计算了各自的冰川化集水区和冰前集水区面积。
+
+**Sampling / 采样**: Fieldwork in June–July 2018, with water sampled for about three weeks during the rising limb of the melt season, before peak melt.
+
+2018 年 6—7 月野外工作，在融化季水位上升段（峰值融化之前）采样约三周。
+
+**Methods / 方法**: Sampled stream water daily, measured physical and chemical properties, sequenced 16S rRNA genes clustered into OTUs at 97% similarity, and tested diversity and temporal trends of taxa against catchment properties and discharge.
+
+逐日采集溪流水样，测定理化性质，对 16S rRNA 基因测序并按 97% 相似度聚为 OTU，并检验多样性和类群时间趋势与集水区属性及流量的关系。
+
+**Cite for / 引用用途**: Cite for differences in the diversity of microbial assemblages exported by three Greenland outlet glaciers, linked to how much non-glaciated catchment their streams drain.
+
+可引用于格陵兰三条出口冰川输出微生物组合的多样性差异，该差异与其溪流所流经的非冰川化集水区的多少相关。
+
+**Limits / 局限**: Three streams over about three weeks of one early melt season, so seasonal conclusions cover only that part of the season; links to catchment cover are interpretations of differences among three sites and do not isolate cause.
+
+仅一个融化季早期约三周内的三条溪流，因此关于季节性的结论只涵盖该季的这一部分；与集水区覆盖的联系是对三个站点间差异的解释，并不能分离出因果。
+
+- **reported**: Observed OTU richness and Shannon diversity were higher in the Isunnguata Sermia stream (mean richness 849.3, range 604–1,035) and differed significantly among the three catchments (ANOVA, richness F = 191.4 and Shannon F = 326.6, both p < 0.001), which the authors relate to how far each stream interacts with the non-glaciated catchment. (Results and discussion: "Assemblage diversity and structure between…".)
+  Isunnguata Sermia 溪流的 OTU 丰富度和 Shannon 多样性更高（平均丰富度 849.3，范围 604—1,035），三个集水区之间差异显著（ANOVA，丰富度 F = 191.4、Shannon F = 326.6，均 p < 0.001）；作者将其与各溪流和非冰川化集水区的相互作用程度联系起来。（结果与讨论："Assemblage diversity and structure between…"。）
+- **inferred**: The authors conclude that catchment characteristics and seasonality control the composition of the microbial assemblages exported from the three glaciers, and in Russell Glacier, where discharge changed little over the study period, no OTU had a significant association with discharge. (Results and discussion: "Temporal trends"; title.)
+  作者认为集水区特征和季节性控制着三条冰川输出的微生物组合的组成；在研究期间流量变化很小的 Russell 冰川，没有 OTU 与流量存在显著关联。（结果与讨论："Temporal trends"；标题。）
 
 ### Seasonal Variation of the Atmospheric Bacterial Community in the Greenlandic High Arctic Is Influenced by Weather Events and Local and Distant Sources
 
@@ -4356,6 +4570,76 @@ Lutz, S., Anesio, A. M., Raiswell, R., Edwards, A., Newton, R. J., Gill, F., & B
   6 个藻类分类单元占藻类群落的 99% 以上，且在所有站点的相对丰度相近；未培养的 Chlamydomonadaceae (2) 最丰富（39%—75%），其次为 Chloromonas polyptera（10%—26%）和 Chloromonas nivalis（3%—13%），而细菌群落随局地环境不同。（结果："Cosmopolitan algal but local bacterial communities" 与 "Local environment affects bacteria but not algae"；图 2。）
 - **reported**: Red snow reached albedo values of about 0.50–0.75 compared with 0.90 ± 0.05 for algal-free snow, and algal biomass was significantly negatively correlated with surface albedo (P = 0.008), supporting a role for red-pigmented snow algae in increasing melt. (Results: "Algae decrease surface albedo"; Table 1 and Fig. 4.)
   红雪的反照率约为 0.50—0.75，而无藻雪面为 0.90 ± 0.05；藻类生物量与表面反照率显著负相关（P = 0.008），支持红色素雪藻在增强融化中的作用。（结果："Algae decrease surface albedo"；表 1 与图 4。）
+
+### Utilization of ancient permafrost carbon in headwaters of Arctic fluvial networks
+
+北极河网源头水体对古老多年冻土碳的利用
+
+Mann, P. J., Eglinton, T. I., McIntyre, C. P., Zimov, N., Davydova, A., Vonk, J. E., Holmes, R. M., & Spencer, R. G. M. (2015). Utilization of ancient permafrost carbon in headwaters of Arctic fluvial networks. *Nature Communications, 6*(1), Article 7856. https://doi.org/10.1038/ncomms8856
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-kolyma-ancient-permafrost-carbon-in-headwaters) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4525200/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Surface water from streams and rivers of the Kolyma River network in Siberia, from thaw streams and small headwaters through minor and major tributaries to the Kolyma main stem.
+
+西伯利亚科雷马河网的溪流和河流表层水，从融冻溪流和小型源头水体，经次要和主要支流，到科雷马河干流。
+
+**Sampling / 采样**: Samples collected on several expeditions in 2012 and 2013; bioincubations ran for 28 days at 20 °C and at colder temperatures.
+
+样品采集于 2012 和 2013 年的多次考察；生物培养在 20 °C 及更低温度下进行 28 天。
+
+**Methods / 方法**: Incubated water and measured the dissolved organic carbon lost to microbes, determined its radiocarbon age and stable isotopes, and used an isotopic mixing model to apportion contemporary terrestrial, permafrost-derived and in situ sources.
+
+培养水样并测定微生物消耗的溶解有机碳，测定其放射性碳年龄和稳定同位素，并用同位素混合模型分配现代陆源、多年冻土来源和水体自生来源。
+
+**Cite for / 引用用途**: Cite for the high microbial utilization of thaw-stream dissolved organic carbon in 28-day incubations and for evidence that Pleistocene-age permafrost carbon is rapidly metabolised after release to freshwaters.
+
+可引用于融冻溪流溶解有机碳在 28 天培养中被微生物高度利用，以及更新世年龄的多年冻土碳在释放进入淡水后被迅速代谢的证据。
+
+**Limits / 局限**: Laboratory incubations of water from one river network on a few expeditions, so the results show which carbon microbes can use under incubation conditions, not in-stream respiration rates or basin-wide fluxes; source partitioning depends on assumed end-members.
+
+对一个河网的水样在少数考察中做实验室培养，因此结果只说明微生物在培养条件下能利用哪些碳，不代表河内呼吸速率或全流域通量；来源划分依赖假定的端元。
+
+- **reported**: A large share of thaw-stream dissolved organic carbon was used by microorganisms during short-term incubations (28 days, 20 °C), 47 ± 8%, and total carbon loss was lower at colder incubation temperatures (mean Q10 = 1.21 ± 0.07). (Results: "Initial…" and "Environmental and compositional effects on…".)
+  融冻溪流溶解有机碳中有很大一部分在短期培养（28 天，20 °C）中被微生物利用，占 47 ± 8%；较低培养温度下总碳损失较少（平均 Q10 = 1.21 ± 0.07）。（结果："Initial…" 与 "Environmental and compositional effects on…"。）
+- **inferred**: The authors conclude that Pleistocene-age organic carbon (11,300 to more than 50,000 radiocarbon years) is intrinsically biologically labile and immediately available for microbial metabolism after mobilization to freshwaters, and note that microbial communities can also preferentially use an older carbon fraction of up to 10,000 radiocarbon years. (Results: "Radiocarbon age of DOC supporting microbial…" and "Source and radiocarbon age of DOC supporting…"; Figs. 2b and 3a.)
+  作者认为，更新世年龄的有机碳（放射性碳年龄 11,300 年至 5 万年以上）本质上具有生物易降解性，一经迁移到淡水中便可立即被微生物代谢，并指出微生物群落还可优先利用最老约 10,000 放射性碳年的较老碳组分。（结果："Radiocarbon age of DOC supporting microbial…" 与 "Source and radiocarbon age of DOC supporting…"；图 2b 与图 3a。）
+
+### Input of easily available organic C and N stimulates microbial decomposition of soil organic matter in arctic permafrost soil
+
+易利用有机碳与氮的输入刺激北极永冻土土壤有机质的微生物分解
+
+Wild, B., Schnecker, J., Alves, R. J. E., Barsukov, P., Bárta, J., Čapek, P., Gentsch, N., Gittel, A., Guggenberger, G., Lashchinskiy, N., Mikutta, R., Rusalimova, O., Šantrůčková, H., Shibistova, O., Urich, T., Watzka, M., Zrazhevskaya, G., & Richter, A. (2014). Input of easily available organic C and N stimulates microbial decomposition of soil organic matter in Arctic permafrost soil. *Soil Biology and Biochemistry, 75*, 143–151. https://doi.org/10.1016/j.soilbio.2014.04.014
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-taymyr-tundra-soil-organic-matter-priming) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4064687/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic prokaryotes / 北极原核生物
+
+**Scope / 范围**: Soils from shrubby moss tundra on the Taymyr peninsula in the central Siberian Arctic (72°29.57′N, 101°38.62′E), sampled by horizon, including a cryoturbated horizon.
+
+西伯利亚北极中部泰梅尔半岛灌木藓类苔原（72°29.57′N，101°38.62′E）的土壤，按土层采样，包括冻融扰动层。
+
+**Sampling / 采样**: Respiration was measured on days 0 to 6 for glucose and amino-acid amendments and on days 0 to 10 for cellulose and protein.
+
+葡萄糖和氨基酸处理在第 0 至 6 天测定呼吸，纤维素和蛋白质处理在第 0 至 10 天测定。
+
+**Methods / 方法**: Amended soils with 13C-labelled glucose, amino acids, cellulose or protein, separated substrate-derived respiration from respiration of soil organic matter, and profiled the microbial community with phospholipid fatty acids.
+
+用 13C 标记的葡萄糖、氨基酸、纤维素或蛋白质处理土壤，区分底物来源的呼吸与土壤有机质的呼吸，并用磷脂脂肪酸分析微生物群落。
+
+**Cite for / 引用用途**: Cite for evidence that added labile carbon and nitrogen substrates stimulate decomposition of soil organic matter in Siberian tundra soil, raising its respiration two- to threefold, and for slower decomposition in the cryoturbated horizon.
+
+可引用于添加易利用碳和氮底物会刺激西伯利亚苔原土壤有机质的分解、使其呼吸增加两至三倍的证据，以及冻融扰动层分解较慢。
+
+**Limits / 局限**: Laboratory microcosms from one tundra site with added substrates in short incubations, so they show potential priming and not rates under field conditions or over seasons; the study does not establish how much carbon would be lost from the permafrost-region pool.
+
+实验室微宇宙，来自单一苔原站点，添加底物后短期培养，因此只能说明潜在的激发效应，而非野外条件下或跨季节的速率；研究也未确定多年冻土区碳库会损失多少碳。
+
+- **reported**: All four amendments (glucose, amino acids, cellulose and protein) increased soil-organic-matter-derived respiration two- to threefold, indicating strong priming of soil organic matter decomposition by every substrate. (Results: "Basal respiration and priming effect"; Fig. 2.)
+  四种添加物（葡萄糖、氨基酸、纤维素和蛋白质）均使土壤有机质来源的呼吸增加两至三倍，表明每种底物都强烈激发了土壤有机质的分解。（结果："Basal respiration and priming effect"；图 2。）
+- **reported**: Basal respiration in the cryoturbated horizon (0.547 ± 0.043 µmol CO2 per g soil C per hour) was only 14% of the topsoil rate, indicating slower decomposition of cryoturbated organic matter. (Results: "Basal respiration and priming effect".)
+  冻融扰动层的基础呼吸（每克土壤碳每小时 0.547 ± 0.043 微摩尔 CO2）仅为表层土壤的 14%，表明冻融扰动有机质的分解较慢。（结果："Basal respiration and priming effect"。）
 
 ### Soil bacterial community composition altered by increased nutrient availability in Arctic tundra soils
 
@@ -8489,6 +8773,391 @@ Belyaev, O., Sparaventi, E., Navarro, G., Rodríguez-Romero, A., & Tovar-Sánche
 - **reported**: Iron averaged 3.0 ± 1.4 mg g−1 of guano. For 16,725 ± 907 penguins, the breeding-season estimate was 169.4 t dry guano containing 512 ± 246 kg iron; a parallel calculation gave 165.5 t and 500 ± 241 kg iron. (Results, guano iron concentrations and colony scaling; Methods.)
   粪便铁平均为 3.0 ± 1.4 mg g−1。按 16,725 ± 907 只企鹅估计，繁殖季有 169.4 吨干粪便、含铁 512 ± 246 kg；另一平行计算为 165.5 吨和 500 ± 241 kg 铁。（结果：粪便铁浓度与繁殖地放大；方法。）
 
+### Observationally-constrained projections of an ice-free Arctic even under a low emission scenario
+
+经观测约束的北极无冰预估：即使在低排放情景下也会出现
+
+Kim, Y.-H., Min, S.-K., Gillett, N. P., Notz, D., & Malinina, E. (2023). Observationally-constrained projections of an ice-free Arctic even under a low emission scenario. *Nature Communications, 14*(1), Article 3139. https://doi.org/10.1038/s41467-023-38511-8
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-observationally-constrained-ice-free-arctic) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10244426/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Monthly Arctic sea-ice area from three satellite sea-ice-concentration data sets, compared with CMIP6 historical simulations and four Shared Socioeconomic Pathway projections.
+
+来自三套卫星海冰密集度资料的北极月度海冰面积，与 CMIP6 历史模拟和四个共享社会经济路径预估比较。
+
+**Sampling / 采样**: Observations for 1979–2019, then projections of sea-ice area under SSP1-2.6, SSP2-4.5, SSP3-7.0 and SSP5-8.5 to estimate sea-ice-free years.
+
+1979—2019 年的观测，再对 SSP1-2.6、SSP2-4.5、SSP3-7.0 和 SSP5-8.5 下的海冰面积做预估，以估计无冰年份。
+
+**Methods / 方法**: Used optimal fingerprinting to attribute observed Arctic sea-ice-area changes in each calendar month to forcing, and used the resulting scaling to constrain the multimodel-mean projections and estimate when ice-free conditions (area below 1 × 10^6 km2) are reached.
+
+用最优指纹法将各日历月观测到的北极海冰面积变化归因于外强迫，并用所得的比例因子约束多模式平均预估，估计达到无冰状态（面积低于 1 × 10^6 平方公里）的时间。
+
+**Cite for / 引用用途**: Cite for the finding that observationally constrained projections of Arctic sea-ice area decline faster than raw CMIP6 projections in every scenario, so that an ice-free Arctic is projected even under a low-emission scenario.
+
+可引用于经观测约束的北极海冰面积预估在所有情景下都比原始 CMIP6 预估下降更快，因此即使在低排放情景下也预估会出现北极无冰。
+
+**Limits / 局限**: The constraint rests on how well model-simulated forcing responses scale to the observed 1979–2019 record; the ice-free threshold is a convention, and the estimates are probabilistic projections and not observations.
+
+约束取决于模式模拟的强迫响应与 1979—2019 年观测记录的比例匹配程度；无冰阈值是一种约定，这些估计是概率性预估而非观测。
+
+- **modeled**: The observationally constrained projections of Arctic sea-ice area decline faster than the raw time series in all four scenarios, whereas in the unconstrained projections sea-ice area passes the ice-free threshold of 1 × 10^6 km2 around the 2050s–2060s in all scenarios except SSP1-2.6, which does not reach it. (Results: "Observationally-constrained future SIA"; Fig. 3.)
+  经观测约束的北极海冰面积预估在四个情景下都比原始时间序列下降更快；而在未约束的预估中，除 SSP1-2.6 外，所有情景的海冰面积都在 2050—2060 年代前后越过 1 × 10^6 平方公里的无冰阈值，SSP1-2.6 则未达到。（结果："Observationally-constrained future SIA"；图 3。）
+- **inferred**: In most of the detected cases the 90% range of scaling factors includes unity, indicating that the models' simulated response is consistent in amplitude with the observed sea-ice decline over 1979–2019. (Results: "Attribution results".)
+  在多数检出的情形中，比例因子的 90% 范围包含 1，表明模式模拟的响应在幅度上与 1979—2019 年观测到的海冰减少一致。（结果："Attribution results"。）
+
+### Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century
+
+二十一世纪西南极冰架融化不可避免地增加
+
+Naughten, K. A., Holland, P. R., & De Rydt, J. (2023). Unavoidable future increase in west Antarctic ice-shelf melting over the twenty-first century. *Nature Climate Change, 13*(11), 1222–1228. https://doi.org/10.1038/s41558-023-01818-x
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-west-antarctic-ice-shelf-melting-projections) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13538064/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: The Amundsen Sea continental shelf and the ice shelves of the West Antarctic Ice Sheet, with mid-depth (200–700 m) ocean temperature as the water that reaches the ice-shelf cavities.
+
+阿蒙森海陆架及西南极冰盖的冰架，以中层（200—700 米）海水温度代表进入冰架空腔的水体。
+
+**Sampling / 采样**: Historical period 1920–2005 following observed forcing, then scenarios for 2006–2100 including the Paris 1.5 °C and Paris 2 °C stabilization scenarios and higher-emission scenarios.
+
+1920—2005 年历史期采用观测强迫，之后为 2006—2100 年情景，包括巴黎 1.5 °C 与 2 °C 稳定情景及更高排放情景。
+
+**Methods / 方法**: Ran regional ice–ocean simulations with bias-corrected open boundaries for each scenario, analysed mid-depth temperature and ice-shelf melt, and ran buttressing simulations to link melting to sea-level relevance.
+
+为各情景运行开放边界经偏差订正的区域冰—海洋模拟，分析中层水温与冰架融化，并用支撑力模拟将融化与海平面意义联系起来。
+
+**Cite for / 引用用途**: Cite for modeled warming of the Amundsen Sea and increased melting of its ice shelves in all scenarios, including scenarios that stabilise global warming at 1.5 or 2 °C, at rates markedly above historical trends.
+
+可引用于所有情景（包括将全球变暖稳定在 1.5 或 2 °C 的情景）下阿蒙森海变暖及其冰架融化增加的模拟结果，其速率明显高于历史趋势。
+
+**Limits / 局限**: Results come from one regional model driven by climate-model output with bias correction, so the magnitudes depend on the model and scenarios; the paper states warming and melting increases, not a measured future.
+
+结果来自由气候模式输出驱动并经偏差订正的单一区域模型，因此幅度取决于模型和情景；论文给出的是变暖和融化增加的模拟，而非实测的未来。
+
+- **modeled**: All scenarios exhibit significant and widespread future warming of the Amundsen Sea and increased melting of its ice shelves, with ensemble-mean future warming trends of 0.8 to 1.4 °C per century, markedly stronger than historical trends. (Results: "Scenario dependence of warming"; Extended Data Fig. 1.)
+  所有情景都显示阿蒙森海未来显著而广泛的变暖及其冰架融化增加，集合平均未来变暖趋势为每世纪 0.8—1.4 °C，明显强于历史趋势。（结果："Scenario dependence of warming"；扩展数据图 1。）
+- **modeled**: The future scenarios show increased melting of all ice-shelf classes, including the most glaciologically important classes (BFRN above 10%). (Results: "Relevance to sea-level rise".)
+  未来情景显示各类冰架的融化均增加，包括冰川学上最重要的类别（BFRN 高于 10%）。（结果："Relevance to sea-level rise"。）
+
+### Regime shift in Arctic Ocean sea ice thickness
+
+北冰洋海冰厚度的状态转变
+
+Sumata, H., de Steur, L., Divine, D. V., Granskog, M. A., & Gerland, S. (2023). Regime shift in Arctic Ocean sea ice thickness. *Nature, 615*(7952), 443–449. https://doi.org/10.1038/s41586-022-05686-x
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-fram-strait-sea-ice-thickness-regime-shift) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10017516/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Sea ice exiting the Arctic Ocean through Fram Strait, between north-eastern Greenland and Svalbard, with thickness from upward-looking sonar and floe trajectories traced back across the Transpolar Drift.
+
+经弗拉姆海峡（格陵兰东北部与斯瓦尔巴之间）离开北冰洋的海冰，冰厚来自上视声呐，并将浮冰轨迹沿穿极漂流回溯。
+
+**Sampling / 采样**: Monthly ice-thickness distributions from all available sonar data for 1990–2019, averaged over 1990–2006 and 2007–2019.
+
+利用 1990—2019 年全部可用声呐数据得到月度冰厚分布，并按 1990—2006 年和 2007—2019 年求平均。
+
+**Methods / 方法**: Derived ice-thickness distributions, tracked the modal peak and variance, detected regime shifts with sequential t-tests, traced floe trajectories to estimate residence time in the Arctic and used a stochastic model of dynamic ice thickening.
+
+推导冰厚分布，追踪众数峰值和方差，用序贯 t 检验检测状态转变，追溯浮冰轨迹以估算其在北极的滞留时间，并使用动力冰增厚的随机模型。
+
+**Cite for / 引用用途**: Cite for a step-like thinning of the modal ice thickness in Fram Strait from 2.7 m to 1.7 m, coinciding with a drop in mean ice residence time from 4.3 to 2.7 years in 2005 and 2007.
+
+可引用于弗拉姆海峡海冰众数厚度由 2.7 米阶跃式减薄至 1.7 米，与 2005 年和 2007 年平均滞留时间由 4.3 年降至 2.7 年同时发生。
+
+**Limits / 局限**: The thickness record is from sonar moorings in one strait and the residence times come from traced trajectories, so the regime shift describes ice leaving the Arctic at Fram Strait and not every Arctic region; the explanation by dynamic thickening is the authors' model-based interpretation.
+
+冰厚记录来自单一海峡的声呐锚系，滞留时间来自追溯的轨迹，因此状态转变描述的是在弗拉姆海峡离开北极的海冰，而非北极各区域；动力增厚的解释是作者基于模型的解读。
+
+- **reported**: Ice thickness in Fram Strait is bimodal, with a thin-ice peak below 0.5 m formed near the strait and a modal peak of 1.5–3 m made up mainly of thermodynamically grown ice that has been transported to the strait; the thickness of the modal peak was reduced by approximately 1 m, from 2.7 m to 1.7 m. (Results: "Changes in ice thickness distribution"; Figs. 1b and 2.)
+  弗拉姆海峡的冰厚呈双峰分布，薄冰峰低于 0.5 米，形成于海峡附近，众数峰为 1.5—3 米，主要由被输运到海峡的热力生长冰构成；众数峰的厚度减小了约 1 米，由 2.7 米降至 1.7 米。（结果："Changes in ice thickness distribution"；图 1b 与图 2。）
+- **inferred**: Mean residence time of floes in the Arctic Ocean that reached Fram Strait shifted in two steps from 4.3 years to 2.7 years, in 2005 and 2007, coinciding with the shift in thickness distribution, and the authors explain the relationship through a dynamic ice-thickening process. (Results: "Reduced residence time of Arctic sea ice" and "Shorter residence time and thinner ice"; Fig. 3a.)
+  抵达弗拉姆海峡的浮冰在北冰洋的平均滞留时间在 2005 年和 2007 年分两步由 4.3 年降至 2.7 年，与冰厚分布的转变同时发生；作者以动力冰增厚过程解释二者的关系。（结果："Reduced residence time of Arctic sea ice" 与 "Shorter residence time and thinner ice"；图 3a。）
+
+### Annual mass budget of Antarctic ice shelves from 1997 to 2021
+
+1997—2021 年南极冰架的年度质量收支
+
+Davison, B. J., Hogg, A. E., Gourmelen, N., Jakob, L., Wuite, J., Nagler, T., Greene, C. A., Andreasen, J., & Engdahl, M. E. (2023). Annual mass budget of Antarctic ice shelves from 1997 to 2021. *Science Advances, 9*(41), Article eadi0186. https://doi.org/10.1126/sciadv.adi0186
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-ice-shelf-annual-mass-budget-1997-2021) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11650781/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: All Antarctic ice shelves, with mass change partitioned into grounding-line discharge, surface mass balance, basal melt and iceberg calving, and freshwater export to the Southern Ocean.
+
+南极所有冰架，质量变化被分解为接地线排泄、表面物质平衡、基底融化和冰山崩解，并估算向南大洋的淡水输出。
+
+**Sampling / 采样**: Annual budget for 1997–2021.
+
+1997—2021 年的年度收支。
+
+**Methods / 方法**: Combined satellite-derived grounding-line discharge and ice-shelf masks, surface mass balance from three regional climate models, basal melt and calving flux to partition ice-shelf mass change and freshwater export for each shelf.
+
+结合卫星得到的接地线排泄和冰架范围、三个区域气候模式的表面物质平衡、基底融化和崩解通量，对每个冰架的质量变化和淡水输出做分解。
+
+**Cite for / 引用用途**: Cite for the pan-Antarctic ice-shelf mass loss of 7,500 ± 1,500 Gt over 1997–2021, its split between terminus retreat and basal-melt thinning, and calving's 60% share of freshwater export.
+
+可引用于 1997—2021 年南极冰架总质量损失 7,500 ± 1,500 Gt、其在冰架末端退缩与基底融化减薄间的分配，以及崩解占淡水输出的 60%。
+
+**Limits / 局限**: The budget is a combination of observational products and model surface mass balance with stated uncertainties, and the partitioning depends on mask and discharge-error choices; it is an annual record for 1997–2021, not a projection.
+
+收支由观测产品与模式表面物质平衡组合而成，并给出不确定度，各分量的分配取决于范围掩膜和排泄误差的选择；这是 1997—2021 年的年度记录，而非预估。
+
+- **reported**: Pan-Antarctic ice-shelf mass decreased by 7,500 ± 1,500 Gt during 1997–2021 because of both terminus retreat (6,200 ± 700 Gt) and basal-melt-induced thinning (4,480 ± 1,420 Gt), which were partially offset by other budget terms. (Results: "Pan-Antarctic ice shelf mass change" and "Ice shelf mass budget partitioning"; Figs. 2–4.)
+  1997—2021 年南极冰架总质量减少 7,500 ± 1,500 Gt，原因是冰架末端退缩（6,200 ± 700 Gt）和基底融化导致的减薄（4,480 ± 1,420 Gt），二者被收支中的其他项部分抵消。（结果："Pan-Antarctic ice shelf mass change" 与 "Ice shelf mass budget partitioning"；图 2—4。）
+- **reported**: Antarctic ice shelves exported 67,000 ± 3,200 Gt of freshwater to the Southern Ocean over 1997–2021, of which solid ice from calving provided 60%, and calving provided over half of the freshwater export for 72% of individual ice shelves. (Results: "Ice shelf freshwater export"; Summary.)
+  1997—2021 年南极冰架向南大洋输出淡水 67,000 ± 3,200 Gt，其中崩解形成的固态冰占 60%，并在 72% 的单个冰架上占淡水输出的一半以上。（结果："Ice shelf freshwater export"；总结。）
+
+### Exceptional warming over the Barents area
+
+巴伦支海区域的异常变暖
+
+Isaksen, K., Nordli, Ø., Ivanov, B., Køltzow, M. A. Ø., Aaboe, S., Gjelten, H. M., Mezghani, A., Eastwood, S., Førland, E., Benestad, R. E., Hanssen-Bauer, I., Brækkan, R., Sviashchennikov, P., Demin, V., Revina, A., & Karandasheva, T. (2022). Exceptional warming over the Barents area. *Scientific Reports, 12*(1), Article 9371. https://doi.org/10.1038/s41598-022-13568-5
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-barents-area-exceptional-warming) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9200822/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: The Barents Sea area, including the eastern Svalbard stations Karl XII-øya and Edgeøya, using global and regional reanalyses, instrumental stations and remotely sensed sea-ice concentration and sea-surface temperature.
+
+巴伦支海区域，包括斯瓦尔巴东部的 Karl XII-øya 和 Edgeøya 站点，使用全球和区域再分析资料、站点观测以及遥感海冰密集度和海表温度。
+
+**Sampling / 采样**: Surface air temperature trends over 1981–2020 from reanalyses and sea ice declining since 1981 across the study area.
+
+再分析资料给出的 1981—2020 年地表气温趋势，以及研究区自 1981 年以来的海冰减少。
+
+**Methods / 方法**: Compared reanalysis temperature trends with instrumental observations, evaluated ERA5 and the CARRA regional reanalysis against stations, and related temperature trends to sea-ice concentration and sea-surface temperature.
+
+将再分析气温趋势与站点观测比较，用站点评估 ERA5 和区域再分析 CARRA，并将气温趋势与海冰密集度和海表温度联系起来。
+
+**Cite for / 引用用途**: Cite for annual surface-air-temperature warming of up to 2.7 °C per decade at Karl XII-øya in the Barents area, and for reanalysis warming rates of 1.2–2.0 °C per decade in the northern Barents Sea.
+
+可引用于巴伦支海区域 Karl XII-øya 年地表气温每十年最多升高 2.7 °C，以及再分析资料显示的巴伦支海北部每十年 1.2—2.0 °C 的变暖速率。
+
+**Limits / 局限**: Stations are few and some have gaps, and ERA5 shows larger biases where observations are missing; trends over a few decades include natural variability, and coupling to sea ice and sea-surface temperature is statistical.
+
+站点较少且部分有缺测，ERA5 在缺少观测之处偏差更大；数十年趋势包含自然变率，与海冰和海表温度的耦合也是统计关系。
+
+- **reported**: The authors report an unprecedented increase in annual surface air temperature of up to 2.7 °C per decade at Karl XII-øya, and CARRA and ERA5 reproduced the gross features of the observed trends, with CARRA showing more spatial detail and larger regional trends. (Results: "Comparing observed SAT trends with reanalyses"; Summary and conclusions; Table 1.)
+  作者报告 Karl XII-øya 年地表气温出现前所未有的升高，最高达每十年 2.7 °C；CARRA 和 ERA5 再现了观测趋势的总体特征，其中 CARRA 的空间细节更多、区域趋势更大。（结果："Comparing observed SAT trends with reanalyses"；总结与结论；表 1。）
+- **reported**: In the northern Barents Sea the reanalyses give annual warming rates generally between 1.2 and 2.0 °C per decade depending on the product, and sea ice has declined since 1981 across the entire Barents study area. (Results: "SAT development from reanalyses" and "SIC and SST development from remote sensing…"; Figs. 1, 2 and 5.)
+  在巴伦支海北部，各再分析产品给出的年变暖速率一般为每十年 1.2—2.0 °C（因产品而异），且整个巴伦支海研究区的海冰自 1981 年以来持续减少。（结果："SAT development from reanalyses" 与 "SIC and SST development from remote sensing…"；图 1、2 和 5。）
+
+### Arctic Ocean Amplification in a warming climate in CMIP6 models
+
+CMIP6 模式中变暖气候下的北冰洋放大效应
+
+Shu, Q., Wang, Q., Årthun, M., Wang, S., Song, Z., Zhang, M., & Qiao, F. (2022). Arctic Ocean amplification in a warming climate in CMIP6 models. *Science Advances, 8*(30), Article eabn9755. https://doi.org/10.1126/sciadv.abn9755
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-arctic-ocean-amplification-cmip6) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9328679/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Historical simulations and Shared Socioeconomic Pathway 585 projections from CMIP6 climate models, with the Arctic Ocean compared against the global ocean and Atlantic Water heat transport through the Barents Sea Opening and Fram Strait.
+
+CMIP6 气候模式的历史模拟和共享社会经济路径 585 情景预估；将北冰洋与全球海洋比较，并分析经巴伦支海开口和弗拉姆海峡的大西洋水热输送。
+
+**Sampling / 采样**: Historical period and 21st-century SSP585 projections.
+
+历史时期及 21 世纪 SSP585 预估。
+
+**Methods / 方法**: Defined an Arctic Ocean Amplification factor as the ratio of the Arctic Ocean warming rate to the global ocean warming rate, and decomposed ocean heat transport and surface heat release to identify drivers.
+
+将北冰洋放大因子定义为北冰洋变暖速率与全球海洋变暖速率之比，并分解海洋热输送和表面热释放以识别驱动因素。
+
+**Cite for / 引用用途**: Cite for the modeled Arctic Ocean warming at about 1.0 to 3.0 times the global ocean rate depending on depth, with an upper-700-m amplification factor of about 1.7 ± 0.6 over the 21st century in the multimodel mean.
+
+可引用于模拟的北冰洋变暖速率约为全球海洋的 1.0—3.0 倍（取决于深度），多模式平均上 700 米的放大因子在 21 世纪平均约为 1.7 ± 0.6。
+
+**Limits / 局限**: Results are projections from climate models under one high-emission scenario and carry model spread, so the amplification factors are scenario-dependent estimates and not observations.
+
+结果是气候模式在单一高排放情景下的预估并含模式间离散，因此放大因子是取决于情景的估计，而非观测。
+
+- **modeled**: The Arctic Ocean is projected to warm at a rate approximately 1.0 to 3.0 times that of the global ocean average depending on the depth range, with an amplification factor averaged over the whole 21st century of about 1.7 ± 0.6 (multimodel mean ± 1 SD) for the upper 700 m. (Results: "Arctic Ocean Amplification"; Fig. 1.)
+  北冰洋的变暖速率预估约为全球海洋平均的 1.0—3.0 倍（取决于深度范围），上 700 米的放大因子在整个 21 世纪平均约为 1.7 ± 0.6（多模式平均 ± 1 标准差）。（结果："Arctic Ocean Amplification"；图 1。）
+- **modeled**: In the multimodel projections both ocean heat import into the Arctic and heat export from it are projected to increase continuously in the future. (Results: "Evolution of ocean heat transport into the…"; Fig. 4A.)
+  在多模式预估中，进入北极的海洋热输入和离开北极的热输出预计都将在未来持续增加。（结果："Evolution of ocean heat transport into the…"；图 4A。）
+
+### Cenozoic sea-level and cryospheric evolution from deep-sea geochemical and continental margin records
+
+基于深海地球化学与大陆边缘记录的新生代海平面与冰冻圈演化
+
+Miller, K. G., Browning, J. V., Schmelz, W. J., Kopp, R. E., Mountain, G. S., & Wright, J. D. (2020). Cenozoic sea-level and cryospheric evolution from deep-sea geochemical and continental margin records. *Science Advances, 6*(20), Article eaaz1346. https://doi.org/10.1126/sciadv.aaz1346
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-cenozoic-sea-level-and-cryospheric-evolution) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7228749/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Global mean sea level and ice-sheet history over the Cenozoic, from the early Eocene hothouse to the Quaternary ice ages, using deep-sea oxygen-isotope records and continental-margin sea-level records.
+
+新生代的全球平均海平面与冰盖历史，自早始新世温室期至第四纪冰期，使用深海氧同位素记录和大陆边缘海平面记录。
+
+**Sampling / 采样**: The Cenozoic, from the Cretaceous/Paleogene boundary at about 66 Ma to the Quaternary.
+
+新生代，自约 6600 万年前的白垩纪/古近纪界线到第四纪。
+
+**Methods / 方法**: Compared sea-level estimates from deep-sea geochemical and continental-margin records interval by interval, using a spliced benthic foraminiferal δ18O record and ice-volume benchmarks such as the sea-level equivalent of modern ice sheets.
+
+逐时段比较来自深海地球化学和大陆边缘记录的海平面估计，使用拼接的底栖有孔虫 δ18O 记录以及现代冰盖海平面当量等冰量基准。
+
+**Cite for / 引用用途**: Cite for a long-term view of Cenozoic ice and sea-level change, including sea level about 10 to 20 m above modern in three Pliocene intervals and the lowering of global sea level from the Eocene to the Oligocene as a large East Antarctic Ice Sheet developed.
+
+可引用于新生代冰量与海平面变化的长期视角，包括上新世三个时段海平面比现代高约 10 至 20 米，以及随着大型东南极冰盖形成，全球海平面由始新世降至渐新世。
+
+**Limits / 局限**: Sea-level reconstructions from proxies carry uncertainties that grow with age, and the paper notes that some lowstands were not fully sampled so that certain falls are minimum estimates; ice-sheet attributions come from ice-volume benchmarks and are interpretations, not direct measurements of ice.
+
+由替代指标重建的海平面不确定性较大且随年代增加，论文指出部分低海面期未被充分取样，因此某些下降幅度只是最小估计；冰盖归因来自冰量基准，是解释而非对冰的直接测量。
+
+- **synthesized**: From a sea-level perspective the Pliocene is marked by three intervals with sea level well above modern, by roughly 10 to 20 m: 4.6 to 4.1, 3.9 to 3.3 and 3.3 to 2.85 Ma, and sea level rose in the Early Pliocene about 4.7 Ma to highs not consistently seen since the Miocene Climatic Optimum. (Results: "Pliocene climate optimum".)
+  从海平面的角度看，上新世有三个海平面明显高于现代约 10 至 20 米的时段：4.6 至 4.1、3.9 至 3.3 和 3.3 至 2.85 百万年前；早上新世约 4.7 百万年前海平面上升，达到自中新世气候适宜期以来未曾持续出现的高度。（结果："Pliocene climate optimum"。）
+- **synthesized**: Both reconstructions show global mean sea level lowering from 40 to 50 m above present in the Eocene to near or below modern levels in the Oligocene, reflecting the development of a large East Antarctic Ice Sheet, while the modern Greenland and West Antarctic ice sheets together hold about 12 m of sea-level equivalent. (Results: "Cenozoic sea-level overview".)
+  两套重建均显示全球平均海平面由始新世高于现今 40 至 50 米降至渐新世接近或低于现代水平，反映了大型东南极冰盖的形成；而现代格陵兰和西南极冰盖合计约含 12 米海平面当量。（结果："Cenozoic sea-level overview"。）
+
+### Permafrost is warming at a global scale
+
+多年冻土在全球尺度上持续变暖
+
+Biskaborn, B. K., Smith, S. L., Noetzli, J., Matthes, H., Vieira, G., Streletskiy, D. A., Schoeneich, P., Romanovsky, V. E., Lewkowicz, A. G., Abramov, A., Allard, M., Boike, J., Cable, W. L., Christiansen, H. H., Delaloye, R., Diekmann, B., Drozdov, D., Etzelmüller, B., Grosse, G., … Lantuit, H. (2019). Permafrost is warming at a global scale. *Nature Communications, 10*(1), Article 264. https://doi.org/10.1038/s41467-018-08240-4
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-global-permafrost-borehole-warming) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6335433/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: 154 permafrost boreholes in the Arctic continuous and discontinuous zones, mountain permafrost and Antarctica, of which 123 had time series adequate to calculate decadal temperature change.
+
+北极连续和不连续多年冻土带、山地多年冻土及南极的 154 个多年冻土钻孔，其中 123 个具备足以计算十年温度变化的时间序列。
+
+**Sampling / 采样**: Reference decade 2007–2016, after the International Polar Year (2007–2009), with earlier borehole measurements used for context.
+
+参照十年为 2007—2016 年，即国际极地年（2007—2009 年）之后，较早的钻孔测量用于背景。
+
+**Methods / 方法**: Compiled borehole temperatures measured with thermistors or permanent multi-sensor cables, calculated temperature change at the depth Z* where seasonal temperature changes are 0.1 °C or less, and compared it with changes in air temperature and snow thickness.
+
+汇编用热敏电阻或永久多传感器电缆测得的钻孔温度，计算季节性温度变化不超过 0.1 °C 的深度 Z* 处的温度变化，并与气温和积雪厚度的变化比较。
+
+**Cite for / 引用用途**: Cite for decade-scale permafrost warming from 2007 to 2016 across Arctic continuous, discontinuous and mountain permafrost, and for the share of boreholes that warmed.
+
+可引用于 2007—2016 年北极连续、不连续和山地多年冻土在十年尺度上的变暖，以及变暖钻孔所占比例。
+
+**Limits / 局限**: Boreholes are unevenly distributed and many sites were excluded from the decadal calculation, including 57.1% of the Antarctic data set; permafrost temperature changes at depth differ from air-temperature changes, so the two are not directly comparable.
+
+钻孔分布不均，许多站点被排除在十年变化计算之外，其中包括 57.1% 的南极数据集；多年冻土在深处的温度变化与气温变化不同，两者不能直接比较。
+
+- **reported**: Over the reference decade 2007–2016 the mean increase in permafrost temperature was 0.39 ± 0.15 °C per decade in the Arctic continuous zone, 0.20 ± 0.10 °C in the discontinuous zone and 0.19 ± 0.05 °C in mountain permafrost. (Results: "Permafrost temperature changes"; Fig. 2.)
+  在 2007—2016 年参照十年内，多年冻土温度平均每十年升高 0.39 ± 0.15 °C（北极连续带）、0.20 ± 0.10 °C（不连续带）和 0.19 ± 0.05 °C（山地多年冻土）。（结果："Permafrost temperature changes"；图 2。）
+- **reported**: Of the 123 boreholes with adequate time series, permafrost warmed in 71, cooled in 12 and remained unchanged within measurement accuracy in the remaining 40 in the decade after the International Polar Year. (Results: "Permafrost temperature changes"; Fig. 2.)
+  在有足够时间序列的 123 个钻孔中，国际极地年之后的十年里有 71 个钻孔的多年冻土变暖、12 个变冷，其余 40 个在测量精度内保持不变。（结果："Permafrost temperature changes"；图 2。）
+
+### Four decades of Antarctic Ice Sheet mass balance from 1979–2017
+
+1979—2017 年南极冰盖四十年质量平衡
+
+Rignot, E., Mouginot, J., Scheuchl, B., van den Broeke, M., van Wessem, M. J., & Morlighem, M. (2019). Four decades of Antarctic ice sheet mass balance from 1979–2017. *Proceedings of the National Academy of Sciences, 116*(4), 1095–1103. https://doi.org/10.1073/pnas.1812883116
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-ice-sheet-mass-balance-1979-2017) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6347714/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: The Antarctic Ice Sheet divided into drainage basins and sectors, covering the Antarctic Peninsula, West Antarctica and East Antarctica.
+
+划分为流域和扇区的南极冰盖，涵盖南极半岛、西南极和东南极。
+
+**Sampling / 采样**: 1979–2017, in time periods of about a decade (1979–1990, 1989–2000, 1999–2009 and 2009–2017).
+
+1979—2017 年，按约十年的时段（1979—1990、1989—2000、1999—2009 和 2009—2017 年）。
+
+**Methods / 方法**: Combined ice velocity, ice thickness and discharge with ice drainage and surface mass balance to compute total mass balance for each basin and sector over four decades.
+
+结合冰速、冰厚与排泄量，以及冰流域和表面物质平衡，计算各流域和扇区四十年的总质量平衡。
+
+**Cite for / 引用用途**: Cite for the acceleration of Antarctic mass loss from 40 ± 9 Gt per year in 1979–1990 to 252 ± 26 Gt per year in 2009–2017, and for the sectors that dominate it.
+
+可引用于南极质量损失由 1979—1990 年的 40 ± 9 Gt/年加速至 2009—2017 年的 252 ± 26 Gt/年，以及主导该损失的扇区。
+
+**Limits / 局限**: The mass budget relies on velocity, thickness and surface-mass-balance inputs, each with stated uncertainties, and the totals are period averages and not annual values.
+
+质量收支依赖冰速、冰厚和表面物质平衡等输入数据，各有给定的不确定度；总量是时段平均值而非年值。
+
+- **reported**: Total mass loss from Antarctica rose from 40 ± 9 Gt per year in 1979–1990 to 50 ± 14 in 1989–2000, 166 ± 18 in 1999–2009 and 252 ± 26 in 2009–2017, an acceleration of 94 Gt per year per decade over 1979–2017 that increased from 48 Gt per year per decade in 1979–2001 to 134 in 2001–2017, or 280%. (Results: "Antarctica."; summary and Fig. 2.)
+  南极总质量损失由 1979—1990 年的 40 ± 9 Gt/年升至 1989—2000 年的 50 ± 14、1999—2009 年的 166 ± 18 和 2009—2017 年的 252 ± 26；1979—2017 年的加速度为每十年 94 Gt/年，并从 1979—2001 年的每十年 48 Gt/年增至 2001—2017 年的 134，增幅 280%。（结果："Antarctica."；摘要与图 2。）
+- **reported**: The mass loss is dominated by the Amundsen Sea Embayment and Bellingshausen Sea sectors of West Antarctica, by Wilkes Land in East Antarctica, and by the western Peninsula and Larsen A and B sectors, and glaciers such as Fox and Ferrigno in the Bellingshausen Sea have doubled their mass loss to 11 Gt per year in 2017. (Results: "West Antarctica."; Discussion; Figs. 2–3.)
+  质量损失主要来自西南极的阿蒙森海湾和别林斯高晋海扇区、东南极的威尔克斯地，以及半岛西侧和 Larsen A、B 扇区；别林斯高晋海的 Fox 和 Ferrigno 等冰川的质量损失已翻倍，2017 年达 11 Gt/年。（结果："West Antarctica."；讨论；图 2—3。）
+
+### Arctic sea ice is an important temporal sink and means of transport for microplastic
+
+北极海冰是微塑料的重要暂时汇和输送载体
+
+Peeken, I., Primpke, S., Beyer, B., Gütermann, J., Katlein, C., Krumpen, T., Bergmann, M., Hehemann, L., & Gerdts, G. (2018). Arctic sea ice is an important temporal sink and means of transport for microplastic. *Nature Communications, 9*(1), Article 1505. https://doi.org/10.1038/s41467-018-03825-5
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-arctic-sea-ice-microplastic-sink-and-transport) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5915590/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Sea-ice cores from the pack ice of Fram Strait and other Arctic sites including the Nansen Basin, with floe trajectories traced back toward the likely areas where the ice formed.
+
+弗拉姆海峡浮冰及包括南森海盆在内的其他北极站点的海冰岩芯，并将浮冰轨迹回溯到可能的冰形成区域。
+
+**Sampling / 采样**: Ice cores obtained on expeditions of the research icebreaker Polarstern in spring 2014 and summer 2015.
+
+海冰岩芯取自破冰科考船 Polarstern 号 2014 年春季和 2015 年夏季的考察。
+
+**Methods / 方法**: Counted and identified microplastic particles in entire ice cores with imaging FTIR microscopy and automated polymer identification, back-tracked ice drift, and used a one-dimensional ice growth model with ancillary variables.
+
+用成像傅里叶红外显微镜和自动聚合物识别对整支海冰岩芯中的微塑料颗粒计数与鉴定，回溯海冰漂移轨迹，并结合一维海冰生长模型和辅助变量。
+
+**Cite for / 引用用途**: Cite for very high microplastic concentrations in Arctic sea ice, up to about 10^7 particles per m3 in Fram Strait pack ice, and for the view that sea ice is a temporary sink, source and transport vector of microplastic at least to the Fram Strait and North Atlantic.
+
+可引用于北极海冰中极高的微塑料浓度（弗拉姆海峡浮冰中最高约 10^7 个颗粒/立方米），以及海冰至少对弗拉姆海峡和北大西洋而言是微塑料的暂时汇、来源和输送载体的观点。
+
+**Limits / 局限**: A small set of ice cores from two expeditions, so concentrations show what was in those floes and not an Arctic-wide inventory; source areas come from modeled ice back-tracking, and concentrations in ice cannot be translated directly into export fluxes.
+
+仅来自两次考察的少量海冰岩芯，因此浓度只反映这些浮冰中的情况，并非北极范围的总量；来源区域来自模拟的海冰回溯，冰中浓度也不能直接换算为输出通量。
+
+- **reported**: The highest microplastic concentration, (1.2 ± 1.4) × 10^7 particles per m3, was found in an ice core from the pack ice of Fram Strait, while cores from two other regions, including the Nansen Basin, gave (2.9 ± 2.4) × 10^6 and (2.4 ± 1.0) × 10^6 particles per m3. (Results: "Microplastics in entire sea ice cores"; Fig. 2.)
+  最高微塑料浓度 (1.2 ± 1.4) × 10^7 个颗粒/立方米出现在弗拉姆海峡浮冰的一支岩芯中，而包括南森海盆在内的另外两个区域的岩芯分别为 (2.9 ± 2.4) × 10^6 和 (2.4 ± 1.0) × 10^6 个颗粒/立方米。（结果："Microplastics in entire sea ice cores"；图 2。）
+- **inferred**: From the very high concentrations and the back-tracked ice drift, the authors conclude that Arctic sea ice can be considered a temporary sink, a source and an important transport vector of microplastic, at least to the Fram Strait and North Atlantic. (Discussion; Results: "Sea ice trajectories and MP comparison to a…".)
+  根据极高的浓度和回溯的海冰漂移轨迹，作者认为北极海冰可被视为微塑料的暂时汇、来源和重要输送载体，至少对弗拉姆海峡和北大西洋而言如此。（讨论；结果："Sea ice trajectories and MP comparison to a…"。）
+
+### Microplastics in Arctic polar waters: the first reported values of particles in surface and sub-surface samples
+
+北极极地水域中的微塑料：表层与次表层颗粒的首批报告值
+
+Lusher, A. L., Tirelli, V., O’Connor, I., & Officer, R. (2015). Microplastics in Arctic polar waters: The first reported values of particles in surface and sub-surface samples. *Scientific Reports, 5*(1), Article 14947. https://doi.org/10.1038/srep14947
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-svalbard-surface-subsurface-microplastics-2014) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4597356/) · 2026-12-17
+
+**Verified classification / 核实归属**: Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: 21 surface samples collected with a manta trawl and 75 sub-surface samples collected with a sub-surface sampling system southwest of Svalbard, up to 78.07°N.
+
+斯瓦尔巴西南直至 78.07°N 采集的 21 份曼塔拖网表层样品和 75 份次表层采样系统样品。
+
+**Sampling / 采样**: Samples collected on RV G.O. Sars between 5 and 15 June 2014, departing Tromsø, Norway.
+
+样品于 2014 年 6 月 5—15 日由 G.O. Sars 号科考船自挪威特罗姆瑟出发采集。
+
+**Methods / 方法**: Sampled surface water with a manta trawl and sub-surface water with a sub-surface sampling system, identified and classified particles visually and applied contamination controls.
+
+用曼塔拖网采集表层水，用次表层采样系统采集次表层水，目视识别并分类颗粒，同时采取污染控制措施。
+
+**Cite for / 引用用途**: Cite for early quantitative evidence of microplastics in Arctic waters southwest of Svalbard, found in 95% of surface samples and 93% of sub-surface samples.
+
+可引用于斯瓦尔巴西南北极水域微塑料的早期定量证据：95% 的表层样品和 93% 的次表层样品中检出。
+
+**Limits / 局限**: One cruise of about ten days in one sector, and the manta trawl and sub-surface system gave very different standardised values, so counts from the two are not directly comparable; microplastic counts depend on the sampling and identification methods used.
+
+仅约十天的一次航次、一个海区，曼塔拖网和次表层系统得到的标准化数值差异很大，二者的计数不能直接比较；微塑料计数取决于所用的采样和识别方法。
+
+- **reported**: Microplastics were found in 20 of 21 (95%) surface samples and in 93% of the 75 sub-surface samples, and 665 particles were identified visually, 261 from the surface and 404 from the sub-surface samples. (Results: "Surface samples", "Sub-surface samples" and "Microplastic classification".)
+  21 份表层样品中有 20 份（95%）、75 份次表层样品中有 93% 检出微塑料，目视共识别 665 个颗粒，其中表层样品 261 个、次表层样品 404 个。（结果："Surface samples"、"Sub-surface samples" 与 "Microplastic classification"。）
+- **reported**: Surface microplastic abundance ranged from 0 to 1.31 particles per m3 and averaged 0.34 (± 0.31 SD) particles per m3, of the same order of magnitude as values from the North Pacific and North Atlantic. (Results: "Surface samples"; Discussion.)
+  表层微塑料丰度为 0—1.31 个/立方米，平均 0.34（± 0.31 标准差）个/立方米，与北太平洋和北大西洋的数值处于同一数量级。（结果："Surface samples"；讨论。）
+
 ### Deep Proteomic Profiles of the Antarctic Diatom Fragilariopsis cylindrus Under Varying Iron and Manganese Conditions
 
 南极硅藻 Fragilariopsis cylindrus 的铁锰响应蛋白质组
@@ -9659,6 +10328,41 @@ Combaz, T., Witte, U., Brown, T. A., & Archambault, P. (2025). Importance of ice
 - **reported**: Ice algae contributed a mean 80.5% of the measured isoprenoid marker composition in gut contents and 69.0% in tissues, with species- and station-level exceptions. (Methods §§2.1 and 2.3–2.5; Results §§3.1–3.2 and Table 2.)
   在所测类异戊二烯标志物组成中，冰藻来源标志物在消化道内容物和组织中的平均占比分别为 80.5% 和 69.0%，具体种类和站位存在例外。（方法第 2.1、2.3—2.5 节；结果第 3.1—3.2 节及表 2。）
 
+### Climate change is associated with higher phytoplankton biomass and longer blooms in the West Antarctic Peninsula
+
+气候变化与西南极半岛浮游植物生物量增加和水华延长相关
+
+Ferreira, A., Mendes, C. R. B., Costa, R. R., Brotas, V., Tavano, V. M., Guerreiro, C. V., Secchi, E. R., & Brito, A. C. (2024). Climate change is associated with higher phytoplankton biomass and longer blooms in the West Antarctic Peninsula. *Nature Communications, 15*(1), Article 6536. https://doi.org/10.1038/s41467-024-50381-2
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-wap-phytoplankton-biomass-sea-ice-decline) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11297178/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Surface chlorophyll along the Antarctic Peninsula, grouped by hierarchical clustering into five marine subregions with distinct seasonal phytoplankton patterns, from the southern Drake Passage and Bransfield Strait southward, supported by in situ data.
+
+南极半岛沿岸表层叶绿素，经层次聚类分为五个季节性浮游植物模式不同的海区，自南德雷克海峡和布兰斯菲尔德海峡向南，并有现场数据支持。
+
+**Sampling / 采样**: Satellite record analysed for 1998–2022, comparing the decades 2001–2010 and 2011–2020 and austral spring to autumn (September to April).
+
+分析 1998—2022 年的卫星记录，并比较 2001—2010 与 2011—2020 两个十年，以及南半球春季至秋季（9 月至 4 月）。
+
+**Methods / 方法**: Clustered pixels with coherent phytoplankton seasonality, derived bloom phenology and tested trends in chlorophyll a by linear analysis, then related changes to sea-ice decline and the Southern Annular Mode.
+
+对季节性一致的像元聚类，推导水华物候，用线性分析检验叶绿素 a 趋势，再将变化与海冰减少和南半球环状模联系起来。
+
+**Cite for / 引用用途**: Cite for the statistically significant 1998–2022 rise in spring-to-autumn phytoplankton biomass along the western Antarctic Peninsula, concentrated in early spring and early autumn, and for the authors' attribution of bloom changes mainly to declining sea ice.
+
+可引用于 1998—2022 年西南极半岛春季至秋季浮游植物生物量的显著上升，集中在早春和早秋，以及作者将水华变化主要归因于海冰减少。
+
+**Limits / 局限**: The eastern sector of the Peninsula has few satellite observations, so it is unclear whether biomass changed there; the link to sea ice and the Southern Annular Mode is statistical, and SAM does not explain every regional pattern, such as why the most significant trends are in the northernmost and offshore areas.
+
+半岛东侧的卫星观测较少，因此该处生物量是否变化并不清楚；与海冰和南半球环状模的联系是统计关联，SAM 也不能解释所有区域模式，例如为何最显著的趋势出现在最北部和离岸海区。
+
+- **reported**: Mean phytoplankton biomass from September to April increased significantly between 1998 and 2022 in the western Antarctic Peninsula, particularly in the Bransfield Strait (p < 0.05), mainly in early spring and early autumn; in September chlorophyll a rose by 0.003 mg m−3 per year in the southern Drake Passage area and by 0.009 mg m−3 per year in the Bransfield Strait. (Results: "Enhanced biomass and longer blooms in the WAP"; Table 1.)
+  1998—2022 年间西南极半岛 9 月至 4 月的平均浮游植物生物量显著上升，尤其在布兰斯菲尔德海峡（p < 0.05），主要发生在早春和早秋；9 月叶绿素 a 在南德雷克海峡区域每年增加 0.003 mg m−3，在布兰斯菲尔德海峡每年增加 0.009 mg m−3。（结果："Enhanced biomass and longer blooms in the WAP"；表 1。）
+- **inferred**: The authors attribute the changes in spring and autumn phytoplankton biomass and bloom dynamics mainly to the long-term decline in sea-ice coverage along the western Antarctic Peninsula, while the Southern Annular Mode contributes to regional variability. (Results: "Sea ice decline is enabling phytoplankton…" and "SAM as a key driver of regional variability".)
+  作者将春季和秋季浮游植物生物量及水华动态的变化主要归因于西南极半岛海冰覆盖的长期减少，而南半球环状模则造成区域差异。（结果："Sea ice decline is enabling phytoplankton…" 与 "SAM as a key driver of regional variability"。）
+
 ### Antarctic krill sequester similar amounts of carbon to key coastal blue carbon habitats
 
 南极磷虾粪粒碳的封存估计
@@ -9871,6 +10575,41 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 - **reported**: Surface-water chlorophyll a rose from 0.01 µg L⁻¹ on 21 February to 1.26 µg L⁻¹ on 19 April during the sampled winter–spring transition. (Materials and methods §§2.1 and 2.3; Results §3.2, Figure 2A.)
   所采冬春转换期间，表层水叶绿素 a 由 2 月 21 日的 0.01 µg L⁻¹ 升至 4 月 19 日的 1.26 µg L⁻¹。（材料与方法第 2.1、2.3 节；结果第 3.2 节，图 2A。）
 
+### Plasticity and seasonality of the vertical migration behaviour of Antarctic krill using acoustic data from fishing vessels
+
+利用渔船声学数据研究南极磷虾垂直移动行为的可塑性与季节性
+
+Bahlburg, D., Hüppe, L., Böhrer, T., Thorpe, S. E., Murphy, E. J., Berger, U., & Meyer, B. (2023). Plasticity and seasonality of the vertical migration behaviour of Antarctic krill using acoustic data from fishing vessels. *Royal Society Open Science, 10*(9), Article 230520. https://doi.org/10.1098/rsos.230520
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-krill-vertical-migration-fishing-vessel-acoustics) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523065/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Antarctic krill swarms recorded along the track of the fishing vessel FV Antarctic Endurance, from the shelf slope of the South Orkney Islands to the Bransfield and Gerlache Straits.
+
+沿磷虾渔船 Antarctic Endurance 航迹记录的南极磷虾集群，范围从南奥克尼群岛陆坡到布兰斯菲尔德海峡和热尔拉什海峡。
+
+**Sampling / 采样**: Eight months of continuous recordings from December 2020 to July 2021; surface chlorophyll a was available only until 25 April 2021 because winter darkness prevents ocean-colour measurement.
+
+2020 年 12 月至 2021 年 7 月连续八个月的记录；表层叶绿素 a 仅到 2021 年 4 月 25 日可用，因为极夜使海色测量无法进行。
+
+**Methods / 方法**: Recorded echoes with an ES80 echosounder, classified observed krill behaviour into seven qualitative categories after visual inspection and compared behaviours across season, region, depth, surface chlorophyll and sea-surface temperature.
+
+用 ES80 回声探测仪记录回波，经目视检查将观察到的磷虾行为分为七个定性类别，并比较不同季节、区域、深度、表层叶绿素和海表温度下的行为。
+
+**Cite for / 引用用途**: Cite for the variety of vertical migration behaviours of Antarctic krill across a summer-to-autumn fishing season, including a 12-hour pattern alternating between about 50 and 180 m.
+
+可引用于南极磷虾在夏季至秋季捕捞季内垂直移动行为的多样性，包括在约 50 米和 180 米之间交替的 12 小时模式。
+
+**Limits / 局限**: A single vessel's track in one season, so behaviour is confounded with where the fishery operated; behaviours were classified visually into qualitative categories, and chlorophyll covers only part of the record.
+
+仅单艘船在一个季节的航迹，因此行为与渔业作业地点相互混杂；行为由目视分为定性类别，叶绿素也只覆盖记录的一部分。
+
+- **reported**: Krill behaviour in the eight-month record was classified into seven qualitative categories, and the summer months were dominated by four behaviours ('diffuse surface', 'DVM-100m', 'DVM-150m' and 'DVM 12h'), with December to mid-March characterized by three distinct behaviours. (Methods: "Quantifying krill behaviour"; Results: "Spatio-temporal dynamics of krill behaviour" and "Seasonal patterns"; Fig. 3.)
+  八个月记录中的磷虾行为被分为七个定性类别，夏季月份以四种行为为主（“表层分散”“100 米昼夜垂直移动”“150 米昼夜垂直移动”和“12 小时昼夜垂直移动”），12 月至 3 月中旬以三种不同行为为特征。（方法："Quantifying krill behaviour"；结果："Spatio-temporal dynamics of krill behaviour" 与 "Seasonal patterns"；图 3。）
+- **reported**: Krill swarms showing 'DVM 12h' behaviour alternated between about 50 and 180 m, often with a distinctive secondary ascent at noon, whereas swarms met in the Bransfield Strait in late December and early January showed 'diffuse surface' behaviour under surface chlorophyll a of about 0.8 mg m−3. (Results: "Spatio-temporal dynamics of krill behaviour"; Fig. 3.)
+  呈“12 小时昼夜垂直移动”行为的磷虾集群在约 50 米和 180 米之间交替，常在正午出现独特的二次上升；而 12 月底至 1 月初在布兰斯菲尔德海峡遇到的磷虾集群在表层叶绿素 a 约 0.8 mg m−3 时呈“表层分散”行为。（结果："Spatio-temporal dynamics of krill behaviour"；图 3。）
+
 ### Chasing iron bioavailability in the Southern Ocean: Insights from Phaeocystis antarctica and iron speciation
 
 南大洋棕囊藻对溶解铁的吸收
@@ -9937,6 +10676,111 @@ Flynn, R. F., Haraguchi, L., McQuaid, J., Burger, J. M., Mutseka Lunga, P., Stir
 - **reported**: Across the transect, nanoplankton contributed an average of 65 ± 12% of chlorophyll a. The mixed layer was 160 m in the marginal ice zone and 75 m in the polar-front zone, with euphotic depths of 37.5–45 m. (Results, Phytoplankton biomass and distributions, Figure 2.)
   整个断面上，微型浮游植物平均贡献叶绿素 a 的 65 ± 12%。海冰边缘区混合层为 160 米，极锋区为 75 米，真光层深度为 37.5–45 米。（结果：浮游植物生物量与分布，图 2。）
 
+### Effects of Climate Change on Chlorophyll a in the Barents Sea: A Long-Term Assessment
+
+气候变化对巴伦支海叶绿素 a 的影响：长期评估
+
+Dvoretsky, V. G., Vodopianova, V. V., & Bulavina, A. S. (2023). Effects of climate change on chlorophyll a in the Barents Sea: A long-term assessment. *Biology, 12*(1), Article 119. https://doi.org/10.3390/biology12010119
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-barents-sea-chlorophyll-climate-drivers) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9856002/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: In situ chlorophyll a measured on 27 cruises in the Barents Sea and adjacent Svalbard waters, analysed with sea-surface temperature, salinity, the North Atlantic Oscillation index, Kola Section anomalies and sea-ice extent.
+
+27 个航次在巴伦支海及斯瓦尔巴邻近水域测得的现场叶绿素 a，结合海表温度、盐度、北大西洋涛动指数、科拉断面距平和海冰范围分析。
+
+**Sampling / 采样**: Cruises from 1984 to 2021, with chlorophyll a measured by spectrophotometer from 2006 to 2021.
+
+航次时间为 1984—2021 年，2006—2021 年用分光光度计测定叶绿素 a。
+
+**Methods / 方法**: Compared in situ chlorophyll a with climate and sea-ice indicators and fitted generalized additive models to find which predictors explained chlorophyll a overall and by season.
+
+将现场叶绿素 a 与气候和海冰指标比较，并拟合广义加性模型，确定哪些预测因子能解释总体及分季节的叶绿素 a。
+
+**Cite for / 引用用途**: Cite for the climate and ice predictors of in situ chlorophyll a in the Barents Sea, with higher chlorophyll at warmer temperatures and positive North Atlantic Oscillation phases.
+
+可引用于巴伦支海现场叶绿素 a 的气候和海冰预测因子，温度较高及北大西洋涛动处于正位相时叶绿素更高。
+
+**Limits / 局限**: Cruises are unevenly spread over 1984–2021 and over seasons, and the models describe statistical associations, so a significant predictor does not isolate cause; only the spring models were significant on a seasonal basis.
+
+航次在 1984—2021 年及各季节中分布不均，模型描述的是统计关联，因此显著的预测因子并不能确定因果；按季节分析时仅春季模型显著。
+
+- **reported**: Generalized additive models showed significant trends in chlorophyll a with six key predictors, namely sea-surface temperature, the annual North Atlantic Oscillation index, temperature and salinity anomalies at the Kola Section, and sea-ice extent in April and September, with higher chlorophyll a at temperatures above about 4–6 °C and at positive NAO indices. (Results: "The Impact of Climatic Factors on Chl-a"; Fig. 9 and Tables 5–6.)
+  广义加性模型显示叶绿素 a 具有显著趋势，六个关键预测因子为海表温度、年度北大西洋涛动指数、科拉断面的温度与盐度距平，以及 4 月和 9 月的海冰范围；温度高于约 4—6 °C 及 NAO 为正指数时叶绿素 a 更高。（结果："The Impact of Climatic Factors on Chl-a"；图 9 与表 5—6。）
+- **reported**: On a seasonal basis, significant models were obtained only for spring, when salinity anomaly and annual sea-ice coverage were considered, and positive temperature anomalies and decreasing ice extent have been noted since the 2000s. (Results: "The Impact of Climatic Factors on Chl-a"; Conclusions.)
+  按季节分析时，仅春季得到显著模型，所用预测因子为盐度距平和年度海冰覆盖；自 2000 年代以来观测到正的温度距平和海冰范围的减小。（结果："The Impact of Climatic Factors on Chl-a"；结论。）
+
+### Manganese Limitation of Phytoplankton Physiology and Productivity in the Southern Ocean
+
+南大洋浮游植物生理与生产力的锰限制
+
+Hawco, N. J., Tagliabue, A., & Twining, B. S. (2022). Manganese limitation of phytoplankton physiology and productivity in the Southern Ocean. *Global Biogeochemical Cycles, 36*(11), Article e2022GB007382. https://doi.org/10.1029/2022gb007382
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-southern-ocean-manganese-limitation-model) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10078217/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: The Southern Ocean as simulated by the PISCES-BYONIC model, which adds manganese growth limitation and competition between manganese and zinc for transporter binding sites, with phytoplankton manganese requirements drawn from culture work and single-cell X-ray fluorescence.
+
+由 PISCES-BYONIC 模型模拟的南大洋；该模型增加了锰的生长限制以及锰与锌对转运蛋白结合位点的竞争，浮游植物的锰需求来自培养研究和单细胞 X 射线荧光。
+
+**Sampling / 采样**: Model experiments with seasonal cycles; not tied to a field sampling date.
+
+含季节循环的模型实验；与某次野外采样日期无关。
+
+**Methods / 方法**: Estimated the minimum manganese requirement of photosynthesis, simulated manganese and iron limitation across the Southern Ocean and its seasonal phasing, and compared runs with changed iron and manganese supply.
+
+估算光合作用的最低锰需求，模拟南大洋的锰与铁限制及其季节性，并比较铁和锰供给改变的模拟试验。
+
+**Cite for / 引用用途**: Cite for a modeled estimate that iron limitation is more prevalent and intense than manganese limitation in the same Southern Ocean regions, while local hotspots of manganese limitation reduce the biological carbon pump by 20% in all sectors and by up to 30% in the Subantarctic Pacific.
+
+可引用于一项模拟估计：在南大洋同一区域，铁限制比锰限制更普遍、更强，而局部锰限制热点使各海区生物碳泵减弱 20%，在亚南极太平洋最多减弱 30%。
+
+**Limits / 局限**: Results come from a model, so the predicted footprints of manganese limitation and the effect on the carbon pump are model estimates, not measurements.
+
+结果来自模型，因此预测的锰限制范围及其对碳泵的影响是模型估计，而非实测。
+
+- **modeled**: For phytoplankton grown at low irradiance under both low and high iron availability, the model predicts a relatively narrow range of photosynthetic manganese requirement of 2.85 ± 0.53 µmol Mn per mol C. (Results: "The Minimum Mn Requirement".)
+  对在低光照条件下、低铁和高铁供给下生长的浮游植物，模型预测光合作用的锰需求范围相对较窄，为每摩尔碳 2.85 ± 0.53 微摩尔锰。（结果："The Minimum Mn Requirement"。）
+- **modeled**: Although the model simulates greater prevalence and intensity of iron limitation than manganese limitation across the Southern Ocean, local hotspots of manganese limitation reduce the strength of the biological carbon pump by 20% in all Southern Ocean sectors and by up to 30% in the Subantarctic Pacific. (Results: "Southern Ocean Footprints of Mn Limitation…"; Fig. 3e and 3g.)
+  尽管模型模拟的南大洋铁限制比锰限制更普遍、更强，但局部锰限制热点使南大洋各海区的生物碳泵强度减弱 20%，在亚南极太平洋最多减弱 30%。（结果："Southern Ocean Footprints of Mn Limitation…"；图 3e 与 3g。）
+
+### Diversity, distribution and ecology of fungal communities present in Antarctic lake sediments uncovered by DNA metabarcoding
+
+通过元条形码揭示的南极湖泊沉积物中真菌群落的多样性、分布与生态
+
+de Souza, L. M. D., Lirio, J. M., Coria, S. H., Lopes, F. A. C., Convey, P., Carvalho-Silva, M., de Oliveira, F. S., Rosa, C. A., Câmara, P. E. A. S., & Rosa, L. H. (2022). Diversity, distribution and ecology of fungal communities present in Antarctic lake sediments uncovered by DNA metabarcoding. *Scientific Reports, 12*(1), Article 8407. https://doi.org/10.1038/s41598-022-12290-6
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-antarctic-lake-sediment-fungal-communities) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9120451/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Littoral sediments of four Antarctic lakes: Skua Lake (Elephant Island) and Soto Lake (Deception Island) in the South Shetland Islands, and Florencia and Katerina Lakes on James Ross Island, sampled at three points about 50 m apart in each lake at 20–50 cm depth.
+
+四个南极湖泊的沿岸沉积物：南设得兰群岛的 Skua 湖（象岛）和 Soto 湖（欺骗岛），以及詹姆斯罗斯岛的 Florencia 湖和 Katerina 湖；每个湖在相距约 50 米的三个点、20—50 厘米深度处采样。
+
+**Sampling / 采样**: Skua and Soto Lakes sampled in the 2016/17 austral summer and Katerina and Florencia Lakes in 2020/21.
+
+Skua 湖和 Soto 湖采样于 2016/17 年南半球夏季，Katerina 湖和 Florencia 湖采样于 2020/21 年。
+
+**Methods / 方法**: Measured sediment chemistry, sequenced fungal DNA with Illumina libraries, identified amplicon sequence variants and compared diversity, richness and dominance indices among lakes.
+
+测定沉积物化学性质，用 Illumina 文库测序真菌 DNA，识别扩增子序列变体，并比较各湖的多样性、丰富度和优势度指数。
+
+**Cite for / 引用用途**: Cite for the fungal taxa and diversity of Antarctic lake sediments from four lakes on the South Shetland Islands and James Ross Island, including phyla rarely or never before reported from Antarctica.
+
+可引用于南设得兰群岛和詹姆斯罗斯岛四个湖泊沉积物的真菌类群与多样性，包括此前在南极很少或从未报道过的门。
+
+**Limits / 局限**: Four lakes with three sampling points each and two different field seasons, so differences among lakes mix site and year; DNA reads show which fungi are present and not whether they are active, and a large share of reads could not be assigned to a known fungal group.
+
+四个湖泊、每湖三个采样点且分属两个野外季节，因此湖泊间的差异混合了站点和年份的影响；DNA 读段只能说明存在哪些真菌而非其是否活跃，且大量读段无法归入已知真菌类群。
+
+- **reported**: A total of 207,164 DNA reads from the sediments of the four lakes represented 218 amplicon sequence variants; unknown fungi dominated the assemblages, followed by the phyla Ascomycota, Basidiomycota, Mortierellomycota, Mucoromycota and Chytridiomycota, and rarer phyla included some rarely or never before reported from Antarctica. (Results: "Fungal diversity and ecology" and "Fungal taxonomy"; Supplementary Table S1.)
+  四个湖泊沉积物共获得 207,164 条 DNA 读段，代表 218 个扩增子序列变体；未知真菌占优，其后依次为子囊菌门、担子菌门、被孢霉门、毛霉门和壶菌门，较稀少的门中包括此前在南极很少或从未报道的类群。（结果："Fungal diversity and ecology" 与 "Fungal taxonomy"；补充表 S1。）
+- **reported**: Despite the extreme physicochemical conditions the assemblages showed high diversity and richness indices, and Florencia Lake had the highest number of taxa and diversity indices, followed by Katerina, Skua and Soto Lakes. (Results: "Influence of physical and chemical properties…".)
+  尽管理化条件极端，各群落仍表现出较高的多样性和丰富度指数；Florencia 湖的类群数和多样性指数最高，其次为 Katerina 湖、Skua 湖和 Soto 湖。（结果："Influence of physical and chemical properties…"。）
+
 ### Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea
 
 白令海北部浮游植物水华阶段的色素估算与海冰背景
@@ -9969,6 +10813,255 @@ Gaffey, C. B., Frey, K. E., Cooper, L. W., & Grebmeier, J. M. (2022). Phytoplank
 
 - **inferred**: A 28% pheophytin fraction cut-off produced 75% agreement with satellite-derived bloom stages across 28 station-year observations with sufficient satellite records and a classifiable bloom. (Methods, Shipboard measurements and Pheophytin threshold model; Results, chlorophyll comparison and Table 1.)
   在卫星时间序列覆盖充分且可判定水华阶段的 28 个站次–年份观测中，脱镁叶绿素比例取 28% 为阈值时，与卫星推断的水华阶段判定一致率为 75%。（方法：船载测定及脱镁叶绿素阈值模型；结果：叶绿素对比及表 1。）
+
+### Krill and salp faecal pellets contribute equally to the carbon flux at the Antarctic Peninsula
+
+磷虾与樽海鞘粪便颗粒对南极半岛碳通量的贡献相当
+
+Pauli, N.-C., Flintrop, C. M., Konrad, C., Pakhomov, E. A., Swoboda, S., Koch, F., Wang, X.-L., Zhang, J.-C., Brierley, A. S., Bernasconi, M., Meyer, B., & Iversen, M. H. (2021). Krill and salp faecal pellets contribute equally to the carbon flux at the Antarctic peninsula. *Nature Communications, 12*(1), Article 7168. https://doi.org/10.1038/s41467-021-27436-9
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-elephant-island-krill-salp-faecal-pellet-flux) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8660819/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: Waters off Elephant Island (61°08′S, 55°12′W) at the northern tip of the Antarctic Peninsula, where krill and salp abundances, faecal pellet production and sinking particle flux were measured down to 300 m.
+
+南极半岛北端象岛（61°08′S，55°12′W）外海水域，测定了磷虾和樽海鞘丰度、粪便颗粒产生量，以及至 300 米的沉降颗粒通量。
+
+**Sampling / 采样**: Cruise PS112 of RV Polarstern in April 2018.
+
+2018 年 4 月 Polarstern 号 PS112 航次。
+
+**Methods / 方法**: Surveyed chlorophyll, krill by hydroacoustics and salps by net hauls, measured pellet production, carbon content and microbial respiration of pellets, measured particulate organic carbon and faecal pellet flux, and estimated the potential pellet flux of krill and salps.
+
+调查叶绿素，用水声学调查磷虾、用网具拖曳调查樽海鞘，测定粪便颗粒的产生量、碳含量和微生物呼吸，测量颗粒有机碳与粪便颗粒通量，并估算磷虾和樽海鞘的潜在颗粒通量。
+
+**Cite for / 引用用途**: Cite for the share of krill and salp faecal pellets in the sinking carbon flux at the northern Antarctic Peninsula in autumn 2018, which rose with depth to about three-quarters of the flux at 300 m.
+
+可引用于 2018 年秋季南极半岛北部磷虾和樽海鞘粪便颗粒在沉降碳通量中的占比，该占比随深度上升，在 300 米处约占通量的四分之三。
+
+**Limits / 局限**: One cruise at one location and season, so the pellet shares describe that autumn in the area; pellet fluxes carry large ranges between stations, and the study does not give annual carbon export.
+
+仅一个地点、一个季节的一次航次，因此粪便颗粒占比只描述该区域那个秋季的状况；各站位颗粒通量的范围很大，研究也未给出全年碳输出量。
+
+- **reported**: Total particulate organic carbon flux averaged 110.2 ± 68.9 mg C m−2 d−1 at 200 m and 74.5 ± 17.6 mg C m−2 d−1 at 300 m, and the combined contribution of krill and salp faecal pellets to that flux ranged from 33.5% to 98% and increased with depth, accounting for 59.1 ± 18.6% at 100 m and 75.2 ± 19.4% at 300 m. (Results: "Flux of POC and faecal pellets measured with…"; Fig. 1 and Table 4.)
+  颗粒有机碳总通量在 200 米处平均为 110.2 ± 68.9 mg C m−2 d−1，在 300 米处为 74.5 ± 17.6 mg C m−2 d−1；磷虾与樽海鞘粪便颗粒对该通量的合计贡献为 33.5%—98%，并随深度增加，在 100 米处占 59.1 ± 18.6%，在 300 米处占 75.2 ± 19.4%。（结果："Flux of POC and faecal pellets measured with…"；图 1 与表 4。）
+- **reported**: Salp faecal pellet flux ranged from 3 to 63.7 mg C m−2 d−1 at 200 m and 12.5 to 45.9 at 300 m, while krill faecal pellet flux ranged from 8.5 to 50.2 at 200 m and 13.8 to 53.2 at 300 m, and the authors conclude that the two contribute about equally to carbon flux. (Results: "Flux of POC and faecal pellets measured with…"; Table 4; title.)
+  樽海鞘粪便颗粒通量在 200 米处为 3—63.7 mg C m−2 d−1、300 米处为 12.5—45.9，而磷虾粪便颗粒通量在 200 米处为 8.5—50.2、300 米处为 13.8—53.2；作者据此认为二者对碳通量的贡献大致相当。（结果："Flux of POC and faecal pellets measured with…"；表 4；标题。）
+
+### eDNA metabarcoding as a new surveillance approach for coastal Arctic biodiversity
+
+环境 DNA 宏条形码作为沿海北极生物多样性监测的新方法
+
+Lacoursière‐Roussel, A., Howland, K., Normandeau, E., Grey, E. K., Archambault, P., Deiner, K., Lodge, D. M., Hernandez, C., Leduc, N., & Bernatchez, L. (2018). eDNA metabarcoding as a new surveillance approach for coastal Arctic biodiversity. *Ecology and Evolution, 8*(16), 7763–7777. https://doi.org/10.1002/ece3.4213
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-coastal-arctic-ports-edna-metabarcoding) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6144963/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Seawater from the Arctic ports of Churchill and Iqaluit in Canada, sampled in summer without ice cover, plus 20 near-shore samples from a single Iqaluit site in the fall.
+
+加拿大北极港口丘吉尔和伊卡卢伊特的海水样品（夏季无冰期采集），以及伊卡卢伊特同一站点秋季采集的 20 份近岸样品。
+
+**Sampling / 采样**: Churchill sampled 11–14 August 2015 and Iqaluit 17–22 August 2015; the Iqaluit fall samples were taken on 18 November 2015 from water rising between ice pans at high tide.
+
+丘吉尔于 2015 年 8 月 11—14 日采样，伊卡卢伊特于 8 月 17—22 日采样；伊卡卢伊特秋季样品于 2015 年 11 月 18 日采自高潮时在浮冰块之间涌升的海水。
+
+**Methods / 方法**: Extracted eDNA, amplified a cytochrome oxidase I (COI) barcode with two primer sets, assigned reads to species against reference databases and compared detected species with a pooled list of recorded coastal Arctic metazoans (897 identified to species).
+
+提取环境 DNA，用两套引物扩增细胞色素氧化酶 I（COI）条形码，对照参考数据库将读段归属到物种，并将检出物种与汇总的沿海北极后生动物名录（897 个已鉴定到种）比较。
+
+**Cite for / 引用用途**: Cite for the number of metazoan species detected by eDNA in two Canadian Arctic ports and for the complementary species recovered by two COI primer sets.
+
+可引用于两个加拿大北极港口环境 DNA 检出的后生动物物种数，以及两套 COI 引物检出物种的互补性。
+
+**Limits / 局限**: Two ports, one summer, and seasonal contrast from a single Iqaluit site; eDNA detection does not show living populations or abundance, and identification is limited by the coverage of reference libraries.
+
+仅两个港口、一个夏季，季节对比仅来自伊卡卢伊特的单一站点；环境 DNA 检出并不说明存活种群或丰度，物种鉴定还受参考库覆盖度限制。
+
+- **reported**: The eDNA survey detected 181 species in total, 140 in Churchill and 87 in Iqaluit; 48 species were amplified with both COI primer sets, 116 with the COI1 set only and 17 with the COI2 set only, together covering ten phyla. (Results: "Taxonomic composition in Arctic coastal ports".)
+  环境 DNA 调查共检出 181 个物种，丘吉尔 140 个、伊卡卢伊特 87 个；48 个物种被两套 COI 引物同时扩增，116 个仅被 COI1 引物扩增，17 个仅被 COI2 引物扩增，合计涵盖十个门。（结果："Taxonomic composition in Arctic coastal ports"。）
+
+### Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krill
+
+南极磷虾的消化破碎作用将微塑料变为纳米塑料
+
+Dawson, A. L., Kawaguchi, S., King, C. K., Townsend, K. A., King, R., Huston, W. M., & Bengtson Nash, S. M. (2018). Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krill. *Nature Communications, 9*(1), Article 1001. https://doi.org/10.1038/s41467-018-03465-9
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-krill-digestive-fragmentation-of-microplastics) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5843626/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Mixed-sex Antarctic krill collected in the Southern Ocean at 66.33°S, 59.34°E and fed fluorescent polyethylene beads (mean diameter 31.5 µm) mixed with non-viable algae.
+
+在南大洋 66.33°S、59.34°E 采集的雌雄混合南极磷虾，用混有无活性藻类的荧光聚乙烯微珠（平均直径 31.5 µm）投喂。
+
+**Sampling / 采样**: Krill collected in the austral summer of 2014/2015; in the egestion experiment krill ate low-dose plastic for 10 days before being switched to 100% algae.
+
+磷虾采集于 2014/2015 年南半球夏季；在排出实验中，磷虾摄食低剂量塑料 10 天后改喂 100% 藻类。
+
+**Methods / 方法**: Exposed krill to a low plastic diet (20% plastic, 80% algae) or a high plastic diet (80% plastic, 20% algae), measured the size of particles inside krill and in faeces, located fragments in tissues and followed egestion after a switch to algae.
+
+让磷虾摄食低塑料饲料（20% 塑料、80% 藻类）或高塑料饲料（80% 塑料、20% 藻类），测量磷虾体内和粪便中颗粒的大小，定位组织中的碎片，并追踪改喂藻类后的排出情况。
+
+**Cite for / 引用用途**: Cite for evidence that Antarctic krill physically fragment ingested microplastic beads in their digestive tract, with fragments recovered from tissues and faeces.
+
+可引用于南极磷虾在消化道中对摄入的塑料微珠产生物理破碎的证据，碎片见于组织和粪便中。
+
+**Limits / 局限**: Laboratory exposure of captive krill to one polymer (polyethylene) in uniform beads at designed doses, so it does not give the plastic krill meet or the fragmentation they would cause in the ocean; the term nanoplastics rests on the authors' size measurements of fragments.
+
+在实验室条件下用圈养磷虾和单一聚合物（聚乙烯）均一微珠按设计剂量暴露，因此不能说明磷虾在海洋中接触的塑料量及其造成的破碎程度；“纳米塑料”这一提法依据作者对碎片尺寸的测量。
+
+- **reported**: Beads in the stock suspension had a mean diameter of 31.5 µm (± 7.6 SD), whereas particles isolated from within the krill were on average 78% smaller than the original beads and particles from faecal material averaged 6.0 µm (± 5.0 SD). (Results: "Antarctic krill fragment ingested virgin PE"; Fig. 1.)
+  储备悬液中微珠的平均直径为 31.5 µm（± 7.6 标准差），而从磷虾体内分离的颗粒平均比原始微珠小 78%，粪便中的颗粒平均为 6.0 µm（± 5.0 标准差）。（结果："Antarctic krill fragment ingested virgin PE"；图 1。）
+- **reported**: Krill held more whole beads on the high plastic diet than on the low plastic diet (χ² = 323, N = 67,476, p < 0.001), and microplastics were observed in the oesophagus, stomach, digestive gland and midgut of deceased krill. (Results: "Repeated exposure decreases fragmentation" and "Tissue localisation of fragments"; Figs. 1 and 3.)
+  高塑料饲料下磷虾体内的完整微珠多于低塑料饲料（χ² = 323，N = 67,476，p < 0.001），并在死亡磷虾的食道、胃、消化腺和中肠中观察到微塑料。（结果："Repeated exposure decreases fragmentation" 与 "Tissue localisation of fragments"；图 1 与图 3。）
+
+### Leads in Arctic pack ice enable early phytoplankton blooms below snow-covered sea ice
+
+北极浮冰中的冰间水道使积雪覆盖的海冰之下出现早期浮游植物水华
+
+Assmy, P., Fernández-Méndez, M., Duarte, P., Meyer, A., Randelhoff, A., Mundy, C. J., Olsen, L. M., Kauko, H. M., Bailey, A., Chierici, M., Cohen, L., Doulgeris, A. P., Ehn, J. K., Fransson, A., Gerland, S., Hop, H., Hudson, S. R., Hughes, N., Itkin, P., … Granskog, M. A. (2017). Leads in Arctic pack ice enable early phytoplankton blooms below snow-covered sea ice. *Scientific Reports, 7*(1), Article 40850. https://doi.org/10.1038/srep40850
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-n-ice2015-under-ice-phaeocystis-bloom) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5244362/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Ice floes 3 and 4 drifting in the Arctic Ocean north of Svalbard, from early spring to early summer, with a bloom met over the Yermak Plateau about 80 km north of the ice edge.
+
+在斯瓦尔巴以北北冰洋漂移的 3 号和 4 号浮冰，覆盖早春至初夏，并在冰缘以北约 80 公里的 Yermak 海台上遇到一次水华。
+
+**Sampling / 采样**: The Norwegian young sea ICE expedition (N-ICE2015) ran from 11 January to 24 June 2015; chlorophyll stayed low until 25 May, when the floe drifted into the bloom.
+
+挪威年轻海冰考察（N-ICE2015）于 2015 年 1 月 11 日至 6 月 24 日进行；叶绿素一直较低，直到 5 月 25 日浮冰漂入水华区。
+
+**Methods / 方法**: Measured chlorophyll, nutrients and carbon chemistry in the water column, phytoplankton composition and biomass, sediment-trap export, light under snow and ice and ice and snow thickness, and applied a simple primary-production model.
+
+测定水柱叶绿素、营养盐和碳化学，浮游植物组成与生物量，沉积物捕获器输出通量，雪和冰下光照及冰雪厚度，并应用一个简单的初级生产力模型。
+
+**Cite for / 引用用途**: Cite for observations of a Phaeocystis-dominated phytoplankton bloom under snow-covered pack ice north of Svalbard in late May 2015, which nearly exhausted surface nitrate even though thick snow-covered ice transmitted under 1% of incident light.
+
+可引用于 2015 年 5 月下旬斯瓦尔巴以北积雪覆盖浮冰之下以 Phaeocystis 为主的浮游植物水华的观测，该水华几乎耗尽表层硝酸盐，尽管积雪覆盖的厚冰仅透过不到 1% 的入射光。
+
+**Limits / 局限**: One drifting-floe campaign in one year, and the bloom was met at a single place and time; how general such blooms are is not shown by these observations, and the role of leads in supplying light is the authors' interpretation of light and ice data.
+
+仅一个年份的一次浮冰漂移考察，水华仅在单一地点和时间遇到；这些观测不能说明此类水华的普遍程度，冰间水道提供光照的作用是作者对光照与冰数据的解释。
+
+- **reported**: Chlorophyll a concentrations in the water column were below 0.5 µg L−1 until 25 May, when the drifting floe entered an under-ice phytoplankton bloom over the Yermak Plateau 80 km north of the ice edge; the bloom was dominated by Phaeocystis pouchetii, which made up 55–92% of phytoplankton abundance and 12–93% of biomass. (Main text (first results paragraphs); Figs. 1a and 2.)
+  水柱叶绿素 a 浓度在 5 月 25 日前一直低于 0.5 µg L−1，当天漂移的浮冰进入冰缘以北 80 公里 Yermak 海台上的冰下浮游植物水华；水华以 Phaeocystis pouchetii 为主，占浮游植物丰度的 55%—92%、生物量的 12%—93%。（正文（首批结果段落）；图 1a 与图 2。）
+- **reported**: Snow-covered thick ice transmitted on average under 1% of incident photosynthetically active radiation, leads and thin new ice covered 1–33% of the area during the bloom period, and the under-ice bloom, 10–80 km from open water, nearly depleted the surface nitrate inventory. (Main text (light transmission, lead coverage and nutrient drawdown paragraphs); Figs. 1c and 3a.)
+  积雪覆盖的厚冰平均透过不到 1% 的入射光合有效辐射，水华期间冰间水道和新冰覆盖了 1%—33% 的面积，距开阔水域 10—80 公里的冰下水华几乎耗尽了表层硝酸盐储量。（正文（光透射、冰间水道覆盖和营养盐消耗段落）；图 1c 与图 3a。）
+
+### The frequency and extent of sub-ice phytoplankton blooms in the Arctic Ocean
+
+北冰洋冰下浮游植物水华的发生频率与范围
+
+Horvat, C., Jones, D. R., Iams, S., Schroeder, D., Flocco, D., & Feltham, D. (2017). The frequency and extent of sub-ice phytoplankton blooms in the Arctic Ocean. *Science Advances, 3*(3), Article e1601191. https://doi.org/10.1126/sciadv.1601191
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-sub-ice-bloom-critical-depth-model) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5371420/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物; Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
+
+**Scope / 范围**: The Arctic Ocean, starting from conditions observed on a 2011 cruise in the Chukchi Sea and extended with a representative Arctic Basin ice cycle for 2000–2012, a melt-pond cycle from a sea-ice model, and satellite and model records of thinning ice and melt ponds.
+
+北冰洋；以 2011 年楚科奇海航次观测条件为起点，并扩展到 2000—2012 年具代表性的北极海盆冰季节循环、海冰模式的融池季节循环，以及冰变薄和融池增多的卫星与模式记录。
+
+**Sampling / 采样**: A single-season analysis using values representative of a 2011 Chukchi cruise, followed by an assessment for recent years in June and July using satellite and model records of thinning ice and melt ponds.
+
+先用代表 2011 年楚科奇海航次的数值做单季分析，再利用冰变薄和融池增多的卫星与模式记录评估近年 6、7 月份的情况。
+
+**Methods / 方法**: Built a sub-ice critical depth model, a variant of the Sverdrup critical depth hypothesis that includes ponded ice cover, and used it to evaluate whether light would allow net phytoplankton growth under ice.
+
+构建冰下临界深度模型（包含融池冰盖的 Sverdrup 临界深度假说变体），并用它评估光照是否允许冰下浮游植物净增长。
+
+**Cite for / 引用用途**: Cite for a modeled estimate that conditions for sub-ice phytoplankton blooms may have existed over about 30% of the Arctic in June and July of recent years, driven mainly by thinner sea ice.
+
+可引用于一项模拟估计：近年 6、7 月份北极约 30% 的区域可能具备冰下浮游植物水华的条件，主要由海冰变薄所致。
+
+**Limits / 局限**: A simple model driven by observed and modeled ice and melt-pond properties and parameterized with values representative of one 2011 Chukchi cruise, so the 30% figure shows where light conditions may permit blooms, not where blooms occurred; plankton losses are represented by a constant mean loss rate.
+
+由观测和模拟的冰与融池属性驱动的简单模型，参数取自代表 2011 年楚科奇海一次航次的数值，因此 30% 这一数字表示光照条件可能允许水华的区域，而非水华实际发生的区域；浮游生物损失以恒定的平均损失率表示。
+
+- **modeled**: Using the sub-ice critical depth model, the authors find that conditions allowing a sub-ice bloom may have existed over about 30% of the Arctic in recent years in June and July, with changes driven primarily by declining sea ice thickness. (Discussion; Results: "Sub-ice blooms in a changing Arctic".)
+  利用冰下临界深度模型，作者发现近年 6、7 月份北极约 30% 的区域可能具备冰下水华的条件，这一变化主要由海冰厚度下降驱动。（讨论；结果："Sub-ice blooms in a changing Arctic"。）
+
+### Climate change and glacier retreat drive shifts in an Antarctic benthic ecosystem
+
+气候变化与冰川退缩驱动南极底栖生态系统发生转变
+
+Sahade, R., Lagger, C., Torre, L., Momo, F., Monien, P., Schloss, I., Barnes, D. K. A., Servetto, N., Tarantelli, S., Tatián, M., Zamboni, N., & Abele, D. (2015). Climate change and glacier retreat drive shifts in an Antarctic benthic ecosystem. *Science Advances, 1*(10), Article e1500050. https://doi.org/10.1126/sciadv.1500050
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-potter-cove-glacier-retreat-benthos) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4681327/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+Discovery tags not retained / 未沿用的检索标签: Polar geography, geology, geochemistry, nutrients and circulation
+
+**Scope / 范围**: Benthic assemblages at three stations in Potter Cove, an Antarctic fjord on King George/25 de Mayo Island, that differ in glacial influence and in sediment input from meltwater streams.
+
+南极峡湾 Potter Cove（乔治王岛）三个站位的底栖群落，各站位受冰川影响和融水径流输沙的程度不同。
+
+**Sampling / 采样**: Photographic surveys in 1994, 1998 and 2010; suspended particulate matter and sedimentation records cover the last two decades.
+
+摄影调查于 1994、1998 和 2010 年进行；悬浮颗粒物和沉积记录覆盖近二十年。
+
+**Methods / 方法**: Compared assemblage structure among stations, depths and years with nMDS, related it to suspended-matter and sedimentation records, and used a conceptual and mathematical model of community collapse and recovery.
+
+用 nMDS 比较各站位、深度和年份的群落结构，并将其与悬浮物和沉积记录联系起来，同时使用关于群落崩溃与恢复的概念与数学模型。
+
+**Cite for / 引用用途**: Cite for a documented shift in an Antarctic benthic community between 1998 and 2010 alongside rising suspended sediment in a retreating-glacier cove, and for the authors' attribution of the shift to glacier-driven sedimentation.
+
+可引用于冰川退缩海湾中 1998—2010 年间记录到的南极底栖群落转变及悬浮沉积物上升，以及作者将该转变归因于冰川驱动的沉积作用。
+
+**Limits / 局限**: One cove with three stations and three survey years, so the attribution to sedimentation rests on association and a model rather than a manipulation; other factors in a warming region cannot be excluded.
+
+仅一个海湾的三个站位和三个调查年份，因此将变化归因于沉积作用依据的是关联和模型而非操纵实验；无法排除变暖区域内的其他因素。
+
+- **reported**: Between 1998 and 2010, macroalgae were replaced by a fauna similar to that of the Inner Station, dominated by the pennatulid Malacobelemnon daytoni, ascidians and sponges; the nMDS grouped the Outer Station and shallower Middle Station samples together across all sampled years. (Results: "Assemblage structure"; Fig. 3.)
+  1998 至 2010 年间，大型藻类被与内站相似的动物群落取代，以海鳃 Malacobelemnon daytoni、海鞘和海绵为主；nMDS 将外站和较浅的中站样品在所有采样年份中归为一组。（结果："Assemblage structure"；图 3。）
+- **reported**: Concentrations of suspended particulate matter in the inner cove increased significantly over the last two decades, with mean values rising from 7.5 mg per litre to about 15 mg per litre. (Results: "Environmental factors"; Fig. 1.)
+  近二十年来内湾悬浮颗粒物浓度显著上升，平均值从每升 7.5 毫克升至约每升 15 毫克。（结果："Environmental factors"；图 1。）
+- **inferred**: The authors conclude that increased sedimentation driven by glacier retreat, itself caused by the rapid warming of the Antarctic Peninsula, appears the most likely forcing factor explaining the observed benthic changes, and ascidians, the taxon most reduced in abundance, showed higher sensitivity to sedimentation than other taxa. (Discussion.)
+  作者认为，由冰川退缩（本身由南极半岛的快速变暖造成）驱动的沉积增加，似乎是解释所观察到底栖变化最可能的驱动因素；丰度下降最多的类群海鞘对沉积的敏感性高于其他类群。（讨论。）
+
+### Antarctic Marine Biodiversity – What Do We Know About the Distribution of Life in the Southern Ocean?
+
+南极海洋生物多样性：我们对南大洋生命分布了解多少？
+
+Griffiths, H. J. (2010). Antarctic marine biodiversity – what do we know about the distribution of life in the Southern Ocean?. *PLoS ONE, 5*(8), Article e11683. https://doi.org/10.1371/journal.pone.0011683
+
+[Atlas profile / 图谱档案](../index.html?source=src:fl-southern-ocean-biodiversity-data-synthesis) · [Inspected text / 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2914006/) · 2026-12-17
+
+**Verified classification / 核实归属**: Arctic and Antarctic eukaryotes / 南北极真核生物
+
+**Scope / 范围**: Marine life of the Southern Ocean, with the georeferenced distribution records held in SCAR-MarBIN and the compiled database of Antarctic marine records drawn from over 100 contributing databases, and the history of Antarctic marine exploration.
+
+南大洋海洋生物，以及 SCAR-MarBIN 中的地理参照分布记录、汇自 100 多个数据库的南极海洋记录汇总库和南极海洋考察史。
+
+**Sampling / 采样**: Records date from the early scientific expeditions of the nineteenth century to the 2007–2009 International Polar Year and Census of Antarctic Marine Life cruises.
+
+记录从十九世纪早期科学考察延续到 2007—2009 年国际极地年及南极海洋生物普查航次。
+
+**Methods / 方法**: Reviewed the biological structure of the Southern Ocean, the history of species discovery, sampling intensity and which taxa are well or poorly sampled, using the compiled distribution database.
+
+综述南大洋的生物结构、物种发现史、采样强度以及各类群采样的充分程度，并利用汇总的分布数据库。
+
+**Cite for / 引用用途**: Cite as a 2010 synthesis of what was known about Southern Ocean biodiversity, including the scale of distribution records in SCAR-MarBIN and the uneven sampling across areas and taxa.
+
+可引用于 2010 年对南大洋生物多样性已知情况的综合，包括 SCAR-MarBIN 分布记录的规模，以及各海区和类群采样的不均衡。
+
+**Limits / 局限**: A review of data holdings as of about 2010, so record counts and knowledge gaps have changed since; database coverage reflects where scientists sampled and not where species occur, and some taxa lack records because data have not yet been digitized.
+
+这是对 2010 年前后数据馆藏的综述，此后记录数量和知识空白均已变化；数据库覆盖度反映的是科学家采样的地点而非物种的分布，部分类群缺少记录是因为数据尚未数字化。
+
+- **synthesized**: The compiled database of Antarctic marine georeferenced records, drawn from over 100 contributing databases, was described as the largest repository of its kind to date, and SCAR-MarBIN held over 1 million distribution records representing over 5,200 species validated by taxonomic experts. ("Sources of data for analysis"; Fig. 4.)
+  汇总的南极海洋地理参照记录数据库来自 100 多个数据库，被描述为迄今同类中最大的资料库；SCAR-MarBIN 拥有超过 100 万条分布记录，代表 5,200 多个经分类专家验证的物种。（"Sources of data for analysis"；图 4。）
+- **synthesized**: The author reports that poorly sampled areas include the western Weddell Sea and the eastern Ross Sea, which are hostile to marine sampling because of sea ice, and that some taxa are considerably better studied than others, with several groups lacking data or possibly sampled but not yet digitized. ("Sampling intensity" and "Which taxa have been adequately sampled and databased?".)
+  作者报告，西威德尔海和东罗斯海因海冰而难以开展海洋采样，属采样不足的区域；一些类群的研究程度明显高于另一些类群，若干类群缺少数据，或已采样但尚未数字化。（"Sampling intensity" 与 "Which taxa have been adequately sampled and databased?"。）
 
 ### Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis
 
@@ -11980,6 +13073,7 @@ Wu, D., Sun, T., Xie, R., Pan, M., Chen, X., Ye, Y., Liu, L., & Wu, N. (2019). C
 - [Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula](https://doi.org/10.1038/s41467-026-80463-2) — Version unresolved / 版本待确认; Publisher page dated 7 December and a full accepted-article PDF were inspected. The publisher marks it as an early version pending the final Version of Record; recheck Methods and figure numbering after replacement. 已核查 12 月 7 日的期刊页面和已接收文章全文；出版方标注为正式出版版前的早期版本。替换后复核方法及图号。 [Checked material / 核查材料](https://www.nature.com/articles/s41467-026-80463-2)
 - [Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs](https://doi.org/10.1038/s41561-026-02147-2) — Full text not obtained / 未取得全文; Publisher identity and DOI verified; only the public article information was available in this pass, so the circulation result was not extracted. 已核查出版社记录及 DOI；本轮只取得公开文章信息，未提取环流论断。 [Checked material / 核查材料](https://www.nature.com/articles/s41561-026-02147-2)
 - [Evolutionary diversification of methanotrophic ANME-1 archaea and their expansive virome](https://doi.org/10.1038/s41564-022-01297-4) — Out of scope / 超出范围; The sampled rocks are from the 3.7 km-deep Auka hydrothermal vent field, not a cold seep. 样品岩石来自水深 3.7 公里的 Auka 热液区，不是冷泉。 [Checked material / 核查材料](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9894754/)
+- [Heterogeneous melting near the Thwaites Glacier grounding line](https://doi.org/10.1038/s41586-022-05691-0) — Version unresolved / 版本待确认; The paper has a linked publisher correction (10.1038/s41586-023-05861-8) whose content has not been read, so the profile is deferred until the correction is checked. 该论文有关联的出版社勘误（10.1038/s41586-023-05861-8），勘误内容尚未核对，因此暂缓建立档案，待核对勘误后再处理。 [Checked material / 核查材料](https://pmc.ncbi.nlm.nih.gov/articles/PMC9931587/)
 - [Transatlantic spread of highly pathogenic avian influenza H5N1 by wild birds from Europe to North America in 2021](https://doi.org/10.1038/s41598-022-13447-z) — Out of scope / 超出范围; Virus detections and sampling were on a Newfoundland exhibition farm and its wild-bird context, and the Arctic appears only as a possible migration route via Iceland and Greenland; no Arctic sample or habitat was studied, so the study falls outside the Arctic virus field. 病毒检出与采样发生在纽芬兰的一处展览农场及相关野鸟背景中，北极仅作为经冰岛和格陵兰的可能迁徙路线出现；未研究任何北极样品或生境，因此该研究超出北极病毒领域范围。 [Checked material / 核查材料](https://pmc.ncbi.nlm.nih.gov/articles/PMC9276711/)
 - [Strain-resolved HiFi assemblies reveal seep microbiome adaptive divergence and interactions with viruses](https://doi.org/10.1038/s42003-026-11347-w) — Version unresolved / 版本待确认; The publisher provides an early accepted version. Wait for the final version and verify sampled geography before classifying the evidence. 目前出版方提供提前上线的已接收稿；等待最终版并核对采样地理范围后再分类建档。 [Checked material / 核查材料](https://www.nature.com/articles/s42003-026-11347-w)
 - [10.1093/femsec/fiag133](https://doi.org/10.1093/femsec/fiag133) — Version unresolved / 版本待确认; The publisher lists an accepted manuscript dated 4 December 2026. The accessible landing page contains the abstract but no Methods or Results; check the full published article before promotion. 出版页面将其标为 2026 年 12 月 4 日的接收稿；可访问页面仅含摘要，不含方法和结果，建档前须核查完整发表版本。 [Checked material / 核查材料](https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag133/9190629)
