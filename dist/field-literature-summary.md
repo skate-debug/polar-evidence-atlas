@@ -1,9 +1,9 @@
 # Field literature library: recent works and highly cited classics
 # 领域文献库：近期文献与高被引经典文献
 
-As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 871 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
+As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 903 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
 
-共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 871 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
+共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 903 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
 
 > Discovery inventory, not a systematic review and not evidence. Every record awaits source review unless it links to a curated profile. Citation counts come from Crossref as retrieved (2026-11-26 – 2026-11-30, UTC) and are lower than Scopus or Google Scholar counts; they rank works within a field and are not quality scores.
 >
@@ -13,14 +13,14 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 871 a
 
 | Field / 领域 | Recent window / 近期窗口 | Recent / 近期 | Classic / 经典 | Foundation / 基础 | Baseline / 基线 | Curated / 已建档 | Citation floor / 被引下限 | Top per query / 每检索式前 | Cited by recent field papers / 近期领域文献引用 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 124 | 62 | 30 | 1 | 44 | ≥30 | 40 | ≥4 |
-| Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 89 | 45 | 21 | 0 | 37 | ≥30 | 40 | ≥4 |
-| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 784 | 230 | 55 | 1 | 90 | ≥75 | 40 | ≥8 |
-| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 613 | 185 | 51 | 1 | 147 | ≥75 | 40 | ≥8 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2210 | 445 | 56 | 3 | 175 | ≥100 | 30 | ≥12 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8109 | 912 | 128 | 5 | 232 | ≥150 | 25 | ≥25 |
-| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 773 | 79 | 136 | 0 | 262 | ≥30 | 40 | ≥12 |
-| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2758 | 586 | 75 | 1 | 254 | ≥75 | 40 | ≥12 |
+| Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 124 | 62 | 30 | 1 | 48 | ≥30 | 40 | ≥4 |
+| Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 89 | 45 | 21 | 0 | 39 | ≥30 | 40 | ≥4 |
+| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 785 | 229 | 55 | 1 | 94 | ≥75 | 40 | ≥8 |
+| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 613 | 184 | 51 | 1 | 151 | ≥75 | 40 | ≥8 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2210 | 445 | 56 | 4 | 181 | ≥100 | 30 | ≥12 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8106 | 912 | 128 | 5 | 242 | ≥150 | 25 | ≥25 |
+| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 775 | 79 | 134 | 0 | 265 | ≥30 | 40 | ≥12 |
+| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2755 | 586 | 75 | 1 | 261 | ≥75 | 40 | ≥12 |
 
 ## Method / 方法
 
@@ -40,7 +40,7 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 871 a
 
 ## Antarctic viruses / 南极病毒
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **124** · Classic / 经典 **62** · Foundation / 基础 **30** · Baseline / 基线 **1** · Curated / 已建档 **44**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **124** · Classic / 经典 **62** · Foundation / 基础 **30** · Baseline / 基线 **1** · Curated / 已建档 **48**
 
 Classic routes / 经典入选途径：query rank / 检索排名 54 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：97 of 98 recent journal records / 篇近期期刊记录。
 
@@ -52,7 +52,7 @@ Screening / 筛选：collapsed versions 15, local citation classic 4, local cita
 |---:|---:|---:|---:|---|---|---|---|
 | 1 | 377 | 10 | 2009 | [High Diversity of the Viral Community from an Antarctic Lake](https://doi.org/10.1126/science.1179287) | López-Bueno | query / 检索排名 | awaiting screening / 待筛查 |
 | 2 | 308 | 9 | 2015 | [Seasonal time bombs: dominant temperate viruses affect Southern Ocean microbial dynamics](https://doi.org/10.1038/ismej.2015.125) | Brum | query / 检索排名 | curated profile / 已建档 |
-| 3 | 297 | 7 | 2011 | [Virophage control of antarctic algal host–virus dynamics](https://doi.org/10.1073/pnas.1018221108) | Yau | query / 检索排名 | awaiting screening / 待筛查 |
+| 3 | 297 | 7 | 2011 | [Virophage control of antarctic algal host–virus dynamics](https://doi.org/10.1073/pnas.1018221108) | Yau | query / 检索排名 | curated profile / 已建档 |
 | 4 | 212 | 3 | 2013 | [Genome of Phaeocystis globosa virus PgV-16T highlights the common ancestry of the largest known DNA viruses infecting eukaryotes](https://doi.org/10.1073/pnas.1303251110) | Santini | query / 检索排名 | awaiting screening / 待筛查 |
 | 5 | 194 | 3 | 2010 | [An integrative study of a meromictic lake ecosystem in Antarctica](https://doi.org/10.1038/ismej.2010.185) | Lauro | query / 检索排名 | awaiting screening / 待筛查 |
 | 6 | 162 | 1 | 2007 | [Incidence of lysogeny within temperate and extreme soil environments](https://doi.org/10.1111/j.1462-2920.2007.01374.x) | Williamson | query / 检索排名 | awaiting screening / 待筛查 |
@@ -98,7 +98,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | # | Cited by recent field papers / 近期领域文献引用 | Citations / 被引 | Year / 年份 | Paper / 文献 | First author / 第一作者 | Status / 状态 |
 |---:|---:|---:|---:|---|---|---|
 | 1 | 17 | 3006 | 2007 | [Marine viruses — major players in the global ecosystem](https://doi.org/10.1038/nrmicro1750) | Suttle | awaiting screening / 待筛查 |
-| 2 | 15 | 847 | 2019 | [Marine DNA Viral Macro- and Microdiversity from Pole to Pole](https://doi.org/10.1016/j.cell.2019.03.040) | Gregory | awaiting screening / 待筛查 |
+| 2 | 15 | 847 | 2019 | [Marine DNA Viral Macro- and Microdiversity from Pole to Pole](https://doi.org/10.1016/j.cell.2019.03.040) | Gregory | curated profile / 已建档 |
 | 3 | 11 | 2034 | 2005 | [Viruses in the sea](https://doi.org/10.1038/nature04160) | Suttle | awaiting screening / 待筛查 |
 | 4 | 7 | 78 | 2011 | [Are low temperature habitats hot spots of microbial evolution driven by viruses?](https://doi.org/10.1016/j.tim.2010.11.002) | Anesio | awaiting screening / 待筛查 |
 | 5 | 6 | 1138 | 1999 | [Viruses and Nutrient Cycles in the Sea](https://doi.org/10.2307/1313569) | Wilhelm | awaiting screening / 待筛查 |
@@ -176,7 +176,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic viruses / 北极病毒
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **89** · Classic / 经典 **45** · Foundation / 基础 **21** · Baseline / 基线 **0** · Curated / 已建档 **37**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **89** · Classic / 经典 **45** · Foundation / 基础 **21** · Baseline / 基线 **0** · Curated / 已建档 **39**
 
 Classic routes / 经典入选途径：query rank / 检索排名 43 · cited by recent field papers / 近期领域文献引用 2 · editorial / 编辑补充 0. Reference lists / 参考文献列表：75 of 76 recent journal records / 篇近期期刊记录。
 
@@ -186,7 +186,7 @@ Screening / 筛选：boundary dates 1, collapsed versions 9, local citation clas
 
 | # | Citations / 被引 | Cited by recent field papers / 近期领域文献引用 | Year / 年份 | Paper / 文献 | First author / 第一作者 | Route / 途径 | Status / 状态 |
 |---:|---:|---:|---:|---|---|---|---|
-| 1 | 847 | 11 | 2019 | [Marine DNA Viral Macro- and Microdiversity from Pole to Pole](https://doi.org/10.1016/j.cell.2019.03.040) | Gregory | query / 检索排名 | awaiting screening / 待筛查 |
+| 1 | 847 | 11 | 2019 | [Marine DNA Viral Macro- and Microdiversity from Pole to Pole](https://doi.org/10.1016/j.cell.2019.03.040) | Gregory | query / 检索排名 | curated profile / 已建档 |
 | 2 | 210 | 4 | 1996 | [Abundance and production of bacteria and viruses in the Bering and Chukchi Seas](https://doi.org/10.3354/meps131287) | Steward | field citations / 领域引用 | awaiting screening / 待筛查 |
 | 3 | 190 | — | 2005 | [Nearly Identical Bacteriophage Structural Gene Sequences Are Widely Distributed in both Marine and Freshwater Environments](https://doi.org/10.1128/aem.71.1.480-486.2005) | Short | query / 检索排名 | awaiting screening / 待筛查 |
 | 4 | 138 | 2 | 2014 | [Phocine Distemper Virus: Current Knowledge and Future Directions](https://doi.org/10.3390/v6125093) | Duignan | query / 检索排名 | awaiting screening / 待筛查 |
@@ -310,9 +310,9 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Antarctic prokaryotes / 南极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **784** · Classic / 经典 **230** · Foundation / 基础 **55** · Baseline / 基线 **1** · Curated / 已建档 **90**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **785** · Classic / 经典 **229** · Foundation / 基础 **55** · Baseline / 基线 **1** · Curated / 已建档 **94**
 
-Classic routes / 经典入选途径：query rank / 检索排名 178 · cited by recent field papers / 近期领域文献引用 52 · editorial / 编辑补充 0. Reference lists / 参考文献列表：687 of 709 recent journal records / 篇近期期刊记录。
+Classic routes / 经典入选途径：query rank / 检索排名 177 · cited by recent field papers / 近期领域文献引用 52 · editorial / 编辑补充 0. Reference lists / 参考文献列表：687 of 709 recent journal records / 篇近期期刊记录。
 
 Screening / 筛选：boundary dates 8, collapsed versions 64, local citation classic 13, local citation foundation 55, local citation recent 13, no doi 41, non research series 16, notices 19, older below classic rule 1228, older preprints 33, out of scope 539, retrieved 2881
 
@@ -336,10 +336,9 @@ Screening / 筛选：boundary dates 8, collapsed versions 64, local citation cla
 | 14 | 355 | 13 | 2009 | [Highly specialized microbial diversity in hyper-arid polar desert](https://doi.org/10.1073/pnas.0908274106) | Pointing | query / 检索排名 | awaiting screening / 待筛查 |
 | 15 | 349 | 4 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | awaiting screening / 待筛查 |
 | 16 | 336 | 3 | 1999 | [Geomicrobiology of Subglacial Ice Above Lake Vostok, Antarctica](https://doi.org/10.1126/science.286.5447.2141) | Priscu | query / 检索排名 | awaiting screening / 待筛查 |
-| 17 | 309 | 12 | 2012 | [Pole-to-pole biogeography of surface and deep marine bacterial communities](https://doi.org/10.1073/pnas.1208160109) | Ghiglione | query / 检索排名 | awaiting screening / 待筛查 |
+| 17 | 309 | 12 | 2012 | [Pole-to-pole biogeography of surface and deep marine bacterial communities](https://doi.org/10.1073/pnas.1208160109) | Ghiglione | query / 检索排名 | curated profile / 已建档 |
 | 18 | 308 | 2 | 2005 | [Bacterial Exopolysaccharides from Extreme Marine Environments with Special Consideration of the Southern Ocean, Sea Ice, and Deep-Sea Hydrothermal Vents: A Review](https://doi.org/10.1007/s10126-004-5118-2) | Nichols | query / 检索排名 | awaiting screening / 待筛查 |
 | 20 | 298 | 10 | 2014 | [Soil fertility is associated with fungal and bacterial richness, whereas pH is associated with community composition in polar soil microbial communities](https://doi.org/10.1016/j.soilbio.2014.07.005) | Siciliano | query / 检索排名 | awaiting screening / 待筛查 |
-| 21 | 297 | 7 | 2011 | [Virophage control of antarctic algal host–virus dynamics](https://doi.org/10.1073/pnas.1018221108) | Yau | query / 检索排名 | awaiting screening / 待筛查 |
 | 22 | 296 | 5 | 1998 | [Perennial Antarctic Lake Ice: An Oasis for Life in a Polar Desert](https://doi.org/10.1126/science.280.5372.2095) | Priscu | query / 检索排名 | awaiting screening / 待筛查 |
 | 23 | 288 | 4 | 1999 | [Microorganisms in the Accreted Ice of Lake Vostok, Antarctica](https://doi.org/10.1126/science.286.5447.2144) | Karl | query / 检索排名 | awaiting screening / 待筛查 |
 | 24 | 284 | — | 2000 | [A Few Cosmopolitan Phylotypes Dominate Planktonic Archaeal Assemblages in Widely Different Oceanic Provinces](https://doi.org/10.1128/aem.66.5.1777-1787.2000) | Massana | query / 检索排名 | awaiting screening / 待筛查 |
@@ -360,6 +359,7 @@ Screening / 筛选：boundary dates 8, collapsed versions 64, local citation cla
 | 39 | 234 | 2 | 2004 | [Large scale importance of sea ice biology in the Southern Ocean](https://doi.org/10.1017/s0954102004002263) | ARRIGO | query / 检索排名 | awaiting screening / 待筛查 |
 | 40 | 234 | 6 | 2004 | [Hydrocarbon Spills on Antarctic Soils: Effects and Management](https://doi.org/10.1021/es0305149) | Aislabie | query / 检索排名 | awaiting screening / 待筛查 |
 | 41 | 233 | 14 | 2019 | [Occurrence of antibiotics and bacterial resistance in wastewater and sea water from the Antarctic](https://doi.org/10.1016/j.jhazmat.2018.07.027) | Hernández | query / 检索排名 | awaiting screening / 待筛查 |
+| 42 | 233 | 2 | 2003 | [Algoriphagus ratkowskyi gen. nov., sp. nov., Brumimicrobium glaciale gen. nov., sp. nov., Cryomorpha ignava gen. nov., sp. nov. and Crocinitomix catalasitica gen. nov., sp. nov., novel flavobacteria isolated from various polar habitats](https://doi.org/10.1099/ijs.0.02553-0) | Bowman | query / 检索排名 | awaiting screening / 待筛查 |
 
 ### Foundations the field relies on / 领域基础文献（前 25 篇）
 
@@ -401,6 +401,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 96 | 2022-07-21 | [Characteristics and polyethylene biodegradation function of a novel cold-adapted bacterial laccase from Antarctic sea ice psychrophile Psychrobacter sp. NJ228](https://doi.org/10.1016/j.jhazmat.2022.129656) | awaiting screening / 待筛查 |
 | 83 | 2022-06-18 | [Microbial Community Composition of the Antarctic Ecosystems: Review of the Bacteria, Fungi, and Archaea Identified through an NGS-Based Metagenomics Approach](https://doi.org/10.3390/life12060916) | awaiting screening / 待筛查 |
 | 82 | 2023-06-16 | [Comprehensive insights on environmental adaptation strategies in Antarctic bacteria and biotechnological applications of cold adapted molecules](https://doi.org/10.3389/fmicb.2023.1197797) | awaiting screening / 待筛查 |
+| 74 | 2022-08-06 | [Atmospheric chemosynthesis is phylogenetically and geographically widespread and contributes significantly to carbon fixation throughout cold deserts](https://doi.org/10.1038/s41396-022-01298-5) | curated profile / 已建档 |
 | 74 | 2024-04-12 | [Unveiling unique microbial nitrogen cycling and nitrification driver in coastal Antarctica](https://doi.org/10.1038/s41467-024-47392-4) | curated profile / 已建档 |
 | 65 | 2022-04-13 | [A polyesterase from the Antarctic bacterium Moraxella sp. degrades highly crystalline synthetic polymers](https://doi.org/10.1016/j.jhazmat.2022.128900) | awaiting screening / 待筛查 |
 | 64 | 2022-01-24 | [Abundance and diversity of antibiotic resistance genes and bacterial communities in the western Pacific and Southern Oceans](https://doi.org/10.1016/j.scitotenv.2022.153360) | awaiting screening / 待筛查 |
@@ -411,7 +412,6 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 44 | 2024-10-24 | [Seasonal dynamics and diversity of Antarctic marine viruses reveal a novel viral seascape](https://doi.org/10.1038/s41467-024-53317-y) | curated profile / 已建档 |
 | 42 | 2022-12-31 | [Microplastic Interactions and Possible Combined Biological Effects in Antarctic Marine Ecosystems](https://doi.org/10.3390/ani13010162) | awaiting screening / 待筛查 |
 | 41 | 2022-01-24 | [Significance of gene variants for the functional biogeography of the near-surface Atlantic Ocean microbiome](https://doi.org/10.1038/s41467-022-28128-8) | awaiting screening / 待筛查 |
-| 41 | 2022-03-24 | [Characterisation of Waterborne Psychrophilic Massilia Isolates with Violacein Production and Description of Massilia antarctica sp. nov.](https://doi.org/10.3390/microorganisms10040704) | awaiting screening / 待筛查 |
 
 <details><summary>Query log / 检索记录</summary>
 
@@ -454,9 +454,9 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic prokaryotes / 北极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **613** · Classic / 经典 **185** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **147**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **613** · Classic / 经典 **184** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **151**
 
-Classic routes / 经典入选途径：query rank / 检索排名 162 · cited by recent field papers / 近期领域文献引用 21 · editorial / 编辑补充 2. Reference lists / 参考文献列表：528 of 544 recent journal records / 篇近期期刊记录。
+Classic routes / 经典入选途径：query rank / 检索排名 161 · cited by recent field papers / 近期领域文献引用 21 · editorial / 编辑补充 2. Reference lists / 参考文献列表：528 of 544 recent journal records / 篇近期期刊记录。
 
 Screening / 筛选：boundary dates 7, collapsed versions 75, local citation classic 5, local citation foundation 51, local citation recent 6, no doi 65, non research series 75, notices 22, older below classic rule 887, older preprints 56, out of scope 678, retrieved 2505
 
@@ -467,18 +467,17 @@ Screening / 筛选：boundary dates 7, collapsed versions 75, local citation cla
 | 1 | 698 | 4 | 2014 | [Temperature sensitivity of soil respiration rates enhanced by microbial community response](https://doi.org/10.1038/nature13604) | Karhu | query / 检索排名 | awaiting screening / 待筛查 |
 | 2 | 562 | 6 | 2004 | [Increased snow depth affects microbial activity and nitrogen mineralization in two Arctic tundra communities](https://doi.org/10.1016/j.soilbio.2003.09.008) | Schimel | query / 检索排名 | awaiting screening / 待筛查 |
 | 3 | 546 | 15 | 2010 | [Soil bacterial diversity in the Arctic is not fundamentally different from that found in other biomes](https://doi.org/10.1111/j.1462-2920.2010.02277.x) | Chu | query / 检索排名 | awaiting screening / 待筛查 |
-| 4 | 533 | 5 | 2009 | [Ecology of the rare microbial biosphere of the Arctic Ocean](https://doi.org/10.1073/pnas.0908284106) | Galand | query / 检索排名 | awaiting screening / 待筛查 |
+| 4 | 533 | 5 | 2009 | [Ecology of the rare microbial biosphere of the Arctic Ocean](https://doi.org/10.1073/pnas.0908284106) | Galand | query / 检索排名 | curated profile / 已建档 |
 | 5 | 469 | 18 | 2011 | [Arctic Ocean Microbial Community Structure before and after the 2007 Record Sea Ice Minimum](https://doi.org/10.1371/journal.pone.0027492) | Comeau | query / 检索排名 | curated profile / 已建档 |
 | 6 | 428 | 3 | 2002 | [Temperature controls of microbial respiration in arctic tundra soils above and below freezing](https://doi.org/10.1016/s0038-0717(02)00168-2) | Mikan | query / 检索排名 | awaiting screening / 待筛查 |
 | 7 | 364 | 5 | 2004 | [Bacterial Activity at −2 to −20°C in Arctic Wintertime Sea Ice](https://doi.org/10.1128/aem.70.1.550-557.2004) | Junge | query / 检索排名 | awaiting screening / 待筛查 |
-| 8 | 349 | 1 | 2007 | [Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea](https://doi.org/10.1128/aem.00016-07) | Lösekann | query / 检索排名 | awaiting screening / 待筛查 |
 | 9 | 349 | 8 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | awaiting screening / 待筛查 |
 | 10 | 338 | 9 | 2012 | [Microbial diversity in arctic freshwaters is structured by inoculation of microbes from soils](https://doi.org/10.1038/ismej.2012.9) | Crump | query / 检索排名 | awaiting screening / 待筛查 |
 | 11 | 335 | 3 | 2003 | [Bacterioplankton Community Shifts in an Arctic Lake Correlate with Seasonal Changes in Organic Matter Source](https://doi.org/10.1128/aem.69.4.2253-2268.2003) | Crump | query / 检索排名 | awaiting screening / 待筛查 |
 | 12 | 325 | 2 | 2004 | [Freeze–thaw regime effects on carbon and nitrogen dynamics in sub-arctic heath tundra mesocosms](https://doi.org/10.1016/j.soilbio.2003.12.007) | Grogan | query / 检索排名 | awaiting screening / 待筛查 |
 | 13 | 322 | 4 | 2013 | [Bacterial growth at −15 °C; molecular insights from the permafrost bacterium Planococcus halocryophilus Or1](https://doi.org/10.1038/ismej.2013.8) | Mykytczuk | query / 检索排名 | awaiting screening / 待筛查 |
 | 14 | 316 | 6 | 2009 | [High microbial activity on glaciers: importance to the global carbon cycle](https://doi.org/10.1111/j.1365-2486.2008.01758.x) | ANESIO | query / 检索排名 | awaiting screening / 待筛查 |
-| 15 | 309 | 13 | 2012 | [Pole-to-pole biogeography of surface and deep marine bacterial communities](https://doi.org/10.1073/pnas.1208160109) | Ghiglione | query / 检索排名 | awaiting screening / 待筛查 |
+| 15 | 309 | 13 | 2012 | [Pole-to-pole biogeography of surface and deep marine bacterial communities](https://doi.org/10.1073/pnas.1208160109) | Ghiglione | query / 检索排名 | curated profile / 已建档 |
 | 16 | 302 | 9 | 2009 | [Microbial growth in the polar oceans — role of temperature and potential impact of climate change](https://doi.org/10.1038/nrmicro2115) | Kirchman | query / 检索排名 | awaiting screening / 待筛查 |
 | 17 | 301 | 5 | 2010 | [The effect of nutrient deposition on bacterial communities in Arctic tundra soil](https://doi.org/10.1111/j.1462-2920.2010.02189.x) | Campbell | query / 检索排名 | awaiting screening / 待筛查 |
 | 18 | 298 | 4 | 2014 | [Soil fertility is associated with fungal and bacterial richness, whereas pH is associated with community composition in polar soil microbial communities](https://doi.org/10.1016/j.soilbio.2014.07.005) | Siciliano | query / 检索排名 | awaiting screening / 待筛查 |
@@ -504,6 +503,7 @@ Screening / 筛选：boundary dates 7, collapsed versions 75, local citation cla
 | 38 | 228 | 7 | 2012 | [Long-term warming alters the composition of Arctic soil microbial communities](https://doi.org/10.1111/j.1574-6941.2012.01350.x) | Deslippe | query / 检索排名 | awaiting screening / 待筛查 |
 | 39 | 226 | 11 | 2007 | [Bacterial and fungal community structure in Arctic tundra tussock and shrub soils](https://doi.org/10.1111/j.1574-6941.2006.00260.x) | Wallenstein | query / 检索排名 | awaiting screening / 待筛查 |
 | 40 | 225 | 7 | 2015 | [Functional Characterization of Bacteria Isolated from Ancient Arctic Soil Exposes Diverse Resistance Mechanisms to Modern Antibiotics](https://doi.org/10.1371/journal.pone.0069533) | Perron | query / 检索排名 | awaiting screening / 待筛查 |
+| 41 | 222 | 8 | 2014 | [Verrucomicrobia Are Candidates for Polysaccharide-Degrading Bacterioplankton in an Arctic Fjord of Svalbard](https://doi.org/10.1128/aem.00899-14) | Cardman | query / 检索排名 | awaiting screening / 待筛查 |
 
 ### Foundations the field relies on / 领域基础文献（前 25 篇）
 
@@ -544,6 +544,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 102 | 2023-05-10 | [Discovery of plastic-degrading microbial strains isolated from the alpine and Arctic terrestrial plastisphere](https://doi.org/10.3389/fmicb.2023.1178474) | awaiting screening / 待筛查 |
 | 90 | 2021-12-04 | [Characterization of antimicrobial resistance genes and virulence factor genes in an Arctic permafrost region revealed by metagenomics](https://doi.org/10.1016/j.envpol.2021.118634) | awaiting screening / 待筛查 |
 | 82 | 2021-12-01 | [The polar night shift: seasonal dynamics and drivers of Arctic Ocean microbiomes revealed by autonomous sampling](https://doi.org/10.1038/s43705-021-00074-4) | curated profile / 已建档 |
+| 74 | 2022-08-06 | [Atmospheric chemosynthesis is phylogenetically and geographically widespread and contributes significantly to carbon fixation throughout cold deserts](https://doi.org/10.1038/s41396-022-01298-5) | curated profile / 已建档 |
 | 60 | 2023-02-18 | [An Update on Eukaryotic Viruses Revived from Ancient Permafrost](https://doi.org/10.3390/v15020564) | awaiting screening / 待筛查 |
 | 57 | 2023-03-09 | [A hydrogenotrophic Sulfurimonas is globally abundant in deep-sea oxygen-saturated hydrothermal plumes](https://doi.org/10.1038/s41564-023-01342-w) | curated profile / 已建档 |
 | 53 | 2022-04-28 | [Metagenome-assembled genomes of phytoplankton microbiomes from the Arctic and Atlantic Oceans](https://doi.org/10.1186/s40168-022-01254-7) | awaiting screening / 待筛查 |
@@ -555,7 +556,6 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 42 | 2023-07-08 | [Atlantic water influx and sea-ice cover drive taxonomic and functional shifts in Arctic marine bacterial communities](https://doi.org/10.1038/s41396-023-01461-6) | curated profile / 已建档 |
 | 41 | 2021-11-26 | [Metagenomic analysis reveals microbiome and resistome in the seawater and sediments of Kongsfjorden (Svalbard, High Arctic)](https://doi.org/10.1016/j.scitotenv.2021.151937) | awaiting screening / 待筛查 |
 | 38 | 2025-01-06 | [Climate change and terrigenous inputs decrease the efficiency of the future Arctic Ocean’s biological carbon pump](https://doi.org/10.1038/s41558-024-02233-6) | curated profile / 已建档 |
-| 36 | 2022-03-11 | [The Biogeochemical Legacy of Arctic Subglacial Sediments Exposed by Glacier Retreat](https://doi.org/10.1029/2021gb007126) | awaiting screening / 待筛查 |
 
 <details><summary>Query log / 检索记录</summary>
 
@@ -600,7 +600,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2210** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **3** · Curated / 已建档 **175**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2210** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **4** · Curated / 已建档 **181**
 
 Classic routes / 经典入选途径：query rank / 检索排名 332 · cited by recent field papers / 近期领域文献引用 112 · editorial / 编辑补充 1. Reference lists / 参考文献列表：1941 of 2007 recent journal records / 篇近期期刊记录。
 
@@ -692,16 +692,16 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 128 | 2023-08-28 | [Widespread changes in Southern Ocean phytoplankton blooms linked to climate drivers](https://doi.org/10.1038/s41558-023-01768-4) | awaiting screening / 待筛查 |
 | 107 | 2023-03-02 | [The enormous repetitive Antarctic krill genome reveals environmental adaptations and population insights](https://doi.org/10.1016/j.cell.2023.02.005) | awaiting screening / 待筛查 |
 | 92 | 2022-06-17 | [Status, Change, and Futures of Zooplankton in the Southern Ocean](https://doi.org/10.3389/fevo.2021.624692) | awaiting screening / 待筛查 |
+| 90 | 2021-12-15 | [Sea-ice derived meltwater stratification slows the biological carbon pump: results from continuous observations](https://doi.org/10.1038/s41467-021-26943-z) | curated profile / 已建档 |
 | 88 | 2022-06 | [Characteristic flavor of Antarctic krill (Euphausia superba) and white shrimp (Penaeus vannamei) induced by thermal treatment](https://doi.org/10.1016/j.foodchem.2022.132074) | awaiting screening / 待筛查 |
-| 88 | 2022-10-02 | [Ancient marine sediment DNA reveals diatom transition in Antarctica](https://doi.org/10.1038/s41467-022-33494-4) | awaiting screening / 待筛查 |
+| 88 | 2022-10-02 | [Ancient marine sediment DNA reveals diatom transition in Antarctica](https://doi.org/10.1038/s41467-022-33494-4) | curated profile / 已建档 |
 | 86 | 2023-06-09 | [Genomics of cold adaptations in the Antarctic notothenioid fish radiation](https://doi.org/10.1038/s41467-023-38567-6) | awaiting screening / 待筛查 |
 | 84 | 2022-07-15 | [Macro- and Microplastics in the Antarctic Environment: Ongoing Assessment and Perspectives](https://doi.org/10.3390/environments9070093) | awaiting screening / 待筛查 |
 | 83 | 2022-06-18 | [Microbial Community Composition of the Antarctic Ecosystems: Review of the Bacteria, Fungi, and Archaea Identified through an NGS-Based Metagenomics Approach](https://doi.org/10.3390/life12060916) | awaiting screening / 待筛查 |
 | 73 | 2024-11 | [Different stages of flavor variations among canned Antarctic krill (Euphausia superba): Based on GC-IMS and PLS-DA](https://doi.org/10.1016/j.foodchem.2024.140465) | awaiting screening / 待筛查 |
 | 73 | 2023-12-19 | [Climate change impacts on Antarctic krill behaviour and population dynamics](https://doi.org/10.1038/s43017-023-00504-y) | awaiting screening / 待筛查 |
-| 72 | 2023-06-29 | [Glacier retreat alters downstream fjord ecosystem structure and function in Greenland](https://doi.org/10.1038/s41561-023-01218-y) | awaiting screening / 待筛查 |
+| 72 | 2023-06-29 | [Glacier retreat alters downstream fjord ecosystem structure and function in Greenland](https://doi.org/10.1038/s41561-023-01218-y) | curated profile / 已建档 |
 | 67 | 2023-02-01 | [Cryptophytes: An emerging algal group in the rapidly changing Antarctic Peninsula marine environments](https://doi.org/10.1111/gcb.16602) | awaiting screening / 待筛查 |
-| 65 | 2022-11-16 | [Antarctica's vegetation in a changing climate](https://doi.org/10.1002/wcc.810) | awaiting screening / 待筛查 |
 
 <details><summary>Query log / 检索记录</summary>
 
@@ -770,7 +770,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8109** · Classic / 经典 **912** · Foundation / 基础 **128** · Baseline / 基线 **5** · Curated / 已建档 **232**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8106** · Classic / 经典 **912** · Foundation / 基础 **128** · Baseline / 基线 **5** · Curated / 已建档 **242**
 
 Classic routes / 经典入选途径：query rank / 检索排名 525 · cited by recent field papers / 近期领域文献引用 387 · editorial / 编辑补充 0. Reference lists / 参考文献列表：6453 of 6980 recent journal records / 篇近期期刊记录。
 
@@ -865,7 +865,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 290 | 2023-04-20 | [Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020](https://doi.org/10.5194/essd-15-1597-2023) | awaiting screening / 待筛查 |
 | 283 | 2022-02-07 | [Overview of the MOSAiC expedition: Atmosphere](https://doi.org/10.1525/elementa.2021.00060) | awaiting screening / 待筛查 |
 | 262 | 2022-09-07 | [Systematic Climate Model Biases in the Large‐Scale Patterns of Recent Sea‐Surface Temperature and Sea‐Level Pressure Change](https://doi.org/10.1029/2022gl100011) | awaiting screening / 待筛查 |
-| 247 | 2025-02-19 | [Community estimate of global glacier mass changes from 2000 to 2023](https://doi.org/10.1038/s41586-024-08545-z) | awaiting screening / 待筛查 |
+| 247 | 2025-02-19 | [Community estimate of global glacier mass changes from 2000 to 2023](https://doi.org/10.1038/s41586-024-08545-z) | curated profile / 已建档 |
 | 215 | 2022-02-07 | [Overview of the MOSAiC expedition: Snow and sea ice](https://doi.org/10.1525/elementa.2021.000046) | awaiting screening / 待筛查 |
 | 214 | 2023-08-17 | [Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation](https://doi.org/10.1038/s41467-023-40774-0) | awaiting screening / 待筛查 |
 | 214 | 2023-03-15 | [Regime shift in Arctic Ocean sea ice thickness](https://doi.org/10.1038/s41586-022-05686-x) | curated profile / 已建档 |
@@ -952,7 +952,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## South China Sea cold seeps / 南海冷泉
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **773** · Classic / 经典 **79** · Foundation / 基础 **136** · Baseline / 基线 **0** · Curated / 已建档 **262**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **775** · Classic / 经典 **79** · Foundation / 基础 **134** · Baseline / 基线 **0** · Curated / 已建档 **265**
 
 Classic routes / 经典入选途径：query rank / 检索排名 71 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：671 of 711 recent journal records / 篇近期期刊记录。
 
@@ -1100,7 +1100,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Cold seeps across regions / 全球冷泉比较
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2758** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **254**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2755** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **261**
 
 Classic routes / 经典入选途径：query rank / 检索排名 328 · cited by recent field papers / 近期领域文献引用 257 · editorial / 编辑补充 1. Reference lists / 参考文献列表：2209 of 2444 recent journal records / 篇近期期刊记录。
 

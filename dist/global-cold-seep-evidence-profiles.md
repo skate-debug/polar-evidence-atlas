@@ -4260,6 +4260,42 @@ Evidence locator / 证据位置：Methods 2.1 Field Study and Sampling; Results 
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36838215) · `src:gcs-laptev-sediment-rate-profiles` · Regional comparison / 区域比较
 
+## Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization
+
+深海珊瑚从冷泉获得营养的能力与微生物组重组相一致
+
+Osman, E. O., Vohsen, S. A., Girard, F., Cruz, R., Glickman, O., Bullock, L. M., Anderson, K. E., Weinnig, A. M., Cordes, E. E., Fisher, C. R., & Baums, I. B. (2023). Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization. *Global Change Biology, 29*(1), 189–205. https://doi.org/10.1111/gcb.16447
+
+**Study scope / 研究范围**: Callogorgia delta and Paramuricea sp. type B3 at Mississippi Canyon, Green Canyon and Atwater Valley seep and near-seep sites in the Gulf of Mexico.
+
+墨西哥湾密西西比峡谷、格林峡谷与阿特沃特谷冷泉及邻近站点的 Callogorgia delta 与 Paramuricea sp. type B3。
+
+**Design / 研究设计**: Compared coral condition, stable isotopes, 16S microbiomes and transcriptomes between colonies near active seepage and farther colonies.
+
+比较靠近活跃渗漏与较远群落的珊瑚状况、稳定同位素、16S 微生物组与转录组。
+
+**Finding / 发现**: C. delta and Paramuricea sp. type B3 populations living near signs of active cold seeps gained benefits from seepage, including chemosynthetic-derived nutrition, but the pattern was species specific. C. delta and Paramuricea sp. type B3 have been observed living amid bacterial mats and near mussel beds that relied on active seepage in the Gulf of Mexico.
+
+生活在活跃冷泉迹象附近的 C. delta 与 Paramuricea sp. type B3 种群从渗漏中获益，包括化能合成来源的营养，但这一格局具有物种特异性。 在墨西哥湾，已观察到 C. delta 与 Paramuricea sp. type B3 生活在细菌席之间，并靠近依赖活跃渗漏的贻贝床。
+
+**Citation limits / 引用边界**: Benefit was species-specific, and the mixotrophic pathway is inferred from isotopes, microbiomes and transcriptomes rather than a feeding experiment.
+
+收益具有物种特异性；混合营养途径由同位素、微生物组与转录组推断，而不是摄食实验。
+
+**Discussion use / 讨论用途**: Cite for species-specific nutritional benefit from Gulf of Mexico seepage, aligned with microbiome reorganization.
+
+可引用于墨西哥湾渗漏带来的物种特异营养收益，并与微生物组重组相一致。
+
+Sampling time / 采样时间：ROV surveys in 2015, 2016 and 2017. 2015、2016 与 2017 年的遥控潜水器调查。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Conclusion.
+
+结论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10092215/) · `src:fl-gulf-mexico-coral-seep-nutrition` · Regional comparison / 区域比较
+
 ## Characterizing Håkon Mosby Mud Volcano (Barents Sea) cold seep systems by combining ROV-based acoustic data and underwater photogrammetry
 
 北极哈康莫斯比泥火山的遥控潜水器微地形与摄影测量
@@ -4686,6 +4722,42 @@ Evidence locator / 证据位置：Material and methods, Study area and Sampling;
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.910558/full) · `src:gcs-arctic-seep-trophic-isotopes` · Regional comparison / 区域比较
 
+## Cold Seeps on the Passive Northern U.S. Atlantic Margin Host Globally Representative Members of the Seep Microbiome with Locally Dominant Strains of Archaea
+
+美国北大西洋被动边缘冷泉拥有全球代表性的冷泉微生物组成员与局地优势古菌菌株
+
+Semler, A. C., Fortney, J. L., Fulweiler, R. W., & Dekas, A. E. (2022). Cold seeps on the passive northern u.s. Atlantic margin host globally representative members of the seep microbiome with locally dominant strains of archaea. *Applied and Environmental Microbiology, 88*(11), Article e00468-22. https://doi.org/10.1128/aem.00468-22
+
+**Study scope / 研究范围**: Four cold seeps on the northern US Atlantic margin, sampled with nearby non-seep sediments.
+
+美国北大西洋边缘北部的四个冷泉，并采集邻近非冷泉沉积物。
+
+**Design / 研究设计**: Measured porewater geochemistry and sequenced 16S rRNA and mcrA from DNA and RNA in seep and non-seep sediments.
+
+测量孔隙水地球化学，并对冷泉与非冷泉沉积物的 DNA 与 RNA 进行 16S rRNA 与 mcrA 测序。
+
+**Finding / 发现**: The US Atlantic margin seeps contained communities consistent with the canonical seep microbiome at the class and order levels but differed markedly at the sequence-variant level, especially within ANME archaea. Ecological assembly indices suggest that the seep communities were assembled primarily deterministically, whereas stochastic processes dominated in surrounding non-seep sediments.
+
+美国大西洋边缘冷泉群落在纲与目水平上与典型冷泉微生物组一致，但在序列变异水平上差异显著，尤其是 ANME 古菌。 生态组装指数表明冷泉群落主要由确定性过程组装，而周围非冷泉沉积物以随机过程为主。
+
+**Citation limits / 引用边界**: The survey is four seeps on one margin, and assembly inferences come from ecological indices rather than experimental manipulation.
+
+调查仅覆盖同一边缘的四个冷泉；组装推断来自生态学指数，而不是实验操纵。
+
+**Discussion use / 讨论用途**: Cite for US Atlantic margin seep communities that match the canonical seep microbiome at class and order level but differ at sequence-variant level, especially among ANME.
+
+可引用于美国大西洋边缘冷泉群落在纲与目水平上符合典型冷泉微生物组，但在序列变异水平尤其是 ANME 上不同。
+
+Sampling time / 采样时间：A one-time sediment survey of recently discovered US Atlantic margin seeps. 对近期发现的美国大西洋边缘冷泉的一次沉积物调查。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract.
+
+摘要。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/) · `src:fl-us-atlantic-margin-seep-microbiome` · Regional comparison / 区域比较
+
 ## Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph
 
 北极冷泉有孔虫 Nonionellina labradorica 的沉积取食与甲烷氧化菌联系检验
@@ -4867,6 +4939,42 @@ Evidence locator / 证据位置：Results: "Foraminiferal isotopic signatures"; 
 结果："Foraminiferal isotopic signatures"；表 S2 与图 3–4。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8782907/) · `src:fl-vestnesa-ridge-foraminifera-isotopes` · Regional comparison / 区域比较
+
+## Metalloenzyme signatures in authigenic carbonates from the Chukchi Borderlands in the western Arctic Ocean
+
+北冰洋西部楚科奇边缘地自生碳酸盐中的金属酶信号
+
+Lee, D.-H., Kim, J.-H., Lee, Y. M., Bayon, G., Kim, D., Joe, Y. J., Wang, X., Shin, K.-H., & Jin, Y. K. (2022). Metalloenzyme signatures in authigenic carbonates from the Chukchi borderlands in the western Arctic Ocean. *Scientific Reports, 12*(1), Article 16597. https://doi.org/10.1038/s41598-022-21184-6
+
+**Study scope / 研究范围**: Authigenic carbonates from methane-seep hydrate mounds on the southwestern slope of the Chukchi Borderlands.
+
+楚科奇边缘地西南坡甲烷冷泉水合物丘的自生碳酸盐。
+
+**Design / 研究设计**: Measured carbonate mineralogy, δ13C and δ18O, trace elements, lipid biomarkers and 16S rRNA communities.
+
+测量碳酸盐矿物学、δ13C 与 δ18O、微量元素、脂质生物标志物与 16S rRNA 群落。
+
+**Finding / 发现**: δ13C values of the Chukchi Borderlands carbonates ranged from −37.0 to −32.8‰, and the carbonates were dominated by calcite with minor dolomite. Lipid biomarkers and 16S rRNA sequences indicated dominant ANME-1; archaeal ASV032 belonging to ANME-1 reached up to 99.5% of archaeal sequences.
+
+楚科奇边缘地碳酸盐的 δ13C 介于 −37.0 至 −32.8‰，碳酸盐以方解石为主，白云石较少。 脂质生物标志物与 16S rRNA 序列表明 ANME-1 占优势；属于 ANME-1 的古菌 ASV032 最高占古菌序列的 99.5%。
+
+**Citation limits / 引用边界**: ANME-1 dominance is inferred from biomarkers and sequences in carbonate samples, not from rate measurements.
+
+ANME-1 优势由碳酸盐样品中的生物标志物与序列推断，而不是速率测量。
+
+**Discussion use / 讨论用途**: Cite for 13C-depleted Chukchi Borderlands seep carbonates dominated by ANME-1, based on lipids and 16S sequences.
+
+可引用于楚科奇边缘地冷泉碳酸盐贫 13C，并依据脂质与 16S 序列以 ANME-1 为主。
+
+Sampling time / 采样时间：Carbonates collected in the context of the 2018 ARAON hydrate-mound work; the inspected passages do not give a separate carbonate cruise year. 碳酸盐采集与 2018 年 ARAON 水合物丘工作相关；所核查段落未给出单独的碳酸盐航次年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results: mineralogy and stable isotopic composition.
+
+结果：矿物学与稳定同位素组成。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9534989/) · `src:fl-chukchi-borderland-seep-carbonates` · Regional comparison / 区域比较
 
 ## Phylogenetically and catabolically diverse diazotrophs reside in deep-sea cold seep sediments
 
@@ -5501,6 +5609,42 @@ Evidence locator / 证据位置：Results: "Grab samples", "Comparison of seep a
 结果："Grab samples"、"Comparison of seep and non-seep station groups" 与 "Taxa specific for methane seep sites"。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7204824/) · `src:fl-laptev-sea-shallow-methane-seep-fauna` · Regional comparison / 区域比较
+
+## Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution
+
+高北极甲烷冷泉的须腕动物及其高纬度分布
+
+Sen, A., Didriksen, A., Hourdez, S., Svenning, M. M., & Rasmussen, T. L. (2020). Frenulate siboglinids at High Arctic methane seeps and insight into high latitude frenulate distribution. *Ecology and Evolution, 10*(3), 1339–1351. https://doi.org/10.1002/ece3.5988
+
+**Study scope / 研究范围**: Pockmarks on Vestnesa Ridge, western Svalbard margin, Fram Strait, at about 1,200 m depth.
+
+弗拉姆海峡斯瓦尔巴西部边缘 Vestnesa 海脊的麻坑，水深约 1,200 米。
+
+**Design / 研究设计**: Collected frenulate worms, sequenced barcodes, and compared haplotypes with other northern seep Oligobrachia.
+
+采集须腕动物，测序条形码，并把单倍型与其他北方冷泉 Oligobrachia 比较。
+
+**Finding / 发现**: Molecular analyses showed that the sampled Vestnesa pockmarks contain two species of Oligobrachia. Oligobrachia haakonmosbiensis is present at Vestnesa, extending its known range to the high Arctic at 79°N from previous Norwegian Sea records.
+
+分子分析表明所采样的 Vestnesa 麻坑含有两种 Oligobrachia。 Vestnesa 存在 Oligobrachia haakonmosbiensis，使其已知分布从先前的挪威海记录扩展到北纬 79° 的高北极。
+
+**Citation limits / 引用边界**: Species limits rest on morphology plus barcode gaps from a limited sample, and absence from shallower Barents Sea seeps is an observation, not a proven dispersal barrier.
+
+物种界限依据形态加有限样本的条形码间隙；在较浅巴伦支海冷泉缺失是观察结果，并非已证明的扩散障碍。
+
+**Discussion use / 讨论用途**: Cite for two Oligobrachia species at Vestnesa and for the high-Arctic range extension of O. haakonmosbiensis.
+
+可引用于 Vestnesa 存在两种 Oligobrachia，以及 O. haakonmosbiensis 分布扩展到高北极。
+
+Sampling time / 采样时间：A site survey of Vestnesa pockmarks; the inspected passages do not give a single cruise year. Vestnesa 麻坑站点调查；所核查段落未给出单一航次年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results.
+
+结果。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7029078/) · `src:fl-vestnesa-frenulate-siboglinids` · Regional comparison / 区域比较
 
 ## Genomic and enzymatic evidence of acetogenesis by anaerobic methanotrophic archaea
 
@@ -6562,6 +6706,42 @@ Evidence locator / 证据位置：Methods: Sample description; Discussion: Hydro
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/29167487) · `src:gcs-gom-fluid-composition` · Regional comparison / 区域比较
 
+## Enhanced CO 2 uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane
+
+浅水北极冷泉区增强的二氧化碳吸收超过逸出甲烷的正增温潜势
+
+Pohlman, J. W., Greinert, J., Ruppel, C., Silyakova, A., Vielstädte, L., Casso, M., Mienert, J., & Bünz, S. (2017). Enhanced CO 2 uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane. *Proceedings of the National Academy of Sciences, 114*(21), 5355–5360. https://doi.org/10.1073/pnas.1618926114
+
+**Study scope / 研究范围**: A shallow ebullitive methane seep field on the Svalbard margin, west of Prins Karls Forland.
+
+斯瓦尔巴边缘、普林斯卡尔斯岛以西的浅水气泡甲烷冷泉区。
+
+**Design / 研究设计**: Measured methane and CO2 concentrations, isotopes and sea-air fluxes along a 1,600-km survey that crossed the seep field.
+
+沿一条穿过冷泉区的 1,600 千米测线测量甲烷与二氧化碳浓度、同位素和海—气通量。
+
+**Finding / 发现**: Atmospheric CO2 uptake over the seep field was −33,300 ± 7,900 μmol m−2 d−1, twice that of surrounding waters and about 1,900 times greater than the diffusive sea-air methane efflux of 17.3 ± 4.8 μmol m−2 d−1. The authors conclude that the negative radiative forcing from CO2 uptake overwhelmed the positive forcing from methane output, so the seep area may act as a net greenhouse-gas sink.
+
+冷泉区大气二氧化碳吸收为 −33,300 ± 7,900 μmol m−2 d−1，是周围水体的两倍，并约为扩散海—气甲烷逸出 17.3 ± 4.8 μmol m−2 d−1 的 1,900 倍。 作者得出结论：二氧化碳吸收的负辐射强迫超过甲烷输出的正强迫，因此该冷泉区可能成为净温室气体汇。
+
+**Citation limits / 引用边界**: The comparison uses dissolved-phase fluxes and a stated time horizon; bubble transport was judged minimal but is not a full atmospheric methane budget.
+
+比较使用溶解相通量与给定时间尺度；气泡输送被判断为很小，但并非完整的大气甲烷收支。
+
+**Discussion use / 讨论用途**: Cite for CO2 uptake over the seep field that exceeded the warming effect of dissolved methane efflux in the authors' radiative comparison.
+
+可引用于冷泉区二氧化碳吸收在作者的辐射比较中超过溶解甲烷逸出的增温效应。
+
+Sampling time / 采样时间：Near-continuous surface-water gas records collected in June 2014. 2014 年 6 月采集的近连续表层水气体记录。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results: CO2 flux and net global warming potential.
+
+结果：二氧化碳通量与净全球增温潜势。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5448205/) · `src:fl-svalbard-shallow-seep-co2-uptake` · Regional comparison / 区域比较
+
 ## Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor
 
 巴伦支海冰退引发的大规模甲烷炸坑
@@ -6870,6 +7050,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/27762306) · `src:gcs-cadiz-bacteria-protist-communities` · Regional comparison / 区域比较
 
+## Global dispersion and local diversification of the methane seep microbiome
+
+甲烷冷泉微生物组的全球扩散与局地多样化
+
+Ruff, S. E., Biddle, J. F., Teske, A. P., Knittel, K., Boetius, A., & Ramette, A. (2015). Global dispersion and local diversification of the methane seep microbiome. *Proceedings of the National Academy of Sciences, 112*(13), 4015–4020. https://doi.org/10.1073/pnas.1421865112
+
+**Study scope / 研究范围**: Twenty-three globally distributed methane seeps compared with 54 other seafloor ecosystems.
+
+23 个全球分布的甲烷冷泉，与 54 个其他海底生态系统比较。
+
+**Design / 研究设计**: Compared microbial richness, endemism and community similarity among seeps and other seafloor habitats using standardized sequencing.
+
+用标准化测序比较冷泉与其他海底生境的微生物丰富度、特有性与群落相似性。
+
+**Finding / 发现**: Methane seeps harboured microbial communities with moderate species richness but high endemism, yet all seeps shared a core community of few species-level taxa that are globally distributed but locally selected. Environmental controls, foremost seafloor temperature and electron-acceptor availability, were key factors associated with diversification of the global seep microbiome.
+
+甲烷冷泉的微生物群落物种丰富度中等但特有性高；然而所有冷泉共享一个由少数物种级类群组成的核心群落，这些类群全球分布但被局地选择。 环境控制，首先是海底温度与电子受体可用性，是与全球冷泉微生物组多样化相关的关键因子。
+
+**Citation limits / 引用边界**: The survey is amplicon-based and the seep set is 23 sites, so rare local taxa and activity are incompletely resolved.
+
+该调查基于扩增子，冷泉集合为 23 个站点，因此稀有局地类群与活性解析不完整。
+
+**Discussion use / 讨论用途**: Cite for methane seeps as island-like habitats with a shared core community that is locally selected, and for temperature and electron acceptors as key diversification factors.
+
+可引用于甲烷冷泉作为岛屿状生境、共享被局地选择的核心群落，以及温度与电子受体作为关键多样化因子。
+
+Sampling time / 采样时间：A compiled global survey; the inspected passages do not give a single sampling year. 汇编的全球调查；所核查段落未给出单一采样年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Conclusion.
+
+结论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4386351/) · `src:fl-global-seep-microbiome-dispersion` · Regional comparison / 区域比较
+
 ## Role of tectonic stress in seepage evolution along the gas hydrate‐charged Vestnesa Ridge, Fram Strait
 
 构造应力与 Vestnesa 海脊水合物渗漏演化
@@ -7109,6 +7325,42 @@ Evidence locator / 证据位置：Crossref abstract: congruent host–symbiont p
 Crossref 摘要：哈康莫斯比两种须腕动物宿主与共生菌系统发育一致。
 
 [Inspected source / 核查来源](https://doi.org/10.1111/j.1462-2920.2008.01712.x) · `src:gcs-haakon-mosby-tubeworms` · Regional comparison / 区域比较
+
+## Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea
+
+巴伦支海哈康莫斯比泥火山好氧与厌氧甲烷氧化菌的多样性与丰度
+
+Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07
+
+**Study scope / 研究范围**: Haakon Mosby Mud Volcano in the Barents Sea, including the centre, Beggiatoa mats and the tubeworm rim.
+
+巴伦支海哈康莫斯比泥火山，包括中心、贝日阿托氏菌席与管虫边缘。
+
+**Design / 研究设计**: Combined clone libraries, mcrA analysis and FISH to map aerobic and anaerobic methanotrophs across HMMV habitats.
+
+结合克隆文库、mcrA 分析与 FISH，绘制 HMMV 各生境的好氧与厌氧甲烷氧化菌。
+
+**Finding / 发现**: In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation. ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.
+
+在环绕 HMMV 中心的贝日阿托氏菌席之下的沉积物中，ANME-3 分支的甲烷氧化古菌主导厌氧甲烷氧化带。 ANME-3/脱硫球茎菌聚集体在表层以下 2—3 厘米处最高占微生物总生物量的 94% ± 2%。
+
+**Citation limits / 引用边界**: The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey.
+
+生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。
+
+**Discussion use / 讨论用途**: Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth.
+
+可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。
+
+Sampling time / 采样时间：A site survey of HMMV sediments; the inspected passages do not give a single cruise year. HMMV 沉积物站点调查；所核查段落未给出单一航次年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract.
+
+摘要。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC1907091/) · `src:fl-haakon-mosby-anme3-methane-oxidizers` · Regional comparison / 区域比较
 
 ## Oceanic Methane Biogeochemistry
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-19",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -122,13 +122,28 @@
     {
       "doi": "10.1002/ece3.5988",
       "candidate_id": "global-seep-candidate:10-1002-ece3-5988",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-vestnesa-frenulate-siboglinids",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7029078/",
+      "locator": "Results.",
+      "reason": "Cite for two Oligobrachia species at Vestnesa and for the high-Arctic range extension of O. haakonmosbiensis.",
+      "reason_zh": "可引用于 Vestnesa 存在两种 Oligobrachia，以及 O. haakonmosbiensis 分布扩展到高北极。",
+      "compartments": [
+        "interface"
+      ],
+      "topics": [
+        "symbioses",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1002/ece3.72973",
@@ -3751,13 +3766,29 @@
     {
       "doi": "10.1038/s41598-022-21184-6",
       "candidate_id": "global-seep-candidate:10-1038-s41598-022-21184-6",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-chukchi-borderland-seep-carbonates",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534989/",
+      "locator": "Results: mineralogy and stable isotopic composition.",
+      "reason": "Cite for 13C-depleted Chukchi Borderlands seep carbonates dominated by ANME-1, based on lipids and 16S sequences.",
+      "reason_zh": "可引用于楚科奇边缘地冷泉碳酸盐贫 13C，并依据脂质与 16S 序列以 ANME-1 为主。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane",
+        "community"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41598-023-28730-w",
@@ -4152,15 +4183,57 @@
       "inspected_abstract_sha256": "ec3bd7b7b84b03a5db1e7f1d6ee8373f73a3231041e67fdab5af8dfc343e5b66"
     },
     {
+      "doi": "10.1073/pnas.1421865112",
+      "candidate_id": "global-seep-candidate:10-1073-pnas-1421865112",
+      "source_id": "src:fl-global-seep-microbiome-dispersion",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386351/",
+      "locator": "Conclusion.",
+      "reason": "Cite for methane seeps as island-like habitats with a shared core community that is locally selected, and for temperature and electron acceptors as key diversification factors.",
+      "reason_zh": "可引用于甲烷冷泉作为岛屿状生境、共享被局地选择的核心群落，以及温度与电子受体作为关键多样化因子。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1073/pnas.1618926114",
       "candidate_id": "global-seep-candidate:10-1073-pnas-1618926114",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-svalbard-shallow-seep-co2-uptake",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5448205/",
+      "locator": "Results: CO2 flux and net global warming potential.",
+      "reason": "Cite for CO2 uptake over the seep field that exceeded the warming effect of dissolved methane efflux in the authors' radiative comparison.",
+      "reason_zh": "可引用于冷泉区二氧化碳吸收在作者的辐射比较中超过溶解甲烷逸出的增温效应。",
+      "compartments": [
+        "water-column"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "carbon"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1073/pnas.1619288114",
@@ -5614,13 +5687,29 @@
     {
       "doi": "10.1111/gcb.16447",
       "candidate_id": "global-seep-candidate:10-1111-gcb-16447",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-gulf-mexico-coral-seep-nutrition",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092215/",
+      "locator": "Conclusion.",
+      "reason": "Cite for species-specific nutritional benefit from Gulf of Mexico seepage, aligned with microbiome reorganization.",
+      "reason_zh": "可引用于墨西哥湾渗漏带来的物种特异营养收益，并与微生物组重组相一致。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "community",
+        "carbon"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1111/j.1462-2920.2008.01712.x",
@@ -5955,6 +6044,34 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.1128/aem.00016-07",
+      "candidate_id": "global-seep-candidate:10-1128-aem-00016-07",
+      "source_id": "src:fl-haakon-mosby-anme3-methane-oxidizers",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1907091/",
+      "locator": "Abstract.",
+      "reason": "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth.",
+      "reason_zh": "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "community",
+        "sulfur"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1128/aem.00399-18",
       "candidate_id": "global-seep-candidate:10-1128-aem-00399-18",
       "status": "awaiting_source_review",
@@ -5968,13 +6085,29 @@
     {
       "doi": "10.1128/aem.00468-22",
       "candidate_id": "global-seep-candidate:10-1128-aem-00468-22",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-us-atlantic-margin-seep-microbiome",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/",
+      "locator": "Abstract.",
+      "reason": "Cite for US Atlantic margin seep communities that match the canonical seep microbiome at class and order level but differ at sequence-variant level, especially among ANME.",
+      "reason_zh": "可引用于美国大西洋边缘冷泉群落在纲与目水平上符合典型冷泉微生物组，但在序列变异水平尤其是 ANME 上不同。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1128/aem.02109-21",

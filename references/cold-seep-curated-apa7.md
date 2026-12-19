@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-252 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 252 篇证据档案，核查材料及引用边界见各档案。
+255 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 255 篇证据档案，核查材料及引用边界见各档案。
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -318,6 +318,8 @@ Sun, X., Jia, R., Yin, R., & Yang, X. (2026). Anomalous mercury isotopic composi
 
 Sun, X., Yang, J., Zheng, M., & Zhang, X. (2021). Artificial construction of the biocoenosis of deep‐sea ecosystem via seeping methane. *Environmental Microbiology, 23*(2), 1186–1198. https://doi.org/10.1111/1462-2920.15347
 
+Sun, Y., Wang, M., Cao, L., Seim, I., Zhou, L., Chen, J., Wang, H., Zhong, Z., Chen, H., Fu, L., Li, M., Li, C., & Sun, S. (2023). MOSAiC environment-driven evolution of the deep-sea mussel *Gigantidas platifrons* bacterial endosymbiont. *Microbiome, 11*(1), Article 253. https://doi.org/10.1186/s40168-023-01695-8
+
 Sun, Y., Wang, M., Li, L., Zhou, L., Wang, X., Zheng, P., Yu, H., Li, C., & Sun, S. (2017). Molecular identification of methane monooxygenase and quantitative analysis of methanotrophic endosymbionts under laboratory maintenance inbathymodiolus platifronsfrom the South China Sea. *PeerJ, 5*, Article e3565. https://doi.org/10.7717/peerj.3565
 
 Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, *Gigantidas platifrons*. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
@@ -398,6 +400,8 @@ Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Che
 
 Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
 
+Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidence of metal-driven anaerobic oxidation of methane in the Shenhu area, the South China Sea. *International Journal of Environmental Research and Public Health, 16*(19), Article 3559. https://doi.org/10.3390/ijerph16193559
+
 Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & Ren, L. (2025). Seepage area of the cold seep exhibits strong homogeneous selection on prokaryotic community assembly and supports high depth variability of both archaeal and bacterial communities. *Microbiology Spectrum, 13*(7), Article e02722-24. https://doi.org/10.1128/spectrum.02722-24
 
 Xu, J., Zhao, R., Liu, A., Li, L., Li, S., Li, Y., Qu, M., & Di, Y. (2024). To live or die: “fine-tuning” adaptation revealed by systemic analyses in symbiotic bathymodiolin mussels from diverse deep-sea extreme ecosystems. *Science of The Total Environment, 917*, Article 170434. https://doi.org/10.1016/j.scitotenv.2024.170434
@@ -409,6 +413,8 @@ Xu, X.-D., Zhou, D.-D., Zhang, B.-Z., & Zhang, J. (2024). *Fontisubflavum oceani
 Xu, Z., Chen, J., Li, Y., Shekarriz, E., Wu, W., Chen, B., & Liu, H. (2023). High microeukaryotic diversity in the cold-seep sediment. *Microbial Ecology, 86*(3), 2003–2020. https://doi.org/10.1007/s00248-023-02212-y
 
 Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & Liu, H. (2025). Contrasting diversity patterns between microeukaryotic and prokaryotic communities in cold-seep sediments. *ISME Communications, 5*(1), Article ycaf002. https://doi.org/10.1093/ismeco/ycaf002
+
+Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu, L., Zhang, X., & Li, C. (2022). Metabolism interactions promote the overall functioning of the episymbiotic chemosynthetic community of *Shinkaia crosnieri* of cold seeps. *mSystems, 7*(4), Article e00320-22. https://doi.org/10.1128/msystems.00320-22
 
 Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-19",
   "policy": "Editorial source-review decisions persist independently of discovery; abstract review is not full-text review.",
   "reviews": [
     {
@@ -3517,6 +3517,32 @@
       "inspected_abstract_sha256": null
     },
     {
+      "doi": "10.1128/msystems.00320-22",
+      "candidate_id": "seep-candidate:10-1128-msystems-00320-22",
+      "source_id": "src:fl-site-f-shinkaia-episymbiont-interactions",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9426478/",
+      "locator": "Abstract.",
+      "reason": "Cite for Methylococcales and Thiotrichales dominance on Site F Shinkaia setae and for proposed metabolite sharing among those episymbionts.",
+      "reason_zh": "可引用于 F 站位潜铠虾刚毛上甲烷氧化菌目与辫硫菌目占优势，以及这些外共生菌之间拟议的代谢物共享。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane",
+        "sulfur"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1128/msystems.00703-21",
       "candidate_id": "seep-candidate:10-1128-msystems-00703-21",
       "status": "curated",
@@ -3951,6 +3977,32 @@
       "support_status": "supported_after_narrowing",
       "reason": "Reviewed source profile retained from the initial SCS release.",
       "reason_zh": "保留南海冷泉首版中已核查的证据档案。"
+    },
+    {
+      "doi": "10.1186/s40168-023-01695-8",
+      "candidate_id": "seep-candidate:10-1186-s40168-023-01695-8",
+      "source_id": "src:fl-formosa-ridge-gigantidas-symbiont-evolution",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10652631/",
+      "locator": "Results and Discussion.",
+      "reason": "Cite for three habitat-linked symbiont clades, with the seep clade distinct from two vent clades, and for conserved core symbiosis genes.",
+      "reason_zh": "可引用于三个与生境相关的共生菌分支（冷泉分支不同于两个热液分支），以及保守的核心共生基因。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "genomes"
+      ],
+      "sites": [
+        "site-f",
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1186/s40168-023-01723-7",
@@ -5164,6 +5216,32 @@
       ],
       "sites": [
         "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
+      "doi": "10.3390/ijerph16193559",
+      "candidate_id": "seep-candidate:10-3390-ijerph16193559",
+      "source_id": "src:fl-shenhu-metal-driven-aom-geochemistry",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6801726/",
+      "locator": "Abstract and Results.",
+      "reason": "Cite for a modern SMTZ near 19–25 mbsf at SH3 and for the authors' two-stage interpretation of sulfate-driven then metal-driven AOM.",
+      "reason_zh": "可引用于 SH3 站现代硫酸盐—甲烷转换带位于约 19—25 mbsf，以及作者关于先硫酸盐驱动、后金属驱动 AOM 的两阶段解释。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry",
+        "sulfur"
+      ],
+      "sites": [
+        "shenhu"
       ],
       "next_action": "Use the located findings within the stated study scope."
     },

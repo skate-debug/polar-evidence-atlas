@@ -7216,6 +7216,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36801578) · `src:scs-haima-sulfur-dom`
 
+## Mosaic environment-driven evolution of the deep-sea mussel Gigantidas platifrons bacterial endosymbiont
+
+深海贻贝 Gigantidas platifrons 细菌内共生菌的镶嵌式环境驱动演化
+
+Sun, Y., Wang, M., Cao, L., Seim, I., Zhou, L., Chen, J., Wang, H., Zhong, Z., Chen, H., Fu, L., Li, M., Li, C., & Sun, S. (2023). MOSAiC environment-driven evolution of the deep-sea mussel *Gigantidas platifrons* bacterial endosymbiont. *Microbiome, 11*(1), Article 253. https://doi.org/10.1186/s40168-023-01695-8
+
+**Design / 研究设计**: Assembled endosymbiont genomes that resolve within-species variation, compared seep and vent clades, and analysed mobile genetic elements.
+
+组装可分辨种内变异的内共生菌基因组，比较冷泉与热液分支，并分析可移动遗传元件。
+
+**Sampling scope / 采样范围**: Gigantidas platifrons from Formosa Ridge in the South China Sea and from Iheya North and Daiyon-Yonaguni knolls in the Okinawa Trough.
+
+南海福尔摩沙海脊以及冲绳海槽伊平屋北海丘与第四与那国海丘的 Gigantidas platifrons。
+
+**Time / 时间**: A comparative sampling study; 22 individuals were Illumina-sequenced (11 from Formosa Ridge).
+
+比较采样研究；22 个个体做了 Illumina 测序（其中福尔摩沙海脊 11 个）。
+
+**Methods / 方法**: Shotgun metagenomics; Genome-resolved metagenomic analysis; Phylogenetic analysis
+
+鸟枪法宏基因组测序；基因组解析宏基因组分析；系统发育分析
+
+**Measured or derived / 测量或推导指标**: Genome phylogeny of seep and vent endosymbionts.; Pangenome and evolutionary-rate analyses.
+
+冷泉与热液内共生菌的基因组系统发育。；泛基因组与演化速率分析。
+
+**Findings / 发现**: Phylogenetic analysis separated the symbiont assemblies into three environment-linked clades: two vent-type clades and one seep-type clade from Formosa Ridge mussels. Core genes essential for central metabolism and symbiosis were conserved across all clades, whereas clade-specific genes linked to heavy-metal resistance, pH homeostasis and nitrate utilization showed accelerated evolution.
+
+系统发育分析把共生菌组装分成三个与环境相关的分支：两个热液型分支，以及来自福尔摩沙海脊贻贝的一个冷泉型分支。 核心代谢与共生所必需的核心基因在所有分支中保守；与重金属抗性、pH 稳态和硝酸盐利用相关的分支特异基因则显示加速演化。
+
+**Citation limits / 引用边界**: The comparison is one seep versus two Okinawa vents, and some adaptive functions are genomic potential rather than measured rates.
+
+比较是一个冷泉对两个冲绳热液；部分适应功能是基因组潜力，而不是实测速率。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results and Discussion.
+
+结果与讨论。
+
+Evidence locator / 证据位置：Abstract.
+
+摘要。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10652631/) · `src:fl-formosa-ridge-gigantidas-symbiont-evolution`
+
 ## Nitrogen and sulfur cycling driven by Campylobacterota in the sediment–water interface of deep-sea cold seep: a case in the South China Sea
 
 弯曲菌门参与深海冷泉沉积物–水界面的氮硫循环：南海案例
@@ -8245,6 +8291,52 @@ Evidence locator / 证据位置：Results §3.1, Dissolved Species of Pore Water
 结果第 3.1 节：孔隙水溶解组分，图 2；讨论第 4.1 节。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.858860/full) · `src:fl-haima-porewater-magnesium-isotope-profiles`
+
+## Metabolism Interactions Promote the Overall Functioning of the Episymbiotic Chemosynthetic Community of Shinkaia crosnieri of Cold Seeps
+
+冷泉潜铠虾外共生化学合成群落的代谢互作促进整体功能
+
+Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu, L., Zhang, X., & Li, C. (2022). Metabolism interactions promote the overall functioning of the episymbiotic chemosynthetic community of *Shinkaia crosnieri* of cold seeps. *mSystems, 7*(4), Article e00320-22. https://doi.org/10.1128/msystems.00320-22
+
+**Design / 研究设计**: Reconstructed episymbiont MAGs, profiled transcripts, imaged sulfur with Raman microscopy, and ran an in situ hypoxic incubation.
+
+重建外共生菌 MAG，分析转录本，用拉曼显微镜观察硫，并进行原位低氧培养。
+
+**Sampling scope / 采样范围**: Shinkaia crosnieri from the F-site cold seep, South China Sea.
+
+南海 F 站位冷泉的潜铠虾 Shinkaia crosnieri。
+
+**Time / 时间**: A seep sampling and in situ incubation study; the inspected passages do not give a cruise year.
+
+冷泉采样与原位培养研究；所核查段落未给出航次年。
+
+**Methods / 方法**: Shotgun metagenomics; Metatranscriptomics; Fluorescence in situ hybridization (FISH)
+
+鸟枪法宏基因组测序；宏转录组学；荧光原位杂交（FISH）
+
+**Measured or derived / 测量或推导指标**: Metagenomic community composition of setal biofilms.; MAG annotation and metatranscriptomes.
+
+刚毛生物膜的宏基因组群落组成。；MAG 注释与宏转录组。
+
+**Findings / 发现**: Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales. Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales.
+
+潜铠虾刚毛上的外共生群落以甲烷氧化菌目与辫硫菌目为主，其次为弯曲菌目、亚硝化球菌目、黄杆菌目与噬几丁质菌目。 辫硫菌目基因组携带 hao；作者将其解释为可能解毒甲烷氧化菌目产生的副产物羟胺。
+
+**Citation limits / 引用边界**: Many interactions are inferred from complementary genes and transcripts; the in situ incubation is described as a partial test of the hypothesis.
+
+许多互作是由互补基因与转录本推断的；原位培养被描述为对该假说的部分检验。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract.
+
+摘要。
+
+Evidence locator / 证据位置：Conclusions.
+
+结论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9426478/) · `src:fl-site-f-shinkaia-episymbiont-interactions`
 
 ## Metagenome sequencing and 768 microbial genomes from cold seep in South China Sea
 
@@ -10259,6 +10351,52 @@ Evidence locator / 证据位置：Section 2.2; Results §3.3, Figure 4 and Appen
 第 2.2 节；结果第 3.3 节、图 4 及附录 A 表 A1；解释见第 4.1 节。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6650871/) · `src:fl-jiulong-sulfur-mineral-core`
+
+## Geochemical Evidence of Metal-Driven Anaerobic Oxidation of Methane in the Shenhu Area, the South China Sea
+
+南海神狐海域金属驱动甲烷厌氧氧化的地球化学证据
+
+Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidence of metal-driven anaerobic oxidation of methane in the Shenhu area, the South China Sea. *International Journal of Environmental Research and Public Health, 16*(19), Article 3559. https://doi.org/10.3390/ijerph16193559
+
+**Design / 研究设计**: Measured porewater sulfate and methane, sediment δ34S, Fe, Mn, magnetic susceptibility and carbonate mineralogy down-core.
+
+沿岩芯测量孔隙水硫酸盐与甲烷、沉积物 δ34S、铁、锰、磁化率和碳酸盐矿物。
+
+**Sampling scope / 采样范围**: Core SH3 from the Shenhu area of the northern South China Sea, sampled from 0 to 25 m below seafloor.
+
+南海北部神狐海域 SH3 岩芯，采样深度为海底以下 0—25 米。
+
+**Time / 时间**: Core recovered in 2007 by the Guangzhou Marine Geological Survey.
+
+广州海洋地质调查局 2007 年获取的岩芯。
+
+**Methods / 方法**: Porewater and water geochemistry
+
+孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: Porewater sulfate and methane profiles plus sulfur isotopes and element ratios.; Carbonate mineralogy compared between modern and paleo SMTZ intervals.
+
+孔隙水硫酸盐与甲烷剖面，加上硫同位素与元素比值。；现代与古转换带层段的碳酸盐矿物比较。
+
+**Findings / 发现**: At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf. Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage.
+
+在 SH3 站，0—6 mbsf 被解释为以有机碎屑硫酸盐还原为主，7—15 mbsf 为古硫酸盐—甲烷转换带，现代转换带主要位于 19—25 mbsf。 现代转换带碳酸盐主要为低镁方解石与文石，古转换带碳酸盐主要为高镁矿物；作者把后期高镁矿物解释为金属驱动 AOM 阶段的产物。
+
+**Citation limits / 引用边界**: The metal-AOM pathway is inferred from sediment geochemistry and mineralogy, not from measured metal-AOM rates, and the paper is a single core.
+
+金属驱动 AOM 途径是由沉积地球化学与矿物学推断的，并非实测金属 AOM 速率；本文仅为单根岩芯。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results.
+
+摘要与结果。
+
+Evidence locator / 证据位置：Conclusions.
+
+结论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6801726/) · `src:fl-shenhu-metal-driven-aom-geochemistry`
 
 ## Geochemical Significance of Biomarkers in the Methane Hydrate-Bearing Sediments from the Shenhu Area, the South China Sea
 

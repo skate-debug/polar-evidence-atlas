@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-11-26–2026-11-26. 532 active DOI records; 210 persistent curated comparisons; 22 archived records.
+Window: 2016-12-19–2026-12-19. 532 active DOI records; 217 persistent curated comparisons; 24 archived records.
 
-Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 126 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，126 篇已核查相关全文段落。
+Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 133 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，133 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 277 |
-| curated | 190 |
+| awaiting_source_review | 272 |
+| curated | 195 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -349,12 +349,8 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems.](https://doi.org/10.3389/fmicb.2022.1029564) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Capacity of deep-sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization.](https://doi.org/10.1111/gcb.16447) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Subsurface structures of the Tuaheni Landslide Complex at the upper slope of the northern Hikurangi margin, New Zealand, revealed by seismic attribute analysis](https://doi.org/10.21203/rs.3.rs-2045866/v1) (2022; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
-- [Metalloenzyme signatures in authigenic carbonates from the Chukchi Borderlands in the western Arctic Ocean.](https://doi.org/10.1038/s41598-022-21184-6) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Cultivation of previously uncultured microorganisms with a continuous-flow down-flow hanging sponge (DHS) bioreactor, using a syntrophic archaeon culture obtained from deep marine sediment as a case study.](https://doi.org/10.1038/s41596-022-00735-1) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Methane seepage intensity distinguish microbial communities in sediments at the Mid-Okinawa Trough.](https://doi.org/10.1016/j.scitotenv.2022.158213) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -376,8 +372,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Worm on worm: Two rare genera of Calamyzinae (Annelida, Chrysopetalidae), with a description of new species.](https://doi.org/10.1016/j.parint.2022.102619) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Deep-Sea Natural Products from Extreme Environments: Cold Seeps and Hydrothermal Vents.](https://doi.org/10.3390/md20060404) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Cold Seeps on the Passive Northern U.S. Atlantic Margin Host Globally Representative Members of the Seep Microbiome with Locally Dominant Strains of Archaea.](https://doi.org/10.1128/aem.00468-22) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep.](https://doi.org/10.1128/aem.02109-21) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -541,8 +535,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Enigmaticolus inflatus sp. nov., a new buccinid species from a methane seep area in the South China Sea (Gastropoda: Neogastropoda).](https://doi.org/10.11646/zootaxa.4728.3.8) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution.](https://doi.org/10.1002/ece3.5988) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [A new neolepadid cirripede from a Pleistocene cold seep, Krishna-Godavari Basin, offshore India](https://doi.org/10.4202/app.00705.2019) (2020; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Sequestration of Methane by Symbiotic Deep-Sea Annelids: Ancient and Future Implications of Redefining the Seep Influence](https://doi.org/10.1101/2019.12.23.887653) (2019; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
@@ -674,8 +666,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Geographical structure of endosymbiotic bacteria hosted by Bathymodiolus mussels at eastern Pacific hydrothermal vents.](https://doi.org/10.1186/s12862-017-0966-3) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Polycyclic aromatic hydrocarbons in ocean sediments from the North Pacific to the Arctic Ocean.](https://doi.org/10.1016/j.envpol.2017.04.087) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Enhanced CO2 uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane.](https://doi.org/10.1073/pnas.1618926114) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Diagenetic alteration of benthic foraminifera from a methane seep site on Vestnesa Ridge (NW Svalbard)](https://doi.org/10.1016/j.dsr.2017.03.001) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -826,8 +816,10 @@ Older source profiles and decisions remain available after their discovery recor
 - [Water column methanotrophy controlled by a rapid oceanographic switch](https://doi.org/10.1038/ngeo2420): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Integrated analysis of bacterial and microeukaryotic communities from differentially active mud volcanoes in the Gulf of Cadiz.](https://doi.org/10.1038/srep35272): Outside the current rolling discovery window; evidence and reviews remain available.
 - [Multiple archaeal groups mediate methane oxidation in anoxic cold seep sediments](https://doi.org/10.1073/pnas.072210299): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Global dispersion and local diversification of the methane seep microbiome](https://doi.org/10.1073/pnas.1421865112): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic Cold Seep (Haakon Mosby Mud Volcano, Barents Sea)](https://doi.org/10.1111/j.1462-2920.2008.01712.x): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Temporal Constraints on Hydrate-Controlled Methane Seepage off Svalbard](https://doi.org/10.1126/science.1246298): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea](https://doi.org/10.1128/aem.00016-07): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Comparative Analysis of Methane-Oxidizing Archaea and Sulfate-Reducing Bacteria in Anoxic Marine Sediments](https://doi.org/10.1128/aem.67.4.1922-1934.2001): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Diversity and Distribution of Methanotrophic Archaea at Cold Seeps](https://doi.org/10.1128/aem.71.1.467-479.2005): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Anaerobic Oxidation of Methane: Progress with an Unknown Process](https://doi.org/10.1146/annurev.micro.61.080706.093130): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
