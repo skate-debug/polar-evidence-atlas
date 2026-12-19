@@ -62019,6 +62019,154 @@
       "URL": "https://doi.org/10.3390/molecules28176220",
       "relation": {}
     },
+    "10.3390/molecules31030547": {
+      "publisher": "MDPI AG",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                4
+              ]
+            ],
+            "date-time": "2026-02-04T00:00:00Z",
+            "timestamp": 1770163200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/molecules31030547",
+      "type": "journal-article",
+      "page": "547",
+      "title": [
+        "Genome-Driven Discovery of Anti-MDR Bacterial Heptapeptides from a Cold-Seep-Derived Bacillus Strain"
+      ],
+      "volume": "31",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9662-3664",
+          "authenticated-orcid": false,
+          "given": "Hongcheng",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Marine Drugs, Ministry of Education of China, School of Medicine and Pharmacy, Ocean University of China, Qingdao 266003, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yongmeng",
+          "family": "Cheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Marine Drugs, Ministry of Education of China, School of Medicine and Pharmacy, Ocean University of China, Qingdao 266003, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Kaishuai",
+          "family": "Xing",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Marine Drugs, Ministry of Education of China, School of Medicine and Pharmacy, Ocean University of China, Qingdao 266003, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1598-3217",
+          "authenticated-orcid": false,
+          "given": "Wenli",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Marine Drugs, Ministry of Education of China, School of Medicine and Pharmacy, Ocean University of China, Qingdao 266003, China"
+            },
+            {
+              "name": "Laboratory for Marine Drugs and Bioproducts, Qingdao Marine Science and Technology Center, Qingdao 266237, China"
+            },
+            {
+              "name": "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, College of Chemistry & Pharmacy, Northwest A&F University, Yangling 712100, China"
+            },
+            {
+              "name": "Shaanxi Key Laboratory of Natural Products & Chemical Biology, College of Chemistry & Pharmacy, Northwest A&F University, Yangling 712100, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Fei",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Marine Drugs, Ministry of Education of China, School of Medicine and Pharmacy, Ocean University of China, Qingdao 266003, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            4
+          ]
+        ]
+      },
+      "container-title": [
+        "Molecules"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            4
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3390/molecules31030547",
+      "relation": {}
+    },
     "10.3390/s22041351": {
       "publisher": "MDPI AG",
       "issue": "4",
@@ -64089,45 +64237,40 @@
       "metadata_verification_basis": "Publisher article page inspected"
     },
     "10.6620/zs.2024.63-41": {
-      "DOI": "10.6620/ZS.2024.63-41",
-      "title": "A new species of Natsushima (Annelida: Chrysopetalidae) living in the mantle cavity of a deep-sea solemyid clam",
+      "volume": "無",
+      "issue": "63",
+      "container-title": "Zoological Studies",
       "author": [
         {
-          "family": "Hui",
-          "given": "Fan"
+          "literal": "Fan Hui"
         },
         {
-          "family": "Lin",
-          "given": "Yi-Tao"
+          "literal": "Yi-Tao Lin"
         },
         {
-          "family": "Perez",
-          "given": "Maeva"
+          "literal": "Maeva Perez"
         },
         {
-          "family": "Qiu",
-          "given": "Jian-Wen"
+          "literal": "Jian-Wen Qiu"
         },
         {
-          "family": "Sun",
-          "given": "Yanan"
+          "literal": "Yanan Sun"
         }
       ],
-      "container-title": "Zoological Studies",
-      "volume": "63",
-      "article-number": "41",
+      "language": "en",
+      "type": "journal-article",
+      "title": "A New Species of Natsushima (Annelida: Chrysopetalidae) Living in the Mantle Cavity of a Deep-Sea Solemyid Clam",
       "issued": {
         "date-parts": [
           [
-            2024,
-            12,
-            5
+            "2024",
+            "1",
+            "1"
           ]
         ]
       },
-      "type": "journal-article",
-      "metadata_verification_url": "https://zoolstud.sinica.edu.tw/Journals/63/63-41.pdf",
-      "metadata_verification_basis": "Publisher PDF first page inspected"
+      "URL": "",
+      "DOI": "10.6620/zs.2024.63-41"
     },
     "10.7717/peerj.3565": {
       "publisher": "PeerJ",

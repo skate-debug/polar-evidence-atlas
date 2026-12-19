@@ -30642,6 +30642,212 @@
       "URL": "https://doi.org/10.1038/35036572",
       "relation": {}
     },
+    "10.1038/ismej.2013.18": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "8",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2013,
+                2,
+                28
+              ]
+            ],
+            "date-time": "2013-02-28T00:00:00Z",
+            "timestamp": 1362009600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2013,
+            8,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1038/ismej.2013.18",
+      "type": "journal-article",
+      "page": "1595-1608",
+      "title": [
+        "Archaeal and anaerobic methane oxidizer communities in the Sonora Margin cold seeps, Guaymas Basin (Gulf of California)"
+      ],
+      "volume": "7",
+      "author": [
+        {
+          "given": "Adrien",
+          "family": "Vigneron",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            },
+            {
+              "name": "Laboratoire de Microbiologie des Environnements Extrêmes, IUEM UMR6197, Université de Bretagne Occidentale , Plouzané, France"
+            },
+            {
+              "name": "CNRS, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Perrine",
+          "family": "Cruaud",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            },
+            {
+              "name": "Laboratoire de Microbiologie des Environnements Extrêmes, IUEM UMR6197, Université de Bretagne Occidentale , Plouzané, France"
+            },
+            {
+              "name": "CNRS, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Patricia",
+          "family": "Pignet",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jean-Claude",
+          "family": "Caprais",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "IFREMER, Laboratoire Environnements Profonds, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marie-Anne",
+          "family": "Cambon-Bonavita",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            },
+            {
+              "name": "Laboratoire de Microbiologie des Environnements Extrêmes, IUEM UMR6197, Université de Bretagne Occidentale , Plouzané, France"
+            },
+            {
+              "name": "CNRS, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Anne",
+          "family": "Godfroy",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            },
+            {
+              "name": "Laboratoire de Microbiologie des Environnements Extrêmes, IUEM UMR6197, Université de Bretagne Occidentale , Plouzané, France"
+            },
+            {
+              "name": "CNRS, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Laurent",
+          "family": "Toffin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "DEEP/LM2E, IFREMER, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            },
+            {
+              "name": "Laboratoire de Microbiologie des Environnements Extrêmes, IUEM UMR6197, Université de Bretagne Occidentale , Plouzané, France"
+            },
+            {
+              "name": "CNRS, Laboratoire de Microbiologie des Environnements Extrêmes, UMR6197, Technopôle Brest Iroise , Plouzané, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2013,
+            2,
+            28
+          ]
+        ]
+      },
+      "container-title": [
+        "The ISME Journal"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            2,
+            28
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1038/ismej.2013.18",
+      "relation": {}
+    },
     "10.1038/nature05227": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "7113",
@@ -43508,6 +43714,132 @@
         ]
       },
       "URL": "https://doi.org/10.1039/d1em00505g",
+      "relation": {}
+    },
+    "10.1073/pnas.0401188101": {
+      "publisher": "National Academy of Sciences",
+      "issue": "30",
+      "published-print": {
+        "date-parts": [
+          [
+            2004,
+            7,
+            27
+          ]
+        ]
+      },
+      "DOI": "10.1073/pnas.0401188101",
+      "type": "journal-article",
+      "page": "11111-11116",
+      "title": [
+        "Membrane lipid patterns typify distinct anaerobic methanotrophic consortia"
+      ],
+      "volume": "101",
+      "author": [
+        {
+          "given": "Martin",
+          "family": "Blumenberg",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Biogeochemistry and Marine Chemistry, University of Hamburg, Bundesstrasse 55, 20146 Hamburg, Germany; and Geowissenschaftliches Zentrum, University of Göttingen, Goldschmidtstrasse 3, 37077 Göttingen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Richard",
+          "family": "Seifert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Biogeochemistry and Marine Chemistry, University of Hamburg, Bundesstrasse 55, 20146 Hamburg, Germany; and Geowissenschaftliches Zentrum, University of Göttingen, Goldschmidtstrasse 3, 37077 Göttingen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Joachim",
+          "family": "Reitner",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Biogeochemistry and Marine Chemistry, University of Hamburg, Bundesstrasse 55, 20146 Hamburg, Germany; and Geowissenschaftliches Zentrum, University of Göttingen, Goldschmidtstrasse 3, 37077 Göttingen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas",
+          "family": "Pape",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Biogeochemistry and Marine Chemistry, University of Hamburg, Bundesstrasse 55, 20146 Hamburg, Germany; and Geowissenschaftliches Zentrum, University of Göttingen, Goldschmidtstrasse 3, 37077 Göttingen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Walter",
+          "family": "Michaelis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Biogeochemistry and Marine Chemistry, University of Hamburg, Bundesstrasse 55, 20146 Hamburg, Germany; and Geowissenschaftliches Zentrum, University of Göttingen, Goldschmidtstrasse 3, 37077 Göttingen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2004,
+            7,
+            16
+          ]
+        ]
+      },
+      "container-title": [
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2004,
+            7,
+            16
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1073/pnas.0401188101",
       "relation": {}
     },
     "10.1073/pnas.072210299": {
@@ -56800,6 +57132,122 @@
       "relation": {},
       "article-number": "e70151"
     },
+    "10.1111/1462-2920.70156": {
+      "publisher": "Wiley",
+      "issue": "7",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                24
+              ]
+            ],
+            "date-time": "2025-07-24T00:00:00Z",
+            "timestamp": 1753315200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 23,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            7
+          ]
+        ]
+      },
+      "DOI": "10.1111/1462-2920.70156",
+      "type": "journal-article",
+      "title": [
+        "Exploring Energy Conservation in Sulphate‐Dependent Anaerobic Methane‐Oxidising Consortia Through Metabolic Modelling"
+      ],
+      "volume": "27",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-5126-3924",
+          "authenticated-orcid": false,
+          "given": "Gordon",
+          "family": "Bowman",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Geobiology Group University of Oregon  Eugene Oregon USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4783-4411",
+          "authenticated-orcid": false,
+          "given": "Zena",
+          "family": "Jensvold",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geobiology Group University of Oregon  Eugene Oregon USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0808-2122",
+          "authenticated-orcid": false,
+          "given": "Qusheng",
+          "family": "Jin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Geobiology Group University of Oregon  Eugene Oregon USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            24
+          ]
+        ]
+      },
+      "container-title": [
+        "Environmental Microbiology"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1111/1462-2920.70156",
+      "relation": {},
+      "article-number": "e70156"
+    },
     "10.1111/1462-2920.70213": {
       "publisher": "Wiley",
       "issue": "12",
@@ -64683,6 +65131,139 @@
         ]
       },
       "URL": "https://doi.org/10.1128/aem.67.4.1922-1934.2001",
+      "relation": {}
+    },
+    "10.1128/aem.69.9.5483-5491.2003": {
+      "publisher": "American Society for Microbiology",
+      "issue": "9",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2003,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2003-09-01T00:00:00Z",
+            "timestamp": 1062374400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2003,
+            9
+          ]
+        ]
+      },
+      "DOI": "10.1128/aem.69.9.5483-5491.2003",
+      "type": "journal-article",
+      "page": "5483-5491",
+      "title": [
+        "Identification of Methyl Coenzyme M Reductase A (\n                    <i>mcrA</i>\n                    ) Genes Associated with Methane-Oxidizing Archaea"
+      ],
+      "volume": "69",
+      "author": [
+        {
+          "given": "Steven J.",
+          "family": "Hallam",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Monterey Bay Aquarium Research Institute, Moss Landing, California 95039-9644"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peter R.",
+          "family": "Girguis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Monterey Bay Aquarium Research Institute, Moss Landing, California 95039-9644"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christina M.",
+          "family": "Preston",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Monterey Bay Aquarium Research Institute, Moss Landing, California 95039-9644"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Paul M.",
+          "family": "Richardson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Joint Genome Institute, Walnut Creek, California 94598"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Edward F.",
+          "family": "DeLong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Monterey Bay Aquarium Research Institute, Moss Landing, California 95039-9644"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Applied and Environmental Microbiology"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2003,
+            9
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1128/aem.69.9.5483-5491.2003",
       "relation": {}
     },
     "10.1128/aem.71.1.467-479.2005": {

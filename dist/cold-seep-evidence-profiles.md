@@ -1268,6 +1268,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41330119) · `src:scs-curvularia-genome-led-metabolites`
 
+## Genome-Driven Discovery of Anti-MDR Bacterial Heptapeptides from a Cold-Seep-Derived Bacillus Strain
+
+从冷泉来源芽孢杆菌中以基因组为导向发现抗多重耐药菌的七肽
+
+Li, H., Cheng, Y., Xing, K., Li, W., & Xiao, F. (2026). Genome-driven discovery of anti-MDR bacterial heptapeptides from a cold-seep-derived Bacillus strain. *Molecules, 31*(3), Article 547. https://doi.org/10.3390/molecules31030547
+
+**Design / 研究设计**: Mined the nobilamide gene cluster, isolated heptapeptides, and tested them against multidrug-resistant Staphylococcus aureus.
+
+挖掘诺比酰胺基因簇，分离七肽，并测试其对多重耐药金黄色葡萄球菌的作用。
+
+**Sampling scope / 采样范围**: Bacillus subtilis 4-L-22 isolated from a cold seep in the South China Sea.
+
+从南海冷泉分离的枯草芽孢杆菌 4-L-22。
+
+**Time / 时间**: Laboratory genome analysis, fermentation and antibacterial assays of the isolate.
+
+对该分离株的实验室基因组分析、发酵与抗菌实验。
+
+**Methods / 方法**: Isolate genome sequencing; Natural-product structural analysis; Biochemical and bioactivity assays
+
+分离株基因组测序；天然产物结构分析；生化与生物活性实验
+
+**Measured or derived / 测量或推导指标**: Genome mining, fermentation and structure elucidation.; Antibacterial assays against the resistant strain.
+
+基因组挖掘、发酵与结构解析。；针对耐药菌株的抗菌实验。
+
+**Findings / 发现**: Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3. Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL.
+
+对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。 诺比酰胺 R3 与已知化合物 A-3302-B 以 3.25—6.5 微克/毫升的最低抑菌浓度抑制多重耐药金黄色葡萄球菌 CCARM 3090。
+
+**Citation limits / 引用边界**: The antibacterial result is a laboratory assay of purified compounds, not a field measurement of seep chemistry.
+
+抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: compound isolation.
+
+摘要与结果：化合物分离。
+
+Evidence locator / 证据位置：Abstract and Results: antibacterial activity.
+
+摘要与结果：抗菌活性。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12899971/) · `src:fl-scs-seep-bacillus-heptapeptides`
+
 ## Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis
 
 海马冷泉玻璃扇贝的基因组与外共生
@@ -5001,6 +5047,52 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40367785) · `src:scs-haima-viral-stages`
+
+## A New Species of Natsushima (Annelida: Chrysopetalidae) Living in the Mantle Cavity of a Deep-Sea Solemyid Clam
+
+生活在深海蛭螂蛤外套腔中的一个新种幽蚊鳞虫
+
+Fan Hui, Yi-Tao Lin, Maeva Perez, Jian-Wen Qiu, & Yanan Sun. (2024). A new species of Natsushima (Annelida: Chrysopetalidae) living in the mantle cavity of a deep-sea solemyid clam. *Zoological Studies, 無*(63), Article e41. https://doi.org/10.6620/zs.2024.63-41
+
+**Design / 研究设计**: Described the new species from morphology and molecular phylogeny of worms living in the mantle cavity of a solemyid clam.
+
+根据形态和分子系统发育，描述生活在蛭螂蛤外套腔中的新种。
+
+**Sampling scope / 采样范围**: Natsushima specimens collected from the Haima cold seep in the South China Sea.
+
+采自南海海马冷泉的幽蚊鳞虫标本。
+
+**Time / 时间**: Specimens collected from the Haima cold seep, which was discovered in 2017.
+
+标本采自 2017 年发现的海马冷泉。
+
+**Methods / 方法**: Phylogenetic analysis; Microscopy and cell imaging
+
+系统发育分析；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Morphological and molecular phylogenetic analysis of Haima specimens.; Comparison with previously described Natsushima species.
+
+海马标本的形态与分子系统发育分析。；与先前描述的幽蚊鳞虫物种比较。
+
+**Findings / 发现**: Natsushima nanhaiensis is described as a new species from specimens collected at the Haima cold seep, living in the mantle cavity of a deep-sea solemyid clam. The Haima record adds a South China Sea cold-seep occurrence to a genus previously known from three species living with bivalves in chemosynthetic habitats.
+
+根据采自海马冷泉的标本，描述了新种南海幽蚊鳞虫，它生活在深海蛭螂蛤的外套腔中。 海马记录为该属增加了南海冷泉的出现地点；此前该属已知有三个物种，生活在化能合成生境的双壳类中。
+
+**Citation limits / 引用边界**: The paper is a species description and does not quantify the abundance or nutritional role of the association.
+
+该文是物种描述，并不定量这种关联的丰度或营养作用。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: species description.
+
+摘要与结果：物种描述。
+
+Evidence locator / 证据位置：Introduction and Discussion.
+
+引言与讨论。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12289410/) · `src:fl-haima-natsushima-solemyid-associate`
 
 ## A new chemosymbiotic bivalve species of the genus Acharax Dall, 1908 (Bivalvia, Solemyida, Solemyidae) from the Haima cold seep of the South China Sea
 

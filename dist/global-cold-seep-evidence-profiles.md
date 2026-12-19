@@ -922,6 +922,42 @@ Evidence locator / 证据位置：Abstract; Supplementary Figure S3 caption habi
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40793-026-00968-7) · `src:gcs-anme1-diversification-mags` · Mechanistic precedent / 机制先例
 
+## Genome Mining of Deep-Sea Cold Seep-Derived Fungus Reveals a Laccase–Fasciclin System Modulating Regioselective Naphthopyranone Dimerization
+
+深海冷泉来源真菌的基因组挖掘揭示调控萘并吡喃酮区域选择性二聚化的漆酶—粘连蛋白系统
+
+Li, H., Li, Z., Sun, J., Yang, X., Xing, K., Shi, M., Xiao, F., & Li, W. (2026). Genome mining of deep-sea cold seep-derived fungus reveals a laccase–fasciclin system modulating regioselective naphthopyranone dimerization. *International Journal of Molecular Sciences, 27*(10), Article 4156. https://doi.org/10.3390/ijms27104156
+
+**Study scope / 研究范围**: Penicillium javanicum OUCF108 isolated from deep-sea cold-seep sediments; the paper does not name the seep.
+
+从深海冷泉沉积物分离的 Penicillium javanicum OUCF108；论文未给出冷泉名称。
+
+**Design / 研究设计**: Compared two naphthopyranone gene clusters and tested laccase and fasciclin genes by disruption and heterologous expression.
+
+比较两个萘并吡喃酮基因簇，并通过敲除与异源表达检验漆酶和粘连蛋白基因。
+
+**Finding / 发现**: The genome of Penicillium javanicum OUCF108, isolated from deep-sea cold-seep sediment, contains two homologous naphthopyranone biosynthetic clusters, pig1 and pig2. A laccase-fasciclin system modulates regioselective dimerization of the naphthopyranone products of those clusters.
+
+从深海冷泉沉积物分离的 Penicillium javanicum OUCF108 基因组含有两个同源的萘并吡喃酮生物合成簇 pig1 和 pig2。 漆酶—粘连蛋白系统调节这些基因簇所产萘并吡喃酮的区域选择性二聚化。
+
+**Citation limits / 引用边界**: The seep location is not named, and the chemical result is from laboratory cultures rather than in-situ sediment chemistry.
+
+冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。
+
+**Discussion use / 讨论用途**: Cite for a laccase-fasciclin system that controls regioselective naphthopyranone dimerization in a seep-derived fungus.
+
+可引用于冷泉来源真菌中控制萘并吡喃酮区域选择性二聚化的漆酶—粘连蛋白系统。
+
+Sampling time / 采样时间：Laboratory genome, transcriptomic and heterologous-expression experiments. 实验室基因组、转录组与异源表达实验。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: cluster identification.
+
+摘要与结果：基因簇鉴定。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207265/) · `src:fl-cold-seep-fungus-naphthopyranone-dimers` · Mechanistic precedent / 机制先例
+
 ## Geochemical characteristics of deep-water cold seeps influenced by offshore Arctic groundwater discharge
 
 受近海北极地下水排放影响的深水冷泉地球化学特征
@@ -2564,6 +2600,42 @@ Evidence locator / 证据位置：Methods 2.1 Sample Collection and DNA Extracti
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40005589) · `src:gcs-mediterranean-caspian-hydrocarbons` · Regional comparison / 区域比较
 
+## Exploring Energy Conservation in Sulphate‐Dependent Anaerobic Methane‐Oxidising Consortia Through Metabolic Modelling
+
+通过代谢建模探索硫酸盐依赖型厌氧甲烷氧化聚集体的能量保存
+
+Bowman, G., Jensvold, Z., & Jin, Q. (2025). Exploring energy conservation in sulphate‐dependent anaerobic methane‐oxidising consortia through metabolic modelling. *Environmental Microbiology, 27*(7), Article e70156. https://doi.org/10.1111/1462-2920.70156
+
+**Study scope / 研究范围**: A mechanistic model of ANME-sulfate-reducer consortia that mediate anaerobic methane oxidation.
+
+介导厌氧甲烷氧化的 ANME—硫酸盐还原菌聚集体的机理模型。
+
+**Design / 研究设计**: Integrated enzyme thermodynamics and kinetics to predict ATP yields and efficiencies without imposed efficiency constraints.
+
+整合酶的热力学与动力学，在不人为限定效率的情况下预测 ATP 产量与效率。
+
+**Finding / 发现**: The model predicts that ANME and sulfate-reducing bacteria synthesize ATP with similar yields, 0.23–0.24 mol ATP per mol methane or sulfate, at about 60% thermodynamic efficiency. ANME showed a higher modelled return on energy investment, 18%, than the sulfate-reducing partners, 11%, because of more efficient substrate activation.
+
+模型预测 ANME 与硫酸盐还原菌以相近产量合成 ATP，每摩尔甲烷或硫酸盐为 0.23—0.24 摩尔 ATP，热力学效率约为 60%。 由于底物活化更有效，ANME 的模型能量投资回报为 18%，高于硫酸盐还原伙伴的 11%。
+
+**Citation limits / 引用边界**: The yields are model predictions from enzyme parameters, not direct measurements in a named seep.
+
+这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。
+
+**Discussion use / 讨论用途**: Cite for modelled ATP yields and thermodynamic efficiencies of ANME and sulfate-reducing partners.
+
+可引用于 ANME 与硫酸盐还原伙伴的模型 ATP 产量和热力学效率。
+
+Sampling time / 采样时间：A modelling study without a new field sampling campaign. 一项没有新野外采样的建模研究。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: ATP yields.
+
+摘要与结果：ATP 产量。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12287890/) · `src:fl-sulfate-aom-energy-conservation-model` · Mechanistic precedent / 机制先例
+
 ## Faunal communities of Arctic deep-water methane seeps are specialised with links to hydrothermal vents
 
 北极深水甲烷冷泉的特化动物群及其与热液的联系
@@ -2667,6 +2739,42 @@ Evidence locator / 证据位置：Abstract; Methods: Sample Collection and Exper
 摘要；方法：样品采集与实验设置。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40728192) · `src:gcs-mediterranean-alkane-srb-rates` · Mechanistic precedent / 机制先例
+
+## Light and polyphosphate kinase 2 cooperatively regulate the production of zero-valent sulfur in a deep-sea bacterium
+
+光与多聚磷酸激酶 2 共同调节一种深海细菌中的零价硫生产
+
+Zhang, T., Cai, R., & Sun, C. (2025). Light and polyphosphate kinase 2 cooperatively regulate the production of zero-valent sulfur in a deep-sea bacterium. *mSystems, 10*(6), Article e00473-25. https://doi.org/10.1128/msystems.00473-25
+
+**Study scope / 研究范围**: Erythrobacter flavus 21-3 isolated from a deep-sea cold seep; the seep name is not required for the laboratory mechanism.
+
+从深海冷泉分离的 Erythrobacter flavus 21-3；实验室机理不依赖冷泉名称。
+
+**Design / 研究设计**: Tested how 940 nm light is sensed by a bacteriophytochrome and relayed through c-di-GMP to sulfur production.
+
+检验 940 纳米光如何被细菌光敏色素感知，并经环二鸟苷酸传递到硫生产。
+
+**Finding / 发现**: Infrared light at 940 nm is sensed by bacteriophytochrome BPHP-15570 in Erythrobacter flavus 21-3 and regulates production of zero-valent sulfur. Activated BPHP-15570 stimulates diguanylate cyclase DGC-0450, and the resulting c-di-GMP is bound by mPilZ-1753 to trigger the sulfur-production pathway.
+
+940 纳米红外光由 Erythrobacter flavus 21-3 中的细菌光敏色素 BPHP-15570 感知，并调节零价硫的生产。 活化的 BPHP-15570 刺激二鸟苷酸环化酶 DGC-0450，产生的环二鸟苷酸由 mPilZ-1753 结合，从而触发硫生产途径。
+
+**Citation limits / 引用边界**: The mechanism was measured in laboratory culture, and the paper does not show that 940 nm light reaches the source seep.
+
+该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。
+
+**Discussion use / 讨论用途**: Cite for infrared-light regulation of zero-valent sulfur production in a cold-seep bacterium.
+
+可引用于冷泉细菌中红外光对零价硫生产的调节。
+
+Sampling time / 采样时间：Laboratory assays of infrared-light sensing and zero-valent sulfur production. 红外光感应与零价硫生产的实验室实验。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: infrared sensing.
+
+摘要与结果：红外感应。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12172448/) · `src:fl-seep-bacterium-infrared-sulfur` · Mechanistic precedent / 机制先例
 
 ## Marine Cold Seep ANME ‐2/ SRB Consortia Produce Their Lipid Biomass From Inorganic Carbon
 
@@ -7404,6 +7512,42 @@ Evidence locator / 证据位置：Author abstract via OpenAlex: 3,000-year seepa
 
 [Inspected source / 核查来源](https://doi.org/10.1126/science.1246298) · `src:gcs-svalbard-seepage-timescale` · Regional comparison / 区域比较
 
+## Archaeal and anaerobic methane oxidizer communities in the Sonora Margin cold seeps, Guaymas Basin (Gulf of California)
+
+瓜伊马斯盆地索诺拉陆缘冷泉中的古菌与厌氧甲烷氧化菌群落
+
+Vigneron, A., Cruaud, P., Pignet, P., Caprais, J.-C., Cambon-Bonavita, M.-A., Godfroy, A., & Toffin, L. (2013). Archaeal and anaerobic methane oxidizer communities in the sonora margin cold seeps, Guaymas Basin (Gulf of California). *The ISME Journal, 7*(8), 1595–1608. https://doi.org/10.1038/ismej.2013.18
+
+**Study scope / 研究范围**: Cold seeps on the Sonora Margin transform fault in Guaymas Basin, Gulf of California.
+
+加利福尼亚湾瓜伊马斯盆地索诺拉陆缘转换断层上的冷泉。
+
+**Design / 研究设计**: Compared geochemistry and archaeal communities in sediments under two microbial mats and a surrounding macrofaunal habitat.
+
+比较两处微生物席及周围大型动物生境下方沉积物的地球化学与古菌群落。
+
+**Finding / 发现**: ANME-2c dominated the metabolically active archaeal community and was physically associated with syntrophic bacteria in sulfate-rich shallow sediment, including a novel ANME-2c Sonora lineage. ANME-1 were more prevalent in the deepest sediment samples and varied in syntrophic association depending on sulfate concentration.
+
+ANME-2c 在具有代谢活性的古菌群落中占优势，并在富硫酸盐的浅层沉积物中与互营细菌物理结合，其中包括一个新的 ANME-2c Sonora 谱系。 ANME-1 在最深的沉积物样品中更为普遍，其互营结合方式随硫酸盐浓度而变化。
+
+**Citation limits / 引用边界**: The survey covers two mats and one faunal habitat on one margin and does not represent every Guaymas seep.
+
+该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。
+
+**Discussion use / 讨论用途**: Cite for ANME-dominated, metabolically active archaeal communities in cold Sonora Margin seep sediments.
+
+可引用于索诺拉陆缘低温冷泉沉积物中以 ANME 为主、具有代谢活性的古菌群落。
+
+Sampling time / 采样时间：Explored during the BIG cruise in June 2010; in-situ temperatures were about 3 °C. 2010 年 6 月 BIG 航次调查；原位温度约 3 °C。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: ANME-2c.
+
+摘要与结果：ANME-2c。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721105/) · `src:fl-sonora-margin-cold-seep-anme` · Regional comparison / 区域比较
+
 ## Seafloor oxygen consumption fuelled by methane from cold seeps
 
 冷泉甲烷驱动的海底耗氧与不完全过滤
@@ -7713,6 +7857,78 @@ Evidence locator / 证据位置：Crossref title and subtitle; no abstract retri
 Crossref 标题与副标题；未检索到摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1201/9781420037449.ch1) · `src:gcs-seep-fauna-flow-review` · Mechanistic precedent / 机制先例
+
+## Membrane lipid patterns typify distinct anaerobic methanotrophic consortia
+
+膜脂模式区分不同的厌氧甲烷氧化聚集体
+
+Blumenberg, M., Seifert, R., Reitner, J., Pape, T., & Michaelis, W. (2004). Membrane lipid patterns typify distinct anaerobic methanotrophic consortia. *Proceedings of the National Academy of Sciences, 101*(30), 11111–11116. https://doi.org/10.1073/pnas.0401188101
+
+**Study scope / 研究范围**: AOM-driven carbonate reefs in the northwestern Black Sea at 230 m.
+
+黑海西北部水深 230 米、由厌氧甲烷氧化驱动的碳酸盐礁。
+
+**Design / 研究设计**: Compared membrane lipids and microbial composition of mats dominated by ANME-1 or ANME-2.
+
+比较以 ANME-1 或 ANME-2 为主的菌席膜脂与微生物组成。
+
+**Finding / 发现**: Communities dominated by ANME-1 archaea yielded internally cyclized tetraether lipids typical of thermophiles. Communities dominated by ANME-2 archaea yielded sn-2-hydroxyarchaeol together with crocetane and crocetenes.
+
+以 ANME-1 古菌为主的群落产生了嗜热生物典型的内部环化四醚脂质。 以 ANME-2 古菌为主的群落产生 sn-2-羟基古菌醇，并伴有藏花烷和藏花烯。
+
+**Citation limits / 引用边界**: The lipid patterns are from Black Sea reef mats and should not be treated as universal markers without local confirmation.
+
+这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。
+
+**Discussion use / 讨论用途**: Cite for lipid patterns that distinguish ANME-1- and ANME-2-dominated seep consortia.
+
+可引用于区分以 ANME-1 和 ANME-2 为主的冷泉聚集体的脂质模式。
+
+Sampling time / 采样时间：Samples collected in summer 2001. 2001 年夏季采集的样品。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: ANME-1 lipids.
+
+摘要与结果：ANME-1 脂质。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC503748/) · `src:fl-black-sea-anme-lipid-patterns` · Regional comparison / 区域比较
+
+## Identification of Methyl Coenzyme M Reductase A ( mcrA ) Genes Associated with Methane-Oxidizing Archaea
+
+与甲烷氧化古菌相关的甲基辅酶 M 还原酶 A 基因的鉴定
+
+Hallam, S. J., Girguis, P. R., Preston, C. M., Richardson, P. M., & DeLong, E. F. (2003). Identification of methyl coenzyme m reductase a ( *mcrA* ) genes associated with methane-oxidizing archaea. *Applied and Environmental Microbiology, 69*(9), 5483–5491. https://doi.org/10.1128/aem.69.9.5483-5491.2003
+
+**Study scope / 研究范围**: Methane-seep sediments from Eel River Basin and Monterey Canyon, northeast Pacific.
+
+东北太平洋伊尔河海盆与蒙特雷峡谷的甲烷渗漏沉积物。
+
+**Design / 研究设计**: Compared mcrA types from seep and non-seep sediments, enrichments and fosmid libraries with ANME groups.
+
+比较冷泉与非冷泉沉积物、富集物和 fosmid 文库中的 mcrA 类型与 ANME 类群。
+
+**Finding / 发现**: Four of five novel mcrA types recovered from seep sediments, incubations and fosmids were associated with ANME-1 or ANME-2. ANME were not detected in non-seep sediment before incubation, but methane-oxidizing archaea grew in bioreactor enrichments of both seep and non-seep sediments.
+
+从冷泉沉积物、培养物和 fosmid 中获得的五个新 mcrA 类型里，有四个与 ANME-1 或 ANME-2 相关。 培养前在非冷泉沉积物中未检出 ANME，但冷泉与非冷泉沉积物的生物反应器富集中都长出了甲烷氧化古菌。
+
+**Citation limits / 引用边界**: Assignment of some mcrA types rests on enrichment and phylogenetic congruence, not on cultured isolates of every group.
+
+部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。
+
+**Discussion use / 讨论用途**: Cite for mcrA genes associated with ANME-1 and ANME-2 in northeast Pacific seep sediments.
+
+可引用于东北太平洋冷泉沉积物中与 ANME-1 和 ANME-2 相关的 mcrA 基因。
+
+Sampling time / 采样时间：Environmental cores and laboratory incubations analyzed for mcrA. 为 mcrA 分析的环境岩芯与实验室培养物。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract and Results: mcrA assignments.
+
+摘要与结果：mcrA 归属。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC194966/) · `src:fl-eel-river-anme-mcra-genes` · Regional comparison / 区域比较
 
 ## Multiple archaeal groups mediate methane oxidation in anoxic cold seep sediments
 

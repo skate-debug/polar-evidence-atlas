@@ -6768,6 +6768,71 @@
       "last_seen_at": "2026-11-05T16:02:00+00:00"
     },
     {
+      "id": "seep-candidate:10-3390-molecules31030547",
+      "doi": "10.3390/molecules31030547",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Genome-Driven Discovery of Anti-MDR Bacterial Heptapeptides from a Cold-Seep-Derived Bacillus Strain",
+      "publication_date": "2026-02-04",
+      "publication_date_precision": "day",
+      "year": 2026,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Hongcheng Li",
+        "Yongmeng Cheng",
+        "Kaishuai Xing",
+        "Wenli Li",
+        "Fei Xiao"
+      ],
+      "author_records": [
+        {
+          "firstName": "Hongcheng",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Yongmeng",
+          "lastName": "Cheng"
+        },
+        {
+          "firstName": "Kaishuai",
+          "lastName": "Xing"
+        },
+        {
+          "firstName": "Wenli",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Fei",
+          "lastName": "Xiao"
+        }
+      ],
+      "journal": "Molecules",
+      "volume": "31",
+      "issue": "3",
+      "pages": "547",
+      "pmid": "41683524",
+      "pmcid": "PMC12899971",
+      "url": "https://doi.org/10.3390/molecules31030547",
+      "compartments": [],
+      "topics": [
+        "genomes",
+        "phosphorus",
+        "cultivation",
+        "disturbance"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T06:05:02.658995+00:00",
+      "last_seen_at": "2026-12-19T06:05:02.658995+00:00"
+    },
+    {
       "id": "seep-candidate:10-1016-j-dsr-2025-104644",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -29039,17 +29104,14 @@
       ],
       "topics": [
         "community",
-        "genomes",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
-        "geochemistry"
+        "carbon",
+        "genomes"
       ],
       "sites": [
         "regional"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -36892,16 +36954,15 @@
         "symbiosis"
       ],
       "topics": [
-        "methane",
-        "viruses",
         "symbioses",
-        "cultivation"
+        "methane",
+        "genomes"
       ],
       "sites": [
-        "regional"
+        "site-f"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
