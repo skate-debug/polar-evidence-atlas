@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:00:50.286775+00:00",
+  "generated_at": "2026-12-19T06:06:02.582136+00:00",
   "since": "2016-12-19",
   "until": "2026-12-19",
   "collection": "global-cold-seeps",
@@ -12862,6 +12862,45 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1111-1462-2920-70156",
+      "doi": "10.1111/1462-2920.70156",
+      "title": "Exploring Energy Conservation in Sulphate‐Dependent Anaerobic Methane‐Oxidising Consortia Through Metabolic Modelling",
+      "publication_date": "2025-07-01",
+      "year": 2025,
+      "authors": [
+        "Gordon Bowman",
+        "Zena Jensvold",
+        "Qusheng Jin"
+      ],
+      "journal": "Environmental Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1111/1462-2920.70156",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "40702902",
+      "pmcid": "PMC12287890",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T06:05:02.910277+00:00",
+      "last_seen_at": "2026-12-19T06:05:02.910277+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {

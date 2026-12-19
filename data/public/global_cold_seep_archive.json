@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:00:50.286775+00:00",
+  "generated_at": "2026-12-19T06:06:02.582136+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {
@@ -397,6 +397,54 @@
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
+      "id": "global-seep-candidate:10-1038-ismej-2013-18",
+      "doi": "10.1038/ismej.2013.18",
+      "title": "Archaeal and anaerobic methane oxidizer communities in the Sonora Margin cold seeps, Guaymas Basin (Gulf of California)",
+      "publication_date": "2013-02-28",
+      "year": 2013,
+      "authors": [
+        "Adrien Vigneron",
+        "Perrine Cruaud",
+        "Patricia Pignet",
+        "Jean-Claude Caprais",
+        "Marie-Anne Cambon-Bonavita",
+        "Anne Godfroy",
+        "Laurent Toffin"
+      ],
+      "journal": "The ISME Journal",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/ismej.2013.18",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC3721105",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T06:06:02.582136+00:00",
+      "last_seen_at": "2026-12-19T06:06:02.582136+00:00",
+      "archived_at": "2026-12-19T06:06:02.582136+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1038-nature05227",
       "doi": "10.1038/nature05227",
       "title": "Novel microbial communities of the Haakon Mosby mud volcano and their role as a methane sink",
@@ -726,6 +774,49 @@
       "archive_reason": "Outside the current rolling discovery window; evidence and reviews remain available"
     },
     {
+      "id": "global-seep-candidate:10-1073-pnas-0401188101",
+      "doi": "10.1073/pnas.0401188101",
+      "title": "Membrane lipid patterns typify distinct anaerobic methanotrophic consortia",
+      "publication_date": "2004-07-16",
+      "year": 2004,
+      "authors": [
+        "Martin Blumenberg",
+        "Richard Seifert",
+        "Joachim Reitner",
+        "Thomas Pape",
+        "Walter Michaelis"
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1073/pnas.0401188101",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "black-sea"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "15258285",
+      "pmcid": "PMC503748",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T06:05:02.910277+00:00",
+      "last_seen_at": "2026-12-19T06:05:02.910277+00:00",
+      "archived_at": "2026-12-19T06:05:02.910277+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1073-pnas-072210299",
       "doi": "10.1073/pnas.072210299",
       "title": "Multiple archaeal groups mediate methane oxidation in anoxic cold seep sediments",
@@ -999,6 +1090,49 @@
       "first_discovered_at": "2026-11-04T16:42:44.779167+00:00",
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1128-aem-69-9-5483-5491-2003",
+      "doi": "10.1128/aem.69.9.5483-5491.2003",
+      "title": "Identification of Methyl Coenzyme M Reductase A ( mcrA ) Genes Associated with Methane-Oxidizing Archaea",
+      "publication_date": "2003-09-01",
+      "year": 2003,
+      "authors": [
+        "Steven J. Hallam",
+        "Peter R. Girguis",
+        "Christina M. Preston",
+        "Paul M. Richardson",
+        "Edward F. DeLong"
+      ],
+      "journal": "Applied and Environmental Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1128/aem.69.9.5483-5491.2003",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes",
+        "methane",
+        "phosphorus",
+        "cultivation",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "12957937",
+      "pmcid": "PMC194966",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T06:05:02.910277+00:00",
+      "last_seen_at": "2026-12-19T06:05:02.910277+00:00",
+      "archived_at": "2026-12-19T06:05:02.910277+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {

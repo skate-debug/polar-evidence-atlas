@@ -2654,6 +2654,12 @@
       "schema:description": "Curated literature area: Arctic viruses."
     },
     {
+      "@id": "domain:cold-seeps-across-regions",
+      "@type": "pkg:Domain",
+      "rdfs:label": "Cold seeps across regions",
+      "schema:description": "Curated literature area: Cold seeps across regions."
+    },
+    {
       "@id": "domain:cold-seep-biogeochemistry",
       "@type": "pkg:Domain",
       "rdfs:label": "Cold-seep biogeochemistry",
@@ -2706,6 +2712,12 @@
       "@type": "pkg:Domain",
       "rdfs:label": "Polar eukaryotes",
       "schema:description": "Curated literature area: Polar eukaryotes."
+    },
+    {
+      "@id": "domain:south-china-sea-cold-seeps",
+      "@type": "pkg:Domain",
+      "rdfs:label": "South China Sea cold seeps",
+      "schema:description": "Curated literature area: South China Sea cold seeps."
     },
     {
       "@id": "src:piedade-2024-antarctic-viral-seascape",
@@ -10186,6 +10198,262 @@
       "schema:datePublished": 2026,
       "schema:identifier": "10.1093/femsec/fiag073",
       "schema:sameAs": "https://doi.org/10.1093/femsec/fiag073"
+    },
+    {
+      "@id": "src:fl-banks-island-thermokarst-landslides",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Extremes of summer climate trigger thousands of thermokarst landslides in a High Arctic environment",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1038/s41467-019-09314-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-019-09314-7"
+    },
+    {
+      "@id": "src:fl-arctic-permafrost-infrastructure-risk",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Degrading permafrost puts Arctic infrastructure at risk by mid-century",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-018-07557-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-07557-4"
+    },
+    {
+      "@id": "src:fl-adelie-penguin-h11n2-antarctica",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Detection of Evolutionarily Distinct Avian Influenza A Viruses in Antarctica",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1128/mbio.01098-14",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.01098-14"
+    },
+    {
+      "@id": "src:fl-barents-sea-boreal-food-web-shifts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate change alters the structure of arctic marine food webs due to poleward shifts of boreal generalists",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.1098/rspb.2015.1546",
+      "schema:sameAs": "https://doi.org/10.1098/rspb.2015.1546"
+    },
+    {
+      "@id": "src:fl-toolik-lake-seasonal-bacterioplankton",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterioplankton Community Shifts in an Arctic Lake Correlate with Seasonal Changes in Organic Matter Source",
+      "schema:datePublished": 2003,
+      "schema:identifier": "10.1128/aem.69.4.2253-2268.2003",
+      "schema:sameAs": "https://doi.org/10.1128/aem.69.4.2253-2268.2003"
+    },
+    {
+      "@id": "src:fl-john-evans-glacier-basal-microbes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial Life beneath a High Arctic Glacier",
+      "schema:datePublished": 2000,
+      "schema:identifier": "10.1128/aem.66.8.3214-3220.2000",
+      "schema:sameAs": "https://doi.org/10.1128/aem.66.8.3214-3220.2000"
+    },
+    {
+      "@id": "src:fl-arctic-freshwater-soil-inoculation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial diversity in arctic freshwaters is structured by inoculation of microbes from soils",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1038/ismej.2012.9",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2012.9"
+    },
+    {
+      "@id": "src:fl-planococcus-growth-minus-fifteen",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterial growth at −15 °C; molecular insights from the permafrost bacterium Planococcus halocryophilus Or1",
+      "schema:datePublished": 2013,
+      "schema:identifier": "10.1038/ismej.2013.8",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2013.8"
+    },
+    {
+      "@id": "src:fl-mertz-polynya-shelf-sediment-prokaryotes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biodiversity, Community Structural Shifts, and Biogeography of Prokaryotes within Antarctic Continental Shelf Sediment",
+      "schema:datePublished": 2003,
+      "schema:identifier": "10.1128/aem.69.5.2463-2483.2003",
+      "schema:sameAs": "https://doi.org/10.1128/aem.69.5.2463-2483.2003"
+    },
+    {
+      "@id": "src:fl-polar-thaumarchaea-urea-nitrification",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Role for urea in nitrification by polar marine Archaea",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1073/pnas.1201914109",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1201914109"
+    },
+    {
+      "@id": "src:fl-dry-valley-soil-comparative-survey",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Inter-Valley Soil Comparative Survey: the ecology of Dry Valley edaphic microbial communities",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1038/ismej.2011.170",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2011.170"
+    },
+    {
+      "@id": "src:fl-southern-ocean-lytic-lysogenic-infection",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Regional Variation in Lytic and Lysogenic Viral Infection in the Southern Ocean and Its Contribution to Biogeochemical Cycling",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1128/aem.01388-12",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01388-12"
+    },
+    {
+      "@id": "src:fl-ace-lake-meromictic-microbial-layers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "An integrative study of a meromictic lake ecosystem in Antarctica",
+      "schema:datePublished": 2011,
+      "schema:identifier": "10.1038/ismej.2010.185",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2010.185"
+    },
+    {
+      "@id": "src:fl-antarctic-desert-soil-metaviromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High-Level Diversity of Tailed Phages, Eukaryote-Associated Viruses, and Virophage-Like Elements in the Metaviromes of Antarctic Soils",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1128/aem.01525-14",
+      "schema:sameAs": "https://doi.org/10.1128/aem.01525-14"
+    },
+    {
+      "@id": "src:fl-arctic-phantom-midge-bunyavirids",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Discovery and Evolution of Bunyavirids in Arctic Phantom Midges and Ancient Bunyavirid-Like Sequences in Insect Genomes",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1128/jvi.00531-14",
+      "schema:sameAs": "https://doi.org/10.1128/jvi.00531-14"
+    },
+    {
+      "@id": "src:fl-antarctic-fish-antifreeze-diversification",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ancient climate change, antifreeze, and the evolutionary diversification of Antarctic fishes",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1073/pnas.1115169109",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1115169109"
+    },
+    {
+      "@id": "src:fl-southern-ocean-aragonite-tipping-point",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Southern Ocean acidification: A tipping point at 450-ppm atmospheric CO 2",
+      "schema:datePublished": 2008,
+      "schema:identifier": "10.1073/pnas.0806318105",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.0806318105"
+    },
+    {
+      "@id": "src:fl-south-shetland-amphipod-genetic-structure",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Fine‐Scale Population Genomics Reveals Genetic Differentiation in the Brooding Amphipod Cheirimedon femoratus Across the South Shetland Islands, Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1002/ece3.74336",
+      "schema:sameAs": "https://doi.org/10.1002/ece3.74336"
+    },
+    {
+      "@id": "src:fl-arctic-shelf-pcb-marine-production",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Marine primary production enhances removal of hydrophobic organic contaminants from Eurasian Arctic shelf waters",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41467-026-78857-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-026-78857-3"
+    },
+    {
+      "@id": "src:fl-lake-hazen-meltwater-metal-resistance",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Glacial meltwater is associated with gene-specific diversification of metal resistance genes in high Arctic soil microbiomes",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3389/fmicb.2026.1903619",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2026.1903619"
+    },
+    {
+      "@id": "src:fl-arctic-amplification-summer-circulation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The influence of Arctic amplification on mid-latitude summer circulation",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-018-05256-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-05256-8"
+    },
+    {
+      "@id": "src:fl-antarctic-seabird-h5n1-2024-2025",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic detection of highly pathogenic avian influenza H5N1 in Antarctic seabirds reveals connectivity with South American viral lineages",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1007/s42770-026-02076-7",
+      "schema:sameAs": "https://doi.org/10.1007/s42770-026-02076-7"
+    },
+    {
+      "@id": "src:fl-antarctic-skua-h5n1-2024-2025",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Skuas as sentinels of high pathogenicity avian influenza H5N1 on the Antarctic Peninsula in the 2024/2025 austral summer",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1099/mgen.0.001724",
+      "schema:sameAs": "https://doi.org/10.1099/mgen.0.001724"
+    },
+    {
+      "@id": "src:fl-pacific-arctic-urea-alexandrium-bloom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Urea dominates summer nitrogen uptake in the Pacific Arctic Ocean during a harmful dinoflagellate bloom",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1016/j.hal.2026.103230",
+      "schema:sameAs": "https://doi.org/10.1016/j.hal.2026.103230"
+    },
+    {
+      "@id": "src:fl-haima-natsushima-solemyid-associate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A New Species of Natsushima (Annelida: Chrysopetalidae) Living in the Mantle Cavity of a Deep-Sea Solemyid Clam",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.6620/zs.2024.63-41",
+      "schema:sameAs": "https://doi.org/10.6620/zs.2024.63-41"
+    },
+    {
+      "@id": "src:fl-scs-seep-bacillus-heptapeptides",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genome-Driven Discovery of Anti-MDR Bacterial Heptapeptides from a Cold-Seep-Derived Bacillus Strain",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/molecules31030547",
+      "schema:sameAs": "https://doi.org/10.3390/molecules31030547"
+    },
+    {
+      "@id": "src:fl-sonora-margin-cold-seep-anme",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Archaeal and anaerobic methane oxidizer communities in the Sonora Margin cold seeps, Guaymas Basin (Gulf of California)",
+      "schema:datePublished": 2013,
+      "schema:identifier": "10.1038/ismej.2013.18",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2013.18"
+    },
+    {
+      "@id": "src:fl-black-sea-anme-lipid-patterns",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Membrane lipid patterns typify distinct anaerobic methanotrophic consortia",
+      "schema:datePublished": 2004,
+      "schema:identifier": "10.1073/pnas.0401188101",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.0401188101"
+    },
+    {
+      "@id": "src:fl-eel-river-anme-mcra-genes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Identification of Methyl Coenzyme M Reductase A ( mcrA ) Genes Associated with Methane-Oxidizing Archaea",
+      "schema:datePublished": 2003,
+      "schema:identifier": "10.1128/aem.69.9.5483-5491.2003",
+      "schema:sameAs": "https://doi.org/10.1128/aem.69.9.5483-5491.2003"
+    },
+    {
+      "@id": "src:fl-sulfate-aom-energy-conservation-model",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Exploring Energy Conservation in Sulphate‐Dependent Anaerobic Methane‐Oxidising Consortia Through Metabolic Modelling",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1111/1462-2920.70156",
+      "schema:sameAs": "https://doi.org/10.1111/1462-2920.70156"
+    },
+    {
+      "@id": "src:fl-cold-seep-fungus-naphthopyranone-dimers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genome Mining of Deep-Sea Cold Seep-Derived Fungus Reveals a Laccase–Fasciclin System Modulating Regioselective Naphthopyranone Dimerization",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/ijms27104156",
+      "schema:sameAs": "https://doi.org/10.3390/ijms27104156"
+    },
+    {
+      "@id": "src:fl-seep-bacterium-infrared-sulfur",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Light and polyphosphate kinase 2 cooperatively regulate the production of zero-valent sulfur in a deep-sea bacterium",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/msystems.00473-25",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.00473-25"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -30838,6 +31106,1094 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-peary-land-halotolerant-bacterial-isolates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-banks-island-thermokarst-landslides-active-slumps-rise-sixty-fold",
+      "@type": "pkg:Claim",
+      "schema:text": "Only 63 retrogressive thaw slumps appeared active on Banks Island in 1984; more than 4,500 were initiated over the next three decades and the active count reached 4,077 in 2013.",
+      "pkg:subject": {
+        "@id": "src:fl-banks-island-thermokarst-landslides"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-banks-island-thermokarst-landslides"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-banks-island-thermokarst-landslides-most-new-slumps-in-four-summers",
+      "@type": "pkg:Claim",
+      "schema:text": "Eighty-six percent of the newly observed slumps appeared in four of the 32 mapped years: 1999, 2011, 2012 and 2013, and those years were linked to warm summer air temperatures.",
+      "pkg:subject": {
+        "@id": "src:fl-banks-island-thermokarst-landslides"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-banks-island-thermokarst-landslides"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-permafrost-infrastructure-risk-seventy-percent-infrastructure-in-thaw-zone",
+      "@type": "pkg:Claim",
+      "schema:text": "About 70% of current infrastructure in the permafrost domain lies in areas with high potential for thaw of near-surface permafrost by 2050.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-permafrost-infrastructure-risk"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-permafrost-infrastructure-risk"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-permafrost-infrastructure-risk-hydrocarbon-fields-and-settlements-exposed",
+      "@type": "pkg:Claim",
+      "schema:text": "One-third of pan-Arctic infrastructure and 45% of hydrocarbon extraction fields in the Russian Arctic are in areas where near-surface permafrost thaw is projected by mid-century.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-permafrost-infrastructure-risk"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-permafrost-infrastructure-risk"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-adelie-penguin-h11n2-antarctica-eight-of-301-penguins-influenza-positive",
+      "@type": "pkg:Claim",
+      "schema:text": "Eight of 301 Adélie penguin samples, or 2.7%, contained influenza virus RNA; six positives were adults and two were chicks.",
+      "pkg:subject": {
+        "@id": "src:fl-adelie-penguin-h11n2-antarctica"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-adelie-penguin-h11n2-antarctica"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-adelie-penguin-h11n2-antarctica-four-isolates-are-h11n2",
+      "@type": "pkg:Claim",
+      "schema:text": "Four viruses were isolated and their full genomes showed that all were H11N2 influenza A viruses, the first influenza viruses isolated from Antarctica.",
+      "pkg:subject": {
+        "@id": "src:fl-adelie-penguin-h11n2-antarctica"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-adelie-penguin-h11n2-antarctica"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-boreal-food-web-shifts-arctic-web-more-modular-less-connected",
+      "@type": "pkg:Claim",
+      "schema:text": "The Arctic Barents Sea food web was more modular and less connected than the boreal food web.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-boreal-food-web-shifts"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-boreal-food-web-shifts"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-boreal-food-web-shifts-boreal-generalists-reduce-modularity",
+      "@type": "pkg:Claim",
+      "schema:text": "Boreal fish moving poleward into the Arctic Barents Sea are highly generalist, a property that increases connectance and reduces modularity in the Arctic food web.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-boreal-food-web-shifts"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-boreal-food-web-shifts"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-toolik-lake-seasonal-bacterioplankton-spring-shift-at-four-degrees",
+      "@type": "pkg:Claim",
+      "schema:text": "A bacterioplankton community shift occurred at 4 °C beneath seasonal ice and snow and coincided with the annual peak in bacterial productivity driven by labile terrestrial DOM in snowmelt.",
+      "pkg:subject": {
+        "@id": "src:fl-toolik-lake-seasonal-bacterioplankton"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-toolik-lake-seasonal-bacterioplankton"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-toolik-lake-seasonal-bacterioplankton-summer-shift-after-terrestrial-dom",
+      "@type": "pkg:Claim",
+      "schema:text": "A second community shift occurred in early summer after the terrestrial DOM flux ended, as ice left the lake and the phytoplankton community developed.",
+      "pkg:subject": {
+        "@id": "src:fl-toolik-lake-seasonal-bacterioplankton"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-toolik-lake-seasonal-bacterioplankton"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-john-evans-glacier-basal-microbes-basal-ice-contains-diverse-metabolisms",
+      "@type": "pkg:Claim",
+      "schema:text": "Debris-rich basal ice contained aerobic chemoheterotrophs and anaerobic nitrate reducers, sulfate reducers and methanogens that could be cultured at 0.3 to 4 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-john-evans-glacier-basal-microbes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-john-evans-glacier-basal-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-john-evans-glacier-basal-microbes-acetate-respiration-at-near-freezing",
+      "@type": "pkg:Claim",
+      "schema:text": "Aerobic chemoheterotrophs produced 14CO2 from radiolabeled acetate at 0.3 °C in unfrozen basal sediment, with only a minimal organic amendment.",
+      "pkg:subject": {
+        "@id": "src:fl-john-evans-glacier-basal-microbes"
+      },
+      "pkg:predicate": "supports",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-john-evans-glacier-basal-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-freshwater-soil-inoculation-richness-declines-downslope",
+      "@type": "pkg:Claim",
+      "schema:text": "Microbial species richness was highest in soil waters and headwater streams and lowest in lake water along the Arctic tundra continuum.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-freshwater-soil-inoculation"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-freshwater-soil-inoculation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-freshwater-soil-inoculation-lake-taxa-shared-with-upslope",
+      "@type": "pkg:Claim",
+      "schema:text": "In the downstream lake, 58% of bacterial taxa and 43% of archaeal taxa were also detected in upslope communities, including most numerically dominant lake taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-freshwater-soil-inoculation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-freshwater-soil-inoculation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-planococcus-growth-minus-fifteen-growth-at-minus-fifteen",
+      "@type": "pkg:Claim",
+      "schema:text": "Planococcus halocryophilus Or1 grows and divides at −15 °C and remains metabolically active at −25 °C in frozen permafrost microcosms.",
+      "pkg:subject": {
+        "@id": "src:fl-planococcus-growth-minus-fifteen"
+      },
+      "pkg:predicate": "supports",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-planococcus-growth-minus-fifteen"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-planococcus-growth-minus-fifteen-osmolyte-genes-support-cold-growth",
+      "@type": "pkg:Claim",
+      "schema:text": "The genome and transcriptome indicate that Or1 maintains growth under cold and salt stress in part through multiple copies of osmolyte-uptake genes.",
+      "pkg:subject": {
+        "@id": "src:fl-planococcus-growth-minus-fifteen"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-planococcus-growth-minus-fifteen"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mertz-polynya-shelf-sediment-prokaryotes-sulfur-cycling-dominates-mertz-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "Phylotype groups putatively linked to cycling of oxidized and reduced sulfur compounds made up a large proportion of clones throughout the surficial Mertz Glacier Polynya sediment.",
+      "pkg:subject": {
+        "@id": "src:fl-mertz-polynya-shelf-sediment-prokaryotes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mertz-polynya-shelf-sediment-prokaryotes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mertz-polynya-shelf-sediment-prokaryotes-clone-data-match-cell-and-rrna-counts",
+      "@type": "pkg:Claim",
+      "schema:text": "About 58% of microscopically detectable cells and 45% of bacterial rRNA could be assigned to known groups including Proteobacteria and Flavobacteria, consistent with the clone libraries.",
+      "pkg:subject": {
+        "@id": "src:fl-mertz-polynya-shelf-sediment-prokaryotes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mertz-polynya-shelf-sediment-prokaryotes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-polar-thaumarchaea-urea-nitrification-polar-thaumarchaea-carry-urease",
+      "@type": "pkg:Claim",
+      "schema:text": "Most polar Thaumarchaeota had the potential to oxidize ammonia, and a large fraction also carried urease genes that enable urea to fuel nitrification.",
+      "pkg:subject": {
+        "@id": "src:fl-polar-thaumarchaea-urea-nitrification"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-polar-thaumarchaea-urea-nitrification"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-polar-thaumarchaea-urea-nitrification-urea-often-exceeds-ammonium",
+      "@type": "pkg:Claim",
+      "schema:text": "In Arctic waters, small prokaryotes incorporated carbon from urea, and urea availability was often higher than ammonium.",
+      "pkg:subject": {
+        "@id": "src:fl-polar-thaumarchaea-urea-nitrification"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-polar-thaumarchaea-urea-nitrification"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dry-valley-soil-comparative-survey-four-valley-communities-are-distinct",
+      "@type": "pkg:Claim",
+      "schema:text": "Bacterial communities from the four Dry Valleys were structurally and phylogenetically distinct and had significantly different diversity.",
+      "pkg:subject": {
+        "@id": "src:fl-dry-valley-soil-comparative-survey"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dry-valley-soil-comparative-survey"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dry-valley-soil-comparative-survey-only-two-phylotypes-in-all-valleys",
+      "@type": "pkg:Claim",
+      "schema:text": "Only 2 of 214 phylotypes were found in all four valleys, which challenges the idea that Dry Valley soils share a few cosmopolitan species.",
+      "pkg:subject": {
+        "@id": "src:fl-dry-valley-soil-comparative-survey"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dry-valley-soil-comparative-survey"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-lytic-lysogenic-infection-higher-lytic-activity-in-subantarctic",
+      "@type": "pkg:Claim",
+      "schema:text": "Higher lytic virus activity was recorded in the more productive sub-Antarctic zone than in the iron-limited waters of the Antarctic Circumpolar Current.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-lytic-lysogenic-infection"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-lytic-lysogenic-infection"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-lytic-lysogenic-infection-viral-infection-varies-by-southern-ocean-zone",
+      "@type": "pkg:Claim",
+      "schema:text": "Lytic and lysogenic infection varied among the sub-Antarctic zone, the Antarctic Circumpolar Current and an Antarctic continental sea, so viral production is not uniform across the Southern Ocean.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-lytic-lysogenic-infection"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-lytic-lysogenic-infection"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ace-lake-meromictic-microbial-layers-ace-lake-layers-host-distinct-populations",
+      "@type": "pkg:Claim",
+      "schema:text": "Ace Lake contained distinct microbial populations in successive layers, from an oxic mixolimnion through an oxycline to an anoxic monimolimnion where a methane cycle has persisted for about 3,000 years.",
+      "pkg:subject": {
+        "@id": "src:fl-ace-lake-meromictic-microbial-layers"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ace-lake-meromictic-microbial-layers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ace-lake-meromictic-microbial-layers-viruses-shape-cooperation-through-the-lake",
+      "@type": "pkg:Claim",
+      "schema:text": "The integrative analysis linked viruses and phage resistance to cooperation among community members throughout the lake, not only in the surface water.",
+      "pkg:subject": {
+        "@id": "src:fl-ace-lake-meromictic-microbial-layers"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ace-lake-meromictic-microbial-layers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-desert-soil-metaviromes-hypoliths-have-higher-virus-diversity",
+      "@type": "pkg:Claim",
+      "schema:text": "Hypolithic communities under quartz pebbles had higher virus diversity than surface soils, matching the higher bacterial diversity previously reported for those communities.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-desert-soil-metaviromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-desert-soil-metaviromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-desert-soil-metaviromes-tailed-phages-dominate-both-soils",
+      "@type": "pkg:Claim",
+      "schema:text": "Tailed phages were the largest viral component in both habitats, with the same family order Siphoviridae, Myoviridae and Podoviridae, and novel virophage-like sequences were found in open soil.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-desert-soil-metaviromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-desert-soil-metaviromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-phantom-midge-bunyavirids-two-divergent-midge-bunyaviruses",
+      "@type": "pkg:Claim",
+      "schema:text": "Kigluaik phantom virus and Nome phantom virus, from tundra-native and tundra-invading phantom midges, were approximately equally divergent from each of the five known bunyavirus genera.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-phantom-midge-bunyavirids"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-phantom-midge-bunyavirids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-phantom-midge-bunyavirids-ancient-bunyavirus-like-sequences-in-insects",
+      "@type": "pkg:Claim",
+      "schema:text": "Bunyavirus-like sequences were also found in insect genomes, indicating that related viral sequences have been incorporated into host genomes over evolutionary time.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-phantom-midge-bunyavirids"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-phantom-midge-bunyavirids"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-fish-antifreeze-diversification-afgp-origin-precedes-later-radiation",
+      "@type": "pkg:Claim",
+      "schema:text": "Major ecological diversification of Antarctic notothenioids occurred at least 10 million years after the origin of antifreeze glycoproteins, during Late Miocene cooling.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-fish-antifreeze-diversification"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-fish-antifreeze-diversification"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-fish-antifreeze-diversification-afgp-not-sole-trigger-of-radiation",
+      "@type": "pkg:Claim",
+      "schema:text": "The delay between antifreeze origin and later diversification indicates that antifreeze glycoproteins were not the sole trigger of the notothenioid adaptive radiation.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-fish-antifreeze-diversification"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-fish-antifreeze-diversification"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-aragonite-tipping-point-winter-undersaturation-near-450-ppm",
+      "@type": "pkg:Claim",
+      "schema:text": "A winter minimum in carbonate ion south of the Antarctic Polar Front, combined with anthropogenic CO2 uptake, is projected to cause aragonite undersaturation when atmospheric CO2 reaches about 450 ppm.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-aragonite-tipping-point"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-aragonite-tipping-point"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-aragonite-tipping-point-is92a-undersaturation-by-2030s",
+      "@type": "pkg:Claim",
+      "schema:text": "Under the IPCC IS92a scenario, Southern Ocean wintertime aragonite undersaturation is projected to occur by 2030 and no later than 2038.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-aragonite-tipping-point"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-aragonite-tipping-point"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-shetland-amphipod-genetic-structure-island-populations-are-genetically-differentiated",
+      "@type": "pkg:Claim",
+      "schema:text": "Populations of the brooding amphipod Cheirimedon femoratus from four South Shetland islands were genetically differentiated rather than fully homogeneous.",
+      "pkg:subject": {
+        "@id": "src:fl-south-shetland-amphipod-genetic-structure"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-shetland-amphipod-genetic-structure"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-south-shetland-amphipod-genetic-structure-brooding-limits-assumed-southern-ocean-mixing",
+      "@type": "pkg:Claim",
+      "schema:text": "The observed structure is consistent with limited dispersal of a brooding amphipod, contrary to an assumption of uniformly high connectivity across the South Shetland Islands.",
+      "pkg:subject": {
+        "@id": "src:fl-south-shetland-amphipod-genetic-structure"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-south-shetland-amphipod-genetic-structure"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-shelf-pcb-marine-production-pcb-storage-tracks-marine-organic-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Indicator PCB concentrations in surface sediments from 111 Eurasian Arctic shelf sites were coupled to the marine fraction of sediment organic carbon.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-shelf-pcb-marine-production"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-shelf-pcb-marine-production"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-shelf-pcb-marine-production-model-projects-shelf-hoc-sink",
+      "@type": "pkg:Claim",
+      "schema:text": "The ocean-ice model was used to estimate how the Arctic shelf sink for hydrophobic organic contaminants may change over the 21st century as marine production changes.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-shelf-pcb-marine-production"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-shelf-pcb-marine-production"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-hazen-meltwater-metal-resistance-chromium-and-zinc-rise-with-runoff",
+      "@type": "pkg:Claim",
+      "schema:text": "Chromium increased about 60-fold with runoff, from 0.33 μg/L at the Ruggles outflow to 19.73 μg/L at the high-runoff rivers, and zinc reached 108 μg/L in high runoff.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-hazen-meltwater-metal-resistance"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:glacier-fed-freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-hazen-meltwater-metal-resistance"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-hazen-meltwater-metal-resistance-resistance-genes-respond-by-gene",
+      "@type": "pkg:Claim",
+      "schema:text": "Metal-resistance genes, including merA, arsenic, zinc and chromium genes, showed gene-specific diversification associated with glacial meltwater rather than one uniform community response.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-hazen-meltwater-metal-resistance"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-hazen-meltwater-metal-resistance"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-amplification-summer-circulation-three-summer-hypotheses-remain-open",
+      "@type": "pkg:Claim",
+      "schema:text": "Three leading hypotheses link Arctic change to mid-latitude summer weather: weakened storm tracks, shifted jet streams and amplified quasi-stationary waves.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-amplification-summer-circulation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-amplification-summer-circulation"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-amplification-summer-circulation-arctic-feedbacks-may-favor-persistent-extremes",
+      "@type": "pkg:Claim",
+      "schema:text": "Interactions between Arctic teleconnections and other remote and regional feedbacks could favour more persistent hot-dry extremes, but those interactions are not well quantified.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-amplification-summer-circulation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-amplification-summer-circulation"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-seabird-h5n1-2024-2025-thirty-of-278-samples-influenza-positive",
+      "@type": "pkg:Claim",
+      "schema:text": "Influenza A virus was detected in 30 of 278 Antarctic seabird samples, and 8 of those samples were confirmed H5-positive.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-seabird-h5n1-2024-2025"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-seabird-h5n1-2024-2025"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-seabird-h5n1-2024-2025-ha-sequences-carry-polybasic-cleavage-site",
+      "@type": "pkg:Claim",
+      "schema:text": "Sequenced HA genes contained the polybasic cleavage-site motif REKRRKR↓GLF, and NA sequencing supported classification of the isolates as highly pathogenic H5N1.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-seabird-h5n1-2024-2025"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-seabird-h5n1-2024-2025"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-skua-h5n1-2024-2025-twelve-skua-carcasses-h5n1-positive",
+      "@type": "pkg:Claim",
+      "schema:text": "Twelve of 14 skua carcasses were positive for HPAI H5N1 in at least one sample type, while faeces from apparently healthy skuas were negative.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-skua-h5n1-2024-2025"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-skua-h5n1-2024-2025"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-skua-h5n1-2024-2025-2024-genomes-differ-from-previous-season",
+      "@type": "pkg:Claim",
+      "schema:text": "H5N1 genomes from the 2024/2025 summer were not in the same clade as genomes from 2023/2024, which the authors interpret as consistent with reintroduction to the Antarctic Peninsula.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-skua-h5n1-2024-2025"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:wildlife-host"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-skua-h5n1-2024-2025"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-arctic-urea-alexandrium-bloom-urea-is-the-main-dissolved-nitrogen",
+      "@type": "pkg:Claim",
+      "schema:text": "Urea was the most abundant form of dissolved nitrogen, at 1–7 μmol L−1, and elevated urea was associated with sea-ice meltwater.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-arctic-urea-alexandrium-bloom"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-arctic-urea-alexandrium-bloom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-arctic-urea-alexandrium-bloom-urea-uptake-exceeds-other-nitrogen",
+      "@type": "pkg:Claim",
+      "schema:text": "Bulk phytoplankton urea-nitrogen uptake was 4–18 times higher than uptake of nitrate, ammonium and dissolved free amino acids, and Alexandrium also took up urea.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-arctic-urea-alexandrium-bloom"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:surface-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-arctic-urea-alexandrium-bloom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-natsushima-solemyid-associate-new-natsushima-from-haima",
+      "@type": "pkg:Claim",
+      "schema:text": "Natsushima nanhaiensis is described as a new species from specimens collected at the Haima cold seep, living in the mantle cavity of a deep-sea solemyid clam.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-natsushima-solemyid-associate"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-natsushima-solemyid-associate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-natsushima-solemyid-associate-haima-association-extends-known-natsushima-hosts",
+      "@type": "pkg:Claim",
+      "schema:text": "The Haima record adds a South China Sea cold-seep occurrence to a genus previously known from three species living with bivalves in chemosynthetic habitats.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-natsushima-solemyid-associate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-natsushima-solemyid-associate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-bacillus-heptapeptides-two-new-heptapeptides-from-seep-bacillus",
+      "@type": "pkg:Claim",
+      "schema:text": "Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-bacillus-heptapeptides"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-bacillus-heptapeptides"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-bacillus-heptapeptides-heptapeptides-inhibit-resistant-staphylococcus",
+      "@type": "pkg:Claim",
+      "schema:text": "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-bacillus-heptapeptides"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-bacillus-heptapeptides"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sonora-margin-cold-seep-anme-anme-2c-dominates-shallow-sulfate-rich-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-2c dominated the metabolically active archaeal community and was physically associated with syntrophic bacteria in sulfate-rich shallow sediment, including a novel ANME-2c Sonora lineage.",
+      "pkg:subject": {
+        "@id": "src:fl-sonora-margin-cold-seep-anme"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sonora-margin-cold-seep-anme"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sonora-margin-cold-seep-anme-anme-1-more-prevalent-in-deepest-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-1 were more prevalent in the deepest sediment samples and varied in syntrophic association depending on sulfate concentration.",
+      "pkg:subject": {
+        "@id": "src:fl-sonora-margin-cold-seep-anme"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sonora-margin-cold-seep-anme"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-black-sea-anme-lipid-patterns-anme1-mats-yield-cyclized-tetraethers",
+      "@type": "pkg:Claim",
+      "schema:text": "Communities dominated by ANME-1 archaea yielded internally cyclized tetraether lipids typical of thermophiles.",
+      "pkg:subject": {
+        "@id": "src:fl-black-sea-anme-lipid-patterns"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-black-sea-anme-lipid-patterns"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-black-sea-anme-lipid-patterns-anme2-mats-yield-hydroxyarchaeol-and-crocetane",
+      "@type": "pkg:Claim",
+      "schema:text": "Communities dominated by ANME-2 archaea yielded sn-2-hydroxyarchaeol together with crocetane and crocetenes.",
+      "pkg:subject": {
+        "@id": "src:fl-black-sea-anme-lipid-patterns"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:benthic-microbial-mat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-black-sea-anme-lipid-patterns"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eel-river-anme-mcra-genes-four-mcra-types-linked-to-anme",
+      "@type": "pkg:Claim",
+      "schema:text": "Four of five novel mcrA types recovered from seep sediments, incubations and fosmids were associated with ANME-1 or ANME-2.",
+      "pkg:subject": {
+        "@id": "src:fl-eel-river-anme-mcra-genes"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eel-river-anme-mcra-genes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eel-river-anme-mcra-genes-nonseep-sediment-grows-anme-after-incubation",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME were not detected in non-seep sediment before incubation, but methane-oxidizing archaea grew in bioreactor enrichments of both seep and non-seep sediments.",
+      "pkg:subject": {
+        "@id": "src:fl-eel-river-anme-mcra-genes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eel-river-anme-mcra-genes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sulfate-aom-energy-conservation-model-anme-and-srb-have-similar-atp-yields",
+      "@type": "pkg:Claim",
+      "schema:text": "The model predicts that ANME and sulfate-reducing bacteria synthesize ATP with similar yields, 0.23–0.24 mol ATP per mol methane or sulfate, at about 60% thermodynamic efficiency.",
+      "pkg:subject": {
+        "@id": "src:fl-sulfate-aom-energy-conservation-model"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sulfate-aom-energy-conservation-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sulfate-aom-energy-conservation-model-anme-have-higher-energy-return",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME showed a higher modelled return on energy investment, 18%, than the sulfate-reducing partners, 11%, because of more efficient substrate activation.",
+      "pkg:subject": {
+        "@id": "src:fl-sulfate-aom-energy-conservation-model"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sulfate-aom-energy-conservation-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-fungus-naphthopyranone-dimers-two-naphthopyranone-clusters-in-seep-fungus",
+      "@type": "pkg:Claim",
+      "schema:text": "The genome of Penicillium javanicum OUCF108, isolated from deep-sea cold-seep sediment, contains two homologous naphthopyranone biosynthetic clusters, pig1 and pig2.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-fungus-naphthopyranone-dimers"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-fungus-naphthopyranone-dimers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cold-seep-fungus-naphthopyranone-dimers-laccase-fasciclin-controls-dimerization",
+      "@type": "pkg:Claim",
+      "schema:text": "A laccase-fasciclin system modulates regioselective dimerization of the naphthopyranone products of those clusters.",
+      "pkg:subject": {
+        "@id": "src:fl-cold-seep-fungus-naphthopyranone-dimers"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cold-seep-fungus-naphthopyranone-dimers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-bacterium-infrared-sulfur-infrared-light-raises-sulfur-production",
+      "@type": "pkg:Claim",
+      "schema:text": "Infrared light at 940 nm is sensed by bacteriophytochrome BPHP-15570 in Erythrobacter flavus 21-3 and regulates production of zero-valent sulfur.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-bacterium-infrared-sulfur"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-bacterium-infrared-sulfur"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-bacterium-infrared-sulfur-c-di-gmp-relays-the-light-signal",
+      "@type": "pkg:Claim",
+      "schema:text": "Activated BPHP-15570 stimulates diguanylate cyclase DGC-0450, and the resulting c-di-GMP is bound by mPilZ-1753 to trigger the sulfur-production pathway.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-bacterium-infrared-sulfur"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-bacterium-infrared-sulfur"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

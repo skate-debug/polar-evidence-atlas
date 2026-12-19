@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-257 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 257 篇证据档案，核查材料及引用边界见各档案。
+259 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 259 篇证据档案，核查材料及引用边界见各档案。
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -126,6 +126,8 @@ Huang, Y., Feng, J., Wu, Q., Zhou, Y., Zhang, S., Tian, B., & Miao, Y. (2026). D
 
 Huang, Y., Feng, J.-C., Kong, J., Sun, L., Zhang, M., Huang, Y., Tang, L., Zhang, S., & Yang, Z. (2023). Community assemblages and species coexistence of prokaryotes controlled by local environmental heterogeneity in a cold seep water column. *Science of The Total Environment, 868*, Article 161725. https://doi.org/10.1016/j.scitotenv.2023.161725
 
+Hui, F., Lin, Y.-T., Perez, M., Qiu, J.-W., & Sun, Y. (2024). A new species of Natsushima (Annelida: Chrysopetalidae) living in the mantle cavity of a deep-sea solemyid clam. *Zoological Studies, 63*, Article 41. https://doi.org/10.6620/zs.2024.63-41
+
 Iqbal, S., Xu, Y., Ni, L., Dang, H., Luan, X., & Zhang, D. (2026). Biogeographic patterns and metabolic potential of chemoautotrophic communities in cold seep sediments across subarctic to tropical regions. *Marine Environmental Research, 222*, Article 108410. https://doi.org/10.1016/j.marenvres.2026.108410
 
 Ji, C., Tian, Z., Jia, Y., Chen, T., Su, P., & Yuan, S. (2026). In situ observations reveal that internal solitary waves promote methane release from the seabed on the northern slope of the South China Sea. *Journal of Marine Science and Engineering, 14*(20), Article 1914. https://doi.org/10.3390/jmse14201914
@@ -169,6 +171,8 @@ Li, C., Cheng, J., Liu, R., Huang, X., Zhou, L., Zhang, G., Zhu, T., Li, D., & C
 Li, C., Ma, M., Wang, R., Zhang, H., Liu, Y., Chang, L., Liang, J., Chen, F., & Bao, B. (2026). Continuous characterization of water-column velocity in cold seep plumes using pre-stack allied elastic impedance inversion. *Journal of Marine Science and Engineering, 14*(18), Article 1699. https://doi.org/10.3390/jmse14181699
 
 Li, C.-P., Shi, Z.-Z., Fang, S.-T., Song, Y.-P., & Ji, N.-Y. (2023). Lipids and terpenoids from the deep-sea fungus *Trichoderma lixii* R22 and their antagonism against two wheat pathogens. *Molecules, 28*(17), Article 6220. https://doi.org/10.3390/molecules28176220
+
+Li, H., Cheng, Y., Xing, K., Li, W., & Xiao, F. (2026). Genome-driven discovery of anti-MDR bacterial heptapeptides from a cold-seep-derived Bacillus strain. *Molecules, 31*(3), Article 547. https://doi.org/10.3390/molecules31030547
 
 Li, H., Lei, Y., Jin, H., Yang, Z., Shi, J., & Yu, F. (2026). Foraminiferal eDNA reveals ecological dynamics of a deep-sea cold seep ecosystem: Evidence from the “Haima” seep, South China Sea. *Journal of Sea Research, 212*, Article 102725. https://doi.org/10.1016/j.seares.2026.102725
 

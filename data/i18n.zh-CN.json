@@ -26136,6 +26136,902 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "d4677baf4502a483"
+    },
+    "src:fl-banks-island-thermokarst-landslides": {
+      "title": "夏季气候极端事件在高北极环境中引发数千处热喀斯特滑坡",
+      "study_type": "班克斯岛退行性融冻滑塌的多年代航空与卫星清查",
+      "study_profile": {
+        "spatial_scope": "加拿大北极西部的班克斯岛。",
+        "temporal_scope": "影像覆盖 1984—2015 年，活动滑塌数量在 2013 年达到峰值。",
+        "sample_design": "用重复影像绘制退行性融冻滑塌的起始与活动，并与夏季气温比较。",
+        "measured_or_derived": [
+          "对滑塌起始与活动的重复航空与卫星制图。",
+          "新观察滑塌的逐年计数与夏季气候的比较。"
+        ]
+      },
+      "key_findings": [
+        "1984 年班克斯岛仅有 63 处退行性融冻滑塌表现为活动；此后三十年有超过 4,500 处起始，活动数量在 2013 年达到 4,077。",
+        "新观察到的滑塌中有 86% 出现在 32 个制图年份中的四年：1999、2011、2012 和 2013 年，这些年份与夏季高温相关。"
+      ],
+      "limitations": [
+        "该清查统计的是一座岛屿上可见的滑塌，并不测量地下冰体积或下游泥沙输出。"
+      ],
+      "cite_for": [
+        "可引用于暖夏之后班克斯岛退行性融冻滑塌的迅速增加。"
+      ],
+      "do_not_overcite": [
+        "该清查统计的是一座岛屿上可见的滑塌，并不测量地下冰体积或下游泥沙输出。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "917bcfed2930186e"
+    },
+    "src:fl-arctic-permafrost-infrastructure-risk": {
+      "title": "多年冻土退化使北极基础设施在本世纪中叶面临风险",
+      "study_type": "泛北极地温模拟，评估基础设施暴露于近地表多年冻土融化的风险",
+      "study_profile": {
+        "spatial_scope": "北半球多年冻土区内的基础设施与居民点。",
+        "temporal_scope": "现状条件以及对 2050 年的预估。",
+        "sample_design": "结合原位地温、地理空间数据与集合气候预估，绘制基础设施下方的融化潜力。",
+        "measured_or_derived": [
+          "叠加在基础设施位置上的集合地温模拟。",
+          "同一融化潜力图与基础设施及开采区的叠置。"
+        ]
+      },
+      "key_findings": [
+        "多年冻土区内现有基础设施约有 70% 位于到 2050 年近地表多年冻土具有高融化潜力的区域。",
+        "泛北极基础设施的三分之一，以及俄罗斯北极 45% 的油气开采区，位于本世纪中叶预计发生近地表多年冻土融化的区域。"
+      ],
+      "limitations": [
+        "该预估是泛北极灾害图，并非对单个构筑物的工程评估。"
+      ],
+      "cite_for": [
+        "可引用于到 2050 年近地表多年冻土预计融化区域内的北极基础设施比例。"
+      ],
+      "do_not_overcite": [
+        "该预估是泛北极灾害图，并非对单个构筑物的工程评估。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4ecc95f3d643a4ed"
+    },
+    "src:fl-adelie-penguin-h11n2-antarctica": {
+      "title": "在南极检测到进化上独特的禽流感 A 型病毒",
+      "study_type": "阿德利企鹅的泄殖腔与气管采样、病毒分离与基因组测序",
+      "study_profile": {
+        "spatial_scope": "2013 年 1—2 月在南极半岛两处地点采样的阿德利企鹅。",
+        "temporal_scope": "2013 年 1—2 月。",
+        "sample_design": "对 301 只阿德利企鹅取样，筛查甲型流感 RNA，并对 4 株分离株测序。",
+        "measured_or_derived": [
+          "针对流感基质基因的实时逆转录 PCR。",
+          "病毒分离与全基因组测序。"
+        ]
+      },
+      "key_findings": [
+        "301 份阿德利企鹅样品中有 8 份含流感病毒 RNA，占 2.7%；其中 6 份来自成鸟，2 份来自雏鸟。",
+        "分离到 4 株病毒，全基因组显示它们都是 H11N2 甲型流感病毒，也是首次从南极分离到的流感病毒。"
+      ],
+      "limitations": [
+        "该调查只覆盖一个夏季的两处半岛地点，不能估计这些集群以外的种群流行率。"
+      ],
+      "cite_for": [
+        "可引用于首次从南极阿德利企鹅分离到 H11N2 禽流感病毒。"
+      ],
+      "do_not_overcite": [
+        "该调查只覆盖一个夏季的两处半岛地点，不能估计这些集群以外的种群流行率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "815e75ba14b3afee"
+    },
+    "src:fl-barents-sea-boreal-food-web-shifts": {
+      "title": "北方广食性物种向极移动改变北极海洋食物网结构",
+      "study_type": "北方与北极巴伦支海食物网的拓扑比较",
+      "study_profile": {
+        "spatial_scope": "巴伦支海的北方与北极食物网。",
+        "temporal_scope": "对北方广食性鱼类进入北极巴伦支海的已记录向极移动的综合分析。",
+        "sample_design": "比较高分辨率北方与北极食物网的模块度、连接度和物种角色。",
+        "measured_or_derived": [
+          "对汇编食物网的拓扑网络分析。",
+          "迁入的北方广食性物种在北极食物网中的物种水平角色。"
+        ]
+      },
+      "key_findings": [
+        "北极巴伦支海食物网比北方食物网具有更高的模块度和更低的连接度。",
+        "向极进入北极巴伦支海的北方鱼类高度广食，这一特性会提高北极食物网的连接度并降低模块度。"
+      ],
+      "limitations": [
+        "该分析是对汇编食性的网络比较，并非对每一条摄食关系的新野外普查。"
+      ],
+      "cite_for": [
+        "可引用于北极与北方巴伦支海食物网的结构差异，以及迁入广食性物种的影响。"
+      ],
+      "do_not_overcite": [
+        "该分析是对汇编食性的网络比较，并非对每一条摄食关系的新野外普查。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "49c257e778532840"
+    },
+    "src:fl-toolik-lake-seasonal-bacterioplankton": {
+      "title": "北极湖泊浮游细菌群落变化与有机质来源的季节变化相关",
+      "study_type": "北极苔原湖泊浮游细菌的季节性 DGGE 与生产力研究",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加北坡的图利克湖。",
+        "temporal_scope": "从覆冰春季到夏季的一个季节周期。",
+        "sample_design": "在覆冰期与开阔水域期跟踪 16S DGGE 图谱、细菌生产力与溶解有机质。",
+        "measured_or_derived": [
+          "16S rRNA 基因 DGGE 与 14C-亮氨酸掺入。",
+          "季节性 DGGE 图谱与有机质来源及浮游植物发展的比较。"
+        ]
+      },
+      "key_findings": [
+        "季节性冰雪下、水温 4 °C 时发生浮游细菌群落转变，并与融雪带来的易降解陆源溶解有机质所驱动的细菌生产力年峰值同时出现。",
+        "陆源溶解有机质输入结束后的初夏，湖冰消退且浮游植物群落发展时，发生了第二次群落转变。"
+      ],
+      "limitations": [
+        "DGGE 分辨的是优势条带而非全部稀有群落，且研究只针对一个湖泊。"
+      ],
+      "cite_for": [
+        "可引用于图利克湖中与陆源溶解有机质及随后浮游植物相关的两次季节性浮游细菌转变。"
+      ],
+      "do_not_overcite": [
+        "DGGE 分辨的是优势条带而非全部稀有群落，且研究只针对一个湖泊。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "8b8535bec954b869"
+    },
+    "src:fl-john-evans-glacier-basal-microbes": {
+      "title": "高北极冰川之下的微生物生命",
+      "study_type": "对富含碎屑的冰川底部冰中微生物的培养、活性与显微研究",
+      "study_profile": {
+        "spatial_scope": "努纳武特埃尔斯米尔岛东部约翰·埃文斯冰川的底部冰。",
+        "temporal_scope": "底部冰样品在 0.3—4 °C 培养。",
+        "sample_design": "从底部冰培养好氧与厌氧微生物，并在 0.3 °C 测量乙酸呼吸。",
+        "measured_or_derived": [
+          "底部冰样品的贫营养低温培养。",
+          "模拟接近原位底部条件的黑暗培养。"
+        ]
+      },
+      "key_findings": [
+        "富含碎屑的底部冰含有可在 0.3—4 °C 培养的好氧化能异养菌，以及厌氧硝酸盐还原菌、硫酸盐还原菌和产甲烷菌。",
+        "好氧化能异养菌在未冻结的底部沉积物中、0.3 °C 条件下，仅需很少有机添加即可把放射性标记乙酸转化为 14CO2。"
+      ],
+      "limitations": [
+        "培养说明冰中能够生长的类群，并不定量冰川内部的原位细胞活性。"
+      ],
+      "cite_for": [
+        "可引用于高北极多温型冰川底部冰中代谢多样、低温活跃的微生物。"
+      ],
+      "do_not_overcite": [
+        "培养说明冰中能够生长的类群，并不定量冰川内部的原位细胞活性。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b769ccb1c76ff169"
+    },
+    "src:fl-arctic-freshwater-soil-inoculation": {
+      "title": "北极淡水微生物多样性由土壤微生物的接种所塑造",
+      "study_type": "沿北极苔原水文连续体的微生物焦磷酸测序调查",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加北部北极苔原的土壤水、溪流与图利克湖。",
+        "temporal_scope": "对相连的土壤、溪流与湖泊生境的景观调查。",
+        "sample_design": "从土壤水经源头溪流到湖泊测序小亚基 rRNA 基因。",
+        "measured_or_derived": [
+          "小亚基 rRNA 高变区焦磷酸测序。",
+          "湖泊与上坡样品之间的类群重叠。"
+        ]
+      },
+      "key_findings": [
+        "沿北极苔原连续体，微生物物种丰富度在土壤水和源头溪流最高，在湖水最低。",
+        "在下游湖泊中，58% 的细菌类群和 43% 的古菌类群也在上坡群落中检出，其中包括湖中大多数数量占优的类群。"
+      ],
+      "limitations": [
+        "该调查是图利克湖周边的一条水文连续体，接种关系由共有类群推断。"
+      ],
+      "cite_for": [
+        "可引用于北极从土壤到湖水微生物丰富度下降，以及湖中类群有很大比例也出现在上坡。"
+      ],
+      "do_not_overcite": [
+        "该调查是图利克湖周边的一条水文连续体，接种关系由共有类群推断。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "5993b87ca977c68d"
+    },
+    "src:fl-planococcus-growth-minus-fifteen": {
+      "title": "细菌在零下 15 °C 生长：多年冻土细菌 Planococcus halocryophilus Or1 的分子认识",
+      "study_type": "高北极多年冻土细菌的基因组、生理与转录组研究",
+      "study_profile": {
+        "spatial_scope": "从埃尔斯米尔岛尤里卡活动层土壤分离的 Planococcus halocryophilus Or1。",
+        "temporal_scope": "在 −15 °C 的生长实验和 −25 °C 的活性实验，并与 25 °C 比较。",
+        "sample_design": "比较 −15 °C 与 18% NaCl 生长条件下的基因组、细胞生理和转录组，并与最适温度对照。",
+        "measured_or_derived": [
+          "尤里卡分离株的生长与活性实验。",
+          "−15 °C 与 18% NaCl 条件下的基因组注释与转录组。"
+        ]
+      },
+      "key_findings": [
+        "Planococcus halocryophilus Or1 在 −15 °C 生长并分裂，并在冻结多年冻土微宇宙中于 −25 °C 仍保持代谢活性。",
+        "基因组与转录组表明，Or1 在低温和盐胁迫下维持生长，部分依靠多拷贝的渗透调节物摄取基因。"
+      ],
+      "limitations": [
+        "这些温度界限来自一株实验室菌株和冻结微宇宙，并非多年冻土群落的野外普查。"
+      ],
+      "cite_for": [
+        "可引用于多年冻土细菌在 −15 °C 生长以及在 −25 °C 仍有代谢活性的证据。"
+      ],
+      "do_not_overcite": [
+        "这些温度界限来自一株实验室菌株和冻结微宇宙，并非多年冻土群落的野外普查。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3a8ce7ae21c8a70a"
+    },
+    "src:fl-mertz-polynya-shelf-sediment-prokaryotes": {
+      "title": "南极陆架沉积物中原核生物的多样性、群落结构变化与生物地理",
+      "study_type": "南极陆架表层沉积物岩芯的 16S 克隆文库研究",
+      "study_profile": {
+        "spatial_scope": "默茨冰川冰间湖区域水深 761 米的沉积物岩芯。",
+        "temporal_scope": "同一表层岩芯的三个层位：0—0.4 厘米、1.5—2.5 厘米和 20—21 厘米。",
+        "sample_design": "从三个深度构建 16S rDNA 克隆文库，并与细胞计数和 rRNA 比较。",
+        "measured_or_derived": [
+          "三个岩芯层位的 16S 克隆文库。",
+          "克隆文库与显微观察及 rRNA 的比较。"
+        ]
+      },
+      "key_findings": [
+        "推定与氧化态和还原态硫化合物循环相关的系统型类群，在默茨冰川冰间湖表层沉积物的各层克隆中占很大比例。",
+        "约 58% 的显微可检测细胞和 45% 的细菌 rRNA 可归入包括变形菌和黄杆菌在内的已知类群，与克隆文库一致。"
+      ],
+      "limitations": [
+        "文库来自一根岩芯，克隆丰度只是群落组成的定性指南。"
+      ],
+      "cite_for": [
+        "可引用于默茨冰川冰间湖表层沉积物中占优势的硫循环系统型。"
+      ],
+      "do_not_overcite": [
+        "文库来自一根岩芯，克隆丰度只是群落组成的定性指南。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "bdeb962443a6a68f"
+    },
+    "src:fl-polar-thaumarchaea-urea-nitrification": {
+      "title": "尿素在极地海洋古菌硝化作用中的作用",
+      "study_type": "极地海洋奇古菌的宏基因组、定量 PCR 与尿素吸收研究",
+      "study_profile": {
+        "spatial_scope": "北极与南极海水，包括深层水和北极盐跃层。",
+        "temporal_scope": "包括北极冬季在内的季节性采样。",
+        "sample_design": "结合北极冬季宏基因组、脲酶与 amoA 定量 PCR，以及原位尿素吸收测量。",
+        "measured_or_derived": [
+          "冬季宏基因组以及对脲酶和氨氧化基因的定量 PCR。",
+          "原位尿素吸收与浓度测量。"
+        ]
+      },
+      "key_findings": [
+        "大多数极地奇古菌具有氨氧化潜力，其中很大一部分还携带脲酶基因，使尿素能够支持硝化作用。",
+        "在北极海水中，小型原核生物吸收了来自尿素的碳，且尿素的可获得量常常高于铵。"
+      ],
+      "limitations": [
+        "亮氨酸与碳酸氢盐的单细胞活性较低，因此基因存在并不等于高的原位碳同化。"
+      ],
+      "cite_for": [
+        "可引用于极地奇古菌把尿素用作硝化作用底物。"
+      ],
+      "do_not_overcite": [
+        "亮氨酸与碳酸氢盐的单细胞活性较低，因此基因存在并不等于高的原位碳同化。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ca7225846fbdb4d0"
+    },
+    "src:fl-dry-valley-soil-comparative-survey": {
+      "title": "谷间土壤比较调查：干谷土壤微生物群落的生态学",
+      "study_type": "四个麦克默多干谷土壤细菌的焦磷酸测序比较",
+      "study_profile": {
+        "spatial_scope": "四个地理上彼此分离的麦克默多干谷土壤。",
+        "temporal_scope": "对四个谷地的协同土壤调查。",
+        "sample_design": "比较四个谷地的 16S 焦磷酸测序群落与土壤生物地球化学。",
+        "measured_or_derived": [
+          "代表性谷地土壤的 16S 焦磷酸测序。",
+          "四个谷地之间的系统型重叠。"
+        ]
+      },
+      "key_findings": [
+        "四个干谷的细菌群落在结构和系统发育上彼此不同，多样性也显著不同。",
+        "214 个系统型中只有 2 个在四个谷地都出现，这挑战了干谷土壤由少数广布物种组成的看法。"
+      ],
+      "limitations": [
+        "该调查比较的是代表性土壤，并不解析每个谷地内部的季节变化。"
+      ],
+      "cite_for": [
+        "可引用于干谷土壤群落彼此不同，以及四个谷地共有系统型很少。"
+      ],
+      "do_not_overcite": [
+        "该调查比较的是代表性土壤，并不解析每个谷地内部的季节变化。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "35d0f21a3c1f66d1"
+    },
+    "src:fl-southern-ocean-lytic-lysogenic-infection": {
+      "title": "南大洋裂解性与溶原性病毒感染的区域差异及其对生物地球化学循环的贡献",
+      "study_type": "南大洋裂解性与溶原性病毒感染的断面测量",
+      "study_profile": {
+        "spatial_scope": "跨越亚南极带、南极绕极流和南极陆缘海的站点。",
+        "temporal_scope": "两次南大洋断面。",
+        "sample_design": "比较生产力较高的亚南极水域与铁限制的南极绕极流水域中的裂解性病毒活性与溶原性。",
+        "measured_or_derived": [
+          "两次南大洋断面上的裂解性感染测量。",
+          "跨分区的裂解性与溶原性感染配对测量。"
+        ]
+      },
+      "key_findings": [
+        "生产力较高的亚南极带记录到的裂解性病毒活性，高于铁限制的南极绕极流水域。",
+        "裂解性与溶原性感染在亚南极带、南极绕极流和南极陆缘海之间不同，因此南大洋的病毒生产并不均一。"
+      ],
+      "limitations": [
+        "该比较针对两次断面上的海洋学分区，并不解析每一次季节性藻华。"
+      ],
+      "cite_for": [
+        "可引用于亚南极带的裂解性病毒感染高于铁限制的南极绕极流。"
+      ],
+      "do_not_overcite": [
+        "该比较针对两次断面上的海洋学分区，并不解析每一次季节性藻华。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "de3f9095dadc795d"
+    },
+    "src:fl-ace-lake-meromictic-microbial-layers": {
+      "title": "南极一个半混合湖生态系统的综合研究",
+      "study_type": "南极半混合湖按深度解析的宏基因组与宏蛋白组研究",
+      "study_profile": {
+        "spatial_scope": "南极由海水起源的半混合湖艾斯湖。",
+        "temporal_scope": "六个深度的样品，经 3.0、0.8 和 0.1 微米滤膜分级。",
+        "sample_design": "分析约九百万个开放阅读框，覆盖深度与粒径分级，并包括病毒与蛋白数据。",
+        "measured_or_derived": [
+          "按深度解析的宏基因组与湖泊分层。",
+          "六个深度的宏基因组与宏蛋白组比较。"
+        ]
+      },
+      "key_findings": [
+        "艾斯湖在连续水层中含有不同的微生物种群，从有氧混合层经氧跃层到缺氧均质层，后者的甲烷循环已持续约 3,000 年。",
+        "综合分析把病毒与噬菌体抗性同整个湖泊中群落成员之间的协作联系起来，而不只限于表层水。"
+      ],
+      "limitations": [
+        "该研究只针对一个半混合湖，功能归属是基因组与蛋白组潜力。"
+      ],
+      "cite_for": [
+        "可引用于艾斯湖中按深度分层的微生物与病毒种群，包括缺氧的甲烷循环底层水。"
+      ],
+      "do_not_overcite": [
+        "该研究只针对一个半混合湖，功能归属是基因组与蛋白组潜力。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a9a9d735fbd39fd2"
+    },
+    "src:fl-antarctic-desert-soil-metaviromes": {
+      "title": "南极土壤宏病毒组中有尾噬菌体、真核相关病毒与类病毒噬菌体元件的高度多样性",
+      "study_type": "石下与开阔南极荒漠土壤的宏病毒组比较",
+      "study_profile": {
+        "spatial_scope": "麦克默多干谷的极端干旱荒漠土壤，包括石英砾石下的石下群落。",
+        "temporal_scope": "两种土壤生境的比较调查。",
+        "sample_design": "比较石下群落与表层土壤的病毒序列多样性和分类组成。",
+        "measured_or_derived": [
+          "石下与开阔土壤的宏病毒组比较。",
+          "宏病毒组读段的分类归属。"
+        ]
+      },
+      "key_findings": [
+        "石英砾石下的石下群落比表层土壤具有更高的病毒多样性，与这些群落先前报道的更高细菌多样性一致。",
+        "有尾噬菌体是两种生境中最大的病毒组分，科的丰度顺序同为长尾噬菌体科、肌尾噬菌体科和短尾噬菌体科；开阔土壤中还发现了新的类病毒噬菌体序列。"
+      ],
+      "limitations": [
+        "这些宏病毒组是两种生境的序列调查，并不测量感染率。"
+      ],
+      "cite_for": [
+        "可引用于南极石下群落更高的病毒多样性，以及开阔土壤中新的类病毒噬菌体序列。"
+      ],
+      "do_not_overcite": [
+        "这些宏病毒组是两种生境的序列调查，并不测量感染率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a297e25b30e68da1"
+    },
+    "src:fl-arctic-phantom-midge-bunyavirids": {
+      "title": "北极幽蚊中的布尼亚病毒发现与进化，以及昆虫基因组中的古老布尼亚病毒样序列",
+      "study_type": "北极幽蚊布尼亚病毒的基因组测序与进化分析",
+      "study_profile": {
+        "spatial_scope": "白令阿拉斯加苔原池塘中的幽蚊。",
+        "temporal_scope": "从本地及侵入苔原的幽蚊中获得的病毒基因组。",
+        "sample_design": "对基格卢艾克幽蚊病毒和诺姆幽蚊病毒测序，并与已知布尼亚病毒属及昆虫基因组比较。",
+        "measured_or_derived": [
+          "基因组测序与系统发育比较。",
+          "在昆虫基因组中检索布尼亚病毒样序列。"
+        ]
+      },
+      "key_findings": [
+        "来自苔原本土木蚊和侵入苔原幽蚊的基格卢艾克幽蚊病毒与诺姆幽蚊病毒，与五个已知布尼亚病毒属的差异程度大致相当。",
+        "昆虫基因组中也发现了布尼亚病毒样序列，表明相关病毒序列在进化过程中已整合进宿主基因组。"
+      ],
+      "limitations": [
+        "该研究刻画病毒基因组与宿主关联，并不测量幽蚊的疾病。"
+      ],
+      "cite_for": [
+        "可引用于北极幽蚊中与五个已知属都不同的新布尼亚病毒。"
+      ],
+      "do_not_overcite": [
+        "该研究刻画病毒基因组与宿主关联，并不测量幽蚊的疾病。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e2c3ceb195c061a0"
+    },
+    "src:fl-antarctic-fish-antifreeze-diversification": {
+      "title": "古代气候变化、抗冻蛋白与南极鱼类的进化多样化",
+      "study_type": "南极南极鱼及其抗冻糖蛋白的时间校准系统发育",
+      "study_profile": {
+        "spatial_scope": "南大洋的南极鱼。",
+        "temporal_scope": "多样化与过去数千万年的降温事件比较，包括晚中新世。",
+        "sample_design": "用时间校准的分子系统发育，比较抗冻糖蛋白起源与后来的生态多样化。",
+        "measured_or_derived": [
+          "时间校准系统发育与气候史的比较。",
+          "性状起源与生态分化时间的比较。"
+        ]
+      },
+      "key_findings": [
+        "南极鱼的主要生态多样化发生在抗冻糖蛋白起源至少 1,000 万年之后，处于晚中新世降温期。",
+        "抗冻蛋白起源与后来多样化之间的时间间隔表明，抗冻糖蛋白并不是南极鱼适应辐射的唯一触发因素。"
+      ],
+      "limitations": [
+        "时间判断是系统发育推断，并非对每一支系的直接化石普查。"
+      ],
+      "cite_for": [
+        "可引用于抗冻糖蛋白并非南极鱼辐射唯一触发因素的结论。"
+      ],
+      "do_not_overcite": [
+        "时间判断是系统发育推断，并非对每一支系的直接化石普查。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "30b8fec8fee924ea"
+    },
+    "src:fl-southern-ocean-aragonite-tipping-point": {
+      "title": "南大洋酸化：大气二氧化碳 450 ppm 时的临界点",
+      "study_type": "观测碳酸盐化学与预估人为二氧化碳吸收的结合",
+      "study_profile": {
+        "spatial_scope": "南极极锋以南的南大洋水域。",
+        "temporal_scope": "当前季节性碳酸盐化学，以及大气二氧化碳升高情景下的预估，包括 IS92a 情景。",
+        "sample_design": "绘制冬季碳酸根离子最低值，并加入预估的人为二氧化碳以估计文石不饱和。",
+        "measured_or_derived": [
+          "季节性碳酸盐观测加上预估的二氧化碳吸收。",
+          "碳酸根离子阈值的情景预估。"
+        ]
+      },
+      "key_findings": [
+        "南极极锋以南碳酸根离子的冬季最低值，加上人为二氧化碳吸收，预计在大气二氧化碳达到约 450 ppm 时导致文石不饱和。",
+        "在 IPCC IS92a 情景下，南大洋冬季文石不饱和预计在 2030 年前出现，且不晚于 2038 年。"
+      ],
+      "limitations": [
+        "该阈值是碳酸盐化学预估，本身并不测量生物溶解速率。"
+      ],
+      "cite_for": [
+        "可引用于大气二氧化碳约 450 ppm 时南大洋冬季文石不饱和的预估。"
+      ],
+      "do_not_overcite": [
+        "该阈值是碳酸盐化学预估，本身并不测量生物溶解速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "569de7d74b0bef60"
+    },
+    "src:fl-south-shetland-amphipod-genetic-structure": {
+      "title": "精细尺度种群基因组揭示孵育型端足类 Cheirimedon femoratus 的遗传分化",
+      "study_type": "四种南设得兰岛屿上孵育型端足类的种群基因组调查",
+      "study_profile": {
+        "spatial_scope": "来自迪塞普申岛、乔治王岛、利文斯顿岛和斯诺岛的 Cheirimedon femoratus。",
+        "temporal_scope": "来自四座岛屿的当代种群样品。",
+        "sample_design": "比较孵育型端足类岛屿种群之间的遗传结构与连通性。",
+        "measured_or_derived": [
+          "迪塞普申岛、乔治王岛、利文斯顿岛与斯诺岛之间的种群基因组比较。",
+          "将遗传结构与区域海流连通性对照解释。"
+        ]
+      },
+      "key_findings": [
+        "来自四座南设得兰岛屿的孵育型端足类 Cheirimedon femoratus 种群存在遗传分化，并非完全同质。",
+        "观察到的结构与孵育型端足类有限扩散一致，不同于南设得兰群岛连通性一律很高的假设。"
+      ],
+      "limitations": [
+        "该研究覆盖四座岛屿和一种孵育型物种，并不代表全部南大洋底栖生物。"
+      ],
+      "cite_for": [
+        "可引用于南设得兰群岛上 Cheirimedon femoratus 的精细尺度遗传分化。"
+      ],
+      "do_not_overcite": [
+        "该研究覆盖四座岛屿和一种孵育型物种，并不代表全部南大洋底栖生物。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "52387b9443ec5519"
+    },
+    "src:fl-arctic-shelf-pcb-marine-production": {
+      "title": "海洋初级生产增强欧亚北极陆架水体中疏水性有机污染物的去除",
+      "study_type": "沉积物多氯联苯汇编与北极海洋—海冰生物地球化学模型的结合",
+      "study_profile": {
+        "spatial_scope": "欧亚北极陆架 111 个站点的表层沉积物。",
+        "temporal_scope": "当代沉积物多氯联苯浓度，以及对陆架汇的 21 世纪模型预估。",
+        "sample_design": "把沉积有机碳中七种指示性多氯联苯同系物与其中海洋来源碳的比例相关联，再用 FESOM2.1-REcoM3 预估该汇。",
+        "measured_or_derived": [
+          "111 个站点汇编的同系物特异性多氯联苯测量。",
+          "与沉积物观测相联系的 FESOM2.1-REcoM3 预估。"
+        ]
+      },
+      "key_findings": [
+        "欧亚北极陆架 111 个站点表层沉积物中的指示性多氯联苯浓度，与沉积有机碳中的海洋来源比例相耦合。",
+        "该海洋—海冰模型被用于估计随着海洋生产变化，北极陆架对疏水性有机污染物的汇在 21 世纪可能如何变化。"
+      ],
+      "limitations": [
+        "陆架汇的预估取决于生物地球化学模型，并以多氯联苯作为模式疏水污染物。"
+      ],
+      "cite_for": [
+        "可引用于欧亚北极陆架上海洋有机碳与多氯联苯储存之间的耦合。"
+      ],
+      "do_not_overcite": [
+        "陆架汇的预估取决于生物地球化学模型，并以多氯联苯作为模式疏水污染物。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "8ef7896cb5723e57"
+    },
+    "src:fl-lake-hazen-meltwater-metal-resistance": {
+      "title": "冰川融水与高北极土壤微生物组中金属抗性基因的基因特异性分化相关",
+      "study_type": "沿哈曾湖冰川径流梯度的金属与抗性基因调查",
+      "study_profile": {
+        "spatial_scope": "埃尔斯米尔岛哈曾湖流域，从拉格尔斯河出口到高径流河流。",
+        "temporal_scope": "比较无、低和高冰川径流站点的流域调查。",
+        "sample_design": "沿径流梯度测量溶解金属与金属抗性基因。",
+        "measured_or_derived": [
+          "沿哈曾湖径流梯度的溶解金属测量。",
+          "不同径流类别之间的抗性基因测量比较。"
+        ]
+      },
+      "key_findings": [
+        "铬随径流增加约 60 倍，从拉格尔斯河出口的 0.33 微克/升升至高径流河流的 19.73 微克/升，高径流中锌达到 108 微克/升。",
+        "包括 merA 以及砷、锌和铬相关基因在内的金属抗性基因，表现出与冰川融水相关的基因特异性分化，而不是单一的群落响应。"
+      ],
+      "limitations": [
+        "该梯度是一个高北极流域，基因丰度并不是金属毒性的直接度量。"
+      ],
+      "cite_for": [
+        "可引用于哈曾湖冰川融水梯度上金属抗性基因的基因特异性响应。"
+      ],
+      "do_not_overcite": [
+        "该梯度是一个高北极流域，基因丰度并不是金属毒性的直接度量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c2fe6fa17697f947"
+    },
+    "src:fl-arctic-amplification-summer-circulation": {
+      "title": "北极放大对中纬度夏季环流的影响",
+      "study_type": "把北极放大与中纬度夏季环流联系起来的假说综述",
+      "study_profile": {
+        "spatial_scope": "北半球的北极放大与中纬度夏季天气。",
+        "temporal_scope": "对截至 2018 年已发表研究的综合，重点是夏季而非冬季。",
+        "sample_design": "综述了风暴路径减弱、急流移动和准定常波增强的证据。",
+        "measured_or_derived": [
+          "对已发表观测与模拟研究的综述。",
+          "对遥相关与反馈证据的综合。"
+        ]
+      },
+      "key_findings": [
+        "三个主要假说把北极变化与中纬度夏季天气联系起来：风暴路径减弱、急流移动和准定常波增强。",
+        "北极遥相关与其他远程及区域反馈之间的相互作用，可能有利于更持久的干热极端事件，但这些相互作用尚未得到很好的定量。"
+      ],
+      "limitations": [
+        "该文是综述，并指出这些非线性相互作用尚未得到很好的定量。"
+      ],
+      "cite_for": [
+        "可引用于北极放大可能影响中纬度环流、但尚未解决的夏季路径。"
+      ],
+      "do_not_overcite": [
+        "该文是综述，并指出这些非线性相互作用尚未得到很好的定量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2900e1f5fbe00200"
+    },
+    "src:fl-antarctic-seabird-h5n1-2024-2025": {
+      "title": "南极海鸟中高致病性禽流感 H5N1 的基因组检测揭示连通性",
+      "study_type": "南极海鸟中甲型流感的监测与基因组测序",
+      "study_profile": {
+        "spatial_scope": "2024—2025 年南半球夏季采样的南极海鸟，包括半岛集群。",
+        "temporal_scope": "2024—2025 年南半球夏季。",
+        "sample_design": "筛查 278 份样品中的甲型流感，确认 H5 阳性，并对 HA 与 NA 基因测序。",
+        "measured_or_derived": [
+          "2024—2025 年夏季海鸟样品的监测筛查。",
+          "HA 与 NA 的全基因测序。"
+        ]
+      },
+      "key_findings": [
+        "278 份南极海鸟样品中有 30 份检出甲型流感病毒，其中 8 份确认为 H5 阳性。",
+        "测序的 HA 基因含有多碱性切割位点基序 REKRRKR↓GLF，NA 测序支持将这些分离株归为高致病性 H5N1。"
+      ],
+      "limitations": [
+        "样品中的检出并不是对整个大陆死亡情况的完整普查。"
+      ],
+      "cite_for": [
+        "可引用于 2024—2025 年南极海鸟中的 H5N1 检出以及多碱性切割位点基序。"
+      ],
+      "do_not_overcite": [
+        "样品中的检出并不是对整个大陆死亡情况的完整普查。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e9b4c0f561543e10"
+    },
+    "src:fl-antarctic-skua-h5n1-2024-2025": {
+      "title": "贼鸥作为 2024 年南极半岛高致病性禽流感 H5N1 的哨兵",
+      "study_type": "船基 H5N1 监测、尸体采样与杂交捕获基因组测序",
+      "study_profile": {
+        "spatial_scope": "南极半岛与南设得兰群岛上表观健康的企鹅与鸟类尸体。",
+        "temporal_scope": "2024 年 11 月至 2025 年 2 月。",
+        "sample_design": "采集 523 份粪便样品并检查 15 具尸体，再用杂交捕获对阳性样品测序。",
+        "measured_or_derived": [
+          "尸体拭子与健康鸟粪便的定量 PCR 与测序。",
+          "杂交捕获基因组与上一季的比较。"
+        ]
+      },
+      "key_findings": [
+        "14 具贼鸥尸体中有 12 具至少在一种样品类型中检出高致病性禽流感 H5N1，而表观健康贼鸥的粪便为阴性。",
+        "2024/2025 年夏季的 H5N1 基因组与 2023/2024 年基因组不在同一进化枝，作者将其解释为与病毒再次传入南极半岛相一致。"
+      ],
+      "limitations": [
+        "本次调查中表观健康企鹅的粪便为阴性，这并不排除其他地点或季节后期的感染。"
+      ],
+      "cite_for": [
+        "可引用于 2024/2025 年南极夏季集中在贼鸥尸体中的 H5N1 检出。"
+      ],
+      "do_not_overcite": [
+        "本次调查中表观健康企鹅的粪便为阴性，这并不排除其他地点或季节后期的感染。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ec8963484c61f78a"
+    },
+    "src:fl-pacific-arctic-urea-alexandrium-bloom": {
+      "title": "有害甲藻水华期间太平洋北极夏季氮吸收以尿素为主",
+      "study_type": "太平洋北极夏季亚历山大藻水华期间的氮吸收测量",
+      "study_profile": {
+        "spatial_scope": "太平洋北极表层水，处于亚历山大藻 Alexandrium catenella 夏季水华期间。",
+        "temporal_scope": "有害甲藻水华期间的夏季采样。",
+        "sample_design": "测量溶解氮形态，以及整个群落和亚历山大藻对尿素、硝酸盐、铵和氨基酸的吸收。",
+        "measured_or_derived": [
+          "太平洋北极表层水的溶解氮测量。",
+          "模拟原位条件下的氮吸收实验。"
+        ]
+      },
+      "key_findings": [
+        "尿素是最丰富的溶解氮形态，浓度为 1—7 微摩尔/升，较高的尿素与海冰融水相关。",
+        "整个浮游植物群落的尿素氮吸收比硝酸盐、铵和溶解游离氨基酸的吸收高 4—18 倍，亚历山大藻也吸收尿素。"
+      ],
+      "limitations": [
+        "这些吸收速率描述的是所采样的水华水体，本身并不能预测水华毒性。"
+      ],
+      "cite_for": [
+        "可引用于亚历山大藻水华期间太平洋北极夏季氮吸收以尿素为主。"
+      ],
+      "do_not_overcite": [
+        "这些吸收速率描述的是所采样的水华水体，本身并不能预测水华毒性。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "56a52127843afa0d"
+    },
+    "src:fl-haima-natsushima-solemyid-associate": {
+      "title": "生活在深海蛭螂蛤外套腔中的一个新种幽蚊鳞虫",
+      "study_type": "对冷泉双壳类中一种多毛类的形态与分子综合描述",
+      "study_profile": {
+        "spatial_scope": "采自南海海马冷泉的幽蚊鳞虫标本。",
+        "temporal_scope": "标本采自 2017 年发现的海马冷泉。",
+        "sample_design": "根据形态和分子系统发育，描述生活在蛭螂蛤外套腔中的新种。",
+        "measured_or_derived": [
+          "海马标本的形态与分子系统发育分析。",
+          "与先前描述的幽蚊鳞虫物种比较。"
+        ]
+      },
+      "key_findings": [
+        "根据采自海马冷泉的标本，描述了新种南海幽蚊鳞虫，它生活在深海蛭螂蛤的外套腔中。",
+        "海马记录为该属增加了南海冷泉的出现地点；此前该属已知有三个物种，生活在化能合成生境的双壳类中。"
+      ],
+      "limitations": [
+        "该文是物种描述，并不定量这种关联的丰度或营养作用。"
+      ],
+      "cite_for": [
+        "可引用于海马冷泉中与蛭螂蛤共同生活的南海幽蚊鳞虫。"
+      ],
+      "do_not_overcite": [
+        "该文是物种描述，并不定量这种关联的丰度或营养作用。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "fe81acff68ae2993"
+    },
+    "src:fl-scs-seep-bacillus-heptapeptides": {
+      "title": "从冷泉来源芽孢杆菌中以基因组为导向发现抗多重耐药菌的七肽",
+      "study_type": "南海冷泉芽孢杆菌的基因组挖掘、发酵与抗菌实验",
+      "study_profile": {
+        "spatial_scope": "从南海冷泉分离的枯草芽孢杆菌 4-L-22。",
+        "temporal_scope": "对该分离株的实验室基因组分析、发酵与抗菌实验。",
+        "sample_design": "挖掘诺比酰胺基因簇，分离七肽，并测试其对多重耐药金黄色葡萄球菌的作用。",
+        "measured_or_derived": [
+          "基因组挖掘、发酵与结构解析。",
+          "针对耐药菌株的抗菌实验。"
+        ]
+      },
+      "key_findings": [
+        "对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。",
+        "诺比酰胺 R3 与已知化合物 A-3302-B 以 3.25—6.5 微克/毫升的最低抑菌浓度抑制多重耐药金黄色葡萄球菌 CCARM 3090。"
+      ],
+      "limitations": [
+        "抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。"
+      ],
+      "cite_for": [
+        "可引用于南海冷泉芽孢杆菌的两个新七肽及其对耐药金黄色葡萄球菌的活性。"
+      ],
+      "do_not_overcite": [
+        "抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e8920537644cb36a"
+    },
+    "src:fl-sonora-margin-cold-seep-anme": {
+      "title": "瓜伊马斯盆地索诺拉陆缘冷泉中的古菌与厌氧甲烷氧化菌群落",
+      "study_type": "冷泉菌席及邻近动物群落下方沉积物的地球化学与分子调查",
+      "study_profile": {
+        "spatial_scope": "加利福尼亚湾瓜伊马斯盆地索诺拉陆缘转换断层上的冷泉。",
+        "temporal_scope": "2010 年 6 月 BIG 航次调查；原位温度约 3 °C。",
+        "sample_design": "比较两处微生物席及周围大型动物生境下方沉积物的地球化学与古菌群落。",
+        "measured_or_derived": [
+          "冷泉沉积物的分子调查与显微观察。",
+          "古菌群落与硫酸盐剖面的深度比较。"
+        ]
+      },
+      "key_findings": [
+        "ANME-2c 在具有代谢活性的古菌群落中占优势，并在富硫酸盐的浅层沉积物中与互营细菌物理结合，其中包括一个新的 ANME-2c Sonora 谱系。",
+        "ANME-1 在最深的沉积物样品中更为普遍，其互营结合方式随硫酸盐浓度而变化。"
+      ],
+      "limitations": [
+        "该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。"
+      ],
+      "cite_for": [
+        "可引用于索诺拉陆缘低温冷泉沉积物中以 ANME 为主、具有代谢活性的古菌群落。"
+      ],
+      "do_not_overcite": [
+        "该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2a5e8dceb8b9cd07"
+    },
+    "src:fl-black-sea-anme-lipid-patterns": {
+      "title": "膜脂模式区分不同的厌氧甲烷氧化聚集体",
+      "study_type": "黑海碳酸盐礁中 ANME 聚集体的脂质与微生物学比较",
+      "study_profile": {
+        "spatial_scope": "黑海西北部水深 230 米、由厌氧甲烷氧化驱动的碳酸盐礁。",
+        "temporal_scope": "2001 年夏季采集的样品。",
+        "sample_design": "比较以 ANME-1 或 ANME-2 为主的菌席膜脂与微生物组成。",
+        "measured_or_derived": [
+          "以 ANME-1 为主的礁体菌席脂质分析。",
+          "以 ANME-2 为主的菌席脂质分析。"
+        ]
+      },
+      "key_findings": [
+        "以 ANME-1 古菌为主的群落产生了嗜热生物典型的内部环化四醚脂质。",
+        "以 ANME-2 古菌为主的群落产生 sn-2-羟基古菌醇，并伴有藏花烷和藏花烯。"
+      ],
+      "limitations": [
+        "这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。"
+      ],
+      "cite_for": [
+        "可引用于区分以 ANME-1 和 ANME-2 为主的冷泉聚集体的脂质模式。"
+      ],
+      "do_not_overcite": [
+        "这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "17ce96012efd3a19"
+    },
+    "src:fl-eel-river-anme-mcra-genes": {
+      "title": "与甲烷氧化古菌相关的甲基辅酶 M 还原酶 A 基因的鉴定",
+      "study_type": "来自冷泉沉积物、培养物和 fosmid 的 mcrA 克隆文库",
+      "study_profile": {
+        "spatial_scope": "东北太平洋伊尔河海盆与蒙特雷峡谷的甲烷渗漏沉积物。",
+        "temporal_scope": "为 mcrA 分析的环境岩芯与实验室培养物。",
+        "sample_design": "比较冷泉与非冷泉沉积物、富集物和 fosmid 文库中的 mcrA 类型与 ANME 类群。",
+        "measured_or_derived": [
+          "mcrA 克隆文库以及与 16S 类群的系统发育比较。",
+          "培养前的 PCR 筛查与 AMIS 生物反应器富集。"
+        ]
+      },
+      "key_findings": [
+        "从冷泉沉积物、培养物和 fosmid 中获得的五个新 mcrA 类型里，有四个与 ANME-1 或 ANME-2 相关。",
+        "培养前在非冷泉沉积物中未检出 ANME，但冷泉与非冷泉沉积物的生物反应器富集中都长出了甲烷氧化古菌。"
+      ],
+      "limitations": [
+        "部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。"
+      ],
+      "cite_for": [
+        "可引用于东北太平洋冷泉沉积物中与 ANME-1 和 ANME-2 相关的 mcrA 基因。"
+      ],
+      "do_not_overcite": [
+        "部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a2f121f26c1f97b6"
+    },
+    "src:fl-sulfate-aom-energy-conservation-model": {
+      "title": "通过代谢建模探索硫酸盐依赖型厌氧甲烷氧化聚集体的能量保存",
+      "study_type": "硫酸盐依赖型厌氧甲烷氧化聚集体的热力学约束动力学模型",
+      "study_profile": {
+        "spatial_scope": "介导厌氧甲烷氧化的 ANME—硫酸盐还原菌聚集体的机理模型。",
+        "temporal_scope": "一项没有新野外采样的建模研究。",
+        "sample_design": "整合酶的热力学与动力学，在不人为限定效率的情况下预测 ATP 产量与效率。",
+        "measured_or_derived": [
+          "酶约束的动力学代谢模型。",
+          "伙伴之间模型投资回报的比较。"
+        ]
+      },
+      "key_findings": [
+        "模型预测 ANME 与硫酸盐还原菌以相近产量合成 ATP，每摩尔甲烷或硫酸盐为 0.23—0.24 摩尔 ATP，热力学效率约为 60%。",
+        "由于底物活化更有效，ANME 的模型能量投资回报为 18%，高于硫酸盐还原伙伴的 11%。"
+      ],
+      "limitations": [
+        "这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。"
+      ],
+      "cite_for": [
+        "可引用于 ANME 与硫酸盐还原伙伴的模型 ATP 产量和热力学效率。"
+      ],
+      "do_not_overcite": [
+        "这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7da4a7aba6dad205"
+    },
+    "src:fl-cold-seep-fungus-naphthopyranone-dimers": {
+      "title": "深海冷泉来源真菌的基因组挖掘揭示调控萘并吡喃酮区域选择性二聚化的漆酶—粘连蛋白系统",
+      "study_type": "冷泉真菌的基因组挖掘与途径重构",
+      "study_profile": {
+        "spatial_scope": "从深海冷泉沉积物分离的 Penicillium javanicum OUCF108；论文未给出冷泉名称。",
+        "temporal_scope": "实验室基因组、转录组与异源表达实验。",
+        "sample_design": "比较两个萘并吡喃酮基因簇，并通过敲除与异源表达检验漆酶和粘连蛋白基因。",
+        "measured_or_derived": [
+          "全基因组测序与生物合成基因簇注释。",
+          "基因敲除与异源途径重构。"
+        ]
+      },
+      "key_findings": [
+        "从深海冷泉沉积物分离的 Penicillium javanicum OUCF108 基因组含有两个同源的萘并吡喃酮生物合成簇 pig1 和 pig2。",
+        "漆酶—粘连蛋白系统调节这些基因簇所产萘并吡喃酮的区域选择性二聚化。"
+      ],
+      "limitations": [
+        "冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。"
+      ],
+      "cite_for": [
+        "可引用于冷泉来源真菌中控制萘并吡喃酮区域选择性二聚化的漆酶—粘连蛋白系统。"
+      ],
+      "do_not_overcite": [
+        "冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a4079b295d4d322c"
+    },
+    "src:fl-seep-bacterium-infrared-sulfur": {
+      "title": "光与多聚磷酸激酶 2 共同调节一种深海细菌中的零价硫生产",
+      "study_type": "冷泉细菌的实验室光感应与硫生产研究",
+      "study_profile": {
+        "spatial_scope": "从深海冷泉分离的 Erythrobacter flavus 21-3；实验室机理不依赖冷泉名称。",
+        "temporal_scope": "红外光感应与零价硫生产的实验室实验。",
+        "sample_design": "检验 940 纳米光如何被细菌光敏色素感知，并经环二鸟苷酸传递到硫生产。",
+        "measured_or_derived": [
+          "实验室培养中的光照与光受体实验。",
+          "把光受体与硫生产联系起来的生化途径检验。"
+        ]
+      },
+      "key_findings": [
+        "940 纳米红外光由 Erythrobacter flavus 21-3 中的细菌光敏色素 BPHP-15570 感知，并调节零价硫的生产。",
+        "活化的 BPHP-15570 刺激二鸟苷酸环化酶 DGC-0450，产生的环二鸟苷酸由 mPilZ-1753 结合，从而触发硫生产途径。"
+      ],
+      "limitations": [
+        "该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。"
+      ],
+      "cite_for": [
+        "可引用于冷泉细菌中红外光对零价硫生产的调节。"
+      ],
+      "do_not_overcite": [
+        "该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1022351740598abc"
     }
   },
   "claims": {
@@ -35858,6 +36754,518 @@
       "locator": "结论。",
       "confidence_note": "收集的是三个地点的可培养细菌；新种地位是基因组距离推断，并非正式描述。",
       "_source_hash": "b01f96e79a5ef281"
+    },
+    "claim:fl-banks-island-thermokarst-landslides-active-slumps-rise-sixty-fold": {
+      "statement": "1984 年班克斯岛仅有 63 处退行性融冻滑塌表现为活动；此后三十年有超过 4,500 处起始，活动数量在 2013 年达到 4,077。",
+      "scope": "加拿大北极西部的班克斯岛。",
+      "evidence_basis": "对滑塌起始与活动的重复航空与卫星制图。",
+      "locator": "结果：滑塌起始与 2013 年峰值。",
+      "confidence_note": "该清查统计的是一座岛屿上可见的滑塌，并不测量地下冰体积或下游泥沙输出。",
+      "_source_hash": "48cc3e684ccfb2c6"
+    },
+    "claim:fl-banks-island-thermokarst-landslides-most-new-slumps-in-four-summers": {
+      "statement": "新观察到的滑塌中有 86% 出现在 32 个制图年份中的四年：1999、2011、2012 和 2013 年，这些年份与夏季高温相关。",
+      "scope": "加拿大北极西部的班克斯岛。",
+      "evidence_basis": "新观察滑塌的逐年计数与夏季气候的比较。",
+      "locator": "结果：大范围起始的年份。",
+      "confidence_note": "该清查统计的是一座岛屿上可见的滑塌，并不测量地下冰体积或下游泥沙输出。",
+      "_source_hash": "2515145777ccc3c6"
+    },
+    "claim:fl-arctic-permafrost-infrastructure-risk-seventy-percent-infrastructure-in-thaw-zone": {
+      "statement": "多年冻土区内现有基础设施约有 70% 位于到 2050 年近地表多年冻土具有高融化潜力的区域。",
+      "scope": "北半球多年冻土区内的基础设施与居民点。",
+      "evidence_basis": "叠加在基础设施位置上的集合地温模拟。",
+      "locator": "结果：到 2050 年的基础设施暴露。",
+      "confidence_note": "该预估是泛北极灾害图，并非对单个构筑物的工程评估。",
+      "_source_hash": "9b752014e89ce151"
+    },
+    "claim:fl-arctic-permafrost-infrastructure-risk-hydrocarbon-fields-and-settlements-exposed": {
+      "statement": "泛北极基础设施的三分之一，以及俄罗斯北极 45% 的油气开采区，位于本世纪中叶预计发生近地表多年冻土融化的区域。",
+      "scope": "北半球多年冻土区内的基础设施与居民点。",
+      "evidence_basis": "同一融化潜力图与基础设施及开采区的叠置。",
+      "locator": "结果：分部门暴露。",
+      "confidence_note": "该预估是泛北极灾害图，并非对单个构筑物的工程评估。",
+      "_source_hash": "397f0b220382ee7a"
+    },
+    "claim:fl-adelie-penguin-h11n2-antarctica-eight-of-301-penguins-influenza-positive": {
+      "statement": "301 份阿德利企鹅样品中有 8 份含流感病毒 RNA，占 2.7%；其中 6 份来自成鸟，2 份来自雏鸟。",
+      "scope": "2013 年 1—2 月在南极半岛两处地点采样的阿德利企鹅。",
+      "evidence_basis": "针对流感基质基因的实时逆转录 PCR。",
+      "locator": "结果：检出频率。",
+      "confidence_note": "该调查只覆盖一个夏季的两处半岛地点，不能估计这些集群以外的种群流行率。",
+      "_source_hash": "c9b239ca82a594dc"
+    },
+    "claim:fl-adelie-penguin-h11n2-antarctica-four-isolates-are-h11n2": {
+      "statement": "分离到 4 株病毒，全基因组显示它们都是 H11N2 甲型流感病毒，也是首次从南极分离到的流感病毒。",
+      "scope": "2013 年 1—2 月在南极半岛两处地点采样的阿德利企鹅。",
+      "evidence_basis": "病毒分离与全基因组测序。",
+      "locator": "结果：4 株分离株的基因组分析。",
+      "confidence_note": "该调查只覆盖一个夏季的两处半岛地点，不能估计这些集群以外的种群流行率。",
+      "_source_hash": "780d842df259b948"
+    },
+    "claim:fl-barents-sea-boreal-food-web-shifts-arctic-web-more-modular-less-connected": {
+      "statement": "北极巴伦支海食物网比北方食物网具有更高的模块度和更低的连接度。",
+      "scope": "巴伦支海的北方与北极食物网。",
+      "evidence_basis": "对汇编食物网的拓扑网络分析。",
+      "locator": "摘要与结果：结构比较。",
+      "confidence_note": "该分析是对汇编食性的网络比较，并非对每一条摄食关系的新野外普查。",
+      "_source_hash": "d07a20b57e8a22d0"
+    },
+    "claim:fl-barents-sea-boreal-food-web-shifts-boreal-generalists-reduce-modularity": {
+      "statement": "向极进入北极巴伦支海的北方鱼类高度广食，这一特性会提高北极食物网的连接度并降低模块度。",
+      "scope": "巴伦支海的北方与北极食物网。",
+      "evidence_basis": "迁入的北方广食性物种在北极食物网中的物种水平角色。",
+      "locator": "摘要与讨论。",
+      "confidence_note": "该分析是对汇编食性的网络比较，并非对每一条摄食关系的新野外普查。",
+      "_source_hash": "df70fa1e5b8b0bf3"
+    },
+    "claim:fl-toolik-lake-seasonal-bacterioplankton-spring-shift-at-four-degrees": {
+      "statement": "季节性冰雪下、水温 4 °C 时发生浮游细菌群落转变，并与融雪带来的易降解陆源溶解有机质所驱动的细菌生产力年峰值同时出现。",
+      "scope": "阿拉斯加北坡的图利克湖。",
+      "evidence_basis": "16S rRNA 基因 DGGE 与 14C-亮氨酸掺入。",
+      "locator": "摘要与结果：春季转变。",
+      "confidence_note": "DGGE 分辨的是优势条带而非全部稀有群落，且研究只针对一个湖泊。",
+      "_source_hash": "70b5b772396ea234"
+    },
+    "claim:fl-toolik-lake-seasonal-bacterioplankton-summer-shift-after-terrestrial-dom": {
+      "statement": "陆源溶解有机质输入结束后的初夏，湖冰消退且浮游植物群落发展时，发生了第二次群落转变。",
+      "scope": "阿拉斯加北坡的图利克湖。",
+      "evidence_basis": "季节性 DGGE 图谱与有机质来源及浮游植物发展的比较。",
+      "locator": "摘要与结果：初夏转变。",
+      "confidence_note": "DGGE 分辨的是优势条带而非全部稀有群落，且研究只针对一个湖泊。",
+      "_source_hash": "98fae59a8dfe0a5c"
+    },
+    "claim:fl-john-evans-glacier-basal-microbes-basal-ice-contains-diverse-metabolisms": {
+      "statement": "富含碎屑的底部冰含有可在 0.3—4 °C 培养的好氧化能异养菌，以及厌氧硝酸盐还原菌、硫酸盐还原菌和产甲烷菌。",
+      "scope": "努纳武特埃尔斯米尔岛东部约翰·埃文斯冰川的底部冰。",
+      "evidence_basis": "底部冰样品的贫营养低温培养。",
+      "locator": "摘要与结果：培养得到的代谢类群。",
+      "confidence_note": "培养说明冰中能够生长的类群，并不定量冰川内部的原位细胞活性。",
+      "_source_hash": "9fc1801770477773"
+    },
+    "claim:fl-john-evans-glacier-basal-microbes-acetate-respiration-at-near-freezing": {
+      "statement": "好氧化能异养菌在未冻结的底部沉积物中、0.3 °C 条件下，仅需很少有机添加即可把放射性标记乙酸转化为 14CO2。",
+      "scope": "努纳武特埃尔斯米尔岛东部约翰·埃文斯冰川的底部冰。",
+      "evidence_basis": "模拟接近原位底部条件的黑暗培养。",
+      "locator": "结果：0.3 °C 下的乙酸呼吸。",
+      "confidence_note": "培养说明冰中能够生长的类群，并不定量冰川内部的原位细胞活性。",
+      "_source_hash": "2857850aa5aa0bf3"
+    },
+    "claim:fl-arctic-freshwater-soil-inoculation-richness-declines-downslope": {
+      "statement": "沿北极苔原连续体，微生物物种丰富度在土壤水和源头溪流最高，在湖水最低。",
+      "scope": "阿拉斯加北部北极苔原的土壤水、溪流与图利克湖。",
+      "evidence_basis": "小亚基 rRNA 高变区焦磷酸测序。",
+      "locator": "摘要与结果：下坡丰富度。",
+      "confidence_note": "该调查是图利克湖周边的一条水文连续体，接种关系由共有类群推断。",
+      "_source_hash": "b8afe428a80a71eb"
+    },
+    "claim:fl-arctic-freshwater-soil-inoculation-lake-taxa-shared-with-upslope": {
+      "statement": "在下游湖泊中，58% 的细菌类群和 43% 的古菌类群也在上坡群落中检出，其中包括湖中大多数数量占优的类群。",
+      "scope": "阿拉斯加北部北极苔原的土壤水、溪流与图利克湖。",
+      "evidence_basis": "湖泊与上坡样品之间的类群重叠。",
+      "locator": "结果：共有类群。",
+      "confidence_note": "该调查是图利克湖周边的一条水文连续体，接种关系由共有类群推断。",
+      "_source_hash": "7c238b7069760186"
+    },
+    "claim:fl-planococcus-growth-minus-fifteen-growth-at-minus-fifteen": {
+      "statement": "Planococcus halocryophilus Or1 在 −15 °C 生长并分裂，并在冻结多年冻土微宇宙中于 −25 °C 仍保持代谢活性。",
+      "scope": "从埃尔斯米尔岛尤里卡活动层土壤分离的 Planococcus halocryophilus Or1。",
+      "evidence_basis": "尤里卡分离株的生长与活性实验。",
+      "locator": "摘要与结果：零下生长。",
+      "confidence_note": "这些温度界限来自一株实验室菌株和冻结微宇宙，并非多年冻土群落的野外普查。",
+      "_source_hash": "894227412615aa58"
+    },
+    "claim:fl-planococcus-growth-minus-fifteen-osmolyte-genes-support-cold-growth": {
+      "statement": "基因组与转录组表明，Or1 在低温和盐胁迫下维持生长，部分依靠多拷贝的渗透调节物摄取基因。",
+      "scope": "从埃尔斯米尔岛尤里卡活动层土壤分离的 Planococcus halocryophilus Or1。",
+      "evidence_basis": "−15 °C 与 18% NaCl 条件下的基因组注释与转录组。",
+      "locator": "结果：胁迫生理与基因表达。",
+      "confidence_note": "这些温度界限来自一株实验室菌株和冻结微宇宙，并非多年冻土群落的野外普查。",
+      "_source_hash": "1e0f65561ae149ff"
+    },
+    "claim:fl-mertz-polynya-shelf-sediment-prokaryotes-sulfur-cycling-dominates-mertz-sediment": {
+      "statement": "推定与氧化态和还原态硫化合物循环相关的系统型类群，在默茨冰川冰间湖表层沉积物的各层克隆中占很大比例。",
+      "scope": "默茨冰川冰间湖区域水深 761 米的沉积物岩芯。",
+      "evidence_basis": "三个岩芯层位的 16S 克隆文库。",
+      "locator": "摘要与结果：与硫相关的系统型。",
+      "confidence_note": "文库来自一根岩芯，克隆丰度只是群落组成的定性指南。",
+      "_source_hash": "d397b20ab00024ed"
+    },
+    "claim:fl-mertz-polynya-shelf-sediment-prokaryotes-clone-data-match-cell-and-rrna-counts": {
+      "statement": "约 58% 的显微可检测细胞和 45% 的细菌 rRNA 可归入包括变形菌和黄杆菌在内的已知类群，与克隆文库一致。",
+      "scope": "默茨冰川冰间湖区域水深 761 米的沉积物岩芯。",
+      "evidence_basis": "克隆文库与显微观察及 rRNA 的比较。",
+      "locator": "结果：与细胞计数的比较。",
+      "confidence_note": "文库来自一根岩芯，克隆丰度只是群落组成的定性指南。",
+      "_source_hash": "52b929a714a71d1d"
+    },
+    "claim:fl-polar-thaumarchaea-urea-nitrification-polar-thaumarchaea-carry-urease": {
+      "statement": "大多数极地奇古菌具有氨氧化潜力，其中很大一部分还携带脲酶基因，使尿素能够支持硝化作用。",
+      "scope": "北极与南极海水，包括深层水和北极盐跃层。",
+      "evidence_basis": "冬季宏基因组以及对脲酶和氨氧化基因的定量 PCR。",
+      "locator": "摘要与结果：脲酶基因。",
+      "confidence_note": "亮氨酸与碳酸氢盐的单细胞活性较低，因此基因存在并不等于高的原位碳同化。",
+      "_source_hash": "a2e978db1f0470f5"
+    },
+    "claim:fl-polar-thaumarchaea-urea-nitrification-urea-often-exceeds-ammonium": {
+      "statement": "在北极海水中，小型原核生物吸收了来自尿素的碳，且尿素的可获得量常常高于铵。",
+      "scope": "北极与南极海水，包括深层水和北极盐跃层。",
+      "evidence_basis": "原位尿素吸收与浓度测量。",
+      "locator": "结果：尿素吸收与可获得量。",
+      "confidence_note": "亮氨酸与碳酸氢盐的单细胞活性较低，因此基因存在并不等于高的原位碳同化。",
+      "_source_hash": "b4f5b123e1879ef1"
+    },
+    "claim:fl-dry-valley-soil-comparative-survey-four-valley-communities-are-distinct": {
+      "statement": "四个干谷的细菌群落在结构和系统发育上彼此不同，多样性也显著不同。",
+      "scope": "四个地理上彼此分离的麦克默多干谷土壤。",
+      "evidence_basis": "代表性谷地土壤的 16S 焦磷酸测序。",
+      "locator": "摘要与结果：谷间比较。",
+      "confidence_note": "该调查比较的是代表性土壤，并不解析每个谷地内部的季节变化。",
+      "_source_hash": "5dad3ef097676a5a"
+    },
+    "claim:fl-dry-valley-soil-comparative-survey-only-two-phylotypes-in-all-valleys": {
+      "statement": "214 个系统型中只有 2 个在四个谷地都出现，这挑战了干谷土壤由少数广布物种组成的看法。",
+      "scope": "四个地理上彼此分离的麦克默多干谷土壤。",
+      "evidence_basis": "四个谷地之间的系统型重叠。",
+      "locator": "结果：共有系统型。",
+      "confidence_note": "该调查比较的是代表性土壤，并不解析每个谷地内部的季节变化。",
+      "_source_hash": "e4a913316f0ebc92"
+    },
+    "claim:fl-southern-ocean-lytic-lysogenic-infection-higher-lytic-activity-in-subantarctic": {
+      "statement": "生产力较高的亚南极带记录到的裂解性病毒活性，高于铁限制的南极绕极流水域。",
+      "scope": "跨越亚南极带、南极绕极流和南极陆缘海的站点。",
+      "evidence_basis": "两次南大洋断面上的裂解性感染测量。",
+      "locator": "摘要与结果：分区比较。",
+      "confidence_note": "该比较针对两次断面上的海洋学分区，并不解析每一次季节性藻华。",
+      "_source_hash": "94945edd358b8ddb"
+    },
+    "claim:fl-southern-ocean-lytic-lysogenic-infection-viral-infection-varies-by-southern-ocean-zone": {
+      "statement": "裂解性与溶原性感染在亚南极带、南极绕极流和南极陆缘海之间不同，因此南大洋的病毒生产并不均一。",
+      "scope": "跨越亚南极带、南极绕极流和南极陆缘海的站点。",
+      "evidence_basis": "跨分区的裂解性与溶原性感染配对测量。",
+      "locator": "摘要与讨论。",
+      "confidence_note": "该比较针对两次断面上的海洋学分区，并不解析每一次季节性藻华。",
+      "_source_hash": "0ffeb3e0b7dcdb2f"
+    },
+    "claim:fl-ace-lake-meromictic-microbial-layers-ace-lake-layers-host-distinct-populations": {
+      "statement": "艾斯湖在连续水层中含有不同的微生物种群，从有氧混合层经氧跃层到缺氧均质层，后者的甲烷循环已持续约 3,000 年。",
+      "scope": "南极由海水起源的半混合湖艾斯湖。",
+      "evidence_basis": "按深度解析的宏基因组与湖泊分层。",
+      "locator": "摘要与结果：湖泊水层。",
+      "confidence_note": "该研究只针对一个半混合湖，功能归属是基因组与蛋白组潜力。",
+      "_source_hash": "2703e5c53d70e282"
+    },
+    "claim:fl-ace-lake-meromictic-microbial-layers-viruses-shape-cooperation-through-the-lake": {
+      "statement": "综合分析把病毒与噬菌体抗性同整个湖泊中群落成员之间的协作联系起来，而不只限于表层水。",
+      "scope": "南极由海水起源的半混合湖艾斯湖。",
+      "evidence_basis": "六个深度的宏基因组与宏蛋白组比较。",
+      "locator": "摘要与讨论：病毒与协作。",
+      "confidence_note": "该研究只针对一个半混合湖，功能归属是基因组与蛋白组潜力。",
+      "_source_hash": "c84a455b668a3cac"
+    },
+    "claim:fl-antarctic-desert-soil-metaviromes-hypoliths-have-higher-virus-diversity": {
+      "statement": "石英砾石下的石下群落比表层土壤具有更高的病毒多样性，与这些群落先前报道的更高细菌多样性一致。",
+      "scope": "麦克默多干谷的极端干旱荒漠土壤，包括石英砾石下的石下群落。",
+      "evidence_basis": "石下与开阔土壤的宏病毒组比较。",
+      "locator": "摘要与结果：生境比较。",
+      "confidence_note": "这些宏病毒组是两种生境的序列调查，并不测量感染率。",
+      "_source_hash": "a815692786c7031f"
+    },
+    "claim:fl-antarctic-desert-soil-metaviromes-tailed-phages-dominate-both-soils": {
+      "statement": "有尾噬菌体是两种生境中最大的病毒组分，科的丰度顺序同为长尾噬菌体科、肌尾噬菌体科和短尾噬菌体科；开阔土壤中还发现了新的类病毒噬菌体序列。",
+      "scope": "麦克默多干谷的极端干旱荒漠土壤，包括石英砾石下的石下群落。",
+      "evidence_basis": "宏病毒组读段的分类归属。",
+      "locator": "摘要与结果：病毒组成。",
+      "confidence_note": "这些宏病毒组是两种生境的序列调查，并不测量感染率。",
+      "_source_hash": "4e76cf3f8e76ce2d"
+    },
+    "claim:fl-arctic-phantom-midge-bunyavirids-two-divergent-midge-bunyaviruses": {
+      "statement": "来自苔原本土木蚊和侵入苔原幽蚊的基格卢艾克幽蚊病毒与诺姆幽蚊病毒，与五个已知布尼亚病毒属的差异程度大致相当。",
+      "scope": "白令阿拉斯加苔原池塘中的幽蚊。",
+      "evidence_basis": "基因组测序与系统发育比较。",
+      "locator": "摘要与结果：病毒发现。",
+      "confidence_note": "该研究刻画病毒基因组与宿主关联，并不测量幽蚊的疾病。",
+      "_source_hash": "53a75174d8702b4d"
+    },
+    "claim:fl-arctic-phantom-midge-bunyavirids-ancient-bunyavirus-like-sequences-in-insects": {
+      "statement": "昆虫基因组中也发现了布尼亚病毒样序列，表明相关病毒序列在进化过程中已整合进宿主基因组。",
+      "scope": "白令阿拉斯加苔原池塘中的幽蚊。",
+      "evidence_basis": "在昆虫基因组中检索布尼亚病毒样序列。",
+      "locator": "结果：内源病毒序列。",
+      "confidence_note": "该研究刻画病毒基因组与宿主关联，并不测量幽蚊的疾病。",
+      "_source_hash": "b2da19f3f25cd3ff"
+    },
+    "claim:fl-antarctic-fish-antifreeze-diversification-afgp-origin-precedes-later-radiation": {
+      "statement": "南极鱼的主要生态多样化发生在抗冻糖蛋白起源至少 1,000 万年之后，处于晚中新世降温期。",
+      "scope": "南大洋的南极鱼。",
+      "evidence_basis": "时间校准系统发育与气候史的比较。",
+      "locator": "摘要与结果：多样化时间。",
+      "confidence_note": "时间判断是系统发育推断，并非对每一支系的直接化石普查。",
+      "_source_hash": "af0fc1f74bffade0"
+    },
+    "claim:fl-antarctic-fish-antifreeze-diversification-afgp-not-sole-trigger-of-radiation": {
+      "statement": "抗冻蛋白起源与后来多样化之间的时间间隔表明，抗冻糖蛋白并不是南极鱼适应辐射的唯一触发因素。",
+      "scope": "南大洋的南极鱼。",
+      "evidence_basis": "性状起源与生态分化时间的比较。",
+      "locator": "摘要与讨论。",
+      "confidence_note": "时间判断是系统发育推断，并非对每一支系的直接化石普查。",
+      "_source_hash": "adbbd6f13294ad74"
+    },
+    "claim:fl-southern-ocean-aragonite-tipping-point-winter-undersaturation-near-450-ppm": {
+      "statement": "南极极锋以南碳酸根离子的冬季最低值，加上人为二氧化碳吸收，预计在大气二氧化碳达到约 450 ppm 时导致文石不饱和。",
+      "scope": "南极极锋以南的南大洋水域。",
+      "evidence_basis": "季节性碳酸盐观测加上预估的二氧化碳吸收。",
+      "locator": "摘要与结果：450 ppm 阈值。",
+      "confidence_note": "该阈值是碳酸盐化学预估，本身并不测量生物溶解速率。",
+      "_source_hash": "69415dc1d27165d7"
+    },
+    "claim:fl-southern-ocean-aragonite-tipping-point-is92a-undersaturation-by-2030s": {
+      "statement": "在 IPCC IS92a 情景下，南大洋冬季文石不饱和预计在 2030 年前出现，且不晚于 2038 年。",
+      "scope": "南极极锋以南的南大洋水域。",
+      "evidence_basis": "碳酸根离子阈值的情景预估。",
+      "locator": "摘要与结果：IS92a 时间。",
+      "confidence_note": "该阈值是碳酸盐化学预估，本身并不测量生物溶解速率。",
+      "_source_hash": "f55429ad1d547c88"
+    },
+    "claim:fl-south-shetland-amphipod-genetic-structure-island-populations-are-genetically-differentiated": {
+      "statement": "来自四座南设得兰岛屿的孵育型端足类 Cheirimedon femoratus 种群存在遗传分化，并非完全同质。",
+      "scope": "来自迪塞普申岛、乔治王岛、利文斯顿岛和斯诺岛的 Cheirimedon femoratus。",
+      "evidence_basis": "迪塞普申岛、乔治王岛、利文斯顿岛与斯诺岛之间的种群基因组比较。",
+      "locator": "结果：岛屿间结构。",
+      "confidence_note": "该研究覆盖四座岛屿和一种孵育型物种，并不代表全部南大洋底栖生物。",
+      "_source_hash": "a3c38a89ee2efb43"
+    },
+    "claim:fl-south-shetland-amphipod-genetic-structure-brooding-limits-assumed-southern-ocean-mixing": {
+      "statement": "观察到的结构与孵育型端足类有限扩散一致，不同于南设得兰群岛连通性一律很高的假设。",
+      "scope": "来自迪塞普申岛、乔治王岛、利文斯顿岛和斯诺岛的 Cheirimedon femoratus。",
+      "evidence_basis": "将遗传结构与区域海流连通性对照解释。",
+      "locator": "讨论。",
+      "confidence_note": "该研究覆盖四座岛屿和一种孵育型物种，并不代表全部南大洋底栖生物。",
+      "_source_hash": "7663daacbe3eab21"
+    },
+    "claim:fl-arctic-shelf-pcb-marine-production-pcb-storage-tracks-marine-organic-carbon": {
+      "statement": "欧亚北极陆架 111 个站点表层沉积物中的指示性多氯联苯浓度，与沉积有机碳中的海洋来源比例相耦合。",
+      "scope": "欧亚北极陆架 111 个站点的表层沉积物。",
+      "evidence_basis": "111 个站点汇编的同系物特异性多氯联苯测量。",
+      "locator": "结果：多氯联苯浓度与海洋有机碳。",
+      "confidence_note": "陆架汇的预估取决于生物地球化学模型，并以多氯联苯作为模式疏水污染物。",
+      "_source_hash": "ed84231c917c2152"
+    },
+    "claim:fl-arctic-shelf-pcb-marine-production-model-projects-shelf-hoc-sink": {
+      "statement": "该海洋—海冰模型被用于估计随着海洋生产变化，北极陆架对疏水性有机污染物的汇在 21 世纪可能如何变化。",
+      "scope": "欧亚北极陆架 111 个站点的表层沉积物。",
+      "evidence_basis": "与沉积物观测相联系的 FESOM2.1-REcoM3 预估。",
+      "locator": "结果：预估的陆架汇。",
+      "confidence_note": "陆架汇的预估取决于生物地球化学模型，并以多氯联苯作为模式疏水污染物。",
+      "_source_hash": "596c57e15787f352"
+    },
+    "claim:fl-lake-hazen-meltwater-metal-resistance-chromium-and-zinc-rise-with-runoff": {
+      "statement": "铬随径流增加约 60 倍，从拉格尔斯河出口的 0.33 微克/升升至高径流河流的 19.73 微克/升，高径流中锌达到 108 微克/升。",
+      "scope": "埃尔斯米尔岛哈曾湖流域，从拉格尔斯河出口到高径流河流。",
+      "evidence_basis": "沿哈曾湖径流梯度的溶解金属测量。",
+      "locator": "结果：金属浓度。",
+      "confidence_note": "该梯度是一个高北极流域，基因丰度并不是金属毒性的直接度量。",
+      "_source_hash": "c76919eef1e0737a"
+    },
+    "claim:fl-lake-hazen-meltwater-metal-resistance-resistance-genes-respond-by-gene": {
+      "statement": "包括 merA 以及砷、锌和铬相关基因在内的金属抗性基因，表现出与冰川融水相关的基因特异性分化，而不是单一的群落响应。",
+      "scope": "埃尔斯米尔岛哈曾湖流域，从拉格尔斯河出口到高径流河流。",
+      "evidence_basis": "不同径流类别之间的抗性基因测量比较。",
+      "locator": "结果与讨论：基因特异性响应。",
+      "confidence_note": "该梯度是一个高北极流域，基因丰度并不是金属毒性的直接度量。",
+      "_source_hash": "c4f9d1f3e8cf7a42"
+    },
+    "claim:fl-arctic-amplification-summer-circulation-three-summer-hypotheses-remain-open": {
+      "statement": "三个主要假说把北极变化与中纬度夏季天气联系起来：风暴路径减弱、急流移动和准定常波增强。",
+      "scope": "北半球的北极放大与中纬度夏季天气。",
+      "evidence_basis": "对已发表观测与模拟研究的综述。",
+      "locator": "摘要与主要综述部分。",
+      "confidence_note": "该文是综述，并指出这些非线性相互作用尚未得到很好的定量。",
+      "_source_hash": "5eccfce0aaf51ac9"
+    },
+    "claim:fl-arctic-amplification-summer-circulation-arctic-feedbacks-may-favor-persistent-extremes": {
+      "statement": "北极遥相关与其他远程及区域反馈之间的相互作用，可能有利于更持久的干热极端事件，但这些相互作用尚未得到很好的定量。",
+      "scope": "北半球的北极放大与中纬度夏季天气。",
+      "evidence_basis": "对遥相关与反馈证据的综合。",
+      "locator": "摘要与讨论。",
+      "confidence_note": "该文是综述，并指出这些非线性相互作用尚未得到很好的定量。",
+      "_source_hash": "9c193997965660f0"
+    },
+    "claim:fl-antarctic-seabird-h5n1-2024-2025-thirty-of-278-samples-influenza-positive": {
+      "statement": "278 份南极海鸟样品中有 30 份检出甲型流感病毒，其中 8 份确认为 H5 阳性。",
+      "scope": "2024—2025 年南半球夏季采样的南极海鸟，包括半岛集群。",
+      "evidence_basis": "2024—2025 年夏季海鸟样品的监测筛查。",
+      "locator": "讨论：检出汇总。",
+      "confidence_note": "样品中的检出并不是对整个大陆死亡情况的完整普查。",
+      "_source_hash": "fe96e8ee0e4ead15"
+    },
+    "claim:fl-antarctic-seabird-h5n1-2024-2025-ha-sequences-carry-polybasic-cleavage-site": {
+      "statement": "测序的 HA 基因含有多碱性切割位点基序 REKRRKR↓GLF，NA 测序支持将这些分离株归为高致病性 H5N1。",
+      "scope": "2024—2025 年南半球夏季采样的南极海鸟，包括半岛集群。",
+      "evidence_basis": "HA 与 NA 的全基因测序。",
+      "locator": "讨论：分子特征。",
+      "confidence_note": "样品中的检出并不是对整个大陆死亡情况的完整普查。",
+      "_source_hash": "e5a5381eff9209cd"
+    },
+    "claim:fl-antarctic-skua-h5n1-2024-2025-twelve-skua-carcasses-h5n1-positive": {
+      "statement": "14 具贼鸥尸体中有 12 具至少在一种样品类型中检出高致病性禽流感 H5N1，而表观健康贼鸥的粪便为阴性。",
+      "scope": "南极半岛与南设得兰群岛上表观健康的企鹅与鸟类尸体。",
+      "evidence_basis": "尸体拭子与健康鸟粪便的定量 PCR 与测序。",
+      "locator": "结果：尸体检出。",
+      "confidence_note": "本次调查中表观健康企鹅的粪便为阴性，这并不排除其他地点或季节后期的感染。",
+      "_source_hash": "13727faffa74a674"
+    },
+    "claim:fl-antarctic-skua-h5n1-2024-2025-2024-genomes-differ-from-previous-season": {
+      "statement": "2024/2025 年夏季的 H5N1 基因组与 2023/2024 年基因组不在同一进化枝，作者将其解释为与病毒再次传入南极半岛相一致。",
+      "scope": "南极半岛与南设得兰群岛上表观健康的企鹅与鸟类尸体。",
+      "evidence_basis": "杂交捕获基因组与上一季的比较。",
+      "locator": "结果：系统发育位置。",
+      "confidence_note": "本次调查中表观健康企鹅的粪便为阴性，这并不排除其他地点或季节后期的感染。",
+      "_source_hash": "2f54878403e69888"
+    },
+    "claim:fl-pacific-arctic-urea-alexandrium-bloom-urea-is-the-main-dissolved-nitrogen": {
+      "statement": "尿素是最丰富的溶解氮形态，浓度为 1—7 微摩尔/升，较高的尿素与海冰融水相关。",
+      "scope": "太平洋北极表层水，处于亚历山大藻 Alexandrium catenella 夏季水华期间。",
+      "evidence_basis": "太平洋北极表层水的溶解氮测量。",
+      "locator": "结果：氮浓度。",
+      "confidence_note": "这些吸收速率描述的是所采样的水华水体，本身并不能预测水华毒性。",
+      "_source_hash": "b0bd4e130a4764df"
+    },
+    "claim:fl-pacific-arctic-urea-alexandrium-bloom-urea-uptake-exceeds-other-nitrogen": {
+      "statement": "整个浮游植物群落的尿素氮吸收比硝酸盐、铵和溶解游离氨基酸的吸收高 4—18 倍，亚历山大藻也吸收尿素。",
+      "scope": "太平洋北极表层水，处于亚历山大藻 Alexandrium catenella 夏季水华期间。",
+      "evidence_basis": "模拟原位条件下的氮吸收实验。",
+      "locator": "结果：吸收速率。",
+      "confidence_note": "这些吸收速率描述的是所采样的水华水体，本身并不能预测水华毒性。",
+      "_source_hash": "ca5710d860550443"
+    },
+    "claim:fl-haima-natsushima-solemyid-associate-new-natsushima-from-haima": {
+      "statement": "根据采自海马冷泉的标本，描述了新种南海幽蚊鳞虫，它生活在深海蛭螂蛤的外套腔中。",
+      "scope": "采自南海海马冷泉的幽蚊鳞虫标本。",
+      "evidence_basis": "海马标本的形态与分子系统发育分析。",
+      "locator": "摘要与结果：物种描述。",
+      "confidence_note": "该文是物种描述，并不定量这种关联的丰度或营养作用。",
+      "_source_hash": "5ae6bab33656f1ef"
+    },
+    "claim:fl-haima-natsushima-solemyid-associate-haima-association-extends-known-natsushima-hosts": {
+      "statement": "海马记录为该属增加了南海冷泉的出现地点；此前该属已知有三个物种，生活在化能合成生境的双壳类中。",
+      "scope": "采自南海海马冷泉的幽蚊鳞虫标本。",
+      "evidence_basis": "与先前描述的幽蚊鳞虫物种比较。",
+      "locator": "引言与讨论。",
+      "confidence_note": "该文是物种描述，并不定量这种关联的丰度或营养作用。",
+      "_source_hash": "36fe4b629d8830f0"
+    },
+    "claim:fl-scs-seep-bacillus-heptapeptides-two-new-heptapeptides-from-seep-bacillus": {
+      "statement": "对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。",
+      "scope": "从南海冷泉分离的枯草芽孢杆菌 4-L-22。",
+      "evidence_basis": "基因组挖掘、发酵与结构解析。",
+      "locator": "摘要与结果：化合物分离。",
+      "confidence_note": "抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。",
+      "_source_hash": "0711a8c578cd93d8"
+    },
+    "claim:fl-scs-seep-bacillus-heptapeptides-heptapeptides-inhibit-resistant-staphylococcus": {
+      "statement": "诺比酰胺 R3 与已知化合物 A-3302-B 以 3.25—6.5 微克/毫升的最低抑菌浓度抑制多重耐药金黄色葡萄球菌 CCARM 3090。",
+      "scope": "从南海冷泉分离的枯草芽孢杆菌 4-L-22。",
+      "evidence_basis": "针对耐药菌株的抗菌实验。",
+      "locator": "摘要与结果：抗菌活性。",
+      "confidence_note": "抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。",
+      "_source_hash": "58489145fdd05916"
+    },
+    "claim:fl-sonora-margin-cold-seep-anme-anme-2c-dominates-shallow-sulfate-rich-sediment": {
+      "statement": "ANME-2c 在具有代谢活性的古菌群落中占优势，并在富硫酸盐的浅层沉积物中与互营细菌物理结合，其中包括一个新的 ANME-2c Sonora 谱系。",
+      "scope": "加利福尼亚湾瓜伊马斯盆地索诺拉陆缘转换断层上的冷泉。",
+      "evidence_basis": "冷泉沉积物的分子调查与显微观察。",
+      "locator": "摘要与结果：ANME-2c。",
+      "confidence_note": "该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。",
+      "_source_hash": "a14df76078fc5feb"
+    },
+    "claim:fl-sonora-margin-cold-seep-anme-anme-1-more-prevalent-in-deepest-sediment": {
+      "statement": "ANME-1 在最深的沉积物样品中更为普遍，其互营结合方式随硫酸盐浓度而变化。",
+      "scope": "加利福尼亚湾瓜伊马斯盆地索诺拉陆缘转换断层上的冷泉。",
+      "evidence_basis": "古菌群落与硫酸盐剖面的深度比较。",
+      "locator": "结果：深层沉积物中的 ANME-1。",
+      "confidence_note": "该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。",
+      "_source_hash": "5b95fd53e2fea2a3"
+    },
+    "claim:fl-black-sea-anme-lipid-patterns-anme1-mats-yield-cyclized-tetraethers": {
+      "statement": "以 ANME-1 古菌为主的群落产生了嗜热生物典型的内部环化四醚脂质。",
+      "scope": "黑海西北部水深 230 米、由厌氧甲烷氧化驱动的碳酸盐礁。",
+      "evidence_basis": "以 ANME-1 为主的礁体菌席脂质分析。",
+      "locator": "摘要与结果：ANME-1 脂质。",
+      "confidence_note": "这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。",
+      "_source_hash": "c1a1622b5709ee6e"
+    },
+    "claim:fl-black-sea-anme-lipid-patterns-anme2-mats-yield-hydroxyarchaeol-and-crocetane": {
+      "statement": "以 ANME-2 古菌为主的群落产生 sn-2-羟基古菌醇，并伴有藏花烷和藏花烯。",
+      "scope": "黑海西北部水深 230 米、由厌氧甲烷氧化驱动的碳酸盐礁。",
+      "evidence_basis": "以 ANME-2 为主的菌席脂质分析。",
+      "locator": "摘要与结果：ANME-2 脂质。",
+      "confidence_note": "这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。",
+      "_source_hash": "61168494a85a1705"
+    },
+    "claim:fl-eel-river-anme-mcra-genes-four-mcra-types-linked-to-anme": {
+      "statement": "从冷泉沉积物、培养物和 fosmid 中获得的五个新 mcrA 类型里，有四个与 ANME-1 或 ANME-2 相关。",
+      "scope": "东北太平洋伊尔河海盆与蒙特雷峡谷的甲烷渗漏沉积物。",
+      "evidence_basis": "mcrA 克隆文库以及与 16S 类群的系统发育比较。",
+      "locator": "摘要与结果：mcrA 归属。",
+      "confidence_note": "部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。",
+      "_source_hash": "036bcd4e7176326b"
+    },
+    "claim:fl-eel-river-anme-mcra-genes-nonseep-sediment-grows-anme-after-incubation": {
+      "statement": "培养前在非冷泉沉积物中未检出 ANME，但冷泉与非冷泉沉积物的生物反应器富集中都长出了甲烷氧化古菌。",
+      "scope": "东北太平洋伊尔河海盆与蒙特雷峡谷的甲烷渗漏沉积物。",
+      "evidence_basis": "培养前的 PCR 筛查与 AMIS 生物反应器富集。",
+      "locator": "结果：冷泉与非冷泉富集。",
+      "confidence_note": "部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。",
+      "_source_hash": "48a397e00fcbfff9"
+    },
+    "claim:fl-sulfate-aom-energy-conservation-model-anme-and-srb-have-similar-atp-yields": {
+      "statement": "模型预测 ANME 与硫酸盐还原菌以相近产量合成 ATP，每摩尔甲烷或硫酸盐为 0.23—0.24 摩尔 ATP，热力学效率约为 60%。",
+      "scope": "介导厌氧甲烷氧化的 ANME—硫酸盐还原菌聚集体的机理模型。",
+      "evidence_basis": "酶约束的动力学代谢模型。",
+      "locator": "摘要与结果：ATP 产量。",
+      "confidence_note": "这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。",
+      "_source_hash": "0e26cc0ef45522d2"
+    },
+    "claim:fl-sulfate-aom-energy-conservation-model-anme-have-higher-energy-return": {
+      "statement": "由于底物活化更有效，ANME 的模型能量投资回报为 18%，高于硫酸盐还原伙伴的 11%。",
+      "scope": "介导厌氧甲烷氧化的 ANME—硫酸盐还原菌聚集体的机理模型。",
+      "evidence_basis": "伙伴之间模型投资回报的比较。",
+      "locator": "摘要与结果：投资回报。",
+      "confidence_note": "这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。",
+      "_source_hash": "81a6ae570e53eb52"
+    },
+    "claim:fl-cold-seep-fungus-naphthopyranone-dimers-two-naphthopyranone-clusters-in-seep-fungus": {
+      "statement": "从深海冷泉沉积物分离的 Penicillium javanicum OUCF108 基因组含有两个同源的萘并吡喃酮生物合成簇 pig1 和 pig2。",
+      "scope": "从深海冷泉沉积物分离的 Penicillium javanicum OUCF108；论文未给出冷泉名称。",
+      "evidence_basis": "全基因组测序与生物合成基因簇注释。",
+      "locator": "摘要与结果：基因簇鉴定。",
+      "confidence_note": "冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。",
+      "_source_hash": "96cea998e350f0b4"
+    },
+    "claim:fl-cold-seep-fungus-naphthopyranone-dimers-laccase-fasciclin-controls-dimerization": {
+      "statement": "漆酶—粘连蛋白系统调节这些基因簇所产萘并吡喃酮的区域选择性二聚化。",
+      "scope": "从深海冷泉沉积物分离的 Penicillium javanicum OUCF108；论文未给出冷泉名称。",
+      "evidence_basis": "基因敲除与异源途径重构。",
+      "locator": "结果：功能表征。",
+      "confidence_note": "冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。",
+      "_source_hash": "e4217f7aff87b3ea"
+    },
+    "claim:fl-seep-bacterium-infrared-sulfur-infrared-light-raises-sulfur-production": {
+      "statement": "940 纳米红外光由 Erythrobacter flavus 21-3 中的细菌光敏色素 BPHP-15570 感知，并调节零价硫的生产。",
+      "scope": "从深海冷泉分离的 Erythrobacter flavus 21-3；实验室机理不依赖冷泉名称。",
+      "evidence_basis": "实验室培养中的光照与光受体实验。",
+      "locator": "摘要与结果：红外感应。",
+      "confidence_note": "该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。",
+      "_source_hash": "ec5d498f5ed2151d"
+    },
+    "claim:fl-seep-bacterium-infrared-sulfur-c-di-gmp-relays-the-light-signal": {
+      "statement": "活化的 BPHP-15570 刺激二鸟苷酸环化酶 DGC-0450，产生的环二鸟苷酸由 mPilZ-1753 结合，从而触发硫生产途径。",
+      "scope": "从深海冷泉分离的 Erythrobacter flavus 21-3；实验室机理不依赖冷泉名称。",
+      "evidence_basis": "把光受体与硫生产联系起来的生化途径检验。",
+      "locator": "摘要与结果：信号传递。",
+      "confidence_note": "该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。",
+      "_source_hash": "ac27705495d89769"
     }
   },
   "concepts": {
@@ -38713,6 +40121,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-19T05:19:32.736730+00:00",
+  "generated_at": "2026-12-19T06:07:01.762237+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

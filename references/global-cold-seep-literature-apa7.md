@@ -1,6 +1,6 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-12-19–2026-12-19; 532 DOI records.
+Discovery window: 2016-12-19–2026-12-19; 533 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
 
@@ -77,6 +77,8 @@ Bolek, A., Beattie, M. N., Norooz Oliaee, J., MacLeod, R., Skeeter, J., Morse, P
 Borrelli, C., Gabitov, R. I., Liu, M.-C., Hertwig, A. T., & Panieri, G. (2020). The benthic foraminiferal δ34s records flux and timing of paleo methane emissions. *Scientific Reports, 10*(1), Article 1304. https://doi.org/10.1038/s41598-020-58353-4
 
 Boulard, M., Edinger, E., de Moura Neves, B., Normandeau, A., Côté, D., Ostiguy, J., Sherwood, O., Adebayo, O., & Hubert, C. (2026). Evaluating the relationship between cold-water corals and a cold seep in a submarine slope failure at the northeast Saglek bank cold-water coral hotspot, eastern Canadian Arctic. *Arctic Science*, Article as-2026-0033. https://doi.org/10.1139/as-2026-0033
+
+Bowman, G., Jensvold, Z., & Jin, Q. (2025). Exploring energy conservation in sulphate‐dependent anaerobic methane‐oxidising consortia through metabolic modelling. *Environmental Microbiology, 27*(7), Article e70156. https://doi.org/10.1111/1462-2920.70156
 
 Brandily, C., LeCuff, N., Donval, J.-P., Guyader, V., De Prunele, A., Cathalot, C., Croguennec, C., Caprais, J.-C., & Ruffine, L. (2021). A GC-SSIM-CRDS system: Coupling a gas chromatograph with a cavity ring-down spectrometer for onboard twofold analysis of molecular and isotopic compositions of natural gases during ocean-going research expeditions. *Analytica Chimica Acta, 1184*, Article 339040. https://doi.org/10.1016/j.aca.2021.339040
 

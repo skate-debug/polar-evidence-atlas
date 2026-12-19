@@ -2537,6 +2537,35 @@
       "inspected_abstract_sha256": null
     },
     {
+      "doi": "10.1038/ismej.2013.18",
+      "candidate_id": "global-seep-candidate:10-1038-ismej-2013-18",
+      "source_id": "src:fl-sonora-margin-cold-seep-anme",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3721105/",
+      "locator": "Abstract and Results: ANME-2c.",
+      "reason": "Cite for ANME-dominated, metabolically active archaeal communities in cold Sonora Margin seep sediments.",
+      "reason_zh": "可引用于索诺拉陆缘低温冷泉沉积物中以 ANME 为主、具有代谢活性的古菌群落。",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1038/nature05227",
       "candidate_id": "global-seep-candidate:10-1038-nature05227",
       "source_id": "src:gcs-haakon-mosby-methane-sink",
@@ -4155,6 +4184,32 @@
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
     },
     {
+      "doi": "10.1073/pnas.0401188101",
+      "candidate_id": "global-seep-candidate:10-1073-pnas-0401188101",
+      "source_id": "src:fl-black-sea-anme-lipid-patterns",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC503748/",
+      "locator": "Abstract and Results: ANME-1 lipids.",
+      "reason": "Cite for lipid patterns that distinguish ANME-1- and ANME-2-dominated seep consortia.",
+      "reason_zh": "可引用于区分以 ANME-1 和 ANME-2 为主的冷泉聚集体的脂质模式。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "community"
+      ],
+      "sites": [
+        "black-sea"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1073/pnas.072210299",
       "candidate_id": "global-seep-candidate:10-1073-pnas-072210299",
       "source_id": "src:gcs-anme-fish-sims",
@@ -5376,6 +5431,32 @@
       "inspected_abstract_sha256": null
     },
     {
+      "doi": "10.1111/1462-2920.70156",
+      "candidate_id": "global-seep-candidate:10-1111-1462-2920-70156",
+      "source_id": "src:fl-sulfate-aom-energy-conservation-model",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287890/",
+      "locator": "Abstract and Results: ATP yields.",
+      "reason": "Cite for modelled ATP yields and thermodynamic efficiencies of ANME and sulfate-reducing partners.",
+      "reason_zh": "可引用于 ANME 与硫酸盐还原伙伴的模型 ATP 产量和热力学效率。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
+    },
+    {
       "doi": "10.1111/1462-2920.70213",
       "candidate_id": "global-seep-candidate:10-1111-1462-2920-70213",
       "source_id": "src:gcs-anme-lipid-inorganic-carbon",
@@ -6225,6 +6306,32 @@
       "inspected_abstract_sha256": "4ac01dfb59627fc758aeda70fc566797946299f3329baf4e216bd78b8e849c5d"
     },
     {
+      "doi": "10.1128/aem.69.9.5483-5491.2003",
+      "candidate_id": "global-seep-candidate:10-1128-aem-69-9-5483-5491-2003",
+      "source_id": "src:fl-eel-river-anme-mcra-genes",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC194966/",
+      "locator": "Abstract and Results: mcrA assignments.",
+      "reason": "Cite for mcrA genes associated with ANME-1 and ANME-2 in northeast Pacific seep sediments.",
+      "reason_zh": "可引用于东北太平洋冷泉沉积物中与 ANME-1 和 ANME-2 相关的 mcrA 基因。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "genomes"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1128/aem.71.1.467-479.2005",
       "candidate_id": "global-seep-candidate:10-1128-aem-71-1-467-479-2005",
       "source_id": "src:gcs-anme-seep-distribution",
@@ -6481,13 +6588,28 @@
     {
       "doi": "10.1128/msystems.00473-25",
       "candidate_id": "global-seep-candidate:10-1128-msystems-00473-25",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-seep-bacterium-infrared-sulfur",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12172448/",
+      "locator": "Abstract and Results: infrared sensing.",
+      "reason": "Cite for infrared-light regulation of zero-valent sulfur production in a cold-seep bacterium.",
+      "reason_zh": "可引用于冷泉细菌中红外光对零价硫生产的调节。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "sulfur",
+        "cultivation"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1128/msystems.01179-22",
@@ -8874,13 +8996,29 @@
     {
       "doi": "10.3390/ijms27104156",
       "candidate_id": "global-seep-candidate:10-3390-ijms27104156",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-cold-seep-fungus-naphthopyranone-dimers",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207265/",
+      "locator": "Abstract and Results: cluster identification.",
+      "reason": "Cite for a laccase-fasciclin system that controls regioselective naphthopyranone dimerization in a seep-derived fungus.",
+      "reason_zh": "可引用于冷泉来源真菌中控制萘并吡喃酮区域选择性二聚化的漆酶—粘连蛋白系统。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "microeukaryotes",
+        "cultivation",
+        "genomes"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.3390/jof11120878",

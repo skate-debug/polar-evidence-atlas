@@ -331,7 +331,7 @@ Yu, Z.-C., Chen, X.-L., Shen, Q.-T., Zhao, D.-L., Tang, B.-L., Su, H.-N., Wu, Z.
 
 ## Antarctic prokaryotes / 南极原核生物
 
-229 classics, 55 foundations and 1 curated baselines.
+229 classics, 54 foundations and 1 curated baselines.
 
 Abell, G. C. J., & Bowman, J. P. (2005). Ecological and biogeographic relationships of class Flavobacteria in the Southern Ocean. *FEMS Microbiology Ecology, 51*(2), 265–277. https://doi.org/10.1016/j.femsec.2004.09.001
 
@@ -684,8 +684,6 @@ Murray, A. E., Preston, C. M., Massana, R., Taylor, L. T., Blakis, A., Wu, K., &
 Musilova, M., Wright, G., Ward, J. M., & Dartnell, L. R. (2015). Isolation of radiation-resistant bacteria from Mars analog Antarctic Dry Valleys by preselection, and the correlation between radiation and desiccation resistance. *Astrobiology, 15*(12), 1076–1090. https://doi.org/10.1089/ast.2014.1278
 
 Muñoz, P. A., Márquez, S. L., González-Nilo, F. D., Márquez-Miranda, V., & Blamey, J. M. (2017). Structure and application of antifreeze proteins from Antarctic bacteria. *Microbial Cell Factories, 16*(1), Article 138. https://doi.org/10.1186/s12934-017-0737-2
-
-Mykytczuk, N. C. S., Foote, S. J., Omelon, C. R., Southam, G., Greer, C. W., & Whyte, L. G. (2013). Bacterial growth at −15 °C; molecular insights from the permafrost bacterium Planococcus halocryophilus Or1. *The ISME Journal, 7*(6), 1211–1226. https://doi.org/10.1038/ismej.2013.8 [Foundation]
 
 Nadeau, T.-L., Milbrandt, E. C., & Castenholz, R. W. (2001). Evolutionary relationships of cultivated Antarctic oscillatorians (cyanobacteria). *Journal of Phycology, 37*(4), 650–654. https://doi.org/10.1046/j.1529-8817.2001.037004650.x
 
@@ -2397,7 +2395,7 @@ Zheng, H., Beamer, S. K., Matak, K. E., & Jaczynski, J. (2019). Effect of κ-car
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-912 classics, 128 foundations and 5 curated baselines.
+911 classics, 128 foundations and 5 curated baselines.
 
 A. Woodgate, R., & Peralta‐Ferriz, C. (2021). Warming and freshening of the Pacific inflow to the Arctic from 1990‐2019 implying dramatic shoaling in Pacific winter water ventilation of the Arctic water column. *Geophysical Research Letters, 48*(9), Article e2021GL092528. https://doi.org/10.1029/2021gl092528
 
@@ -2744,8 +2742,6 @@ Cottier, F., Tverberg, V., Inall, M., Svendsen, H., Nilsen, F., & Griffiths, C. 
 Coumou, D., Di Capua, G., Vavrus, S., Wang, L., & Wang, S. (2018). The influence of Arctic amplification on mid-latitude summer circulation. *Nature Communications, 9*(1), Article 2959. https://doi.org/10.1038/s41467-018-05256-8
 
 Craig, H. (1961). Isotopic variations in meteoric waters. *Science, 133*(3465), 1702–1703. https://doi.org/10.1126/science.133.3465.1702 [Foundation]
-
-Crump, B. C., Kling, G. W., Bahr, M., & Hobbie, J. E. (2003). Bacterioplankton community shifts in an Arctic lake correlate with seasonal changes in organic matter source. *Applied and Environmental Microbiology, 69*(4), 2253–2268. https://doi.org/10.1128/aem.69.4.2253-2268.2003
 
 Cunningham, S. A., Alderson, S. G., King, B. A., & Brandon, M. A. (2003). Transport and variability of the Antarctic Circumpolar Current in Drake Passage. *Journal of Geophysical Research: Oceans, 108*(C5), Article 2001JC001147. https://doi.org/10.1029/2001jc001147
 

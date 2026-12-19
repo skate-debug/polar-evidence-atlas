@@ -5707,6 +5707,31 @@
       "inspected_abstract_sha256": "3b31b598ef6ae4534c727001e0cc4fdf415b4403f41e2d36ccea968f4e3b2166"
     },
     {
+      "doi": "10.3390/molecules31030547",
+      "candidate_id": "seep-candidate:10-3390-molecules31030547",
+      "source_id": "src:fl-scs-seep-bacillus-heptapeptides",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12899971/",
+      "locator": "Abstract and Results: compound isolation.",
+      "reason": "Cite for two new heptapeptides from a South China Sea cold-seep Bacillus and their activity against resistant S. aureus.",
+      "reason_zh": "可引用于南海冷泉芽孢杆菌的两个新七肽及其对耐药金黄色葡萄球菌的活性。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "cultivation",
+        "genomes"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.3390/s22041351",
       "status": "screened_context",
       "access_level": "title_only",
@@ -6011,17 +6036,28 @@
     },
     {
       "doi": "10.6620/zs.2024.63-41",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.6620/zs.2024.63-41",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-6620-zs-2024-63-41",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-haima-natsushima-solemyid-associate",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289410/",
+      "locator": "Abstract and Results: species description.",
+      "reason": "Cite for Natsushima nanhaiensis living with a solemyid clam at the Haima cold seep.",
+      "reason_zh": "可引用于海马冷泉中与蛭螂蛤共同生活的南海幽蚊鳞虫。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "microeukaryotes"
+      ],
+      "sites": [
+        "haima"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.7717/peerj.3565",
