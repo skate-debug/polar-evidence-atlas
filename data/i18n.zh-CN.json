@@ -25240,6 +25240,902 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "03e4dc88e932d0da"
+    },
+    "src:fl-antarctic-soil-warming-consistent-microbial-shifts": {
+      "title": "增温引起的南极土壤微生物变化在多种环境中一致",
+      "study_type": "为期三年的开顶箱土壤增温实验，结合扩增子测序与功能基因芯片",
+      "study_profile": {
+        "spatial_scope": "福克兰群岛、西格尼岛与安克雷奇岛的植被地和裸地样地土壤。",
+        "temporal_scope": "开顶箱于 2003—2004 年南半球夏季安装；分子样品在 3 年后的 2006—2007 年采集。",
+        "sample_design": "用 16S 焦磷酸测序、定量 PCR、真菌 DGGE 与 GeoChip 2.0 比较配对的开顶箱与对照样地。",
+        "measured_or_derived": [
+          "配对开顶箱与对照样地；土壤呼吸与真菌 18S 定量 PCR。",
+          "配对样地的 16S 焦磷酸测序与 GeoChip 杂交。"
+        ]
+      },
+      "key_findings": [
+        "3 年后，开顶箱使夏季平均土壤温度升高 0.70 °C，土壤呼吸比对照高 32.6%，且各环境中真菌丰度更高。",
+        "增温样地中酸杆菌相对丰度更低；GeoChip 检出的功能基因平均数由对照的 213.3 降至开顶箱样地的 68.4。"
+      ],
+      "limitations": [
+        "开顶箱改变的不只是温度；功能基因结果也取决于 GeoChip 所覆盖的基因。"
+      ],
+      "cite_for": [
+        "可引用于亚南极与海洋性南极土壤在约 3 年野外增温后出现的一致微生物响应。"
+      ],
+      "do_not_overcite": [
+        "开顶箱改变的不只是温度；功能基因结果也取决于 GeoChip 所覆盖的基因。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "038b629ff94f9ad9"
+    },
+    "src:fl-arctic-winter-bathycoccus-amundsen-gulf": {
+      "title": "北极冬季宏基因组揭示巴夫藻在阿蒙森湾的季节格局",
+      "study_type": "北极微微型浮游植物的季节性 18S 扩增子调查与 12 月宏基因组",
+      "study_profile": {
+        "spatial_scope": "加拿大波弗特海阿蒙森湾的表层与盐跃层水体。",
+        "temporal_scope": "2007 年 11 月至 2008 年 7 月；宏基因组样品采于 2007 年 12 月 13 日。",
+        "sample_design": "追踪 DNA 与 RNA 扩增子中的青绿藻读段，并从冬季宏基因组组装巴夫藻基因组。",
+        "measured_or_derived": [
+          "11 月至 7 月的 V4 18S 扩增子。",
+          "2007 年 12 月 13 日 10 米水深的鸟枪法宏基因组。"
+        ]
+      },
+      "key_findings": [
+        "11 月与 12 月极夜期间，DNA 与 RNA 读段中有很高比例属于巴夫藻，而不是夏季占优势的微单胞藻。",
+        "12 月巴夫藻宏基因组组装基因组覆盖 Ban7 参考基因组约 90%，而微单胞藻参考基因组仅回收约 20%。"
+      ],
+      "limitations": [
+        "冬季基因组来自一份 12 月宏基因组；关于病毒抑制微单胞藻的说法是对标记基因比例的解释。"
+      ],
+      "cite_for": [
+        "可引用于阿蒙森湾冬季巴夫藻占优势，及其属于沿岸 B1 分支。"
+      ],
+      "do_not_overcite": [
+        "冬季基因组来自一份 12 月宏基因组；关于病毒抑制微单胞藻的说法是对标记基因比例的解释。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "78592ea8f3027255"
+    },
+    "src:fl-thawing-permafrost-legacy-industrial-contamination": {
+      "title": "冻土融化对数千处遗留工业污染场地构成环境威胁",
+      "study_type": "北极多年冻土区工业与污染场地的泛北极空间汇编及融化预估",
+      "study_profile": {
+        "spatial_scope": "北纬 55° 以北、模拟多年冻土概率高于 50% 的北极多年冻土主导区域。",
+        "temporal_scope": "工业与污染清单截至约 2020—2021 年，融化预估至 2050 与 2100 年。",
+        "sample_design": "用 OpenStreetMap 与 APSEA 绘制工业场地，由阿拉斯加与加拿大数据外推污染场地数量，并用气候情景驱动多年冻土模式。",
+        "measured_or_derived": [
+          "工业清单与多年冻土图的空间叠加，并结合北美污染场地清单。",
+          "由过去气候与未来预估驱动的多年冻土数值模拟。"
+        ]
+      },
+      "key_findings": [
+        "北极多年冻土主导区域约有 4500 处工业场地；外推得到 13,000 至 20,000 处可能受污染的场地。",
+        "在 RCP 8.5 情景下，到 2100 年几乎所有现有工业与污染场地都将位于受多年冻土退化影响的区域。"
+      ],
+      "limitations": [
+        "污染场地总数是外推结果，俄罗斯部分不确定性很大；多年冻土模式分辨率为 1 度。"
+      ],
+      "cite_for": [
+        "可引用于北极多年冻土区约 4500 处工业场地，以及估计 13,000 至 20,000 处污染场地。"
+      ],
+      "do_not_overcite": [
+        "污染场地总数是外推结果，俄罗斯部分不确定性很大；多年冻土模式分辨率为 1 度。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d1161c63c7905bc6"
+    },
+    "src:fl-antarctic-fur-seal-fecal-and-serum-virome": {
+      "title": "病毒宏基因组揭示南极毛皮海狮中持续存在及食源性病毒",
+      "study_type": "南极毛皮海狮粪便与血清的靶向与非靶向病毒测序",
+      "study_profile": {
+        "spatial_scope": "在欺骗岛柯林斯角上岸的幼年与亚成年雄性南极毛皮海狮。",
+        "temporal_scope": "上岸雄性个体的粪便与血清采样；对 12 份粪便与 10 份血清样品测序。",
+        "sample_design": "对混合粪便浓缩物与单份血清分别做有无脊椎动物病毒探针富集的测序。",
+        "measured_or_derived": [
+          "毛皮海狮粪便混合样的病毒宏基因组组装。",
+          "粪便样品靶向与非靶向测序的合并结果。"
+        ]
+      },
+      "key_findings": [
+        "四个粪便混合样均回收到毛皮海狮小 RNA 样病毒读段；一条重叠群覆盖参考基因组的 96.91%，核苷酸一致性为 99.38%。",
+        "粪便病毒序列中 83.59% 归为未知病毒，其后依次为无脊椎动物病毒 8.75%、噬菌体 4.46% 和脊椎动物病毒 3.11%。"
+      ],
+      "limitations": [
+        "粪便混合样合并三只动物，食源性病毒无法与感染区分，小 RNA 样病毒的致病性未知。"
+      ],
+      "cite_for": [
+        "可引用于欺骗岛雄性毛皮海狮全部四个粪便混合样中检出毛皮海狮小 RNA 样病毒。"
+      ],
+      "do_not_overcite": [
+        "粪便混合样合并三只动物，食源性病毒无法与感染区分，小 RNA 样病毒的致病性未知。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "af200403e7700f41"
+    },
+    "src:fl-southern-ocean-cooling-itcz-stratocumulus": {
+      "title": "副热带云是南大洋遥相关影响热带太平洋的关键",
+      "study_type": "南大洋降温的耦合模式集合与区域云锁定实验",
+      "study_profile": {
+        "spatial_scope": "南纬 65°—45° 的南大洋辐射降温及其对热带太平洋的遥相关。",
+        "temporal_scope": "ETIN-MIP 模拟在快速调整之后、模式第 101—150 年进行分析。",
+        "sample_design": "在八个耦合模式中降低南大洋太阳辐射，并在 CESM1-CAM5 中关闭副热带层积云反馈。",
+        "measured_or_derived": [
+          "ETIN-MIP 南大洋降温实验的多模式平均。",
+          "关闭区域云辐射反馈的 CESM1-CAM5 模拟。"
+        ]
+      },
+      "key_findings": [
+        "南大洋降温使东南热带太平洋的降温强于东北部，从而使东太平洋热带辐合带北移。",
+        "关闭南美洲以西的层积云反馈后，东南太平洋降温区减弱 24.7%。"
+      ],
+      "limitations": [
+        "强迫是理想化的太阳辐射削减，云锁定结果来自一个模式。"
+      ],
+      "cite_for": [
+        "可引用于南大洋降温后东太平洋热带辐合带北移，并由副热带层积云放大。"
+      ],
+      "do_not_overcite": [
+        "强迫是理想化的太阳辐射削减，云锁定结果来自一个模式。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "16eccf38121fb8fe"
+    },
+    "src:fl-vostok-liquid-veins-psychrophile-habitat": {
+      "title": "深层南极冰中嗜冷微生物的栖息环境",
+      "study_type": "提出沃斯托克深层冰中液态脉可作为微生物栖息地的概念与观测综合",
+      "study_profile": {
+        "spatial_scope": "沃斯托克冰芯，包括冰川冰与沃斯托克湖上方的增生冰。",
+        "temporal_scope": "截至 1999 年的冰芯证据，涵盖数十万年的冰川冰与较年轻的增生冰。",
+        "sample_design": "综合已发表的细胞计数、冰化学与脉体观测，估计嗜冷微生物能否在晶粒边界液态脉中存续。",
+        "measured_or_derived": [
+          "晶粒边界液态脉中富集离子的能量与碳收支。",
+          "文中综述的已发表冰芯细胞计数与活力测定。"
+        ]
+      },
+      "key_findings": [
+        "作者估计，在较冷的冰川冰中，酸性液态脉至少可维持每立方厘米 1 个细胞。",
+        "在沃斯托克冰芯深至约 3600 米、接近沃斯托克湖表面处，已发现微生物，其中一些可能仍有活力。"
+      ],
+      "limitations": [
+        "该文提出栖息地与检测策略，本身并未在未融化的液态脉中观察到活细胞。"
+      ],
+      "cite_for": [
+        "可引用于沃斯托克冰中连通液态脉可在寒冷冰川冰中维持至少每立方厘米 1 个细胞的提议。"
+      ],
+      "do_not_overcite": [
+        "该文提出栖息地与检测策略，本身并未在未融化的液态脉中观察到活细胞。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "69fbffb0e66537aa"
+    },
+    "src:fl-hpai-h5n5-atlantic-walrus-svalbard": {
+      "title": "2023 年斯瓦尔巴群岛大西洋海象检出高致病性禽流感 H5N5",
+      "study_type": "对一头死亡大西洋海象的高致病性禽流感 H5N5 病例报告与部分基因组测序",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴群岛报告约 10—20 头死亡海象后，在霍彭岛发现的一头死亡大西洋海象。",
+        "temporal_scope": "尸体发现于 2023 年夏季；序列命名为 A/walrus/Norway/1/2023。",
+        "sample_design": "用逆转录 PCR 检测鼻、眼、口拭子，并从鼻孔拭子测序 HA、NA 与 PB2。",
+        "measured_or_derived": [
+          "针对基质蛋白与核蛋白片段的两项逆转录 PCR。",
+          "HA、NA 与 PB2 的序列比较。"
+        ]
+      },
+      "key_findings": [
+        "霍彭岛海象的鼻孔拭子流感 A 病毒检测阳性，Cq 值为 32 与 34。",
+        "与斯瓦尔巴禽源指示病例相比，海象 PB2 片段有两个氨基酸替换，其中包括 E627K。"
+      ],
+      "limitations": [
+        "仅采样一头尸体，病毒 RNA 载量低，作者未能确认感染是死亡原因。"
+      ],
+      "cite_for": [
+        "可引用于大西洋海象中首次记录的高致病性禽流感 H5N5，序列与禽源毒株相近。"
+      ],
+      "do_not_overcite": [
+        "仅采样一头尸体，病毒 RNA 载量低，作者未能确认感染是死亡原因。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "6ec9a836e1765574"
+    },
+    "src:fl-southern-beaufort-polar-bear-serum-anelloviruses": {
+      "title": "快速气候变化时期南波弗特海北极熊的血清病毒组",
+      "study_type": "南波弗特海北极熊血清病毒的宏基因组调查",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加州北部的南波弗特海北极熊亚种群。",
+        "temporal_scope": "2004—2015 年间采集的 24 头北极熊血清。",
+        "sample_design": "对血清 DNA 测序，并检验细环病毒多样性或载量是否随种群、行为或生理指标变化。",
+        "measured_or_derived": [
+          "北极熊血清的宏基因组 DNA 测序。",
+          "北极熊细环病毒组的系统发育与关联分析。"
+        ]
+      },
+      "key_findings": [
+        "24 头北极熊的血清检出 48 种不同的细环病毒，未检出其他与真核宿主相关的病毒。",
+        "细环病毒两两遗传距离与采样日期差正相关；多样性与载量则与所测种群、行为或生理变量无关。"
+      ],
+      "limitations": [
+        "样本为 24 头熊；细环病毒尚不知致病；时间趋势是与采样日期的相关。"
+      ],
+      "cite_for": [
+        "可引用于北极熊血清中的 48 种细环病毒，及其与所测应激指标无关。"
+      ],
+      "do_not_overcite": [
+        "样本为 24 头熊；细环病毒尚不知致病；时间趋势是与采样日期的相关。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b2e6bff505ab01c0"
+    },
+    "src:fl-resolute-beach-hydrocarbon-biodegradation-potential": {
+      "title": "高北极近岸海水与海滩沉积物微生物组的烃降解潜力",
+      "study_type": "高北极海滩沉积物与近岸海水的扩增子与长读长宏基因组调查",
+      "study_profile": {
+        "spatial_scope": "努纳武特康沃利斯岛雷索卢特湾附近的五处海滩。",
+        "temporal_scope": "2018、2019、2021 与 2022 年夏季；19 份沉积物与 22 份表层海水样品。",
+        "sample_design": "测序 16S/18S 扩增子与 MinION 宏基因组，重建 63 个中等质量 MAG，并筛查烃生物降解基因。",
+        "measured_or_derived": [
+          "对 MinION 宏基因组筛查烃生物降解基因。",
+          "MAG 重建与 KEGG 注释。"
+        ]
+      },
+      "key_findings": [
+        "在至少携带 52 个烃生物降解基因之一的类群中，Granulosicoccus antarcticus 占 6.5% 至 28.7%；油罐场海滩例外，Cycloclasticus 以 6.5% 最丰富。",
+        "宏基因组得到 63 个过滤后的中等质量 MAG；沉积物 MAG 的芳香族降解通路比海水 MAG 更广。"
+      ],
+      "limitations": [
+        "烃基因表示潜力而非实测降解速率，且未获得高质量 MAG。"
+      ],
+      "cite_for": [
+        "可引用于雷索卢特海滩与海水微生物组中的烃降解基因，包括油罐场海滩的一株 Cycloclasticus MAG。"
+      ],
+      "do_not_overcite": [
+        "烃基因表示潜力而非实测降解速率，且未获得高质量 MAG。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a0f84c98869c3114"
+    },
+    "src:fl-pan-arctic-soil-moisture-tundra-carbon": {
+      "title": "泛北极土壤水分对苔原碳固存与植物生产力的控制",
+      "study_type": "苔原碳通量、温度与土壤水分的泛北极涡度相关分析",
+      "study_profile": {
+        "spatial_scope": "泛北极连续多年冻土苔原上的 11 个涡度相关站点。",
+        "temporal_scope": "各站记录 6 至 19 年，合计 99 个站年通量，其中 74 个站年有土壤水分。",
+        "sample_design": "将生长度日、饱和水汽压差与土壤水分分别关联到 6、7、8 月的净生态系统交换、总初级生产力与生态系统呼吸。",
+        "measured_or_derived": [
+          "涡度相关通量与土壤水分的偏相关。",
+          "总初级生产力对生长度日的多项式与线性拟合。"
+        ]
+      },
+      "key_findings": [
+        "在统计控制生长度日之后，各夏季月份总初级生产力与土壤水分正相关；6 月与 7 月土壤水分越高，净 CO2 吸收越多。",
+        "7 月生长度日超过约 250 °C 时，苔藓—禾草主导与灌木主导站点的总初级生产力都趋平或略降。"
+      ],
+      "limitations": [
+        "部分站年缺少土壤水分，偏相关解释的方差低于 30%。"
+      ],
+      "cite_for": [
+        "可引用于较高土壤水分伴随较高总初级生产力，以及 7 月生长度日超过约 250 °C 时总初级生产力趋平或下降。"
+      ],
+      "do_not_overcite": [
+        "部分站年缺少土壤水分，偏相关解释的方差低于 30%。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2dc82cfc1e01b721"
+    },
+    "src:fl-delayed-h5n1-incursion-antarctic-region": {
+      "title": "高致病性禽流感 H5N1 意外延迟进入南极地区",
+      "study_type": "在首批确诊南极病例之前的多站点监测与 H5N1 观察汇编",
+      "study_profile": {
+        "spatial_scope": "南极锋以南的南极及邻近亚南极岛屿。",
+        "temporal_scope": "采样时间为 2022 年 11 月初至 2023 年 3 月底，以及 2023 年 10 月至 2024 年 2 月底。",
+        "sample_design": "采集迁徙海鸟拭子，并汇编异常死亡与临床症状观察。",
+        "measured_or_derived": [
+          "逆转录定量 PCR 监测与死亡观察汇编。",
+          "2023/2024 季的监测汇编。"
+        ]
+      },
+      "key_findings": [
+        "2022/2023 年，20 个地点外表健康鸟类的拭子，以及福克兰群岛与南乔治亚死亡鸟类的拭子，高致病性禽流感检测均为阴性。",
+        "尽管 2023 年 10 月福克兰群岛、11 月南乔治亚已有确诊病例，2023 年 11 月至 2024 年 2 月初南极半岛 16 个地点的样品与观察仍为阴性；半岛首批阳性报告出现在 2 月中旬。"
+      ],
+      "limitations": [
+        "检测阴性不能证明未采样群落中不存在病毒；部分 2023/2024 疑似病例没有样品。"
+      ],
+      "cite_for": [
+        "可引用于 2022/2023 季高致病性禽流感检测阴性，以及随后限于南极半岛地区的 2023/2024 传入。"
+      ],
+      "do_not_overcite": [
+        "检测阴性不能证明未采样群落中不存在病毒；部分 2023/2024 疑似病例没有样品。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "61d50c34cd9ca9de"
+    },
+    "src:fl-antarctic-ralstonia-phages-long-distance-dispersal": {
+      "title": "宿主相关噬菌体在类地外环境南极的扩散",
+      "study_type": "用雪宏基因组追踪宿主相关噬菌体基因组片段在南极的扩散",
+      "study_profile": {
+        "spatial_scope": "三个南极站点的表层雪，并与西南极半岛海水比较。",
+        "temporal_scope": "采样站点的雪宏基因组，并将读段映射到西南极半岛海水。",
+        "sample_design": "重建噬菌体基因组片段、指定宿主，并映射读段以检验远距离样品间的一致性。",
+        "measured_or_derived": [
+          "宏基因组读段映射与核苷酸多态性分析。",
+          "表层雪宏基因组中的噬菌体基因组重建。"
+        ]
+      },
+      "key_findings": [
+        "雪站中 13 个高度一致的噬菌体基因组片段在 5,338 千米外的西南极半岛海水中被检出。",
+        "重建了一个完整的温和噬菌体基因组，并与 Ralstonia pickettii 12D 参考基因组中的原噬菌体几乎完全比对。"
+      ],
+      "limitations": [
+        "雪样 DNA 产量很低；相同噬菌体片段本身并不能证明活体运输。"
+      ],
+      "cite_for": [
+        "可引用于在距雪采样站 5,338 千米处检出高度一致的拉尔斯顿菌相关噬菌体片段。"
+      ],
+      "do_not_overcite": [
+        "雪样 DNA 产量很低；相同噬菌体片段本身并不能证明活体运输。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2e9be297667d8d68"
+    },
+    "src:fl-arctic-antarctic-pack-ice-bacterial-overlap": {
+      "title": "北极与南极浮冰细菌群落的多样性与结构",
+      "study_type": "北极与南极浮冰细菌的培养、克隆文库与 FISH 比较",
+      "study_profile": {
+        "spatial_scope": "斯瓦尔巴以北与弗拉姆海峡的多年北极浮冰，以及威德尔海与拉扎列夫海的南极浮冰。",
+        "temporal_scope": "北极冰芯采自 1997—2000 年夏季；南极冰采自 1986 年冬季与 1994 年秋季。",
+        "sample_design": "对分离株与克隆文库的 16S 基因测序，并用 FISH 定量类群。",
+        "measured_or_derived": [
+          "115 株北极与 87 株南极浮冰分离株的 16S 测序。",
+          "浮冰样品的荧光原位杂交。"
+        ]
+      },
+      "key_findings": [
+        "115 株北极分离株中的 33 个北极系统型，多数与已描述的南极物种或作者的南极分离株一致性超过 97%。",
+        "FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌；两极 α-变形菌与噬纤维菌—黄杆菌类群各约 25%。"
+      ],
+      "limitations": [
+        "北极与南极样品来自不同年份与季节，培养只能回收群落的一部分。"
+      ],
+      "cite_for": [
+        "可引用于北极与南极浮冰系统型高度重叠，以及 FISH 显示的 γ-变形菌优势。"
+      ],
+      "do_not_overcite": [
+        "北极与南极样品来自不同年份与季节，培养只能回收群落的一部分。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d30446f7d54d9962"
+    },
+    "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes": {
+      "title": "弗里克塞尔湖天然与人工微生物席中蓝细菌的形态与分子多样性",
+      "study_type": "弗里克塞尔湖微生物席及其培养席的显微观察与 16S/ITS 分析",
+      "study_profile": {
+        "spatial_scope": "麦克默多干谷弗里克塞尔湖的野外微生物席，以及用同一种接种物培养的冷适应席。",
+        "temporal_scope": "野外席样品及由其建立的底栖梯度培养室培养物。",
+        "sample_design": "用光学显微镜鉴定形态型，用克隆文库、DGGE 与测序鉴定系统型。",
+        "measured_or_derived": [
+          "野外席的光学显微镜与 16S 克隆文库。",
+          "回收 16S 序列的系统发育定位。"
+        ]
+      },
+      "key_findings": [
+        "显微观察鉴定出 8 个蓝细菌形态型，分子分析则发现 15 个系统型。",
+        "本研究的 16S 序列分属 11 个系统发育谱系，其中 3 个仅为南极所有，2 个为新谱系。"
+      ],
+      "limitations": [
+        "研究仅针对一个湖泊微生物席；形态上见到的节球藻与水线藻未回收到相应序列。"
+      ],
+      "cite_for": [
+        "可引用于弗里克塞尔湖微生物席中 8 个蓝细菌形态型与 15 个系统型的对比。"
+      ],
+      "do_not_overcite": [
+        "研究仅针对一个湖泊微生物席；形态上见到的节球藻与水线藻未回收到相应序列。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e72968af50af44ec"
+    },
+    "src:fl-arctic-winter-sea-ice-bacteria-minus-20": {
+      "title": "北极冬季海冰中细菌在零下 2 至 20 °C 的活性",
+      "study_type": "在原位温度下分析冬季海冰芯中呼吸活跃与颗粒附着细菌",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加巴罗（今乌特恰维克）附近的冬季海冰。",
+        "temporal_scope": "冰芯采于 1999、2000 与 2001 年冬季。",
+        "sample_design": "在匹配原位温度与盐度的卤水条件下融化海冰，用 CTC 与 DAPI 染色，并做 FISH。",
+        "measured_or_derived": [
+          "在原位温度与卤水盐度下融化冰样后的 CTC 培养。",
+          "冬季冰样的粒径分级与显微观察。"
+        ]
+      },
+      "key_findings": [
+        "所有冰样，包括最冷的 −20 °C 层，都检出 CTC 活性细菌，占总细胞的 0.5% 至 4%。",
+        "在 −20 °C，几乎所有活性细胞都附着于颗粒；温度越低，附着于颗粒的活性细菌比例越高。"
+      ],
+      "limitations": [
+        "CTC 只标记高度活跃的呼吸细胞；完整冰显微观察无法定量卤水孔隙中的 CTC 染色细胞。"
+      ],
+      "cite_for": [
+        "可引用于北极冬季海冰在 −20 °C 仍有 CTC 活性细菌，最冷层几乎全部附着于颗粒。"
+      ],
+      "do_not_overcite": [
+        "CTC 只标记高度活跃的呼吸细胞；完整冰显微观察无法定量卤水孔隙中的 CTC 染色细胞。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9b5c0f43a91bf603"
+    },
+    "src:fl-h5n1-brown-skuas-james-ross-island-2024": {
+      "title": "2024 年南极詹姆斯罗斯岛棕贼鸥高致病性禽流感 H5N1 的遗传特征",
+      "study_type": "棕贼鸥 H5N1 的基因组测序与系统发育分析",
+      "study_profile": {
+        "spatial_scope": "南极半岛东部詹姆斯罗斯岛的棕贼鸥。",
+        "temporal_scope": "样品于 2024 年 3 月 3 日死亡事件期间采集。",
+        "sample_design": "在 5 只鸟中确认 H5N1，用纳米孔测序基因组，并与区域序列一起做系统发育。",
+        "measured_or_derived": [
+          "逆转录 PCR 确认与纳米孔基因组测序。",
+          "HA 及其他片段的时间标定系统发育。"
+        ]
+      },
+      "key_findings": [
+        "5 只棕贼鸥确认感染 H5N1 2.3.4.4b；测序基因组的 HA 基因一致性超过 99.9%。",
+        "系统发育分析把贼鸥基因组置于与源自南美的南乔治亚序列同一分支。"
+      ],
+      "limitations": [
+        "序列来自一次暴发与一种宿主；贼鸥基因组中未见哺乳动物适应突变。"
+      ],
+      "cite_for": [
+        "可引用于詹姆斯罗斯岛贼鸥的 H5N1 2.3.4.4b 基因组，它们与源自南美的南乔治亚序列聚在一起。"
+      ],
+      "do_not_overcite": [
+        "序列来自一次暴发与一种宿主；贼鸥基因组中未见哺乳动物适应突变。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e9c7ac96db6cd04e"
+    },
+    "src:fl-no-h5n1-south-shetland-early-2023": {
+      "title": "2023 年初南极南设得兰群岛未检出高致病性禽流感 H5N1",
+      "study_type": "对南设得兰野生动物高致病性禽流感 H5N1 的主动临床与分子监测",
+      "study_profile": {
+        "spatial_scope": "利文斯顿岛汉娜角、乔治王岛狮臀岬，以及法尔兹半岛西岸。",
+        "temporal_scope": "2023 年 1 月的监测。",
+        "sample_design": "观察群落临床症状，并用流感 A 逆转录 PCR 检测 207 份环境与泄殖腔样品。",
+        "measured_or_derived": [
+          "针对流感基质基因的实时逆转录 PCR。",
+          "对所调查群落的兽医临床观察。"
+        ]
+      },
+      "key_findings": [
+        "经确认检测后，全部 207 份样品（156 份环境样品与 51 份泄殖腔样品）流感 A 病毒均为阴性。",
+        "在汉娜角、狮臀岬与法尔兹半岛，观察到的鸟类与海豹行为正常，未见异常死亡。"
+      ],
+      "limitations": [
+        "调查覆盖三个地点与 207 份样品，不能排除未采样群落中存在病毒。"
+      ],
+      "cite_for": [
+        "可引用于 2023 年 1 月这些南设得兰站点未从临床或分子检测中发现 H5N1。"
+      ],
+      "do_not_overcite": [
+        "调查覆盖三个地点与 207 份样品，不能排除未采样群落中存在病毒。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "223a1255301d014f"
+    },
+    "src:fl-ardley-island-sympatric-penguin-fecal-viromes": {
+      "title": "阿德利岛三种同域企鹅的粪便病毒组：宿主物种效应有限",
+      "study_type": "三种同域阿德利企鹅属的粪便转录组调查",
+      "study_profile": {
+        "spatial_scope": "乔治王岛附近阿德利岛上的阿德利企鹅、帽带企鹅与巴布亚企鹅。",
+        "temporal_scope": "新鲜粪便采集于 2024 年 12 月至 2025 年 4 月；结果部分写明采样至 2025 年 2 月。",
+        "sample_design": "测序 32 份粪便转录组，注释病毒重叠群，并检验宿主物种对多样性的影响。",
+        "measured_or_derived": [
+          "32 份粪便样品的转录组组装与分类注释。",
+          "粪便病毒组的 Kruskal–Wallis 检验与 PERMANOVA。"
+        ]
+      },
+      "key_findings": [
+        "鉴定出 32 个已知病毒科，未分类序列占病毒读段的一半以上。",
+        "PERMANOVA 检出宿主物种对病毒群落结构的影响（R2 = 0.097，p = 0.021），但物种间丰富度与香农多样性差异不显著。"
+      ],
+      "limitations": [
+        "超过一半病毒读段未能分类，样本为同一岛屿的 32 份粪便。"
+      ],
+      "cite_for": [
+        "可引用于阿德利岛企鹅粪便中的 32 个已知病毒科，以及宿主物种对病毒组组成的微弱影响。"
+      ],
+      "do_not_overcite": [
+        "超过一半病毒读段未能分类，样本为同一岛屿的 32 份粪便。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a8abcddc80d013d6"
+    },
+    "src:fl-avian-cholera-danger-islands-penguin-mortality": {
+      "title": "在南极 H5N1 暴发期间，禽霍乱导致企鹅超大群落大规模死亡",
+      "study_type": "对企鹅死亡事件的野外剖检、组织病理与分子诊断",
+      "study_profile": {
+        "spatial_scope": "威德尔海北部危险群岛中埃罗伊纳岛与比格尔岛的阿德利企鹅超大群落。",
+        "temporal_scope": "2024 年 3 月登岛；作者估计暴发发生在 2024 年 1 月至 2 月初。",
+        "sample_design": "计数尸体并剖检一部分，结合定量 PCR、组织病理与原位杂交检测巴氏杆菌与流感。",
+        "measured_or_derived": [
+          "2024 年 3 月的野外尸体计数。",
+          "定量 PCR、组织病理与抗原检测的综合结果。"
+        ]
+      },
+      "key_findings": [
+        "埃罗伊纳岛主登陆坡计数到 537 具阿德利企鹅尸体，死亡估计约占成年繁殖种群的 1%。",
+        "埃罗伊纳岛被检的 11 只成年阿德利企鹅中有 10 只、比格尔岛被检的 12 只全部，最可能死于禽霍乱；33 只企鹅中 5 只检出流感 RNA，但抗原与病变未能印证。"
+      ],
+      "limitations": [
+        "每座岛只访问一次，尸体计数低估死亡率，雏鸟死因也不够清楚。"
+      ],
+      "cite_for": [
+        "可引用于危险群岛被检成年阿德利企鹅的主要死因是禽霍乱，而非 H5N1。"
+      ],
+      "do_not_overcite": [
+        "每座岛只访问一次，尸体计数低估死亡率，雏鸟死因也不够清楚。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "46907d653a308138"
+    },
+    "src:fl-greenland-dust-provenance-dansgaard-oeschger": {
+      "title": "末次冰期丹斯果—奥什格尔事件期间格陵兰粉尘来源的千年尺度变化",
+      "study_type": "NEEM 冰芯粉尘的铅锶同位素与矿物学分析",
+      "study_profile": {
+        "spatial_scope": "格陵兰西北部 NEEM 冰芯，并与东亚及撒哈拉粉尘源比较。",
+        "temporal_scope": "95 个样品，年代跨度约为距今 31,389 至 108,002 年。",
+        "sample_design": "测定铅锶浓度与同位素并换算为通量，比较冰阶与间冰阶的矿物学。",
+        "measured_or_derived": [
+          "用混合模式贡献分解粉尘通量。",
+          "NEEM 铅锶同位素与颗粒性质同潜在源区的比较。"
+        ]
+      },
+      "key_findings": [
+        "冰阶期间 NGRIP 粉尘沉降通量约为间冰阶的 4.4 倍。",
+        "作者得出结论：末次冰期东亚沙漠很可能一直是主要来源，而冰阶期间撒哈拉贡献显著增加。"
+      ],
+      "limitations": [
+        "来源归属依赖潜在源区的同位素范围；欧洲贡献偏小是由同位素不匹配推断的。"
+      ],
+      "cite_for": [
+        "可引用于东亚沙漠仍是格陵兰粉尘的主要来源，冰阶期间撒哈拉贡献增大。"
+      ],
+      "do_not_overcite": [
+        "来源归属依赖潜在源区的同位素范围；欧洲贡献偏小是由同位素不匹配推断的。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ff52ca3555017bee"
+    },
+    "src:fl-antarctic-ice-rate-induced-tipping-solid-earth": {
+      "title": "当变暖快于固体地球反馈时，南极海洋性冰盖失稳",
+      "study_type": "南极海洋性盆地速率诱导临界转换的冰盖与冰川均衡模拟",
+      "study_profile": {
+        "spatial_scope": "南极冰盖，重点是恢复盆地、极光盆地与西南极冰盖。",
+        "temporal_scope": "从 2015—2025 年基线出发的理想化变暖，以及长期未来积分，包括阶跃实验。",
+        "sample_design": "用不同变暖速率驱动 Yelmo 冰盖模式，并耦合包含地幔黏度差异的冰川均衡调整。",
+        "measured_or_derived": [
+          "冰川均衡调整滞后的冰盖模拟。",
+          "分岔阈值与速率诱导阈值的区域比较。"
+        ]
+      },
+      "key_findings": [
+        "恢复盆地与极光盆地即使在远小于未来排放情景的强迫速率下，也可能发生速率诱导临界转换，包括约每世纪 0.01 K 的速率。",
+        "西南极冰盖的速率诱导临界转换可忽略，威德尔海扇区也仅边缘性出现，因为海洋冰盖不稳定发生前的均衡响应较小。"
+      ],
+      "limitations": [
+        "变暖情景是理想化的，临界转换缺口取决于约束不足的地幔黏度。"
+      ],
+      "cite_for": [
+        "可引用于基岩抬升落后于变暖时，恢复盆地与极光盆地出现速率诱导临界转换。"
+      ],
+      "do_not_overcite": [
+        "变暖情景是理想化的，临界转换缺口取决于约束不足的地幔黏度。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3137e0e1a4ac4f3f"
+    },
+    "src:fl-glacial-carbon-sea-ice-and-circulation": {
+      "title": "南极海冰扩张与环流变化共同导致冰期海洋碳封存",
+      "study_type": "冰期碳储存的理想化海洋—海冰生物地球化学模拟",
+      "study_profile": {
+        "spatial_scope": "冰期边界条件下的全球海洋碳收支，重点是南大洋。",
+        "temporal_scope": "稳态理想化冰期与间冰期状态，背景是过去 80 万年的冰期旋回。",
+        "sample_design": "单独及组合启用降温、南极海冰扩张与环流变化，并分解海洋碳储存。",
+        "measured_or_derived": [
+          "析因海洋—海冰生物地球化学模拟。",
+          "组合强迫与单项强迫加和效应的比较。"
+        ]
+      },
+      "key_findings": [
+        "只有重构的海洋环流与南极海冰扩张共同作用，才再现冰期参照模拟中生物封存碳的增加。",
+        "单独考虑海冰或环流只产生轻微的二氧化碳释出；二者组合则非线性放大生物非平衡碳与大气二氧化碳下降。"
+      ],
+      "limitations": [
+        "模拟未包含铁施肥与全海洋营养盐变化，因此不能再现完整的 90 μatm 冰期二氧化碳下降。"
+      ],
+      "cite_for": [
+        "可引用于只有海冰扩张与环流变化共同作用才再现冰期生物封存碳增加的结果。"
+      ],
+      "do_not_overcite": [
+        "模拟未包含铁施肥与全海洋营养盐变化，因此不能再现完整的 90 μatm 冰期二氧化碳下降。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "afc1f088971f3fbb"
+    },
+    "src:fl-arctic-eider-avian-influenza-antibodies": {
+      "title": "北极繁殖地普通绒鸭对禽流感病毒暴露的年际差异",
+      "study_type": "北极繁殖普通绒鸭存档血浆的血清学分析",
+      "study_profile": {
+        "spatial_scope": "哈得孙湾北部东湾米蒂维克岛群落的雌性普通绒鸭。",
+        "temporal_scope": "2018、2019、2022、2023 与 2024 年的血浆，并与 2007—2011 年较早的抗 NP 数据比较。",
+        "sample_design": "检测 55 份存档血浆的抗 NP、抗 H5 与抗 H7 抗体。",
+        "measured_or_derived": [
+          "对存档血浆做 IDEXX 抗 NP 酶联免疫检测。",
+          "与米蒂维克岛 Hall 等的抗 NP 数据比较。"
+        ]
+      },
+      "key_findings": [
+        "雌性绒鸭抗 NP 抗体阳性率从 2019 年的 76.9%（13 只中 10 只）到 2018、2023 与 2024 年的 100%。",
+        "纳入同一群落的较早数据后，2022—2024 年抗 NP 阳性率高于 2007—2009 年。"
+      ],
+      "limitations": [
+        "样本量小，2020—2021 年无血浆，抗体记录的是既往暴露而非活跃感染。"
+      ],
+      "cite_for": [
+        "可引用于米蒂维克岛绒鸭抗 NP 抗体阳性率较高，采样年份为 76.9% 至 100%。"
+      ],
+      "do_not_overcite": [
+        "样本量小，2020—2021 年无血浆，抗体记录的是既往暴露而非活跃感染。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d57f51da3bb1e208"
+    },
+    "src:fl-gigantidas-platifrons-gill-symbiosis-site-f": {
+      "title": "深海贻贝 Gigantidas platifrons 鳃共生的分子分析",
+      "study_type": "冷泉贻贝的鳃显微观察、含菌细胞转录组与共生菌宏转录组",
+      "study_profile": {
+        "spatial_scope": "采自南海九龙礁 F 站位冷泉的 Gigantidas platifrons。",
+        "temporal_scope": "对 F 站位的多次访问；分子分析使用这些采集的贻贝。",
+        "sample_design": "富集含菌细胞，将其转录组与全鳃比较，并分析共生菌基因表达。",
+        "measured_or_derived": [
+          "鳃丝的双重 FISH 与电子显微镜。",
+          "鳃共生菌的宏转录组测序。"
+        ]
+      },
+      "key_findings": [
+        "每个含菌细胞容纳单一甲烷氧化共生菌的高密度种群；含菌细胞估计不到鳃细胞总数的一半。",
+        "在共生菌宏转录组中，甲烷氧化是最突出的过程；三个颗粒型甲烷单加氧酶是表达最高的蛋白编码基因。"
+      ],
+      "limitations": [
+        "该共生未能在实验室水族箱中维持，含菌细胞富集也可能混合宿主细胞状态。"
+      ],
+      "cite_for": [
+        "可引用于 F 站位 G. platifrons 含菌细胞中的单一甲烷氧化共生菌，以及甲烷单加氧酶在共生菌转录组中占主导。"
+      ],
+      "do_not_overcite": [
+        "该共生未能在实验室水族箱中维持，含菌细胞富集也可能混合宿主细胞状态。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a0191c2cf5141f0f"
+    },
+    "src:fl-scs-seep-sediment-acinetobacter-comparison": {
+      "title": "海山、海沟与冷泉深海沉积物的微生物多样性与生物地球化学循环潜力",
+      "study_type": "海沟、冷泉与海山沉积物的 16S 与宏基因组比较",
+      "study_profile": {
+        "spatial_scope": "北纬 22.16°、东经 119.29°、水深 1,120 米的冷泉沉积物，并与 6,010 米海沟及 1,555 米海山侧翼比较。",
+        "temporal_scope": "沉积物采自 2016 年 7 月至 2019 年 6 月的航次。",
+        "sample_design": "对三个生境各三份亚样品进行 16S 扩增子与宏基因组测序。",
+        "measured_or_derived": [
+          "16S 扩增子测序与 LEfSe 比较。",
+          "沉积物宏基因组的 CAZy 注释。"
+        ]
+      },
+      "key_findings": [
+        "不动杆菌是冷泉沉积物的优势属，占序列的 33.63%；海沟为 0.01%，海山为 0.02%。",
+        "糖苷水解酶、糖酯酶与辅助活性在冷泉沉积物中最高，海山居中，海沟最低。"
+      ],
+      "limitations": [
+        "每个生境只有一个站位与三份亚样品，且未回收到不动杆菌 MAG。"
+      ],
+      "cite_for": [
+        "可引用于南海冷泉沉积物中不动杆菌相对海沟与海山沉积物占优势。"
+      ],
+      "do_not_overcite": [
+        "每个生境只有一个站位与三份亚样品，且未回收到不动杆菌 MAG。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "78b40a79d390f51f"
+    },
+    "src:fl-pythia-oasis-cascadia-warm-seafloor-seep": {
+      "title": "温暖高通量海底渗漏揭示中部卡斯卡迪亚俯冲带的流体来源与超压",
+      "study_type": "对一处温暖、以水为主的海底渗漏的遥控潜水器、水声与地球化学研究",
+      "study_profile": {
+        "spatial_scope": "卡斯卡迪亚俯冲带俄勒冈中部陆缘的皮提亚绿洲，水深约 1,040 米。",
+        "temporal_scope": "2014 年发现，2015—2018 年进行遥控潜水器与声学调查。",
+        "sample_design": "测量喷口温度、流量与流体化学，并比较渗漏附近与背景地震测线的地温梯度。",
+        "measured_or_derived": [
+          "遥控潜水器在喷口孔内的温度测量。",
+          "喷口流体的主要离子化学。"
+        ]
+      },
+      "key_findings": [
+        "孔口内测得温度 2016 年为 11.8 °C、2017 年为 12.6 °C，明显高于约 3 °C 的背景温度。",
+        "喷口流体氯离子为海水的 62%；作者将其解释为深部矿物脱水释放的淡水稀释。"
+      ],
+      "limitations": [
+        "流速由下潜视频估计；深部流体来源由化学推断，并非钻探实测。"
+      ],
+      "cite_for": [
+        "可引用于皮提亚绿洲喷口流体温度 11.8—12.6 °C，以及估计孔口流量每秒 196 至 589 毫升。"
+      ],
+      "do_not_overcite": [
+        "流速由下潜视频估计；深部流体来源由化学推断，并非钻探实测。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d5b9e1320b2eacef"
+    },
+    "src:fl-anme-2b-polyphosphate-hydrate-ridge": {
+      "title": "多模态显微揭示海洋甲烷氧化 ANME-2 古菌及其互营伙伴的亚群特征",
+      "study_type": "甲烷渗漏沉积物中 ANME-2 聚集体的 FISH 与电子显微镜关联分析",
+      "study_profile": {
+        "spatial_scope": "来自海德拉特海脊甲烷渗漏沉积物及其培养的 ANME-2 聚集体。",
+        "temporal_scope": "用 FISH-EM 与连续块面成像分析的沉积物样品与实验室培养物。",
+        "sample_design": "用 FISH 鉴定 ANME-2b 与 ANME-2c 细胞，再用透射电镜与能谱检查超微结构、颗粒与伙伴细胞。",
+        "measured_or_derived": [
+          "ANME-2b 聚集体的 FISH-TEM。",
+          "ANME-2 亚群的 FISH-TEM 比较。"
+        ]
+      },
+      "key_findings": [
+        "FISH-TEM 检查的 18 个 ANME-2b 聚集体中，有 16 个观察到直径约 100 纳米的胞内颗粒。",
+        "类多聚磷酸盐颗粒出现在 ANME-2b 中；海德拉特海脊两个渗漏点的 20 多个其他 ANME-2 聚集体中未见。"
+      ],
+      "limitations": [
+        "颗粒身份依赖 FISH 后的能谱分析；渗漏培养物也不是原位速率测量。"
+      ],
+      "cite_for": [
+        "可引用于海德拉特海脊聚集体中 ANME-2b 含类多聚磷酸盐颗粒，而其他 ANME-2 类群没有。"
+      ],
+      "do_not_overcite": [
+        "颗粒身份依赖 FISH 后的能谱分析；渗漏培养物也不是原位速率测量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "08f7be710a4a743b"
+    },
+    "src:fl-santa-monica-sediment-free-anme-enrichment": {
+      "title": "海洋甲烷渗漏无沉积物甲烷营养富集培养物的群落结构与微生物关联",
+      "study_type": "从甲烷渗漏岩芯中无沉积物富集 ANME-硫酸盐还原菌聚集体",
+      "study_profile": {
+        "spatial_scope": "加利福尼亚圣莫尼卡海盆水深 860 米的甲烷渗漏沉积物。",
+        "temporal_scope": "岩芯采于 2013 年 5 月 7 日；富集培养维持 3 年。",
+        "sample_design": "按密度与粒径分离聚集体，在无沉积物条件下培养，并回收宏基因组组装基因组。",
+        "measured_or_derived": [
+          "Percoll 分离与粒径过滤后的无沉积物富集。",
+          "岩芯采集与层位选择。"
+        ]
+      },
+      "key_findings": [
+        "在 3 年间，ANME-2a/2b 及其互营伙伴 SEEP-SRB1/2 在无沉积物的限定实验室条件下适应并生长。",
+        "源岩芯采自水深 860 米、温度 4 °C 的白色微生物席内；富集使用硫酸盐耦合厌氧甲烷氧化活性高的 6 至 12 厘米层。"
+      ],
+      "limitations": [
+        "只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。"
+      ],
+      "cite_for": [
+        "可引用于圣莫尼卡海盆渗漏沉积物中 ANME-2a/2b 与 SEEP-SRB1/2 的无沉积物生长。"
+      ],
+      "do_not_overcite": [
+        "只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "139231810d344dfc"
+    },
+    "src:fl-simulated-cadiz-cold-seep-eruption-aom": {
+      "title": "模拟冷泉喷发驱动的有机碳循环增强与微生物群落转变",
+      "study_type": "用泥火山富集物在高压生物反应器中模拟冷泉喷发",
+      "study_profile": {
+        "spatial_scope": "最初来自加的斯湾 Captain Arutyunov 泥火山、水深 1,200 米的厌氧甲烷氧化富集物。",
+        "temporal_scope": "接种物已培养 8 年；随后六次培养各持续 2 个月。",
+        "sample_design": "分别调节培养压力与甲烷分压，并追踪硫化物产生与群落组成。",
+        "measured_or_derived": [
+          "高压生物反应器中每 2 天测定硫化物。",
+          "模拟喷发实验中的压力处理。"
+        ]
+      },
+      "key_findings": [
+        "培养压力为 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa，硫化物产生由每天 2.30 微摩尔增至 8.21 微摩尔。",
+        "培养压力 30 MPa 且甲烷分压较低时没有硫化物产生；甲烷升至 12 MPa 后检出活性。"
+      ],
+      "limitations": [
+        "群落是培养 8 年的富集物，不是未扰动渗漏沉积物；喷发用压力阶跃表示。"
+      ],
+      "cite_for": [
+        "可引用于培养压力 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa 后硫化物产生增加。"
+      ],
+      "do_not_overcite": [
+        "群落是培养 8 年的富集物，不是未扰动渗漏沉积物；喷发用压力阶跃表示。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "58a2798954324809"
+    },
+    "src:fl-global-cold-seep-virulome-resistome": {
+      "title": "深海冷泉微生物的致病与抗生素耐药风险",
+      "study_type": "冷泉沉积物中毒力、耐药与可移动基因的宏基因组调查",
+      "study_profile": {
+        "spatial_scope": "全球分布的 16 个冷泉站点沉积物。",
+        "temporal_scope": "来自 16 个站点的 165 份沉积物样品汇编。",
+        "sample_design": "在渗漏宏基因组与 MAG 中注释毒力因子、抗生素耐药基因与可移动元件。",
+        "measured_or_derived": [
+          "冷泉基因目录的毒力因子注释。",
+          "全球冷泉沉积物宏基因组。"
+        ]
+      },
+      "key_findings": [
+        "检出的毒力因子中高风险占 4.75%，其中外毒素基因 0.05%、内毒素基因 4.7%；95.25% 被归为低风险。",
+        "该调查分析了 16 个冷泉站点的 165 份沉积物样品，并从 689 个宏基因组组装基因组中鉴定毒力类别。"
+      ],
+      "limitations": [
+        "毒力与耐药由基因目录推断，高风险类别遵循作者的分类。"
+      ],
+      "cite_for": [
+        "可引用于全球冷泉沉积物群落中高风险毒力因子占比低，为 4.75%。"
+      ],
+      "do_not_overcite": [
+        "毒力与耐药由基因目录推断，高风险类别遵循作者的分类。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "0afc16dcf99112e7"
+    },
+    "src:fl-guaymas-hydrothermal-and-octopus-mound-seep": {
+      "title": "瓜伊马斯盆地轴部与离轴沉积物在不同热与地球化学状态下的微生物群落",
+      "study_type": "瓜伊马斯热液、冷泉与背景沉积物的温度、地球化学与 16S 比较",
+      "study_profile": {
+        "spatial_scope": "加利福尼亚湾瓜伊马斯盆地南部热液沉积物，以及离轴中央冷泉章鱼丘。",
+        "temporal_scope": "采样于亚特兰蒂斯号 AT37-06 航次，2016 年 12 月 6—29 日。",
+        "sample_design": "测量温度剖面与孔隙水化学，并对插管岩芯的细菌与古菌群落测序。",
+        "measured_or_derived": [
+          "瓜伊马斯沉积物岩芯的古菌 16S 调查。",
+          "中央冷泉岩芯与热液及背景岩芯的群落比较。"
+        ]
+      },
+      "key_findings": [
+        "ANME-1 序列在完全覆席的高温岩芯 4862-08、4869-25 与 4870-16 中相对丰度最高。",
+        "章鱼丘冷泉岩芯 4867-14 与其他沉积物不同：ANME-1b 序列频率高，且最常见的 20 个细菌类群中没有 SEEP-SRB1。"
+      ],
+      "limitations": [
+        "冷泉比较依据少量章鱼丘岩芯；瓜伊马斯是带有冷泉叠加的热液盆地。"
+      ],
+      "cite_for": [
+        "可引用于瓜伊马斯高温覆席沉积物中 ANME-1 占优势，以及章鱼丘冷泉岩芯中 ANME-1b 富集。"
+      ],
+      "do_not_overcite": [
+        "冷泉比较依据少量章鱼丘岩芯；瓜伊马斯是带有冷泉叠加的热液盆地。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "11df8c1c61283dea"
+    },
+    "src:fl-peary-land-halotolerant-bacterial-isolates": {
+      "title": "极北格陵兰新型耐盐细菌的基因组适应",
+      "study_type": "北极格陵兰耐盐细菌的培养与基因组测序",
+      "study_profile": {
+        "spatial_scope": "格陵兰北部皮里地的 Citronen 峡湾、Kap København 与 Cape Morris Jessup。",
+        "temporal_scope": "培养土壤与生物结皮样品获得细菌分离株，并对选定菌株测序基因组。",
+        "sample_design": "在含盐培养基上分离细菌，测试氯化钠条件下的生长，并分析基因组中的渗透保护与生物合成基因。",
+        "measured_or_derived": [
+          "土壤与生物结皮样品的培养。",
+          "基因组测序及与最近亲缘的比较。"
+        ]
+      },
+      "key_findings": [
+        "从皮里地三个地点获得 49 株细菌分离株，作者称这是这些地区首次分离到的菌株。",
+        "基因组测序分离株中有 66% 与最近已知亲缘的遗传距离足够远，可能代表新种；这些基因组携带离子转运蛋白与渗透保护基因。"
+      ],
+      "limitations": [
+        "收集的是三个地点的可培养细菌；新种地位是基因组距离推断，并非正式描述。"
+      ],
+      "cite_for": [
+        "可引用于皮里地的 49 株细菌分离株，以及基因组测序分离株中 66% 与最近已知亲缘足够远、可能代表新种。"
+      ],
+      "do_not_overcite": [
+        "收集的是三个地点的可培养细菌；新种地位是基因组距离推断，并非正式描述。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d4677baf4502a483"
     }
   },
   "claims": {
@@ -34450,6 +35346,518 @@
       "locator": "结果与结论。",
       "confidence_note": "ANME-1 优势由碳酸盐样品中的生物标志物与序列推断，而不是速率测量。",
       "_source_hash": "e8f72e6cd38c0031"
+    },
+    "claim:fl-antarctic-soil-warming-consistent-microbial-shifts-otc-warming-raises-respiration-and-fungi": {
+      "statement": "3 年后，开顶箱使夏季平均土壤温度升高 0.70 °C，土壤呼吸比对照高 32.6%，且各环境中真菌丰度更高。",
+      "scope": "福克兰群岛、西格尼岛与安克雷奇岛的植被地和裸地样地土壤。",
+      "evidence_basis": "配对开顶箱与对照样地；土壤呼吸与真菌 18S 定量 PCR。",
+      "locator": "结果：环境参数与微生物丰度。",
+      "confidence_note": "开顶箱改变的不只是温度；功能基因结果也取决于 GeoChip 所覆盖的基因。",
+      "_source_hash": "80c6f0cf9925046c"
+    },
+    "claim:fl-antarctic-soil-warming-consistent-microbial-shifts-warming-lowers-acidobacteria-and-functional-richness": {
+      "statement": "增温样地中酸杆菌相对丰度更低；GeoChip 检出的功能基因平均数由对照的 213.3 降至开顶箱样地的 68.4。",
+      "scope": "福克兰群岛、西格尼岛与安克雷奇岛的植被地和裸地样地土壤。",
+      "evidence_basis": "配对样地的 16S 焦磷酸测序与 GeoChip 杂交。",
+      "locator": "结果：群落组成与土壤微生物功能。",
+      "confidence_note": "开顶箱改变的不只是温度；功能基因结果也取决于 GeoChip 所覆盖的基因。",
+      "_source_hash": "d9260b08e7b63f78"
+    },
+    "claim:fl-arctic-winter-bathycoccus-amundsen-gulf-bathycoccus-reads-high-in-november-december": {
+      "statement": "11 月与 12 月极夜期间，DNA 与 RNA 读段中有很高比例属于巴夫藻，而不是夏季占优势的微单胞藻。",
+      "scope": "加拿大波弗特海阿蒙森湾的表层与盐跃层水体。",
+      "evidence_basis": "11 月至 7 月的 V4 18S 扩增子。",
+      "locator": "摘要与结果：青绿藻季节格局。",
+      "confidence_note": "冬季基因组来自一份 12 月宏基因组；关于病毒抑制微单胞藻的说法是对标记基因比例的解释。",
+      "_source_hash": "a81b5b4f799870c2"
+    },
+    "claim:fl-arctic-winter-bathycoccus-amundsen-gulf-december-mag-covers-90-percent-ban7": {
+      "statement": "12 月巴夫藻宏基因组组装基因组覆盖 Ban7 参考基因组约 90%，而微单胞藻参考基因组仅回收约 20%。",
+      "scope": "加拿大波弗特海阿蒙森湾的表层与盐跃层水体。",
+      "evidence_basis": "2007 年 12 月 13 日 10 米水深的鸟枪法宏基因组。",
+      "locator": "摘要与讨论：巴夫藻与微单胞藻。",
+      "confidence_note": "冬季基因组来自一份 12 月宏基因组；关于病毒抑制微单胞藻的说法是对标记基因比例的解释。",
+      "_source_hash": "206ff8b872c5de73"
+    },
+    "claim:fl-thawing-permafrost-legacy-industrial-contamination-4500-industrial-sites-on-permafrost": {
+      "statement": "北极多年冻土主导区域约有 4500 处工业场地；外推得到 13,000 至 20,000 处可能受污染的场地。",
+      "scope": "北纬 55° 以北、模拟多年冻土概率高于 50% 的北极多年冻土主导区域。",
+      "evidence_basis": "工业清单与多年冻土图的空间叠加，并结合北美污染场地清单。",
+      "locator": "工业场地与泛北极污染场地估计。",
+      "confidence_note": "污染场地总数是外推结果，俄罗斯部分不确定性很大；多年冻土模式分辨率为 1 度。",
+      "_source_hash": "56594310a0af5487"
+    },
+    "claim:fl-thawing-permafrost-legacy-industrial-contamination-rcp85-almost-all-sites-in-thaw-zone-by-2100": {
+      "statement": "在 RCP 8.5 情景下，到 2100 年几乎所有现有工业与污染场地都将位于受多年冻土退化影响的区域。",
+      "scope": "北纬 55° 以北、模拟多年冻土概率高于 50% 的北极多年冻土主导区域。",
+      "evidence_basis": "由过去气候与未来预估驱动的多年冻土数值模拟。",
+      "locator": "受多年冻土融化影响的工业与污染场地。",
+      "confidence_note": "污染场地总数是外推结果，俄罗斯部分不确定性很大；多年冻土模式分辨率为 1 度。",
+      "_source_hash": "163f65c1fa2d6ea5"
+    },
+    "claim:fl-antarctic-fur-seal-fecal-and-serum-virome-picorna-like-virus-in-all-four-fecal-pools": {
+      "statement": "四个粪便混合样均回收到毛皮海狮小 RNA 样病毒读段；一条重叠群覆盖参考基因组的 96.91%，核苷酸一致性为 99.38%。",
+      "scope": "在欺骗岛柯林斯角上岸的幼年与亚成年雄性南极毛皮海狮。",
+      "evidence_basis": "毛皮海狮粪便混合样的病毒宏基因组组装。",
+      "locator": "结果与讨论：毛皮海狮小 RNA 样病毒。",
+      "confidence_note": "粪便混合样合并三只动物，食源性病毒无法与感染区分，小 RNA 样病毒的致病性未知。",
+      "_source_hash": "66c243d1dfb6c33a"
+    },
+    "claim:fl-antarctic-fur-seal-fecal-and-serum-virome-unknown-viruses-dominate-fecal-sequences": {
+      "statement": "粪便病毒序列中 83.59% 归为未知病毒，其后依次为无脊椎动物病毒 8.75%、噬菌体 4.46% 和脊椎动物病毒 3.11%。",
+      "scope": "在欺骗岛柯林斯角上岸的幼年与亚成年雄性南极毛皮海狮。",
+      "evidence_basis": "粪便样品靶向与非靶向测序的合并结果。",
+      "locator": "结果与讨论：病毒—宿主分布。",
+      "confidence_note": "粪便混合样合并三只动物，食源性病毒无法与感染区分，小 RNA 样病毒的致病性未知。",
+      "_source_hash": "fbbe06a3f5e31b83"
+    },
+    "claim:fl-southern-ocean-cooling-itcz-stratocumulus-southern-ocean-cooling-shifts-itcz-northward": {
+      "statement": "南大洋降温使东南热带太平洋的降温强于东北部，从而使东太平洋热带辐合带北移。",
+      "scope": "南纬 65°—45° 的南大洋辐射降温及其对热带太平洋的遥相关。",
+      "evidence_basis": "ETIN-MIP 南大洋降温实验的多模式平均。",
+      "locator": "南大洋到热带太平洋的遥相关。",
+      "confidence_note": "强迫是理想化的太阳辐射削减，云锁定结果来自一个模式。",
+      "_source_hash": "6b69a9011b77f933"
+    },
+    "claim:fl-southern-ocean-cooling-itcz-stratocumulus-locking-stratocumulus-weakens-cooling-24-7-percent": {
+      "statement": "关闭南美洲以西的层积云反馈后，东南太平洋降温区减弱 24.7%。",
+      "scope": "南纬 65°—45° 的南大洋辐射降温及其对热带太平洋的遥相关。",
+      "evidence_basis": "关闭区域云辐射反馈的 CESM1-CAM5 模拟。",
+      "locator": "模式间差异与副热带层积云反馈。",
+      "confidence_note": "强迫是理想化的太阳辐射削减，云锁定结果来自一个模式。",
+      "_source_hash": "bbaea211c80ea788"
+    },
+    "claim:fl-vostok-liquid-veins-psychrophile-habitat-acid-veins-can-maintain-one-cell-per-cm3": {
+      "statement": "作者估计，在较冷的冰川冰中，酸性液态脉至少可维持每立方厘米 1 个细胞。",
+      "scope": "沃斯托克冰芯，包括冰川冰与沃斯托克湖上方的增生冰。",
+      "evidence_basis": "晶粒边界液态脉中富集离子的能量与碳收支。",
+      "locator": "摘要。",
+      "confidence_note": "该文提出栖息地与检测策略，本身并未在未融化的液态脉中观察到活细胞。",
+      "_source_hash": "b8f7fd84f02970b7"
+    },
+    "claim:fl-vostok-liquid-veins-psychrophile-habitat-vostok-microbes-reported-to-3600-m": {
+      "statement": "在沃斯托克冰芯深至约 3600 米、接近沃斯托克湖表面处，已发现微生物，其中一些可能仍有活力。",
+      "scope": "沃斯托克冰芯，包括冰川冰与沃斯托克湖上方的增生冰。",
+      "evidence_basis": "文中综述的已发表冰芯细胞计数与活力测定。",
+      "locator": "摘要与深层南极冰川冰中微生物生命的证据。",
+      "confidence_note": "该文提出栖息地与检测策略，本身并未在未融化的液态脉中观察到活细胞。",
+      "_source_hash": "4fd2e300fec12528"
+    },
+    "claim:fl-hpai-h5n5-atlantic-walrus-svalbard-walrus-nostril-positive-for-influenza-a": {
+      "statement": "霍彭岛海象的鼻孔拭子流感 A 病毒检测阳性，Cq 值为 32 与 34。",
+      "scope": "斯瓦尔巴群岛报告约 10—20 头死亡海象后，在霍彭岛发现的一头死亡大西洋海象。",
+      "evidence_basis": "针对基质蛋白与核蛋白片段的两项逆转录 PCR。",
+      "locator": "正文第一段结果。",
+      "confidence_note": "仅采样一头尸体，病毒 RNA 载量低，作者未能确认感染是死亡原因。",
+      "_source_hash": "25a7d7458dde25c9"
+    },
+    "claim:fl-hpai-h5n5-atlantic-walrus-svalbard-walrus-pb2-carries-e627k": {
+      "statement": "与斯瓦尔巴禽源指示病例相比，海象 PB2 片段有两个氨基酸替换，其中包括 E627K。",
+      "scope": "斯瓦尔巴群岛报告约 10—20 头死亡海象后，在霍彭岛发现的一头死亡大西洋海象。",
+      "evidence_basis": "HA、NA 与 PB2 的序列比较。",
+      "locator": "正文序列比较段。",
+      "confidence_note": "仅采样一头尸体，病毒 RNA 载量低，作者未能确认感染是死亡原因。",
+      "_source_hash": "8a9f0c00c1b631c2"
+    },
+    "claim:fl-southern-beaufort-polar-bear-serum-anelloviruses-48-anelloviruses-in-24-polar-bears": {
+      "statement": "24 头北极熊的血清检出 48 种不同的细环病毒，未检出其他与真核宿主相关的病毒。",
+      "scope": "阿拉斯加州北部的南波弗特海北极熊亚种群。",
+      "evidence_basis": "北极熊血清的宏基因组 DNA 测序。",
+      "locator": "摘要与结果。",
+      "confidence_note": "样本为 24 头熊；细环病毒尚不知致病；时间趋势是与采样日期的相关。",
+      "_source_hash": "af9912536e62275b"
+    },
+    "claim:fl-southern-beaufort-polar-bear-serum-anelloviruses-anellovirus-distances-track-sampling-date": {
+      "statement": "细环病毒两两遗传距离与采样日期差正相关；多样性与载量则与所测种群、行为或生理变量无关。",
+      "scope": "阿拉斯加州北部的南波弗特海北极熊亚种群。",
+      "evidence_basis": "北极熊细环病毒组的系统发育与关联分析。",
+      "locator": "摘要。",
+      "confidence_note": "样本为 24 头熊；细环病毒尚不知致病；时间趋势是与采样日期的相关。",
+      "_source_hash": "584cee5c1df92407"
+    },
+    "claim:fl-resolute-beach-hydrocarbon-biodegradation-potential-granulosicoccus-dominates-hb-gene-community": {
+      "statement": "在至少携带 52 个烃生物降解基因之一的类群中，Granulosicoccus antarcticus 占 6.5% 至 28.7%；油罐场海滩例外，Cycloclasticus 以 6.5% 最丰富。",
+      "scope": "努纳武特康沃利斯岛雷索卢特湾附近的五处海滩。",
+      "evidence_basis": "对 MinION 宏基因组筛查烃生物降解基因。",
+      "locator": "高北极近岸微生物组的烃代谢潜力。",
+      "confidence_note": "烃基因表示潜力而非实测降解速率，且未获得高质量 MAG。",
+      "_source_hash": "393dc42a02cd4031"
+    },
+    "claim:fl-resolute-beach-hydrocarbon-biodegradation-potential-sixty-three-medium-quality-mags": {
+      "statement": "宏基因组得到 63 个过滤后的中等质量 MAG；沉积物 MAG 的芳香族降解通路比海水 MAG 更广。",
+      "scope": "努纳武特康沃利斯岛雷索卢特湾附近的五处海滩。",
+      "evidence_basis": "MAG 重建与 KEGG 注释。",
+      "locator": "MAG 中检出的 KEGG 代谢通路。",
+      "confidence_note": "烃基因表示潜力而非实测降解速率，且未获得高质量 MAG。",
+      "_source_hash": "5ad3de046a91fc9b"
+    },
+    "claim:fl-pan-arctic-soil-moisture-tundra-carbon-soil-moisture-linked-to-higher-gpp": {
+      "statement": "在统计控制生长度日之后，各夏季月份总初级生产力与土壤水分正相关；6 月与 7 月土壤水分越高，净 CO2 吸收越多。",
+      "scope": "泛北极连续多年冻土苔原上的 11 个涡度相关站点。",
+      "evidence_basis": "涡度相关通量与土壤水分的偏相关。",
+      "locator": "结果。",
+      "confidence_note": "部分站年缺少土壤水分，偏相关解释的方差低于 30%。",
+      "_source_hash": "983ac68b9a3ca942"
+    },
+    "claim:fl-pan-arctic-soil-moisture-tundra-carbon-july-gpp-plateaus-above-250-gdd": {
+      "statement": "7 月生长度日超过约 250 °C 时，苔藓—禾草主导与灌木主导站点的总初级生产力都趋平或略降。",
+      "scope": "泛北极连续多年冻土苔原上的 11 个涡度相关站点。",
+      "evidence_basis": "总初级生产力对生长度日的多项式与线性拟合。",
+      "locator": "结果与讨论。",
+      "confidence_note": "部分站年缺少土壤水分，偏相关解释的方差低于 30%。",
+      "_source_hash": "eefb32ab0dcb4604"
+    },
+    "claim:fl-delayed-h5n1-incursion-antarctic-region-no-hpaiv-detected-in-2022-2023": {
+      "statement": "2022/2023 年，20 个地点外表健康鸟类的拭子，以及福克兰群岛与南乔治亚死亡鸟类的拭子，高致病性禽流感检测均为阴性。",
+      "scope": "南极锋以南的南极及邻近亚南极岛屿。",
+      "evidence_basis": "逆转录定量 PCR 监测与死亡观察汇编。",
+      "locator": "正文监测结果。",
+      "confidence_note": "检测阴性不能证明未采样群落中不存在病毒；部分 2023/2024 疑似病例没有样品。",
+      "_source_hash": "8b3c5c9dbaf84a57"
+    },
+    "claim:fl-delayed-h5n1-incursion-antarctic-region-peninsula-samples-negative-until-february-2024": {
+      "statement": "尽管 2023 年 10 月福克兰群岛、11 月南乔治亚已有确诊病例，2023 年 11 月至 2024 年 2 月初南极半岛 16 个地点的样品与观察仍为阴性；半岛首批阳性报告出现在 2 月中旬。",
+      "scope": "南极锋以南的南极及邻近亚南极岛屿。",
+      "evidence_basis": "2023/2024 季的监测汇编。",
+      "locator": "正文监测结果。",
+      "confidence_note": "检测阴性不能证明未采样群落中不存在病毒；部分 2023/2024 疑似病例没有样品。",
+      "_source_hash": "06fe0c204f7cdcc9"
+    },
+    "claim:fl-antarctic-ralstonia-phages-long-distance-dispersal-phage-fragments-detected-5338-km-away": {
+      "statement": "雪站中 13 个高度一致的噬菌体基因组片段在 5,338 千米外的西南极半岛海水中被检出。",
+      "scope": "三个南极站点的表层雪，并与西南极半岛海水比较。",
+      "evidence_basis": "宏基因组读段映射与核苷酸多态性分析。",
+      "locator": "摘要。",
+      "confidence_note": "雪样 DNA 产量很低；相同噬菌体片段本身并不能证明活体运输。",
+      "_source_hash": "e782affe5b34504d"
+    },
+    "claim:fl-antarctic-ralstonia-phages-long-distance-dispersal-temperate-phage-matches-ralstonia-prophage": {
+      "statement": "重建了一个完整的温和噬菌体基因组，并与 Ralstonia pickettii 12D 参考基因组中的原噬菌体几乎完全比对。",
+      "scope": "三个南极站点的表层雪，并与西南极半岛海水比较。",
+      "evidence_basis": "表层雪宏基因组中的噬菌体基因组重建。",
+      "locator": "摘要。",
+      "confidence_note": "雪样 DNA 产量很低；相同噬菌体片段本身并不能证明活体运输。",
+      "_source_hash": "3760c8cc3e17c273"
+    },
+    "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-arctic-phylotypes-match-antarctic-isolates": {
+      "statement": "115 株北极分离株中的 33 个北极系统型，多数与已描述的南极物种或作者的南极分离株一致性超过 97%。",
+      "scope": "斯瓦尔巴以北与弗拉姆海峡的多年北极浮冰，以及威德尔海与拉扎列夫海的南极浮冰。",
+      "evidence_basis": "115 株北极与 87 株南极浮冰分离株的 16S 测序。",
+      "locator": "摘要。",
+      "confidence_note": "北极与南极样品来自不同年份与季节，培养只能回收群落的一部分。",
+      "_source_hash": "b27994adc3d3f76d"
+    },
+    "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-fish-gamma-proteobacteria-50-and-36-percent": {
+      "statement": "FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌；两极 α-变形菌与噬纤维菌—黄杆菌类群各约 25%。",
+      "scope": "斯瓦尔巴以北与弗拉姆海峡的多年北极浮冰，以及威德尔海与拉扎列夫海的南极浮冰。",
+      "evidence_basis": "浮冰样品的荧光原位杂交。",
+      "locator": "摘要。",
+      "confidence_note": "北极与南极样品来自不同年份与季节，培养只能回收群落的一部分。",
+      "_source_hash": "ad4efdd17d1be07e"
+    },
+    "claim:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes-eight-morphotypes-fifteen-phylotypes": {
+      "statement": "显微观察鉴定出 8 个蓝细菌形态型，分子分析则发现 15 个系统型。",
+      "scope": "麦克默多干谷弗里克塞尔湖的野外微生物席，以及用同一种接种物培养的冷适应席。",
+      "evidence_basis": "野外席的光学显微镜与 16S 克隆文库。",
+      "locator": "摘要。",
+      "confidence_note": "研究仅针对一个湖泊微生物席；形态上见到的节球藻与水线藻未回收到相应序列。",
+      "_source_hash": "6562442a4ca5cd88"
+    },
+    "claim:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes-three-lineages-exclusively-antarctic": {
+      "statement": "本研究的 16S 序列分属 11 个系统发育谱系，其中 3 个仅为南极所有，2 个为新谱系。",
+      "scope": "麦克默多干谷弗里克塞尔湖的野外微生物席，以及用同一种接种物培养的冷适应席。",
+      "evidence_basis": "回收 16S 序列的系统发育定位。",
+      "locator": "摘要。",
+      "confidence_note": "研究仅针对一个湖泊微生物席；形态上见到的节球藻与水线藻未回收到相应序列。",
+      "_source_hash": "916505c32d175269"
+    },
+    "claim:fl-arctic-winter-sea-ice-bacteria-minus-20-ctc-active-cells-present-at-minus-20": {
+      "statement": "所有冰样，包括最冷的 −20 °C 层，都检出 CTC 活性细菌，占总细胞的 0.5% 至 4%。",
+      "scope": "阿拉斯加巴罗（今乌特恰维克）附近的冬季海冰。",
+      "evidence_basis": "在原位温度与卤水盐度下融化冰样后的 CTC 培养。",
+      "locator": "摘要。",
+      "confidence_note": "CTC 只标记高度活跃的呼吸细胞；完整冰显微观察无法定量卤水孔隙中的 CTC 染色细胞。",
+      "_source_hash": "3017141d57efd300"
+    },
+    "claim:fl-arctic-winter-sea-ice-bacteria-minus-20-coldest-active-cells-particle-associated": {
+      "statement": "在 −20 °C，几乎所有活性细胞都附着于颗粒；温度越低，附着于颗粒的活性细菌比例越高。",
+      "scope": "阿拉斯加巴罗（今乌特恰维克）附近的冬季海冰。",
+      "evidence_basis": "冬季冰样的粒径分级与显微观察。",
+      "locator": "摘要。",
+      "confidence_note": "CTC 只标记高度活跃的呼吸细胞；完整冰显微观察无法定量卤水孔隙中的 CTC 染色细胞。",
+      "_source_hash": "5caa5231583b71a8"
+    },
+    "claim:fl-h5n1-brown-skuas-james-ross-island-2024-five-skuas-h5n1-clade-2344b": {
+      "statement": "5 只棕贼鸥确认感染 H5N1 2.3.4.4b；测序基因组的 HA 基因一致性超过 99.9%。",
+      "scope": "南极半岛东部詹姆斯罗斯岛的棕贼鸥。",
+      "evidence_basis": "逆转录 PCR 确认与纳米孔基因组测序。",
+      "locator": "摘要与研究部分。",
+      "confidence_note": "序列来自一次暴发与一种宿主；贼鸥基因组中未见哺乳动物适应突变。",
+      "_source_hash": "4170c6401d7126e3"
+    },
+    "claim:fl-h5n1-brown-skuas-james-ross-island-2024-phylogeny-links-james-ross-to-south-america": {
+      "statement": "系统发育分析把贼鸥基因组置于与源自南美的南乔治亚序列同一分支。",
+      "scope": "南极半岛东部詹姆斯罗斯岛的棕贼鸥。",
+      "evidence_basis": "HA 及其他片段的时间标定系统发育。",
+      "locator": "研究部分。",
+      "confidence_note": "序列来自一次暴发与一种宿主；贼鸥基因组中未见哺乳动物适应突变。",
+      "_source_hash": "8c06a63e61c367ee"
+    },
+    "claim:fl-no-h5n1-south-shetland-early-2023-all-207-samples-influenza-a-negative": {
+      "statement": "经确认检测后，全部 207 份样品（156 份环境样品与 51 份泄殖腔样品）流感 A 病毒均为阴性。",
+      "scope": "利文斯顿岛汉娜角、乔治王岛狮臀岬，以及法尔兹半岛西岸。",
+      "evidence_basis": "针对流感基质基因的实时逆转录 PCR。",
+      "locator": "结果：实时逆转录 PCR 未检出。",
+      "confidence_note": "调查覆盖三个地点与 207 份样品，不能排除未采样群落中存在病毒。",
+      "_source_hash": "59ed2e3e92f75d05"
+    },
+    "claim:fl-no-h5n1-south-shetland-early-2023-no-clinical-hpai-signs-january-2023": {
+      "statement": "在汉娜角、狮臀岬与法尔兹半岛，观察到的鸟类与海豹行为正常，未见异常死亡。",
+      "scope": "利文斯顿岛汉娜角、乔治王岛狮臀岬，以及法尔兹半岛西岸。",
+      "evidence_basis": "对所调查群落的兽医临床观察。",
+      "locator": "结果：无高致病性禽流感相关临床症状。",
+      "confidence_note": "调查覆盖三个地点与 207 份样品，不能排除未采样群落中存在病毒。",
+      "_source_hash": "d11d4cb47cee3e07"
+    },
+    "claim:fl-ardley-island-sympatric-penguin-fecal-viromes-32-viral-families-half-unclassified": {
+      "statement": "鉴定出 32 个已知病毒科，未分类序列占病毒读段的一半以上。",
+      "scope": "乔治王岛附近阿德利岛上的阿德利企鹅、帽带企鹅与巴布亚企鹅。",
+      "evidence_basis": "32 份粪便样品的转录组组装与分类注释。",
+      "locator": "结果：病毒群落组成与多样性。",
+      "confidence_note": "超过一半病毒读段未能分类，样本为同一岛屿的 32 份粪便。",
+      "_source_hash": "ff34927a6d888075"
+    },
+    "claim:fl-ardley-island-sympatric-penguin-fecal-viromes-host-species-effect-weak-r2-0-097": {
+      "statement": "PERMANOVA 检出宿主物种对病毒群落结构的影响（R2 = 0.097，p = 0.021），但物种间丰富度与香农多样性差异不显著。",
+      "scope": "乔治王岛附近阿德利岛上的阿德利企鹅、帽带企鹅与巴布亚企鹅。",
+      "evidence_basis": "粪便病毒组的 Kruskal–Wallis 检验与 PERMANOVA。",
+      "locator": "结果：病毒群落组成与多样性。",
+      "confidence_note": "超过一半病毒读段未能分类，样本为同一岛屿的 32 份粪便。",
+      "_source_hash": "fa1f00798582e713"
+    },
+    "claim:fl-avian-cholera-danger-islands-penguin-mortality-537-carcasses-counted-on-heroina": {
+      "statement": "埃罗伊纳岛主登陆坡计数到 537 具阿德利企鹅尸体，死亡估计约占成年繁殖种群的 1%。",
+      "scope": "威德尔海北部危险群岛中埃罗伊纳岛与比格尔岛的阿德利企鹅超大群落。",
+      "evidence_basis": "2024 年 3 月的野外尸体计数。",
+      "locator": "野外观察。",
+      "confidence_note": "每座岛只访问一次，尸体计数低估死亡率，雏鸟死因也不够清楚。",
+      "_source_hash": "19d41e0b0fdd4f97"
+    },
+    "claim:fl-avian-cholera-danger-islands-penguin-mortality-cholera-primary-cause-in-examined-adults": {
+      "statement": "埃罗伊纳岛被检的 11 只成年阿德利企鹅中有 10 只、比格尔岛被检的 12 只全部，最可能死于禽霍乱；33 只企鹅中 5 只检出流感 RNA，但抗原与病变未能印证。",
+      "scope": "威德尔海北部危险群岛中埃罗伊纳岛与比格尔岛的阿德利企鹅超大群落。",
+      "evidence_basis": "定量 PCR、组织病理与抗原检测的综合结果。",
+      "locator": "结果：禽霍乱导致多数被检动物死亡。",
+      "confidence_note": "每座岛只访问一次，尸体计数低估死亡率，雏鸟死因也不够清楚。",
+      "_source_hash": "c5f3f7f004448df7"
+    },
+    "claim:fl-greenland-dust-provenance-dansgaard-oeschger-stadial-dust-flux-about-4-4-times-interstadial": {
+      "statement": "冰阶期间 NGRIP 粉尘沉降通量约为间冰阶的 4.4 倍。",
+      "scope": "格陵兰西北部 NEEM 冰芯，并与东亚及撒哈拉粉尘源比较。",
+      "evidence_basis": "用混合模式贡献分解粉尘通量。",
+      "locator": "结果：物理化学与矿物学性质。",
+      "confidence_note": "来源归属依赖潜在源区的同位素范围；欧洲贡献偏小是由同位素不匹配推断的。",
+      "_source_hash": "5fd8e0e29f07c75c"
+    },
+    "claim:fl-greenland-dust-provenance-dansgaard-oeschger-saharan-contribution-increases-in-stadials": {
+      "statement": "作者得出结论：末次冰期东亚沙漠很可能一直是主要来源，而冰阶期间撒哈拉贡献显著增加。",
+      "scope": "格陵兰西北部 NEEM 冰芯，并与东亚及撒哈拉粉尘源比较。",
+      "evidence_basis": "NEEM 铅锶同位素与颗粒性质同潜在源区的比较。",
+      "locator": "结论。",
+      "confidence_note": "来源归属依赖潜在源区的同位素范围；欧洲贡献偏小是由同位素不匹配推断的。",
+      "_source_hash": "a4be1a103c7d738b"
+    },
+    "claim:fl-antarctic-ice-rate-induced-tipping-solid-earth-recovery-aurora-tip-at-slow-warming": {
+      "statement": "恢复盆地与极光盆地即使在远小于未来排放情景的强迫速率下，也可能发生速率诱导临界转换，包括约每世纪 0.01 K 的速率。",
+      "scope": "南极冰盖，重点是恢复盆地、极光盆地与西南极冰盖。",
+      "evidence_basis": "冰川均衡调整滞后的冰盖模拟。",
+      "locator": "对未来海平面上升的含义。",
+      "confidence_note": "变暖情景是理想化的，临界转换缺口取决于约束不足的地幔黏度。",
+      "_source_hash": "cba5104fd582efd9"
+    },
+    "claim:fl-antarctic-ice-rate-induced-tipping-solid-earth-rate-tipping-negligible-in-west-antarctica": {
+      "statement": "西南极冰盖的速率诱导临界转换可忽略，威德尔海扇区也仅边缘性出现，因为海洋冰盖不稳定发生前的均衡响应较小。",
+      "scope": "南极冰盖，重点是恢复盆地、极光盆地与西南极冰盖。",
+      "evidence_basis": "分岔阈值与速率诱导阈值的区域比较。",
+      "locator": "对未来海平面上升的含义。",
+      "confidence_note": "变暖情景是理想化的，临界转换缺口取决于约束不足的地幔黏度。",
+      "_source_hash": "3c6d3470ff45be15"
+    },
+    "claim:fl-glacial-carbon-sea-ice-and-circulation-combined-sea-ice-circulation-raise-biological-carbon": {
+      "statement": "只有重构的海洋环流与南极海冰扩张共同作用，才再现冰期参照模拟中生物封存碳的增加。",
+      "scope": "冰期边界条件下的全球海洋碳收支，重点是南大洋。",
+      "evidence_basis": "析因海洋—海冰生物地球化学模拟。",
+      "locator": "讨论。",
+      "confidence_note": "模拟未包含铁施肥与全海洋营养盐变化，因此不能再现完整的 90 μatm 冰期二氧化碳下降。",
+      "_source_hash": "6540250df0def0a9"
+    },
+    "claim:fl-glacial-carbon-sea-ice-and-circulation-separate-drivers-miss-nonlinear-drawdown": {
+      "statement": "单独考虑海冰或环流只产生轻微的二氧化碳释出；二者组合则非线性放大生物非平衡碳与大气二氧化碳下降。",
+      "scope": "冰期边界条件下的全球海洋碳收支，重点是南大洋。",
+      "evidence_basis": "组合强迫与单项强迫加和效应的比较。",
+      "locator": "讨论。",
+      "confidence_note": "模拟未包含铁施肥与全海洋营养盐变化，因此不能再现完整的 90 μatm 冰期二氧化碳下降。",
+      "_source_hash": "52a5d189a0460e94"
+    },
+    "claim:fl-arctic-eider-avian-influenza-antibodies-anti-np-positivity-76-to-100-percent": {
+      "statement": "雌性绒鸭抗 NP 抗体阳性率从 2019 年的 76.9%（13 只中 10 只）到 2018、2023 与 2024 年的 100%。",
+      "scope": "哈得孙湾北部东湾米蒂维克岛群落的雌性普通绒鸭。",
+      "evidence_basis": "对存档血浆做 IDEXX 抗 NP 酶联免疫检测。",
+      "locator": "结果。",
+      "confidence_note": "样本量小，2020—2021 年无血浆，抗体记录的是既往暴露而非活跃感染。",
+      "_source_hash": "66b46579beb1667c"
+    },
+    "claim:fl-arctic-eider-avian-influenza-antibodies-recent-np-positivity-higher-than-2007-2009": {
+      "statement": "纳入同一群落的较早数据后，2022—2024 年抗 NP 阳性率高于 2007—2009 年。",
+      "scope": "哈得孙湾北部东湾米蒂维克岛群落的雌性普通绒鸭。",
+      "evidence_basis": "与米蒂维克岛 Hall 等的抗 NP 数据比较。",
+      "locator": "结果。",
+      "confidence_note": "样本量小，2020—2021 年无血浆，抗体记录的是既往暴露而非活跃感染。",
+      "_source_hash": "911c396cadf1453a"
+    },
+    "claim:fl-gigantidas-platifrons-gill-symbiosis-site-f-bacteriocytes-host-one-mox-symbiont": {
+      "statement": "每个含菌细胞容纳单一甲烷氧化共生菌的高密度种群；含菌细胞估计不到鳃细胞总数的一半。",
+      "scope": "采自南海九龙礁 F 站位冷泉的 Gigantidas platifrons。",
+      "evidence_basis": "鳃丝的双重 FISH 与电子显微镜。",
+      "locator": "鳃结构。",
+      "confidence_note": "该共生未能在实验室水族箱中维持，含菌细胞富集也可能混合宿主细胞状态。",
+      "_source_hash": "e351c2e5bc5ba9e4"
+    },
+    "claim:fl-gigantidas-platifrons-gill-symbiosis-site-f-pmmo-most-highly-expressed-symbiont-genes": {
+      "statement": "在共生菌宏转录组中，甲烷氧化是最突出的过程；三个颗粒型甲烷单加氧酶是表达最高的蛋白编码基因。",
+      "scope": "采自南海九龙礁 F 站位冷泉的 Gigantidas platifrons。",
+      "evidence_basis": "鳃共生菌的宏转录组测序。",
+      "locator": "甲烷氧化与能量生产。",
+      "confidence_note": "该共生未能在实验室水族箱中维持，含菌细胞富集也可能混合宿主细胞状态。",
+      "_source_hash": "90d6e3e8d56d8d80"
+    },
+    "claim:fl-scs-seep-sediment-acinetobacter-comparison-acinetobacter-33-percent-in-seep-sediment": {
+      "statement": "不动杆菌是冷泉沉积物的优势属，占序列的 33.63%；海沟为 0.01%，海山为 0.02%。",
+      "scope": "北纬 22.16°、东经 119.29°、水深 1,120 米的冷泉沉积物，并与 6,010 米海沟及 1,555 米海山侧翼比较。",
+      "evidence_basis": "16S 扩增子测序与 LEfSe 比较。",
+      "locator": "结果：属水平组成。",
+      "confidence_note": "每个生境只有一个站位与三份亚样品，且未回收到不动杆菌 MAG。",
+      "_source_hash": "673815d75473c061"
+    },
+    "claim:fl-scs-seep-sediment-acinetobacter-comparison-seep-sediment-highest-glycoside-hydrolases": {
+      "statement": "糖苷水解酶、糖酯酶与辅助活性在冷泉沉积物中最高，海山居中，海沟最低。",
+      "scope": "北纬 22.16°、东经 119.29°、水深 1,120 米的冷泉沉积物，并与 6,010 米海沟及 1,555 米海山侧翼比较。",
+      "evidence_basis": "沉积物宏基因组的 CAZy 注释。",
+      "locator": "结果：碳水化合物活性酶。",
+      "confidence_note": "每个生境只有一个站位与三份亚样品，且未回收到不动杆菌 MAG。",
+      "_source_hash": "346f2df1c70a818b"
+    },
+    "claim:fl-pythia-oasis-cascadia-warm-seafloor-seep-orifice-fluid-11-8-to-12-6-celsius": {
+      "statement": "孔口内测得温度 2016 年为 11.8 °C、2017 年为 12.6 °C，明显高于约 3 °C 的背景温度。",
+      "scope": "卡斯卡迪亚俯冲带俄勒冈中部陆缘的皮提亚绿洲，水深约 1,040 米。",
+      "evidence_basis": "遥控潜水器在喷口孔内的温度测量。",
+      "locator": "结果：喷口观察。",
+      "confidence_note": "流速由下潜视频估计；深部流体来源由化学推断，并非钻探实测。",
+      "_source_hash": "602667a5c44763cd"
+    },
+    "claim:fl-pythia-oasis-cascadia-warm-seafloor-seep-chloride-diluted-to-62-percent-seawater": {
+      "statement": "喷口流体氯离子为海水的 62%；作者将其解释为深部矿物脱水释放的淡水稀释。",
+      "scope": "卡斯卡迪亚俯冲带俄勒冈中部陆缘的皮提亚绿洲，水深约 1,040 米。",
+      "evidence_basis": "喷口流体的主要离子化学。",
+      "locator": "结果：流体化学。",
+      "confidence_note": "流速由下潜视频估计；深部流体来源由化学推断，并非钻探实测。",
+      "_source_hash": "e9ed5d755f31ed20"
+    },
+    "claim:fl-anme-2b-polyphosphate-hydrate-ridge-anme-2b-granules-in-16-of-18-consortia": {
+      "statement": "FISH-TEM 检查的 18 个 ANME-2b 聚集体中，有 16 个观察到直径约 100 纳米的胞内颗粒。",
+      "scope": "来自海德拉特海脊甲烷渗漏沉积物及其培养的 ANME-2 聚集体。",
+      "evidence_basis": "ANME-2b 聚集体的 FISH-TEM。",
+      "locator": "结果：ANME-2b 的超微结构。",
+      "confidence_note": "颗粒身份依赖 FISH 后的能谱分析；渗漏培养物也不是原位速率测量。",
+      "_source_hash": "ae5c4421351218ad"
+    },
+    "claim:fl-anme-2b-polyphosphate-hydrate-ridge-polyphosphate-granules-restricted-to-anme-2b": {
+      "statement": "类多聚磷酸盐颗粒出现在 ANME-2b 中；海德拉特海脊两个渗漏点的 20 多个其他 ANME-2 聚集体中未见。",
+      "scope": "来自海德拉特海脊甲烷渗漏沉积物及其培养的 ANME-2 聚集体。",
+      "evidence_basis": "ANME-2 亚群的 FISH-TEM 比较。",
+      "locator": "结果：ANME-2a/2c 超微结构。",
+      "confidence_note": "颗粒身份依赖 FISH 后的能谱分析；渗漏培养物也不是原位速率测量。",
+      "_source_hash": "676a02ee162b2004"
+    },
+    "claim:fl-santa-monica-sediment-free-anme-enrichment-anme-2a-2b-grow-without-sediment": {
+      "statement": "在 3 年间，ANME-2a/2b 及其互营伙伴 SEEP-SRB1/2 在无沉积物的限定实验室条件下适应并生长。",
+      "scope": "加利福尼亚圣莫尼卡海盆水深 860 米的甲烷渗漏沉积物。",
+      "evidence_basis": "Percoll 分离与粒径过滤后的无沉积物富集。",
+      "locator": "摘要。",
+      "confidence_note": "只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。",
+      "_source_hash": "38b030d2f0da44b8"
+    },
+    "claim:fl-santa-monica-sediment-free-anme-enrichment-santa-monica-core-from-860-m-mat": {
+      "statement": "源岩芯采自水深 860 米、温度 4 °C 的白色微生物席内；富集使用硫酸盐耦合厌氧甲烷氧化活性高的 6 至 12 厘米层。",
+      "scope": "加利福尼亚圣莫尼卡海盆水深 860 米的甲烷渗漏沉积物。",
+      "evidence_basis": "岩芯采集与层位选择。",
+      "locator": "方法与结果。",
+      "confidence_note": "只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。",
+      "_source_hash": "50114367bf6c3931"
+    },
+    "claim:fl-simulated-cadiz-cold-seep-eruption-aom-sulfide-rises-when-methane-pressure-increases": {
+      "statement": "培养压力为 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa，硫化物产生由每天 2.30 微摩尔增至 8.21 微摩尔。",
+      "scope": "最初来自加的斯湾 Captain Arutyunov 泥火山、水深 1,200 米的厌氧甲烷氧化富集物。",
+      "evidence_basis": "高压生物反应器中每 2 天测定硫化物。",
+      "locator": "结果：厌氧甲烷氧化活性的动态变化。",
+      "confidence_note": "群落是培养 8 年的富集物，不是未扰动渗漏沉积物；喷发用压力阶跃表示。",
+      "_source_hash": "7738945805f06cff"
+    },
+    "claim:fl-simulated-cadiz-cold-seep-eruption-aom-no-sulfide-at-30-mpa-until-methane-raised": {
+      "statement": "培养压力 30 MPa 且甲烷分压较低时没有硫化物产生；甲烷升至 12 MPa 后检出活性。",
+      "scope": "最初来自加的斯湾 Captain Arutyunov 泥火山、水深 1,200 米的厌氧甲烷氧化富集物。",
+      "evidence_basis": "模拟喷发实验中的压力处理。",
+      "locator": "结果：厌氧甲烷氧化活性的动态变化。",
+      "confidence_note": "群落是培养 8 年的富集物，不是未扰动渗漏沉积物；喷发用压力阶跃表示。",
+      "_source_hash": "e9a55166fb404a4f"
+    },
+    "claim:fl-global-cold-seep-virulome-resistome-high-risk-virulence-factors-4-75-percent": {
+      "statement": "检出的毒力因子中高风险占 4.75%，其中外毒素基因 0.05%、内毒素基因 4.7%；95.25% 被归为低风险。",
+      "scope": "全球分布的 16 个冷泉站点沉积物。",
+      "evidence_basis": "冷泉基因目录的毒力因子注释。",
+      "locator": "结果：毒力因子。",
+      "confidence_note": "毒力与耐药由基因目录推断，高风险类别遵循作者的分类。",
+      "_source_hash": "aaee071b9329b26c"
+    },
+    "claim:fl-global-cold-seep-virulome-resistome-165-samples-16-seep-sites": {
+      "statement": "该调查分析了 16 个冷泉站点的 165 份沉积物样品，并从 689 个宏基因组组装基因组中鉴定毒力类别。",
+      "scope": "全球分布的 16 个冷泉站点沉积物。",
+      "evidence_basis": "全球冷泉沉积物宏基因组。",
+      "locator": "引言与研究设计。",
+      "confidence_note": "毒力与耐药由基因目录推断，高风险类别遵循作者的分类。",
+      "_source_hash": "98f6dc71b3362ccc"
+    },
+    "claim:fl-guaymas-hydrothermal-and-octopus-mound-seep-anme-1-highest-in-hot-mat-cores": {
+      "statement": "ANME-1 序列在完全覆席的高温岩芯 4862-08、4869-25 与 4870-16 中相对丰度最高。",
+      "scope": "加利福尼亚湾瓜伊马斯盆地南部热液沉积物，以及离轴中央冷泉章鱼丘。",
+      "evidence_basis": "瓜伊马斯沉积物岩芯的古菌 16S 调查。",
+      "locator": "结果：古菌群落。",
+      "confidence_note": "冷泉比较依据少量章鱼丘岩芯；瓜伊马斯是带有冷泉叠加的热液盆地。",
+      "_source_hash": "18bfd3ea158a07e0"
+    },
+    "claim:fl-guaymas-hydrothermal-and-octopus-mound-seep-octopus-mound-enriched-in-anme-1b": {
+      "statement": "章鱼丘冷泉岩芯 4867-14 与其他沉积物不同：ANME-1b 序列频率高，且最常见的 20 个细菌类群中没有 SEEP-SRB1。",
+      "scope": "加利福尼亚湾瓜伊马斯盆地南部热液沉积物，以及离轴中央冷泉章鱼丘。",
+      "evidence_basis": "中央冷泉岩芯与热液及背景岩芯的群落比较。",
+      "locator": "结果：冷泉沉积物群落。",
+      "confidence_note": "冷泉比较依据少量章鱼丘岩芯；瓜伊马斯是带有冷泉叠加的热液盆地。",
+      "_source_hash": "9f83aa0952b16a3d"
+    },
+    "claim:fl-peary-land-halotolerant-bacterial-isolates-49-isolates-from-three-peary-land-sites": {
+      "statement": "从皮里地三个地点获得 49 株细菌分离株，作者称这是这些地区首次分离到的菌株。",
+      "scope": "格陵兰北部皮里地的 Citronen 峡湾、Kap København 与 Cape Morris Jessup。",
+      "evidence_basis": "土壤与生物结皮样品的培养。",
+      "locator": "结果：细菌分离株，以及结论。",
+      "confidence_note": "收集的是三个地点的可培养细菌；新种地位是基因组距离推断，并非正式描述。",
+      "_source_hash": "2508cf4b63af8978"
+    },
+    "claim:fl-peary-land-halotolerant-bacterial-isolates-66-percent-genomes-distant-from-known-relatives": {
+      "statement": "基因组测序分离株中有 66% 与最近已知亲缘的遗传距离足够远，可能代表新种；这些基因组携带离子转运蛋白与渗透保护基因。",
+      "scope": "格陵兰北部皮里地的 Citronen 峡湾、Kap København 与 Cape Morris Jessup。",
+      "evidence_basis": "基因组测序及与最近亲缘的比较。",
+      "locator": "结论。",
+      "confidence_note": "收集的是三个地点的可培养细菌；新种地位是基因组距离推断，并非正式描述。",
+      "_source_hash": "b01f96e79a5ef281"
     }
   },
   "concepts": {
@@ -36487,6 +37895,11 @@
       "label": "冰盖模拟",
       "description": "对冰流、表面物质平衡和出口冰川行为进行的热力学—力学模拟，用于预估冰盖质量变化。",
       "_source_hash": "b5f352f63b16b561"
+    },
+    "region:guaymas-basin": {
+      "label": "瓜伊马斯盆地",
+      "description": "加利福尼亚湾的沉积裂谷盆地，具有热液沉积物与离轴冷泉，包括章鱼丘中央冷泉。",
+      "_source_hash": "17a78a7c5d118d69"
     }
   },
   "schema_version": "1.0",
@@ -37300,6 +38713,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-19T05:03:45.992190+00:00",
+  "generated_at": "2026-12-19T05:19:32.736730+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

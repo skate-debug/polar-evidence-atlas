@@ -876,6 +876,32 @@
       "reviewed_at": "2026-10-13"
     },
     {
+      "doi": "10.1016/j.isci.2020.101894",
+      "candidate_id": "seep-candidate:10-1016-j-isci-2020-101894",
+      "source_id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7750550/",
+      "locator": "Gill structure.",
+      "reason": "Cite for a single methane-oxidizing symbiont in F-site G. platifrons bacteriocytes and for methane monooxygenase dominating the symbiont transcriptome.",
+      "reason_zh": "可引用于 F 站位 G. platifrons 含菌细胞中的单一甲烷氧化共生菌，以及甲烷单加氧酶在共生菌转录组中占主导。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "methane",
+        "genomes"
+      ],
+      "sites": [
+        "site-f"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
+    },
+    {
       "doi": "10.1016/j.isci.2023.107033",
       "candidate_id": "seep-candidate:10-1016-j-isci-2023-107033",
       "source_id": "src:fl-haima-tubeworm-endosymbiont-prophage",
@@ -4987,6 +5013,32 @@
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
       "next_action": "Extend with additional section- or figure-specific claims as needed.",
       "inspected_abstract_sha256": "4fcb8ca8ef3a1718f81c618205afd40ce7562fe5efb542730e6f6c3a3dce9357"
+    },
+    {
+      "doi": "10.3389/fmicb.2022.1029564",
+      "candidate_id": "seep-candidate:10-3389-fmicb-2022-1029564",
+      "source_id": "src:fl-scs-seep-sediment-acinetobacter-comparison",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9650238/",
+      "locator": "Results, genus-level composition.",
+      "reason": "Cite for Acinetobacter dominance in the South China Sea cold-seep sediment relative to the trench and seamount sediments.",
+      "reason_zh": "可引用于南海冷泉沉积物中不动杆菌相对海沟与海山沉积物占优势。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "carbon",
+        "genomes"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.3389/fmicb.2022.1032851",

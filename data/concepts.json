@@ -2499,5 +2499,11 @@
     "type": "Method",
     "label": "Ice-sheet modeling",
     "description": "Thermomechanical simulation of ice flow, surface mass balance and outlet-glacier behavior used to project ice-sheet mass change."
+  },
+  {
+    "id": "region:guaymas-basin",
+    "type": "Region",
+    "label": "Guaymas Basin",
+    "description": "Sedimented rift basin in the Gulf of California with hydrothermal sediments and off-axis cold seeps, including the Central Seep at Octopus Mound."
   }
 ]

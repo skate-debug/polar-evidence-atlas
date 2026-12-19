@@ -197,7 +197,7 @@ Zawar-Reza, P., Argüello-Astorga, G. R., Kraberger, S., Julian, L., Stainton, D
 
 ## Arctic viruses / 北极病毒
 
-45 classics, 21 foundations and 0 curated baselines.
+44 classics, 21 foundations and 0 curated baselines.
 
 Aguirre de Cárcer, D., López-Bueno, A., Pearce, D. A., & Alcamí, A. (2015). Biodiversity and distribution of polar freshwater DNA viruses. *Science Advances, 1*(5), Article e1400127. https://doi.org/10.1126/sciadv.1400127
 
@@ -248,8 +248,6 @@ Ha, A. D., Moniruzzaman, M., & Aylward, F. O. (2021). High transcriptional activ
 Hanke, D., Freuling, C. M., Fischer, S., Hueffer, K., Hundertmark, K., Nadin-Davis, S., Marston, D., Fooks, A. R., Bøtner, A., Mettenleiter, T. C., Beer, M., Rasmussen, T. B., Müller, T. F., & Höper, D. (2016). Spatio-temporal analysis of the genetic diversity of Arctic rabies viruses and their reservoir hosts in Greenland. *PLOS Neglected Tropical Diseases, 10*(7), Article e0004779. https://doi.org/10.1371/journal.pntd.0004779
 
 Hedlund, C., Blomstedt, Y., & Schumann, B. (2014). Association of climatic factors with infectious diseases in the Arctic and subarctic region – a systematic review. *Global Health Action, 7*(1), Article 24161. https://doi.org/10.3402/gha.v7.24161
-
-Joli, N., Monier, A., Logares, R., & Lovejoy, C. (2017). Seasonal patterns in Arctic prasinophytes and inferred ecology of Bathycoccus unveiled in an Arctic winter metagenome. *The ISME Journal, 11*(6), 1372–1385. https://doi.org/10.1038/ismej.2017.7
 
 Kuzmin, I. V., Hughes, G. J., Botvinkin, A. D., Gribencha, S. G., & Rupprecht, C. E. (2007). Arctic and Arctic-like rabies viruses: Distribution, phylogeny and evolutionary history. *Epidemiology and Infection, 136*(4), 509–519. https://doi.org/10.1017/s095026880700903x
 
@@ -1383,7 +1381,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-445 classics, 56 foundations and 4 curated baselines.
+445 classics, 56 foundations and 5 curated baselines.
 
 Ackley, S. F., Buck, K. R., & Taguchi, S. (1979). Standing crop of algae in the sea ice of the Weddell Sea region. *Deep Sea Research Part A. Oceanographic Research Papers, 26*(3), 269–281. https://doi.org/10.1016/0198-0149(79)90024-4
 
@@ -1830,6 +1828,8 @@ Iken, K., Bluhm, B., & Dunton, K. (2010). Benthic food-web structure under diffe
 Jacques, G. (1983). Some ecophysiological aspects of the Antarctic phytoplankton. *Polar Biology, 2*(1), 27–33. https://doi.org/10.1007/bf00258282
 
 Ji, R., Jin, M., & Varpe, Ø. (2012). Sea ice phenology and timing of primary production pulses in the Arctic Ocean. *Global Change Biology, 19*(3), 734–741. https://doi.org/10.1111/gcb.12074
+
+Joli, N., Monier, A., Logares, R., & Lovejoy, C. (2017). Seasonal patterns in Arctic prasinophytes and inferred ecology of Bathycoccus unveiled in an Arctic winter metagenome. *The ISME Journal, 11*(6), 1372–1385. https://doi.org/10.1038/ismej.2017.7 [Curated baseline]
 
 Jones-Williams, K., Galloway, T., Cole, M., Stowasser, G., Waluda, C., & Manno, C. (2020). Close Encounters - Microplastic availability to pelagic amphipods in sub-Antarctic and Antarctic surface waters. *Environment International, 140*, Article 105792. https://doi.org/10.1016/j.envint.2020.105792
 

@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-12-19–2026-12-19. 532 active DOI records; 217 persistent curated comparisons; 24 archived records.
+Window: 2016-12-19–2026-12-19. 532 active DOI records; 223 persistent curated comparisons; 24 archived records.
 
-Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 133 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，133 篇已核查相关全文段落。
+Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 139 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，139 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 272 |
-| curated | 195 |
+| awaiting_source_review | 266 |
+| curated | 201 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -126,8 +126,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Virus-mediated recycling of chemoautotrophic biomass](https://doi.org/10.1101/2025.05.27.656380) (2025; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [LucaPCycle: Illuminating microbial phosphorus cycling in deep-sea cold seep sediments using protein language models.](https://doi.org/10.1038/s41467-025-60142-4) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms.](https://doi.org/10.1128/msystems.01571-24) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [CABO-16S-a Combined Archaea, Bacteria, Organelle 16S rRNA database framework for amplicon analysis of prokaryotes and eukaryotes in environmental samples.](https://doi.org/10.1093/nargab/lqaf061) (2025; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -327,8 +325,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Description and Genomic Analysis of the First Facultatively Lithoautotrophic, Thermophilic Bacteria of the Genus Thermaerobacter Isolated from Low-temperature Sediments of Lake Baikal.](https://doi.org/10.1007/s00248-023-02182-1) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Fluid sources and overpressures within the central Cascadia Subduction Zone revealed by a warm, high-flux seafloor seep.](https://doi.org/10.1126/sciadv.add6688) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [CAGE20-0 Cruise Report: From Seep to Source – Lofoten Canyons and PL998 license](https://doi.org/10.7557/cage.6741) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [A new deep-sea eelpout of the genus Pyrolycus (Teleostei: Zoarcidae) associated with a hydrothermal seep on the Pacific margin of Costa Rica.](https://doi.org/10.11646/zootaxa.5230.1.5) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -373,8 +369,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Deep-Sea Natural Products from Extreme Environments: Cold Seeps and Hydrothermal Vents.](https://doi.org/10.3390/md20060404) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep.](https://doi.org/10.1128/aem.02109-21) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Natural Asphalt Seeps Are Potential Sources for Recalcitrant Oceanic Dissolved Organic Sulfur and Dissolved Black Carbon.](https://doi.org/10.1021/acs.est.2c01123) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Two new species of Branchinotogluma (Polynoidae: Annelida) from chemosynthesis-based ecosystems in Japan.](https://doi.org/10.11646/zootaxa.5138.1.2) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -390,8 +384,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Microbial Hydrocarbon Degradation in Guaymas Basin-Exploring the Roles and Potential Interactions of Fungi and Sulfate-Reducing Bacteria.](https://doi.org/10.3389/fmicb.2022.831828) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Mediterranean Mercury Assessment 2022: An Updated Budget, Health Consequences, and Research Perspectives.](https://doi.org/10.1021/acs.est.1c03044) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Stimulated Organic Carbon Cycling and Microbial Community Shift Driven by a Simulated Cold-Seep Eruption.](https://doi.org/10.1128/mbio.00087-22) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Characterization of the First Cultured Representative of "Candidatus Thermofonsia" Clade 2 within Chloroflexi Reveals Its Phototrophic Lifestyle.](https://doi.org/10.1128/mbio.00287-22) (2022; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -452,8 +444,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [Effectiveness of Fluorescent Viability Assays in Studies of Arctic Cold Seep Foraminifera](https://doi.org/10.3389/fmars.2021.587748) (2021; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Pseudodesulfovibrio cashew sp. Nov., a Novel Deep-Sea Sulfate-Reducing Bacterium, Linking Heavy Metal Resistance and Sulfur Cycle.](https://doi.org/10.3390/microorganisms9020429) (2021; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Microbial Communities Under Distinct Thermal and Geochemical Regimes in Axial and Off-Axis Sediments of Guaymas Basin.](https://doi.org/10.3389/fmicb.2021.633649) (2021; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Submarine mud volcanoes as a source of chromophoric dissolved organic matter to the deep waters of the Gulf of Cádiz.](https://doi.org/10.1038/s41598-021-82632-3) (2021; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
@@ -615,8 +605,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Biodiversity in soft-sediments of mud volcanoes in the eastern Mediterranean Sea](https://doi.org/10.7287/peerj.preprints.26955v1) (2018; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
-- [Subgroup Characteristics of Marine Methane-Oxidizing ANME-2 Archaea and Their Syntrophic Partners as Revealed by Integrated Multimodal Analytical Microscopy.](https://doi.org/10.1128/aem.00399-18) (2018; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Variations in Gas and Water Pulses at an Arctic Seep: Fluid Sources and Methane Transport](https://doi.org/10.1029/2018gl077309) (2018; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Faunal and stable isotopic analyses of benthic foraminifera from the Southeast Seep on Kimki Ridge offshore southern California, USA](https://doi.org/10.1016/j.dsr2.2018.01.011) (2018; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。

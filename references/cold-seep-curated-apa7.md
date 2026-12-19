@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-255 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 255 篇证据档案，核查材料及引用边界见各档案。
+257 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 257 篇证据档案，核查材料及引用边界见各档案。
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -340,6 +340,8 @@ Wang, F., Mei, S., Bu, X., Yang, F., Chen, J., & Zhao, Z. (2026). Quantifying th
 
 Wang, H., Wang, X., Cao, L., Zhong, Z., Luan, Z., & Li, C. (2023). Macrofauna community of the cold seep area at Site F, South China Sea. *Frontiers in Marine Science, 10*, Article 1068916. https://doi.org/10.3389/fmars.2023.1068916
 
+Wang, H., Zhang, H., Zhong, Z., Sun, Y., Wang, M., Chen, H., Zhou, L., Cao, L., Lian, C., & Li, C. (2021). Molecular analyses of the gill symbiosis of the bathymodiolin mussel *Gigantidas platifrons*. *iScience, 24*(1), Article 101894. https://doi.org/10.1016/j.isci.2020.101894
+
 Wang, H., Zhao, Q., Wang, F., Hua, Q., Xie, Q., Liu, Y., Liu, C., Pei, Y., Li, X., Feng, Y., & Cao, F. (2026). Seep-related carbonates on continental shelves: Distinctive processes and morphologies revealed by the Qiongdongnan shelf, South China Sea. *Marine Geology, 496*, Article 107772. https://doi.org/10.1016/j.margeo.2026.107772
 
 Wang, K., Zhao, Y., Wang, X., Qu, C., & Miao, J. (2020). Complete genome sequence of *Bacillus* sp. N1-1, a κ-selenocarrageenan degrading bacterium isolated from the cold seep in the South China Sea. *Marine Genomics, 54*, Article 100771. https://doi.org/10.1016/j.margen.2020.100771
@@ -467,6 +469,8 @@ Zhang, T., Xiao, X., Chen, S., Zhao, J., Chen, Z., Feng, J., Liang, Q., Phelps, 
 Zhang, W., Liang, J., Liang, Q., Wei, J., Wan, Z., Feng, J., Huang, W., Zhao, J., Meng, M., Deng, W., & Chen, C. (2021). Gas hydrate accumulation and occurrence associated with cold seep systems in the northern South China Sea: An overview. *Geofluids, 2021*, 1–24. https://doi.org/10.1155/2021/5571150
 
 Zhang, X., Luan, Z., Du, Z., Li, L., Xi, S., Lian, C., & Zhang, X. (2025). Tidal modulation and temporal dynamics of methane emissions at the Formosa Ridge: Insights from in-situ observations. *Frontiers in Marine Science, 12*, Article 1633033. https://doi.org/10.3389/fmars.2025.1633033
+
+Zhang, X., Wu, K., Han, Z., Chen, Z., Liu, Z., Sun, Z., Shao, L., Zhao, Z., & Zhou, L. (2022). Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems. *Frontiers in Microbiology, 13*, Article 1029564. https://doi.org/10.3389/fmicb.2022.1029564
 
 Zhang, Y., Chen, H., Lian, C., Cao, L., Guo, Y., Wang, M., Zhong, Z., Li, M., Zhang, H., & Li, C. (2024). Insights into phage-bacteria interaction in cold seep *Gigantidas platifrons* through metagenomics and transcriptome analyses. *Scientific Reports, 14*(1), Article 10540. https://doi.org/10.1038/s41598-024-61272-3
 

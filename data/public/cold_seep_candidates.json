@@ -22217,20 +22217,15 @@
         "symbiosis"
       ],
       "topics": [
-        "community",
-        "genomes",
-        "methane",
-        "nitrogen",
-        "phosphorus",
         "symbioses",
-        "geochemistry",
-        "disturbance"
+        "genomes"
       ],
       "sites": [
-        "regional"
+        "site-f",
+        "comparative"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -28974,6 +28969,95 @@
       "last_seen_at": "2026-10-13T02:55:54.512669+00:00"
     },
     {
+      "id": "seep-candidate:10-3389-fmicb-2022-1029564",
+      "doi": "10.3389/fmicb.2022.1029564",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems",
+      "publication_date": "2022-10-28",
+      "publication_date_precision": "day",
+      "year": 2022,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Xiaoyong Zhang",
+        "Keyue Wu",
+        "Zhuang Han",
+        "Zihui Chen",
+        "Zhiying Liu",
+        "Zuwang Sun",
+        "Liyi Shao",
+        "Zelong Zhao",
+        "Lei Zhou"
+      ],
+      "author_records": [
+        {
+          "firstName": "Xiaoyong",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Keyue",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Zhuang",
+          "lastName": "Han"
+        },
+        {
+          "firstName": "Zihui",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Zhiying",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Zuwang",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Liyi",
+          "lastName": "Shao"
+        },
+        {
+          "firstName": "Zelong",
+          "lastName": "Zhao"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Zhou"
+        }
+      ],
+      "journal": "Frontiers in Microbiology",
+      "volume": "13",
+      "issue": "",
+      "pages": "",
+      "pmid": "36386615",
+      "pmcid": "PMC9650238",
+      "url": "https://doi.org/10.3389/fmicb.2022.1029564",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "sulfur",
+        "nitrogen",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T05:15:40.269090+00:00",
+      "last_seen_at": "2026-12-19T05:15:40.269090+00:00"
+    },
+    {
       "id": "seep-candidate:10-3389-fmicb-2022-1032851",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -30193,25 +30277,18 @@
       "pmcid": "PMC9426478",
       "url": "https://doi.org/10.1128/msystems.00320-22",
       "compartments": [
-        "symbiosis",
-        "carbonate"
+        "symbiosis"
       ],
       "topics": [
-        "community",
-        "genomes",
-        "methane",
-        "sulfur",
-        "phosphorus",
-        "carbon",
         "symbioses",
-        "cultivation",
-        "methods"
+        "methane",
+        "sulfur"
       ],
       "sites": [
-        "regional"
+        "site-f"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -36741,6 +36818,98 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1016-j-isci-2020-101894",
+      "doi": "10.1016/j.isci.2020.101894",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Molecular analyses of the gill symbiosis of the bathymodiolin mussel Gigantidas platifrons",
+      "publication_date": "2020-12-07",
+      "publication_date_precision": "day",
+      "year": 2020,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Hao Wang",
+        "Huan Zhang",
+        "Zhaoshan Zhong",
+        "Yan Sun",
+        "Minxiao Wang",
+        "Hao Chen",
+        "Li Zhou",
+        "Lei Cao",
+        "Chao Lian",
+        "Chaolun Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Huan",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Yan",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lian"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "iScience",
+      "volume": "24",
+      "issue": "1",
+      "pages": "101894",
+      "pmid": "33364583",
+      "pmcid": "PMC7750550",
+      "url": "https://doi.org/10.1016/j.isci.2020.101894",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "methane",
+        "viruses",
+        "symbioses",
+        "cultivation"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T05:15:40.269090+00:00",
+      "last_seen_at": "2026-12-19T05:15:40.269090+00:00"
+    },
+    {
       "id": "seep-candidate:10-1371-journal-pone-0242541",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -39431,23 +39600,18 @@
       "pmcid": "PMC6801726",
       "url": "https://doi.org/10.3390/ijerph16193559",
       "compartments": [
-        "sediment",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
-        "genomes",
         "methane",
-        "sulfur",
-        "phosphorus",
-        "carbon",
         "geochemistry",
-        "methods"
+        "sulfur"
       ],
       "sites": [
         "shenhu"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],

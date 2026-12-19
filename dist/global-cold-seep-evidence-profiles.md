@@ -2982,6 +2982,42 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.margeo.2025.107558) · `src:gcs-laptev-pyrite-morphology` · Regional comparison / 区域比较
 
+## The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms
+
+深海冷泉微生物的致病与抗生素耐药风险
+
+Zhang, T., Han, Y., Peng, Y., Deng, Z., Shi, W., Xu, X., Wu, Y., & Dong, X. (2025). The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms. *mSystems, 10*(6), Article e01571-24. https://doi.org/10.1128/msystems.01571-24
+
+**Study scope / 研究范围**: Sediments from 16 globally distributed cold-seep sites.
+
+全球分布的 16 个冷泉站点沉积物。
+
+**Design / 研究设计**: Annotated virulence factors, antibiotic-resistance genes and mobile elements in seep metagenomes and MAGs.
+
+在渗漏宏基因组与 MAG 中注释毒力因子、抗生素耐药基因与可移动元件。
+
+**Finding / 发现**: High-risk virulence factors were 4.75% of those detected, including 0.05% exotoxin and 4.7% endotoxin genes; 95.25% were classed as low risk. The survey analyzed 165 sediment samples from 16 cold-seep sites and identified virulence classes from 689 metagenome-assembled genomes.
+
+检出的毒力因子中高风险占 4.75%，其中外毒素基因 0.05%、内毒素基因 4.7%；95.25% 被归为低风险。 该调查分析了 16 个冷泉站点的 165 份沉积物样品，并从 689 个宏基因组组装基因组中鉴定毒力类别。
+
+**Citation limits / 引用边界**: Virulence and resistance are inferred from gene catalogs, and high-risk classes follow the authors' classification.
+
+毒力与耐药由基因目录推断，高风险类别遵循作者的分类。
+
+**Discussion use / 讨论用途**: Cite for a low share of high-risk virulence factors, 4.75%, in global cold-seep sediment communities.
+
+可引用于全球冷泉沉积物群落中高风险毒力因子占比低，为 4.75%。
+
+Sampling time / 采样时间：A compilation of 165 sediment samples from the 16 sites. 来自 16 个站点的 165 份沉积物样品汇编。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results, virulence factors.
+
+结果：毒力因子。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12172429/) · `src:fl-global-cold-seep-virulome-resistome` · Regional comparison / 区域比较
+
 ## Unexpected scarcity of ANME archaea in hydrocarbon seeps within Monterey Bay
 
 蒙特雷湾冷泉 ANME 稀少与甲烷过滤证据
@@ -4402,6 +4438,42 @@ Evidence locator / 证据位置：Existing verified claim: Abstract; Methods, Me
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36854684) · `src:scs-seep-population-evolution` · Regional comparison / 区域比较
 
+## Fluid sources and overpressures within the central Cascadia Subduction Zone revealed by a warm, high-flux seafloor seep
+
+温暖高通量海底渗漏揭示中部卡斯卡迪亚俯冲带的流体来源与超压
+
+Philip, B. T., Solomon, E. A., Kelley, D. S., Tréhu, A. M., Whorley, T. L., Roland, E., Tominaga, M., & Collier, R. W. (2023). Fluid sources and overpressures within the central cascadia subduction zone revealed by a warm, high-flux seafloor seep. *Science Advances, 9*(4), Article eadd6688. https://doi.org/10.1126/sciadv.add6688
+
+**Study scope / 研究范围**: Pythia’s Oasis on the central Oregon margin of the Cascadia Subduction Zone, at about 1,040 m.
+
+卡斯卡迪亚俯冲带俄勒冈中部陆缘的皮提亚绿洲，水深约 1,040 米。
+
+**Design / 研究设计**: Measured vent temperature, flow and fluid chemistry, and compared geothermal gradients near the seep with background seismic lines.
+
+测量喷口温度、流量与流体化学，并比较渗漏附近与背景地震测线的地温梯度。
+
+**Finding / 发现**: Temperature measured inside the orifice was 11.8 °C in 2016 and 12.6 °C in 2017, well above background temperatures of about 3 °C. Vent-fluid chloride was 62% of seawater, which the authors interpret as dilution by fresh water released from mineral dehydration at depth.
+
+孔口内测得温度 2016 年为 11.8 °C、2017 年为 12.6 °C，明显高于约 3 °C 的背景温度。 喷口流体氯离子为海水的 62%；作者将其解释为深部矿物脱水释放的淡水稀释。
+
+**Citation limits / 引用边界**: Flow rates are estimated from dive video, and the deep fluid source is inferred from chemistry rather than drilled.
+
+流速由下潜视频估计；深部流体来源由化学推断，并非钻探实测。
+
+**Discussion use / 讨论用途**: Cite for vent fluid at 11.8–12.6 °C and estimated orifice flow of 196 to 589 ml per second at Pythia’s Oasis.
+
+可引用于皮提亚绿洲喷口流体温度 11.8—12.6 °C，以及估计孔口流量每秒 196 至 589 毫升。
+
+Sampling time / 采样时间：Discovered in 2014 and surveyed by ROV and acoustics from 2015 to 2018. 2014 年发现，2015—2018 年进行遥控潜水器与声学调查。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results, vent observations.
+
+结果：喷口观察。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9876559/) · `src:fl-pythia-oasis-cascadia-warm-seafloor-seep` · Regional comparison / 区域比较
+
 ## Genomic Insights into Niche Partitioning across Sediment Depth among Anaerobic Methane-Oxidizing Archaea in Global Methane Seeps
 
 全球冷泉 ANME 深度生态位的比较基因组证据
@@ -4758,6 +4830,42 @@ Evidence locator / 证据位置：Abstract.
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/) · `src:fl-us-atlantic-margin-seep-microbiome` · Regional comparison / 区域比较
 
+## Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep
+
+海洋甲烷渗漏无沉积物甲烷营养富集培养物的群落结构与微生物关联
+
+Yu, H., Speth, D. R., Connon, S. A., Goudeau, D., Malmstrom, R. R., Woyke, T., & Orphan, V. J. (2022). Community structure and microbial associations in sediment-free methanotrophic enrichment cultures from a marine methane seep. *Applied and Environmental Microbiology, 88*(11), Article e02109-21. https://doi.org/10.1128/aem.02109-21
+
+**Study scope / 研究范围**: Methane-seep sediment from Santa Monica Basin, California, at 860 m.
+
+加利福尼亚圣莫尼卡海盆水深 860 米的甲烷渗漏沉积物。
+
+**Design / 研究设计**: Separated consortia by density and size, then grew them without sediment and recovered metagenome-assembled genomes.
+
+按密度与粒径分离聚集体，在无沉积物条件下培养，并回收宏基因组组装基因组。
+
+**Finding / 发现**: Over 3 years, ANME-2a/2b and their syntrophic partners SEEP-SRB1/2 adapted and grew under defined laboratory conditions without sediment. The source core was collected at 860 m water depth and 4 °C within a white microbial mat, and the 6 to 12 cm horizons with high sulfate-coupled AOM activity were used for enrichment.
+
+在 3 年间，ANME-2a/2b 及其互营伙伴 SEEP-SRB1/2 在无沉积物的限定实验室条件下适应并生长。 源岩芯采自水深 860 米、温度 4 °C 的白色微生物席内；富集使用硫酸盐耦合厌氧甲烷氧化活性高的 6 至 12 厘米层。
+
+**Citation limits / 引用边界**: Only a subset of the sediment lineages adapted to the enrichment, so the cultures are not a complete seep community.
+
+只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。
+
+**Discussion use / 讨论用途**: Cite for sediment-free growth of ANME-2a/2b and SEEP-SRB1/2 from Santa Monica Basin seep sediment.
+
+可引用于圣莫尼卡海盆渗漏沉积物中 ANME-2a/2b 与 SEEP-SRB1/2 的无沉积物生长。
+
+Sampling time / 采样时间：Core collected on 7 May 2013; enrichments maintained over a 3-year period. 岩芯采于 2013 年 5 月 7 日；富集培养维持 3 年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Abstract.
+
+摘要。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195934/) · `src:fl-santa-monica-sediment-free-anme-enrichment` · Mechanistic precedent / 机制先例
+
 ## Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph
 
 北极冷泉有孔虫 Nonionellina labradorica 的沉积取食与甲烷氧化菌联系检验
@@ -5009,6 +5117,42 @@ Evidence locator / 证据位置：Existing verified claim: Abstract; Metagenomic
 复用已核查论断：摘要；深海冷泉沉积物宏基因组数据集。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35985998) · `src:scs-global-seep-diazotroph-genomes` · Regional comparison / 区域比较
+
+## Stimulated Organic Carbon Cycling and Microbial Community Shift Driven by a Simulated Cold-Seep Eruption
+
+模拟冷泉喷发驱动的有机碳循环增强与微生物群落转变
+
+Lv, Y., Yang, S., Xiao, X., & Zhang, Y. (2022). Stimulated organic carbon cycling and microbial community shift driven by a simulated cold-seep eruption. *mBio, 13*(2), Article e00087-22. https://doi.org/10.1128/mbio.00087-22
+
+**Study scope / 研究范围**: An AOM enrichment originally from Captain Arutyunov Mud Volcano, Gulf of Cadiz, at 1,200 m.
+
+最初来自加的斯湾 Captain Arutyunov 泥火山、水深 1,200 米的厌氧甲烷氧化富集物。
+
+**Design / 研究设计**: Varied incubation pressure and methane partial pressure independently and tracked sulfide production and community composition.
+
+分别调节培养压力与甲烷分压，并追踪硫化物产生与群落组成。
+
+**Finding / 发现**: At 15 MPa incubation pressure, sulfide production increased from 2.30 to 8.21 μmol per day when methane partial pressure rose from 8 to 12 MPa. No sulfide was produced at 30 MPa incubation pressure when methane partial pressure was low, but activity was detected after methane was raised to 12 MPa.
+
+培养压力为 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa，硫化物产生由每天 2.30 微摩尔增至 8.21 微摩尔。 培养压力 30 MPa 且甲烷分压较低时没有硫化物产生；甲烷升至 12 MPa 后检出活性。
+
+**Citation limits / 引用边界**: The community is an 8-year enrichment, not an undisturbed seep sediment, and eruption is represented by pressure steps.
+
+群落是培养 8 年的富集物，不是未扰动渗漏沉积物；喷发用压力阶跃表示。
+
+**Discussion use / 讨论用途**: Cite for higher sulfide production when methane partial pressure was raised from 8 to 12 MPa at 15 MPa incubation pressure.
+
+可引用于培养压力 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa 后硫化物产生增加。
+
+Sampling time / 采样时间：The inoculum had been cultivated for 8 years; six further incubations each lasted 2 months. 接种物已培养 8 年；随后六次培养各持续 2 个月。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results: dynamic changes in AOM activity.
+
+结果：厌氧甲烷氧化活性的动态变化。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8941925/) · `src:fl-simulated-cadiz-cold-seep-eruption-aom` · Mechanistic precedent / 机制先例
 
 ## Biomarker and Isotopic Composition of Seep Carbonates Record Environmental Conditions in Two Arctic Methane Seeps
 
@@ -5467,6 +5611,42 @@ Evidence locator / 证据位置：Abstract; sections 2.1 and 3.1: station design
 摘要；2.1、3.1 节：站位设计及冷泉识别。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/34835487) · `src:gcs-av-barents-methane-sulfur-nitrogen` · Regional comparison / 区域比较
+
+## Microbial Communities Under Distinct Thermal and Geochemical Regimes in Axial and Off-Axis Sediments of Guaymas Basin
+
+瓜伊马斯盆地轴部与离轴沉积物在不同热与地球化学状态下的微生物群落
+
+Teske, A., Wegener, G., Chanton, J. P., White, D., MacGregor, B., Hoer, D., de Beer, D., Zhuang, G., Saxton, M. A., Joye, S. B., Lizarralde, D., Soule, S. A., & Ruff, S. E. (2021). Microbial communities under distinct thermal and geochemical regimes in axial and off-axis sediments of Guaymas Basin. *Frontiers in Microbiology, 12*, Article 633649. https://doi.org/10.3389/fmicb.2021.633649
+
+**Study scope / 研究范围**: Southern Guaymas Basin hydrothermal sediments and the off-axis Central Seep at Octopus Mound, Gulf of California.
+
+加利福尼亚湾瓜伊马斯盆地南部热液沉积物，以及离轴中央冷泉章鱼丘。
+
+**Design / 研究设计**: Measured thermal profiles and porewater chemistry and sequenced bacterial and archaeal communities from push cores.
+
+测量温度剖面与孔隙水化学，并对插管岩芯的细菌与古菌群落测序。
+
+**Finding / 发现**: ANME-1 sequences were recovered at the highest relative abundance from the fully mat-covered hot cores 4862-08, 4869-25 and 4870-16. Octopus Mound seep core 4867-14 differed from other sediments by a high frequency of ANME-1b sequences and by lacking SEEP-SRB1 among the 20 most frequent bacterial taxa.
+
+ANME-1 序列在完全覆席的高温岩芯 4862-08、4869-25 与 4870-16 中相对丰度最高。 章鱼丘冷泉岩芯 4867-14 与其他沉积物不同：ANME-1b 序列频率高，且最常见的 20 个细菌类群中没有 SEEP-SRB1。
+
+**Citation limits / 引用边界**: The seep comparison rests on a small set of Octopus Mound cores, and Guaymas is a hydrothermal basin with seep overprints.
+
+冷泉比较依据少量章鱼丘岩芯；瓜伊马斯是带有冷泉叠加的热液盆地。
+
+**Discussion use / 讨论用途**: Cite for ANME-1 dominance in hot mat-covered Guaymas sediments and for ANME-1b enrichment in the Octopus Mound seep core.
+
+可引用于瓜伊马斯高温覆席沉积物中 ANME-1 占优势，以及章鱼丘冷泉岩芯中 ANME-1b 富集。
+
+Sampling time / 采样时间：Sampled during R/V Atlantis cruise AT37-06, 6–29 December 2016. 采样于亚特兰蒂斯号 AT37-06 航次，2016 年 12 月 6—29 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results, archaeal communities.
+
+结果：古菌群落。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7906980/) · `src:fl-guaymas-hydrothermal-and-octopus-mound-seep` · Regional comparison / 区域比较
 
 ## Seasonal shifts of microbial methane oxidation in Arctic shelf waters above gas seeps
 
@@ -6669,6 +6849,42 @@ Evidence locator / 证据位置：Results: "Population structure and individual 
 结果："Population structure and individual assignment…"；讨论："Co-occurrence of two cryptic semi-isolated lineages of B. platifrons…"。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231483/) · `src:fl-bathymodiolus-platifrons-northwest-pacific-lineages` · Regional comparison / 区域比较
+
+## Subgroup Characteristics of Marine Methane-Oxidizing ANME-2 Archaea and Their Syntrophic Partners as Revealed by Integrated Multimodal Analytical Microscopy
+
+多模态显微揭示海洋甲烷氧化 ANME-2 古菌及其互营伙伴的亚群特征
+
+McGlynn, S. E., Chadwick, G. L., O'Neill, A., Mackey, M., Thor, A., Deerinck, T. J., Ellisman, M. H., & Orphan, V. J. (2018). Subgroup characteristics of marine methane-oxidizing ANME-2 archaea and their syntrophic partners as revealed by integrated multimodal analytical microscopy. *Applied and Environmental Microbiology, 84*(11), Article e00399-18. https://doi.org/10.1128/aem.00399-18
+
+**Study scope / 研究范围**: ANME-2 consortia from Hydrate Ridge methane-seep sediments and incubations.
+
+来自海德拉特海脊甲烷渗漏沉积物及其培养的 ANME-2 聚集体。
+
+**Design / 研究设计**: Identified ANME-2b and ANME-2c cells by FISH, then examined ultrastructure, granules and partner cells by TEM and EDS.
+
+用 FISH 鉴定 ANME-2b 与 ANME-2c 细胞，再用透射电镜与能谱检查超微结构、颗粒与伙伴细胞。
+
+**Finding / 发现**: Intracellular granules about 100 nm in diameter were observed in 16 of 18 ANME-2b consortia examined by FISH-TEM. Polyphosphate-like granules occurred in ANME-2b but not in more than 20 ANME-2 consortia of other groups from two Hydrate Ridge seep sites.
+
+FISH-TEM 检查的 18 个 ANME-2b 聚集体中，有 16 个观察到直径约 100 纳米的胞内颗粒。 类多聚磷酸盐颗粒出现在 ANME-2b 中；海德拉特海脊两个渗漏点的 20 多个其他 ANME-2 聚集体中未见。
+
+**Citation limits / 引用边界**: Granule identity rests on EDS after FISH, and the seep incubations are not an in situ rate measurement.
+
+颗粒身份依赖 FISH 后的能谱分析；渗漏培养物也不是原位速率测量。
+
+**Discussion use / 讨论用途**: Cite for polyphosphate-like granules in ANME-2b, but not other ANME-2 groups, from Hydrate Ridge consortia.
+
+可引用于海德拉特海脊聚集体中 ANME-2b 含类多聚磷酸盐颗粒，而其他 ANME-2 类群没有。
+
+Sampling time / 采样时间：Sediment samples and laboratory incubations analyzed by FISH-EM and serial block-face imaging. 用 FISH-EM 与连续块面成像分析的沉积物样品与实验室培养物。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results: ultrastructure of ANME-2b.
+
+结果：ANME-2b 的超微结构。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5960974/) · `src:fl-anme-2b-polyphosphate-hydrate-ridge` · Mechanistic precedent / 机制先例
 
 ## Comparative metagenomics of hydrocarbon and methane seeps of the Gulf of Mexico
 
