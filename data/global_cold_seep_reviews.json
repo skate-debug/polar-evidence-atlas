@@ -5858,13 +5858,29 @@
     {
       "doi": "10.1126/sciadv.add6688",
       "candidate_id": "global-seep-candidate:10-1126-sciadv-add6688",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9876559/",
+      "locator": "Results, vent observations.",
+      "reason": "Cite for vent fluid at 11.8–12.6 °C and estimated orifice flow of 196 to 589 ml per second at Pythia’s Oasis.",
+      "reason_zh": "可引用于皮提亚绿洲喷口流体温度 11.8—12.6 °C，以及估计孔口流量每秒 196 至 589 毫升。",
+      "compartments": [
+        "bottom-water",
+        "interface"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1126/sciadv.adl2281",
@@ -6074,13 +6090,29 @@
     {
       "doi": "10.1128/aem.00399-18",
       "candidate_id": "global-seep-candidate:10-1128-aem-00399-18",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-anme-2b-polyphosphate-hydrate-ridge",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5960974/",
+      "locator": "Results: ultrastructure of ANME-2b.",
+      "reason": "Cite for polyphosphate-like granules in ANME-2b, but not other ANME-2 groups, from Hydrate Ridge consortia.",
+      "reason_zh": "可引用于海德拉特海脊聚集体中 ANME-2b 含类多聚磷酸盐颗粒，而其他 ANME-2 类群没有。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "community"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1128/aem.00468-22",
@@ -6112,13 +6144,30 @@
     {
       "doi": "10.1128/aem.02109-21",
       "candidate_id": "global-seep-candidate:10-1128-aem-02109-21",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-santa-monica-sediment-free-anme-enrichment",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195934/",
+      "locator": "Abstract.",
+      "reason": "Cite for sediment-free growth of ANME-2a/2b and SEEP-SRB1/2 from Santa Monica Basin seep sediment.",
+      "reason_zh": "可引用于圣莫尼卡海盆渗漏沉积物中 ANME-2a/2b 与 SEEP-SRB1/2 的无沉积物生长。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "cultivation",
+        "methane",
+        "sulfur",
+        "genomes"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1128/aem.02490-25",
@@ -6218,13 +6267,30 @@
     {
       "doi": "10.1128/mbio.00087-22",
       "candidate_id": "global-seep-candidate:10-1128-mbio-00087-22",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-simulated-cadiz-cold-seep-eruption-aom",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8941925/",
+      "locator": "Results: dynamic changes in AOM activity.",
+      "reason": "Cite for higher sulfide production when methane partial pressure was raised from 8 to 12 MPa at 15 MPa incubation pressure.",
+      "reason_zh": "可引用于培养压力 15 MPa 时，甲烷分压从 8 MPa 升至 12 MPa 后硫化物产生增加。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "disturbance",
+        "community"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1128/mbio.00143-22",
@@ -6465,13 +6531,29 @@
     {
       "doi": "10.1128/msystems.01571-24",
       "candidate_id": "global-seep-candidate:10-1128-msystems-01571-24",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-global-cold-seep-virulome-resistome",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12172429/",
+      "locator": "Results, virulence factors.",
+      "reason": "Cite for a low share of high-risk virulence factors, 4.75%, in global cold-seep sediment communities.",
+      "reason_zh": "可引用于全球冷泉沉积物群落中高风险毒力因子占比低，为 4.75%。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "disturbance"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1128/spectrum.01766-23",
@@ -8445,13 +8527,30 @@
     {
       "doi": "10.3389/fmicb.2021.633649",
       "candidate_id": "global-seep-candidate:10-3389-fmicb-2021-633649",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7906980/",
+      "locator": "Results, archaeal communities.",
+      "reason": "Cite for ANME-1 dominance in hot mat-covered Guaymas sediments and for ANME-1b enrichment in the Octopus Mound seep core.",
+      "reason_zh": "可引用于瓜伊马斯高温覆席沉积物中 ANME-1 占优势，以及章鱼丘冷泉岩芯中 ANME-1b 富集。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.3389/fmicb.2022.1029564",

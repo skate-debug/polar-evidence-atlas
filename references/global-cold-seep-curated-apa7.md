@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-217 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 217 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+223 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 223 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -206,11 +206,15 @@ Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues,
 
 Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07
 
+Lv, Y., Yang, S., Xiao, X., & Zhang, Y. (2022). Stimulated organic carbon cycling and microbial community shift driven by a simulated cold-seep eruption. *mBio, 13*(2), Article e00087-22. https://doi.org/10.1128/mbio.00087-22
+
 Lösekann, T., Robador, A., Niemann, H., Knittel, K., Boetius, A., & Dubilier, N. (2008). Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic cold seep (Haakon Mosby mud volcano, Barents Sea). *Environmental Microbiology, 10*(12), 3237–3254. https://doi.org/10.1111/j.1462-2920.2008.01712.x
 
 Marlow, J. J., Hoer, D., Jungbluth, S. P., Reynard, L. M., Gartman, A., Chavez, M. S., El-Naggar, M. Y., Tuross, N., Orphan, V. J., & Girguis, P. R. (2021). Carbonate-hosted microbial communities are prolific and pervasive methane oxidizers at geologically diverse marine methane seep sites. *Proceedings of the National Academy of Sciences, 118*(25), Article e2006857118. https://doi.org/10.1073/pnas.2006857118
 
 Mayr, M. J., Parra, S. A., Connon, S. A., Narayanan, A. K., Murali, R., Crémière, A., & Orphan, V. J. (2025). Distinct microbial communities within and on seep carbonates support long-term anaerobic oxidation of methane and divergent pMMO diversity. *The ISME Journal, 19*(1), Article wraf153. https://doi.org/10.1093/ismejo/wraf153
+
+McGlynn, S. E., Chadwick, G. L., O'Neill, A., Mackey, M., Thor, A., Deerinck, T. J., Ellisman, M. H., & Orphan, V. J. (2018). Subgroup characteristics of marine methane-oxidizing ANME-2 archaea and their syntrophic partners as revealed by integrated multimodal analytical microscopy. *Applied and Environmental Microbiology, 84*(11), Article e00399-18. https://doi.org/10.1128/aem.00399-18
 
 Meister, P., Wiedling, J., Lott, C., Bach, W., Kuhfuß, H., Wegener, G., Böttcher, M. E., Deusner, C., Lichtschlag, A., Bernasconi, S. M., & Weber, M. (2018). Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the tuscan archipelago (italy). *PLOS ONE, 13*(12), Article e0207305. https://doi.org/10.1371/journal.pone.0207305
 
@@ -249,6 +253,8 @@ Patil, S. K., Islam, T., Tveit, A., Hodson, A., & Øvreås, L. (2024). Targeting
 Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li, C., Rubin-Blum, M., Ma, Q., & Dong, X. (2025). Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps. *Microbiome, 14*(1), Article 16. https://doi.org/10.1186/s40168-025-02280-x
 
 Pereira, O. S., Gonzalez, J., Mendoza, G., Le, J., McNeill, M., Ontiveros, J., Lee, R. W., Rouse, G. W., Cortés, J., & Levin, L. A. (2022). Does substrate matter in the deep sea? a comparison of bone, wood, and carbonate rock colonizers. *PLOS ONE, 17*(7), Article e0271635. https://doi.org/10.1371/journal.pone.0271635
+
+Philip, B. T., Solomon, E. A., Kelley, D. S., Tréhu, A. M., Whorley, T. L., Roland, E., Tominaga, M., & Collier, R. W. (2023). Fluid sources and overpressures within the central cascadia subduction zone revealed by a warm, high-flux seafloor seep. *Science Advances, 9*(4), Article eadd6688. https://doi.org/10.1126/sciadv.add6688
 
 Plaza‐Faverola, A., Bünz, S., Johnson, J. E., Chand, S., Knies, J., Mienert, J., & Franek, P. (2015). Role of tectonic stress in seepage evolution along the gas hydrate‐charged Vestnesa Ridge, Fram Strait. *Geophysical Research Letters, 42*(3), 733–742. https://doi.org/10.1002/2014gl062474
 
@@ -368,6 +374,8 @@ Tarnovetskii, I. Y., Merkel, A. Y., Kanapatskiy, T. A., Ivanova, E. A., Gulin, M
 
 Teske, A. (2026). Cold seep seafloor observatories revise the notion of ‘life in the slow lane’. *National Science Review, 13*(12), Article nwag267. https://doi.org/10.1093/nsr/nwag267
 
+Teske, A., Wegener, G., Chanton, J. P., White, D., MacGregor, B., Hoer, D., de Beer, D., Zhuang, G., Saxton, M. A., Joye, S. B., Lizarralde, D., Soule, S. A., & Ruff, S. E. (2021). Microbial communities under distinct thermal and geochemical regimes in axial and off-axis sediments of Guaymas Basin. *Frontiers in Microbiology, 12*, Article 633649. https://doi.org/10.3389/fmicb.2021.633649
+
 Thurber, A. R., Seabrook, S., & Welsh, R. M. (2020). Riddles in the cold: Antarctic endemism and microbial succession impact methane cycling in the Southern Ocean. *Proceedings of the Royal Society B: Biological Sciences, 287*(1931), Article 20201134. https://doi.org/10.1098/rspb.2020.1134
 
 Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
@@ -414,6 +422,8 @@ Yao, H., Niemann, H., & Panieri, G. (2020). Multi-proxy approach to unravel meth
 
 Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
 
+Yu, H., Speth, D. R., Connon, S. A., Goudeau, D., Malmstrom, R. R., Woyke, T., & Orphan, V. J. (2022). Community structure and microbial associations in sediment-free methanotrophic enrichment cultures from a marine methane seep. *Applied and Environmental Microbiology, 88*(11), Article e02109-21. https://doi.org/10.1128/aem.02109-21
+
 Yu, H., Susanti, D., McGlynn, S. E., Skennerton, C. T., Chourey, K., Iyer, R., Scheller, S., Tavormina, P. L., Hettich, R. L., Mukhopadhyay, B., & Orphan, V. J. (2018). Comparative genomics and proteomic analysis of assimilatory sulfate reduction pathways in anaerobic methanotrophic archaea. *Frontiers in Microbiology, 9*, Article 2917. https://doi.org/10.3389/fmicb.2018.02917
 
 Yu, H., Xu, S., Jangir, Y., Wegener, G., Orphan, V. J., & El-Naggar, M. Y. (2025). Redox conduction facilitates direct interspecies electron transport in anaerobic methanotrophic consortia. *Science Advances, 11*(34), Article eadw4289. https://doi.org/10.1126/sciadv.adw4289
@@ -423,6 +433,8 @@ Yu, T., Luo, Y., Tan, X., Zhao, D., Bi, X., Li, C., Zheng, Y., Xiang, H., & Hu, 
 Zhang, B., Hu, Y., Peckmann, J., Zhang, D., Chen, L., Feng, D., & Chen, D. (2026). Isotopic signature of organic nitrogen in authigenic carbonates: Implications for dynamic nitrogen cycling at submarine cold seeps. *Journal of Geophysical Research: Oceans, 131*(3), Article e2026JC023988. https://doi.org/10.1029/2026jc023988
 
 Zhang, C., Liu, X., Shi, L.-D., Li, J., Xiao, X., Shao, Z., & Dong, X. (2023). Unexpected genetic and microbial diversity for arsenic cycling in deep sea cold seep sediments. *npj Biofilms and Microbiomes, 9*(1), Article 13. https://doi.org/10.1038/s41522-023-00382-8
+
+Zhang, T., Han, Y., Peng, Y., Deng, Z., Shi, W., Xu, X., Wu, Y., & Dong, X. (2025). The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms. *mSystems, 10*(6), Article e01571-24. https://doi.org/10.1128/msystems.01571-24
 
 Zhang, Z.-F., Jiang, Y., & Mao, J. (2025). Global distribution patterns of dark matter fungi in cold seep: A metagenomic meta-analysis. *Journal of Fungi, 11*(12), Article 878. https://doi.org/10.3390/jof11120878
 

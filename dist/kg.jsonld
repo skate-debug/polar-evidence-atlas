@@ -2624,6 +2624,12 @@
       "schema:description": "Thermomechanical simulation of ice flow, surface mass balance and outlet-glacier behavior used to project ice-sheet mass change."
     },
     {
+      "@id": "region:guaymas-basin",
+      "@type": "pkg:Region",
+      "rdfs:label": "Guaymas Basin",
+      "schema:description": "Sedimented rift basin in the Gulf of California with hydrothermal sediments and off-axis cold seeps, including the Central Seep at Octopus Mound."
+    },
+    {
       "@id": "domain:antarctic-prokaryotes",
       "@type": "pkg:Domain",
       "rdfs:label": "Antarctic prokaryotes",
@@ -9924,6 +9930,262 @@
       "schema:datePublished": 2022,
       "schema:identifier": "10.1038/s41598-022-21184-6",
       "schema:sameAs": "https://doi.org/10.1038/s41598-022-21184-6"
+    },
+    {
+      "@id": "src:fl-antarctic-soil-warming-consistent-microbial-shifts",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shifts in soil microorganisms in response to warming are consistent across a range of Antarctic environments",
+      "schema:datePublished": 2012,
+      "schema:identifier": "10.1038/ismej.2011.124",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2011.124"
+    },
+    {
+      "@id": "src:fl-arctic-winter-bathycoccus-amundsen-gulf",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal patterns in Arctic prasinophytes and inferred ecology of Bathycoccus unveiled in an Arctic winter metagenome",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.1038/ismej.2017.7",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2017.7"
+    },
+    {
+      "@id": "src:fl-thawing-permafrost-legacy-industrial-contamination",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Thawing permafrost poses environmental threat to thousands of sites with legacy industrial contamination",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37276-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37276-4"
+    },
+    {
+      "@id": "src:fl-antarctic-fur-seal-fecal-and-serum-virome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Viral metagenomics reveals persistent as well as dietary acquired viruses in Antarctic fur seals",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-022-23114-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-022-23114-y"
+    },
+    {
+      "@id": "src:fl-southern-ocean-cooling-itcz-stratocumulus",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Subtropical clouds key to Southern Ocean teleconnections to the tropical Pacific",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1073/pnas.2200514119",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2200514119"
+    },
+    {
+      "@id": "src:fl-vostok-liquid-veins-psychrophile-habitat",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A habitat for psychrophiles in deep Antarctic ice",
+      "schema:datePublished": 2000,
+      "schema:identifier": "10.1073/pnas.97.3.1247",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.97.3.1247"
+    },
+    {
+      "@id": "src:fl-hpai-h5n5-atlantic-walrus-svalbard",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Highly pathogenic avian influenza virus (H5N5) detected in an Atlantic walrus ( Odobenus rosmarus rosmarus ) in the Svalbard Archipelago, Norway, 2023",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1080/22221751.2025.2456146",
+      "schema:sameAs": "https://doi.org/10.1080/22221751.2025.2456146"
+    },
+    {
+      "@id": "src:fl-southern-beaufort-polar-bear-serum-anelloviruses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Serum Virome of Southern Beaufort Sea polar bears (Ursus maritimus) during a period of rapid climate change",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1093/conphys/coad054",
+      "schema:sameAs": "https://doi.org/10.1093/conphys/coad054"
+    },
+    {
+      "@id": "src:fl-resolute-beach-hydrocarbon-biodegradation-potential",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High Arctic seawater and coastal soil microbiome co-occurrence and composition structure and their potential hydrocarbon biodegradation",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismeco/ycae100",
+      "schema:sameAs": "https://doi.org/10.1093/ismeco/ycae100"
+    },
+    {
+      "@id": "src:fl-pan-arctic-soil-moisture-tundra-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pan‐Arctic soil moisture control on tundra carbon sequestration and plant productivity",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1111/gcb.16487",
+      "schema:sameAs": "https://doi.org/10.1111/gcb.16487"
+    },
+    {
+      "@id": "src:fl-delayed-h5n1-incursion-antarctic-region",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Unexpected Delayed Incursion of Highly Pathogenic Avian Influenza H5N1 (Clade 2.3.4.4b) Into the Antarctic Region",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1111/irv.70010",
+      "schema:sameAs": "https://doi.org/10.1111/irv.70010"
+    },
+    {
+      "@id": "src:fl-antarctic-ralstonia-phages-long-distance-dispersal",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Host-Associated Phages Disperse across the Extraterrestrial Analogue Antarctica",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/aem.00315-22",
+      "schema:sameAs": "https://doi.org/10.1128/aem.00315-22"
+    },
+    {
+      "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce",
+      "schema:datePublished": 2003,
+      "schema:identifier": "10.1128/aem.69.11.6610-6619.2003",
+      "schema:sameAs": "https://doi.org/10.1128/aem.69.11.6610-6619.2003"
+    },
+    {
+      "@id": "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Cyanobacterial Diversity in Natural and Artificial Microbial Mats of Lake Fryxell (McMurdo Dry Valleys, Antarctica): a Morphological and Molecular Approach",
+      "schema:datePublished": 2003,
+      "schema:identifier": "10.1128/aem.69.9.5157-5169.2003",
+      "schema:sameAs": "https://doi.org/10.1128/aem.69.9.5157-5169.2003"
+    },
+    {
+      "@id": "src:fl-arctic-winter-sea-ice-bacteria-minus-20",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacterial Activity at −2 to −20°C in Arctic Wintertime Sea Ice",
+      "schema:datePublished": 2004,
+      "schema:identifier": "10.1128/aem.70.1.550-557.2004",
+      "schema:sameAs": "https://doi.org/10.1128/aem.70.1.550-557.2004"
+    },
+    {
+      "@id": "src:fl-h5n1-brown-skuas-james-ross-island-2024",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genetic Characterization of Highly Pathogenic Avian Influenza A(H5N1) Clade 2.3.4.4b, Antarctica, 2024",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.3201/eid3108.250186",
+      "schema:sameAs": "https://doi.org/10.3201/eid3108.250186"
+    },
+    {
+      "@id": "src:fl-no-h5n1-south-shetland-early-2023",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Lack of Highly Pathogenic Avian Influenza H5N1 in the South Shetland Islands in Antarctica, Early 2023",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.3390/ani14071008",
+      "schema:sameAs": "https://doi.org/10.3390/ani14071008"
+    },
+    {
+      "@id": "src:fl-ardley-island-sympatric-penguin-fecal-viromes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Faecal Viromes of Three Sympatric Penguins on Ardley Island, Antarctica: A Transcriptomic Study Showing Limited Host-Species Effect",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.3390/v18101138",
+      "schema:sameAs": "https://doi.org/10.3390/v18101138"
+    },
+    {
+      "@id": "src:fl-avian-cholera-danger-islands-penguin-mortality",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Avian cholera causes mass mortality at penguin mega-colonies amid H5N1 HPAI outbreaks in Antarctica",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1098/rspb.2026.1271",
+      "schema:sameAs": "https://doi.org/10.1098/rspb.2026.1271"
+    },
+    {
+      "@id": "src:fl-greenland-dust-provenance-dansgaard-oeschger",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Millennial-scale variability in Greenland dust provenance during Dansgaard–Oeschger events of the last glacial period",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1073/pnas.2618898123",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2618898123"
+    },
+    {
+      "@id": "src:fl-antarctic-ice-rate-induced-tipping-solid-earth",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic marine-based ice destabilized when warming outpaces solid-Earth feedbacks",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41561-026-02117-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41561-026-02117-8"
+    },
+    {
+      "@id": "src:fl-glacial-carbon-sea-ice-and-circulation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ocean carbon sequestration during glacial climates due to combined Antarctic sea ice expansion and ocean circulation change",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1126/sciadv.ady6777",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.ady6777"
+    },
+    {
+      "@id": "src:fl-arctic-eider-avian-influenza-antibodies",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Interannual differences in common eider duck exposure to avian influenza viruses at an Arctic colony",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/conphys/coag033",
+      "schema:sameAs": "https://doi.org/10.1093/conphys/coag033"
+    },
+    {
+      "@id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Molecular analyses of the gill symbiosis of the bathymodiolin mussel Gigantidas platifrons",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1016/j.isci.2020.101894",
+      "schema:sameAs": "https://doi.org/10.1016/j.isci.2020.101894"
+    },
+    {
+      "@id": "src:fl-scs-seep-sediment-acinetobacter-comparison",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3389/fmicb.2022.1029564",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2022.1029564"
+    },
+    {
+      "@id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Fluid sources and overpressures within the central Cascadia Subduction Zone revealed by a warm, high-flux seafloor seep",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.add6688",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.add6688"
+    },
+    {
+      "@id": "src:fl-anme-2b-polyphosphate-hydrate-ridge",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Subgroup Characteristics of Marine Methane-Oxidizing ANME-2 Archaea and Their Syntrophic Partners as Revealed by Integrated Multimodal Analytical Microscopy",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1128/aem.00399-18",
+      "schema:sameAs": "https://doi.org/10.1128/aem.00399-18"
+    },
+    {
+      "@id": "src:fl-santa-monica-sediment-free-anme-enrichment",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/aem.02109-21",
+      "schema:sameAs": "https://doi.org/10.1128/aem.02109-21"
+    },
+    {
+      "@id": "src:fl-simulated-cadiz-cold-seep-eruption-aom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Stimulated Organic Carbon Cycling and Microbial Community Shift Driven by a Simulated Cold-Seep Eruption",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/mbio.00087-22",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.00087-22"
+    },
+    {
+      "@id": "src:fl-global-cold-seep-virulome-resistome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1128/msystems.01571-24",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.01571-24"
+    },
+    {
+      "@id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Microbial Communities Under Distinct Thermal and Geochemical Regimes in Axial and Off-Axis Sediments of Guaymas Basin",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.3389/fmicb.2021.633649",
+      "schema:sameAs": "https://doi.org/10.3389/fmicb.2021.633649"
+    },
+    {
+      "@id": "src:fl-peary-land-halotolerant-bacterial-isolates",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genomic adaptations of novel halotolerant bacteria from extreme North Greenland",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1093/femsec/fiag073",
+      "schema:sameAs": "https://doi.org/10.1093/femsec/fiag073"
     },
     {
       "@id": "claim:001-rothera-viral-novelty",
@@ -29488,6 +29750,1094 @@
       },
       "prov:wasDerivedFrom": {
         "@id": "src:fl-chukchi-borderland-seep-carbonates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-soil-warming-consistent-microbial-shifts-otc-warming-raises-respiration-and-fungi",
+      "@type": "pkg:Claim",
+      "schema:text": "After 3 years, open-top chambers raised average summertime soil temperature by 0.70 °C and soil respiration by 32.6% of the control, and fungal abundance was higher across environments.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-soil-warming-consistent-microbial-shifts"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-soil-warming-consistent-microbial-shifts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-soil-warming-consistent-microbial-shifts-warming-lowers-acidobacteria-and-functional-richness",
+      "@type": "pkg:Claim",
+      "schema:text": "Acidobacteria relative abundance was lower in warmed plots, and the mean number of GeoChip functional genes detected fell from 213.3 in controls to 68.4 in open-top-chamber plots.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-soil-warming-consistent-microbial-shifts"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-soil-warming-consistent-microbial-shifts"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-winter-bathycoccus-amundsen-gulf-bathycoccus-reads-high-in-november-december",
+      "@type": "pkg:Claim",
+      "schema:text": "During polar sunset in November and December, a high proportion of DNA and RNA reads belonged to Bathycoccus rather than to the summer-dominant Micromonas.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-winter-bathycoccus-amundsen-gulf"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-seasonality"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-winter-bathycoccus-amundsen-gulf"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-winter-bathycoccus-amundsen-gulf-december-mag-covers-90-percent-ban7",
+      "@type": "pkg:Claim",
+      "schema:text": "The December Bathycoccus metagenome-assembled genome covered about 90% of the Ban7 reference genome, whereas only about 20% of a Micromonas reference genome was recovered.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-winter-bathycoccus-amundsen-gulf"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:marine-water-column"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-winter-bathycoccus-amundsen-gulf"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thawing-permafrost-legacy-industrial-contamination-4500-industrial-sites-on-permafrost",
+      "@type": "pkg:Claim",
+      "schema:text": "About 4500 industrial sites lie within permafrost-dominated Arctic regions, and extrapolation yields 13,000 to 20,000 potentially contaminated sites.",
+      "pkg:subject": {
+        "@id": "src:fl-thawing-permafrost-legacy-industrial-contamination"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thawing-permafrost-legacy-industrial-contamination"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thawing-permafrost-legacy-industrial-contamination-rcp85-almost-all-sites-in-thaw-zone-by-2100",
+      "@type": "pkg:Claim",
+      "schema:text": "Under RCP 8.5, almost all existing industrial and contaminated sites are projected to lie in regions affected by permafrost degradation by 2100.",
+      "pkg:subject": {
+        "@id": "src:fl-thawing-permafrost-legacy-industrial-contamination"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thawing-permafrost-legacy-industrial-contamination"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-fur-seal-fecal-and-serum-virome-picorna-like-virus-in-all-four-fecal-pools",
+      "@type": "pkg:Claim",
+      "schema:text": "Fur seal picorna-like virus reads were recovered from all four fecal pools, and one contig covered 96.91% of the reference genome with 99.38% nucleotide identity.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-fur-seal-fecal-and-serum-virome"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:antarctic-fur-seal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-fur-seal-fecal-and-serum-virome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-fur-seal-fecal-and-serum-virome-unknown-viruses-dominate-fecal-sequences",
+      "@type": "pkg:Claim",
+      "schema:text": "Of fecal viral sequences, 83.59% were assigned to unknown viruses, followed by invertebrate viruses at 8.75%, bacteriophages at 4.46% and vertebrate viruses at 3.11%.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-fur-seal-fecal-and-serum-virome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:fur-seal-gut"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-fur-seal-fecal-and-serum-virome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-cooling-itcz-stratocumulus-southern-ocean-cooling-shifts-itcz-northward",
+      "@type": "pkg:Claim",
+      "schema:text": "Southern Ocean cooling produces stronger cooling in the southeastern tropical Pacific than in the northeast, shifting the eastern Pacific ITCZ northward.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-cooling-itcz-stratocumulus"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-cooling-itcz-stratocumulus"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-cooling-itcz-stratocumulus-locking-stratocumulus-weakens-cooling-24-7-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "Locking stratocumulus cloud feedback west of South America weakened the southeastern Pacific cooling patch by 24.7%.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-cooling-itcz-stratocumulus"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-cooling-itcz-stratocumulus"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vostok-liquid-veins-psychrophile-habitat-acid-veins-can-maintain-one-cell-per-cm3",
+      "@type": "pkg:Claim",
+      "schema:text": "In the colder glacial ice, the author estimates that at least 1 cell per cm3 can be maintained in acid veins.",
+      "pkg:subject": {
+        "@id": "src:fl-vostok-liquid-veins-psychrophile-habitat"
+      },
+      "pkg:predicate": "supports",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vostok-liquid-veins-psychrophile-habitat"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-vostok-liquid-veins-psychrophile-habitat-vostok-microbes-reported-to-3600-m",
+      "@type": "pkg:Claim",
+      "schema:text": "Microbes, some of which may be viable, have been found in Vostok ice cores down to about 3,600 m, near the surface of Lake Vostok.",
+      "pkg:subject": {
+        "@id": "src:fl-vostok-liquid-veins-psychrophile-habitat"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-vostok-liquid-veins-psychrophile-habitat"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hpai-h5n5-atlantic-walrus-svalbard-walrus-nostril-positive-for-influenza-a",
+      "@type": "pkg:Claim",
+      "schema:text": "The nostril swab from the Hopen walrus tested positive for influenza A virus, with Cq values of 32 and 34.",
+      "pkg:subject": {
+        "@id": "src:fl-hpai-h5n5-atlantic-walrus-svalbard"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hpai-h5n5-atlantic-walrus-svalbard"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hpai-h5n5-atlantic-walrus-svalbard-walrus-pb2-carries-e627k",
+      "@type": "pkg:Claim",
+      "schema:text": "Compared with the Svalbard avian index case, the walrus PB2 segment had two amino-acid substitutions, including E627K.",
+      "pkg:subject": {
+        "@id": "src:fl-hpai-h5n5-atlantic-walrus-svalbard"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hpai-h5n5-atlantic-walrus-svalbard"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-beaufort-polar-bear-serum-anelloviruses-48-anelloviruses-in-24-polar-bears",
+      "@type": "pkg:Claim",
+      "schema:text": "Serum from 24 polar bears yielded 48 distinct anelloviruses and no other viruses associated with eukaryotic hosts.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-beaufort-polar-bear-serum-anelloviruses"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:polar-bear"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-beaufort-polar-bear-serum-anelloviruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-beaufort-polar-bear-serum-anelloviruses-anellovirus-distances-track-sampling-date",
+      "@type": "pkg:Claim",
+      "schema:text": "Pairwise genetic distances between anelloviruses were positively correlated with pairwise differences in sampling date, while diversity and load were not associated with the measured demographic, behavioral or physiological variables.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-beaufort-polar-bear-serum-anelloviruses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:polar-bear"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-beaufort-polar-bear-serum-anelloviruses"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-resolute-beach-hydrocarbon-biodegradation-potential-granulosicoccus-dominates-hb-gene-community",
+      "@type": "pkg:Claim",
+      "schema:text": "Among taxa carrying at least one of 52 hydrocarbon-biodegradation genes, Granulosicoccus antarcticus dominated at 6.5% to 28.7%, except at Tank Farm Beach where Cycloclasticus was most abundant at 6.5%.",
+      "pkg:subject": {
+        "@id": "src:fl-resolute-beach-hydrocarbon-biodegradation-potential"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:hydrocarbon-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-resolute-beach-hydrocarbon-biodegradation-potential"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-resolute-beach-hydrocarbon-biodegradation-potential-sixty-three-medium-quality-mags",
+      "@type": "pkg:Claim",
+      "schema:text": "The metagenomes yielded 63 filtered medium-quality MAGs, and sediment MAGs had a broader set of aromatic-degradation pathways than seawater MAGs.",
+      "pkg:subject": {
+        "@id": "src:fl-resolute-beach-hydrocarbon-biodegradation-potential"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:marine-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-resolute-beach-hydrocarbon-biodegradation-potential"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pan-arctic-soil-moisture-tundra-carbon-soil-moisture-linked-to-higher-gpp",
+      "@type": "pkg:Claim",
+      "schema:text": "After statistically controlling for growing-degree days, GPP was positively related to soil moisture in all summer months, and NEE indicated more net CO2 uptake with higher soil moisture in June and July.",
+      "pkg:subject": {
+        "@id": "src:fl-pan-arctic-soil-moisture-tundra-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pan-arctic-soil-moisture-tundra-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pan-arctic-soil-moisture-tundra-carbon-july-gpp-plateaus-above-250-gdd",
+      "@type": "pkg:Claim",
+      "schema:text": "GPP plateaued or slightly declined when growing-degree days exceeded about 250 °C in July, in both moss-and-graminoid and shrub-dominated sites.",
+      "pkg:subject": {
+        "@id": "src:fl-pan-arctic-soil-moisture-tundra-carbon"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:carbon-fixation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pan-arctic-soil-moisture-tundra-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-delayed-h5n1-incursion-antarctic-region-no-hpaiv-detected-in-2022-2023",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2022/2023, swabs from apparently healthy birds at 20 locations and from dead birds on the Falkland Islands and South Georgia were negative for HPAIV.",
+      "pkg:subject": {
+        "@id": "src:fl-delayed-h5n1-incursion-antarctic-region"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-delayed-h5n1-incursion-antarctic-region"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-delayed-h5n1-incursion-antarctic-region-peninsula-samples-negative-until-february-2024",
+      "@type": "pkg:Claim",
+      "schema:text": "Despite confirmed cases on the Falkland Islands in October 2023 and South Georgia in November, samples and observations from 16 Antarctic Peninsula locations between November 2023 and early February 2024 were negative; the first Peninsula positives were reported as of mid-February.",
+      "pkg:subject": {
+        "@id": "src:fl-delayed-h5n1-incursion-antarctic-region"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:antarctic-peninsula"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-delayed-h5n1-incursion-antarctic-region"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ralstonia-phages-long-distance-dispersal-phage-fragments-detected-5338-km-away",
+      "@type": "pkg:Claim",
+      "schema:text": "Thirteen highly identical phage genome fragments from the snow stations were detected in seawater from the western Antarctic Peninsula, 5,338 km away.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ralstonia-phages-long-distance-dispersal"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:microbial-dispersal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ralstonia-phages-long-distance-dispersal"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ralstonia-phages-long-distance-dispersal-temperate-phage-matches-ralstonia-prophage",
+      "@type": "pkg:Claim",
+      "schema:text": "A complete temperate phage genome was reconstructed and aligned nearly completely to a prophage in the reference genome of Ralstonia pickettii 12D.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ralstonia-phages-long-distance-dispersal"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ralstonia-phages-long-distance-dispersal"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-arctic-phylotypes-match-antarctic-isolates",
+      "@type": "pkg:Claim",
+      "schema:text": "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-fish-gamma-proteobacteria-50-and-36-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:gammaproteobacteria"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes-eight-morphotypes-fifteen-phylotypes",
+      "@type": "pkg:Claim",
+      "schema:text": "Microscopy identified eight cyanobacterial morphotypes, whereas molecular analysis found 15 phylotypes.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthic-microbial-mat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes-three-lineages-exclusively-antarctic",
+      "@type": "pkg:Claim",
+      "schema:text": "The 16S sequences from this study fell into 11 phylogenetic lineages, 3 of which were exclusively Antarctic and 2 of which were novel.",
+      "pkg:subject": {
+        "@id": "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lake-fryxell-cyanobacterial-morphotypes-phylotypes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-winter-sea-ice-bacteria-minus-20-ctc-active-cells-present-at-minus-20",
+      "@type": "pkg:Claim",
+      "schema:text": "CTC-active bacteria, 0.5 to 4% of the total, were found in all ice samples, including the coldest horizon at −20 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-winter-sea-ice-bacteria-minus-20"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-winter-sea-ice-bacteria-minus-20"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-winter-sea-ice-bacteria-minus-20-coldest-active-cells-particle-associated",
+      "@type": "pkg:Claim",
+      "schema:text": "At −20 °C, virtually all active cells were particle associated, and the share of active bacteria on particles increased as temperature decreased.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-winter-sea-ice-bacteria-minus-20"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-winter-sea-ice-bacteria-minus-20"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-h5n1-brown-skuas-james-ross-island-2024-five-skuas-h5n1-clade-2344b",
+      "@type": "pkg:Claim",
+      "schema:text": "H5N1 clade 2.3.4.4b was confirmed in 5 brown skuas, and the sequenced genomes shared more than 99.9% identity in the HA genes.",
+      "pkg:subject": {
+        "@id": "src:fl-h5n1-brown-skuas-james-ross-island-2024"
+      },
+      "pkg:predicate": "infects_or_targets",
+      "pkg:object": {
+        "@id": "taxon:h5n1-clade-2344b"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-h5n1-brown-skuas-james-ross-island-2024"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-h5n1-brown-skuas-james-ross-island-2024-phylogeny-links-james-ross-to-south-america",
+      "@type": "pkg:Claim",
+      "schema:text": "Phylogenetic analysis placed the skua genomes in a clade with sequences from South Georgia that derived from South America.",
+      "pkg:subject": {
+        "@id": "src:fl-h5n1-brown-skuas-james-ross-island-2024"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:pathogen-spillover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-h5n1-brown-skuas-james-ross-island-2024"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-no-h5n1-south-shetland-early-2023-all-207-samples-influenza-a-negative",
+      "@type": "pkg:Claim",
+      "schema:text": "All 207 samples, 156 environmental and 51 cloacal, were negative for influenza A virus after confirmatory testing.",
+      "pkg:subject": {
+        "@id": "src:fl-no-h5n1-south-shetland-early-2023"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-no-h5n1-south-shetland-early-2023"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-no-h5n1-south-shetland-early-2023-no-clinical-hpai-signs-january-2023",
+      "@type": "pkg:Claim",
+      "schema:text": "At Hanna Point, Lions Rump and the Fildes Peninsula, observed birds and seals showed normal behavior and no unexpected mortality.",
+      "pkg:subject": {
+        "@id": "src:fl-no-h5n1-south-shetland-early-2023"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seabird-colony"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-no-h5n1-south-shetland-early-2023"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ardley-island-sympatric-penguin-fecal-viromes-32-viral-families-half-unclassified",
+      "@type": "pkg:Claim",
+      "schema:text": "Thirty-two known viral families were identified, and unclassified sequences accounted for more than half of viral reads.",
+      "pkg:subject": {
+        "@id": "src:fl-ardley-island-sympatric-penguin-fecal-viromes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ardley-island-sympatric-penguin-fecal-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ardley-island-sympatric-penguin-fecal-viromes-host-species-effect-weak-r2-0-097",
+      "@type": "pkg:Claim",
+      "schema:text": "PERMANOVA found a host-species effect on viral community structure (R2 = 0.097, p = 0.021), while richness and Shannon diversity did not differ significantly among species.",
+      "pkg:subject": {
+        "@id": "src:fl-ardley-island-sympatric-penguin-fecal-viromes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ardley-island-sympatric-penguin-fecal-viromes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-avian-cholera-danger-islands-penguin-mortality-537-carcasses-counted-on-heroina",
+      "@type": "pkg:Claim",
+      "schema:text": "On Heroina Island, 537 Adélie penguin carcasses were counted at the main landing ramp, and mortality was estimated at about 1% of the adult breeding population.",
+      "pkg:subject": {
+        "@id": "src:fl-avian-cholera-danger-islands-penguin-mortality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seabird-colony"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-avian-cholera-danger-islands-penguin-mortality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-avian-cholera-danger-islands-penguin-mortality-cholera-primary-cause-in-examined-adults",
+      "@type": "pkg:Claim",
+      "schema:text": "Avian cholera was the most likely cause of death for 10 of 11 adult Adélie penguins examined from Heroina Island and all 12 examined from Beagle Island; influenza RNA in 5 of 33 penguins was not corroborated by antigen or lesions.",
+      "pkg:subject": {
+        "@id": "src:fl-avian-cholera-danger-islands-penguin-mortality"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:penguins"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-avian-cholera-danger-islands-penguin-mortality"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-dust-provenance-dansgaard-oeschger-stadial-dust-flux-about-4-4-times-interstadial",
+      "@type": "pkg:Claim",
+      "schema:text": "NGRIP dust deposition flux was about 4.4 times higher during stadials than during interstadials.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-dust-provenance-dansgaard-oeschger"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-dust-provenance-dansgaard-oeschger"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-dust-provenance-dansgaard-oeschger-saharan-contribution-increases-in-stadials",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that East Asian deserts likely remained the primary source throughout the last glacial period, while Saharan contributions increased significantly during stadials.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-dust-provenance-dansgaard-oeschger"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-dust-provenance-dansgaard-oeschger"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-rate-induced-tipping-solid-earth-recovery-aurora-tip-at-slow-warming",
+      "@type": "pkg:Claim",
+      "schema:text": "The Recovery and Aurora basins are probably subject to rate-induced tipping even at forcing rates far smaller than those in future emissions scenarios, including rates as small as about 0.01 K per century.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-rate-induced-tipping-solid-earth"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-rate-induced-tipping-solid-earth"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-rate-induced-tipping-solid-earth-rate-tipping-negligible-in-west-antarctica",
+      "@type": "pkg:Claim",
+      "schema:text": "Rate-induced tipping is negligible in the West Antarctic Ice Sheet and only marginal in the Weddell Sea sector, because the isostatic response before marine ice-sheet instability is smaller.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-rate-induced-tipping-solid-earth"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:west-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-rate-induced-tipping-solid-earth"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-glacial-carbon-sea-ice-and-circulation-combined-sea-ice-circulation-raise-biological-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "Only the combination of reconfigured ocean circulation and Antarctic sea-ice expansion captured the biologically sequestered carbon increase in the glacial reference simulation.",
+      "pkg:subject": {
+        "@id": "src:fl-glacial-carbon-sea-ice-and-circulation"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:biological-carbon-pump"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-glacial-carbon-sea-ice-and-circulation"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-glacial-carbon-sea-ice-and-circulation-separate-drivers-miss-nonlinear-drawdown",
+      "@type": "pkg:Claim",
+      "schema:text": "Sea ice and circulation considered separately produced only minor CO2 outgassing, whereas their combination nonlinearly amplified biological disequilibrium carbon and atmospheric CO2 drawdown.",
+      "pkg:subject": {
+        "@id": "src:fl-glacial-carbon-sea-ice-and-circulation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-glacial-carbon-sea-ice-and-circulation"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-eider-avian-influenza-antibodies-anti-np-positivity-76-to-100-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "Anti-NP antibody positivity in female eiders ranged from 76.9% in 2019 (10 of 13) to 100% in 2018, 2023 and 2024.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-eider-avian-influenza-antibodies"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:avian-influenza-a"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-eider-avian-influenza-antibodies"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-eider-avian-influenza-antibodies-recent-np-positivity-higher-than-2007-2009",
+      "@type": "pkg:Claim",
+      "schema:text": "When earlier data from the same colony were included, anti-NP positivity in 2022–2024 was higher than in 2007–2009.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-eider-avian-influenza-antibodies"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:seabird-colony"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-eider-avian-influenza-antibodies"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gigantidas-platifrons-gill-symbiosis-site-f-bacteriocytes-host-one-mox-symbiont",
+      "@type": "pkg:Claim",
+      "schema:text": "Each bacteriocyte hosted a dense population of a single species of methane-oxidizing symbiont, and bacteriocytes were estimated to be less than half of the gill cell population.",
+      "pkg:subject": {
+        "@id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:bathymodiolin-mussels"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gigantidas-platifrons-gill-symbiosis-site-f-pmmo-most-highly-expressed-symbiont-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "In the symbiont metatranscriptome, methane oxidation was the most prominent process, and the three particulate methane monooxygenases were the most highly expressed protein-coding genes.",
+      "pkg:subject": {
+        "@id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:aerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gigantidas-platifrons-gill-symbiosis-site-f"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-sediment-acinetobacter-comparison-acinetobacter-33-percent-in-seep-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "Acinetobacter was the dominant genus in the cold-seep sediments, at 33.63% of sequences, compared with 0.01% in the trench and 0.02% on the seamount.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-sediment-acinetobacter-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-sediment-acinetobacter-comparison"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-sediment-acinetobacter-comparison-seep-sediment-highest-glycoside-hydrolases",
+      "@type": "pkg:Claim",
+      "schema:text": "Glycoside hydrolases, carbohydrate esterases and auxiliary activities were most abundant in the cold-seep sediments, intermediate on the seamount and lowest in the trench.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-sediment-acinetobacter-comparison"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-sediment-acinetobacter-comparison"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pythia-oasis-cascadia-warm-seafloor-seep-orifice-fluid-11-8-to-12-6-celsius",
+      "@type": "pkg:Claim",
+      "schema:text": "Temperature measured inside the orifice was 11.8 °C in 2016 and 12.6 °C in 2017, well above background temperatures of about 3 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pythia-oasis-cascadia-warm-seafloor-seep-chloride-diluted-to-62-percent-seawater",
+      "@type": "pkg:Claim",
+      "schema:text": "Vent-fluid chloride was 62% of seawater, which the authors interpret as dilution by fresh water released from mineral dehydration at depth.",
+      "pkg:subject": {
+        "@id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-bottom-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme-2b-polyphosphate-hydrate-ridge-anme-2b-granules-in-16-of-18-consortia",
+      "@type": "pkg:Claim",
+      "schema:text": "Intracellular granules about 100 nm in diameter were observed in 16 of 18 ANME-2b consortia examined by FISH-TEM.",
+      "pkg:subject": {
+        "@id": "src:fl-anme-2b-polyphosphate-hydrate-ridge"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme-2b-polyphosphate-hydrate-ridge"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme-2b-polyphosphate-hydrate-ridge-polyphosphate-granules-restricted-to-anme-2b",
+      "@type": "pkg:Claim",
+      "schema:text": "Polyphosphate-like granules occurred in ANME-2b but not in more than 20 ANME-2 consortia of other groups from two Hydrate Ridge seep sites.",
+      "pkg:subject": {
+        "@id": "src:fl-anme-2b-polyphosphate-hydrate-ridge"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme-2b-polyphosphate-hydrate-ridge"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-santa-monica-sediment-free-anme-enrichment-anme-2a-2b-grow-without-sediment",
+      "@type": "pkg:Claim",
+      "schema:text": "Over 3 years, ANME-2a/2b and their syntrophic partners SEEP-SRB1/2 adapted and grew under defined laboratory conditions without sediment.",
+      "pkg:subject": {
+        "@id": "src:fl-santa-monica-sediment-free-anme-enrichment"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-santa-monica-sediment-free-anme-enrichment"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-santa-monica-sediment-free-anme-enrichment-santa-monica-core-from-860-m-mat",
+      "@type": "pkg:Claim",
+      "schema:text": "The source core was collected at 860 m water depth and 4 °C within a white microbial mat, and the 6 to 12 cm horizons with high sulfate-coupled AOM activity were used for enrichment.",
+      "pkg:subject": {
+        "@id": "src:fl-santa-monica-sediment-free-anme-enrichment"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-santa-monica-sediment-free-anme-enrichment"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-simulated-cadiz-cold-seep-eruption-aom-sulfide-rises-when-methane-pressure-increases",
+      "@type": "pkg:Claim",
+      "schema:text": "At 15 MPa incubation pressure, sulfide production increased from 2.30 to 8.21 μmol per day when methane partial pressure rose from 8 to 12 MPa.",
+      "pkg:subject": {
+        "@id": "src:fl-simulated-cadiz-cold-seep-eruption-aom"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-simulated-cadiz-cold-seep-eruption-aom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-simulated-cadiz-cold-seep-eruption-aom-no-sulfide-at-30-mpa-until-methane-raised",
+      "@type": "pkg:Claim",
+      "schema:text": "No sulfide was produced at 30 MPa incubation pressure when methane partial pressure was low, but activity was detected after methane was raised to 12 MPa.",
+      "pkg:subject": {
+        "@id": "src:fl-simulated-cadiz-cold-seep-eruption-aom"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:anaerobic-methane-oxidation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-simulated-cadiz-cold-seep-eruption-aom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-global-cold-seep-virulome-resistome-high-risk-virulence-factors-4-75-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "High-risk virulence factors were 4.75% of those detected, including 0.05% exotoxin and 4.7% endotoxin genes; 95.25% were classed as low risk.",
+      "pkg:subject": {
+        "@id": "src:fl-global-cold-seep-virulome-resistome"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:antimicrobial-resistance"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-global-cold-seep-virulome-resistome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-global-cold-seep-virulome-resistome-165-samples-16-seep-sites",
+      "@type": "pkg:Claim",
+      "schema:text": "The survey analyzed 165 sediment samples from 16 cold-seep sites and identified virulence classes from 689 metagenome-assembled genomes.",
+      "pkg:subject": {
+        "@id": "src:fl-global-cold-seep-virulome-resistome"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-global-cold-seep-virulome-resistome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-guaymas-hydrothermal-and-octopus-mound-seep-anme-1-highest-in-hot-mat-cores",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-1 sequences were recovered at the highest relative abundance from the fully mat-covered hot cores 4862-08, 4869-25 and 4870-16.",
+      "pkg:subject": {
+        "@id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-guaymas-hydrothermal-and-octopus-mound-seep-octopus-mound-enriched-in-anme-1b",
+      "@type": "pkg:Claim",
+      "schema:text": "Octopus Mound seep core 4867-14 differed from other sediments by a high frequency of ANME-1b sequences and by lacking SEEP-SRB1 among the 20 most frequent bacterial taxa.",
+      "pkg:subject": {
+        "@id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-guaymas-hydrothermal-and-octopus-mound-seep"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-peary-land-halotolerant-bacterial-isolates-49-isolates-from-three-peary-land-sites",
+      "@type": "pkg:Claim",
+      "schema:text": "Forty-nine bacterial isolates were obtained from three sites in Peary Land, described as the first strains isolated from these areas.",
+      "pkg:subject": {
+        "@id": "src:fl-peary-land-halotolerant-bacterial-isolates"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:polar-soil"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-peary-land-halotolerant-bacterial-isolates"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-peary-land-halotolerant-bacterial-isolates-66-percent-genomes-distant-from-known-relatives",
+      "@type": "pkg:Claim",
+      "schema:text": "Sixty-six percent of the genome-sequenced isolates were genetically distant enough from their closest known relatives to potentially represent novel species, and the genomes carried ion transporters and osmoprotectant genes.",
+      "pkg:subject": {
+        "@id": "src:fl-peary-land-halotolerant-bacterial-isolates"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:cold-adaptation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-peary-land-halotolerant-bacterial-isolates"
       },
       "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"

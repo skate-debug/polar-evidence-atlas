@@ -8426,6 +8426,52 @@ Evidence locator / 证据位置：Materials and methods, Site description and sa
 
 Data accessions / 数据登录号：PRJCA011124
 
+## Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems
+
+海山、海沟与冷泉深海沉积物的微生物多样性与生物地球化学循环潜力
+
+Zhang, X., Wu, K., Han, Z., Chen, Z., Liu, Z., Sun, Z., Shao, L., Zhao, Z., & Zhou, L. (2022). Microbial diversity and biogeochemical cycling potential in deep-sea sediments associated with seamount, trench, and cold seep ecosystems. *Frontiers in Microbiology, 13*, Article 1029564. https://doi.org/10.3389/fmicb.2022.1029564
+
+**Design / 研究设计**: Sequenced 16S amplicons and metagenomes from three subsamples at each of the three habitats.
+
+对三个生境各三份亚样品进行 16S 扩增子与宏基因组测序。
+
+**Sampling scope / 采样范围**: Cold-seep sediment at 22.16°N, 119.29°E and 1,120 m, compared with a trench at 6,010 m and a seamount flank at 1,555 m.
+
+北纬 22.16°、东经 119.29°、水深 1,120 米的冷泉沉积物，并与 6,010 米海沟及 1,555 米海山侧翼比较。
+
+**Time / 时间**: Sediments collected on cruises between July 2016 and June 2019.
+
+沉积物采自 2016 年 7 月至 2019 年 6 月的航次。
+
+**Methods / 方法**: Marker-gene amplicon sequencing; Shotgun metagenomics
+
+标记基因扩增子测序；鸟枪法宏基因组测序
+
+**Measured or derived / 测量或推导指标**: 16S amplicon sequencing and LEfSe comparison.; CAZy annotation of sediment metagenomes.
+
+16S 扩增子测序与 LEfSe 比较。；沉积物宏基因组的 CAZy 注释。
+
+**Findings / 发现**: Acinetobacter was the dominant genus in the cold-seep sediments, at 33.63% of sequences, compared with 0.01% in the trench and 0.02% on the seamount. Glycoside hydrolases, carbohydrate esterases and auxiliary activities were most abundant in the cold-seep sediments, intermediate on the seamount and lowest in the trench.
+
+不动杆菌是冷泉沉积物的优势属，占序列的 33.63%；海沟为 0.01%，海山为 0.02%。 糖苷水解酶、糖酯酶与辅助活性在冷泉沉积物中最高，海山居中，海沟最低。
+
+**Citation limits / 引用边界**: Each habitat is represented by one station and three subsamples, and no Acinetobacter MAG was recovered.
+
+每个生境只有一个站位与三份亚样品，且未回收到不动杆菌 MAG。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Results, genus-level composition.
+
+结果：属水平组成。
+
+Evidence locator / 证据位置：Results, carbohydrate-active enzymes.
+
+结果：碳水化合物活性酶。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9650238/) · `src:fl-scs-seep-sediment-acinetobacter-comparison`
+
 ## New Cytochalasin Derivatives from Deep‐Sea Cold Seep‐Derived Endozoic Fungus Curvularia verruculosa CS‐129
 
 冷泉动物来源 Curvularia 的细胞松弛素衍生物
@@ -9361,6 +9407,52 @@ Evidence locator / 证据位置：Abstract
 摘要
 
 [Inspected source / 核查来源](https://doi.org/10.1111/1462-2920.15796) · `src:scs-sulfur-smtz-genomes`
+
+## Molecular analyses of the gill symbiosis of the bathymodiolin mussel Gigantidas platifrons
+
+深海贻贝 Gigantidas platifrons 鳃共生的分子分析
+
+Wang, H., Zhang, H., Zhong, Z., Sun, Y., Wang, M., Chen, H., Zhou, L., Cao, L., Lian, C., & Li, C. (2021). Molecular analyses of the gill symbiosis of the bathymodiolin mussel *Gigantidas platifrons*. *iScience, 24*(1), Article 101894. https://doi.org/10.1016/j.isci.2020.101894
+
+**Design / 研究设计**: Enriched bacteriocytes, compared their transcriptomes with whole gill, and profiled symbiont gene expression.
+
+富集含菌细胞，将其转录组与全鳃比较，并分析共生菌基因表达。
+
+**Sampling scope / 采样范围**: Gigantidas platifrons collected at the F-site cold seep of Jiulong Reef, South China Sea.
+
+采自南海九龙礁 F 站位冷泉的 Gigantidas platifrons。
+
+**Time / 时间**: Repeated visits to the F-site; the molecular analyses use mussels from those collections.
+
+对 F 站位的多次访问；分子分析使用这些采集的贻贝。
+
+**Methods / 方法**: Host transcriptomics; Metatranscriptomics; Fluorescence in situ hybridization (FISH); Microscopy and cell imaging
+
+宿主转录组学；宏转录组学；荧光原位杂交（FISH）；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Double FISH and electron microscopy of gill filaments.; Metatranscriptomic sequencing of the gill symbiont.
+
+鳃丝的双重 FISH 与电子显微镜。；鳃共生菌的宏转录组测序。
+
+**Findings / 发现**: Each bacteriocyte hosted a dense population of a single species of methane-oxidizing symbiont, and bacteriocytes were estimated to be less than half of the gill cell population. In the symbiont metatranscriptome, methane oxidation was the most prominent process, and the three particulate methane monooxygenases were the most highly expressed protein-coding genes.
+
+每个含菌细胞容纳单一甲烷氧化共生菌的高密度种群；含菌细胞估计不到鳃细胞总数的一半。 在共生菌宏转录组中，甲烷氧化是最突出的过程；三个颗粒型甲烷单加氧酶是表达最高的蛋白编码基因。
+
+**Citation limits / 引用边界**: The symbiosis was not maintained in a laboratory aquarium, and bacteriocyte enrichment can mix host cell states.
+
+该共生未能在实验室水族箱中维持，含菌细胞富集也可能混合宿主细胞状态。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Gill structure.
+
+鳃结构。
+
+Evidence locator / 证据位置：Methane oxidation and energy production.
+
+甲烷氧化与能量生产。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7750550/) · `src:fl-gigantidas-platifrons-gill-symbiosis-site-f`
 
 ## Production of Labile Protein-Like Dissolved Organic Carbon Associated With Anaerobic Methane Oxidization in the Haima Cold Seeps, South China Sea
 

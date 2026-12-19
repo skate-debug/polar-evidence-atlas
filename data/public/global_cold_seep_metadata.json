@@ -61698,9 +61698,7 @@
       },
       "DOI": "10.1126/sciadv.add6688",
       "type": "journal-article",
-      "title": [
-        "Fluid sources and overpressures within the central Cascadia Subduction Zone revealed by a warm, high-flux seafloor seep"
-      ],
+      "title": "Fluid sources and overpressures within the central Cascadia Subduction Zone revealed by a warm, high-flux seafloor seep",
       "volume": "9",
       "author": [
         {
@@ -61843,9 +61841,7 @@
           ]
         }
       ],
-      "container-title": [
-        "Science Advances"
-      ],
+      "container-title": "Science Advances",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -61856,7 +61852,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1126/sciadv.add6688",
+      "URL": "http://dx.doi.org/10.1126/sciadv.add6688",
       "relation": {},
       "article-number": "eadd6688"
     },
@@ -64006,9 +64002,7 @@
       },
       "DOI": "10.1128/aem.02109-21",
       "type": "journal-article",
-      "title": [
-        "Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep"
-      ],
+      "title": "Community Structure and Microbial Associations in Sediment-Free Methanotrophic Enrichment Cultures from a Marine Methane Seep",
       "volume": "88",
       "author": [
         {
@@ -64136,9 +64130,7 @@
           ]
         }
       ],
-      "container-title": [
-        "Applied and Environmental Microbiology"
-      ],
+      "container-title": "Applied and Environmental Microbiology",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -64149,7 +64141,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1128/aem.02109-21",
+      "URL": "http://dx.doi.org/10.1128/aem.02109-21",
       "relation": {},
       "article-number": "e02109-21"
     },
@@ -65021,9 +65013,7 @@
       },
       "DOI": "10.1128/mbio.00087-22",
       "type": "journal-article",
-      "title": [
-        "Stimulated Organic Carbon Cycling and Microbial Community Shift Driven by a Simulated Cold-Seep Eruption"
-      ],
+      "title": "Stimulated Organic Carbon Cycling and Microbial Community Shift Driven by a Simulated Cold-Seep Eruption",
       "volume": "13",
       "author": [
         {
@@ -65128,9 +65118,7 @@
           ]
         }
       ],
-      "container-title": [
-        "mBio"
-      ],
+      "container-title": "mBio",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -65141,7 +65129,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1128/mbio.00087-22",
+      "URL": "http://dx.doi.org/10.1128/mbio.00087-22",
       "relation": {},
       "article-number": "e00087-22"
     },
@@ -68442,9 +68430,7 @@
       },
       "DOI": "10.1128/msystems.01571-24",
       "type": "journal-article",
-      "title": [
-        "The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms"
-      ],
+      "title": "The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms",
       "volume": "10",
       "author": [
         {
@@ -68706,9 +68692,7 @@
           ]
         }
       ],
-      "container-title": [
-        "mSystems"
-      ],
+      "container-title": "mSystems",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -68719,7 +68703,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1128/msystems.01571-24",
+      "URL": "http://dx.doi.org/10.1128/msystems.01571-24",
       "relation": {},
       "article-number": "e01571-24"
     },
@@ -84466,9 +84450,7 @@
       ],
       "DOI": "10.3389/fmicb.2021.633649",
       "type": "journal-article",
-      "title": [
-        "Microbial Communities Under Distinct Thermal and Geochemical Regimes in Axial and Off-Axis Sediments of Guaymas Basin"
-      ],
+      "title": "Microbial Communities Under Distinct Thermal and Geochemical Regimes in Axial and Off-Axis Sediments of Guaymas Basin",
       "volume": "12",
       "author": [
         {
@@ -84637,9 +84619,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Frontiers in Microbiology"
-      ],
+      "container-title": "Frontiers in Microbiology",
       "issued": {
         "date-parts": [
           [
@@ -84649,8 +84629,16 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3389/fmicb.2021.633649",
-      "relation": {},
+      "URL": "http://dx.doi.org/10.3389/fmicb.2021.633649",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.3389/fmicb.2021.633649.s001",
+            "asserted-by": "subject"
+          }
+        ]
+      },
       "article-number": "633649"
     },
     "10.3389/fmicb.2022.1029564": {

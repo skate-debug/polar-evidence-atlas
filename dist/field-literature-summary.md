@@ -1,9 +1,9 @@
 # Field literature library: recent works and highly cited classics
 # 领域文献库：近期文献与高被引经典文献
 
-As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 903 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
+As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 935 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
 
-共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 903 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
+共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 935 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
 
 > Discovery inventory, not a systematic review and not evidence. Every record awaits source review unless it links to a curated profile. Citation counts come from Crossref as retrieved (2026-11-26 – 2026-11-30, UTC) and are lower than Scopus or Google Scholar counts; they rank works within a field and are not quality scores.
 >
@@ -13,14 +13,14 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 903 a
 
 | Field / 领域 | Recent window / 近期窗口 | Recent / 近期 | Classic / 经典 | Foundation / 基础 | Baseline / 基线 | Curated / 已建档 | Citation floor / 被引下限 | Top per query / 每检索式前 | Cited by recent field papers / 近期领域文献引用 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 124 | 62 | 30 | 1 | 48 | ≥30 | 40 | ≥4 |
-| Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 89 | 45 | 21 | 0 | 39 | ≥30 | 40 | ≥4 |
-| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 785 | 229 | 55 | 1 | 94 | ≥75 | 40 | ≥8 |
-| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 613 | 184 | 51 | 1 | 151 | ≥75 | 40 | ≥8 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2210 | 445 | 56 | 4 | 181 | ≥100 | 30 | ≥12 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8106 | 912 | 128 | 5 | 242 | ≥150 | 25 | ≥25 |
-| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 775 | 79 | 134 | 0 | 265 | ≥30 | 40 | ≥12 |
-| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2755 | 586 | 75 | 1 | 261 | ≥75 | 40 | ≥12 |
+| Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 124 | 62 | 30 | 1 | 55 | ≥30 | 40 | ≥4 |
+| Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 88 | 44 | 21 | 0 | 42 | ≥30 | 40 | ≥4 |
+| Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 786 | 229 | 55 | 1 | 100 | ≥75 | 40 | ≥8 |
+| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 613 | 184 | 51 | 1 | 156 | ≥75 | 40 | ≥8 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2210 | 445 | 56 | 5 | 182 | ≥100 | 30 | ≥12 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8103 | 912 | 128 | 5 | 248 | ≥150 | 25 | ≥25 |
+| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 777 | 79 | 134 | 0 | 267 | ≥30 | 40 | ≥12 |
+| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2753 | 586 | 75 | 1 | 267 | ≥75 | 40 | ≥12 |
 
 ## Method / 方法
 
@@ -40,7 +40,7 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 903 a
 
 ## Antarctic viruses / 南极病毒
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **124** · Classic / 经典 **62** · Foundation / 基础 **30** · Baseline / 基线 **1** · Curated / 已建档 **48**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **124** · Classic / 经典 **62** · Foundation / 基础 **30** · Baseline / 基线 **1** · Curated / 已建档 **55**
 
 Classic routes / 经典入选途径：query rank / 检索排名 54 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：97 of 98 recent journal records / 篇近期期刊记录。
 
@@ -139,7 +139,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 27 | 2024-11-20 | [Searching for high pathogenicity avian influenza virus in Antarctica](https://doi.org/10.1038/s41564-024-01868-7) | awaiting screening / 待筛查 |
 | 26 | 2023-12-21 | [The risk of highly pathogenic avian influenza in the Southern Ocean: a practical guide for operators and scientists interacting with wildlife](https://doi.org/10.1017/s0954102023000342) | awaiting screening / 待筛查 |
 | 24 | 2023-05-08 | [Highly diverse and unknown viruses may enhance Antarctic endoliths’ adaptability](https://doi.org/10.1186/s40168-023-01554-6) | curated profile / 已建档 |
-| 22 | 2024-10-01 | [Unexpected Delayed Incursion of Highly Pathogenic Avian Influenza H5N1 (Clade 2.3.4.4b) Into the Antarctic Region](https://doi.org/10.1111/irv.70010) | awaiting screening / 待筛查 |
+| 22 | 2024-10-01 | [Unexpected Delayed Incursion of Highly Pathogenic Avian Influenza H5N1 (Clade 2.3.4.4b) Into the Antarctic Region](https://doi.org/10.1111/irv.70010) | curated profile / 已建档 |
 | 21 | 2022-10-21 | [H6N8 avian influenza virus in Antarctic seabirds demonstrates connectivity between South America and Antarctica](https://doi.org/10.1111/tbed.14728) | awaiting screening / 待筛查 |
 | 21 | 2022-09-19 | [Influenza A(H11N2) Virus Detection in Fecal Samples from Adélie ( Pygoscelis adeliae ) and Chinstrap ( Pygoscelis antarcticus ) Penguins, Penguin Island, Antarctica](https://doi.org/10.1128/spectrum.01427-22) | curated profile / 已建档 |
 
@@ -176,9 +176,9 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic viruses / 北极病毒
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **89** · Classic / 经典 **45** · Foundation / 基础 **21** · Baseline / 基线 **0** · Curated / 已建档 **39**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **88** · Classic / 经典 **44** · Foundation / 基础 **21** · Baseline / 基线 **0** · Curated / 已建档 **42**
 
-Classic routes / 经典入选途径：query rank / 检索排名 43 · cited by recent field papers / 近期领域文献引用 2 · editorial / 编辑补充 0. Reference lists / 参考文献列表：75 of 76 recent journal records / 篇近期期刊记录。
+Classic routes / 经典入选途径：query rank / 检索排名 42 · cited by recent field papers / 近期领域文献引用 2 · editorial / 编辑补充 0. Reference lists / 参考文献列表：75 of 76 recent journal records / 篇近期期刊记录。
 
 Screening / 筛选：boundary dates 1, collapsed versions 9, local citation classic 2, local citation foundation 21, no doi 48, non research series 2, notices 2, older below classic rule 82, older preprints 6, out of scope 348, retrieved 577
 
@@ -195,7 +195,6 @@ Screening / 筛选：boundary dates 1, collapsed versions 9, local citation clas
 | 7 | 85 | — | 2008 | [Bacteriophage in polar inland waters](https://doi.org/10.1007/s00792-007-0134-6) | Säwström | query / 检索排名 | awaiting screening / 待筛查 |
 | 8 | 85 | 1 | 2007 | [Viral dynamics in cryoconite holes on a high Arctic glacier (Svalbard)](https://doi.org/10.1029/2006jg000350) | Anesio | query / 检索排名 | awaiting screening / 待筛查 |
 | 9 | 79 | 1 | 2013 | [Effects of environmental variation and spatial distance on Bacteria, Archaea and viruses in sub-polar and arctic waters](https://doi.org/10.1038/ismej.2013.56) | Winter | query / 检索排名 | curated profile / 已建档 |
-| 10 | 79 | — | 2017 | [Seasonal patterns in Arctic prasinophytes and inferred ecology of Bathycoccus unveiled in an Arctic winter metagenome](https://doi.org/10.1038/ismej.2017.7) | Joli | query / 检索排名 | awaiting screening / 待筛查 |
 | 11 | 77 | 4 | 2015 | [Analysis of virus genomes from glacial environments reveals novel virus groups with unusual host interactions](https://doi.org/10.3389/fmicb.2015.00656) | Bellas | query / 检索排名 | curated profile / 已建档 |
 | 12 | 76 | 3 | 2003 | [Isolation and characterization of marine psychrophilic phage-host systems from Arctic sea ice](https://doi.org/10.1007/s00792-003-0334-7) | Borriss | query / 检索排名 | awaiting screening / 待筛查 |
 | 13 | 76 | 2 | 2006 | [Modelled and measured dynamics of viruses in Arctic winter sea‐ice brines](https://doi.org/10.1111/j.1462-2920.2006.00984.x) | Wells | query / 检索排名 | awaiting screening / 待筛查 |
@@ -226,6 +225,7 @@ Screening / 筛选：boundary dates 1, collapsed versions 9, local citation clas
 | 38 | 42 | — | 2002 | [Isolation of viral hemorrhagic septicemia virus from Greenland halibut Reinhardtius hippoglossoides caught at the Flemish Cap](https://doi.org/10.3354/dao050171) | Dopazo | query / 检索排名 | awaiting screening / 待筛查 |
 | 39 | 41 | 2 | 2019 | [Warming and CO2 Enhance Arctic Heterotrophic Microbial Activity](https://doi.org/10.3389/fmicb.2019.00494) | Vaqué | query / 检索排名 | curated profile / 已建档 |
 | 40 | 40 | — | 2012 | [Recent emergence of the Arctic rabies virus lineage](https://doi.org/10.1016/j.virusres.2011.10.026) | Nadin-Davis | query / 检索排名 | awaiting screening / 待筛查 |
+| 41 | 39 | 1 | 2013 | [High diversity and potential origins of T4-type bacteriophages on the surface of Arctic glaciers](https://doi.org/10.1007/s00792-013-0569-x) | Bellas | query / 检索排名 | awaiting screening / 待筛查 |
 
 ### Foundations the field relies on / 领域基础文献（前 21 篇）
 
@@ -310,7 +310,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Antarctic prokaryotes / 南极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **785** · Classic / 经典 **229** · Foundation / 基础 **55** · Baseline / 基线 **1** · Curated / 已建档 **94**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **786** · Classic / 经典 **229** · Foundation / 基础 **55** · Baseline / 基线 **1** · Curated / 已建档 **100**
 
 Classic routes / 经典入选途径：query rank / 检索排名 177 · cited by recent field papers / 近期领域文献引用 52 · editorial / 编辑补充 0. Reference lists / 参考文献列表：687 of 709 recent journal records / 篇近期期刊记录。
 
@@ -328,13 +328,13 @@ Screening / 筛选：boundary dates 8, collapsed versions 64, local citation cla
 | 6 | 499 | 1 | 2005 | [Contribution of Archaea to Total Prokaryotic Production in the Deep Atlantic Ocean](https://doi.org/10.1128/aem.71.5.2303-2309.2005) | Herndl | query / 检索排名 | awaiting screening / 待筛查 |
 | 7 | 427 | 2 | 1994 | [High abundance of Archaea in Antarctic marine picoplankton](https://doi.org/10.1038/371695a0) | DeLong | query / 检索排名 | awaiting screening / 待筛查 |
 | 8 | 425 | 8 | 1997 | [Diversity and association of psychrophilic bacteria in Antarctic sea ice](https://doi.org/10.1128/aem.63.8.3068-3078.1997) | Bowman | query / 检索排名 | awaiting screening / 待筛查 |
-| 9 | 405 | 9 | 2003 | [Cyanobacterial Diversity in Natural and Artificial Microbial Mats of Lake Fryxell (McMurdo Dry Valleys, Antarctica): a Morphological and Molecular Approach](https://doi.org/10.1128/aem.69.9.5157-5169.2003) | Taton | query / 检索排名 | awaiting screening / 待筛查 |
+| 9 | 405 | 9 | 2003 | [Cyanobacterial Diversity in Natural and Artificial Microbial Mats of Lake Fryxell (McMurdo Dry Valleys, Antarctica): a Morphological and Molecular Approach](https://doi.org/10.1128/aem.69.9.5157-5169.2003) | Taton | query / 检索排名 | curated profile / 已建档 |
 | 10 | 377 | 10 | 2009 | [High Diversity of the Viral Community from an Antarctic Lake](https://doi.org/10.1126/science.1179287) | López-Bueno | query / 检索排名 | awaiting screening / 待筛查 |
 | 11 | 373 | 35 | 2017 | [Atmospheric trace gases support primary production in Antarctic desert surface soil](https://doi.org/10.1038/nature25014) | Ji | query / 检索排名 | awaiting screening / 待筛查 |
 | 12 | 373 | 7 | 1998 | [Seasonal and Spatial Variability of Bacterial and Archaeal Assemblages in the Coastal Waters near Anvers Island, Antarctica](https://doi.org/10.1128/aem.64.7.2585-2595.1998) | Murray | query / 检索排名 | awaiting screening / 待筛查 |
 | 13 | 368 | 22 | 2018 | [A reservoir of ‘historical’ antibiotic resistance genes in remote pristine Antarctic soils](https://doi.org/10.1186/s40168-018-0424-5) | Van Goethem | query / 检索排名 | curated profile / 已建档 |
 | 14 | 355 | 13 | 2009 | [Highly specialized microbial diversity in hyper-arid polar desert](https://doi.org/10.1073/pnas.0908274106) | Pointing | query / 检索排名 | awaiting screening / 待筛查 |
-| 15 | 349 | 4 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | awaiting screening / 待筛查 |
+| 15 | 349 | 4 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | curated profile / 已建档 |
 | 16 | 336 | 3 | 1999 | [Geomicrobiology of Subglacial Ice Above Lake Vostok, Antarctica](https://doi.org/10.1126/science.286.5447.2141) | Priscu | query / 检索排名 | awaiting screening / 待筛查 |
 | 17 | 309 | 12 | 2012 | [Pole-to-pole biogeography of surface and deep marine bacterial communities](https://doi.org/10.1073/pnas.1208160109) | Ghiglione | query / 检索排名 | curated profile / 已建档 |
 | 18 | 308 | 2 | 2005 | [Bacterial Exopolysaccharides from Extreme Marine Environments with Special Consideration of the Southern Ocean, Sea Ice, and Deep-Sea Hydrothermal Vents: A Review](https://doi.org/10.1007/s10126-004-5118-2) | Nichols | query / 检索排名 | awaiting screening / 待筛查 |
@@ -342,8 +342,8 @@ Screening / 筛选：boundary dates 8, collapsed versions 64, local citation cla
 | 22 | 296 | 5 | 1998 | [Perennial Antarctic Lake Ice: An Oasis for Life in a Polar Desert](https://doi.org/10.1126/science.280.5372.2095) | Priscu | query / 检索排名 | awaiting screening / 待筛查 |
 | 23 | 288 | 4 | 1999 | [Microorganisms in the Accreted Ice of Lake Vostok, Antarctica](https://doi.org/10.1126/science.286.5447.2144) | Karl | query / 检索排名 | awaiting screening / 待筛查 |
 | 24 | 284 | — | 2000 | [A Few Cosmopolitan Phylotypes Dominate Planktonic Archaeal Assemblages in Widely Different Oceanic Provinces](https://doi.org/10.1128/aem.66.5.1777-1787.2000) | Massana | query / 检索排名 | awaiting screening / 待筛查 |
-| 25 | 283 | 20 | 2011 | [Shifts in soil microorganisms in response to warming are consistent across a range of Antarctic environments](https://doi.org/10.1038/ismej.2011.124) | Yergeau | query / 检索排名 | awaiting screening / 待筛查 |
-| 26 | 283 | 1 | 2000 | [A habitat for psychrophiles in deep Antarctic ice](https://doi.org/10.1073/pnas.97.3.1247) | Price | query / 检索排名 | awaiting screening / 待筛查 |
+| 25 | 283 | 20 | 2011 | [Shifts in soil microorganisms in response to warming are consistent across a range of Antarctic environments](https://doi.org/10.1038/ismej.2011.124) | Yergeau | query / 检索排名 | curated profile / 已建档 |
+| 26 | 283 | 1 | 2000 | [A habitat for psychrophiles in deep Antarctic ice](https://doi.org/10.1073/pnas.97.3.1247) | Price | query / 检索排名 | curated profile / 已建档 |
 | 27 | 282 | 17 | 2011 | [The Inter-Valley Soil Comparative Survey: the ecology of Dry Valley edaphic microbial communities](https://doi.org/10.1038/ismej.2011.170) | Lee | query / 检索排名 | awaiting screening / 待筛查 |
 | 28 | 281 | 1 | 2003 | [Biodiversity, Community Structural Shifts, and Biogeography of Prokaryotes within Antarctic Continental Shelf Sediment](https://doi.org/10.1128/aem.69.5.2463-2483.2003) | Bowman | query / 检索排名 | awaiting screening / 待筛查 |
 | 29 | 270 | 10 | 2014 | [A microbial ecosystem beneath the West Antarctic ice sheet](https://doi.org/10.1038/nature13667) | Christner | query / 检索排名 | awaiting screening / 待筛查 |
@@ -454,7 +454,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic prokaryotes / 北极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **613** · Classic / 经典 **184** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **151**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **613** · Classic / 经典 **184** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **156**
 
 Classic routes / 经典入选途径：query rank / 检索排名 161 · cited by recent field papers / 近期领域文献引用 21 · editorial / 编辑补充 2. Reference lists / 参考文献列表：528 of 544 recent journal records / 篇近期期刊记录。
 
@@ -470,8 +470,8 @@ Screening / 筛选：boundary dates 7, collapsed versions 75, local citation cla
 | 4 | 533 | 5 | 2009 | [Ecology of the rare microbial biosphere of the Arctic Ocean](https://doi.org/10.1073/pnas.0908284106) | Galand | query / 检索排名 | curated profile / 已建档 |
 | 5 | 469 | 18 | 2011 | [Arctic Ocean Microbial Community Structure before and after the 2007 Record Sea Ice Minimum](https://doi.org/10.1371/journal.pone.0027492) | Comeau | query / 检索排名 | curated profile / 已建档 |
 | 6 | 428 | 3 | 2002 | [Temperature controls of microbial respiration in arctic tundra soils above and below freezing](https://doi.org/10.1016/s0038-0717(02)00168-2) | Mikan | query / 检索排名 | awaiting screening / 待筛查 |
-| 7 | 364 | 5 | 2004 | [Bacterial Activity at −2 to −20°C in Arctic Wintertime Sea Ice](https://doi.org/10.1128/aem.70.1.550-557.2004) | Junge | query / 检索排名 | awaiting screening / 待筛查 |
-| 9 | 349 | 8 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | awaiting screening / 待筛查 |
+| 7 | 364 | 5 | 2004 | [Bacterial Activity at −2 to −20°C in Arctic Wintertime Sea Ice](https://doi.org/10.1128/aem.70.1.550-557.2004) | Junge | query / 检索排名 | curated profile / 已建档 |
+| 9 | 349 | 8 | 2003 | [Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce](https://doi.org/10.1128/aem.69.11.6610-6619.2003) | Brinkmeyer | query / 检索排名 | curated profile / 已建档 |
 | 10 | 338 | 9 | 2012 | [Microbial diversity in arctic freshwaters is structured by inoculation of microbes from soils](https://doi.org/10.1038/ismej.2012.9) | Crump | query / 检索排名 | awaiting screening / 待筛查 |
 | 11 | 335 | 3 | 2003 | [Bacterioplankton Community Shifts in an Arctic Lake Correlate with Seasonal Changes in Organic Matter Source](https://doi.org/10.1128/aem.69.4.2253-2268.2003) | Crump | query / 检索排名 | awaiting screening / 待筛查 |
 | 12 | 325 | 2 | 2004 | [Freeze–thaw regime effects on carbon and nitrogen dynamics in sub-arctic heath tundra mesocosms](https://doi.org/10.1016/j.soilbio.2003.12.007) | Grogan | query / 检索排名 | awaiting screening / 待筛查 |
@@ -600,7 +600,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2210** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **4** · Curated / 已建档 **181**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2210** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **5** · Curated / 已建档 **182**
 
 Classic routes / 经典入选途径：query rank / 检索排名 332 · cited by recent field papers / 近期领域文献引用 112 · editorial / 编辑补充 1. Reference lists / 参考文献列表：1941 of 2007 recent journal records / 篇近期期刊记录。
 
@@ -770,7 +770,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8106** · Classic / 经典 **912** · Foundation / 基础 **128** · Baseline / 基线 **5** · Curated / 已建档 **242**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8103** · Classic / 经典 **912** · Foundation / 基础 **128** · Baseline / 基线 **5** · Curated / 已建档 **248**
 
 Classic routes / 经典入选途径：query rank / 检索排名 525 · cited by recent field papers / 近期领域文献引用 387 · editorial / 编辑补充 0. Reference lists / 参考文献列表：6453 of 6980 recent journal records / 篇近期期刊记录。
 
@@ -952,7 +952,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## South China Sea cold seeps / 南海冷泉
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **775** · Classic / 经典 **79** · Foundation / 基础 **134** · Baseline / 基线 **0** · Curated / 已建档 **265**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **777** · Classic / 经典 **79** · Foundation / 基础 **134** · Baseline / 基线 **0** · Curated / 已建档 **267**
 
 Classic routes / 经典入选途径：query rank / 检索排名 71 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：671 of 711 recent journal records / 篇近期期刊记录。
 
@@ -1100,7 +1100,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Cold seeps across regions / 全球冷泉比较
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2755** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **261**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2753** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **267**
 
 Classic routes / 经典入选途径：query rank / 检索排名 328 · cited by recent field papers / 近期领域文献引用 257 · editorial / 编辑补充 1. Reference lists / 参考文献列表：2209 of 2444 recent journal records / 篇近期期刊记录。
 
