@@ -94,7 +94,8 @@ def _sentence_case(raw):
     if re.search(r"\bParalepetopsis limpet\b", title, re.I):
         italic_terms.append("Paralepetopsis")
     protected += ["Nares Strait", "Kattegat", "Messinian", "Monte Palco", "Sicily", "Qiongdongnan Basin", "Verrill", "Ophiuroidea", "Ophiacanthidae", "Amphilochidea", "Cyphocarididae", "Neogastropoda", "Conoidea", "Raphitomidae"]
-    for term in ("Synechococcus", "Novipirellula methanifontis", "Gigantidas haimaensis", "Ophioplinthaca", "Ophiophthalmus", "Cyphocaris"):
+    for term in ("Synechococcus", "Novipirellula methanifontis", "Gigantidas haimaensis", "Ophioplinthaca", "Ophiophthalmus",
+                 "Cyphocaris", "Micromonas", "Odontaster validus"):
         if re.search(r"\b" + term + r"\b", title) and not any(term in other for other in italic_terms):
             protected.append(term)
             italic_terms.append(term)
@@ -103,6 +104,8 @@ def _sentence_case(raw):
     protected += ["Bratina Island", "Disko Bay", "West Antarctic Peninsula", "Transpolar Drift", "Siberian", "Pacific Arctic"]
     protected += ["Håkon Mosby Mud Volcano", "Ruditapes", "Fragilariopsis"]
     protected += ["Branchinecta", "Daday"]
+    protected += ["Iceland", "Makarov Strait", "Nordenskiöldbreen", "Ny-Ålesund", "Koehler",
+                  "Rhodobacteraceae", "Leirdjupet Fault Complex"]
     tokens = {}
     for index, term in enumerate(sorted(protected, key=len, reverse=True)):
         pattern = protected_pattern(term)
@@ -180,7 +183,9 @@ def reference(item, metadata):
                 pages = pages.replace("-", "–")
             detail += f", {'Article ' if is_article else ''}{pages}"
     url = f"https://doi.org/{item['doi']}" if item.get("doi") else item.get("url", "")
-    return f"{author_line} ({year}). {title.rstrip('.')}. {detail}. {url}", author_line.lower(), year
+    title = title.rstrip(".")
+    title_end = "" if title.rstrip("*").endswith(("?", "!")) else "."
+    return f"{author_line} ({year}). {title}{title_end} {detail}. {url}", author_line.lower(), year
 
 
 def main():

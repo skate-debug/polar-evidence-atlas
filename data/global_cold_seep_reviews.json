@@ -3023,15 +3023,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s41467-020-19648-2",
       "source_id": "src:gcs-scotian-hydrocarbon-depth",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/33203858",
-      "locator": "Abstract: design and primary findings.",
-      "reason": "Provide an Atlantic comparison for hydrocarbon metabolism below the sulfate-rich interface.",
-      "reason_zh": "为富硫酸盐界面下方烃代谢提供大西洋比较。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41467-020-19648-2",
+      "locator": "Methods, sampling and geochemical characterization; Results, depth-stratified communities, Table 2 and Fig. 2a–c.",
+      "reason": "Compare microbial stratification near the inferred sulfate–methane transition with deeper sediment communities.",
+      "reason_zh": "可比较推定硫酸盐–甲烷转换带附近的微生物分层及更深层沉积物群落。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -3045,7 +3045,7 @@
         "atlantic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "2a823d1f624764a4179210e8cdd101728cb33fd9b34fa517b80456507e0b13f2"
     },
     {
       "doi": "10.1038/s41467-021-26549-5",
@@ -3669,15 +3669,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s41598-020-62840-z",
       "source_id": "src:gcs-gom-seep-background-nitrogen",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/32238866",
-      "locator": "Abstract: design and primary findings.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-020-62840-z",
+      "locator": "Sampling and site characterization; metagenome assembly and genome binning; Results, functional gene fractions, Fig. 4b–c.",
       "reason": "Use a matched-depth comparator for distinguishing seep-associated and background nitrogen metabolism.",
       "reason_zh": "为区分冷泉相关与背景氮代谢提供匹配深度的比较。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment"
       ],
@@ -3691,7 +3691,7 @@
         "gulf-mexico"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "8b12384e34d8768275785bfac294a4221f6b404f6973bda5bb1f270089f653a0"
     },
     {
       "doi": "10.1038/s41598-020-68807-4",
@@ -3720,15 +3720,15 @@
       "candidate_id": "global-seep-candidate:10-1038-s41598-021-83542-0",
       "source_id": "src:gcs-leirdjupet-seep-history",
       "status": "curated",
-      "reviewed_at": "2026-11-04",
+      "reviewed_at": "2026-12-19",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
-      "access_level": "abstract",
-      "evidence_url": "https://doi.org/10.1038/s41598-021-83542-0",
-      "locator": "Crossref abstract: mixed gas and emissions after 14.5 cal ka BP.",
-      "reason": "Cite for mixed gas sources and a deglacial onset when comparing Barents seep history.",
-      "reason_zh": "比较巴伦支海冷泉历史时，用于混合气体来源和冰消期起始时间。",
-      "next_action": "Inspect complete Methods and supplements before extracting further quantitative comparisons.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41598-021-83542-0",
+      "locator": "Corrected Methods, pore water and headspace gas analyses; Results, pore water sulfate; Conclusions. Correction 10.1038/s41598-024-57482-4 also revises Fig. 4a,c.",
+      "reason": "Use the corrected paper for comparing sulfate depletion depths with a deglacial chronology, not for estimating present gas flux.",
+      "reason_zh": "引用更正后的论文比较硫酸盐耗尽深度和冰消期年代框架，不能据此估算现代气体通量。",
+      "next_action": "Add further figure-specific comparisons when relevant.",
       "compartments": [
         "sediment",
         "carbonate"
@@ -3741,7 +3741,7 @@
         "arctic-seeps"
       ],
       "comparison_role": "regional_comparison",
-      "inspected_abstract_sha256": null
+      "inspected_abstract_sha256": "fc73eb9ed9b710444b632215e1e3c533d4646ddfe9b8096c3c4941487b091950"
     },
     {
       "doi": "10.1038/s41598-021-88620-x",

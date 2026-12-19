@@ -1,6 +1,6 @@
 # Curated South China Sea studies: APA 7 / 南海冷泉精选文献
 
-259 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 259 篇证据档案，核查材料及引用边界见各档案。
+260 curated source profiles. Evidence access and citation limits are recorded in each profile. / 共 260 篇证据档案，核查材料及引用边界见各档案。
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -251,6 +251,8 @@ Liu, S., Liu, B., Du, M., Yang, C., & Xu, W. (2025). Integrated optical and acou
 Liu, S., Yu, S., Lu, X., Yang, H., Li, Y., Xu, X., Lu, H., & Fang, Y. (2022). Microbial communities associated with thermogenic gas hydrate-bearing marine sediments in Qiongdongnan Basin, South China Sea. *Frontiers in Microbiology, 13*, Article 1032851. https://doi.org/10.3389/fmicb.2022.1032851
 
 Liu, Y., Chen, S., Wang, J., Shao, B., Fang, J., & Cao, J. (2023). The phylogeny, metabolic potentials, and environmental adaptation of an anaerobe, *Abyssisolibacter* sp. M8S5, isolated from cold seep sediments of the South China Sea. *Microorganisms, 11*(9), Article 2156. https://doi.org/10.3390/microorganisms11092156
+
+Liu, Y., Li, Y., Wang, M., Bao, Z., & Wang, S. (2021). The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet *Bathyacmaea lactea*. *Mitochondrial DNA Part B, 6*(7), 2090–2091. https://doi.org/10.1080/23802359.2021.1923422
 
 Liu, Y., Zhang, H., Cao, L., Fu, L., Lian, C., Guo, Y., Zhong, Z., Seim, I., Wang, M., & Li, C. (2025). Methane filtration and metabolic cooperation of microbial communities in cold seep water columns from South China Sea. *Communications Biology, 8*(1), Article 1052. https://doi.org/10.1038/s42003-025-08471-4
 

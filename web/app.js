@@ -80,8 +80,9 @@
     "fieldPlate", "plateStudyMeta", "plateStudyLink", "seepLibraryPanel",
     "updates", "reviewReleaseSelect", "reviewReleaseCounts", "reviewReleaseMeta", "reviewReleaseList",
     "reviewReleaseStatus", "browseReviewRelease", "exportReviewRelease", "shareReviewRelease",
-    "statSources", "statClaims", "statReviewed", "statCandidates", "searchInput", "domainFilter",
-    "startFullText", "metricFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
+    "statSources", "statReviewed", "explorerSummary", "discoverySummary", "searchInput", "domainFilter",
+    "folioSearch", "folioQuery", "startCurated",
+    "startFullText", "reviewStamp", "coverageGrid", "fullTextFilter", "curatedSort",
     "deskStage", "paperPanel", "graphPanel", "comparePanel", "compareBody", "compareCount", "coveragePanel", "coverageBody", "copyViewLink", "searchNote",
     "appShell", "resultsPanel", "resultsBlock", "resultsDock", "discovery",
     "poleFilter", "collectionFilter", "compartmentFilter", "topicFilter", "siteFilter", "yearFilter", "evidenceFilter", "resetFilters", "sourceCount", "sourceList",
@@ -678,9 +679,14 @@
 
   function renderStats() {
     els.statSources.textContent = number(data.sources.length);
-    els.statClaims.textContent = number(data.claims.length);
     els.statReviewed.textContent = number(recentFullText.length);
-    els.statCandidates.textContent = number(fieldLibrary.paper_count ?? fieldPapers.length);
+    els.explorerSummary.textContent = t("explorer_totals", {count: number(data.claims.length)});
+    els.discoverySummary.textContent = t("discovery_totals", {count: number(fieldLibrary.paper_count ?? fieldPapers.length)});
+    document.querySelectorAll("[data-region-link]").forEach(link => {
+      const url = new URL(link.href);
+      url.searchParams.set("lang", root.lang);
+      link.href = url.href;
+    });
     const latest = reviewDate(recentFullText[0]);
     els.reviewStamp.textContent = latest ? t("review_stamp", {date: viewDate(latest)}) : "";
     els.coverageGrid.innerHTML = Object.entries(coverageViews).map(([key, view]) => {
@@ -727,9 +733,8 @@
       const change = release.memberships.new.has(source.id) ? "new" : "upgraded";
       const href = "?" + new URLSearchParams({source: source.id, lang: root.lang}) + "#paperPanel";
       return `<li><a href="${escapeHTML(href)}" class="release-paper">
-        <div class="release-paper-meta"><span class="release-badge" data-change="${change}">${escapeHTML(t("updates_" + change + "_tag"))}</span>
-        <span>${escapeHTML(source.bibliographic.journal || source.bibliographic.author_short)} · ${source.year}</span></div>
-        <strong>${escapeHTML(sourceTitle(source))}</strong><span class="release-arrow" aria-hidden="true">↗</span></a></li>`;
+        <div class="release-paper-meta"><span>${escapeHTML(source.bibliographic.journal || source.bibliographic.author_short)} · ${source.year}</span>${change === "upgraded" ? `<span class="release-badge" data-change="upgraded">${escapeHTML(t("updates_upgraded_tag"))}</span>` : ""}</div>
+        <strong>${escapeHTML(sourceTitle(source))}</strong></a></li>`;
     }).join("") : `<li class="release-empty">${escapeHTML(t("updates_empty"))}</li>`;
     els.browseReviewRelease.textContent = t("updates_browse", {count: number(items.length)});
     els.browseReviewRelease.disabled = !items.length;
@@ -756,8 +761,11 @@
     const link = els.plateStudyLink;
     link.hidden = !paper;
     if (!paper) { els.plateStudyMeta.textContent = t("plate_unavailable"); return; }
-    els.plateStudyMeta.textContent = t("plate_reference", {year: paper.year});
+    els.plateStudyMeta.textContent = sourceView(paper).findings[0] || "";
     link.textContent = t("plate_study_" + habitat);
+    const citation = document.createElement("span");
+    citation.textContent = paper.bibliographic.author_short + " (" + paper.year + ")";
+    link.append(citation);
     link.title = sourceTitle(paper);
     link.setAttribute("aria-label", t("plate_read", {sample: link.textContent, title: sourceTitle(paper)}));
     // A real relative link works offline, with modifier keys and browser Back.
@@ -782,8 +790,9 @@
       : level === "bibliographic_record" ? "bibliographic_label" : "limited_label");
   }
 
+  // Show limited access inline in results. The individual profile gives the exact scope.
   function reviewBadge(source) {
-    return `<span class="review-badge${isFullText(source) ? " is-reviewed" : ""}">${escapeHTML(reviewLabel(source))}</span>`;
+    return isFullText(source) ? "" : `<span class="review-note">${escapeHTML(reviewLabel(source))}</span>`;
   }
 
   function domainClass(domain) {
@@ -813,13 +822,12 @@
       const snippet = pattern && !(title + originalTitle).includes("<mark>") ? searchSnippet(source, pattern) : "";
       const finding = snippet ? "" : highlightText(claim ? claimView(claim).statement : view.citeFor[0] || view.studyType, pattern);
       const journal = source.bibliographic.journal;
-      const checked = reviewDate(source);
+      const note = reviewBadge(source);
       const href = "?" + new URLSearchParams({source: source.id, lang: root.lang}) + "#paperPanel";
       return `<a class="source-card" href="${escapeHTML(href)}" data-source-id="${escapeHTML(source.id)}" aria-current="${state.selectedSource === source.id}">
         <span class="source-body"><span class="source-title">${title}</span>${original}
-        <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}${journal ? `<span class="source-journal"> · ${escapeHTML(journal)}</span>` : ""}</span>
+        <span class="source-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year}${journal ? `<span class="source-journal"> · ${escapeHTML(journal)}</span>` : ""}${note ? ` · ${note}` : ""}</span>
         ${snippet ? `<span class="source-snippet">${snippet}</span>` : finding ? `<span class="source-finding">${finding}</span>` : ""}</span>
-        <span class="tags">${reviewBadge(source)}${claim ? `<span class="tag evidence">${escapeHTML(mappedLabel("evidence", claim.evidence_type))}</span>` : ""}${checked ? `<time class="source-checked" datetime="${escapeHTML(checked)}">${escapeHTML(t("checked_on", {date: viewDate(checked)}))}</time>` : ""}</span>
       </a>`;
     }).join("") + (remaining ? `<button class="button paper-more" type="button" data-more-papers>${escapeHTML(t("paper_more", {count: number(remaining)}))}</button>` : "");
   }
@@ -1179,7 +1187,7 @@
     const citation = escapeHTML(source.bibliographic.apa || citationText(source)).replace(/\*([^*]+)\*/g, "<em>$1</em>");
     const primary = /^https:\/\//.test(source.curation?.evidence_url || "") ? source.curation.evidence_url : null;
     els.detailBody.innerHTML = `<header class="paper-heading">
-      <div class="paper-nav">${action("overview", "back_to_papers", "text-button")}${reviewBadge(source)}</div>
+      <div class="paper-nav">${action("overview", "back_to_papers", "text-button")}<span class="paper-access">${escapeHTML(reviewLabel(source))}${reviewDate(source) ? " · " + escapeHTML(viewDate(reviewDate(source))) : ""}</span></div>
       <h2 class="detail-title">${escapeHTML(view.title)}</h2>${originalTitle}
       <p class="citation" lang="en">${citation}</p>${translationNote}
       <div class="tags">${source.domains.map(domain => `<span class="tag ${domainClass(domain)}">${escapeHTML(mappedLabel("domains", domain))}</span>`).join("")}${source.poles.map(pole => `<span class="tag">${escapeHTML(mappedLabel("poles", pole))}</span>`).join("")}</div>
@@ -1562,7 +1570,7 @@
       const review = paper.review || {status: "awaiting_source_review"};
       const curated = review.status === "curated" ? sourceByDoi.get(paper.doi.toLowerCase()) : null;
       const reason = isChinese() ? review.reason_zh || "" : review.reason || "";
-      const access = curated ? `<div class="library-meta">${escapeHTML(reviewLabel(curated))}</div>` : "";
+      const access = curated && !isFullText(curated) ? `<div class="library-meta">${escapeHTML(reviewLabel(curated))}</div>` : "";
       const reviewContent = curated ? `<button class="button" data-library-source="${escapeHTML(curated.id)}">${escapeHTML(t("view_evidence"))}</button>${access}` : `<span class="library-pending">${escapeHTML(t("review_" + review.status))}</span>${reason ? `<div class="library-meta">${escapeHTML(reason)}</div>` : ""}`;
       return `<tr><td>${paper.publication_date || paper.year}${paper.publication_stage === "preprint" ? `<br><span class="tag">${escapeHTML(t("preprint"))}</span>` : ""}</td><td><a href="${escapeHTML(paper.url)}" target="_blank" rel="noopener" lang="en">${escapeHTML(paper.title)}</a><div class="library-meta" lang="en">${escapeHTML(paper.authors[0] || "")} ${paper.authors.length > 1 ? "et al." : ""} · ${escapeHTML(paper.journal)}<br>${escapeHTML(paper.doi)}</div></td><td>${paper.compartments.map(id => escapeHTML(taxonomyLabel("compartments", id))).join("<br>") || "—"}</td><td>${paper.topics.map(id => `<span class="tag">${escapeHTML(taxonomyLabel("topics", id))}</span>`).join(" ")}</td><td>${reviewContent}</td></tr>`;
     }).join("") : `<tr><td colspan="5">${escapeHTML(t("library_empty"))}</td></tr>`;
@@ -1749,7 +1757,13 @@
       els.poleFilter.value = view.pole || "";
       if (view.collection) els.libraryCollection.value = view.collection;
       const url = new URL(location.href);
-      for (const param of ["source", "field", "command", "q", "collection", "pole", "compare", "review"]) url.searchParams.delete(param);
+      url.search = "";
+      url.searchParams.set("lang", root.lang);
+      if (view.q) {
+        els.searchInput.value = view.q;
+        syncSortToSearch();
+        url.searchParams.set("q", view.q);
+      }
       if (full) url.searchParams.set("review", "full-text");
       if (view.collection) url.searchParams.set("collection", view.collection);
       if (view.pole) url.searchParams.set("pole", view.pole);
@@ -1816,7 +1830,19 @@
     state.paperLimit = PAPER_PAGE_SIZE;
     render();
   });
-  [els.startFullText, els.metricFullText].forEach(b => b.addEventListener("click", e => { e.preventDefault(); openRegion({}, true); }));
+  els.folioSearch.addEventListener("submit", event => {
+    event.preventDefault();
+    openRegion({q: els.folioQuery.value.trim()});
+  });
+  els.startCurated.addEventListener("click", () => openRegion({}));
+  els.startFullText.addEventListener("click", () => openRegion({}, true));
+  document.querySelectorAll("[data-region-link]").forEach(link => link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+    event.preventDefault();
+    const key = link.dataset.regionLink;
+    globe.setView(key);
+    openRegion(coverageViews[key]);
+  }));
   els.reviewReleaseSelect.addEventListener("change", () => {
     state.releaseVersion = els.reviewReleaseSelect.value;
     state.releaseKind = "all";

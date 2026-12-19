@@ -2,7 +2,7 @@
 
 Window: 2016-12-19–2026-12-19. 533 active DOI records; 229 persistent curated comparisons; 27 archived records.
 
-Access: 69 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 145 inspected full-text passages. / 核查材料：69 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，145 篇已核查相关全文段落。
+Access: 66 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 148 inspected full-text passages. / 核查材料：66 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，148 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 

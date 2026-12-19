@@ -4650,20 +4650,18 @@
       "url": "https://doi.org/10.3390/ijms27104156",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "sediment"
       ],
       "topics": [
-        "genomes",
         "microeukaryotes",
-        "symbioses",
         "cultivation",
-        "disturbance"
+        "genomes"
       ],
       "sites": [
         "global-unspecified"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "42196141",
       "pmcid": "PMC13207265",
       "volume": "27",
@@ -12884,15 +12882,13 @@
       ],
       "topics": [
         "methane",
-        "sulfur",
-        "phosphorus",
-        "geochemistry"
+        "sulfur"
       ],
       "sites": [
-        "global-unspecified"
+        "global-comparison"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "40702902",
       "pmcid": "PMC12287890",
       "matched_queries": [
@@ -13727,17 +13723,13 @@
       "topics": [
         "community",
         "genomes",
-        "phosphorus",
-        "carbon",
-        "cultivation",
-        "geochemistry",
         "disturbance"
       ],
       "sites": [
         "global-comparison"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "40396743",
       "pmcid": "PMC12172429",
       "volume": "10",
@@ -14040,14 +14032,13 @@
       ],
       "topics": [
         "sulfur",
-        "phosphorus",
         "cultivation"
       ],
       "sites": [
         "global-unspecified"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "40377319",
       "pmcid": "PMC12172448",
       "volume": "10",
@@ -21460,20 +21451,17 @@
       "url": "https://doi.org/10.1093/gpbjnl/qzad006",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "sediment"
       ],
       "topics": [
-        "community",
         "genomes",
-        "carbon",
-        "cultivation",
-        "methods"
+        "community"
       ],
       "sites": [
         "global-comparison"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "39160620",
       "pmcid": "PMC12016038",
       "volume": "22",
@@ -22908,19 +22896,14 @@
         "sediment"
       ],
       "topics": [
-        "community",
         "genomes",
-        "methane",
-        "sulfur",
-        "carbon",
-        "cultivation",
-        "geochemistry"
+        "cultivation"
       ],
       "sites": [
-        "global-unspecified"
+        "global-comparison"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "38669328",
       "pmcid": "PMC11051675",
       "volume": "10",
@@ -32467,16 +32450,18 @@
       "url": "https://doi.org/10.1126/sciadv.add6688",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment"
+        "bottom-water",
+        "interface"
       ],
       "topics": [
-        "geochemistry"
+        "geochemistry",
+        "methane"
       ],
       "sites": [
         "northeast-pacific"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "36696502",
       "pmcid": "PMC9876559",
       "volume": "9",
@@ -33903,19 +33888,15 @@
         "symbiosis"
       ],
       "topics": [
-        "community",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
         "symbioses",
-        "geochemistry",
-        "methods"
+        "community",
+        "carbon"
       ],
       "sites": [
         "gulf-mexico"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "36271605",
       "pmcid": "PMC10092215",
       "volume": "29",
@@ -34199,15 +34180,15 @@
         "carbonate"
       ],
       "topics": [
-        "genomes",
+        "geochemistry",
         "methane",
-        "geochemistry"
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "36198754",
       "pmcid": "PMC9534989",
       "volume": "12",
@@ -35882,18 +35863,17 @@
       "url": "https://doi.org/10.1371/journal.pone.0271635",
       "publication_stage": "journal_record",
       "compartments": [
+        "organic-substrate",
         "carbonate"
       ],
       "topics": [
-        "community",
-        "methane",
-        "geochemistry"
+        "community"
       ],
       "sites": [
         "costa-rica"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35857748",
       "pmcid": "PMC9299329",
       "volume": "17",
@@ -36658,21 +36638,18 @@
       "url": "https://doi.org/10.1128/aem.00468-22",
       "publication_stage": "journal_record",
       "compartments": [
-        "bottom-water",
         "sediment"
       ],
       "topics": [
         "community",
         "methane",
-        "sulfur",
-        "nitrogen",
         "geochemistry"
       ],
       "sites": [
-        "global-comparison"
+        "atlantic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35607968",
       "pmcid": "PMC9195954",
       "volume": "88",
@@ -36774,20 +36751,16 @@
         "sediment"
       ],
       "topics": [
-        "community",
-        "genomes",
+        "cultivation",
         "methane",
         "sulfur",
-        "phosphorus",
-        "carbon",
-        "cultivation"
+        "genomes"
       ],
       "sites": [
-        "northeast-pacific",
-        "global-comparison"
+        "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35604226",
       "pmcid": "PMC9195934",
       "volume": "88",
@@ -38122,19 +38095,16 @@
         "sediment"
       ],
       "topics": [
-        "community",
-        "genomes",
         "methane",
         "sulfur",
-        "phosphorus",
-        "carbon",
-        "methods"
+        "disturbance",
+        "community"
       ],
       "sites": [
-        "global-unspecified"
+        "atlantic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35229641",
       "pmcid": "PMC8941925",
       "volume": "13",
@@ -39170,22 +39140,18 @@
       "url": "https://doi.org/10.1038/s41598-022-05175-1",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment",
-        "carbonate"
+        "sediment"
       ],
       "topics": [
+        "geochemistry",
         "methane",
-        "sulfur",
-        "phosphorus",
-        "carbon",
-        "microeukaryotes",
-        "geochemistry"
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "35064198",
       "pmcid": "PMC8782907",
       "volume": "12",
@@ -40540,15 +40506,14 @@
         "symbiosis"
       ],
       "topics": [
-        "genomes",
-        "sulfur",
-        "symbioses"
+        "symbioses",
+        "genomes"
       ],
       "sites": [
-        "global-unspecified"
+        "haima"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "34255082",
       "pmcid": "PMC8476170",
       "volume": "38",
@@ -43031,23 +42996,17 @@
       "url": "https://doi.org/10.1038/s41396-021-00961-7",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "sediment"
       ],
       "topics": [
-        "genomes",
-        "methane",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
-        "carbon",
         "cultivation",
-        "geochemistry"
+        "genomes"
       ],
       "sites": [
-        "global-unspecified"
+        "regional"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "33746205",
       "pmcid": "PMC8397711",
       "volume": "15",
@@ -43870,17 +43829,13 @@
       "topics": [
         "community",
         "methane",
-        "sulfur",
-        "nitrogen",
-        "carbon",
-        "geochemistry",
-        "methods"
+        "geochemistry"
       ],
       "sites": [
-        "global-unspecified"
+        "comparative"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "33643265",
       "pmcid": "PMC7906980",
       "volume": "12",
@@ -44168,17 +44123,14 @@
         "carbonate"
       ],
       "topics": [
-        "methane",
-        "sulfur",
-        "phosphorus",
         "geochemistry",
-        "methods"
+        "sulfur"
       ],
       "sites": [
         "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "33574572",
       "pmcid": "PMC8245480",
       "volume": "15",
@@ -45140,17 +45092,14 @@
         "symbiosis"
       ],
       "topics": [
-        "genomes",
-        "sulfur",
-        "carbon",
         "symbioses",
-        "cultivation"
+        "genomes"
       ],
       "sites": [
-        "global-comparison"
+        "haima"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32956455",
       "pmcid": "PMC7826175",
       "volume": "38",
@@ -49144,21 +49093,16 @@
       "url": "https://doi.org/10.7717/peerj.9018",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "sediment"
       ],
       "topics": [
-        "community",
-        "methane",
-        "phosphorus",
-        "carbon",
-        "symbioses",
-        "geochemistry"
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32411521",
       "pmcid": "PMC7204824",
       "volume": "8",
@@ -49290,17 +49234,13 @@
       "topics": [
         "community",
         "genomes",
-        "sulfur",
-        "phosphorus",
-        "carbon",
-        "cultivation",
         "geochemistry"
       ],
       "sites": [
         "gulf-mexico"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32354993",
       "pmcid": "PMC7245137",
       "volume": "117",
@@ -49487,23 +49427,18 @@
       "url": "https://doi.org/10.1128/mbio.00600-20",
       "publication_stage": "journal_record",
       "compartments": [
-        "water-column",
         "sediment"
       ],
       "topics": [
-        "genomes",
-        "methane",
-        "sulfur",
-        "carbon",
         "cultivation",
-        "geochemistry"
+        "genomes",
+        "sulfur"
       ],
       "sites": [
-        "gulf-mexico",
-        "global-comparison"
+        "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32317322",
       "pmcid": "PMC7175092",
       "volume": "11",
@@ -49757,18 +49692,19 @@
       "url": "https://doi.org/10.1126/sciadv.aay8562",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "symbiosis",
+        "bottom-water"
       ],
       "topics": [
-        "methane",
         "symbioses",
-        "geochemistry"
+        "methane",
+        "community"
       ],
       "sites": [
-        "global-unspecified"
+        "costa-rica"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32284974",
       "pmcid": "PMC7124940",
       "volume": "6",
@@ -51390,16 +51326,17 @@
       "url": "https://doi.org/10.1002/ece3.5988",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment"
+        "interface"
       ],
       "topics": [
-        "methane"
+        "symbioses",
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "32076518",
       "pmcid": "PMC7029078",
       "volume": "10",
@@ -52034,18 +51971,15 @@
         "symbiosis"
       ],
       "topics": [
-        "genomes",
-        "methane",
-        "phosphorus",
-        "carbon",
         "symbioses",
-        "disturbance"
+        "genomes",
+        "sulfur"
       ],
       "sites": [
-        "global-unspecified"
+        "regional"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "31595051",
       "pmcid": "PMC6908572",
       "volume": "14",
@@ -53099,20 +53033,18 @@
       "url": "https://doi.org/10.7717/peerj.7398",
       "publication_stage": "journal_record",
       "compartments": [
-        "sediment",
-        "carbonate"
+        "interface",
+        "sediment"
       ],
       "topics": [
         "community",
-        "phosphorus",
-        "carbon",
         "geochemistry"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "31410307",
       "pmcid": "PMC6689391",
       "volume": "7",
@@ -53248,7 +53180,8 @@
       "url": "https://doi.org/10.1126/sciadv.aaw1450",
       "publication_stage": "journal_record",
       "compartments": [
-        "carbonate"
+        "carbonate",
+        "sediment"
       ],
       "topics": [
         "methane",
@@ -53258,7 +53191,7 @@
         "arctic-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "31457082",
       "pmcid": "PMC6685712",
       "volume": "5",
@@ -55415,19 +55348,14 @@
         "symbiosis"
       ],
       "topics": [
-        "community",
-        "methane",
-        "sulfur",
-        "phosphorus",
         "symbioses",
-        "geochemistry"
+        "community"
       ],
       "sites": [
-        "gulf-mexico",
-        "global-comparison"
+        "atlantic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30870419",
       "pmcid": "PMC6417655",
       "volume": "14",
@@ -55983,16 +55911,14 @@
         "symbiosis"
       ],
       "topics": [
-        "sulfur",
         "symbioses",
-        "geochemistry",
-        "methods"
+        "community"
       ],
       "sites": [
         "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30592732",
       "pmcid": "PMC6310283",
       "volume": "13",
@@ -56179,21 +56105,19 @@
       "url": "https://doi.org/10.1371/journal.pone.0207305",
       "publication_stage": "journal_record",
       "compartments": [
-        "water-column",
         "sediment",
         "carbonate"
       ],
       "topics": [
         "methane",
-        "sulfur",
-        "carbon",
-        "geochemistry"
+        "geochemistry",
+        "sulfur"
       ],
       "sites": [
-        "global-unspecified"
+        "mediterranean"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30566474",
       "pmcid": "PMC6300204",
       "volume": "13",
@@ -56643,16 +56567,16 @@
         "sediment"
       ],
       "topics": [
-        "genomes",
-        "methane",
         "sulfur",
-        "phosphorus"
+        "methane",
+        "genomes"
       ],
       "sites": [
-        "global-unspecified"
+        "northeast-pacific",
+        "global-comparison"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30559729",
       "pmcid": "PMC6286981",
       "volume": "9",
@@ -56866,19 +56790,15 @@
         "sediment"
       ],
       "topics": [
-        "community",
         "genomes",
-        "methane",
-        "sulfur",
-        "nitrogen",
         "carbon",
-        "cultivation"
+        "methane"
       ],
       "sites": [
-        "global-unspecified"
+        "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30479325",
       "pmcid": "PMC6258724",
       "volume": "9",
@@ -57847,19 +57767,17 @@
       "url": "https://doi.org/10.1111/eva.12696",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "unspecified"
       ],
       "topics": [
-        "community",
-        "genomes",
-        "methane",
-        "cultivation"
+        "genomes"
       ],
       "sites": [
-        "japan-seeps"
+        "japan-seeps",
+        "global-comparison"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "30459838",
       "pmcid": "PMC6231483",
       "volume": "11",
@@ -58556,21 +58474,18 @@
       "url": "https://doi.org/10.1128/aem.00399-18",
       "publication_stage": "journal_record",
       "compartments": [
-        "symbiosis"
+        "sediment"
       ],
       "topics": [
         "methane",
         "sulfur",
-        "phosphorus",
-        "symbioses",
-        "cultivation",
-        "methods"
+        "community"
       ],
       "sites": [
-        "global-unspecified"
+        "northeast-pacific"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "29625978",
       "pmcid": "PMC5960974",
       "volume": "84",
@@ -59660,18 +59575,14 @@
         "sediment"
       ],
       "topics": [
-        "community",
         "methane",
-        "sulfur",
-        "nitrogen",
-        "phosphorus",
-        "methods"
+        "community"
       ],
       "sites": [
-        "global-comparison"
+        "arctic-seeps"
       ],
       "priority": "microbial",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "29358665",
       "pmcid": "PMC5778128",
       "volume": "8",
@@ -62878,18 +62789,18 @@
       "url": "https://doi.org/10.1073/pnas.1618926114",
       "publication_stage": "journal_record",
       "compartments": [
-        "unspecified"
+        "water-column"
       ],
       "topics": [
         "methane",
-        "geochemistry"
+        "geochemistry",
+        "carbon"
       ],
       "sites": [
-        "arctic-seeps",
-        "global-comparison"
+        "arctic-seeps"
       ],
       "priority": "context",
-      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "classification_basis": "Explicit inspected international comparison packet",
       "pmid": "28484018",
       "pmcid": "PMC5448205",
       "volume": "114",

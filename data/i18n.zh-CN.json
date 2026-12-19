@@ -5210,28 +5210,28 @@
       "title": "冷泉厌氧菌 Iocasia 的多糖降解与发酵产物",
       "study_type": "厌氧分离菌生理与转录分析",
       "study_profile": {
-        "spatial_scope": "南海深海冷泉来源 Iocasia fonsfrigidae NS-1。",
-        "temporal_scope": "所核查摘要未说明采样日期。",
+        "spatial_scope": "菌株 Iocasia fonsfrigidae NS-1 分离自南海水深约 1,143 米冷泉的海床下 7—19 厘米沉积物。",
+        "temporal_scope": "2017 年 9 月，由“科学”号遥控潜水器采样。",
         "sample_design": "结合分离株分类、多糖生长实验、发酵产物测量及转录分析。",
         "measured_or_derived": [
           "底物利用与发酵产物"
         ]
       },
       "key_findings": [
-        "NS-1 利用多种受测碳水化合物，产生氢及有机发酵产物，可作为冷泉多糖加工的可培养模型。"
+        "研究在 NS-1 的实验室发酵产物中检出乙酸、乙醇、丁酸、氢气和二氧化碳。"
       ],
       "limitations": [
         "分离株产物不能证明其他伙伴的利用或该菌对天然冷泉碳周转的贡献。"
       ],
       "cite_for": [
         "厌氧分离菌生理与转录分析，适用范围以采样设计为准。",
-        "NS-1 利用多种受测碳水化合物，产生氢及有机发酵产物，可作为冷泉多糖加工的可培养模型。"
+        "研究在 NS-1 的实验室发酵产物中检出乙酸、乙醇、丁酸、氢气和二氧化碳。"
       ],
       "do_not_overcite": [
         "分离株产物不能证明其他伙伴的利用或该菌对天然冷泉碳周转的贡献。"
       ],
-      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；本档案仅依据公开摘要。",
-      "_source_hash": "4ababa7dedebe801"
+      "curation_basis": "已核查 DOI 出版信息及支持论断的原文；全文核查范围见论断中的证据位置。",
+      "_source_hash": "223fc775286f5fd6"
     },
     "src:scs-psychrosphaera-ytuae": {
       "title": "南海冷泉沉积物 Psychrosphaera ytuae 新种",
@@ -7856,28 +7856,28 @@
       "title": "斯科舍盆地冷泉热成因烃代谢的深度分层",
       "study_type": "地球化学宏基因组深度剖面",
       "study_profile": {
-        "spatial_scope": "斯科舍盆地新表征冷泉，从近表层至硫酸盐贫化沉积物。",
-        "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "跨沉积物深度联合地球物理、化学、宏基因组与代谢物分析。",
+        "spatial_scope": "加拿大东部斯科舍陆坡，水深 2,306 米处的一根 3.44 米活塞柱样。",
+        "temporal_scope": "一次取芯，采样一节未给出具体日期。",
+        "sample_design": "按深度比较宏基因组重构的标记序列、16S 扩增子、定量 PCR、硫酸盐及烃类数据。",
         "measured_or_derived": [
           "深度分层类群、烃与代谢组成"
         ]
       },
       "key_findings": [
-        "烃相关种群及代谢组成随深度改变，包括硫酸盐贫化层位。"
+        "在海床下 60 厘米处，宏基因组 16S 片段推定的古菌群落中 ANME-1 占 97%。该层的香农多样性最低（3.60），古菌标记基因密度最高。"
       ],
       "limitations": [
         "深度共分布与代谢预测本身不能确定替代电子受体或其现场速率。"
       ],
       "cite_for": [
-        "为富硫酸盐界面下方烃代谢提供大西洋比较。",
-        "烃相关种群及代谢组成随深度改变，包括硫酸盐贫化层位。"
+        "可比较推定硫酸盐–甲烷转换带附近的微生物分层及更深层沉积物群落。",
+        "在海床下 60 厘米处，宏基因组 16S 片段推定的古菌群落中 ANME-1 占 97%。该层的香农多样性最低（3.60），古菌标记基因密度最高。"
       ],
       "do_not_overcite": [
         "深度共分布与代谢预测本身不能确定替代电子受体或其现场速率。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "d4935194262fde28"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "e7b79d0bfe4c9b23"
     },
     "src:gcs-gom-petroleum-genomes": {
       "title": "东墨西哥湾石油冷泉的未培养微生物代谢潜力",
@@ -7910,28 +7910,28 @@
       "title": "墨西哥湾冷泉与参照沉积物的氮代谢基因差异",
       "study_type": "匹配深度冷泉与参照宏基因组",
       "study_profile": {
-        "spatial_scope": "墨西哥湾五处冷泉与两处参照站，沉积物深度 10–15 cm。",
-        "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "跨冷泉与参照沉积物比较基因分类剖面及 49 个重建基因组。",
+        "spatial_scope": "墨西哥湾两处冷泉区及其边缘的 7 根柱样，均取自海床下 10—15 厘米。",
+        "temporal_scope": "一次空间对比，站点描述未说明具体采样日期。",
+        "sample_design": "从未组装序列比较功能标记。基因组重建使用 4 根冷泉柱样和 2 根对照柱样，排除过渡点 D24，共获得 49 个基因组。",
         "measured_or_derived": [
           "ANME／SRB 剖面、nif 基因与厌氧氨氧化基因"
         ]
       },
       "key_findings": [
-        "冷泉沉积物偏向 ANME／SRB 及固氮基因，参照沉积物具有较强厌氧氨氧化相关基因组信号。"
+        "冷泉沉积物的 nifH 序列占比高于对照沉积物（p = .0033），而厌氧氨氧化标记 hzo 在对照站更突出。"
       ],
       "limitations": [
         "基因富集未测定固氮或厌氧氨氧化速率，也不能确定差异仅由渗漏造成。"
       ],
       "cite_for": [
         "为区分冷泉相关与背景氮代谢提供匹配深度的比较。",
-        "冷泉沉积物偏向 ANME／SRB 及固氮基因，参照沉积物具有较强厌氧氨氧化相关基因组信号。"
+        "冷泉沉积物的 nifH 序列占比高于对照沉积物（p = .0033），而厌氧氨氧化标记 hzo 在对照站更突出。"
       ],
       "do_not_overcite": [
         "基因富集未测定固氮或厌氧氨氧化速率，也不能确定差异仅由渗漏造成。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "3407a732ab2b983d"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "88291da78802f739"
     },
     "src:gcs-gom-aom-transcripts": {
       "title": "墨西哥湾不同流体组成冷泉的 AOM 转录差异",
@@ -8640,27 +8640,27 @@
       "study_type": "烃类与碳酸盐地球化学",
       "study_profile": {
         "spatial_scope": "西南巴伦支海 Leirdjupet 断裂带活跃渗漏，水深 295–353 m。",
-        "temporal_scope": "所核查材料未提取采样日期。",
-        "sample_design": "分析烃类气体、沉积物化学和甲烷来源自生碳酸盐。",
+        "temporal_scope": "Helmer Hanssen 号 CAGE 18–4 航次。历史渗漏年代来自重建，并非采样日期。",
+        "sample_design": "3 根重力柱样及 5 组多管取样。更正后的方法明确使用 Rhizon 取孔隙水、离子色谱测硫酸盐；依据沉积地层对比和放射性碳年龄控制点建立年代框架。",
         "measured_or_derived": [
           "烃类来源、碳酸盐化学与渗漏起始"
         ]
       },
       "key_findings": [
-        "气体为来自下伏中生界地层的微生物–热成因混合物；排放被重建为 14.5 cal ka BP 之后，碳酸盐与大西洋水流入和均衡反弹期间的水合物失稳相关。"
+        "1136MC、1143GC、1174GC 三根柱样中硫酸盐分别在 34、110、35 厘米处接近零。作者推断甲烷释放开始于距今 1.45 万校正年之后。"
       ],
       "limitations": [
         "起始时间与触发机制针对该断裂带，不是西南巴伦支海的现今排放速率。"
       ],
       "cite_for": [
-        "比较巴伦支海冷泉历史时，用于混合气体来源和冰消期起始时间。",
-        "气体为来自下伏中生界地层的微生物–热成因混合物；排放被重建为 14.5 cal ka BP 之后，碳酸盐与大西洋水流入和均衡反弹期间的水合物失稳相关。"
+        "引用更正后的论文比较硫酸盐耗尽深度和冰消期年代框架，不能据此估算现代气体通量。",
+        "1136MC、1143GC、1174GC 三根柱样中硫酸盐分别在 34、110、35 厘米处接近零。作者推断甲烷释放开始于距今 1.45 万校正年之后。"
       ],
       "do_not_overcite": [
         "起始时间与触发机制针对该断裂带，不是西南巴伦支海的现今排放速率。"
       ],
-      "curation_basis": "已核查国际比较文献；发现限于摘要支持的范围。",
-      "_source_hash": "038661930bff328a"
+      "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
+      "_source_hash": "8c2b875886699293"
     },
     "src:gcs-hydrate-archaeal-methanotrophy": {
       "title": "海洋沉积物中消耗甲烷的古菌",
@@ -27032,6 +27032,510 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "1022351740598abc"
+    },
+    "src:fl-hausgarten-micromonas-sinking-particles": {
+      "title": "弗拉姆海峡浮游植物调查揭示微型绿藻 Micromonas 等对深海颗粒输出的贡献",
+      "study_type": "水柱调查与沉积物捕集器时间序列",
+      "study_profile": {
+        "spatial_scope": "弗拉姆海峡上层 100 米水体及 HAUSGARTEN 观测站 HG-IV 的沉降颗粒，包括近底着陆器收集的样品。",
+        "temporal_scope": "2009—2015 年的水体剖面与断面调查；2010 年夏秋两季的沉降颗粒采集。",
+        "sample_design": "比较悬浮及沉降物质的质体 16S 序列组成，并对 81 份水样与 21 份捕集样品中的 Micromonas 18S 基因进行定量。",
+        "measured_or_derived": [
+          "分别以全部质体序列和绿藻序列为分母。",
+          "对不同时段的捕集物进行定量 PCR 分析。"
+        ]
+      },
+      "key_findings": [
+        "在 6 份测序的捕集样品中，绿藻平均占质体序列的 11.2%。其中 83.6% 属于 Micromonas，以 M. polaris 为主。",
+        "在 2,495 米深处，Micromonas 标记基因通量于 7 月下半月达到峰值，为 451,764 ± 20,732 拷贝·米⁻²·天⁻¹。"
+      ],
+      "limitations": [
+        "标记基因通量不能直接表示碳质量、活细胞数或颗粒下沉途径。"
+      ],
+      "cite_for": [
+        "可用于说明小型绿藻来源的物质能够到达深层捕集器。"
+      ],
+      "do_not_overcite": [
+        "标记基因通量不能直接表示碳质量、活细胞数或颗粒下沉途径。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2517c687dcb95d8e"
+    },
+    "src:fl-boulder-clay-brine-turnover": {
+      "title": "南极相互连通的卤水中细菌和真菌群落的差异",
+      "study_type": "南极三处卤水的对比调查",
+      "study_profile": {
+        "spatial_scope": "B2、BCR、BCM 三处钻孔位于博尔德克莱冰川附近，相距不足 300 米，所穿过的冰层或冰碛层不同。",
+        "temporal_scope": "2019 年 11 月 23 日至 12 月 1 日。",
+        "sample_design": "对比细菌、真菌标记基因组成、共有的操作分类单元（OTU）及卤水化学特征。",
+        "measured_or_derived": [
+          "钻孔原位盐度与样品内多样性。",
+          "两两比较的 Jaccard 相似系数。"
+        ]
+      },
+      "key_findings": [
+        "BCR 盐度最低（56.84 psu，另两处均高于 70 psu），细菌香农多样性最高（H′ > 4）。",
+        "BCM 与 BCR 的真菌 OTU 相似度为 0.42，二者分别与 B2 比较时均为 0.07。"
+      ],
+      "limitations": [
+        "仅有三处卤水，各点内部的重复样品不足以区分盐度、地质条件、水流路径和取样深度的影响。"
+      ],
+      "cite_for": [
+        "可用于讨论既往地球物理研究显示相互连通的卤水系统内部的微生物空间差异。"
+      ],
+      "do_not_overcite": [
+        "仅有三处卤水，各点内部的重复样品不足以区分盐度、地质条件、水流路径和取样深度的影响。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "00fd9f1c36c4a159"
+    },
+    "src:fl-nordenskioldbreen-soil-chronosequences": {
+      "title": "斯瓦尔巴群岛诺登舍尔德冰川前缘矿物基质与土壤微生物的早期演替",
+      "study_type": "相邻冰川前缘土壤年代序列对比",
+      "study_profile": {
+        "spatial_scope": "斯匹次卑尔根岛诺登舍尔德冰川前缘，北侧为硅酸盐基质，南侧为碳酸盐与硅酸盐混合基质。",
+        "temporal_scope": "2015 年和 2016 年 7 月。每侧均设三个出露年限不超过 79 年的年龄带及约一万年历史的苔原参照点。",
+        "sample_design": "将土壤化学性质和酶活性与细菌 16S、真菌 ITS 群落谱相结合，依据分类信息推断生态功能。",
+        "measured_or_derived": [
+          "分别按土壤质量和微生物生物量折算酶活性。",
+          "比较分类组成与 FAPROTAX 功能注释的排序结果。"
+        ]
+      },
+      "key_findings": [
+        "最年轻的两个样点中，单位土壤总酶活性北侧为 31、南侧为 359 nmol·h⁻¹·g⁻¹。按微生物生物量归一化后，差异很小。",
+        "演替初期，两侧细菌群落的分类组成差异比推断的功能群差异更明显。"
+      ],
+      "limitations": [
+        "该年代序列以空间代替时间；按分类推断的功能群不能代表实际代谢速率。"
+      ],
+      "cite_for": [
+        "适合比较气候背景相近、矿物基质不同的冰川前缘微生物演替。"
+      ],
+      "do_not_overcite": [
+        "该年代序列以空间代替时间；按分类推断的功能群不能代表实际代谢速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1ffbd7f47aa231a1"
+    },
+    "src:fl-araon-ross-sea-eukaryotic-plankton": {
+      "title": "环境 DNA 宏条形码揭示南极罗斯海真核浮游生物的隐蔽多样性",
+      "study_type": "浮游生物环境 DNA 分层调查",
+      "study_profile": {
+        "spatial_scope": "罗斯海 16 个站位，每站采集三个深度，共 48 份海水样品。",
+        "temporal_scope": "破冰船 Araon 号航次，2023 年 1 月 21 日至 2 月 1 日。",
+        "sample_design": "统计 18S V4 序列聚类的分类分辨率，比较四类水深中各类群的序列分布。",
+        "measured_or_derived": [
+          "以 OTU 数而非序列条数为分母计算注释率。",
+          "按水深分组的标记序列数。"
+        ]
+      },
+      "key_findings": [
+        "71,582 个 OTU 中，76.45% 可鉴定到门，只有 13.05% 可鉴定到种。",
+        "纤毛虫序列数在表层最高，而文中归为 Protalveolata 的序列数在 1,000 米以下最高。"
+      ],
+      "limitations": [
+        "操作分类单元（OTU）不等于物种。序列数受参考数据库覆盖度和标记基因拷贝数影响。"
+      ],
+      "cite_for": [
+        "可用于量化极地调查中门级与种级分类分辨率的差距。"
+      ],
+      "do_not_overcite": [
+        "操作分类单元（OTU）不等于物种。序列数受参考数据库覆盖度和标记基因拷贝数影响。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ea9fdf7c80e88a04"
+    },
+    "src:fl-terra-nova-natural-simulated-ice": {
+      "title": "模拟冬季条件下南极海冰微生物群落结构、多样性及功能的变化",
+      "study_type": "海冰现场调查与模拟冬季实验对比",
+      "study_profile": {
+        "spatial_scope": "新星湾相邻两根浮冰冰芯、片状冰间隙水和冰下海水，另有模拟固定冰的六个层位。",
+        "temporal_scope": "意大利第 31 次南极考察，2015 年 11 月现场采样。",
+        "sample_design": "比较现场不同介质和模拟冰芯的小亚基核糖体标记基因谱，区分叶绿体序列与原核生物多样性。",
+        "measured_or_derived": [
+          "各介质中叶绿体序列占全部标记序列的比例。",
+          "比较天然样品和模拟冰的实测序列丰富度。"
+        ]
+      },
+      "key_findings": [
+        "上层冰卤水、下层冰卤水和片状冰间隙水中叶绿体序列占比分别为 14.13%、44.87% 和 65.74%。",
+        "模拟固定冰中检出的原核生物序列变体少于现场样品。"
+      ],
+      "limitations": [
+        "现场卤水按冰层合并。模拟冰芯并非冬季野外样品，叶绿体序列比例也不代表生物量。"
+      ],
+      "cite_for": [
+        "对比滤膜样品时可据此区分上层冰、下层冰、冰晶间隙水和冰下海水。"
+      ],
+      "do_not_overcite": [
+        "现场卤水按冰层合并。模拟冰芯并非冬季野外样品，叶绿体序列比例也不代表生物量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "34c53630af199fc6"
+    },
+    "src:fl-ny-alesund-glacier-to-fjord": {
+      "title": "北极新奥尔松冰川融水与土壤中的微生物多样性和群落结构",
+      "study_type": "冰川至峡湾断面与沿途土壤对比",
+      "study_profile": {
+        "spatial_scope": "从 Midre Lovénbreen 冰川到孔斯峡湾的 12 个水体站点及径流沿线土壤。",
+        "temporal_scope": "2014 年 7 月 5 日和 7 日，斯瓦尔巴群岛新奥尔松。",
+        "sample_design": "沿实测温度和盐度梯度，对比原核及真核微生物的标记基因群落组成。",
+        "measured_or_derived": [
+          "径流沿线水文测量。",
+          "按操作分类单元进行样品聚类。"
+        ]
+      },
+      "key_findings": [
+        "从冰川到近岸，水温由 −1 °C 升至 7 °C，盐度由 0 升至 38。",
+        "无论原核还是真核标记，土壤样品之间的群落相似度均高于水样之间。"
+      ],
+      "limitations": [
+        "7 月仅采样两天，无法判断群落是否跨季节持续存在，也难以区分盐度和沿程距离的影响。"
+      ],
+      "cite_for": [
+        "可将冰川融水微生物与邻近土壤及近岸水体群落进行比较。"
+      ],
+      "do_not_overcite": [
+        "7 月仅采样两天，无法判断群落是否跨季节持续存在，也难以区分盐度和沿程距离的影响。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "787f259dc03edcd0"
+    },
+    "src:fl-italica-ross-sea-plankton-gradients": {
+      "title": "罗斯海表层水细菌浮游生物多样性、分布与浮游植物群落结构的关系",
+      "study_type": "近岸与外海浮游生物调查",
+      "study_profile": {
+        "spatial_scope": "新星湾及罗斯海外海。在叶绿素最大值层取样，表层叶绿素分布均匀时在约 20 米处取样。",
+        "temporal_scope": "Italica 号，2017 年 1 月 13—30 日。",
+        "sample_design": "将 16S 群落差异与浮游植物色素、营养盐和水文属性进行排序与向量拟合分析。",
+        "measured_or_derived": [
+          "基于丰度加权 Jaccard 距离的排序。",
+          "各排序轴的拟合关系，并非对群落总变异的解释率。"
+        ]
+      },
+      "key_findings": [
+        "除 ST43 站外，细菌群落排序可区分近岸与外海站位。",
+        "经度和定鞭藻相对丰度与细菌排序第一轴相关（R² 分别为 0.86 和 0.72），氮磷比与第二轴相关（R² = 0.73）。"
+      ],
+      "limitations": [
+        "解释变量间存在共线性，不能将群落变化归因于单一浮游植物类群或营养盐比值。"
+      ],
+      "cite_for": [
+        "可比较南半球夏季细菌群落变化与地理、生物因素的关联。"
+      ],
+      "do_not_overcite": [
+        "解释变量间存在共线性，不能将群落变化归因于单一浮游植物类群或营养盐比值。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f1bfa3cdac431719"
+    },
+    "src:fl-odontaster-validus-antarctic-sites": {
+      "title": "南极两个海区海星 Odontaster validus 核心微生物群中的优势红杆菌科",
+      "study_type": "潜水采样的宿主微生物组调查",
+      "study_profile": {
+        "spatial_scope": "潜水员在欺骗岛福斯特港湾和新星湾四个站点的 25 米水深处共采集 28 只海星。",
+        "temporal_scope": "ACTIQUIM-4 和意大利第 34 次南极考察，非同步时间序列。",
+        "sample_design": "比较五个站点海星组织切片的 16S 群落谱，仅罗斯海站点设有沉积物对照。",
+        "measured_or_derived": [
+          "按宿主个体统计检出情况。",
+          "比较样品内丰富度与样品间差异。"
+        ]
+      },
+      "key_findings": [
+        "鉴定出的 156 个细菌科中，仅红杆菌科在全部受检海星中出现。",
+        "罗斯海站点的宿主与沉积物样品中，细菌群落组成不同，但序列变体丰富度未见显著差异。"
+      ],
+      "limitations": [
+        "共有的科不代表菌株相同或存在已证实的共生关系。组织切片涵盖多个宿主部位。"
+      ],
+      "cite_for": [
+        "区分某细菌科在不同宿主中的检出率与各站点的相对丰度。"
+      ],
+      "do_not_overcite": [
+        "共有的科不代表菌株相同或存在已证实的共生关系。组织切片涵盖多个宿主部位。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b66c09753b4c34cb"
+    },
+    "src:fl-mosaic-winter-infrared-leads": {
+      "title": "MOSAiC 考察期间利用直升机热红外成像测量海冰表面温度",
+      "study_type": "随冰漂流考察期间的航空热红外测绘",
+      "study_profile": {
+        "spatial_scope": "MOSAiC 前三个航段中，随冰漂流的“极星”号周围的北冰洋中部海冰。",
+        "temporal_scope": "2019 年 10 月 2 日至 2020 年 4 月 23 日，共 35 架次。",
+        "sample_design": "对红外影像进行地理配准，校正飞行期间的海冰漂移和温度变化，并与可见光影像对照。",
+        "measured_or_derived": [
+          "影像总量与网格化数据产品。",
+          "同步热红外与可见光观测。"
+        ]
+      },
+      "key_findings": [
+        "研究使用超过 15 万张热红外影像，以 1 米分辨率绘制各架次的表面温度分布图。",
+        "热红外影像中，冰间水道在较冷的积雪海冰背景上呈暖色条带，可与可见光影像对照辨认。"
+      ],
+      "limitations": [
+        "表面温度不等于冰内卤水温度，也不反映微生物的直接测量结果。各架次覆盖范围和天气条件不同。"
+      ],
+      "cite_for": [
+        "可为解释海冰采样点间的空间差异提供物理背景。"
+      ],
+      "do_not_overcite": [
+        "表面温度不等于冰内卤水温度，也不反映微生物的直接测量结果。各架次覆盖范围和天气条件不同。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "0004dd2b5953e059"
+    },
+    "src:fl-barentsburg-river-soil-methane": {
+      "title": "斯瓦尔巴群岛土壤微生物和甲烷释放对短期野外增温的响应",
+      "study_type": "北极河岸土壤短期增温实验",
+      "study_profile": {
+        "spatial_scope": "巴伦支堡附近冰川融水河的上游（GR）与河口（GR-0）土壤。",
+        "temporal_scope": "2018 年 7—8 月，连续观测 13 天。",
+        "sample_design": "比较两地土壤在不同温度处理下的细菌群落组成、产甲烷微生物标记基因拷贝数及气体浓度。",
+        "measured_or_derived": [
+          "分站点比较甲烷浓度时间序列。",
+          "16S 群落谱对比。"
+        ]
+      },
+      "key_findings": [
+        "河口土壤的甲烷浓度比上游低约一个数量级，且实验期间变化很小。",
+        "短期观测中，作者未发现细菌群落组成随增温出现明显变化。"
+      ],
+      "limitations": [
+        "封闭样品的气体浓度不等于向大气释放的通量，也不能用于预测长期增温效应。"
+      ],
+      "cite_for": [
+        "可用于对比不同地点土壤在数天内的甲烷积累差异。"
+      ],
+      "do_not_overcite": [
+        "封闭样品的气体浓度不等于向大气释放的通量，也不能用于预测长期增温效应。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "23f87b65763ef5ea"
+    },
+    "src:fl-araon-ross-zooplankton-barcodes": {
+      "title": "双平台宏条形码技术在罗斯海中大型浮游动物分类中的应用",
+      "study_type": "浮游动物条形码跨平台比较",
+      "study_profile": {
+        "spatial_scope": "Araon 号两次航次在罗斯海自 200 米深处垂直拖网至表层采集的混合样品。",
+        "temporal_scope": "ANA08C 航次为 2018 年 2 月 26 日至 3 月 1 日，ANA09B 航次为 2019 年 1 月 16—21 日。",
+        "sample_design": "比较 PacBio 常规条形码与 MiSeq 短条形码对中大型浮游动物的鉴定结果。",
+        "measured_or_derived": [
+          "分别按两种流程的总序列数计算比例。",
+          "单一方法特有的检出记录。"
+        ]
+      },
+      "key_findings": [
+        "两种分析共有的 17 个属分别占常规条形码和短条形码序列的 99.28% 与 82.14%。",
+        "有 8 个节肢动物属仅由短条形码分析检出，包括 Calanus 和 Rhincalanus。"
+      ],
+      "limitations": [
+        "片段长度、引物和测序平台同时变化，且两种方法都不能直接给出个体丰度。"
+      ],
+      "cite_for": [
+        "可说明主要属的检出结果相似，但部分属的检出仍依赖方法。"
+      ],
+      "do_not_overcite": [
+        "片段长度、引物和测序平台同时变化，且两种方法都不能直接给出个体丰度。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a9216a42800abd2b"
+    },
+    "src:fl-keldysh-laptev-slope-bacteria": {
+      "title": "拉普捷夫海外陆架与陆坡异养浮游细菌及同步环境观测数据",
+      "study_type": "水文及浮游细菌观测数据报告",
+      "study_profile": {
+        "spatial_scope": "拉普捷夫海和维利基茨基海峡三条断面，共 19 个站位、105 份水样。",
+        "temporal_scope": "“凯尔迪什院士”号第 72 航次，2018 年 8 月 26 日至 9 月 4 日。",
+        "sample_design": "结合流式细胞计数、颗粒附着细菌比例、水团特征和颗粒有机碳数据。",
+        "measured_or_derived": [
+          "分层流式细胞计数。",
+          "环境和细菌指标的主成分分析。"
+        ]
+      },
+      "key_findings": [
+        "维利基茨基海峡的细菌丰度在上层 25 米最高，近底层不超过 2 × 10⁵ 个细胞/毫升。",
+        "细菌总丰度与深度和盐度呈负相关，而颗粒附着细菌的比例沿这些梯度呈上升趋势。"
+      ],
+      "limitations": [
+        "断面数据反映细菌数量及其环境关联，不能确定物种组成或碳输出速率。"
+      ],
+      "cite_for": [
+        "可作为北极夏末陆架至陆坡浮游细菌丰度的参照。"
+      ],
+      "do_not_overcite": [
+        "断面数据反映细菌数量及其环境关联，不能确定物种组成或碳输出速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "5e17cd97d59eb95e"
+    },
+    "src:fl-eidembreen-lagoon-plankton-edna": {
+      "title": "斯瓦尔巴新生冰缘潟湖的环境 DNA、浮游细菌及浮游动植物数据集",
+      "study_type": "潟湖多方法基线调查",
+      "study_profile": {
+        "spatial_scope": "斯匹次卑尔根岛西部 Eidembukta 湾附近，Eidembreen 冰川退缩形成的潟湖内共设 26 个站点。",
+        "temporal_scope": "2022 年和 2023 年 8 月。",
+        "sample_design": "比较环境 DNA、流式细胞术、显微计数和网采的覆盖范围，涉及盐跃层上下水体。",
+        "measured_or_derived": [
+          "各方法的采样年份与站点清单。",
+          "浮游动物采样清单。"
+        ]
+      },
+      "key_findings": [
+        "环境 DNA 调查覆盖 2022 年的 8 个站点；细菌计数来自 2023 年的 14 个站点，两者不能作同年对比。",
+        "浮游动物调查在 25 个站点采集 33 份样品。较深站点将表层淡水和盐跃层下的咸水分开采集。"
+      ],
+      "limitations": [
+        "各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。"
+      ],
+      "cite_for": [
+        "可用于比较受冰川影响的水层与咸水层，并确定哪些观测可以配对。"
+      ],
+      "do_not_overcite": [
+        "各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ccf43d48b5883d60"
+    },
+    "src:fl-svalbard-iceland-biocrust-overlap": {
+      "title": "冰岛和斯瓦尔巴群岛生物土壤结皮中的微生物群落差异",
+      "study_type": "跨地区生物土壤结皮调查",
+      "study_profile": {
+        "spatial_scope": "新奥尔松、朗伊尔城和斯瓦尔巴南部，以亚北极的冰岛样地作对比。",
+        "temporal_scope": "斯瓦尔巴群岛样品采于 2021 年 7—8 月。",
+        "sample_design": "结合光合生物显微计数，比较各地细菌和真核生物标记序列变体。",
+        "measured_or_derived": [
+          "四地扩增子序列变体集合的交集。",
+          "分别统计序列占比和变体丰富度。"
+        ]
+      },
+      "key_findings": [
+        "仅有 8% 的细菌序列变体和 10% 的真核生物序列变体在四个地区均有检出。",
+        "绿色植物类群占 18S 序列的 50.1%，但根足类群（Rhizaria）序列变体更多（1,787 个，前者为 652 个）。"
+      ],
+      "limitations": [
+        "各地采样强度及结皮发育程度不同，共有标记不足以证明当前存在扩散。"
+      ],
+      "cite_for": [
+        "可评估不同地区的结皮群落共有多少序列变体。"
+      ],
+      "do_not_overcite": [
+        "各地采样强度及结皮发育程度不同，共有标记不足以证明当前存在扩散。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e91e3c216fdb9297"
+    },
+    "src:fl-north-water-arctic-algal-comparison": {
+      "title": "北极海洋微藻的趋同进化与水平基因转移",
+      "study_type": "藻类比较基因组学与海洋调查数据再分析",
+      "study_profile": {
+        "spatial_scope": "来自巴芬湾北部北水冰间湖的四株北极微藻，与其他藻类基因组、转录组和 Tara Oceans 数据比较。",
+        "temporal_scope": "藻株最初采集于 1998 年 6 月。海洋调查为独立数据集。",
+        "sample_design": "比较近缘谱系，将核糖体标记与海洋调查数据匹配，并分别比较基因组和转录组的蛋白质结构域相似性。",
+        "measured_or_derived": [
+          "蛋白质家族组成的 Bray–Curtis 相似度。",
+          "按粒级与站位比对核糖体序列类型。"
+        ]
+      },
+      "key_findings": [
+        "北极藻类基因组之间的蛋白质结构域平均相似度高于北极与其他非极地藻类之间的相似度（0.663 和 0.541）。转录组比较方向一致。",
+        "Tara Oceans 在少数北极以外的近岸站也检出匹配 Baffinella CCMP2293 和海金藻 CCMP2097 的标记，在这些站位仅见于未分级样品。"
+      ],
+      "limitations": [
+        "标记匹配不能证明藻株相同或分布局限，共有结构域本身也不能证实适应性。"
+      ],
+      "cite_for": [
+        "可用于比较北极微藻的进化特征，并参考独立调查中的分布记录。"
+      ],
+      "do_not_overcite": [
+        "标记匹配不能证明藻株相同或分布局限，共有结构域本身也不能证实适应性。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "460c572b55941958"
+    },
+    "src:fl-makarov-strait-ice-free-benthos": {
+      "title": "海冰减少与巴伦支海东北部马卡罗夫海峡底栖群落的关系",
+      "study_type": "沿海冰覆盖梯度开展的陆架底栖调查",
+      "study_profile": {
+        "spatial_scope": "巴伦支海东北部圣安娜海槽及东北海槽的 9 个站位，水深 186—507 米。",
+        "temporal_scope": "Dalnie Zelentsy 号，2019 年 10 月 30 日至 11 月 7 日。",
+        "sample_design": "每站采集三份抓斗样品，结合无冰期长度和有机质供应等环境指标进行分析。",
+        "measured_or_derived": [
+          "各站底栖生物分类清单。",
+          "分别进行冗余分析与前向筛选。"
+        ]
+      },
+      "key_findings": [
+        "27 份抓斗样品共鉴定出 12 个门的 201 个底栖类群，其中多毛类和甲壳类物种最丰富。",
+        "多样性的环境模型达到显著水平（p = .045），生物量模型则未达到（p = .550）。有机质垂向通量是解释多样性差异的主要变量之一。"
+      ],
+      "limitations": [
+        "单次航次的空间对比不能确定时间趋势或海冰减少的独立效应。"
+      ],
+      "cite_for": [
+        "可区分底栖多样性与生物量对环境梯度的不同响应。"
+      ],
+      "do_not_overcite": [
+        "单次航次的空间对比不能确定时间趋势或海冰减少的独立效应。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2313fb51ae1f152a"
+    },
+    "src:fl-kexue-scs-bathyacmaea-mitogenome": {
+      "title": "南海深海笠贝 Bathyacmaea lactea 的线粒体全基因组及系统发育分析",
+      "study_type": "线粒体基因组及系统发育研究",
+      "study_profile": {
+        "spatial_scope": "“科学”号搭载的遥控潜水器在南海水深 1,168 米的冷泉采集的一只笠贝。",
+        "temporal_scope": "单个标本，凭证编号 BL201810。采样段落未注明采集日期。",
+        "sample_design": "利用组织 DNA 组装线粒体基因组，比较腹足类的 13 个蛋白质编码基因。",
+        "measured_or_derived": [
+          "线粒体序列 MW309841 的注释结果。",
+          "基于线粒体蛋白构建的最大似然树。"
+        ]
+      },
+      "key_findings": [
+        "线粒体基因组组装长度为 18,446 bp，含 13 个蛋白质编码基因、2 个 rRNA 基因和 22 个 tRNA 基因。",
+        "线粒体系统树将 B. lactea 与 B. nipponica 聚为一支。"
+      ],
+      "limitations": [
+        "单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。"
+      ],
+      "cite_for": [
+        "可作为冷泉动物的遗传学参照，与宿主相关微生物证据分开使用。"
+      ],
+      "do_not_overcite": [
+        "单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c723e0fd6aa1251d"
+    },
+    "src:fl-mosaic-snowpit-network": {
+      "title": "MOSAiC 考察期间北冰洋中部海冰积雪数据库",
+      "study_type": "随冰漂流的积雪观测数据集",
+      "study_profile": {
+        "spatial_scope": "北冰洋中部 MOSAiC 三个中央观测站的海冰表面积雪。",
+        "temporal_scope": "整个考察期间的记录从 2019 年 10 月 25 日至 2020 年 9 月 30 日，前两个观测站的分布图对应不同时段。",
+        "sample_design": "在相邻雪坑重复测量，同时沿断面覆盖不同冰型和微地形，并交叉核对两种方法测得的雪水当量。",
+        "measured_or_derived": [
+          "核对积雪性质时间序列图中的观测指标。",
+          "分布图对应的日期区间，不代表连续无缺测的观测期。"
+        ]
+      },
+      "key_findings": [
+        "汇总序列涵盖三个观测站的温度、密度、雪水当量、盐度和水体 δ¹⁸O 记录。",
+        "更正后，CO1 站点图覆盖 2019 年 10 月 25 日至 2020 年 5 月 15 日，CO2 覆盖 2020 年 6 月 13 日至 7 月 30 日。"
+      ],
+      "limitations": [
+        "海冰变形导致部分记录中断。与其他样品关联前应核对日期及观测站编号，合并序列不代表单一固定站点。"
+      ],
+      "cite_for": [
+        "可为 MOSAiC 漂流考察期间的海冰研究提供理化环境背景。"
+      ],
+      "do_not_overcite": [
+        "海冰变形导致部分记录中断。与其他样品关联前应核对日期及观测站编号，合并序列不代表单一固定站点。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "700ac968b74ee439"
     }
   },
   "claims": {
@@ -28468,12 +28972,12 @@
       "_source_hash": "0ccf2919f95e03c6"
     },
     "claim:scs-iocasia-carbohydrate-fermentation": {
-      "statement": "NS-1 利用多种受测碳水化合物，产生氢及有机发酵产物，可作为冷泉多糖加工的可培养模型。",
-      "scope": "南海深海冷泉来源 Iocasia fonsfrigidae NS-1。",
+      "statement": "研究在 NS-1 的实验室发酵产物中检出乙酸、乙醇、丁酸、氢气和二氧化碳。",
+      "scope": "菌株 Iocasia fonsfrigidae NS-1 分离自南海水深约 1,143 米冷泉的海床下 7—19 厘米沉积物。",
       "evidence_basis": "结合分离株分类、多糖生长实验、发酵产物测量及转录分析。",
-      "locator": "摘要：研究设计与主要结果。",
+      "locator": "方法中的分离株来源与沉积物描述；结果中的厌氧代谢一节及图 4；数据可用性声明。",
       "confidence_note": "分离株产物不能证明其他伙伴的利用或该菌对天然冷泉碳周转的贡献。",
-      "_source_hash": "c7d0d27dba6435dc"
+      "_source_hash": "d54b1391320bf378"
     },
     "claim:scs-psychrosphaera-ytuae": {
       "statement": "所提出的 Psychrosphaera ytuae 在受测条件下可于 4–40°C 生长，染色体约 3.33 Mb。",
@@ -29252,12 +29756,12 @@
       "_source_hash": "b64061786dab181e"
     },
     "claim:gcs-scotian-hydrocarbon-depth": {
-      "statement": "烃相关种群及代谢组成随深度改变，包括硫酸盐贫化层位。",
-      "scope": "斯科舍盆地新表征冷泉，从近表层至硫酸盐贫化沉积物。",
-      "evidence_basis": "跨沉积物深度联合地球物理、化学、宏基因组与代谢物分析。",
-      "locator": "摘要：研究设计与主要发现。",
+      "statement": "在海床下 60 厘米处，宏基因组 16S 片段推定的古菌群落中 ANME-1 占 97%。该层的香农多样性最低（3.60），古菌标记基因密度最高。",
+      "scope": "加拿大东部斯科舍陆坡，水深 2,306 米处的一根 3.44 米活塞柱样。",
+      "evidence_basis": "按深度比较宏基因组重构的标记序列、16S 扩增子、定量 PCR、硫酸盐及烃类数据。",
+      "locator": "方法中的采样与地球化学表征；结果中的群落深度分层，表 2 及图 2a—c。",
       "confidence_note": "深度共分布与代谢预测本身不能确定替代电子受体或其现场速率。",
-      "_source_hash": "e839c71dff6d7889"
+      "_source_hash": "5bf44cd46d34ead4"
     },
     "claim:gcs-gom-petroleum-genomes": {
       "statement": "多样未培养谱系编码厌氧烃、乙酸与氢代谢，符合石油供给群落网络。",
@@ -29268,12 +29772,12 @@
       "_source_hash": "888cd582016e1042"
     },
     "claim:gcs-gom-seep-background-nitrogen": {
-      "statement": "冷泉沉积物偏向 ANME／SRB 及固氮基因，参照沉积物具有较强厌氧氨氧化相关基因组信号。",
-      "scope": "墨西哥湾五处冷泉与两处参照站，沉积物深度 10–15 cm。",
-      "evidence_basis": "跨冷泉与参照沉积物比较基因分类剖面及 49 个重建基因组。",
-      "locator": "摘要：研究设计与主要发现。",
+      "statement": "冷泉沉积物的 nifH 序列占比高于对照沉积物（p = .0033），而厌氧氨氧化标记 hzo 在对照站更突出。",
+      "scope": "墨西哥湾两处冷泉区及其边缘的 7 根柱样，均取自海床下 10—15 厘米。",
+      "evidence_basis": "从未组装序列比较功能标记。基因组重建使用 4 根冷泉柱样和 2 根对照柱样，排除过渡点 D24，共获得 49 个基因组。",
+      "locator": "采样与站点表征，宏基因组组装与分箱；结果中的功能基因比例及图 4b、4c。",
       "confidence_note": "基因富集未测定固氮或厌氧氨氧化速率，也不能确定差异仅由渗漏造成。",
-      "_source_hash": "0c9882bfd3dbe4cb"
+      "_source_hash": "cfceabea419e8bff"
     },
     "claim:gcs-gom-aom-transcripts": {
       "statement": "ANME-1 与 ANME-2 在不同冷泉流体中占优，尽管两者均表达甲烷代谢，硫相关转录模式不同。",
@@ -29484,12 +29988,12 @@
       "_source_hash": "3cfdedaab64d3876"
     },
     "claim:gcs-leirdjupet-seep-history": {
-      "statement": "气体为来自下伏中生界地层的微生物–热成因混合物；排放被重建为 14.5 cal ka BP 之后，碳酸盐与大西洋水流入和均衡反弹期间的水合物失稳相关。",
+      "statement": "1136MC、1143GC、1174GC 三根柱样中硫酸盐分别在 34、110、35 厘米处接近零。作者推断甲烷释放开始于距今 1.45 万校正年之后。",
       "scope": "西南巴伦支海 Leirdjupet 断裂带活跃渗漏，水深 295–353 m。",
-      "evidence_basis": "分析烃类气体、沉积物化学和甲烷来源自生碳酸盐。",
-      "locator": "Crossref 摘要：混合气体与 14.5 cal ka BP 之后的排放。",
+      "evidence_basis": "3 根重力柱样及 5 组多管取样。更正后的方法明确使用 Rhizon 取孔隙水、离子色谱测硫酸盐；依据沉积地层对比和放射性碳年龄控制点建立年代框架。",
+      "locator": "更正后的方法中孔隙水与顶空气体分析；结果中孔隙水硫酸盐一节及结论。勘误 10.1038/s41598-024-57482-4 同时更正了图 4a、4c。",
       "confidence_note": "起始时间与触发机制针对该断裂带，不是西南巴伦支海的现今排放速率。",
-      "_source_hash": "2d1c99e87e9106c9"
+      "_source_hash": "156adfd96cd2d4dd"
     },
     "claim:gcs-hydrate-archaeal-methanotrophy": {
       "statement": "古菌脂质的碳-13 贫化程度表明甲烷是碳源；占优的新古菌群与已知产甲烷菌不同，位于甲烷微菌目和甲烷八叠球菌目附近。",
@@ -37266,6 +37770,294 @@
       "locator": "摘要与结果：信号传递。",
       "confidence_note": "该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。",
       "_source_hash": "ac27705495d89769"
+    },
+    "claim:fl-hausgarten-micromonas-sinking-particles-green-fraction": {
+      "statement": "在 6 份测序的捕集样品中，绿藻平均占质体序列的 11.2%。其中 83.6% 属于 Micromonas，以 M. polaris 为主。",
+      "scope": "弗拉姆海峡上层 100 米水体及 HAUSGARTEN 观测站 HG-IV 的沉降颗粒，包括近底着陆器收集的样品。",
+      "evidence_basis": "分别以全部质体序列和绿藻序列为分母。",
+      "locator": "结果，图 2a、2c 及捕集样品对比段落。",
+      "confidence_note": "标记基因通量不能直接表示碳质量、活细胞数或颗粒下沉途径。",
+      "_source_hash": "876b4776eb3856d3"
+    },
+    "claim:fl-hausgarten-micromonas-sinking-particles-deep-peak": {
+      "statement": "在 2,495 米深处，Micromonas 标记基因通量于 7 月下半月达到峰值，为 451,764 ± 20,732 拷贝·米⁻²·天⁻¹。",
+      "scope": "弗拉姆海峡上层 100 米水体及 HAUSGARTEN 观测站 HG-IV 的沉降颗粒，包括近底着陆器收集的样品。",
+      "evidence_basis": "对不同时段的捕集物进行定量 PCR 分析。",
+      "locator": "方法 2.5 节；结果，图 3c 中的 Unten 捕集器。",
+      "confidence_note": "标记基因通量不能直接表示碳质量、活细胞数或颗粒下沉途径。",
+      "_source_hash": "99d4833f7e6afd0f"
+    },
+    "claim:fl-boulder-clay-brine-turnover-bcr-contrast": {
+      "statement": "BCR 盐度最低（56.84 psu，另两处均高于 70 psu），细菌香农多样性最高（H′ > 4）。",
+      "scope": "B2、BCR、BCM 三处钻孔位于博尔德克莱冰川附近，相距不足 300 米，所穿过的冰层或冰碛层不同。",
+      "evidence_basis": "钻孔原位盐度与样品内多样性。",
+      "locator": "结果 3.1、3.3 节及图 4。",
+      "confidence_note": "仅有三处卤水，各点内部的重复样品不足以区分盐度、地质条件、水流路径和取样深度的影响。",
+      "_source_hash": "4a577e191d1c27ba"
+    },
+    "claim:fl-boulder-clay-brine-turnover-fungal-overlap": {
+      "statement": "BCM 与 BCR 的真菌 OTU 相似度为 0.42，二者分别与 B2 比较时均为 0.07。",
+      "scope": "B2、BCR、BCM 三处钻孔位于博尔德克莱冰川附近，相距不足 300 米，所穿过的冰层或冰碛层不同。",
+      "evidence_basis": "两两比较的 Jaccard 相似系数。",
+      "locator": "结果 3.3 节，图 5 后关于真菌群落重叠的段落。",
+      "confidence_note": "仅有三处卤水，各点内部的重复样品不足以区分盐度、地质条件、水流路径和取样深度的影响。",
+      "_source_hash": "3cf5067a481738aa"
+    },
+    "claim:fl-nordenskioldbreen-soil-chronosequences-normalization": {
+      "statement": "最年轻的两个样点中，单位土壤总酶活性北侧为 31、南侧为 359 nmol·h⁻¹·g⁻¹。按微生物生物量归一化后，差异很小。",
+      "scope": "斯匹次卑尔根岛诺登舍尔德冰川前缘，北侧为硅酸盐基质，南侧为碳酸盐与硅酸盐混合基质。",
+      "evidence_basis": "分别按土壤质量和微生物生物量折算酶活性。",
+      "locator": "结果，表 1 及 N1 与 S1 的对比段落。",
+      "confidence_note": "该年代序列以空间代替时间；按分类推断的功能群不能代表实际代谢速率。",
+      "_source_hash": "f6c49600f3adbd2c"
+    },
+    "claim:fl-nordenskioldbreen-soil-chronosequences-functional-overlap": {
+      "statement": "演替初期，两侧细菌群落的分类组成差异比推断的功能群差异更明显。",
+      "scope": "斯匹次卑尔根岛诺登舍尔德冰川前缘，北侧为硅酸盐基质，南侧为碳酸盐与硅酸盐混合基质。",
+      "evidence_basis": "比较分类组成与 FAPROTAX 功能注释的排序结果。",
+      "locator": "微生物群落组成与功能一节，图 7A、7B。",
+      "confidence_note": "该年代序列以空间代替时间；按分类推断的功能群不能代表实际代谢速率。",
+      "_source_hash": "4f1f3c05ebc7e488"
+    },
+    "claim:fl-araon-ross-sea-eukaryotic-plankton-assignment": {
+      "statement": "71,582 个 OTU 中，76.45% 可鉴定到门，只有 13.05% 可鉴定到种。",
+      "scope": "罗斯海 16 个站位，每站采集三个深度，共 48 份海水样品。",
+      "evidence_basis": "以 OTU 数而非序列条数为分母计算注释率。",
+      "locator": "结果中采样与测序结果一节，表 S3 的正文概述。",
+      "confidence_note": "操作分类单元（OTU）不等于物种。序列数受参考数据库覆盖度和标记基因拷贝数影响。",
+      "_source_hash": "258c3b6c2fa58936"
+    },
+    "claim:fl-araon-ross-sea-eukaryotic-plankton-depth": {
+      "statement": "纤毛虫序列数在表层最高，而文中归为 Protalveolata 的序列数在 1,000 米以下最高。",
+      "scope": "罗斯海 16 个站位，每站采集三个深度，共 48 份海水样品。",
+      "evidence_basis": "按水深分组的标记序列数。",
+      "locator": "罗斯海浮游动物多样性一节，图 6。",
+      "confidence_note": "操作分类单元（OTU）不等于物种。序列数受参考数据库覆盖度和标记基因拷贝数影响。",
+      "_source_hash": "f9a183b5a7c21cbd"
+    },
+    "claim:fl-terra-nova-natural-simulated-ice-matrix": {
+      "statement": "上层冰卤水、下层冰卤水和片状冰间隙水中叶绿体序列占比分别为 14.13%、44.87% 和 65.74%。",
+      "scope": "新星湾相邻两根浮冰冰芯、片状冰间隙水和冰下海水，另有模拟固定冰的六个层位。",
+      "evidence_basis": "各介质中叶绿体序列占全部标记序列的比例。",
+      "locator": "结果 3.3 节首段及图 3、4。",
+      "confidence_note": "现场卤水按冰层合并。模拟冰芯并非冬季野外样品，叶绿体序列比例也不代表生物量。",
+      "_source_hash": "6ae571aaba268a83"
+    },
+    "claim:fl-terra-nova-natural-simulated-ice-simulation": {
+      "statement": "模拟固定冰中检出的原核生物序列变体少于现场样品。",
+      "scope": "新星湾相邻两根浮冰冰芯、片状冰间隙水和冰下海水，另有模拟固定冰的六个层位。",
+      "evidence_basis": "比较天然样品和模拟冰的实测序列丰富度。",
+      "locator": "结果 3.2 节，表 2 后的丰富度比较。",
+      "confidence_note": "现场卤水按冰层合并。模拟冰芯并非冬季野外样品，叶绿体序列比例也不代表生物量。",
+      "_source_hash": "d7dd76e9c99a03cd"
+    },
+    "claim:fl-ny-alesund-glacier-to-fjord-gradient": {
+      "statement": "从冰川到近岸，水温由 −1 °C 升至 7 °C，盐度由 0 升至 38。",
+      "scope": "从 Midre Lovénbreen 冰川到孔斯峡湾的 12 个水体站点及径流沿线土壤。",
+      "evidence_basis": "径流沿线水文测量。",
+      "locator": "结果 3.1 节及表 1。",
+      "confidence_note": "7 月仅采样两天，无法判断群落是否跨季节持续存在，也难以区分盐度和沿程距离的影响。",
+      "_source_hash": "7201364904e7787e"
+    },
+    "claim:fl-ny-alesund-glacier-to-fjord-turnover": {
+      "statement": "无论原核还是真核标记，土壤样品之间的群落相似度均高于水样之间。",
+      "scope": "从 Midre Lovénbreen 冰川到孔斯峡湾的 12 个水体站点及径流沿线土壤。",
+      "evidence_basis": "按操作分类单元进行样品聚类。",
+      "locator": "结果 3.2 节及图 3a、3b。",
+      "confidence_note": "7 月仅采样两天，无法判断群落是否跨季节持续存在，也难以区分盐度和沿程距离的影响。",
+      "_source_hash": "d3bfc6736176513f"
+    },
+    "claim:fl-italica-ross-sea-plankton-gradients-geography": {
+      "statement": "除 ST43 站外，细菌群落排序可区分近岸与外海站位。",
+      "scope": "新星湾及罗斯海外海。在叶绿素最大值层取样，表层叶绿素分布均匀时在约 20 米处取样。",
+      "evidence_basis": "基于丰度加权 Jaccard 距离的排序。",
+      "locator": "结果中细菌 β 多样性部分，图 6。",
+      "confidence_note": "解释变量间存在共线性，不能将群落变化归因于单一浮游植物类群或营养盐比值。",
+      "_source_hash": "e0ee36a4563a75d2"
+    },
+    "claim:fl-italica-ross-sea-plankton-gradients-covariates": {
+      "statement": "经度和定鞭藻相对丰度与细菌排序第一轴相关（R² 分别为 0.86 和 0.72），氮磷比与第二轴相关（R² = 0.73）。",
+      "scope": "新星湾及罗斯海外海。在叶绿素最大值层取样，表层叶绿素分布均匀时在约 20 米处取样。",
+      "evidence_basis": "各排序轴的拟合关系，并非对群落总变异的解释率。",
+      "locator": "结果，图 6 和表 5；共线性见图 7。",
+      "confidence_note": "解释变量间存在共线性，不能将群落变化归因于单一浮游植物类群或营养盐比值。",
+      "_source_hash": "4cdeb80a45481178"
+    },
+    "claim:fl-odontaster-validus-antarctic-sites-core": {
+      "statement": "鉴定出的 156 个细菌科中，仅红杆菌科在全部受检海星中出现。",
+      "scope": "潜水员在欺骗岛福斯特港湾和新星湾四个站点的 25 米水深处共采集 28 只海星。",
+      "evidence_basis": "按宿主个体统计检出情况。",
+      "locator": "结果中列出 156 个细菌科的分类组成段落。",
+      "confidence_note": "共有的科不代表菌株相同或存在已证实的共生关系。组织切片涵盖多个宿主部位。",
+      "_source_hash": "2a29482a294e83c1"
+    },
+    "claim:fl-odontaster-validus-antarctic-sites-sediment": {
+      "statement": "罗斯海站点的宿主与沉积物样品中，细菌群落组成不同，但序列变体丰富度未见显著差异。",
+      "scope": "潜水员在欺骗岛福斯特港湾和新星湾四个站点的 25 米水深处共采集 28 只海星。",
+      "evidence_basis": "比较样品内丰富度与样品间差异。",
+      "locator": "结果 3.4 节首段，丰富度和 β 多样性的比较。",
+      "confidence_note": "共有的科不代表菌株相同或存在已证实的共生关系。组织切片涵盖多个宿主部位。",
+      "_source_hash": "67e34bb2847175e6"
+    },
+    "claim:fl-mosaic-winter-infrared-leads-coverage": {
+      "statement": "研究使用超过 15 万张热红外影像，以 1 米分辨率绘制各架次的表面温度分布图。",
+      "scope": "MOSAiC 前三个航段中，随冰漂流的“极星”号周围的北冰洋中部海冰。",
+      "evidence_basis": "影像总量与网格化数据产品。",
+      "locator": "背景与概述；方法中的直升机航测一节。",
+      "confidence_note": "表面温度不等于冰内卤水温度，也不反映微生物的直接测量结果。各架次覆盖范围和天气条件不同。",
+      "_source_hash": "ba020ace16c95f48"
+    },
+    "claim:fl-mosaic-winter-infrared-leads-lead": {
+      "statement": "热红外影像中，冰间水道在较冷的积雪海冰背景上呈暖色条带，可与可见光影像对照辨认。",
+      "scope": "MOSAiC 前三个航段中，随冰漂流的“极星”号周围的北冰洋中部海冰。",
+      "evidence_basis": "同步热红外与可见光观测。",
+      "locator": "技术验证，图 7c、7d。",
+      "confidence_note": "表面温度不等于冰内卤水温度，也不反映微生物的直接测量结果。各架次覆盖范围和天气条件不同。",
+      "_source_hash": "d94629e502a349a0"
+    },
+    "claim:fl-barentsburg-river-soil-methane-methane": {
+      "statement": "河口土壤的甲烷浓度比上游低约一个数量级，且实验期间变化很小。",
+      "scope": "巴伦支堡附近冰川融水河的上游（GR）与河口（GR-0）土壤。",
+      "evidence_basis": "分站点比较甲烷浓度时间序列。",
+      "locator": "结果，图 4C、4D 及对应正文。",
+      "confidence_note": "封闭样品的气体浓度不等于向大气释放的通量，也不能用于预测长期增温效应。",
+      "_source_hash": "25140d756f49865c"
+    },
+    "claim:fl-barentsburg-river-soil-methane-composition": {
+      "statement": "短期观测中，作者未发现细菌群落组成随增温出现明显变化。",
+      "scope": "巴伦支堡附近冰川融水河的上游（GR）与河口（GR-0）土壤。",
+      "evidence_basis": "16S 群落谱对比。",
+      "locator": "图 3 及讨论 4.1 节。",
+      "confidence_note": "封闭样品的气体浓度不等于向大气释放的通量，也不能用于预测长期增温效应。",
+      "_source_hash": "0edaf77518a1b1e0"
+    },
+    "claim:fl-araon-ross-zooplankton-barcodes-shared": {
+      "statement": "两种分析共有的 17 个属分别占常规条形码和短条形码序列的 99.28% 与 82.14%。",
+      "scope": "Araon 号两次航次在罗斯海自 200 米深处垂直拖网至表层采集的混合样品。",
+      "evidence_basis": "分别按两种流程的总序列数计算比例。",
+      "locator": "结果 3.1 节，表 3 及其对比段落。",
+      "confidence_note": "片段长度、引物和测序平台同时变化，且两种方法都不能直接给出个体丰度。",
+      "_source_hash": "a08303da9c2f5739"
+    },
+    "claim:fl-araon-ross-zooplankton-barcodes-detection": {
+      "statement": "有 8 个节肢动物属仅由短条形码分析检出，包括 Calanus 和 Rhincalanus。",
+      "scope": "Araon 号两次航次在罗斯海自 200 米深处垂直拖网至表层采集的混合样品。",
+      "evidence_basis": "单一方法特有的检出记录。",
+      "locator": "结果 3.1 节，表 3 中的节肢动物属。",
+      "confidence_note": "片段长度、引物和测序平台同时变化，且两种方法都不能直接给出个体丰度。",
+      "_source_hash": "53936b473ca27f56"
+    },
+    "claim:fl-keldysh-laptev-slope-bacteria-depth": {
+      "statement": "维利基茨基海峡的细菌丰度在上层 25 米最高，近底层不超过 2 × 10⁵ 个细胞/毫升。",
+      "scope": "拉普捷夫海和维利基茨基海峡三条断面，共 19 个站位、105 份水样。",
+      "evidence_basis": "分层流式细胞计数。",
+      "locator": "数据说明第 2 节，图 3a。",
+      "confidence_note": "断面数据反映细菌数量及其环境关联，不能确定物种组成或碳输出速率。",
+      "_source_hash": "26c1a07b07249054"
+    },
+    "claim:fl-keldysh-laptev-slope-bacteria-association": {
+      "statement": "细菌总丰度与深度和盐度呈负相关，而颗粒附着细菌的比例沿这些梯度呈上升趋势。",
+      "scope": "拉普捷夫海和维利基茨基海峡三条断面，共 19 个站位、105 份水样。",
+      "evidence_basis": "环境和细菌指标的主成分分析。",
+      "locator": "数据说明第 2 节，图 2 及其前文。",
+      "confidence_note": "断面数据反映细菌数量及其环境关联，不能确定物种组成或碳输出速率。",
+      "_source_hash": "7ebae57ae9d2b80a"
+    },
+    "claim:fl-eidembreen-lagoon-plankton-edna-design": {
+      "statement": "环境 DNA 调查覆盖 2022 年的 8 个站点；细菌计数来自 2023 年的 14 个站点，两者不能作同年对比。",
+      "scope": "斯匹次卑尔根岛西部 Eidembukta 湾附近，Eidembreen 冰川退缩形成的潟湖内共设 26 个站点。",
+      "evidence_basis": "各方法的采样年份与站点清单。",
+      "locator": "实验设计 4.1、4.2 节。",
+      "confidence_note": "各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。",
+      "_source_hash": "14d6fc5971da0c72"
+    },
+    "claim:fl-eidembreen-lagoon-plankton-edna-layers": {
+      "statement": "浮游动物调查在 25 个站点采集 33 份样品。较深站点将表层淡水和盐跃层下的咸水分开采集。",
+      "scope": "斯匹次卑尔根岛西部 Eidembukta 湾附近，Eidembreen 冰川退缩形成的潟湖内共设 26 个站点。",
+      "evidence_basis": "浮游动物采样清单。",
+      "locator": "实验设计 4.4 节，浮游动物采样。",
+      "confidence_note": "各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。",
+      "_source_hash": "8d54fa8a7a735f97"
+    },
+    "claim:fl-svalbard-iceland-biocrust-overlap-overlap": {
+      "statement": "仅有 8% 的细菌序列变体和 10% 的真核生物序列变体在四个地区均有检出。",
+      "scope": "新奥尔松、朗伊尔城和斯瓦尔巴南部，以亚北极的冰岛样地作对比。",
+      "evidence_basis": "四地扩增子序列变体集合的交集。",
+      "locator": "结果，图 6 前一段。",
+      "confidence_note": "各地采样强度及结皮发育程度不同，共有标记不足以证明当前存在扩散。",
+      "_source_hash": "f948841de2dcd6e3"
+    },
+    "claim:fl-svalbard-iceland-biocrust-overlap-eukaryotes": {
+      "statement": "绿色植物类群占 18S 序列的 50.1%，但根足类群（Rhizaria）序列变体更多（1,787 个，前者为 652 个）。",
+      "scope": "新奥尔松、朗伊尔城和斯瓦尔巴南部，以亚北极的冰岛样地作对比。",
+      "evidence_basis": "分别统计序列占比和变体丰富度。",
+      "locator": "结果，图 3B 及 18S 数据概述。",
+      "confidence_note": "各地采样强度及结皮发育程度不同，共有标记不足以证明当前存在扩散。",
+      "_source_hash": "177c33ca2e639e10"
+    },
+    "claim:fl-north-water-arctic-algal-comparison-domains": {
+      "statement": "北极藻类基因组之间的蛋白质结构域平均相似度高于北极与其他非极地藻类之间的相似度（0.663 和 0.541）。转录组比较方向一致。",
+      "scope": "来自巴芬湾北部北水冰间湖的四株北极微藻，与其他藻类基因组、转录组和 Tara Oceans 数据比较。",
+      "evidence_basis": "蛋白质家族组成的 Bray–Curtis 相似度。",
+      "locator": "结果中北极藻类 PFAM 趋同分析，图 2。",
+      "confidence_note": "标记匹配不能证明藻株相同或分布局限，共有结构域本身也不能证实适应性。",
+      "_source_hash": "0cfaef7398b256fb"
+    },
+    "claim:fl-north-water-arctic-algal-comparison-distribution": {
+      "statement": "Tara Oceans 在少数北极以外的近岸站也检出匹配 Baffinella CCMP2293 和海金藻 CCMP2097 的标记，在这些站位仅见于未分级样品。",
+      "scope": "来自巴芬湾北部北水冰间湖的四株北极微藻，与其他藻类基因组、转录组和 Tara Oceans 数据比较。",
+      "evidence_basis": "按粒级与站位比对核糖体序列类型。",
+      "locator": "结果中讨论图 S5、S6 的分布段落；方法中 Tara Oceans 数据分析一节。",
+      "confidence_note": "标记匹配不能证明藻株相同或分布局限，共有结构域本身也不能证实适应性。",
+      "_source_hash": "6125c8a53ae280ae"
+    },
+    "claim:fl-makarov-strait-ice-free-benthos-inventory": {
+      "statement": "27 份抓斗样品共鉴定出 12 个门的 201 个底栖类群，其中多毛类和甲壳类物种最丰富。",
+      "scope": "巴伦支海东北部圣安娜海槽及东北海槽的 9 个站位，水深 186—507 米。",
+      "evidence_basis": "各站底栖生物分类清单。",
+      "locator": "结果 3.2 节首段。",
+      "confidence_note": "单次航次的空间对比不能确定时间趋势或海冰减少的独立效应。",
+      "_source_hash": "8ddce6ff71ca9331"
+    },
+    "claim:fl-makarov-strait-ice-free-benthos-responses": {
+      "statement": "多样性的环境模型达到显著水平（p = .045），生物量模型则未达到（p = .550）。有机质垂向通量是解释多样性差异的主要变量之一。",
+      "scope": "巴伦支海东北部圣安娜海槽及东北海槽的 9 个站位，水深 186—507 米。",
+      "evidence_basis": "分别进行冗余分析与前向筛选。",
+      "locator": "结果 3.5 节，图 4b、表 5 和生物量模型段落。",
+      "confidence_note": "单次航次的空间对比不能确定时间趋势或海冰减少的独立效应。",
+      "_source_hash": "1dfa4df682d22f84"
+    },
+    "claim:fl-kexue-scs-bathyacmaea-mitogenome-reference": {
+      "statement": "线粒体基因组组装长度为 18,446 bp，含 13 个蛋白质编码基因、2 个 rRNA 基因和 22 个 tRNA 基因。",
+      "scope": "“科学”号搭载的遥控潜水器在南海水深 1,168 米的冷泉采集的一只笠贝。",
+      "evidence_basis": "线粒体序列 MW309841 的注释结果。",
+      "locator": "正文系统发育分析前的线粒体基因组描述。",
+      "confidence_note": "单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。",
+      "_source_hash": "cdb9f88c027064ec"
+    },
+    "claim:fl-kexue-scs-bathyacmaea-mitogenome-placement": {
+      "statement": "线粒体系统树将 B. lactea 与 B. nipponica 聚为一支。",
+      "scope": "“科学”号搭载的遥控潜水器在南海水深 1,168 米的冷泉采集的一只笠贝。",
+      "evidence_basis": "基于线粒体蛋白构建的最大似然树。",
+      "locator": "图 1 及前文。",
+      "confidence_note": "单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。",
+      "_source_hash": "57b5aa643ce32e0b"
+    },
+    "claim:fl-mosaic-snowpit-network-coverage": {
+      "statement": "汇总序列涵盖三个观测站的温度、密度、雪水当量、盐度和水体 δ¹⁸O 记录。",
+      "scope": "北冰洋中部 MOSAiC 三个中央观测站的海冰表面积雪。",
+      "evidence_basis": "核对积雪性质时间序列图中的观测指标。",
+      "locator": "技术验证，图 8a—g 及图注。",
+      "confidence_note": "海冰变形导致部分记录中断。与其他样品关联前应核对日期及观测站编号，合并序列不代表单一固定站点。",
+      "_source_hash": "56d34604dcde8a21"
+    },
+    "claim:fl-mosaic-snowpit-network-mapping": {
+      "statement": "更正后，CO1 站点图覆盖 2019 年 10 月 25 日至 2020 年 5 月 15 日，CO2 覆盖 2020 年 6 月 13 日至 7 月 30 日。",
+      "scope": "北冰洋中部 MOSAiC 三个中央观测站的海冰表面积雪。",
+      "evidence_basis": "分布图对应的日期区间，不代表连续无缺测的观测期。",
+      "locator": "方法中图 3、4 的修订图注；作者更正 10.1038/s41597-023-02413-7。",
+      "confidence_note": "海冰变形导致部分记录中断。与其他样品关联前应核对日期及观测站编号，合并序列不代表单一固定站点。",
+      "_source_hash": "8e12c1449549b181"
     }
   },
   "concepts": {
@@ -39517,9 +40309,9 @@
       "nav_literature": "Discovery",
       "nav_project": "Project",
       "intro_kicker": "Field guide to polar and deep-sea research",
-      "intro_title_a": "From sea ice",
-      "intro_title_b": "to cold seeps.",
-      "intro_summary": "What lives in the ice, moves with the water, or persists beneath the seafloor? Follow the samples back to the studies and see what the evidence supports.",
+      "intro_title_a": "Polar seas",
+      "intro_title_b": "and cold seeps",
+      "intro_summary": "Studies of polar ecosystems and deep-sea cold seeps, indexed by where and how the researchers collected their samples.",
       "intro_explore": "Browse full-text papers",
       "intro_library": "Open research desk",
       "intro_claims": "Evidence claims",
@@ -39544,7 +40336,7 @@
       "explorer_summary": "Filter the curated corpus, then open a paper to inspect its methods, findings, and citation limits.",
       "jump_seep_library": "Cold-seep library",
       "graph_scroll_hint": "Scroll sideways to see all columns.",
-      "project_title": "Read, cite, and reuse.",
+      "project_title": "Read, cite, and reuse",
       "project_summary": "The evidence, classification rules, and exports live in the same public repository. Discovery records are distinct from checked evidence.",
       "project_read": "Reading guides",
       "project_data": "Data downloads",
@@ -39556,9 +40348,9 @@
       "mark_kind": "Evidence Atlas",
       "header_search": "Search",
       "nav_regions": "Regions",
-      "intro_regions": "Explore by region",
+      "intro_regions": "Browse by region",
       "plate_title": "Habitat cross-section",
-      "plate_schematic": "Different sites · not to scale",
+      "plate_schematic": "A composite of different sites, not to scale.",
       "plate_controls": "Choose a sample habitat",
       "plate_ice": "Sea ice",
       "plate_water": "Water column",
@@ -39570,11 +40362,11 @@
       "plate_study_seafloor": "Sediment cores at Jiaolong F3",
       "plate_unavailable": "No reviewed example is available.",
       "stat_full_text": "Full-text reviewed",
-      "review_stamp": "Latest full-text review · {date}",
+      "review_stamp": "Last reviewed {date}",
       "nav_updates": "Updates",
       "updates_kicker": "Editorial record",
-      "updates_title": "Review releases.",
-      "updates_intro": "See what changed in each batch. Newly curated papers and records upgraded from abstract-only evidence are counted separately.",
+      "updates_title": "Recent reviews",
+      "updates_intro": "Choose a batch to find new papers and earlier entries revisited in full text, or download the references.",
       "updates_release_label": "Review release",
       "updates_kind_label": "Type of review change",
       "updates_meta": "Release {version} · {date}",
@@ -39582,7 +40374,7 @@
       "updates_new": "New profiles",
       "updates_upgraded": "Upgrades",
       "updates_new_tag": "New profile",
-      "updates_upgraded_tag": "Full-text upgrade",
+      "updates_upgraded_tag": "Upgraded to full text",
       "updates_browse_all": "Browse papers",
       "updates_browse": "Browse papers ({count})",
       "updates_export": "Download APA 7",
@@ -39593,7 +40385,7 @@
       "updates_selection": "Review release {version}",
       "updates_status": "Release {version}: {count} papers in {kind}.",
       "coverage_kicker": "Geographic index",
-      "coverage_title": "Where the studies are.",
+      "coverage_title": "Study regions",
       "coverage_summary": "Select a region to browse its papers. A study can appear in more than one region.",
       "register_region": "Research region",
       "register_curated": "Curated",
@@ -39632,7 +40424,7 @@
       "sort_recent_papers": "Newest publication",
       "sort_title_az": "Title A–Z",
       "reviewed_label": "Full-text reviewed",
-      "abstract_label": "Abstract-scoped",
+      "abstract_label": "Abstract only",
       "bibliographic_label": "Bibliographic only",
       "limited_label": "Other review scope",
       "checked_on": "Checked {date}",
@@ -39673,8 +40465,11 @@
       "print_profile": "Print profile",
       "print_comparison": "Print comparison",
       "discovery_kicker": "Literature discovery",
-      "discovery_title": "The discovery index.",
-      "discovery_summary": "Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed."
+      "discovery_title": "Discovery index",
+      "discovery_summary": "Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed.",
+      "intro_search": "Subject, place, author or DOI",
+      "explorer_totals": "The collection contains {count} findings. Open a paper to check the methods, supporting passage and limits on interpretation.",
+      "discovery_totals": "The field index contains {count} records, including papers still awaiting review. Only curated studies contribute findings to the atlas."
     },
     "zh-CN": {
       "site_title": "地球与海洋证据图谱",
@@ -39879,9 +40674,9 @@
       "nav_literature": "检索",
       "nav_project": "项目",
       "intro_kicker": "极地与深海研究图册",
-      "intro_title_a": "从海冰",
-      "intro_title_b": "到冷泉",
-      "intro_summary": "海冰里生活着什么？水中有哪些浮游生物？海床之下又藏着怎样的群落？从采样环境出发，回到原始论文，看看研究发现能支持哪些结论。",
+      "intro_title_a": "极地海洋",
+      "intro_title_b": "与深海冷泉",
+      "intro_summary": "按采样地点和研究方法查阅极地生态系统与深海冷泉文献，了解各项研究的发现及其适用范围。",
       "intro_explore": "浏览已核查全文的论文",
       "intro_library": "打开研究工作台",
       "intro_claims": "证据论断",
@@ -39920,7 +40715,7 @@
       "nav_regions": "区域",
       "intro_regions": "按区域浏览",
       "plate_title": "采样环境剖面",
-      "plate_schematic": "多地综合示意 · 非等比例",
+      "plate_schematic": "多个地点的综合示意，未按比例绘制。",
       "plate_controls": "选择采样环境",
       "plate_ice": "海冰",
       "plate_water": "水体",
@@ -39932,11 +40727,11 @@
       "plate_study_seafloor": "蛟龙冷泉 F3 站的沉积物岩芯",
       "plate_unavailable": "暂无已核查全文的研究案例。",
       "stat_full_text": "已核查全文",
-      "review_stamp": "最近一次全文核查 · {date}",
+      "review_stamp": "最近核查：{date}",
       "nav_updates": "更新",
       "updates_kicker": "文献核查记录",
-      "updates_title": "近期核查发布",
-      "updates_intro": "按批次查看新增文献和核查进展。新建档的论文与从摘要核查提升为全文核查的论文分开统计。",
+      "updates_title": "近期文献核查",
+      "updates_intro": "按批次查阅新增论文和补充核查全文的既有论文，或下载该批次的参考文献。",
       "updates_release_label": "选择发布版本",
       "updates_kind_label": "查看的更新类型",
       "updates_meta": "版本 {version} · {date}",
@@ -39955,7 +40750,7 @@
       "updates_selection": "核查版本 {version}",
       "updates_status": "版本 {version}：{kind}，共 {count} 篇。",
       "coverage_kicker": "地理索引",
-      "coverage_title": "研究分布在哪里？",
+      "coverage_title": "研究区域",
       "coverage_summary": "选择区域，浏览对应的研究。同一篇论文可能涉及多个区域。",
       "register_region": "研究区域",
       "register_curated": "精选论文",
@@ -40036,7 +40831,10 @@
       "print_comparison": "打印对比表",
       "discovery_kicker": "文献检索",
       "discovery_title": "候选文献索引",
-      "discovery_summary": "在独立目录中检索候选文献。收录 DOI 并不代表已核查该论文的全文。"
+      "discovery_summary": "在独立目录中检索候选文献。收录 DOI 并不代表已核查该论文的全文。",
+      "intro_search": "检索主题、地点、作者或 DOI",
+      "explorer_totals": "共收录 {count} 条研究发现。打开论文档案，可查看研究方法、原文出处及结论的适用范围。",
+      "discovery_totals": "领域文献索引共收录 {count} 条记录，其中包括待核查的论文。只有经过核查的精选论文才会为图谱提供研究证据。"
     }
   },
   "labels": {
@@ -40121,6 +40919,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-19T06:07:01.762237+00:00",
+  "generated_at": "2026-12-19T07:46:28.518797+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

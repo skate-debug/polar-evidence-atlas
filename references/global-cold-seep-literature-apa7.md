@@ -20,7 +20,7 @@ Argentino, C., Fallati, L., Petters, S., Bernstein, H. C., Barrenechea Angeles, 
 
 Argentino, C., Mattingsdal, R., Eidvin, T., Ohm, S. E., & Panieri, G. (2025). A constellation of mud volcanoes originated from a buried Arctic mega-slide, southwestern Barents Sea. *Scientific Reports, 15*(1), Article 15161. https://doi.org/10.1038/s41598-025-99578-5
 
-Argentino, C., Waghorn, K. A., Vadakkepuliyambatta, S., Polteau, S., Bünz, S., & Panieri, G. (2021). Dynamic and history of methane seepage in the SW Barents Sea: New insights from Leirdjupet fault complex. *Scientific Reports, 11*(1), Article 4373. https://doi.org/10.1038/s41598-021-83542-0
+Argentino, C., Waghorn, K. A., Vadakkepuliyambatta, S., Polteau, S., Bünz, S., & Panieri, G. (2021). Dynamic and history of methane seepage in the SW Barents Sea: New insights from Leirdjupet Fault Complex. *Scientific Reports, 11*(1), Article 4373. https://doi.org/10.1038/s41598-021-83542-0
 
 Arribas Tiemblo, M., Azua-Bustos, A., Sánchez-España, J., Carrizo, D., Molina, A., Herreros, I., Prieto-Ballesteros, O., Lominchar, M. Á., Ercilla Herrero, Ó., Baca-González, V., Yusta, I., Ilin, A. M., & Gómez, F. (2026). Carbon, nitrogen, and sulfur cycling unveil deep-sea microbial niches in the atacama trench. *Nature Communications, 17*(1), Article 4606. https://doi.org/10.1038/s41467-026-70869-3
 
@@ -966,7 +966,7 @@ Yao, H., Niemann, H., & Panieri, G. (2020). Multi-proxy approach to unravel meth
 
 Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
 
-Yasuhara, M., Sztybor, K., Rasmussen, T. L., Okahashi, H., Sato, R., & Tanaka, H. (2018). Cold-seep ostracods from the western Svalbard margin: Direct palaeo-indicator for methane seepage?. *Journal of Micropalaeontology, 37*(1), 139–148. https://doi.org/10.5194/jm-37-139-2018
+Yasuhara, M., Sztybor, K., Rasmussen, T. L., Okahashi, H., Sato, R., & Tanaka, H. (2018). Cold-seep ostracods from the western Svalbard margin: Direct palaeo-indicator for methane seepage? *Journal of Micropalaeontology, 37*(1), 139–148. https://doi.org/10.5194/jm-37-139-2018
 
 Yin, Z., Zheng, R., Li, L., Xi, S., Luan, Z., Sun, C., & Zhang, X. (2023). In situ Raman quantitative monitoring of methanogenesis: Culture experiments of a deep-sea cold seep methanogenic archaeon. *Frontiers in Microbiology, 14*, Article 1128064. https://doi.org/10.3389/fmicb.2023.1128064
 

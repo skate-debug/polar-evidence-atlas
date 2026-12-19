@@ -544,6 +544,38 @@ UI_ZH.update({
     "discovery_summary": "在独立目录中检索候选文献。收录 DOI 并不代表已核查该论文的全文。",
 })
 
+# The curated catalogue includes several evidence access levels.
+UI_EN.update({
+    "intro_title_a": "Polar seas", "intro_title_b": "and cold seeps",
+    "intro_summary": "Studies of polar ecosystems and deep-sea cold seeps, indexed by where and how the researchers collected their samples.",
+    "intro_search": "Subject, place, author or DOI",
+    "intro_regions": "Browse by region",
+    "review_stamp": "Last reviewed {date}",
+    "updates_title": "Recent reviews",
+    "updates_intro": "Choose a batch to find new papers and earlier entries revisited in full text, or download the references.",
+    "coverage_title": "Study regions",
+    "explorer_totals": "The collection contains {count} findings. Open a paper to check the methods, supporting passage and limits on interpretation.",
+    "discovery_totals": "The field index contains {count} records, including papers still awaiting review. Only curated studies contribute findings to the atlas.",
+    "discovery_title": "Discovery index",
+    "project_title": "Read, cite, and reuse",
+    "abstract_label": "Abstract only",
+    "plate_schematic": "A composite of different sites, not to scale.",
+    "updates_upgraded_tag": "Upgraded to full text",
+})
+UI_ZH.update({
+    "intro_title_a": "极地海洋", "intro_title_b": "与深海冷泉",
+    "intro_summary": "按采样地点和研究方法查阅极地生态系统与深海冷泉文献，了解各项研究的发现及其适用范围。",
+    "intro_search": "检索主题、地点、作者或 DOI",
+    "intro_regions": "按区域浏览",
+    "review_stamp": "最近核查：{date}",
+    "updates_title": "近期文献核查",
+    "updates_intro": "按批次查阅新增论文和补充核查全文的既有论文，或下载该批次的参考文献。",
+    "coverage_title": "研究区域",
+    "explorer_totals": "共收录 {count} 条研究发现。打开论文档案，可查看研究方法、原文出处及结论的适用范围。",
+    "discovery_totals": "领域文献索引共收录 {count} 条记录，其中包括待核查的论文。只有经过核查的精选论文才会为图谱提供研究证据。",
+    "plate_schematic": "多个地点的综合示意，未按比例绘制。",
+})
+
 LABELS_ZH = {
     "domains": {
         "Antarctic prokaryotes": "南极原核生物",

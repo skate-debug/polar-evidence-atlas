@@ -57,7 +57,8 @@ def check_guide(browser, url, captures):
         link = page.locator("#plateStudyLink")
         assert parse_qs(urlparse(link.get_attribute("href")).query)["source"] == ["src:" + slug]
         link.click()
-        page.locator(".paper-nav .review-badge.is-reviewed").wait_for(timeout=10000)
+        page.locator(".paper-heading h2").wait_for(timeout=10000)
+        assert "Full" in page.locator(".paper-nav .paper-access").inner_text()
         page.wait_for_function("""() => {
           const y = document.querySelector('#paperPanel').getBoundingClientRect().top;
           const h = document.querySelector('.site-header').clientHeight;
@@ -89,16 +90,22 @@ def check_guide(browser, url, captures):
     page.locator("[data-index=fieldLibraryPanel]").click()
     assert page.url.endswith("#fieldLibraryPanel") and page.locator("#fieldLibraryPanel").is_visible()
     assert page.locator("#fieldLibraryRows tr").count() and not page.locator("#seepLibraryPanel").is_visible()
-    page.locator("[data-language-choice='zh-CN']").click()
-    assert page.locator("#fieldLibraryPanel").is_visible()
-    for width in (320, 375, 768, 1024, 1440):
-        page.set_viewport_size({"width": width, "height": 900})
-        for selector in (".site-header-inner > *", ".field-plate", "#atlasTitle", ".register-row", ".atlas-metric",
-                         ".desk-modes", ".index-choices", ".panel:not([hidden])"):
-            assert page.locator(selector).evaluate_all(
-                "ns => ns.every(n => {const r=n.getBoundingClientRect();return r.left >= -1 && r.right <= innerWidth+1})"
-            ), (width, selector)
-        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+    for language in ("en", "zh-CN"):
+        page.locator(f"[data-language-choice='{language}']").click()
+        assert page.locator("#fieldLibraryPanel").is_visible()
+        for width in (320, 375, 768, 820, 1024, 1101, 1440):
+            page.set_viewport_size({"width": width, "height": 900})
+            for selector in (".site-header-inner > *", ".field-plate", "#atlasTitle", ".register-row", ".folio-facts button",
+                             ".desk-modes", ".index-choices", ".panel:not([hidden])"):
+                assert page.locator(selector).evaluate_all(
+                    "ns => ns.every(n => {const r=n.getBoundingClientRect();return r.left >= -1 && r.right <= innerWidth+1})"
+                ), (language, width, selector)
+            assert page.locator(".site-header-inner > *").evaluate_all("""ns => {
+                const boxes = ns.map(n => n.getBoundingClientRect()).filter(b => b.width && b.height);
+                return boxes.every((a, i) => boxes.slice(i+1).every(b =>
+                    a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom));
+            }"""), (language, width, "header overlap")
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (language, width)
     page.set_viewport_size({"width": 375, "height": 812})
     choose_theme(page, "dark")
     page.locator(".brand").click()
@@ -118,7 +125,7 @@ def check_guide(browser, url, captures):
     }""", timeout=5000)
     assert not errors, errors
     context.close()
-    print("Field guide passed: keyboard habitat links, review scope, print, regional shares, index routes, translation, themes and five viewport widths.")
+    print("Field guide passed: keyboard habitat links, review scope, print, regional shares, index routes, themes and seven widths in both languages.")
 
 
 def check_review_releases(browser, url, captures):
@@ -131,10 +138,20 @@ def check_review_releases(browser, url, captures):
     page.goto(url + "?lang=en#updates")
     payload = page.evaluate("window.POLAR_KG_DATA.review_releases")
     assert len(payload) >= 2
-    first, prior = payload[:2]
+    first = payload[0]
+    prior = next(release for release in payload[1:] if release["upgraded"])
     assert page.locator("#reviewReleaseSelect").input_value() == first["version"]
     assert list(map(int, page.locator("#reviewReleaseCounts dd").all_inner_texts())) == [len(first["new"]), len(first["upgraded"])]
     assert page.locator("#reviewReleaseList .release-paper").count() >= 1
+    latest_ids = first["new"] + first["upgraded"]
+    latest_dois = page.evaluate("""ids => window.POLAR_KG_DATA.sources
+        .filter(p => ids.includes(p.id)).map(p => p.doi.toLowerCase())""", latest_ids)
+    assert len(set(latest_dois)) == len(latest_ids)
+    with page.expect_download() as info:
+        page.locator("#exportReviewRelease").click()
+    latest_apa = info.value.path().read_text(encoding="utf-8").lower()
+    assert latest_apa.count("https://doi.org/") == len(latest_dois)
+    assert all("https://doi.org/" + doi in latest_apa for doi in latest_dois)
     if captures:
         page.locator("#updates").screenshot(path=captures / "review-releases-en.png")
     page.locator("#reviewReleaseSelect").select_option(prior["version"])
@@ -170,9 +187,9 @@ def check_review_releases(browser, url, captures):
     page.locator("[data-theme-choice=dark]").click()
     page.set_viewport_size({"width": 375, "height": 850})
     page.locator(".site-nav a[href='#updates']").click()
-    assert "近期核查发布" in page.locator("#updatesTitle").inner_text()
+    assert "近期文献核查" in page.locator("#updatesTitle").inner_text()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-    assert page.locator('#reviewReleaseList .release-badge').count() == 3
+    assert page.locator('#reviewReleaseList .release-badge').count() == min(3, len(prior["upgraded"]))
     if captures:
         page.locator("#updates").screenshot(path=captures / "review-releases-zh-dark.png")
     assert not errors, errors
@@ -216,7 +233,7 @@ def check_results_and_discovery(browser, url, captures):
     assert page.locator("#paperPanel").is_visible()
     assert page.locator("#resultsDock [aria-current=true]").get_attribute("data-source-id") == picked
     page.locator("[data-desk-action=overview]").click()
-    page.locator("a.atlas-metric[href='#fieldLibraryPanel']").click()
+    page.locator(".workspace-links [href='#fieldLibraryPanel']").click()
     page.locator("#fieldLibraryRows a[href*='doi.org']").first.wait_for()
     assert discovery_files(requests) == ["discovery-fields.js"], requests
     page.locator("[data-index=seepLibraryPanel]").click()
@@ -243,10 +260,19 @@ def run(browser, url, captures=None):
     page.goto(url, wait_until="domcontentloaded")
     page.locator("#coverageGrid button").first.wait_for()
     assert page.locator("#coverageGrid button").count() == 4
+    page.locator("#folioQuery").fill("10.1111/1462-2920.70211")
+    page.locator("#folioQuery").press("Enter")
+    assert page.locator("#sourceList [data-source-id]").count() == 1
+    assert parse_qs(urlparse(page.url).query)["q"] == ["10.1111/1462-2920.70211"]
+    page.locator("[data-region-link=scs]").click()
+    assert page.locator("#collectionFilter").input_value() == "scs-cold-seeps"
+    assert page.locator("#searchInput").input_value() == ""
+    page.locator("#startCurated").click()
+    assert page.locator("#statSources").inner_text() in page.locator("#sourceCount").inner_text()
     page.locator("#startFullText").click()
-    expected = page.locator("#statReviewed").inner_text()
-    assert expected in page.locator("#sourceCount").inner_text()
-    assert page.locator("#sourceList .review-badge:not(.is-reviewed)").count() == 0
+    assert page.locator("#statReviewed").inner_text() in page.locator("#sourceCount").inner_text()
+    assert page.locator("#fullTextFilter").get_attribute("aria-pressed") == "true"
+    assert page.locator("#sourceList .review-note").count() == 0
     page.locator("[data-more-papers]").click()
     assert page.locator("[data-source-id]").count() > 48
     for i in range(3):

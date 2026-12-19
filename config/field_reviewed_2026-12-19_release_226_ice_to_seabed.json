@@ -1,0 +1,1853 @@
+{
+  "reviewed_at": "2026-12-19",
+  "papers": [
+    {
+      "doi": "10.3390/microorganisms10050961",
+      "bibliographic_overrides": {
+        "author": [
+          {
+            "family": "Bachy",
+            "given": "Charles"
+          },
+          {
+            "family": "Sudek",
+            "given": "Lisa"
+          },
+          {
+            "family": "Choi",
+            "given": "Chang Jae"
+          },
+          {
+            "family": "Eckmann",
+            "given": "Charlotte A."
+          },
+          {
+            "family": "Nöthig",
+            "given": "Eva-Maria"
+          },
+          {
+            "family": "Metfies",
+            "given": "Katja"
+          },
+          {
+            "family": "Worden",
+            "given": "Alexandra Z."
+          }
+        ],
+        "metadata_verification_url": "https://www.mdpi.com/2076-2607/10/5/961",
+        "metadata_verification_basis": "Publisher byline: Chang Jae Choi, Charlotte A. Eckmann and Alexandra Z. Worden retain the additional initials omitted from the DOI metadata."
+      },
+      "slug": "hausgarten-micromonas-sinking-particles",
+      "title_zh": "弗拉姆海峡浮游植物调查揭示微型绿藻 Micromonas 等对深海颗粒输出的贡献",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:sediment-trap",
+        "method:amplicon-sequencing",
+        "method:q-pcr"
+      ],
+      "taxa": [
+        "taxon:micromonas-polaris"
+      ],
+      "processes": [
+        "process:carbon-export"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9144618/",
+      "type": [
+        "Water-column survey and sediment-trap time series",
+        "水柱调查与沉积物捕集器时间序列"
+      ],
+      "scope": [
+        "Upper 100 m of Fram Strait and sinking particles at HAUSGARTEN station HG-IV, including a near-bottom lander.",
+        "弗拉姆海峡上层 100 米水体及 HAUSGARTEN 观测站 HG-IV 的沉降颗粒，包括近底着陆器收集的样品。"
+      ],
+      "time": [
+        "Water profiles and transects in 2009–2015; trap collections in summer and autumn 2010.",
+        "2009—2015 年的水体剖面与断面调查；2010 年夏秋两季的沉降颗粒采集。"
+      ],
+      "design": [
+        "Compare plastid 16S profiles of suspended and sinking material with Micromonas 18S gene counts from 81 water and 21 trap samples.",
+        "比较悬浮及沉降物质的质体 16S 序列组成，并对 81 份水样与 21 份捕集样品中的 Micromonas 18S 基因进行定量。"
+      ],
+      "use": [
+        "Evidence that material from small green algae reaches deep traps.",
+        "可用于说明小型绿藻来源的物质能够到达深层捕集器。"
+      ],
+      "limit": [
+        "Marker flux does not measure carbon mass, viable cells or the specific route by which particles sank.",
+        "标记基因通量不能直接表示碳质量、活细胞数或颗粒下沉途径。"
+      ],
+      "findings": [
+        {
+          "id": "green-fraction",
+          "object": "taxon:micromonas-polaris",
+          "evidence": "reported",
+          "statement": [
+            "Green algae supplied 11.2% of plastid reads on average in the six sequenced trap samples. Micromonas accounted for 83.6% of that green fraction, mainly M. polaris.",
+            "在 6 份测序的捕集样品中，绿藻平均占质体序列的 11.2%。其中 83.6% 属于 Micromonas，以 M. polaris 为主。"
+          ],
+          "basis": [
+            "Plastid read fractions with nested denominators.",
+            "分别以全部质体序列和绿藻序列为分母。"
+          ],
+          "locator": [
+            "Results, Fig. 2a,c and accompanying trap comparison.",
+            "结果，图 2a、2c 及捕集样品对比段落。"
+          ]
+        },
+        {
+          "id": "deep-peak",
+          "object": "process:carbon-export",
+          "evidence": "reported",
+          "statement": [
+            "At 2,495 m the Micromonas marker flux peaked in late July at 451,764 ± 20,732 gene copies m⁻² d⁻¹.",
+            "在 2,495 米深处，Micromonas 标记基因通量于 7 月下半月达到峰值，为 451,764 ± 20,732 拷贝·米⁻²·天⁻¹。"
+          ],
+          "basis": [
+            "Time-resolved qPCR on trap material.",
+            "对不同时段的捕集物进行定量 PCR 分析。"
+          ],
+          "locator": [
+            "Methods §2.5; Results, Fig. 3c, Unten trap.",
+            "方法 2.5 节；结果，图 3c 中的 Unten 捕集器。"
+          ]
+        }
+      ],
+      "expedition_ids": [
+        "expedition:hausgarten-2000-2018"
+      ]
+    },
+    {
+      "doi": "10.1016/j.crmicr.2025.100538",
+      "bibliographic_overrides": {
+        "author": [
+          {
+            "family": "Papale",
+            "given": "Maria"
+          },
+          {
+            "family": "Sannino",
+            "given": "Ciro"
+          },
+          {
+            "family": "Battistel",
+            "given": "Dario"
+          },
+          {
+            "family": "Mugnai",
+            "given": "Gianmarco"
+          },
+          {
+            "family": "Borruso",
+            "given": "Luigimaria"
+          },
+          {
+            "family": "Lo Giudice",
+            "given": "Angelina"
+          },
+          {
+            "family": "Turchetti",
+            "given": "Benedetta"
+          },
+          {
+            "family": "Azzaro",
+            "given": "Maurizio"
+          },
+          {
+            "family": "Buzzini",
+            "given": "Pietro"
+          },
+          {
+            "family": "Guglielmin",
+            "given": "Mauro"
+          }
+        ],
+        "metadata_verification_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12811473/",
+        "metadata_verification_basis": "Byline and CNR Institute of Polar Sciences staff entry (https://www.isp.cnr.it/index.php/it/chi-siamo/missione/item/42-lo-giudice-angelina): Lo Giudice is the family name."
+      },
+      "slug": "boulder-clay-brine-turnover",
+      "title_zh": "南极相互连通的卤水中细菌和真菌群落的差异",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica",
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:glacial-ice",
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12811473/",
+      "type": [
+        "Comparative survey of three Antarctic brines",
+        "南极三处卤水的对比调查"
+      ],
+      "scope": [
+        "B2, BCR and BCM lie less than 300 m apart around Boulder Clay Glacier. The boreholes traversed different ice or till settings.",
+        "B2、BCR、BCM 三处钻孔位于博尔德克莱冰川附近，相距不足 300 米，所穿过的冰层或冰碛层不同。"
+      ],
+      "time": [
+        "23 November to 1 December 2019.",
+        "2019 年 11 月 23 日至 12 月 1 日。"
+      ],
+      "design": [
+        "Compare bacterial and fungal marker profiles, shared operational taxonomic units (OTUs) and brine chemistry.",
+        "对比细菌、真菌标记基因组成、共有的操作分类单元（OTU）及卤水化学特征。"
+      ],
+      "use": [
+        "Local variation in microbial composition within a brine system linked by prior geophysical work.",
+        "可用于讨论既往地球物理研究显示相互连通的卤水系统内部的微生物空间差异。"
+      ],
+      "limit": [
+        "Replicates within three brines cannot isolate salinity from geology, water pathways or sampling depth.",
+        "仅有三处卤水，各点内部的重复样品不足以区分盐度、地质条件、水流路径和取样深度的影响。"
+      ],
+      "accessions": [
+        "PRJNA1297434"
+      ],
+      "findings": [
+        {
+          "id": "bcr-contrast",
+          "object": "habitat:glacial-ice",
+          "evidence": "reported",
+          "statement": [
+            "BCR had the lowest salinity (56.84 psu, versus over 70 at B2 and BCM) and the highest bacterial Shannon diversity (H′ > 4).",
+            "BCR 盐度最低（56.84 psu，另两处均高于 70 psu），细菌香农多样性最高（H′ > 4）。"
+          ],
+          "basis": [
+            "Borehole salinity and within-sample diversity.",
+            "钻孔原位盐度与样品内多样性。"
+          ],
+          "locator": [
+            "Results §§3.1 and 3.3, Fig. 4.",
+            "结果 3.1、3.3 节及图 4。"
+          ]
+        },
+        {
+          "id": "fungal-overlap",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "Fungal OTU similarity was 0.42 between BCM and BCR but only 0.07 for each comparison with B2.",
+            "BCM 与 BCR 的真菌 OTU 相似度为 0.42，二者分别与 B2 比较时均为 0.07。"
+          ],
+          "basis": [
+            "Pairwise Jaccard similarity.",
+            "两两比较的 Jaccard 相似系数。"
+          ],
+          "locator": [
+            "Results §3.3, fungal overlap paragraph following Fig. 5.",
+            "结果 3.3 节，图 5 后关于真菌群落重叠的段落。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/femsec/fiad104",
+      "slug": "nordenskioldbreen-soil-chronosequences",
+      "title_zh": "斯瓦尔巴群岛诺登舍尔德冰川前缘矿物基质与土壤微生物的早期演替",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:glacier-foreland",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry",
+        "method:biochemical-assay"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:primary-succession"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10689212/",
+      "type": [
+        "Paired soil chronosequences",
+        "相邻冰川前缘土壤年代序列对比"
+      ],
+      "scope": [
+        "Northern silicate and southern carbonate–silicate forefields at Nordenskiöldbreen, Spitsbergen.",
+        "斯匹次卑尔根岛诺登舍尔德冰川前缘，北侧为硅酸盐基质，南侧为碳酸盐与硅酸盐混合基质。"
+      ],
+      "time": [
+        "July 2015 and July 2016. Each forefield included three exposure ages up to 79 years and a roughly 10,000-year tundra reference.",
+        "2015 年和 2016 年 7 月。每侧均设三个出露年限不超过 79 年的年龄带及约一万年历史的苔原参照点。"
+      ],
+      "design": [
+        "Relate soil chemistry and enzyme activity to bacterial 16S and fungal ITS profiles; assign ecological functions from taxonomy.",
+        "将土壤化学性质和酶活性与细菌 16S、真菌 ITS 群落谱相结合，依据分类信息推断生态功能。"
+      ],
+      "use": [
+        "Compare microbial succession across contrasting mineral substrates under similar regional climates.",
+        "适合比较气候背景相近、矿物基质不同的冰川前缘微生物演替。"
+      ],
+      "limit": [
+        "The age gradient substitutes space for time. Assigned functional groups do not measure metabolic rates.",
+        "该年代序列以空间代替时间；按分类推断的功能群不能代表实际代谢速率。"
+      ],
+      "accessions": [
+        "PRJEB51542"
+      ],
+      "findings": [
+        {
+          "id": "normalization",
+          "object": "habitat:glacier-foreland",
+          "evidence": "reported",
+          "statement": [
+            "At the youngest sites, total enzyme activity per gram of soil was 31 in the north and 359 nmol h⁻¹ g⁻¹ in the south. The contrast nearly disappeared after normalization to microbial biomass.",
+            "最年轻的两个样点中，单位土壤总酶活性北侧为 31、南侧为 359 nmol·h⁻¹·g⁻¹。按微生物生物量归一化后，差异很小。"
+          ],
+          "basis": [
+            "Enzyme activity on soil and microbial biomass bases.",
+            "分别按土壤质量和微生物生物量折算酶活性。"
+          ],
+          "locator": [
+            "Results, Table 1 and comparison of N1 with S1.",
+            "结果，表 1 及 N1 与 S1 的对比段落。"
+          ]
+        },
+        {
+          "id": "functional-overlap",
+          "object": "process:primary-succession",
+          "evidence": "inferred",
+          "statement": [
+            "Early-stage bacterial assemblages differed between forefields more clearly than did their predicted functional groups.",
+            "演替初期，两侧细菌群落的分类组成差异比推断的功能群差异更明显。"
+          ],
+          "basis": [
+            "Ordinations of taxa and FAPROTAX assignments.",
+            "比较分类组成与 FAPROTAX 功能注释的排序结果。"
+          ],
+          "locator": [
+            "Microbial community composition and functioning, Fig. 7A–B.",
+            "微生物群落组成与功能一节，图 7A、7B。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.7717/peerj.20118",
+      "slug": "araon-ross-sea-eukaryotic-plankton",
+      "title_zh": "环境 DNA 宏条形码揭示南极罗斯海真核浮游生物的隐蔽多样性",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:edna-metabarcoding",
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12533539/",
+      "type": [
+        "Depth-stratified plankton eDNA survey",
+        "浮游生物环境 DNA 分层调查"
+      ],
+      "scope": [
+        "48 seawater samples from 16 Ross Sea stations, three depths per station.",
+        "罗斯海 16 个站位，每站采集三个深度，共 48 份海水样品。"
+      ],
+      "time": [
+        "Araon cruise, 21 January to 1 February 2023.",
+        "破冰船 Araon 号航次，2023 年 1 月 21 日至 2 月 1 日。"
+      ],
+      "design": [
+        "Assess taxonomic resolution of 18S V4 sequence clusters and compare reads across four water-depth categories.",
+        "统计 18S V4 序列聚类的分类分辨率，比较四类水深中各类群的序列分布。"
+      ],
+      "use": [
+        "Quantify the gap between phylum- and species-level assignments in a polar survey.",
+        "可用于量化极地调查中门级与种级分类分辨率的差距。"
+      ],
+      "limit": [
+        "Operational taxonomic units (OTUs) are not species. Read counts depend on reference coverage and marker copy number.",
+        "操作分类单元（OTU）不等于物种。序列数受参考数据库覆盖度和标记基因拷贝数影响。"
+      ],
+      "accessions": [
+        "PRJNA1267705"
+      ],
+      "findings": [
+        {
+          "id": "assignment",
+          "object": "method:edna-metabarcoding",
+          "evidence": "reported",
+          "statement": [
+            "Of 71,582 OTUs, 76.45% had a phylum assignment but only 13.05% had a species assignment.",
+            "71,582 个 OTU 中，76.45% 可鉴定到门，只有 13.05% 可鉴定到种。"
+          ],
+          "basis": [
+            "Taxonomic assignment rates for OTUs, not for individual reads.",
+            "以 OTU 数而非序列条数为分母计算注释率。"
+          ],
+          "locator": [
+            "Results, Sampling and sequencing results, Table S3 summary.",
+            "结果中采样与测序结果一节，表 S3 的正文概述。"
+          ]
+        },
+        {
+          "id": "depth",
+          "object": "habitat:deep-ocean",
+          "evidence": "reported",
+          "statement": [
+            "Ciliate reads peaked in surface samples, whereas the study’s Protalveolata grouping had its highest read count below 1,000 m.",
+            "纤毛虫序列数在表层最高，而文中归为 Protalveolata 的序列数在 1,000 米以下最高。"
+          ],
+          "basis": [
+            "Depth-grouped marker counts.",
+            "按水深分组的标记序列数。"
+          ],
+          "locator": [
+            "Zooplankton diversity in the Ross Sea, Fig. 6.",
+            "罗斯海浮游动物多样性一节，图 6。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/microorganisms10030623",
+      "slug": "terra-nova-natural-simulated-ice",
+      "title_zh": "模拟冬季条件下南极海冰微生物群落结构、多样性及功能的变化",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:laboratory-incubation"
+      ],
+      "taxa": [
+        "taxon:ice-algae"
+      ],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950563/",
+      "type": [
+        "Field ice survey with a simulated winter comparison",
+        "海冰现场调查与模拟冬季实验对比"
+      ],
+      "scope": [
+        "Two nearby pack-ice cores in Terra Nova Bay, interstitial water among ice platelets and seawater below the ice; six layers of simulated fast ice.",
+        "新星湾相邻两根浮冰冰芯、片状冰间隙水和冰下海水，另有模拟固定冰的六个层位。"
+      ],
+      "time": [
+        "Field collection in November 2015 during the 31st Italian Antarctic expedition.",
+        "意大利第 31 次南极考察，2015 年 11 月现场采样。"
+      ],
+      "design": [
+        "Compare small-subunit ribosomal marker profiles across field matrices and the simulated core, separating chloroplast reads from prokaryotic diversity.",
+        "比较现场不同介质和模拟冰芯的小亚基核糖体标记基因谱，区分叶绿体序列与原核生物多样性。"
+      ],
+      "use": [
+        "Distinguish upper and lower ice, interstitial water and under-ice water when comparing filter records.",
+        "对比滤膜样品时可据此区分上层冰、下层冰、冰晶间隙水和冰下海水。"
+      ],
+      "limit": [
+        "Field brines were pooled by layer. The simulation is not a winter field observation, and chloroplast read fractions are not biomass.",
+        "现场卤水按冰层合并。模拟冰芯并非冬季野外样品，叶绿体序列比例也不代表生物量。"
+      ],
+      "accessions": [
+        "PRJNA807589"
+      ],
+      "findings": [
+        {
+          "id": "matrix",
+          "object": "habitat:sea-ice",
+          "evidence": "reported",
+          "statement": [
+            "Chloroplast sequences accounted for 14.13% of reads in upper ice brine, 44.87% in lower brine and 65.74% in platelet-ice interstitial water.",
+            "上层冰卤水、下层冰卤水和片状冰间隙水中叶绿体序列占比分别为 14.13%、44.87% 和 65.74%。"
+          ],
+          "basis": [
+            "Matrix-specific fractions of all marker reads.",
+            "各介质中叶绿体序列占全部标记序列的比例。"
+          ],
+          "locator": [
+            "Results §3.3, opening paragraph and Figs. 3–4.",
+            "结果 3.3 节首段及图 3、4。"
+          ]
+        },
+        {
+          "id": "simulation",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "The simulated fast-ice samples had fewer prokaryotic sequence variants than the natural samples.",
+            "模拟固定冰中检出的原核生物序列变体少于现场样品。"
+          ],
+          "basis": [
+            "Observed sequence richness in the natural and simulated series.",
+            "比较天然样品和模拟冰的实测序列丰富度。"
+          ],
+          "locator": [
+            "Results §3.2, richness comparison after Table 2.",
+            "结果 3.2 节，表 2 后的丰富度比较。"
+          ]
+        }
+      ],
+      "bibliographic_overrides": {
+        "author": [
+          {
+            "family": "La Cono",
+            "given": "Violetta"
+          },
+          {
+            "family": "Smedile",
+            "given": "Francesco"
+          },
+          {
+            "family": "Crisafi",
+            "given": "Francesca"
+          },
+          {
+            "family": "Marturano",
+            "given": "Laura"
+          },
+          {
+            "family": "Toshchakov",
+            "given": "Stepan V."
+          },
+          {
+            "family": "La Spada",
+            "given": "Gina"
+          },
+          {
+            "family": "Bản",
+            "given": "Ninh Khắc"
+          },
+          {
+            "family": "Yakimov",
+            "given": "Michail M."
+          }
+        ],
+        "metadata_verification_url": "https://www.mdpi.com/2076-2607/10/3/623",
+        "metadata_verification_basis": "Publisher byline and contributions (V.L.C. and G.L.S.); retain the La particles in La Cono and La Spada. Smedile appears once in the byline."
+      }
+    },
+    {
+      "doi": "10.3390/microorganisms10101941",
+      "slug": "ny-alesund-glacier-to-fjord",
+      "title_zh": "北极新奥尔松冰川融水与土壤中的微生物多样性和群落结构",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard",
+        "region:ny-alesund"
+      ],
+      "habitats": [
+        "habitat:glacier-fed-freshwater",
+        "habitat:fjord",
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607898/",
+      "type": [
+        "Glacier-to-fjord transect with adjacent soils",
+        "冰川至峡湾断面与沿途土壤对比"
+      ],
+      "scope": [
+        "Twelve water sites between Midre Lovénbreen and Kongsfjorden, plus soils near the runoff route.",
+        "从 Midre Lovénbreen 冰川到孔斯峡湾的 12 个水体站点及径流沿线土壤。"
+      ],
+      "time": [
+        "5 and 7 July 2014, Ny-Ålesund, Svalbard.",
+        "2014 年 7 月 5 日和 7 日，斯瓦尔巴群岛新奥尔松。"
+      ],
+      "design": [
+        "Compare prokaryotic and eukaryotic marker assemblages along a measured temperature and salinity gradient.",
+        "沿实测温度和盐度梯度，对比原核及真核微生物的标记基因群落组成。"
+      ],
+      "use": [
+        "Place glacier-fed freshwater samples in the context of terrestrial and coastal communities.",
+        "可将冰川融水微生物与邻近土壤及近岸水体群落进行比较。"
+      ],
+      "limit": [
+        "Two July sampling days cannot establish seasonal persistence or separate salinity effects from distance downstream.",
+        "7 月仅采样两天，无法判断群落是否跨季节持续存在，也难以区分盐度和沿程距离的影响。"
+      ],
+      "findings": [
+        {
+          "id": "gradient",
+          "object": "habitat:glacier-fed-freshwater",
+          "evidence": "reported",
+          "statement": [
+            "Temperature rose from −1 to 7 °C and salinity from 0 to 38 between glacier and coastal sites.",
+            "从冰川到近岸，水温由 −1 °C 升至 7 °C，盐度由 0 升至 38。"
+          ],
+          "basis": [
+            "Hydrographic measurements along the runoff path.",
+            "径流沿线水文测量。"
+          ],
+          "locator": [
+            "Results §3.1, Table 1.",
+            "结果 3.1 节及表 1。"
+          ]
+        },
+        {
+          "id": "turnover",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "Soil communities resembled one another more closely than the water communities did, for both prokaryotic and eukaryotic markers.",
+            "无论原核还是真核标记，土壤样品之间的群落相似度均高于水样之间。"
+          ],
+          "basis": [
+            "Sample clustering from operational taxonomic units.",
+            "按操作分类单元进行样品聚类。"
+          ],
+          "locator": [
+            "Results §3.2, Fig. 3a–b.",
+            "结果 3.2 节及图 3a、3b。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2022.722900",
+      "slug": "italica-ross-sea-plankton-gradients",
+      "title_zh": "罗斯海表层水细菌浮游生物多样性、分布与浮游植物群落结构的关系",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:pigment-analysis",
+        "method:geochemistry"
+      ],
+      "taxa": [
+        "taxon:haptophytes"
+      ],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8828583/",
+      "type": [
+        "Coastal and offshore plankton survey",
+        "近岸与外海浮游生物调查"
+      ],
+      "scope": [
+        "Terra Nova Bay and the open Ross Sea. Sampling followed the chlorophyll maximum or approximately 20 m where upper-water chlorophyll was uniform.",
+        "新星湾及罗斯海外海。在叶绿素最大值层取样，表层叶绿素分布均匀时在约 20 米处取样。"
+      ],
+      "time": [
+        "RV Italica, 13–30 January 2017.",
+        "Italica 号，2017 年 1 月 13—30 日。"
+      ],
+      "design": [
+        "Relate 16S community dissimilarities to phytoplankton pigments, nutrients and water properties by ordination and vector fitting.",
+        "将 16S 群落差异与浮游植物色素、营养盐和水文属性进行排序与向量拟合分析。"
+      ],
+      "use": [
+        "Compare geographic and biological correlates of bacterial turnover during austral summer.",
+        "可比较南半球夏季细菌群落变化与地理、生物因素的关联。"
+      ],
+      "limit": [
+        "Collinearity among predictors prevents a causal attribution to one phytoplankton group or nutrient ratio.",
+        "解释变量间存在共线性，不能将群落变化归因于单一浮游植物类群或营养盐比值。"
+      ],
+      "findings": [
+        {
+          "id": "geography",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "The bacterial ordination separated coastal and open-water stations except for station ST43.",
+            "除 ST43 站外，细菌群落排序可区分近岸与外海站位。"
+          ],
+          "basis": [
+            "Abundance-weighted Jaccard ordination.",
+            "基于丰度加权 Jaccard 距离的排序。"
+          ],
+          "locator": [
+            "Results, bacterial beta diversity, Fig. 6.",
+            "结果中细菌 β 多样性部分，图 6。"
+          ]
+        },
+        {
+          "id": "covariates",
+          "object": "taxon:haptophytes",
+          "evidence": "reported",
+          "statement": [
+            "Longitude and relative haptophyte abundance aligned with the first bacterial ordination axis (R² = 0.86 and 0.72). The nitrogen-to-phosphorus ratio aligned with the second (R² = 0.73).",
+            "经度和定鞭藻相对丰度与细菌排序第一轴相关（R² 分别为 0.86 和 0.72），氮磷比与第二轴相关（R² = 0.73）。"
+          ],
+          "basis": [
+            "Associations with individual ordination axes, not total community variance explained.",
+            "各排序轴的拟合关系，并非对群落总变异的解释率。"
+          ],
+          "locator": [
+            "Results, Fig. 6 and Table 5; collinearity in Fig. 7.",
+            "结果，图 6 和表 5；共线性见图 7。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1234725",
+      "slug": "odontaster-validus-antarctic-sites",
+      "title_zh": "南极两个海区海星 Odontaster validus 核心微生物群中的优势红杆菌科",
+      "fields": [
+        "antarctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Antarctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:deception-island",
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:benthos",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [
+        "taxon:antarctic-benthos"
+      ],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10548270/",
+      "type": [
+        "Diver-collected host microbiome survey",
+        "潜水采样的宿主微生物组调查"
+      ],
+      "scope": [
+        "28 sea stars collected at 25 m at Port Foster Bay, Deception Island, and four Terra Nova Bay sites.",
+        "潜水员在欺骗岛福斯特港湾和新星湾四个站点的 25 米水深处共采集 28 只海星。"
+      ],
+      "time": [
+        "ACTIQUIM-4 and the 34th Italian Antarctic expedition, not a synchronized time series.",
+        "ACTIQUIM-4 和意大利第 34 次南极考察，非同步时间序列。"
+      ],
+      "design": [
+        "Compare 16S profiles of sea-star tissue sections across five sites. Sediment comparisons were possible only in the Ross Sea.",
+        "比较五个站点海星组织切片的 16S 群落谱，仅罗斯海站点设有沉积物对照。"
+      ],
+      "use": [
+        "Distinguish the prevalence of a bacterial family across hosts from site-specific relative abundance.",
+        "区分某细菌科在不同宿主中的检出率与各站点的相对丰度。"
+      ],
+      "limit": [
+        "A shared family need not represent the same strains or a proven symbiosis. Tissue sections combine host compartments.",
+        "共有的科不代表菌株相同或存在已证实的共生关系。组织切片涵盖多个宿主部位。"
+      ],
+      "accessions": [
+        "PRJNA984618"
+      ],
+      "findings": [
+        {
+          "id": "core",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "Of 156 bacterial families identified, only Rhodobacteraceae occurred in all sampled sea stars.",
+            "鉴定出的 156 个细菌科中，仅红杆菌科在全部受检海星中出现。"
+          ],
+          "basis": [
+            "Prevalence across individuals.",
+            "按宿主个体统计检出情况。"
+          ],
+          "locator": [
+            "Results, taxonomic composition paragraph listing the 156 families.",
+            "结果中列出 156 个细菌科的分类组成段落。"
+          ]
+        },
+        {
+          "id": "sediment",
+          "object": "habitat:marine-sediment",
+          "evidence": "reported",
+          "statement": [
+            "In the Ross Sea, host and sediment samples differed in bacterial composition but not significantly in sequence-variant richness.",
+            "罗斯海站点的宿主与沉积物样品中，细菌群落组成不同，但序列变体丰富度未见显著差异。"
+          ],
+          "basis": [
+            "Richness versus between-sample dissimilarity.",
+            "比较样品内丰富度与样品间差异。"
+          ],
+          "locator": [
+            "Results §3.4, opening comparison of richness and beta diversity.",
+            "结果 3.4 节首段，丰富度和 β 多样性的比较。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-022-01461-9",
+      "slug": "mosaic-winter-infrared-leads",
+      "title_zh": "MOSAiC 考察期间利用直升机热红外成像测量海冰表面温度",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41597-022-01461-9",
+      "type": [
+        "Airborne thermal mapping during an ice drift",
+        "随冰漂流考察期间的航空热红外测绘"
+      ],
+      "scope": [
+        "Central Arctic sea ice around the drifting Polarstern during the first three MOSAiC legs.",
+        "MOSAiC 前三个航段中，随冰漂流的“极星”号周围的北冰洋中部海冰。"
+      ],
+      "time": [
+        "35 flights from 2 October 2019 to 23 April 2020.",
+        "2019 年 10 月 2 日至 2020 年 4 月 23 日，共 35 架次。"
+      ],
+      "design": [
+        "Georeference infrared imagery, account for ice drift and temperature changes during flights, and compare mapped features with visible imagery.",
+        "对红外影像进行地理配准，校正飞行期间的海冰漂移和温度变化，并与可见光影像对照。"
+      ],
+      "use": [
+        "Provide physical context for differences among sea-ice sampling locations.",
+        "可为解释海冰采样点间的空间差异提供物理背景。"
+      ],
+      "limit": [
+        "Surface temperature is not internal brine temperature or a microbial measurement. Flights differed in footprint and weather.",
+        "表面温度不等于冰内卤水温度，也不反映微生物的直接测量结果。各架次覆盖范围和天气条件不同。"
+      ],
+      "findings": [
+        {
+          "id": "coverage",
+          "object": "method:remote-sensing",
+          "evidence": "reported",
+          "statement": [
+            "Over 150,000 thermal images contributed to flight-scale surface-temperature mapping at 1 m resolution.",
+            "研究使用超过 15 万张热红外影像，以 1 米分辨率绘制各架次的表面温度分布图。"
+          ],
+          "basis": [
+            "Image inventory and gridded data products.",
+            "影像总量与网格化数据产品。"
+          ],
+          "locator": [
+            "Background & Summary; Methods, helicopter-borne survey flights.",
+            "背景与概述；方法中的直升机航测一节。"
+          ]
+        },
+        {
+          "id": "lead",
+          "object": "habitat:sea-ice",
+          "evidence": "reported",
+          "statement": [
+            "A lead appeared as a warm linear feature against colder snow-covered ice in the paired thermal and visible images.",
+            "热红外影像中，冰间水道在较冷的积雪海冰背景上呈暖色条带，可与可见光影像对照辨认。"
+          ],
+          "basis": [
+            "Coincident thermal and RGB observations.",
+            "同步热红外与可见光观测。"
+          ],
+          "locator": [
+            "Technical Validation, Fig. 7c–d.",
+            "技术验证，图 7c、7d。"
+          ]
+        }
+      ],
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2023.1276065",
+      "slug": "barentsburg-river-soil-methane",
+      "title_zh": "斯瓦尔巴群岛土壤微生物和甲烷释放对短期野外增温的响应",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:q-pcr",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:methanogenesis"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10704465/",
+      "type": [
+        "Short-term warming experiment on Arctic river soils",
+        "北极河岸土壤短期增温实验"
+      ],
+      "scope": [
+        "Upstream (GR) and estuarine (GR-0) soils of a glacier-fed river near Barentsburg.",
+        "巴伦支堡附近冰川融水河的上游（GR）与河口（GR-0）土壤。"
+      ],
+      "time": [
+        "July–August 2018; observations over 13 days.",
+        "2018 年 7—8 月，连续观测 13 天。"
+      ],
+      "design": [
+        "Compare bacterial community profiles, methanogen marker counts and gas concentrations across soils and temperature treatments.",
+        "比较两地土壤在不同温度处理下的细菌群落组成、产甲烷微生物标记基因拷贝数及气体浓度。"
+      ],
+      "use": [
+        "An example of site-dependent methane accumulation over days.",
+        "可用于对比不同地点土壤在数天内的甲烷积累差异。"
+      ],
+      "limit": [
+        "Concentrations in enclosed samples are not atmospheric fluxes or a forecast of long-term warming.",
+        "封闭样品的气体浓度不等于向大气释放的通量，也不能用于预测长期增温效应。"
+      ],
+      "findings": [
+        {
+          "id": "methane",
+          "object": "process:methanogenesis",
+          "evidence": "reported",
+          "statement": [
+            "Methane concentrations in estuarine soil were about an order of magnitude below those in upstream soil and changed little during the experiment.",
+            "河口土壤的甲烷浓度比上游低约一个数量级，且实验期间变化很小。"
+          ],
+          "basis": [
+            "Site-specific methane concentration series.",
+            "分站点比较甲烷浓度时间序列。"
+          ],
+          "locator": [
+            "Results, Fig. 4C–D and accompanying text.",
+            "结果，图 4C、4D 及对应正文。"
+          ]
+        },
+        {
+          "id": "composition",
+          "object": "habitat:polar-soil",
+          "evidence": "reported",
+          "statement": [
+            "The authors found no clear shift in bacterial community composition with warming over the short observation period.",
+            "短期观测中，作者未发现细菌群落组成随增温出现明显变化。"
+          ],
+          "basis": [
+            "Comparison of 16S community profiles.",
+            "16S 群落谱对比。"
+          ],
+          "locator": [
+            "Fig. 3 and Discussion §4.1.",
+            "图 3 及讨论 4.1 节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/genes13050922",
+      "slug": "araon-ross-zooplankton-barcodes",
+      "title_zh": "双平台宏条形码技术在罗斯海中大型浮游动物分类中的应用",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140529/",
+      "type": [
+        "Cross-platform comparison of plankton barcodes",
+        "浮游动物条形码跨平台比较"
+      ],
+      "scope": [
+        "Ross Sea net samples integrated from 200 m to the surface during two Araon expeditions.",
+        "Araon 号两次航次在罗斯海自 200 米深处垂直拖网至表层采集的混合样品。"
+      ],
+      "time": [
+        "ANA08C, 26 February–1 March 2018; ANA09B, 16–21 January 2019.",
+        "ANA08C 航次为 2018 年 2 月 26 日至 3 月 1 日，ANA09B 航次为 2019 年 1 月 16—21 日。"
+      ],
+      "design": [
+        "Compare regular barcodes sequenced on PacBio with shorter barcodes on MiSeq for meso- and macrozooplankton.",
+        "比较 PacBio 常规条形码与 MiSeq 短条形码对中大型浮游动物的鉴定结果。"
+      ],
+      "use": [
+        "Show how a shared set of abundant genera can coexist with differences in detection.",
+        "可说明主要属的检出结果相似，但部分属的检出仍依赖方法。"
+      ],
+      "limit": [
+        "Marker length, primers and platform changed together. Neither workflow measures organism abundance directly.",
+        "片段长度、引物和测序平台同时变化，且两种方法都不能直接给出个体丰度。"
+      ],
+      "accessions": [
+        "PRJNA825464"
+      ],
+      "findings": [
+        {
+          "id": "shared",
+          "object": "method:amplicon-sequencing",
+          "evidence": "reported",
+          "statement": [
+            "The 17 genera common to both analyses accounted for 99.28% of regular-barcode reads and 82.14% of mini-barcode reads.",
+            "两种分析共有的 17 个属分别占常规条形码和短条形码序列的 99.28% 与 82.14%。"
+          ],
+          "basis": [
+            "Read shares calculated within each workflow.",
+            "分别按两种流程的总序列数计算比例。"
+          ],
+          "locator": [
+            "Results §3.1, Table 3 and its opening comparison.",
+            "结果 3.1 节，表 3 及其对比段落。"
+          ]
+        },
+        {
+          "id": "detection",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Eight arthropod genera appeared only in the short-barcode analysis, including Calanus and Rhincalanus.",
+            "有 8 个节肢动物属仅由短条形码分析检出，包括 Calanus 和 Rhincalanus。"
+          ],
+          "basis": [
+            "Genera unique to one detection approach.",
+            "单一方法特有的检出记录。"
+          ],
+          "locator": [
+            "Results §3.1, Table 3, arthropod genera.",
+            "结果 3.1 节，表 3 中的节肢动物属。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.dib.2023.109697",
+      "slug": "keldysh-laptev-slope-bacteria",
+      "title_zh": "拉普捷夫海外陆架与陆坡异养浮游细菌及同步环境观测数据",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:siberian-shelves",
+        "region:arctic-continental-slope"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:flow-cytometry",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641117/",
+      "type": [
+        "Hydrographic and bacterioplankton data report",
+        "水文及浮游细菌观测数据报告"
+      ],
+      "scope": [
+        "105 water samples from 19 stations on three transects in the Laptev Sea and Vilkitsky Strait.",
+        "拉普捷夫海和维利基茨基海峡三条断面，共 19 个站位、105 份水样。"
+      ],
+      "time": [
+        "RV Akademik Mstislav Keldysh, cruise 72, 26 August–4 September 2018.",
+        "“凯尔迪什院士”号第 72 航次，2018 年 8 月 26 日至 9 月 4 日。"
+      ],
+      "design": [
+        "Pair cytometric counts and particle-associated fractions with water-mass properties and particulate organic carbon.",
+        "结合流式细胞计数、颗粒附着细菌比例、水团特征和颗粒有机碳数据。"
+      ],
+      "use": [
+        "A late-summer Arctic shelf-to-slope bacterial abundance baseline.",
+        "可作为北极夏末陆架至陆坡浮游细菌丰度的参照。"
+      ],
+      "limit": [
+        "The transects quantify counts and associations, not taxonomic identities or carbon export rates.",
+        "断面数据反映细菌数量及其环境关联，不能确定物种组成或碳输出速率。"
+      ],
+      "findings": [
+        {
+          "id": "depth",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Vilkitsky Strait bacterial abundance was highest in the upper 25 m and did not exceed 2 × 10⁵ cells mL⁻¹ near the bottom.",
+            "维利基茨基海峡的细菌丰度在上层 25 米最高，近底层不超过 2 × 10⁵ 个细胞/毫升。"
+          ],
+          "basis": [
+            "Flow cytometry by depth.",
+            "分层流式细胞计数。"
+          ],
+          "locator": [
+            "Data Description §2, Fig. 3a.",
+            "数据说明第 2 节，图 3a。"
+          ]
+        },
+        {
+          "id": "association",
+          "object": "method:flow-cytometry",
+          "evidence": "reported",
+          "statement": [
+            "Total abundance was negatively associated with depth and salinity, while the percentage of particle-associated bacteria tended to rise along those gradients.",
+            "细菌总丰度与深度和盐度呈负相关，而颗粒附着细菌的比例沿这些梯度呈上升趋势。"
+          ],
+          "basis": [
+            "Principal component analysis of environmental and bacterial variables.",
+            "环境和细菌指标的主成分分析。"
+          ],
+          "locator": [
+            "Data Description §2, Fig. 2 and preceding paragraph.",
+            "数据说明第 2 节，图 2 及其前文。"
+          ]
+        }
+      ],
+      "accessions": [
+        "10.17632/bd8w33h2xt.2"
+      ]
+    },
+    {
+      "doi": "10.1016/j.dib.2024.111260",
+      "slug": "eidembreen-lagoon-plankton-edna",
+      "title_zh": "斯瓦尔巴新生冰缘潟湖的环境 DNA、浮游细菌及浮游动植物数据集",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:glacier-fed-freshwater"
+      ],
+      "methods": [
+        "method:edna-metabarcoding",
+        "method:flow-cytometry",
+        "method:microscopy"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11763512/",
+      "type": [
+        "Multi-method lagoon baseline",
+        "潟湖多方法基线调查"
+      ],
+      "scope": [
+        "26 sites in the lagoon left by the retreat of Eidembreen near Eidembukta, western Spitsbergen.",
+        "斯匹次卑尔根岛西部 Eidembukta 湾附近，Eidembreen 冰川退缩形成的潟湖内共设 26 个站点。"
+      ],
+      "time": [
+        "August surveys in 2022 and 2023.",
+        "2022 年和 2023 年 8 月。"
+      ],
+      "design": [
+        "Map the coverage of environmental DNA, flow cytometry, microscopy and net collections, including horizons above and below the halocline.",
+        "比较环境 DNA、流式细胞术、显微计数和网采的覆盖范围，涉及盐跃层上下水体。"
+      ],
+      "use": [
+        "A data source for comparing glacier-influenced and saline layers while tracking which observations can be paired.",
+        "可用于比较受冰川影响的水层与咸水层，并确定哪些观测可以配对。"
+      ],
+      "limit": [
+        "Methods differed in year, spatial coverage and size selectivity. Do not treat the resulting tables as matched replicates.",
+        "各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。"
+      ],
+      "findings": [
+        {
+          "id": "design",
+          "object": "method:edna-metabarcoding",
+          "evidence": "reported",
+          "statement": [
+            "The eDNA series covered eight sites in 2022. Bacterial counts came from 14 sites in 2023, precluding a same-year comparison of those two series.",
+            "环境 DNA 调查覆盖 2022 年的 8 个站点；细菌计数来自 2023 年的 14 个站点，两者不能作同年对比。"
+          ],
+          "basis": [
+            "Year and site inventories for each assay.",
+            "各方法的采样年份与站点清单。"
+          ],
+          "locator": [
+            "Experimental Design §§4.1–4.2.",
+            "实验设计 4.1、4.2 节。"
+          ]
+        },
+        {
+          "id": "layers",
+          "object": "habitat:glacier-fed-freshwater",
+          "evidence": "reported",
+          "statement": [
+            "The zooplankton collection comprised 33 samples from 25 sites. At deep sites, the team sampled fresh surface water separately from saline water below the halocline.",
+            "浮游动物调查在 25 个站点采集 33 份样品。较深站点将表层淡水和盐跃层下的咸水分开采集。"
+          ],
+          "basis": [
+            "Zooplankton sampling inventory.",
+            "浮游动物采样清单。"
+          ],
+          "locator": [
+            "Experimental Design §4.4, zooplankton sampling.",
+            "实验设计 4.4 节，浮游动物采样。"
+          ]
+        }
+      ],
+      "accessions": [
+        "10.17632/824yvn82b5.2",
+        "10.17632/hnwmh8zkw4.1"
+      ]
+    },
+    {
+      "doi": "10.3389/fmicb.2022.1048522",
+      "slug": "svalbard-iceland-biocrust-overlap",
+      "title_zh": "冰岛和斯瓦尔巴群岛生物土壤结皮中的微生物群落差异",
+      "fields": [
+        "arctic-prokaryotes",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard",
+        "region:ny-alesund"
+      ],
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:microscopy"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:community-assembly"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800606/",
+      "type": [
+        "Cross-locality biological soil crust survey",
+        "跨地区生物土壤结皮调查"
+      ],
+      "scope": [
+        "Ny-Ålesund, Longyearbyen and southern Svalbard with a subarctic Icelandic comparison.",
+        "新奥尔松、朗伊尔城和斯瓦尔巴南部，以亚北极的冰岛样地作对比。"
+      ],
+      "time": [
+        "July–August 2021 for the Svalbard samples.",
+        "斯瓦尔巴群岛样品采于 2021 年 7—8 月。"
+      ],
+      "design": [
+        "Compare bacterial and eukaryotic marker sequence variants across localities alongside microscopic counts of phototrophs.",
+        "结合光合生物显微计数，比较各地细菌和真核生物标记序列变体。"
+      ],
+      "use": [
+        "Assess how many sequence variants recur across geographically separated crusts.",
+        "可评估不同地区的结皮群落共有多少序列变体。"
+      ],
+      "limit": [
+        "Local sampling effort and crust development differed. Shared markers alone do not establish current dispersal.",
+        "各地采样强度及结皮发育程度不同，共有标记不足以证明当前存在扩散。"
+      ],
+      "accessions": [
+        "PRJNA881983"
+      ],
+      "findings": [
+        {
+          "id": "overlap",
+          "object": "process:community-assembly",
+          "evidence": "reported",
+          "statement": [
+            "Only 8% of bacterial and 10% of eukaryotic sequence variants occurred in all four localities.",
+            "仅有 8% 的细菌序列变体和 10% 的真核生物序列变体在四个地区均有检出。"
+          ],
+          "basis": [
+            "Intersection of four sets of amplicon sequence variants.",
+            "四地扩增子序列变体集合的交集。"
+          ],
+          "locator": [
+            "Results, paragraph immediately before Fig. 6.",
+            "结果，图 6 前一段。"
+          ]
+        },
+        {
+          "id": "eukaryotes",
+          "object": "habitat:polar-soil",
+          "evidence": "reported",
+          "statement": [
+            "Chloroplastida accounted for 50.1% of 18S reads, although Rhizaria had more distinct sequence variants (1,787 versus 652).",
+            "绿色植物类群占 18S 序列的 50.1%，但根足类群（Rhizaria）序列变体更多（1,787 个，前者为 652 个）。"
+          ],
+          "basis": [
+            "Read proportion and variant richness are separate measures.",
+            "分别统计序列占比和变体丰富度。"
+          ],
+          "locator": [
+            "Results, Fig. 3B and the 18S summary.",
+            "结果，图 3B 及 18S 数据概述。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.26508/lsa.202201833",
+      "slug": "north-water-arctic-algal-comparison",
+      "title_zh": "北极海洋微藻的趋同进化与水平基因转移",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:isolate-genome-sequencing",
+        "method:phylogenetics"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:cold-adaptation"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9756366/",
+      "type": [
+        "Comparative algal genomics and ocean survey reanalysis",
+        "藻类比较基因组学与海洋调查数据再分析"
+      ],
+      "scope": [
+        "Four Arctic algal strains from the North Water Polynya in northern Baffin Bay, compared with other algal genomes, transcriptomes and Tara Oceans records.",
+        "来自巴芬湾北部北水冰间湖的四株北极微藻，与其他藻类基因组、转录组和 Tara Oceans 数据比较。"
+      ],
+      "time": [
+        "Strains originally collected in June 1998. The ocean survey is an independent dataset.",
+        "藻株最初采集于 1998 年 6 月。海洋调查为独立数据集。"
+      ],
+      "design": [
+        "Compare related lineages, map ribosomal markers to ocean observations and test protein-domain similarity separately in genomes and transcriptomes.",
+        "比较近缘谱系，将核糖体标记与海洋调查数据匹配，并分别比较基因组和转录组的蛋白质结构域相似性。"
+      ],
+      "use": [
+        "An evolutionary comparison of Arctic microalgae with a separate field distribution check.",
+        "可用于比较北极微藻的进化特征，并参考独立调查中的分布记录。"
+      ],
+      "limit": [
+        "Marker matches are not proof of strain identity or geographic restriction. Shared domains alone do not demonstrate adaptation.",
+        "标记匹配不能证明藻株相同或分布局限，共有结构域本身也不能证实适应性。"
+      ],
+      "findings": [
+        {
+          "id": "domains",
+          "object": "process:cold-adaptation",
+          "evidence": "inferred",
+          "statement": [
+            "Arctic genome pairs had higher mean protein-domain similarity than Arctic versus other nonpolar pairs (0.663 versus 0.541). Transcriptome comparisons showed the same direction.",
+            "北极藻类基因组之间的蛋白质结构域平均相似度高于北极与其他非极地藻类之间的相似度（0.663 和 0.541）。转录组比较方向一致。"
+          ],
+          "basis": [
+            "Bray–Curtis similarity for protein-family profiles.",
+            "蛋白质家族组成的 Bray–Curtis 相似度。"
+          ],
+          "locator": [
+            "Results, PFAM within Arctic convergences, Fig. 2.",
+            "结果中北极藻类 PFAM 趋同分析，图 2。"
+          ]
+        },
+        {
+          "id": "distribution",
+          "object": "habitat:marine-water-column",
+          "evidence": "reported",
+          "statement": [
+            "Tara Oceans also detected markers matching Baffinella CCMP2293 and the pelagophyte CCMP2097 at a few coastal stations outside the Arctic, only in unfractionated samples there.",
+            "Tara Oceans 在少数北极以外的近岸站也检出匹配 Baffinella CCMP2293 和海金藻 CCMP2097 的标记，在这些站位仅见于未分级样品。"
+          ],
+          "basis": [
+            "Mapped ribosomal sequence types by size fraction and station.",
+            "按粒级与站位比对核糖体序列类型。"
+          ],
+          "locator": [
+            "Results, distribution paragraph discussing Figs. S5–S6; Methods, Tara Oceans analysis.",
+            "结果中讨论图 S5、S6 的分布段落；方法中 Tara Oceans 数据分析一节。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/ani13142320",
+      "slug": "makarov-strait-ice-free-benthos",
+      "title_zh": "海冰减少与巴伦支海东北部马卡罗夫海峡底栖群落的关系",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:benthos",
+        "habitat:marine-sediment"
+      ],
+      "methods": [],
+      "taxa": [],
+      "processes": [
+        "process:carbon-export"
+      ],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10376377/",
+      "type": [
+        "Shelf benthos survey along an ice-cover gradient",
+        "沿海冰覆盖梯度开展的陆架底栖调查"
+      ],
+      "scope": [
+        "Nine stations in the St. Anna and Northeast troughs, northeastern Barents Sea, at depths of 186–507 m.",
+        "巴伦支海东北部圣安娜海槽及东北海槽的 9 个站位，水深 186—507 米。"
+      ],
+      "time": [
+        "RV Dalnie Zelentsy, 30 October–7 November 2019.",
+        "Dalnie Zelentsy 号，2019 年 10 月 30 日至 11 月 7 日。"
+      ],
+      "design": [
+        "Combine triplicate seabed grabs per station with environmental descriptors, including ice-free duration and organic matter supply.",
+        "每站采集三份抓斗样品，结合无冰期长度和有机质供应等环境指标进行分析。"
+      ],
+      "use": [
+        "Separate associations with diversity from those with benthic biomass.",
+        "可区分底栖多样性与生物量对环境梯度的不同响应。"
+      ],
+      "limit": [
+        "This spatial comparison from one cruise cannot establish a time trend or the independent effect of sea-ice loss.",
+        "单次航次的空间对比不能确定时间趋势或海冰减少的独立效应。"
+      ],
+      "findings": [
+        {
+          "id": "inventory",
+          "object": "habitat:benthos",
+          "evidence": "reported",
+          "statement": [
+            "The 27 grab samples contained 201 benthic taxa across 12 phyla. Polychaetes and crustaceans were the richest groups.",
+            "27 份抓斗样品共鉴定出 12 个门的 201 个底栖类群，其中多毛类和甲壳类物种最丰富。"
+          ],
+          "basis": [
+            "Taxonomic inventory across stations.",
+            "各站底栖生物分类清单。"
+          ],
+          "locator": [
+            "Results §3.2, opening paragraph.",
+            "结果 3.2 节首段。"
+          ]
+        },
+        {
+          "id": "responses",
+          "object": "process:carbon-export",
+          "evidence": "modeled",
+          "statement": [
+            "The environmental model for diversity was significant (p = .045), unlike that for biomass (p = .550). Vertical organic matter flux was a leading predictor of diversity.",
+            "多样性的环境模型达到显著水平（p = .045），生物量模型则未达到（p = .550）。有机质垂向通量是解释多样性差异的主要变量之一。"
+          ],
+          "basis": [
+            "Separate redundancy analyses and forward selection.",
+            "分别进行冗余分析与前向筛选。"
+          ],
+          "locator": [
+            "Results §3.5, Fig. 4b, Table 5 and biomass model paragraph.",
+            "结果 3.5 节，图 4b、表 5 和生物量模型段落。"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/23802359.2021.1923422",
+      "slug": "kexue-scs-bathyacmaea-mitogenome",
+      "title_zh": "南海深海笠贝 Bathyacmaea lactea 的线粒体全基因组及系统发育分析",
+      "fields": [
+        "scs-cold-seeps"
+      ],
+      "domains": [
+        "Cold-seep eukaryotes"
+      ],
+      "poles": [],
+      "regions": [
+        "region:south-china-sea"
+      ],
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:phylogenetics"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8231396/",
+      "type": [
+        "Mitochondrial genome and phylogenetic study",
+        "线粒体基因组及系统发育研究"
+      ],
+      "scope": [
+        "A limpet from a South China Sea seep at 1,168 m depth, collected by the Kexue remotely operated vehicle.",
+        "“科学”号搭载的遥控潜水器在南海水深 1,168 米的冷泉采集的一只笠贝。"
+      ],
+      "time": [
+        "One specimen, voucher BL201810. The collection date is not stated in the sampling paragraph.",
+        "单个标本，凭证编号 BL201810。采样段落未注明采集日期。"
+      ],
+      "design": [
+        "Assemble the mitochondrial genome from tissue DNA and compare 13 protein-coding genes across gastropods.",
+        "利用组织 DNA 组装线粒体基因组，比较腹足类的 13 个蛋白质编码基因。"
+      ],
+      "use": [
+        "A genetic reference for seep fauna, separate from evidence about associated microbes.",
+        "可作为冷泉动物的遗传学参照，与宿主相关微生物证据分开使用。"
+      ],
+      "limit": [
+        "One host genome cannot establish population diversity, symbiotic partners or methane utilization.",
+        "单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。"
+      ],
+      "accessions": [
+        "MW309841",
+        "PRJNA713489",
+        "SRR13932351",
+        "SAMN18252891"
+      ],
+      "findings": [
+        {
+          "id": "reference",
+          "object": "habitat:cold-seep",
+          "evidence": "reported",
+          "statement": [
+            "The 18,446 bp mitochondrial assembly contained 13 protein-coding genes, two rRNA genes and 22 tRNA genes.",
+            "线粒体基因组组装长度为 18,446 bp，含 13 个蛋白质编码基因、2 个 rRNA 基因和 22 个 tRNA 基因。"
+          ],
+          "basis": [
+            "Annotated mitochondrial sequence MW309841.",
+            "线粒体序列 MW309841 的注释结果。"
+          ],
+          "locator": [
+            "Main text, mitogenome description immediately before the phylogenetic analysis.",
+            "正文系统发育分析前的线粒体基因组描述。"
+          ]
+        },
+        {
+          "id": "placement",
+          "object": "method:phylogenetics",
+          "evidence": "inferred",
+          "statement": [
+            "The mitochondrial tree grouped B. lactea with B. nipponica.",
+            "线粒体系统树将 B. lactea 与 B. nipponica 聚为一支。"
+          ],
+          "basis": [
+            "Maximum-likelihood tree based on mitochondrial proteins.",
+            "基于线粒体蛋白构建的最大似然树。"
+          ],
+          "locator": [
+            "Fig. 1 and preceding paragraph.",
+            "图 1 及前文。"
+          ]
+        }
+      ],
+      "collection": "scs-cold-seeps",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "regional"
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-023-02273-1",
+      "slug": "mosaic-snowpit-network",
+      "title_zh": "MOSAiC 考察期间北冰洋中部海冰积雪数据库",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic"
+      ],
+      "habitats": [
+        "habitat:polar-snowpack",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "publisher_full_text_extracts",
+      "evidence_url": "https://www.nature.com/articles/s41597-023-02273-1",
+      "type": [
+        "Drifting snow observatory dataset",
+        "随冰漂流的积雪观测数据集"
+      ],
+      "scope": [
+        "Snow on sea ice at three MOSAiC central observatories in the central Arctic.",
+        "北冰洋中部 MOSAiC 三个中央观测站的海冰表面积雪。"
+      ],
+      "time": [
+        "25 October 2019–30 September 2020 across the expedition. The first two observatory maps cover different intervals.",
+        "整个考察期间的记录从 2019 年 10 月 25 日至 2020 年 9 月 30 日，前两个观测站的分布图对应不同时段。"
+      ],
+      "design": [
+        "Combine repeated measurements in adjacent snow pits with transects across ice types and local relief. Cross-check snow water equivalent from two methods.",
+        "在相邻雪坑重复测量，同时沿断面覆盖不同冰型和微地形，并交叉核对两种方法测得的雪水当量。"
+      ],
+      "use": [
+        "Physical and chemical context for sea-ice research during the MOSAiC drift.",
+        "可为 MOSAiC 漂流考察期间的海冰研究提供理化环境背景。"
+      ],
+      "limit": [
+        "Ice deformation interrupted some records. Match dates and observatory identifiers before joining other samples; the combined series is not one fixed station.",
+        "海冰变形导致部分记录中断。与其他样品关联前应核对日期及观测站编号，合并序列不代表单一固定站点。"
+      ],
+      "findings": [
+        {
+          "id": "coverage",
+          "object": "habitat:polar-snowpack",
+          "evidence": "reported",
+          "statement": [
+            "The combined series includes temperature, density, snow water equivalent, salinity and water δ¹⁸O across three observatories.",
+            "汇总序列涵盖三个观测站的温度、密度、雪水当量、盐度和水体 δ¹⁸O 记录。"
+          ],
+          "basis": [
+            "Inventory of plotted snow properties.",
+            "核对积雪性质时间序列图中的观测指标。"
+          ],
+          "locator": [
+            "Technical Validation, Fig. 8a–g and caption.",
+            "技术验证，图 8a—g 及图注。"
+          ]
+        },
+        {
+          "id": "mapping",
+          "object": "method:in-situ-monitoring",
+          "evidence": "reported",
+          "statement": [
+            "The corrected site maps cover 25 October 2019–15 May 2020 for CO1 and 13 June–30 July 2020 for CO2.",
+            "更正后，CO1 站点图覆盖 2019 年 10 月 25 日至 2020 年 5 月 15 日，CO2 覆盖 2020 年 6 月 13 日至 7 月 30 日。"
+          ],
+          "basis": [
+            "Map date windows, not uninterrupted observations.",
+            "分布图对应的日期区间，不代表连续无缺测的观测期。"
+          ],
+          "locator": [
+            "Methods, corrected captions to Figs. 3 and 4; author correction 10.1038/s41597-023-02413-7.",
+            "方法中图 3、4 的修订图注；作者更正 10.1038/s41597-023-02413-7。"
+          ]
+        }
+      ],
+      "expedition_ids": [
+        "expedition:mosaic-2019-2020"
+      ],
+      "correction": {
+        "doi": "10.1038/s41597-023-02413-7",
+        "published": "2023-07-28",
+        "note": [
+          "The authors replaced the duplicated image in Fig. 3 and amended both map captions. Dates here follow the corrected HTML.",
+          "作者替换了图 3 中的重复图像，并更正了两幅图的图注日期。此处采用修订后的网页版本。"
+        ]
+      }
+    }
+  ],
+  "holds": [
+    {
+      "doi": "10.1093/femsec/fiad134",
+      "decision": "version_check",
+      "evidence_url": "https://doi.org/10.1093/femsec/fiaf021",
+      "reason": [
+        "The PubMed record links a 2025 erratum. Check it against the marker comparisons before extracting claims.",
+        "PubMed 记录链接至 2025 年勘误。须对照勘误核实标记基因的比较结果后再提取论断。"
+      ]
+    }
+  ]
+}

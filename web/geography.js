@@ -3,11 +3,11 @@
 
   // Viewing centers and orientation markers, not sampling coordinates.
   const views = {
-    world: {center: [120, 21], accent: "#91f4e6", markers: [[114, 16, "region_scs"], [52, 76, "region_arctic"]]},
-    arctic: {center: [10, 68], pole: "Arctic", accent: "#b1e5ff", markers: [[9, 82, "region_arctic"]]},
-    antarctic: {center: [-37, -67], pole: "Antarctic", accent: "#c6b8ff", markers: [[-15, -82, "region_antarctic"]]},
-    scs: {center: [114, 19], collection: "scs-cold-seeps", accent: "#91f4e6", markers: [[114, 16, "region_scs"]]},
-    global: {center: [-70, 21], collection: "global-cold-seeps", accent: "#fad396", markers: [[-90, 25, "map_gulf"], [-86, 8, "map_costa_rica"], [-129, 43, "map_ne_pacific"]]},
+    world: {center: [120, 21], markers: [[114, 16, "region_scs"], [52, 76, "region_arctic"]]},
+    arctic: {center: [10, 68], pole: "Arctic", markers: [[9, 82, "region_arctic"]]},
+    antarctic: {center: [-37, -67], pole: "Antarctic", markers: [[-15, -82, "region_antarctic"]]},
+    scs: {center: [114, 19], collection: "scs-cold-seeps", markers: [[114, 16, "region_scs"]]},
+    global: {center: [-70, 21], collection: "global-cold-seeps", markers: [[-90, 25, "map_gulf"], [-86, 8, "map_costa_rica"], [-129, 43, "map_ne_pacific"]]},
   };
   const rad = Math.PI / 180;
   const tau = 2 * Math.PI;
@@ -49,10 +49,23 @@
       ...Array.from({length: 24}, (_, i) => Array.from({length: 91}, (_, j) => coordinate(i * 15 - 180, j * 2 - 90))),
     ];
 
+    // Colours come from the stylesheet so the globe matches the page's light or dark scheme.
+    function palette() {
+      const style = getComputedStyle(globe);
+      const read = (name, fallback) => style.getPropertyValue(name).trim() || fallback;
+      return {
+        ocean: read("--globe-ocean", "#ebe8df"), grid: read("--globe-grid", "rgba(28,36,39,.08)"),
+        rim: read("--globe-rim", "rgba(28,36,39,.4)"), land: read("--globe-land", "#2d3a3f"),
+        marker: read("--globe-marker", "#ad4a2c"), label: read("--globe-label", "#1c2427"),
+        halo: read("--globe-halo", "#f7f6f2"),
+      };
+    }
+
     function draw() {
       if (!ctx || !width || !height) return;
-      const x = width * .51, y = height * .49;
-      const size = Math.min(width * .443, height * .446);
+      const colors = palette();
+      const x = width * .5, y = height * .5;
+      const size = Math.min(width * .44, height * .46);
       const cLon = Math.cos(angles[0] * rad), sLon = Math.sin(angles[0] * rad);
       const cLat = Math.cos(angles[1] * rad), sLat = Math.sin(angles[1] * rad);
       const project = ([vx, vy, vz]) => {
@@ -60,30 +73,14 @@
         return [x + size * (vx * cLon - vz * sLon), y - size * (vy * cLat - back * sLat), vy * sLat + back * cLat];
       };
       ctx.clearRect(0, 0, width, height);
-      // A horizon and four registration ticks frame the globe like a printed plate.
-      ctx.strokeStyle = "#718f952e";
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      ctx.moveTo(width * .06, y); ctx.lineTo(width * .94, y);
-      ctx.arc(x, y, size * 1.075, 0, tau);
-      ctx.stroke();
-      ctx.beginPath();
-      for (let i = 0; i < 4; i++) {
-        const a = i * tau / 4;
-        for (const [r, first] of [[1.05, true], [1.10, false]]) {
-          const px = x + Math.cos(a) * size * r, py = y + Math.sin(a) * size * r;
-          if (first) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-        }
-      }
-      ctx.stroke();
 
       ctx.save();
       ctx.beginPath();
       ctx.arc(x, y, size, 0, tau);
       ctx.clip();
-      ctx.fillStyle = "#1d3947";
+      ctx.fillStyle = colors.ocean;
       ctx.fillRect(x - size, y - size, size * 2, size * 2);
-      ctx.strokeStyle = "#adc0bf36";
+      ctx.strokeStyle = colors.grid;
       ctx.lineWidth = .75;
       ctx.beginPath();
       grid.forEach(line => {
@@ -99,17 +96,17 @@
       });
       ctx.stroke();
 
-      // Batching projected dots by depth avoids thousands of color changes per frame.
+      // Land is printed as dots in one ink; nearer dots are a little darker and larger.
       const layers = [[], [], [], [], []];
       points.forEach(point => {
         const [a, b, depth] = project(point);
         if (depth <= 0) return;
-        const light = Math.min(.999, .08 + depth * .53 + Math.max(0, (y - b) / size) * .27 + Math.max(0, (x - a) / size) * .12);
-        layers[Math.floor(light * layers.length)].push([a, b]);
+        layers[Math.min(layers.length - 1, Math.floor(depth * layers.length))].push([a, b]);
       });
+      ctx.fillStyle = colors.land;
       layers.forEach((layer, i) => {
-        ctx.fillStyle = ["#79999a", "#88a9a8", "#99b5b0", "#b0c7bd", "#d0dcd0"][i];
-        const half = Math.max(.5, size / 255) * (.72 + i * .145);
+        ctx.globalAlpha = .3 + i * .16;
+        const half = Math.max(.5, size / 255) * (.7 + i * .12);
         ctx.beginPath();
         layer.forEach(([a, b]) => {
           ctx.moveTo(a + half, b);
@@ -117,44 +114,41 @@
         });
         ctx.fill();
       });
+      ctx.globalAlpha = 1;
       ctx.restore();
 
-      ctx.strokeStyle = "#b7e5ff8a";
+      ctx.strokeStyle = colors.rim;
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.arc(x, y, size, 0, tau);
       ctx.stroke();
+
       const view = views[selected];
+      ctx.font = `500 ${width < 460 ? 12 : 13}px -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", sans-serif`;
+      ctx.textBaseline = "middle";
+      ctx.lineJoin = "round";
       view.markers.forEach(([lon, lat, key]) => {
         const [a, b, depth] = project(coordinate(lon, lat));
         if (depth < .14) return;
-        const color = view.accent;
-        const span = Math.min(22, size * .105);
+        ctx.strokeStyle = colors.marker;
+        ctx.lineWidth = 1;
         ctx.beginPath();
-        ctx.strokeStyle = color + "75";
-        ctx.fillStyle = color + "19";
-        ctx.arc(a, b, span, 0, tau);
-        ctx.fill();
+        ctx.arc(a, b, 8, 0, tau);
         ctx.stroke();
-        ctx.fillStyle = color;
+        ctx.fillStyle = colors.marker;
         ctx.beginPath();
         ctx.arc(a, b, 3, 0, tau);
         ctx.fill();
-        ctx.font = `600 ${width < 460 ? 12 : 13}px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif`;
         const label = translate(key);
-        const labelWidth = ctx.measureText(label).width + 18;
-        const preferredX = a + span + labelWidth + 12 <= width ? a + span + 7 : a - span - 7 - labelWidth;
-        const labelX = Math.max(4, Math.min(width - labelWidth - 4, preferredX));
-        const labelY = Math.max(3, Math.min(height - 27, b - 12));
-        ctx.fillStyle = "#08192bec";
-        ctx.strokeStyle = color + "68";
-        ctx.beginPath();
-        ctx.rect(labelX, labelY, labelWidth, 24);
-        ctx.fill();
-        ctx.stroke();
-        ctx.textBaseline = "middle";
-        ctx.fillStyle = color;
-        ctx.fillText(label, labelX + 9, labelY + 12.5);
+        const labelWidth = ctx.measureText(label).width;
+        const right = a + 14 + labelWidth <= width - 4;
+        const labelX = right ? a + 14 : Math.max(4, a - 14 - labelWidth);
+        const labelY = Math.max(10, Math.min(height - 10, b));
+        ctx.strokeStyle = colors.halo;
+        ctx.lineWidth = 4;
+        ctx.strokeText(label, labelX, labelY);
+        ctx.fillStyle = colors.label;
+        ctx.fillText(label, labelX, labelY);
       });
     }
 
@@ -221,6 +215,9 @@
     if (typeof ResizeObserver === "function") new ResizeObserver(measure).observe(canvas.parentElement);
     else addEventListener("resize", measure);
     reduced.addEventListener?.("change", () => { if (reduced.matches) setView(selected, {animate: false}); });
+    if (typeof MutationObserver === "function") {
+      new MutationObserver(draw).observe(document.documentElement, {attributes: true, attributeFilter: ["data-scheme"]});
+    }
     measure();
     localize();
     return {localize, setView};

@@ -2856,17 +2856,27 @@
     },
     {
       "doi": "10.1080/23802359.2021.1923422",
-      "status": "screened_context",
-      "access_level": "title_only",
-      "metadata_status": "verified",
-      "support_status": "not_extracted_for_graph",
-      "evidence_url": "https://doi.org/10.1080/23802359.2021.1923422",
-      "locator": "Published title and independently resolved bibliographic record.",
-      "reason": "Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction.",
-      "reason_zh": "标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。",
-      "next_action": "Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.",
       "candidate_id": "seep-candidate:10-1080-23802359-2021-1923422",
-      "reviewed_at": "2026-10-13"
+      "source_id": "src:fl-kexue-scs-bathyacmaea-mitogenome",
+      "status": "curated",
+      "reviewed_at": "2026-12-19",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8231396/",
+      "locator": "Main text, mitogenome description immediately before the phylogenetic analysis.",
+      "reason": "A genetic reference for seep fauna, separate from evidence about associated microbes.",
+      "reason_zh": "可作为冷泉动物的遗传学参照，与宿主相关微生物证据分开使用。",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "genomes"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "next_action": "Use the located findings within the stated study scope."
     },
     {
       "doi": "10.1093/femsec/fix101",
@@ -4986,16 +4996,16 @@
       "doi": "10.3389/fmicb.2021.725159",
       "candidate_id": "seep-candidate:10-3389-fmicb-2021-725159",
       "status": "curated",
-      "reviewed_at": "2026-10-13",
+      "reviewed_at": "2026-12-19",
       "source_id": "src:scs-iocasia-carbohydrate-fermentation",
-      "access_level": "abstract",
-      "evidence_url": "https://europepmc.org/article/MED/34899621",
-      "locator": "Abstract: study design and principal results.",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.725159/full",
+      "locator": "Methods, isolation and source sediment; Results, anaerobic metabolism, Fig. 4; data availability.",
       "metadata_status": "verified",
       "support_status": "supported_after_narrowing",
       "reason": "Source-scoped evidence profile and claim added; see the specific study limitation.",
       "reason_zh": "已建立与原文范围一致的证据档案和论断；使用时请参阅研究局限。",
-      "next_action": "Inspect full Methods, results and supplements before extracting finer quantitative claims.",
+      "next_action": "Extend with additional section- or figure-specific claims as needed.",
       "inspected_abstract_sha256": "03b18ef84a2278af3093840cc6304de68af02ff2c6467146b0c3bd1ce6a787cd"
     },
     {

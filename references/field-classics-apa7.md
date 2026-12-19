@@ -15,7 +15,7 @@ Aguirre de Cárcer, D., López-Bueno, A., Pearce, D. A., & Alcamí, A. (2015). B
 
 Andrade, A. C. D. S. P., Arantes, T. S., Rodrigues, R. A. L., Machado, T. B., Dornas, F. P., Landell, M. F., Furst, C., Borges, L. G. A., Dutra, L. A. L., Almeida, G., Trindade, G. D. S., Bergier, I., Abrahão, W., Borges, I. A., Cortines, J. R., de Oliveira, D. B., Kroon, E. G., & Abrahão, J. S. (2018). Ubiquitous giants: A plethora of giant viruses found in Brazil and Antarctica. *Virology Journal, 15*(1), Article 22. https://doi.org/10.1186/s12985-018-0930-x
 
-Anesio, A. M., & Bellas, C. M. (2011). Are low temperature habitats hot spots of microbial evolution driven by viruses?. *Trends in Microbiology, 19*(2), 52–57. https://doi.org/10.1016/j.tim.2010.11.002 [Foundation]
+Anesio, A. M., & Bellas, C. M. (2011). Are low temperature habitats hot spots of microbial evolution driven by viruses? *Trends in Microbiology, 19*(2), 52–57. https://doi.org/10.1016/j.tim.2010.11.002 [Foundation]
 
 Austin, F. J., & Webster, R. G. (1993). Evidence of ortho- and paramyxoviruses in fauna from Antarctica. *Journal of Wildlife Diseases, 29*(4), 568–571. https://doi.org/10.7589/0090-3558-29.4.568
 
@@ -581,7 +581,7 @@ John, M. S., Nagoth, J. A., Zannotti, M., Giovannetti, R., Mancini, A., Ramasamy
 
 Johnson, S. S., Zaikova, E., Goerlitz, D. S., Bai, Y., & Tighe, S. W. (2017). Real-time DNA sequencing in the Antarctic Dry Valleys using the oxford nanopore sequencer. *Journal of Biomolecular Techniques : JBT, 28*(1), 2–7. https://doi.org/10.7171/jbt.17-2801-009
 
-Johnston, C. G., & Vestal, J. R. (1991). Photosynthetic carbon incorporation and turnover in Antarctic cryptoendolithic microbial communities: Are they the slowest-growing communities on earth?. *Applied and Environmental Microbiology, 57*(8), 2308–2311. https://doi.org/10.1128/aem.57.8.2308-2311.1991
+Johnston, C. G., & Vestal, J. R. (1991). Photosynthetic carbon incorporation and turnover in Antarctic cryptoendolithic microbial communities: Are they the slowest-growing communities on earth? *Applied and Environmental Microbiology, 57*(8), 2308–2311. https://doi.org/10.1128/aem.57.8.2308-2311.1991
 
 Jungblut, A.-D., Hawes, I., Mountfort, D., Hitzfeld, B., Dietrich, D. R., Burns, B. P., & Neilan, B. A. (2005). Diversity within cyanobacterial mat communities in variable salinity meltwater ponds of McMurdo Ice Shelf, Antarctica. *Environmental Microbiology, 7*(4), 519–529. https://doi.org/10.1111/j.1462-2920.2005.00717.x
 
@@ -897,7 +897,7 @@ Zablocki, O., van Zyl, L., Adriaenssens, E. M., Rubagotti, E., Tuffin, M., Cary,
 
 Zhalnina, K., de Quadros, P. D., Camargo, F. A. O., & Triplett, E. W. (2012). Drivers of archaeal ammonia-oxidizing communities in soil. *Frontiers in Microbiology, 3*, 210. https://doi.org/10.3389/fmicb.2012.00210
 
-Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in microbial ecology?. *Microbiology and Molecular Biology Reviews, 81*(4), Article e00002-17. https://doi.org/10.1128/mmbr.00002-17 [Foundation]
+Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in microbial ecology? *Microbiology and Molecular Biology Reviews, 81*(4), Article e00002-17. https://doi.org/10.1128/mmbr.00002-17 [Foundation]
 
 Órdenes-Aenishanslins, N., Anziani-Ostuni, G., Vargas-Reyes, M., Alarcón, J., Tello, A., & Pérez-Donoso, J. M. (2016). Pigments from UV-resistant Antarctic bacteria as photosensitizers in dye sensitized solar cells. *Journal of Photochemistry and Photobiology B: Biology, 162*, 707–714. https://doi.org/10.1016/j.jphotobiol.2016.08.004
 
@@ -1263,7 +1263,7 @@ Roeselers, G., Norris, T. B., Castenholz, R. W., Rysgaard, S., Glud, R. N., Küh
 
 Rokkan Iversen, K., & Seuthe, L. (2010). Seasonal microbial processes in a high-latitude fjord (Kongsfjorden, Svalbard): I. Heterotrophic bacteria, picoplankton and nanoflagellates. *Polar Biology, 34*(5), 731–749. https://doi.org/10.1007/s00300-010-0929-2
 
-Rousk, K., Sorensen, P. L., & Michelsen, A. (2018). What drives biological nitrogen fixation in high arctic tundra: Moisture or temperature?. *Ecosphere, 9*(2), Article e02117. https://doi.org/10.1002/ecs2.2117
+Rousk, K., Sorensen, P. L., & Michelsen, A. (2018). What drives biological nitrogen fixation in high arctic tundra: Moisture or temperature? *Ecosphere, 9*(2), Article e02117. https://doi.org/10.1002/ecs2.2117
 
 Royo-Llonch, M., Sánchez, P., Ruiz-González, C., Salazar, G., Pedrós-Alió, C., Sebastián, M., Labadie, K., Paoli, L., M. Ibarbalz, F., Zinger, L., Churcheward, B., Tara Oceans Coordinators, Babin, M., Bork, P., Boss, E., Cochrane, G., de Vargas, C., Gorsky, G., Grimsley, N., … Acinas, S. G. (2021). Compendium of 530 metagenome-assembled bacterial and archaeal genomes from the polar Arctic Ocean. *Nature Microbiology, 6*(12), 1561–1574. https://doi.org/10.1038/s41564-021-00979-9
 
@@ -1373,7 +1373,7 @@ Yoshitake, S., Uchida, M., Koizumi, H., & Nakatsubo, T. (2007). Carbon and nitro
 
 Zehr, J. P., Jenkins, B. D., Short, S. M., & Steward, G. F. (2003). Nitrogenase gene diversity and microbial community structure: A cross‐system comparison. *Environmental Microbiology, 5*(7), 539–554. https://doi.org/10.1046/j.1462-2920.2003.00451.x [Foundation]
 
-Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in microbial ecology?. *Microbiology and Molecular Biology Reviews, 81*(4), Article e00002-17. https://doi.org/10.1128/mmbr.00002-17 [Foundation]
+Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in microbial ecology? *Microbiology and Molecular Biology Reviews, 81*(4), Article e00002-17. https://doi.org/10.1128/mmbr.00002-17 [Foundation]
 
 Šantl-Temkiv, T., Gosewinkel, U., Starnawski, P., Lever, M., & Finster, K. (2018). Aeolian dispersal of bacteria in southwest Greenland: Their sources, abundance, diversity and physiological states. *FEMS Microbiology Ecology, 94*(4). https://doi.org/10.1093/femsec/fiy031
 
@@ -1405,7 +1405,7 @@ Ardyna, M., Lacour, L., Sergi, S., d’Ovidio, F., Sallée, J.-B., Rembauville, 
 
 Ardyna, M., Mundy, C. J., Mayot, N., Matthes, L. C., Oziel, L., Horvat, C., Leu, E., Assmy, P., Hill, V., Matrai, P. A., Gale, M., Melnikov, I. A., & Arrigo, K. R. (2020). Under-ice phytoplankton blooms: Shedding light on the “invisible” part of Arctic primary production. *Frontiers in Marine Science, 7*, Article 608032. https://doi.org/10.3389/fmars.2020.608032
 
-Arnold, A. E., & Lutzoni, F. (2007). Diversity and host range of foliar fungal endophytes: Are tropical leaves biodiversity hotspots?. *Ecology, 88*(3), 541–549. https://doi.org/10.1890/05-1459
+Arnold, A. E., & Lutzoni, F. (2007). Diversity and host range of foliar fungal endophytes: Are tropical leaves biodiversity hotspots? *Ecology, 88*(3), 541–549. https://doi.org/10.1890/05-1459
 
 Arrigo, K. R., & Thomas, D. N. (2004). Large scale importance of sea ice biology in the Southern Ocean. *Antarctic Science, 16*(4), 471–486. https://doi.org/10.1017/s0954102004002263
 
@@ -1517,9 +1517,9 @@ Boyd, P. W., Watson, A. J., Law, C. S., Abraham, E. R., Trull, T., Murdoch, R., 
 
 Brandt, A., Gooday, A. J., Brandão, S. N., Brix, S., Brökeland, W., Cedhagen, T., Choudhury, M., Cornelius, N., Danis, B., De Mesel, I., Diaz, R. J., Gillan, D. C., Ebbe, B., Howe, J. A., Janussen, D., Kaiser, S., Linse, K., Malyutina, M., Pawlowski, J., … Vanreusel, A. (2007). First insights into the biodiversity and biogeography of the Southern Ocean deep sea. *Nature, 447*(7142), 307–311. https://doi.org/10.1038/nature05827
 
-Brey, T., & Clarke, A. (1993). Population dynamics of marine benthic invertebrates in Antarctic and subantarctic environments: Are there unique adaptations?. *Antarctic Science, 5*(3), 253–266. https://doi.org/10.1017/s0954102093000343
+Brey, T., & Clarke, A. (1993). Population dynamics of marine benthic invertebrates in Antarctic and subantarctic environments: Are there unique adaptations? *Antarctic Science, 5*(3), 253–266. https://doi.org/10.1017/s0954102093000343
 
-Brey, T., Dahm, C., Gorny, M., Klages, M., Stiller, M., & Arntz, W. E. (1996). Do Antarctic benthic invertebrates show an extended level of eurybathy?. *Antarctic Science, 8*(1), 3–6. https://doi.org/10.1017/s0954102096000028
+Brey, T., Dahm, C., Gorny, M., Klages, M., Stiller, M., & Arntz, W. E. (1996). Do Antarctic benthic invertebrates show an extended level of eurybathy? *Antarctic Science, 8*(1), 3–6. https://doi.org/10.1017/s0954102096000028
 
 Brierley, A. S., & Thomas, D. N. (2002). Ecology of Southern Ocean pack ice. *Advances in Marine Biology, 43*, 171-IN4. https://doi.org/10.1016/s0065-2881(02)43005-2
 
@@ -1737,7 +1737,7 @@ Grebmeier, J. M., Overland, J. E., Moore, S. E., Farley, E. V., Carmack, E. C., 
 
 Grebmeier, J., McRoy, C., & Feder, H. (1988). Pelagic-benthic coupling on the shelf of the northern Bering and Chukchi Seas. I. Food supply source and benthic bio-mass. *Marine Ecology Progress Series, 48*, 57–67. https://doi.org/10.3354/meps048057
 
-Griffiths, H. J. (2010). Antarctic marine biodiversity – what do we know about the distribution of life in the Southern Ocean?. *PLoS ONE, 5*(8), Article e11683. https://doi.org/10.1371/journal.pone.0011683
+Griffiths, H. J. (2010). Antarctic marine biodiversity – what do we know about the distribution of life in the Southern Ocean? *PLoS ONE, 5*(8), Article e11683. https://doi.org/10.1371/journal.pone.0011683
 
 Griffiths, H. J., Barnes, D. K. A., & Linse, K. (2008). Towards a generalized biogeography of the Southern Ocean benthos. *Journal of Biogeography, 36*(1), 162–177. https://doi.org/10.1111/j.1365-2699.2008.01979.x
 
@@ -1763,7 +1763,7 @@ Hassett, B. T., & Gradinger, R. (2016). Chytrids dominate arctic marine fungal c
 
 Hassler, C. S., Schoemann, V., Nichols, C. M., Butler, E. C. V., & Boyd, P. W. (2010). Saccharides enhance iron bioavailability to Southern Ocean phytoplankton. *Proceedings of the National Academy of Sciences, 108*(3), 1076–1081. https://doi.org/10.1073/pnas.1010963108
 
-Hays, G. C., Doyle, T. K., & Houghton, J. D. R. (2018). A paradigm shift in the trophic importance of jellyfish?. *Trends in Ecology & Evolution, 33*(11), 874–884. https://doi.org/10.1016/j.tree.2018.09.001 [Foundation]
+Hays, G. C., Doyle, T. K., & Houghton, J. D. R. (2018). A paradigm shift in the trophic importance of jellyfish? *Trends in Ecology & Evolution, 33*(11), 874–884. https://doi.org/10.1016/j.tree.2018.09.001 [Foundation]
 
 Hays, G., Richardson, A., & Robinson, C. (2005). Climate change and marine plankton. *Trends in Ecology & Evolution, 20*(6), 337–344. https://doi.org/10.1016/j.tree.2005.03.004 [Foundation]
 
@@ -1839,7 +1839,7 @@ Juul-Pedersen, T., Arendt, K., Mortensen, J., Blicher, M., Søgaard, D., & Rysga
 
 Jónasdóttir, S. H., Visser, A. W., Richardson, K., & Heath, M. R. (2015). Seasonal copepod lipid pump promotes carbon sequestration in the deep North Atlantic. *Proceedings of the National Academy of Sciences, 112*(39), 12122–12126. https://doi.org/10.1073/pnas.1512110112 [Foundation]
 
-Kahru, M., Brotas, V., Manzano-Sarabia, M., & Mitchell, B. G. (2010). Are phytoplankton blooms occurring earlier in the Arctic?. *Global Change Biology, 17*(4), 1733–1739. https://doi.org/10.1111/j.1365-2486.2010.02312.x
+Kahru, M., Brotas, V., Manzano-Sarabia, M., & Mitchell, B. G. (2010). Are phytoplankton blooms occurring earlier in the Arctic? *Global Change Biology, 17*(4), 1733–1739. https://doi.org/10.1111/j.1365-2486.2010.02312.x
 
 Karentz, D., Cleaver, J. E., & Mitchell, D. L. (1991). Cell survival characteristics and molecular responses of Antarctic phytoplankton to ultraviolet‐b radiation1. *Journal of Phycology, 27*(3), 326–341. https://doi.org/10.1111/j.0022-3646.1991.00326.x
 
@@ -2057,7 +2057,7 @@ Nowacek, D. P., Friedlaender, A. S., Halpin, P. N., Hazen, E. L., Johnston, D. W
 
 Nöthig, E.-M., Bracher, A., Engel, A., Metfies, K., Niehoff, B., Peeken, I., Bauerfeind, E., Cherkasheva, A., Gäbler-Schwarz, S., Hardge, K., Kilias, E., Kraft, A., Mebrahtom Kidane, Y., Lalande, C., Piontek, J., Thomisch, K., & Wurst, M. (2015). Summertime plankton ecology in Fram Strait—a compilation of long- and short-term observations. *Polar Research, 34*(1), Article 23349. https://doi.org/10.3402/polar.v34.23349
 
-Olli, K., Wassmann, P., Reigstad, M., Ratkova, T. N., Arashkevich, E., Pasternak, A., Matrai, P. A., Knulst, J., Tranvik, L., Klais, R., & Jacobsen, A. (2007). The fate of production in the central Arctic Ocean – top–down regulation by zooplankton expatriates?. *Progress in Oceanography, 72*(1), 84–113. https://doi.org/10.1016/j.pocean.2006.08.002
+Olli, K., Wassmann, P., Reigstad, M., Ratkova, T. N., Arashkevich, E., Pasternak, A., Matrai, P. A., Knulst, J., Tranvik, L., Klais, R., & Jacobsen, A. (2007). The fate of production in the central Arctic Ocean – top–down regulation by zooplankton expatriates? *Progress in Oceanography, 72*(1), 84–113. https://doi.org/10.1016/j.pocean.2006.08.002
 
 Olsen, R. E., Suontama, J., Langmyhr, E., Mundheim, H., Ringo, E., Melle, W., Malde, M. K., & Hemre, G.-I. (2006). The replacement of fish meal with Antarctic krill, *Euphausia superba* in diets for Atlantic salmon, Salmo salar. *Aquaculture Nutrition, 12*(4), 280–290. https://doi.org/10.1111/j.1365-2095.2006.00400.x
 
@@ -2119,13 +2119,13 @@ Reinhardt, S. B., & Van Vleet, E. S. (1986). Lipid composition of twenty-two spe
 
 Reiss, C. S., Cossio, A. M., Loeb, V., & Demer, D. A. (2008). Variations in the biomass of Antarctic krill (*Euphausia superba*) around the South Shetland Islands, 1996–2006. *ICES Journal of Marine Science, 65*(4), 497–508. https://doi.org/10.1093/icesjms/fsn033
 
-Renaud, P. E., Berge, J., Varpe, Ø., Lønne, O. J., Nahrgang, J., Ottesen, C., & Hallanger, I. (2011). Is the poleward expansion by Atlantic cod and haddock threatening native polar cod, *Boreogadus saida*?. *Polar Biology, 35*(3), 401–412. https://doi.org/10.1007/s00300-011-1085-z [Foundation]
+Renaud, P. E., Berge, J., Varpe, Ø., Lønne, O. J., Nahrgang, J., Ottesen, C., & Hallanger, I. (2011). Is the poleward expansion by Atlantic cod and haddock threatening native polar cod, *Boreogadus saida*? *Polar Biology, 35*(3), 401–412. https://doi.org/10.1007/s00300-011-1085-z [Foundation]
 
 Renaud, P. E., Løkken, T. S., Jørgensen, L. L., Berge, J., & Johnson, B. J. (2015). Macroalgal detritus and food-web subsidies along an Arctic fjord depth-gradient. *Frontiers in Marine Science, 2*. https://doi.org/10.3389/fmars.2015.00031
 
 Renaud, P. E., Morata, N., Carroll, M. L., Denisenko, S. G., & Reigstad, M. (2008). Pelagic–benthic coupling in the western Barents Sea: Processes and time scales. *Deep Sea Research Part II: Topical Studies in Oceanography, 55*(20-21), 2372–2380. https://doi.org/10.1016/j.dsr2.2008.05.017
 
-Renaud, P. E., Riedel, A., Michel, C., Morata, N., Gosselin, M., Juul-Pedersen, T., & Chiuchiolo, A. (2007). Seasonal variation in benthic community oxygen demand: A response to an ice algal bloom in the Beaufort Sea, Canadian Arctic?. *Journal of Marine Systems, 67*(1-2), 1–12. https://doi.org/10.1016/j.jmarsys.2006.07.006
+Renaud, P. E., Riedel, A., Michel, C., Morata, N., Gosselin, M., Juul-Pedersen, T., & Chiuchiolo, A. (2007). Seasonal variation in benthic community oxygen demand: A response to an ice algal bloom in the Beaufort Sea, Canadian Arctic? *Journal of Marine Systems, 67*(1-2), 1–12. https://doi.org/10.1016/j.jmarsys.2006.07.006
 
 Renaud, P. E., Sejr, M. K., Bluhm, B. A., Sirenko, B., & Ellingsen, I. H. (2015). The future of Arctic benthos: Expansion, invasion, and biodiversity. *Progress in Oceanography, 139*, 244–257. https://doi.org/10.1016/j.pocean.2015.07.007
 
@@ -2497,7 +2497,7 @@ Barletta, V. R., Bevis, M., Smith, B. E., Wilson, T., Brown, A., Bordoni, A., Wi
 
 Barnes, E. A., & Polvani, L. M. (2015). CMIP5 projections of Arctic amplification, of the north american/North Atlantic circulation, and of their relationship. *Journal of Climate, 28*(13), 5254–5271. https://doi.org/10.1175/jcli-d-14-00589.1
 
-Barnes, E. A., & Screen, J. A. (2015). The impact of Arctic warming on the midlatitude jet‐stream: Can it? Has it? Will it?. *WIREs Climate Change, 6*(3), 277–286. https://doi.org/10.1002/wcc.337
+Barnes, E. A., & Screen, J. A. (2015). The impact of Arctic warming on the midlatitude jet‐stream: Can it? Has it? Will it? *WIREs Climate Change, 6*(3), 277–286. https://doi.org/10.1002/wcc.337
 
 Barrie, L. A. (1986). Arctic air pollution: An overview of current knowledge. *Atmospheric Environment (1967), 20*(4), 643–663. https://doi.org/10.1016/0004-6981(86)90180-0
 
@@ -2809,7 +2809,7 @@ Dierssen, H. M., Smith, R. C., & Vernet, M. (2002). Glacial meltwater dynamics i
 
 Dietz, R., Letcher, R. J., Desforges, J.-P., Eulaers, I., Sonne, C., Wilson, S., Andersen-Ranberg, E., Basu, N., Barst, B. D., Bustnes, J. O., Bytingsvik, J., Ciesielski, T. M., Drevnick, P. E., Gabrielsen, G. W., Haarr, A., Hylland, K., Jenssen, B. M., Levin, M., McKinney, M. A., … Víkingsson, G. (2019). Current state of knowledge on biological effects from contaminants on arctic wildlife and fish. *Science of The Total Environment, 696*, Article 133792. https://doi.org/10.1016/j.scitotenv.2019.133792
 
-Dietz, R., Sonne, C., Basu, N., Braune, B., O'Hara, T., Letcher, R. J., Scheuhammer, T., Andersen, M., Andreasen, C., Andriashek, D., Asmund, G., Aubail, A., Baagøe, H., Born, E. W., Chan, H. M., Derocher, A. E., Grandjean, P., Knott, K., Kirkegaard, M., … Aars, J. (2013). What are the toxicological effects of mercury in Arctic biota?. *Science of The Total Environment, 443*, 775–790. https://doi.org/10.1016/j.scitotenv.2012.11.046
+Dietz, R., Sonne, C., Basu, N., Braune, B., O'Hara, T., Letcher, R. J., Scheuhammer, T., Andersen, M., Andreasen, C., Andriashek, D., Asmund, G., Aubail, A., Baagøe, H., Born, E. W., Chan, H. M., Derocher, A. E., Grandjean, P., Knott, K., Kirkegaard, M., … Aars, J. (2013). What are the toxicological effects of mercury in Arctic biota? *Science of The Total Environment, 443*, 775–790. https://doi.org/10.1016/j.scitotenv.2012.11.046
 
 Ding, Q., Schweiger, A., L’Heureux, M., Battisti, D. S., Po-Chedley, S., Johnson, N. C., Blanchard-Wrigglesworth, E., Harnos, K., Zhang, Q., Eastman, R., & Steig, E. J. (2017). Influence of high-latitude atmospheric circulation changes on summertime Arctic sea ice. *Nature Climate Change, 7*(4), 289–295. https://doi.org/10.1038/nclimate3241
 
@@ -3099,7 +3099,7 @@ Honda, M., Inoue, J., & Yamane, S. (2009). Influence of low Arctic sea‐ice min
 
 Hood, E., Battin, T. J., Fellman, J., O'Neel, S., & Spencer, R. G. M. (2015). Storage and release of organic carbon from glaciers and ice sheets. *Nature Geoscience, 8*(2), 91–96. https://doi.org/10.1038/ngeo2331 [Foundation]
 
-Hopwood, M. J., Carroll, D., Dunse, T., Hodson, A., Holding, J. M., Iriarte, J. L., Ribeiro, S., Achterberg, E. P., Cantoni, C., Carlson, D. F., Chierici, M., Clarke, J. S., Cozzi, S., Fransson, A., Juul-Pedersen, T., Winding, M. H. S., & Meire, L. (2020). Review article: How does glacier discharge affect marine biogeochemistry and primary production in the Arctic?. *The Cryosphere, 14*(4), 1347–1383. https://doi.org/10.5194/tc-14-1347-2020
+Hopwood, M. J., Carroll, D., Dunse, T., Hodson, A., Holding, J. M., Iriarte, J. L., Ribeiro, S., Achterberg, E. P., Cantoni, C., Carlson, D. F., Chierici, M., Clarke, J. S., Cozzi, S., Fransson, A., Juul-Pedersen, T., Winding, M. H. S., & Meire, L. (2020). Review article: How does glacier discharge affect marine biogeochemistry and primary production in the Arctic? *The Cryosphere, 14*(4), 1347–1383. https://doi.org/10.5194/tc-14-1347-2020
 
 Horner, R., & Schrader, G. C. (1982). Relative contributions of ice algae, phytoplankton, and benthic microalgae to primary production in nearshore regions of the Beaufort sea. *ARCTIC, 35*(4). https://doi.org/10.14430/arctic2356
 
@@ -3125,7 +3125,7 @@ Hugelius, G., Tarnocai, C., Broll, G., Canadell, J. G., Kuhry, P., & Swanson, D.
 
 Hughes, A. L. C., Gyllencreutz, R., Lohne, Ø. S., Mangerud, J., & Svendsen, J. I. (2015). The last Eurasian ice sheets – a chronological database and time‐slice reconstruction, DATED‐1. *Boreas, 45*(1), 1–45. https://doi.org/10.1111/bor.12142
 
-Hughes, T. (1973). Is the West Antarctic Ice Sheet disintegrating?. *Journal of Geophysical Research, 78*(33), 7884–7910. https://doi.org/10.1029/jc078i033p07884
+Hughes, T. (1973). Is the West Antarctic Ice Sheet disintegrating? *Journal of Geophysical Research, 78*(33), 7884–7910. https://doi.org/10.1029/jc078i033p07884
 
 Hughes, T. J. (1981). The weak underbelly of the West Antarctic ice sheet. *Journal of Glaciology, 27*(97), 518–525. https://doi.org/10.3189/s002214300001159x
 
@@ -3159,7 +3159,7 @@ Jacobs, S. S., Helmer, H. H., Doake, C. S. M., Jenkins, A., & Frolich, R. M. (19
 
 Jacobs, S. S., Jenkins, A., Giulivi, C. F., & Dutrieux, P. (2011). Stronger ocean circulation and increased melting under Pine Island Glacier ice shelf. *Nature Geoscience, 4*(8), 519–523. https://doi.org/10.1038/ngeo1188
 
-Jahn, A., Kay, J. E., Holland, M. M., & Hall, D. M. (2016). How predictable is the timing of a summer ice‐free Arctic?. *Geophysical Research Letters, 43*(17), 9113–9120. https://doi.org/10.1002/2016gl070067
+Jahn, A., Kay, J. E., Holland, M. M., & Hall, D. M. (2016). How predictable is the timing of a summer ice‐free Arctic? *Geophysical Research Letters, 43*(17), 9113–9120. https://doi.org/10.1002/2016gl070067
 
 Jakobsson, M. (2002). Hypsometry and volume of the Arctic Ocean and its constituent seas. *Geochemistry, Geophysics, Geosystems, 3*(5), 1–18. https://doi.org/10.1029/2001gc000302
 
@@ -3669,7 +3669,7 @@ Overeem, I., Anderson, R. S., Wobus, C. W., Clow, G. D., Urban, F. E., & Matell,
 
 Overland, J. E., & Wang, M. (2010). Large-scale atmospheric circulation changes are associated with the recent loss of Arctic sea ice. *Tellus A: Dynamic Meteorology and Oceanography, 62*(1), 1. https://doi.org/10.1111/j.1600-0870.2009.00421.x
 
-Overland, J. E., & Wang, M. (2013). When will the summer Arctic be nearly sea ice free?. *Geophysical Research Letters, 40*(10), 2097–2101. https://doi.org/10.1002/grl.50316
+Overland, J. E., & Wang, M. (2013). When will the summer Arctic be nearly sea ice free? *Geophysical Research Letters, 40*(10), 2097–2101. https://doi.org/10.1002/grl.50316
 
 Overland, J. E., Francis, J. A., Hanna, E., & Wang, M. (2012). The recent shift in early summer Arctic atmospheric circulation. *Geophysical Research Letters, 39*(19), Article 2012GL053268. https://doi.org/10.1029/2012gl053268
 
@@ -4143,7 +4143,7 @@ Sullivan, C. W., Arrigo, K. R., McClain, C. R., Comiso, J. C., & Firestone, J. (
 
 Sun, L., Deser, C., & Tomas, R. A. (2015). Mechanisms of stratospheric and tropospheric circulation response to projected Arctic sea ice loss*. *Journal of Climate, 28*(19), 7824–7845. https://doi.org/10.1175/jcli-d-15-0169.1
 
-Sun, L., Perlwitz, J., & Hoerling, M. (2016). What caused the recent “Warm Arctic, Cold Continents” trend pattern in winter temperatures?. *Geophysical Research Letters, 43*(10), 5345–5352. https://doi.org/10.1002/2016gl069024
+Sun, L., Perlwitz, J., & Hoerling, M. (2016). What caused the recent “Warm Arctic, Cold Continents” trend pattern in winter temperatures? *Geophysical Research Letters, 43*(10), 5345–5352. https://doi.org/10.1002/2016gl069024
 
 Svensson, A., Andersen, K. K., Bigler, M., Clausen, H. B., Dahl-Jensen, D., Davies, S. M., Johnsen, S. J., Muscheler, R., Parrenin, F., Rasmussen, S. O., Röthlisberger, R., Seierstad, I., Steffensen, J. P., & Vinther, B. M. (2008). A 60 000 year Greenland stratigraphic ice core chronology. *Climate of the Past, 4*(1), 47–57. https://doi.org/10.5194/cp-4-47-2008
 
@@ -4357,9 +4357,9 @@ Walvoord, M. A., & Striegl, R. G. (2007). Increased groundwater to stream discha
 
 Wang, C., Graham, R. M., Wang, K., Gerland, S., & Granskog, M. A. (2019). Comparison of ERA5 and ERA-Interim near-surface air temperature, snowfall and precipitation over Arctic sea ice: Effects on sea ice thermodynamics and evolution. *The Cryosphere, 13*(6), 1661–1679. https://doi.org/10.5194/tc-13-1661-2019
 
-Wang, J., Zhang, J., Watanabe, E., Ikeda, M., Mizobata, K., Walsh, J. E., Bai, X., & Wu, B. (2009). Is the Dipole Anomaly a major driver to record lows in Arctic summer sea ice extent?. *Geophysical Research Letters, 36*(5), Article 2008GL036706. https://doi.org/10.1029/2008gl036706
+Wang, J., Zhang, J., Watanabe, E., Ikeda, M., Mizobata, K., Walsh, J. E., Bai, X., & Wu, B. (2009). Is the Dipole Anomaly a major driver to record lows in Arctic summer sea ice extent? *Geophysical Research Letters, 36*(5), Article 2008GL036706. https://doi.org/10.1029/2008gl036706
 
-Wang, M., & Overland, J. E. (2009). A sea ice free summer Arctic within 30 years?. *Geophysical Research Letters, 36*(7), Article 2009GL037820. https://doi.org/10.1029/2009gl037820
+Wang, M., & Overland, J. E. (2009). A sea ice free summer Arctic within 30 years? *Geophysical Research Letters, 36*(7), Article 2009GL037820. https://doi.org/10.1029/2009gl037820
 
 Wang, Y. J., Cheng, H., Edwards, R. L., An, Z. S., Wu, J. Y., Shen, C.-C., & Dorale, J. A. (2001). A high-resolution absolute-dated late Pleistocene monsoon record from hulu cave, China. *Science, 294*(5550), 2345–2348. https://doi.org/10.1126/science.1064618
 
@@ -4527,9 +4527,9 @@ Borowski, W. S., Paull, C. K., & Ussler, W. (1996). Marine pore-water sulfate pr
 
 Borowski, W. S., Paull, C. K., & Ussler, W. (1999). Global and local variations of interstitial sulfate gradients in deep-water, continental margin sediments: Sensitivity to underlying methane and gas hydrates. *Marine Geology, 159*(1-4), 131–154. https://doi.org/10.1016/s0025-3227(99)00004-3 [Foundation]
 
-Borowski, W. S., Rodriguez, N. M., Paull, C. K., & Ussler, W. (2013). Are 34S-enriched authigenic sulfide minerals a proxy for elevated methane flux and gas hydrates in the geologic record?. *Marine and Petroleum Geology, 43*, 381–395. https://doi.org/10.1016/j.marpetgeo.2012.12.009 [Foundation]
+Borowski, W. S., Rodriguez, N. M., Paull, C. K., & Ussler, W. (2013). Are 34S-enriched authigenic sulfide minerals a proxy for elevated methane flux and gas hydrates in the geologic record? *Marine and Petroleum Geology, 43*, 381–395. https://doi.org/10.1016/j.marpetgeo.2012.12.009 [Foundation]
 
-Boswell, R. (2009). Is gas hydrate energy within reach?. *Science, 325*(5943), 957–958. https://doi.org/10.1126/science.1175074 [Foundation]
+Boswell, R. (2009). Is gas hydrate energy within reach? *Science, 325*(5943), 957–958. https://doi.org/10.1126/science.1175074 [Foundation]
 
 Boswell, R., & Collett, T. S. (2011). Current perspectives on gas hydrate resources. *Energy Environ. Sci., 4*(4), 1206–1215. https://doi.org/10.1039/c0ee00203h [Foundation]
 
@@ -4687,7 +4687,7 @@ Knittel, K., & Boetius, A. (2009). Anaerobic oxidation of methane: Progress with
 
 Knittel, K., Lösekann, T., Boetius, A., Kort, R., & Amann, R. (2005). Diversity and distribution of methanotrophic archaea at cold seeps. *Applied and Environmental Microbiology, 71*(1), 467–479. https://doi.org/10.1128/aem.71.1.467-479.2005 [Foundation]
 
-Kvenvolden, K. A. (1988). Methane hydrate — A major reservoir of carbon in the shallow geosphere?. *Chemical Geology, 71*(1-3), 41–51. https://doi.org/10.1016/0009-2541(88)90104-0 [Foundation]
+Kvenvolden, K. A. (1988). Methane hydrate — A major reservoir of carbon in the shallow geosphere? *Chemical Geology, 71*(1-3), 41–51. https://doi.org/10.1016/0009-2541(88)90104-0 [Foundation]
 
 Kvenvolden, K. A. (1993). Gas hydrates—geological perspective and global change. *Reviews of Geophysics, 31*(2), 173–187. https://doi.org/10.1029/93rg00268 [Foundation]
 
@@ -4747,7 +4747,7 @@ McDonnell, S. L., Max, M. D., Cherkis, N. Z., & Czarnecki, M. F. (2000). Tectono
 
 Milkov, A. V. (2000). Worldwide distribution of submarine mud volcanoes and associated gas hydrates. *Marine Geology, 167*(1-2), 29–42. https://doi.org/10.1016/s0025-3227(00)00022-0 [Foundation]
 
-Milkov, A. V. (2004). Global estimates of hydrate-bound gas in marine sediments: How much is really out there?. *Earth-Science Reviews, 66*(3-4), 183–197. https://doi.org/10.1016/j.earscirev.2003.11.002 [Foundation]
+Milkov, A. V. (2004). Global estimates of hydrate-bound gas in marine sediments: How much is really out there? *Earth-Science Reviews, 66*(3-4), 183–197. https://doi.org/10.1016/j.earscirev.2003.11.002 [Foundation]
 
 Naehr, T. H., Eichhubl, P., Orphan, V. J., Hovland, M., Paull, C. K., Ussler, W., Lorenson, T. D., & Greene, H. G. (2007). Authigenic carbonate formation at hydrocarbon seeps in continental margin sediments: A comparative study. *Deep Sea Research Part II: Topical Studies in Oceanography, 54*(11-13), 1268–1291. https://doi.org/10.1016/j.dsr2.2007.04.010 [Foundation]
 
@@ -4763,7 +4763,7 @@ Paganoni, M., Cartwright, J. A., Foschi, M., Shipp, R. C., & Van Rensbergen, P. 
 
 Panieri, G., James, R. H., Camerlenghi, A., Westbrook, G. K., Consolaro, C., Cacho, I., Cesari, V., & Cervera, C. S. (2014). Record of methane emissions from the West Svalbard continental margin during the last 23.500yrs revealed by δ13C of benthic foraminifera. *Global and Planetary Change, 122*, 151–160. https://doi.org/10.1016/j.gloplacha.2014.08.014 [Foundation]
 
-Paull, C. K., Ussler, W., & Dillon, W. P. (1991). Is the extent of glaciation limited by marine gas‐hydrates?. *Geophysical Research Letters, 18*(3), 432–434. https://doi.org/10.1029/91gl00351 [Foundation]
+Paull, C. K., Ussler, W., & Dillon, W. P. (1991). Is the extent of glaciation limited by marine gas‐hydrates? *Geophysical Research Letters, 18*(3), 432–434. https://doi.org/10.1029/91gl00351 [Foundation]
 
 Peckmann, J., & Thiel, V. (2004). Carbon cycling at ancient methane–seeps. *Chemical Geology, 205*(3-4), 443–467. https://doi.org/10.1016/j.chemgeo.2003.12.025 [Foundation]
 
@@ -4835,7 +4835,7 @@ Torres, M. E., Wallmann, K., Tréhu, A. M., Bohrmann, G., Borowski, W. S., & Tom
 
 Treude, T., Niggemann, J., Kallmeyer, J., Wintersteller, P., Schubert, C. J., Boetius, A., & Jørgensen, B. B. (2005). Anaerobic oxidation of methane and sulfate reduction along the Chilean continental margin. *Geochimica et Cosmochimica Acta, 69*(11), 2767–2779. https://doi.org/10.1016/j.gca.2005.01.002 [Foundation]
 
-Tribovillard, N., du Châtelet, E. A., Gay, A., Barbecot, F., Sansjofre, P., & Potdevin, J.-L. (2013). Geochemistry of cold seepage-impacted sediments: Per-ascensum or per-descensum trace metal enrichment?. *Chemical Geology, 340*, 1–12. https://doi.org/10.1016/j.chemgeo.2012.12.012 [Foundation]
+Tribovillard, N., du Châtelet, E. A., Gay, A., Barbecot, F., Sansjofre, P., & Potdevin, J.-L. (2013). Geochemistry of cold seepage-impacted sediments: Per-ascensum or per-descensum trace metal enrichment? *Chemical Geology, 340*, 1–12. https://doi.org/10.1016/j.chemgeo.2012.12.012 [Foundation]
 
 Trung, N. N. (2012). The gas hydrate potential in the South China Sea. *Journal of Petroleum Science and Engineering, 88-89*, 41–47. https://doi.org/10.1016/j.petrol.2012.01.007
 
@@ -4919,7 +4919,7 @@ Zhuang, C., Chen, F., Cheng, S., Lu, H., Wu, C., Cao, J., & Duan, X. (2016). Lig
 
 586 classics, 75 foundations and 1 curated baselines.
 
-Abrajano, T. A., Sturchio, N. C., Bohlke, J. K., Lyon, G. L., Poreda, R. J., & Stevens, C. M. (1988). Methane-hydrogen gas seeps, zambales ophiolite, philippines: Deep or shallow origin?. *Chemical Geology, 71*(1-3), 211–222. https://doi.org/10.1016/0009-2541(88)90116-7
+Abrajano, T. A., Sturchio, N. C., Bohlke, J. K., Lyon, G. L., Poreda, R. J., & Stevens, C. M. (1988). Methane-hydrogen gas seeps, zambales ophiolite, philippines: Deep or shallow origin? *Chemical Geology, 71*(1-3), 211–222. https://doi.org/10.1016/0009-2541(88)90116-7
 
 Abrams, M. A. (2005). Significance of hydrocarbon seepage relative to petroleum generation and entrapment. *Marine and Petroleum Geology, 22*(4), 457–477. https://doi.org/10.1016/j.marpetgeo.2004.08.003
 
@@ -5033,9 +5033,9 @@ Borowski, W. S., Paull, C. K., & Ussler, W. (1997). Carbon cycling within the up
 
 Borowski, W. S., Paull, C. K., & Ussler, W. (1999). Global and local variations of interstitial sulfate gradients in deep-water, continental margin sediments: Sensitivity to underlying methane and gas hydrates. *Marine Geology, 159*(1-4), 131–154. https://doi.org/10.1016/s0025-3227(99)00004-3
 
-Borowski, W. S., Rodriguez, N. M., Paull, C. K., & Ussler, W. (2013). Are 34S-enriched authigenic sulfide minerals a proxy for elevated methane flux and gas hydrates in the geologic record?. *Marine and Petroleum Geology, 43*, 381–395. https://doi.org/10.1016/j.marpetgeo.2012.12.009
+Borowski, W. S., Rodriguez, N. M., Paull, C. K., & Ussler, W. (2013). Are 34S-enriched authigenic sulfide minerals a proxy for elevated methane flux and gas hydrates in the geologic record? *Marine and Petroleum Geology, 43*, 381–395. https://doi.org/10.1016/j.marpetgeo.2012.12.009
 
-Boswell, R. (2009). Is gas hydrate energy within reach?. *Science, 325*(5943), 957–958. https://doi.org/10.1126/science.1175074
+Boswell, R. (2009). Is gas hydrate energy within reach? *Science, 325*(5943), 957–958. https://doi.org/10.1126/science.1175074
 
 Boswell, R., & Collett, T. S. (2011). Current perspectives on gas hydrate resources. *Energy Environ. Sci., 4*(4), 1206–1215. https://doi.org/10.1039/c0ee00203h
 
@@ -5441,7 +5441,7 @@ Jørgensen, B. B., Weber, A., & Zopfi, J. (2001). Sulfate reduction and anaerobi
 
 Kallmeyer, J., & Boetius, A. (2004). Effects of temperature and pressure on sulfate reduction and anaerobic oxidation of methane in hydrothermal sediments of Guaymas Basin. *Applied and Environmental Microbiology, 70*(2), 1231–1233. https://doi.org/10.1128/aem.70.2.1231-1233.2004
 
-Kastner, M., Elderfield, H., & Martin, J. B. (1991). Fluids in convergent margins: What do we know about their composition, origin, role in diagenesis and importance for oceanic chemical fluxes?. *Philosophical Transactions of the Royal Society of London. Series A: Physical and Engineering Sciences, 335*(1638), 243–259. https://doi.org/10.1098/rsta.1991.0045
+Kastner, M., Elderfield, H., & Martin, J. B. (1991). Fluids in convergent margins: What do we know about their composition, origin, role in diagenesis and importance for oceanic chemical fluxes? *Philosophical Transactions of the Royal Society of London. Series A: Physical and Engineering Sciences, 335*(1638), 243–259. https://doi.org/10.1098/rsta.1991.0045
 
 Kauffman, E. G., Arthur, M. A., Howe, B., & Scholle, P. A. (1996). Widespread venting of methane-rich fluids in late cretaceous (campanian) submarine springs (tepee buttes), western interior seaway, u.s.a. *Geology, 24*(9), 799. https://doi.org/10.1130/0091-7613(1996)024<0799:wvomrf>2.3.co;2 [Foundation]
 
@@ -5511,7 +5511,7 @@ Kvamme, B. (2016). Thermodynamic limitations of the CO 2 /n 2 mixture injected i
 
 Kvamme, B., Graue, A., Buanes, T., Kuznetsova, T., & Ersland, G. (2007). Storage of CO2 in natural gas hydrate reservoirs and the effect of hydrate as an extra sealing in cold aquifers. *International Journal of Greenhouse Gas Control, 1*(2), 236–246. https://doi.org/10.1016/s1750-5836(06)00002-8
 
-Kvenvolden, K. A. (1988). Methane hydrate — A major reservoir of carbon in the shallow geosphere?. *Chemical Geology, 71*(1-3), 41–51. https://doi.org/10.1016/0009-2541(88)90104-0
+Kvenvolden, K. A. (1988). Methane hydrate — A major reservoir of carbon in the shallow geosphere? *Chemical Geology, 71*(1-3), 41–51. https://doi.org/10.1016/0009-2541(88)90104-0
 
 Kvenvolden, K. A. (1993). Gas hydrates—geological perspective and global change. *Reviews of Geophysics, 31*(2), 173–187. https://doi.org/10.1029/93rg00268
 
@@ -5637,7 +5637,7 @@ Martin, J. W., & Haney, T. A. (2005). Decapod crustaceans from hydrothermal vent
 
 Mascle, J., Mary, F., Praeg, D., Brosolo, L., Camera, L., Ceramicola, S., & Dupré, S. (2014). Distribution and geological control of mud volcanoes and other fluid/free gas seepage features in the Mediterranean Sea and nearby Gulf of Cadiz. *Geo-Marine Letters, 34*(2-3), 89–110. https://doi.org/10.1007/s00367-014-0356-4
 
-Maslin, M., Owen, M., Betts, R., Day, S., Dunkley Jones, T., & Ridgwell, A. (2010). Gas hydrates: Past and future geohazard?. *Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 368*(1919), 2369–2393. https://doi.org/10.1098/rsta.2010.0065
+Maslin, M., Owen, M., Betts, R., Day, S., Dunkley Jones, T., & Ridgwell, A. (2010). Gas hydrates: Past and future geohazard? *Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 368*(1919), 2369–2393. https://doi.org/10.1098/rsta.2010.0065
 
 Masuzawa, T., Handa, N., Kitagawa, H., & Kusakabe, M. (1992). Sulfate reduction using methane in sediments beneath a bathyal “cold seep” giant clam community off Hatsushima Island, Sagami Bay, Japan. *Earth and Planetary Science Letters, 110*(1-4), 39–50. https://doi.org/10.1016/0012-821x(92)90037-v
 
@@ -5669,7 +5669,7 @@ Mienert, J., Vanneste, M., Bünz, S., Andreassen, K., Haflidason, H., & Sejrup, 
 
 Milkov, A. V. (2000). Worldwide distribution of submarine mud volcanoes and associated gas hydrates. *Marine Geology, 167*(1-2), 29–42. https://doi.org/10.1016/s0025-3227(00)00022-0
 
-Milkov, A. V. (2004). Global estimates of hydrate-bound gas in marine sediments: How much is really out there?. *Earth-Science Reviews, 66*(3-4), 183–197. https://doi.org/10.1016/j.earscirev.2003.11.002 [Foundation]
+Milkov, A. V. (2004). Global estimates of hydrate-bound gas in marine sediments: How much is really out there? *Earth-Science Reviews, 66*(3-4), 183–197. https://doi.org/10.1016/j.earscirev.2003.11.002 [Foundation]
 
 Milkov, A. V. (2005). Molecular and stable isotope compositions of natural gas hydrates: A revised global dataset and basic interpretations in the context of geological settings. *Organic Geochemistry, 36*(5), 681–702. https://doi.org/10.1016/j.orggeochem.2005.01.010
 
@@ -5977,7 +5977,7 @@ Sloan, E. D. (1998). Gas hydrates: Review of physical/chemical properties. *Ener
 
 Sloan, E. D. (2003). Fundamental principles and applications of natural gas hydrates. *Nature, 426*(6964), 353–359. https://doi.org/10.1038/nature02135
 
-Smemo, K. A., & Yavitt, J. B. (2011). Anaerobic oxidation of methane: An underappreciated aspect of methane cycling in peatland ecosystems?. *Biogeosciences, 8*(3), 779–793. https://doi.org/10.5194/bg-8-779-2011
+Smemo, K. A., & Yavitt, J. B. (2011). Anaerobic oxidation of methane: An underappreciated aspect of methane cycling in peatland ecosystems? *Biogeosciences, 8*(3), 779–793. https://doi.org/10.5194/bg-8-779-2011
 
 Smith, A. J., Mienert, J., Bünz, S., & Greinert, J. (2014). Thermogenic methane injection via bubble transport into the upper Arctic Ocean from the hydrate‐charged Vestnesa Ridge, Svalbard. *Geochemistry, Geophysics, Geosystems, 15*(5), 1945–1959. https://doi.org/10.1002/2013gc005179 [Foundation]
 
@@ -6053,7 +6053,7 @@ Tavormina, P. L., Ussler, W., & Orphan, V. J. (2008). Planktonic and sediment-as
 
 Taylor, C. J., Miller, K. T., Koh, C. A., & Sloan, E. D. (2007). Macroscopic investigation of hydrate film growth at the hydrocarbon/water interface. *Chemical Engineering Science, 62*(23), 6524–6533. https://doi.org/10.1016/j.ces.2007.07.038 [Foundation]
 
-Teichert, B. M. A., & Luppold, F. W. (2013). Glendonites from an Early Jurassic methane seep — Climate or methane indicators?. *Palaeogeography, Palaeoclimatology, Palaeoecology, 390*, 81–93. https://doi.org/10.1016/j.palaeo.2013.03.001
+Teichert, B. M. A., & Luppold, F. W. (2013). Glendonites from an Early Jurassic methane seep — Climate or methane indicators? *Palaeogeography, Palaeoclimatology, Palaeoecology, 390*, 81–93. https://doi.org/10.1016/j.palaeo.2013.03.001
 
 Teichert, B. M. A., Bohrmann, G., & Suess, E. (2005). Chemoherms on Hydrate Ridge — Unique microbially-mediated carbonate build-ups growing into the water column. *Palaeogeography, Palaeoclimatology, Palaeoecology, 227*(1-3), 67–85. https://doi.org/10.1016/j.palaeo.2005.04.029
 
@@ -6079,7 +6079,7 @@ Torres, M. E., Bohrmann, G., Dubé, T. E., & Poole, F. G. (2003). Formation of m
 
 Torres, M. E., McManus, J., Hammond, D. E., de Angelis, M. A., Heeschen, K. U., Colbert, S. L., Tryon, M. D., Brown, K. M., & Suess, E. (2002). Fluid and chemical fluxes in and out of sediments hosting methane hydrate deposits on Hydrate Ridge, OR, I: Hydrological provinces. *Earth and Planetary Science Letters, 201*(3-4), 525–540. https://doi.org/10.1016/s0012-821x(02)00733-1
 
-Torres, M. E., Mix, A. C., Kinports, K., Haley, B., Klinkhammer, G. P., McManus, J., & de Angelis, M. A. (2003). Is methane venting at the seafloor recorded by δ13C of benthic foraminifera shells?. *Paleoceanography, 18*(3), Article 2002PA000824. https://doi.org/10.1029/2002pa000824
+Torres, M. E., Mix, A. C., Kinports, K., Haley, B., Klinkhammer, G. P., McManus, J., & de Angelis, M. A. (2003). Is methane venting at the seafloor recorded by δ13C of benthic foraminifera shells? *Paleoceanography, 18*(3), Article 2002PA000824. https://doi.org/10.1029/2002pa000824
 
 Torres, M. E., Tréhu, A. M., Cespedes, N., Kastner, M., Wortmann, U. G., Kim, J.-H., Long, P., Malinverno, A., Pohlman, J. W., Riedel, M., & Collett, T. (2008). Methane hydrate formation in turbidite sediments of northern Cascadia, IODP Expedition 311. *Earth and Planetary Science Letters, 271*(1-4), 170–180. https://doi.org/10.1016/j.epsl.2008.03.061
 
@@ -6097,7 +6097,7 @@ Treude, T., Niggemann, J., Kallmeyer, J., Wintersteller, P., Schubert, C. J., Bo
 
 Treude, T., Orphan, V., Knittel, K., Gieseke, A., House, C. H., & Boetius, A. (2007). Consumption of methane and CO 2 by methanotrophic microbial mats from gas seeps of the anoxic Black Sea. *Applied and Environmental Microbiology, 73*(7), 2271–2283. https://doi.org/10.1128/aem.02685-06
 
-Tribovillard, N., du Châtelet, E. A., Gay, A., Barbecot, F., Sansjofre, P., & Potdevin, J.-L. (2013). Geochemistry of cold seepage-impacted sediments: Per-ascensum or per-descensum trace metal enrichment?. *Chemical Geology, 340*, 1–12. https://doi.org/10.1016/j.chemgeo.2012.12.012
+Tribovillard, N., du Châtelet, E. A., Gay, A., Barbecot, F., Sansjofre, P., & Potdevin, J.-L. (2013). Geochemistry of cold seepage-impacted sediments: Per-ascensum or per-descensum trace metal enrichment? *Chemical Geology, 340*, 1–12. https://doi.org/10.1016/j.chemgeo.2012.12.012
 
 Tryon, M. D., Brown, K. M., & Torres, M. E. (2002). Fluid and chemical flux in and out of sediments hosting methane hydrate deposits on Hydrate Ridge, OR, II: Hydrological processes. *Earth and Planetary Science Letters, 201*(3-4), 541–557. https://doi.org/10.1016/s0012-821x(02)00732-x
 

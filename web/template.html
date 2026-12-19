@@ -77,46 +77,46 @@
     <section class="field-opening" id="intro" aria-labelledby="atlasTitle">
       <div class="folio-spread">
         <div class="folio-copy">
-          <p class="eyebrow imprint" data-i18n="intro_kicker">A field guide to polar science and cold seeps</p>
-          <h1 id="atlasTitle"><span data-i18n="intro_title_a">From sea ice</span>
-            <em data-i18n="intro_title_b">to cold seeps.</em></h1>
-          <p class="folio-summary" data-i18n="intro_summary">What lives in the ice, moves with the water, or persists beneath the seafloor? Follow the samples back to the studies and see what the evidence supports.</p>
-          <div class="folio-actions">
-            <button class="folio-primary" id="startFullText" type="button" data-i18n="intro_explore">Browse full-text papers</button>
-            <a class="folio-link" href="#coverage" data-i18n="intro_regions">Explore by region</a>
-          </div>
           <a class="folio-stamp" id="reviewStamp" href="#updates"></a>
+          <h1 id="atlasTitle"><span data-i18n="intro_title_a">Polar seas</span><span data-i18n="intro_title_b">and cold seeps</span></h1>
+          <p class="folio-summary" data-i18n="intro_summary">Studies of polar ecosystems and deep-sea cold seeps, indexed by where and how the researchers collected their samples.</p>
+          <form class="folio-search" id="folioSearch" role="search" action="#explorer">
+            <label class="sr-only" for="folioQuery" data-i18n="intro_search">Subject, place, author or DOI</label>
+            <input id="folioQuery" name="q" type="search" enterkeyhint="search" placeholder="Subject, place, author or DOI" data-i18n-placeholder="intro_search">
+            <button class="folio-primary" type="submit" data-i18n="header_search">Search</button>
+          </form>
+          <div class="folio-facts" role="group" aria-label="Atlas totals" data-i18n-aria="graph_totals">
+            <button type="button" id="startCurated"><span data-i18n="stat_sources">Curated papers</span> <strong id="statSources">–</strong></button>
+            <button type="button" id="startFullText"><span data-i18n="stat_full_text">Full-text reviewed</span> <strong id="statReviewed">–</strong></button>
+          </div>
         </div>
         <figure class="field-plate" id="fieldPlate" data-habitat="ice" aria-labelledby="plateTitle">
-          <figcaption class="plate-cap"><strong id="plateTitle" data-i18n="plate_title">Habitat cross-section</strong><span data-i18n="plate_schematic">Different sites · not to scale</span></figcaption>
           <div class="plate-image" aria-hidden="true"><!--__HABITAT_PLATE__--></div>
           <div class="plate-tabs" role="group" aria-label="Choose a sample habitat" data-i18n-aria="plate_controls">
-            <button type="button" data-habitat-choice="ice" aria-pressed="true" aria-controls="plateStudy"><small aria-hidden="true">01</small><span data-i18n="plate_ice">Sea ice</span></button>
-            <button type="button" data-habitat-choice="water" aria-pressed="false" aria-controls="plateStudy"><small aria-hidden="true">02</small><span data-i18n="plate_water">Water column</span></button>
-            <button type="button" data-habitat-choice="seafloor" aria-pressed="false" aria-controls="plateStudy"><small aria-hidden="true">03</small><span data-i18n="plate_seafloor">Seafloor</span></button>
+            <button type="button" data-habitat-choice="ice" aria-pressed="true" aria-controls="plateStudy"><span data-i18n="plate_ice">Sea ice</span></button>
+            <button type="button" data-habitat-choice="water" aria-pressed="false" aria-controls="plateStudy"><span data-i18n="plate_water">Water column</span></button>
+            <button type="button" data-habitat-choice="seafloor" aria-pressed="false" aria-controls="plateStudy"><span data-i18n="plate_seafloor">Seafloor</span></button>
           </div>
           <div class="plate-study" id="plateStudy" aria-live="polite" aria-atomic="true">
-            <div><p id="plateStudyMeta"></p><a id="plateStudyLink" href="#explorer"></a></div>
-            <svg aria-hidden="true" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.35"><path d="M3 5.5c3.7-.6 7 .3 10 2.5 3-2.2 6.3-3.1 10-2.5v15c-3.5-.6-6.9.2-10 2.3-3.1-2.1-6.5-2.9-10-2.3zM13 8v14"/></svg>
+            <div><a id="plateStudyLink" href="#explorer"></a><p id="plateStudyMeta"></p></div>
           </div>
+          <figcaption class="plate-cap"><strong id="plateTitle" data-i18n="plate_title">Habitat cross-section</strong><span data-i18n="plate_schematic">A composite of different sites, not to scale.</span></figcaption>
         </figure>
       </div>
-      <section class="atlas-metrics" aria-label="Atlas totals" data-i18n-aria="graph_totals">
-        <div class="atlas-metrics-inner">
-          <div class="atlas-metric"><strong id="statSources">–</strong><span data-i18n="stat_sources">Curated papers</span></div>
-          <button class="atlas-metric metric-button" id="metricFullText" type="button"><strong id="statReviewed">–</strong><span data-i18n="stat_full_text">Full-text reviewed</span></button>
-          <div class="atlas-metric"><strong id="statClaims">–</strong><span data-i18n="intro_claims">Evidence claims</span></div>
-          <a class="atlas-metric" href="#fieldLibraryPanel"><strong id="statCandidates">–</strong><span data-i18n="intro_discovery">Discovery records</span></a>
-        </div>
-      </section>
+      <nav class="regional-links" aria-label="Browse by region" data-i18n-aria="intro_regions">
+        <a class="region-index" href="#coverage"><span data-i18n="intro_regions">Browse by region</span><span aria-hidden="true"> ↓</span></a>
+        <a href="?pole=Arctic#explorer" data-region-link="arctic" data-i18n="region_arctic">Arctic</a>
+        <a href="?pole=Antarctic#explorer" data-region-link="antarctic" data-i18n="region_antarctic">Antarctic</a>
+        <a href="?collection=scs-cold-seeps#explorer" data-region-link="scs" data-i18n="region_scs">South China Sea</a>
+        <a href="?collection=global-cold-seeps#explorer" data-region-link="global" data-i18n="region_global">Global seeps</a>
+      </nav>
     </section>
 
     <section class="review-log" id="updates" tabindex="-1" aria-labelledby="updatesTitle">
       <div class="review-log-inner">
         <header class="review-log-header">
-          <p class="eyebrow" data-i18n="updates_kicker">Editorial record</p>
-          <h2 id="updatesTitle" data-i18n="updates_title">Review releases.</h2>
-          <p data-i18n="updates_intro">See what changed in each batch. Newly curated papers and records upgraded from abstract-only evidence are counted separately.</p>
+          <h2 id="updatesTitle" data-i18n="updates_title">Recent reviews</h2>
+          <p data-i18n="updates_intro">New papers and existing entries checked against the full text. Choose a batch to see its papers or download the references.</p>
           <label class="review-release-select" for="reviewReleaseSelect"><span data-i18n="updates_release_label">Review release</span><select id="reviewReleaseSelect"></select></label>
           <dl class="review-release-counts" id="reviewReleaseCounts"></dl>
         </header>
@@ -141,7 +141,7 @@
 
     <section class="coverage" id="coverage" aria-labelledby="coverageTitle">
       <header class="coverage-heading">
-        <div><p class="eyebrow" data-i18n="coverage_kicker">Geographic index</p><h2 id="coverageTitle" data-i18n="coverage_title">Where the studies are.</h2></div>
+        <div><h2 id="coverageTitle" data-i18n="coverage_title">Where the studies are.</h2></div>
         <p data-i18n="coverage_summary">Choose a region to read its papers. Bars show the share reviewed in full text. One study can appear in several regions.</p>
       </header>
       <div class="regional-spread">
@@ -174,7 +174,7 @@
 
     <section class="workspace" id="explorer" tabindex="-1" aria-labelledby="explorerTitle">
       <header class="workspace-heading">
-        <div><p class="eyebrow" data-i18n="explorer_kicker">Research workbench</p><h2 id="explorerTitle" data-i18n="explorer_title">Evidence explorer</h2><p data-i18n="explorer_summary">Filter the curated corpus, then open a paper to inspect its methods, findings, and citation limits.</p></div>
+        <div><h2 id="explorerTitle" data-i18n="explorer_title">Evidence explorer</h2><p id="explorerSummary"></p></div>
         <div class="workspace-links"><a href="#seepLibraryPanel" data-i18n="jump_seep_library">Cold-seep library</a><a href="#fieldLibraryPanel" data-i18n="jump_field_library">Field literature</a></div>
       </header>
       <div class="app-shell" id="appShell" data-results="main">
@@ -266,14 +266,14 @@
 
         <section class="panel comparison-panel" id="comparePanel" tabindex="-1" aria-labelledby="compareTitle" hidden>
           <header class="panel-header">
-            <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="compareTitle" data-i18n="comparison_title">Compare evidence</h2></div>
+            <div><h2 id="compareTitle" data-i18n="comparison_title">Compare evidence</h2></div>
           </header>
           <div id="compareBody"></div>
         </section>
 
         <section class="panel coverage-panel" id="coveragePanel" tabindex="-1" aria-labelledby="coverageMatrixTitle" hidden>
           <header class="panel-header">
-            <div><p class="eyebrow" data-i18n="comparison_kicker">Reading desk</p><h2 id="coverageMatrixTitle" data-i18n="coverage_matrix_title">What the evidence covers</h2><p data-i18n="coverage_matrix_intro">Each cell counts curated papers that support at least one claim of that kind. Select a cell to read them; empty cells show where the atlas has nothing yet.</p></div>
+            <div><h2 id="coverageMatrixTitle" data-i18n="coverage_matrix_title">What the evidence covers</h2><p data-i18n="coverage_matrix_intro">Each cell counts curated papers that support at least one claim of that kind. Select a cell to read them; empty cells show where the atlas has nothing yet.</p></div>
           </header>
           <div id="coverageBody"></div>
         </section>
@@ -285,7 +285,7 @@
     <section class="discovery-zone" id="discovery" aria-labelledby="discoveryTitle">
       <div class="discovery-inner">
       <header class="workspace-heading discovery-heading">
-        <div><p class="eyebrow" data-i18n="discovery_kicker">Literature discovery</p><h2 id="discoveryTitle" data-i18n="discovery_title">The discovery index.</h2><p data-i18n="discovery_summary">Search candidate records independently of the evidence desk. A DOI in this index does not mean its full text has been reviewed.</p></div>
+        <div><h2 id="discoveryTitle" data-i18n="discovery_title">Discovery index</h2><p id="discoverySummary"></p></div>
       </header>
       <div class="index-choices" role="group" aria-label="Choose a discovery index" data-i18n-aria="index_controls">
         <button type="button" data-index="fieldLibraryPanel" aria-controls="fieldLibraryPanel" aria-pressed="true" data-i18n="index_fields">All research fields</button>
@@ -327,7 +327,6 @@
 
     <section class="project-section" id="project" tabindex="-1" aria-labelledby="projectTitle">
       <div class="project-inner">
-        <p class="eyebrow" data-i18n="nav_project">Project</p>
         <h2 id="projectTitle" data-i18n="project_title">Read, cite, and reuse.</h2>
         <p class="project-summary" data-i18n="project_summary">The evidence, classification rules, and exports live in the same public repository. Discovery records are distinct from checked evidence.</p>
         <div class="project-grid">

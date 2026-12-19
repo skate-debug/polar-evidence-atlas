@@ -5514,35 +5514,37 @@ Data accessions / 数据登录号：PRJNA533183
 
 莱尔丘皮特断裂带甲烷渗漏的气体来源与历史
 
-Argentino, C., Waghorn, K. A., Vadakkepuliyambatta, S., Polteau, S., Bünz, S., & Panieri, G. (2021). Dynamic and history of methane seepage in the SW Barents Sea: New insights from Leirdjupet fault complex. *Scientific Reports, 11*(1), Article 4373. https://doi.org/10.1038/s41598-021-83542-0
+Argentino, C., Waghorn, K. A., Vadakkepuliyambatta, S., Polteau, S., Bünz, S., & Panieri, G. (2021). Dynamic and history of methane seepage in the SW Barents Sea: New insights from Leirdjupet Fault Complex. *Scientific Reports, 11*(1), Article 4373. https://doi.org/10.1038/s41598-021-83542-0
 
 **Study scope / 研究范围**: Active seepage at the Leirdjupet Fault Complex, southwest Barents Sea, 295–353 m water depth.
 
 西南巴伦支海 Leirdjupet 断裂带活跃渗漏，水深 295–353 m。
 
-**Design / 研究设计**: Analyze hydrocarbon gas, sediment chemistry, and methane-derived authigenic carbonates.
+**Design / 研究设计**: Three gravity cores and five multicores. The corrected Methods specify Rhizon porewater sampling and ion chromatography for sulfate; chronology uses sediment correlations and a radiocarbon tie point.
 
-分析烃类气体、沉积物化学和甲烷来源自生碳酸盐。
+3 根重力柱样及 5 组多管取样。更正后的方法明确使用 Rhizon 取孔隙水、离子色谱测硫酸盐；依据沉积地层对比和放射性碳年龄控制点建立年代框架。
 
-**Finding / 发现**: Gas is a microbial–thermogenic mixture from underlying Mesozoic formations, and emission is reconstructed after 14.5 cal ka BP, with carbonates linked to hydrate destabilization during Atlantic-water inflow and isostatic rebound.
+**Finding / 发现**: Sulfate approached zero at 34, 110 and 35 cm in cores 1136MC, 1143GC and 1174GC, respectively. The authors place the onset of methane release after 14.5 thousand calibrated years before present.
 
-气体为来自下伏中生界地层的微生物–热成因混合物；排放被重建为 14.5 cal ka BP 之后，碳酸盐与大西洋水流入和均衡反弹期间的水合物失稳相关。
+1136MC、1143GC、1174GC 三根柱样中硫酸盐分别在 34、110、35 厘米处接近零。作者推断甲烷释放开始于距今 1.45 万校正年之后。
 
 **Citation limits / 引用边界**: Onset and trigger are specific to this fault complex and are not present-day emission rates for the southwest Barents Sea.
 
 起始时间与触发机制针对该断裂带，不是西南巴伦支海的现今排放速率。
 
-**Discussion use / 讨论用途**: Cite for mixed gas sources and a deglacial onset when comparing Barents seep history.
+**Discussion use / 讨论用途**: Use the corrected paper for comparing sulfate depletion depths with a deglacial chronology, not for estimating present gas flux.
 
-比较巴伦支海冷泉历史时，用于混合气体来源和冰消期起始时间。
+引用更正后的论文比较硫酸盐耗尽深度和冰消期年代框架，不能据此估算现代气体通量。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Sampling time / 采样时间：CAGE 18–4 expedition aboard RV Helmer Hanssen. Ages of past seepage are reconstructed, not cruise dates. Helmer Hanssen 号 CAGE 18–4 航次。历史渗漏年代来自重建，并非采样日期。
 
-Evidence locator / 证据位置：Crossref abstract: mixed gas and emissions after 14.5 cal ka BP.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Crossref 摘要：混合气体与 14.5 cal ka BP 之后的排放。
+Evidence locator / 证据位置：Corrected Methods, pore water and headspace gas analyses; Results, pore water sulfate; Conclusions. Correction 10.1038/s41598-024-57482-4 also revises Fig. 4a,c.
 
-[Inspected source / 核查来源](https://doi.org/10.1038/s41598-021-83542-0) · `src:gcs-leirdjupet-seep-history` · Regional comparison / 区域比较
+更正后的方法中孔隙水与顶空气体分析；结果中孔隙水硫酸盐一节及结论。勘误 10.1038/s41598-024-57482-4 同时更正了图 4a、4c。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-021-83542-0) · `src:gcs-leirdjupet-seep-history` · Regional comparison / 区域比较
 
 ## Expanding the repertoire of electron acceptors for the anaerobic oxidation of methane in carbonates in the Atlantic and Pacific Ocean
 
@@ -6120,17 +6122,17 @@ Europe PMC 摘要：陆坡与陆架甲基汞对比，以及底栖扩散和再悬
 
 Zhao, R., Summers, Z. M., Christman, G. D., Yoshimura, K. M., & Biddle, J. F. (2020). Metagenomic views of microbial dynamics influenced by hydrocarbon seepage in sediments of the Gulf of Mexico. *Scientific Reports, 10*(1), Article 5772. https://doi.org/10.1038/s41598-020-62840-z
 
-**Study scope / 研究范围**: Five Gulf of Mexico seeps and two reference sites at 10–15 cm sediment depth.
+**Study scope / 研究范围**: Seven cores from two Gulf of Mexico seep areas and their margins, all sampled 10–15 cm below the seafloor.
 
-墨西哥湾五处冷泉与两处参照站，沉积物深度 10–15 cm。
+墨西哥湾两处冷泉区及其边缘的 7 根柱样，均取自海床下 10—15 厘米。
 
-**Design / 研究设计**: Compare gene-based taxonomic profiles and 49 reconstructed genomes across seep and reference sediments.
+**Design / 研究设计**: Compare functional markers in unassembled reads. Genome reconstruction used four seep and two reference cores, excluding transitional core D24, and yielded 49 genomes.
 
-跨冷泉与参照沉积物比较基因分类剖面及 49 个重建基因组。
+从未组装序列比较功能标记。基因组重建使用 4 根冷泉柱样和 2 根对照柱样，排除过渡点 D24，共获得 49 个基因组。
 
-**Finding / 发现**: Seep sediments favored ANME/SRB and nitrogen-fixation genes, while reference sediments showed stronger anammox-associated genomic signals.
+**Finding / 发现**: Seep sediments had a higher fraction of nifH reads than reference sediments (p = .0033), whereas the anammox marker hzo was more prominent at reference sites.
 
-冷泉沉积物偏向 ANME／SRB 及固氮基因，参照沉积物具有较强厌氧氨氧化相关基因组信号。
+冷泉沉积物的 nifH 序列占比高于对照沉积物（p = .0033），而厌氧氨氧化标记 hzo 在对照站更突出。
 
 **Citation limits / 引用边界**: Gene enrichment does not measure nitrogen fixation or anammox rates and cannot establish that seepage alone caused the difference.
 
@@ -6140,13 +6142,17 @@ Zhao, R., Summers, Z. M., Christman, G. D., Yoshimura, K. M., & Biddle, J. F. (2
 
 为区分冷泉相关与背景氮代谢提供匹配深度的比较。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：One spatial comparison. Sampling dates were not specified in the site description. 一次空间对比，站点描述未说明具体采样日期。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Sampling and site characterization; metagenome assembly and genome binning; Results, functional gene fractions, Fig. 4b–c.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/32238866) · `src:gcs-gom-seep-background-nitrogen` · Regional comparison / 区域比较
+采样与站点表征，宏基因组组装与分箱；结果中的功能基因比例及图 4b、4c。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41598-020-62840-z) · `src:gcs-gom-seep-background-nitrogen` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA553005
 
 ## Methanotrophic bacterial symbionts fuel dense populations of deep-sea feather duster worms (Sabellida, Annelida) and extend the spatial influence of methane seepage
 
@@ -6330,33 +6336,37 @@ Evidence locator / 证据位置：Study Site and Sampling Procedure; Results: Co
 
 Dong, X., Rattray, J. E., Campbell, D. C., Webb, J., Chakraborty, A., Adebayo, O., Matthews, S., Li, C., Fowler, M., Morrison, N. M., MacDonald, A., Groves, R. A., Lewis, I. A., Wang, S. H., Mayumi, D., Greening, C., & Hubert, C. R. J. (2020). Thermogenic hydrocarbon biodegradation by diverse depth-stratified microbial populations at a Scotian Basin cold seep. *Nature Communications, 11*(1), Article 5825. https://doi.org/10.1038/s41467-020-19648-2
 
-**Study scope / 研究范围**: A newly characterized Scotian Basin cold seep, from near-surface to sulfate-depleted sediments.
+**Study scope / 研究范围**: One 3.44 m piston core on the Scotian Slope off eastern Canada at 2,306 m water depth.
 
-斯科舍盆地新表征冷泉，从近表层至硫酸盐贫化沉积物。
+加拿大东部斯科舍陆坡，水深 2,306 米处的一根 3.44 米活塞柱样。
 
-**Design / 研究设计**: Integrate geophysics, chemistry, metagenomes and metabolites across sediment depth.
+**Design / 研究设计**: Compare marker profiles reconstructed from shotgun reads with 16S amplicons, qPCR, sulfate and hydrocarbon data across depth.
 
-跨沉积物深度联合地球物理、化学、宏基因组与代谢物分析。
+按深度比较宏基因组重构的标记序列、16S 扩增子、定量 PCR、硫酸盐及烃类数据。
 
-**Finding / 发现**: Hydrocarbon-associated populations and metabolic inventories changed with depth, including in sulfate-depleted horizons.
+**Finding / 发现**: At 60 cm below the seabed, ANME-1 accounted for 97% of the archaeal profile inferred from metagenomic 16S fragments. This layer had the lowest reported Shannon diversity (3.60) and the highest archaeal marker density.
 
-烃相关种群及代谢组成随深度改变，包括硫酸盐贫化层位。
+在海床下 60 厘米处，宏基因组 16S 片段推定的古菌群落中 ANME-1 占 97%。该层的香农多样性最低（3.60），古菌标记基因密度最高。
 
 **Citation limits / 引用边界**: Depth co-distributions and metabolic predictions cannot by themselves identify an alternative electron acceptor or its field rate.
 
 深度共分布与代谢预测本身不能确定替代电子受体或其现场速率。
 
-**Discussion use / 讨论用途**: Provide an Atlantic comparison for hydrocarbon metabolism below the sulfate-rich interface.
+**Discussion use / 讨论用途**: Compare microbial stratification near the inferred sulfate–methane transition with deeper sediment communities.
 
-为富硫酸盐界面下方烃代谢提供大西洋比较。
+可比较推定硫酸盐–甲烷转换带附近的微生物分层及更深层沉积物群落。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Sampling time / 采样时间：Single coring event; the sampling section gives no calendar date. 一次取芯，采样一节未给出具体日期。
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-摘要：研究设计与主要发现。
+Evidence locator / 证据位置：Methods, sampling and geochemical characterization; Results, depth-stratified communities, Table 2 and Fig. 2a–c.
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/33203858) · `src:gcs-scotian-hydrocarbon-depth` · Regional comparison / 区域比较
+方法中的采样与地球化学表征；结果中的群落深度分层，表 2 及图 2a—c。
+
+[Inspected source / 核查来源](https://www.nature.com/articles/s41467-020-19648-2) · `src:gcs-scotian-hydrocarbon-depth` · Regional comparison / 区域比较
+
+Data accessions / 数据登录号：PRJNA598277
 
 ## “ Candidatus Ethanoperedens,” a Thermophilic Genus of Archaea Mediating the Anaerobic Oxidation of Ethane
 

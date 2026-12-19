@@ -6813,18 +6813,18 @@
       "pmid": "41683524",
       "pmcid": "PMC12899971",
       "url": "https://doi.org/10.3390/molecules31030547",
-      "compartments": [],
+      "compartments": [
+        "sediment"
+      ],
       "topics": [
-        "genomes",
-        "phosphorus",
         "cultivation",
-        "disturbance"
+        "genomes"
       ],
       "sites": [
         "regional"
       ],
       "priority": "microbial",
-      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "inspected-scs-supplement"
       ],
@@ -16150,12 +16150,15 @@
       "compartments": [
         "symbiosis"
       ],
-      "topics": [],
+      "topics": [
+        "symbioses",
+        "microeukaryotes"
+      ],
       "sites": [
         "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep",
         "scs_haima"
@@ -33776,7 +33779,7 @@
       "pmcid": "PMC8652127",
       "url": "https://doi.org/10.3389/fmicb.2021.725159",
       "compartments": [
-        "unspecified"
+        "sediment"
       ],
       "topics": [
         "cultivation",
@@ -35134,7 +35137,9 @@
       "pmid": "34222661",
       "pmcid": "PMC8231396",
       "url": "https://doi.org/10.1080/23802359.2021.1923422",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
         "genomes"
       ],
@@ -35142,7 +35147,7 @@
         "regional"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],

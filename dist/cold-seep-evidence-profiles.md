@@ -9382,13 +9382,13 @@ Zhang, J., Zhang, Y., Liu, R., Cai, R., Liu, F., & Sun, C. (2021). *Iocasia fons
 
 结合分离株分类、多糖生长实验、发酵产物测量及转录分析。
 
-**Sampling scope / 采样范围**: Iocasia fonsfrigidae NS-1 from an SCS deep-sea cold seep.
+**Sampling scope / 采样范围**: One Iocasia fonsfrigidae isolate, NS-1, from sediment 7–19 cm below the seabed at a South China Sea seep in about 1,143 m of water.
 
-南海深海冷泉来源 Iocasia fonsfrigidae NS-1。
+菌株 Iocasia fonsfrigidae NS-1 分离自南海水深约 1,143 米冷泉的海床下 7—19 厘米沉积物。
 
-**Time / 时间**: Sampling date not specified in the inspected abstract.
+**Time / 时间**: September 2017; KEXUE ROV sampling.
 
-所核查摘要未说明采样日期。
+2017 年 9 月，由“科学”号遥控潜水器采样。
 
 **Methods / 方法**: Microbial cultivation; Laboratory incubation; Isolate genome sequencing
 
@@ -9398,21 +9398,23 @@ Zhang, J., Zhang, Y., Liu, R., Cai, R., Liu, F., & Sun, C. (2021). *Iocasia fons
 
 底物利用与发酵产物
 
-**Findings / 发现**: NS-1 used multiple tested carbohydrates and produced hydrogen and organic fermentation products, providing a cultivable model of seep carbohydrate processing.
+**Findings / 发现**: The authors detected acetate, ethanol, butyrate, hydrogen and carbon dioxide among the fermentation products of NS-1 in laboratory tests.
 
-NS-1 利用多种受测碳水化合物，产生氢及有机发酵产物，可作为冷泉多糖加工的可培养模型。
+研究在 NS-1 的实验室发酵产物中检出乙酸、乙醇、丁酸、氢气和二氧化碳。
 
 **Citation limits / 引用边界**: Isolate products do not establish partner uptake or the organism's contribution to natural seep carbon turnover.
 
 分离株产物不能证明其他伙伴的利用或该菌对天然冷泉碳周转的贡献。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-10-12.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract: study design and principal results.
+Evidence locator / 证据位置：Methods, isolation and source sediment; Results, anaerobic metabolism, Fig. 4; data availability.
 
-摘要：研究设计与主要结果。
+方法中的分离株来源与沉积物描述；结果中的厌氧代谢一节及图 4；数据可用性声明。
 
-[Inspected source / 核查来源](https://europepmc.org/article/MED/34899621) · `src:scs-iocasia-carbohydrate-fermentation`
+[Inspected source / 核查来源](https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.725159/full) · `src:scs-iocasia-carbohydrate-fermentation`
+
+Data accessions / 数据登录号：MK418264.1, CP046640, PRJNA666065
 
 ## Microbial Eukaryotes Associated With Sediments in Deep-Sea Cold Seeps
 
@@ -9713,6 +9715,54 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 摘要：研究设计与主要结果。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/34878325) · `src:scs-acpsf1-archaeal-marker`
+
+## The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet Bathyacmaea lactea
+
+南海深海笠贝 Bathyacmaea lactea 的线粒体全基因组及系统发育分析
+
+Liu, Y., Li, Y., Wang, M., Bao, Z., & Wang, S. (2021). The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet *Bathyacmaea lactea*. *Mitochondrial DNA Part B, 6*(7), 2090–2091. https://doi.org/10.1080/23802359.2021.1923422
+
+**Design / 研究设计**: Assemble the mitochondrial genome from tissue DNA and compare 13 protein-coding genes across gastropods.
+
+利用组织 DNA 组装线粒体基因组，比较腹足类的 13 个蛋白质编码基因。
+
+**Sampling scope / 采样范围**: A limpet from a South China Sea seep at 1,168 m depth, collected by the Kexue remotely operated vehicle.
+
+“科学”号搭载的遥控潜水器在南海水深 1,168 米的冷泉采集的一只笠贝。
+
+**Time / 时间**: One specimen, voucher BL201810. The collection date is not stated in the sampling paragraph.
+
+单个标本，凭证编号 BL201810。采样段落未注明采集日期。
+
+**Methods / 方法**: Phylogenetic analysis
+
+系统发育分析
+
+**Measured or derived / 测量或推导指标**: Annotated mitochondrial sequence MW309841.; Maximum-likelihood tree based on mitochondrial proteins.
+
+线粒体序列 MW309841 的注释结果。；基于线粒体蛋白构建的最大似然树。
+
+**Findings / 发现**: The 18,446 bp mitochondrial assembly contained 13 protein-coding genes, two rRNA genes and 22 tRNA genes. The mitochondrial tree grouped B. lactea with B. nipponica.
+
+线粒体基因组组装长度为 18,446 bp，含 13 个蛋白质编码基因、2 个 rRNA 基因和 22 个 tRNA 基因。 线粒体系统树将 B. lactea 与 B. nipponica 聚为一支。
+
+**Citation limits / 引用边界**: One host genome cannot establish population diversity, symbiotic partners or methane utilization.
+
+单个宿主的基因组无法确定种群多样性、共生伙伴或甲烷利用情况。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
+
+Evidence locator / 证据位置：Main text, mitogenome description immediately before the phylogenetic analysis.
+
+正文系统发育分析前的线粒体基因组描述。
+
+Evidence locator / 证据位置：Fig. 1 and preceding paragraph.
+
+图 1 及前文。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8231396/) · `src:fl-kexue-scs-bathyacmaea-mitogenome`
+
+Data accessions / 数据登录号：MW309841, PRJNA713489, SRR13932351, SAMN18252891
 
 ## The complete mitogenome of Phymorhynchus sp. (Neogastropoda, Conoidea, Raphitomidae) provides insights into the deep‐sea adaptive evolution of Conoidea
 

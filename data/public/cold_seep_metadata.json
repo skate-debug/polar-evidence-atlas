@@ -33200,9 +33200,7 @@
       "DOI": "10.1080/23802359.2021.1923422",
       "type": "journal-article",
       "page": "2090-2091",
-      "title": [
-        "The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet <i>Bathyacmaea lactea</i>"
-      ],
+      "title": "The complete mitochondrial genome and phylogenetic analysis of the deep-sea limpet <i>Bathyacmaea lactea</i>",
       "volume": "6",
       "author": [
         {
@@ -33303,9 +33301,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Mitochondrial DNA Part B"
-      ],
+      "container-title": "Mitochondrial DNA Part B",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -33316,7 +33312,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1080/23802359.2021.1923422",
+      "URL": "http://dx.doi.org/10.1080/23802359.2021.1923422",
       "relation": {}
     },
     "10.1093/femsec/fix101": {
