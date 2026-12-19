@@ -60751,5 +60751,2233 @@
         "polar-earth-system"
       ]
     }
+  },
+  {
+    "id": "src:fl-thwaites-grounded-ice-seawater-intrusions",
+    "doi": "10.1073/pnas.2404766121",
+    "citation_key": "FLThwaitesGroundedIceSeawaterIntrusions",
+    "title": "Widespread seawater intrusions beneath the grounded ice of Thwaites Glacier, West Antarctica",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:west-antarctica",
+      "region:amundsen-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Daily-repeat satellite radar interferometry of a glacier grounding zone",
+    "study_profile": {
+      "spatial_scope": "The main trunk of Thwaites Glacier, West Antarctica, including the ice grounding zone and upstream bed depressions.",
+      "temporal_scope": "ICEYE synthetic-aperture radar interferometry collected in March–June 2023, compared with grounding-zone mappings from 2016–2018.",
+      "sample_design": "Measured tide-related vertical ice motion with daily differential interferometry, mapped the grounding zone, and compared seawater-intrusion locations with a subglacial hydrology model.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Daily-repeat ICEYE differential interferometry in March–June 2023.",
+        "Comparison of 2023 ICEYE grounding-zone maps with earlier mappings."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The ice grounding zone is 6 km wide in the central part of Thwaites with shallow bed slopes, and 2 km wide along its flanks with steep basal slopes.",
+      "Comparing the 2023 ICEYE mapping with grounding-zone mappings from 2016 to 2018, the grounding zone retreated 3.5 ± 1 km at the glacier centre, a rate of about 0.5 km per year."
+    ],
+    "limitations": [
+      "The interferometry records differential vertical motion, not an absolute grounding-line position, and the melt implications are calculated from stated ocean heat assumptions rather than measured melt."
+    ],
+    "cite_for": [
+      "Cite for a 6 km-wide grounding zone on the central Thwaites trunk and for kilometre-scale seawater intrusions beneath grounded ice at high tide."
+    ],
+    "do_not_overcite": [
+      "The interferometry records differential vertical motion, not an absolute grounding-line position, and the melt implications are calculated from stated ocean heat assumptions rather than measured melt."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145208/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-glambie-global-glacier-mass-2000-2023",
+    "doi": "10.1038/s41586-024-08545-z",
+    "citation_key": "FLGlambieGlobalGlacierMass20002023",
+    "title": "Community estimate of global glacier mass changes from 2000 to 2023",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Community intercomparison of glacier mass change from in situ and remote-sensing observations",
+    "study_profile": {
+      "spatial_scope": "Glaciers worldwide, separated from the Greenland and Antarctic ice sheets, aggregated from 19 first-order glacier regions.",
+      "temporal_scope": "2000 to 2023, compared between 2000–2011 and 2012–2023.",
+      "sample_design": "Compiled, homogenized and combined regional glacier mass-change estimates from glaciological observations, DEM differencing, altimetry and gravimetry.",
+      "habitats": [],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Combined community estimate across 19 glacier regions.",
+        "Comparison of the two halves of the 2000–2023 record."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Glaciers worldwide lost mass at an average annual rate of −273 ± 16 Gt per year from 2000 to 2023, contributing 18 ± 1 mm to global sea-level rise.",
+      "Glacier mass-loss rates increased by 36 ± 10% between 2000–2011 and 2012–2023, from −231 ± 23 Gt per year to −314 ± 23 Gt per year."
+    ],
+    "limitations": [
+      "The estimate excludes the Greenland and Antarctic ice sheets themselves, and regional results depend on which observation methods were available."
+    ],
+    "cite_for": [
+      "Cite for a global glacier mass loss of 273 ± 16 Gt per year in 2000–2023 and for the 36 ± 10% increase in loss rate between the two halves of that period."
+    ],
+    "do_not_overcite": [
+      "The estimate excludes the Greenland and Antarctic ice sheets themselves, and regional results depend on which observation methods were available."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11903323/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-utqiagvik-thaw-permafrost-redox-metagenomes",
+    "doi": "10.1128/msphere.00259-24",
+    "citation_key": "FLUtqiagvikThawPermafrostRedoxMetagenomes",
+    "title": "Genomic insights into redox-driven microbial processes for carbon decomposition in thawing Arctic soils and permafrost",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Arctic viruses"
+    ],
+    "regions": [
+      "region:utqiagvik"
+    ],
+    "expedition_ids": [],
+    "study_type": "Anaerobic thaw incubation with shotgun metagenomes, MAGs and viral contigs",
+    "study_profile": {
+      "spatial_scope": "Active-layer and permafrost soils from a low-centred polygon at the Barrow Environmental Observatory, Utqiaġvik, Alaska.",
+      "temporal_scope": "Cores collected in April 2012 and 2013 and incubated anaerobically at +4 °C for 60 days.",
+      "sample_design": "Incubated active-layer and permafrost soils without oxygen, sequenced metagenomes before and after incubation, reconstructed MAGs and viral contigs, and compared community and pathway shifts.",
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "16S-independent metagenomic taxonomic profiles before and after 60-day incubation.",
+        "Gene abundances, MAG shifts and previously reported incubation gas and iron chemistry."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:fermentation",
+        "process:methanogenesis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After anaerobic incubation, permafrost community composition changed significantly, with Firmicutes becoming the most abundant phylum followed by Bacteroidota, whereas active-layer composition did not change significantly in the read-based analysis.",
+      "The authors conclude that fermentation together with Fe3+ and SO42− reduction constrained methanogenesis in thawed permafrost, where CH4 production remained minimal despite mcr genes."
+    ],
+    "limitations": [
+      "The incubations are laboratory simulations of thaw, one active-layer replicate was lost, and pathway inferences come from gene abundances rather than in situ rates."
+    ],
+    "cite_for": [
+      "Cite for the post-thaw shift of permafrost communities toward fermentative Firmicutes and Bacteroidota, and for iron and sulfate reduction limiting methane production in these incubations."
+    ],
+    "do_not_overcite": [
+      "The incubations are laboratory simulations of thaw, one active-layer replicate was lost, and pathway inferences come from gene abundances rather than in situ rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11288003/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "arctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-fjord-glacier-retreat-ecosystems",
+    "doi": "10.1038/s41561-023-01218-y",
+    "citation_key": "FLGreenlandFjordGlacierRetreatEcosystems",
+    "title": "Glacier retreat alters downstream fjord ecosystem structure and function in Greenland",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Monthly fjord sampling of hydrography, plankton and CO2",
+    "study_profile": {
+      "spatial_scope": "Nuup Kangerlua, fed by marine-terminating glaciers, and Ameralik, fed by a land-terminating glacier, in southwest Greenland.",
+      "temporal_scope": "Monthly samples through 2016 at stations GF10 and AM10.",
+      "sample_design": "Compared seasonal hydrography, phytoplankton, bacteria, mesozooplankton and pCO2 in two neighbouring fjords with contrasting glacier termini.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:flow-cytometry",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Seasonal productivity and pCO2 comparison of Nuup Kangerlua and Ameralik in 2016.",
+        "Flow-cytometric bacterial counts."
+      ],
+      "focal_taxa": [
+        "taxon:diatoms"
+      ],
+      "focal_processes": [
+        "process:primary-succession"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The fjord influenced by the land-terminating glacier had only one-third of the annual productivity and half the CO2 uptake of the fjord downstream from marine-terminating glaciers.",
+      "From June to September, bacterial abundance in Ameralik surface waters was up to ten times higher than in Nuup Kangerlua, and an August surface sample in Ameralik reached 3.7 × 10^6 cells ml−1."
+    ],
+    "limitations": [
+      "Each fjord was represented by one station in a single year, so the contrast is a paired case study rather than a Greenland-wide survey."
+    ],
+    "cite_for": [
+      "Cite for diatom-dominated summer production in the marine-terminating fjord versus a bacteria- and picophytoplankton-dominated, lower-productivity land-terminating fjord."
+    ],
+    "do_not_overcite": [
+      "Each fjord was represented by one station in a single year, so the contrast is a paired case study rather than a Greenland-wide survey."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10409648/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-fram-strait-meltwater-carbon-pump",
+    "doi": "10.1038/s41467-021-26943-z",
+    "citation_key": "FLFramStraitMeltwaterCarbonPump",
+    "title": "Sea-ice derived meltwater stratification slows the biological carbon pump: results from continuous observations",
+    "year": 2021,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:fram-strait"
+    ],
+    "expedition_ids": [],
+    "study_type": "Two-year moored physical and biogeochemical time series",
+    "study_profile": {
+      "spatial_scope": "Mooring clusters HG-IV and F4 in Fram Strait, the deep-water gateway between the Arctic Ocean and the Nordic Seas.",
+      "temporal_scope": "Continuous observations spanning 2017 and 2018, contrasting a meltwater-stratified year with a mixed-layer year.",
+      "sample_design": "Combined moored sensors, sediment traps, ship surveys and satellite ice data to compare bloom timing, export and benthic food supply under two stratification regimes.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:sediment-trap"
+      ],
+      "measured_or_derived": [
+        "Two-year moored time series at Fram Strait HG-IV.",
+        "Sediment-trap and water-column carbon export estimates (Table 1)."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:biological-carbon-pump",
+        "process:carbon-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Compared with ice-unaffected conditions, sea-ice-derived meltwater stratification slowed the biological carbon pump by 4 months, shifting the system from export toward retention.",
+      "Between early March and late August, more than twice as much particulate organic carbon reached the seafloor in the mixed-layer regime than in the meltwater regime."
+    ],
+    "limitations": [
+      "The contrast is between two years at the same moorings, and ice-algal export early in the year was not fully accounted for."
+    ],
+    "cite_for": [
+      "Cite for a four-month slowing of the biological carbon pump under sea-ice meltwater stratification, and for more than twice as much POC reaching the seafloor by late August in the mixed-layer regime."
+    ],
+    "do_not_overcite": [
+      "The contrast is between two years at the same moorings, and ice-algal export early in the year was not fully accounted for."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674288/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-skua-h5n1-mortality-pathology",
+    "doi": "10.1038/s41598-025-34736-3",
+    "citation_key": "FLAntarcticSkuaH5N1MortalityPathology",
+    "title": "The expanding H5N1 avian influenza panzootic causes high mortality of skuas in Antarctica",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Field mortality survey with virology, bacteriology and pathology",
+    "study_profile": {
+      "spatial_scope": "Ten sites in the South Shetland Islands and Trinity Peninsula region, with intensive investigation at Beak Island.",
+      "temporal_scope": "Expedition survey in March 2024.",
+      "sample_design": "Examined dead and live seabirds and mammals, tested tissues and environmental swabs, and co-localized viral antigen with histological lesions.",
+      "habitats": [
+        "habitat:seabird-colony",
+        "habitat:wildlife-host"
+      ],
+      "methods": [
+        "method:viral-whole-genome-sequencing",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Combined virological, bacteriological and pathological examination.",
+        "RT-qPCR of environmental faecal swabs."
+      ],
+      "focal_taxa": [
+        "taxon:avian-influenza-a",
+        "taxon:h5n1-clade-2344b"
+      ],
+      "focal_processes": [
+        "process:pathogen-spillover"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "HPAI was diagnosed as the probable cause of an unusual mortality event involving at least 10 of 46 skuas found dead at Beak Island, based on high H5N1 RNA loads, antigen expression and lesions in brain and other organs.",
+      "None of the environmental faecal swabs from live skuas at Beak Island (0/42), Hope Bay (0/20), Devil Island (0/11) or Paulet Island (0/11) tested positive for H5N1 HPAIV RNA."
+    ],
+    "limitations": [
+      "The survey is a March snapshot at visited sites, and the 46 dead skuas at Beak Island are a minimum count of that mortality event."
+    ],
+    "cite_for": [
+      "Cite for pathological confirmation that H5N1 HPAIV caused skua deaths at Beak Island in March 2024, including brain tropism."
+    ],
+    "do_not_overcite": [
+      "The survey is a March snapshot at visited sites, and the 46 dead skuas at Beak Island are a minimum count of that mortality event."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12868857/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-siberian-wet-summer-permafrost-thaw",
+    "doi": "10.1038/s41467-022-29248-x",
+    "citation_key": "FLSiberianWetSummerPermafrostThaw",
+    "title": "Extremely wet summer events enhance permafrost thaw for multiple years in Siberian tundra",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Controlled field irrigation experiment with soil thermal-hydrological modelling",
+    "study_profile": {
+      "spatial_scope": "A drained thaw-lake basin in the Kytalyk Nature Reserve, Indigirka Lowlands, north-eastern Siberia.",
+      "temporal_scope": "Irrigation in one summer, with thaw-depth follow-up over the next two summers.",
+      "sample_design": "Irrigated 10 plots with +100 mm summer water, kept 10 control plots, measured thaw depth, water table and soil moisture, and used a calibrated thermal-hydrological model.",
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:in-situ-incubation"
+      ],
+      "measured_or_derived": [
+        "Controlled irrigation versus control plots.",
+        "Repeated thaw-depth measurements after the irrigation summer."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A 120% increase (+100 mm) in summer rainfall enhanced thaw depth by up to 35%.",
+      "Thaw depths remained higher in irrigated plots than in controls in early August of the two following summers, by 4.3 cm (+18%) in 2019 and 5.6 cm (+35%) in 2020."
+    ],
+    "limitations": [
+      "The experiment is one Siberian site and one irrigation treatment; the authors note that rainfall effects likely vary with soil texture and stratigraphy."
+    ],
+    "cite_for": [
+      "Cite for thaw depths up to 35% deeper after one extremely wet summer, with the effect still present two summers later."
+    ],
+    "do_not_overcite": [
+      "The experiment is one Siberian site and one irrigation treatment; the authors note that rainfall effects likely vary with soil texture and stratigraphy."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8943195/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-cooling-global-teleconnection",
+    "doi": "10.1073/pnas.2300881120",
+    "citation_key": "FLSouthernOceanCoolingGlobalTeleconnection",
+    "title": "Global impacts of recent Southern Ocean cooling",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Paired coupled-model ensembles with and without observed Southern Ocean SST anomalies",
+    "study_profile": {
+      "spatial_scope": "Southern Ocean sea surface temperatures and their modelled teleconnections to Antarctic sea ice, the tropical Pacific and the North Pacific.",
+      "temporal_scope": "Historical radiative forcing with Southern Ocean SST anomalies constrained to observations over the satellite era cooling period discussed as 1979–2013.",
+      "sample_design": "Compared freely evolving historical ensembles with ensembles in which Southern Ocean SSTs follow observations, in models with stronger and weaker subtropical cloud feedbacks.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Paired CESM2 historical ensembles with pacemaker Southern Ocean SSTs.",
+        "Comparison of models with stronger and weaker subtropical cloud feedbacks."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:southern-ocean-teleconnection"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the model with stronger subtropical cloud feedbacks, constraining Southern Ocean SSTs to observations produced Antarctic sea-ice expansion, southeastern tropical Pacific cooling, a northward-shifted Hadley circulation, Aleutian low weakening and North Pacific warming.",
+      "The Southern Ocean teleconnection was largely indiscernible in the CMIP5-generation model with unrealistically weak cloud feedbacks."
+    ],
+    "limitations": [
+      "The teleconnection is a model result whose strength depends on cloud feedbacks and historical forcing, not a direct observational attribution."
+    ],
+    "cite_for": [
+      "Cite for a modelled global teleconnection from observed Southern Ocean cooling that appears when subtropical cloud feedbacks are stronger and more realistic."
+    ],
+    "do_not_overcite": [
+      "The teleconnection is a model result whose strength depends on cloud feedbacks and historical forcing, not a direct observational attribution."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10372617/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-upland-soil-methane-sink",
+    "doi": "10.1038/s41558-023-01785-3",
+    "citation_key": "FLArcticUplandSoilMethaneSink",
+    "title": "Arctic soil methane sink increases with drier conditions and higher ecosystem respiration",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Automated and manual chamber methane fluxes with laboratory tests",
+    "study_profile": {
+      "spatial_scope": "Well-drained Arctic and sub-Arctic soils at Trail Valley Creek, Havikpak Creek and Scotty Creek in the Northwest Territories, and Kilpisjärvi in Finnish Lapland.",
+      "temporal_scope": "Automated chambers at Trail Valley Creek plus manual campaigns in 2018–2021, totalling more than 40,000 hourly flux observations.",
+      "sample_design": "Measured CH4, CO2 and soil moisture across 14 surface types, combined with laboratory incubations and a machine-learning attribution of flux drivers.",
+      "habitats": [
+        "habitat:polar-soil",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Chamber flux observations across sites and surface types.",
+        "Statistical and machine-learning analysis of flux drivers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Consumption of atmospheric CH4 occurred at all four sites at a mean rate of 0.092 ± 0.011 mg CH4 m−2 h−1.",
+      "Soil moisture outweighed temperature as an abiotic control of CH4 uptake, with drier soils taking up more methane."
+    ],
+    "limitations": [
+      "The sites are well-drained uplands, not wetlands, and the authors state that the mechanisms linking uptake to ecosystem respiration remain unclear."
+    ],
+    "cite_for": [
+      "Cite for consistent atmospheric methane uptake by well-drained Arctic soils and for soil moisture outweighing temperature as an abiotic control."
+    ],
+    "do_not_overcite": [
+      "The sites are well-drained uplands, not wetlands, and the authors state that the mechanisms linking uptake to ecosystem respiration remain unclear."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10550823/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-thwaites-teis-suppressed-basal-melt",
+    "doi": "10.1038/s41586-022-05586-0",
+    "citation_key": "FLThwaitesTeisSuppressedBasalMelt",
+    "title": "Suppressed basal melting in the eastern Thwaites Glacier grounding zone",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:west-antarctica",
+      "region:amundsen-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Hot-water borehole, Icefin ROV and ApRES observations of a grounding zone",
+    "study_profile": {
+      "spatial_scope": "The grounding zone of Thwaites Eastern Ice Shelf, about 1.5–2.0 km downstream of the grounding line.",
+      "temporal_scope": "Borehole campaign with ocean and melt observations spanning 2019–2021.",
+      "sample_design": "Drilled through 587 m of ice, profiled the 54-m water column, surveyed with Icefin, and measured basal melt with ApRES.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "ApRES basal-melt measurements at five sites.",
+        "Three-equation model forced with borehole observations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Despite high thermal driving, basal melt rates beneath the Thwaites Eastern Ice Shelf grounding zone averaged no more than 2.0–5.4 m per year.",
+      "When forced with observed current speeds and thermal driving, the canonical three-equation melt model predicted melt rates upward of 14 m per year, with a maximum of 32 m per year, often exceeding observations by more than an order of magnitude."
+    ],
+    "limitations": [
+      "The authors state that these modest melt rates are not representative of the main trunk of Thwaites Glacier, where melting is expected to be much higher."
+    ],
+    "cite_for": [
+      "Cite for observed basal melt rates of no more than 2.0–5.4 m per year beneath the eastern Thwaites grounding zone despite warm water, and for the three-equation model over-predicting those rates."
+    ],
+    "do_not_overcite": [
+      "The authors state that these modest melt rates are not representative of the main trunk of Thwaites Glacier, where melting is expected to be much higher."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9931584/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-ross-sea-antarctic-fish-gill-viromes",
+    "doi": "10.1093/ve/veae050",
+    "citation_key": "FLRossSeaAntarcticFishGillViromes",
+    "title": "Viromes of Antarctic fish resemble the diversity found at lower latitudes",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:ross-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Gill metatranscriptomes of Antarctic fish",
+    "study_profile": {
+      "spatial_scope": "Eleven Antarctic fish species from the Ross Sea region, spanning Perciformes, Gadiformes and Scorpaeniformes.",
+      "temporal_scope": "Fish collected from early December 2021 to mid-January 2022 at depths of 522–1,810 m.",
+      "sample_design": "Sequenced pooled gill metatranscriptomes from 248 samples, assembled viral transcripts, and compared virome composition by host order and body-mass group.",
+      "habitats": [
+        "habitat:wildlife-host",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:metatranscriptomics",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "RdRp phylogenies from gill metatranscriptomes.",
+        "Comparison of Ross Sea fish viromes with published fish viromes from lower latitudes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The authors identified 39 RNA-dependent RNA polymerases representing 35 potentially unique virus species across 10 host species and all three host orders sampled.",
+      "Despite lower polar host richness, the types and numbers of viruses per host species and individuals sampled were comparable to those of fish in warmer marine environments with higher host community diversity."
+    ],
+    "limitations": [
+      "Gills were pooled by species and body-mass group, and novelty calls use the authors' identity thresholds rather than formal taxonomic ratification."
+    ],
+    "cite_for": [
+      "Cite for 35 potentially unique RNA virus species in Ross Sea fish gills and for virome diversity comparable to fish at lower latitudes."
+    ],
+    "do_not_overcite": [
+      "Gills were pooled by species and body-mass group, and novelty calls use the authors' identity thresholds rather than formal taxonomic ratification."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282168/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-scotia-sea-sedadna-diatom-transition",
+    "doi": "10.1038/s41467-022-33494-4",
+    "citation_key": "FLScotiaSeaSedadnaDiatomTransition",
+    "title": "Ancient marine sediment DNA reveals diatom transition in Antarctica",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metagenomic sedimentary ancient DNA from Southern Ocean cores",
+    "study_profile": {
+      "spatial_scope": "IODP sites U1534 on the Falkland Plateau and U1536 and U1538 in the Scotia Sea.",
+      "temporal_scope": "Sediment records extending from the late Holocene back hundreds of thousands of years, with the diatom rise dated at Site U1538.",
+      "sample_design": "Extracted and shotgun-sequenced sedimentary DNA, screened for drill-fluid contamination, and tracked eukaryotic and diatom reads with DNA-damage patterns.",
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:seda-dna",
+        "method:shotgun-metagenomics"
+      ],
+      "measured_or_derived": [
+        "SSU+LSU taxonomic assignment of sedimentary DNA.",
+        "Lower-resolution sedaDNA series at Site U1536."
+      ],
+      "focal_taxa": [
+        "taxon:diatoms"
+      ],
+      "focal_processes": [
+        "process:phytoplankton-community-shift"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "At Site U1538, the relative abundance of diatoms increased from <10% of eukaryotes in sediments as old as 34 ka to ~50% in samples younger than 12.7 ka, with ~33% around 14.5 ka.",
+      "The relative abundance of diatoms also increases in younger sediment at Site U1536, but lower sampling resolution only constrains the timing of this shift to between 53 and 4 ka."
+    ],
+    "limitations": [
+      "Eukaryote read counts are low in many samples, and the Falkland Plateau site is at the northern edge of the study region rather than on the Antarctic shelf."
+    ],
+    "cite_for": [
+      "Cite for a rise in the relative abundance of diatoms at Scotia Sea Site U1538 from under 10% of eukaryotes before 34 ka to about 50% after 12.7 ka."
+    ],
+    "do_not_overcite": [
+      "Eukaryote read counts are low in many samples, and the Falkland Plateau site is at the northern edge of the study region rather than on the Antarctic shelf."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553960/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-polar-cold-desert-atmospheric-chemosynthesis",
+    "doi": "10.1038/s41396-022-01298-5",
+    "citation_key": "FLPolarColdDesertAtmosphericChemosynthesis",
+    "title": "Atmospheric chemosynthesis is phylogenetically and geographically widespread and contributes significantly to carbon fixation throughout cold deserts",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Antarctic prokaryotes",
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:svalbard",
+      "region:mcmurdo-dry-valleys"
+    ],
+    "expedition_ids": [],
+    "study_type": "Genome-resolved metagenomics of cold-desert soils",
+    "study_profile": {
+      "spatial_scope": "Cold-desert soils from New Harbour, Mitchell Peninsula and The Ridge in Antarctica, Spitsbergen in Svalbard, Alexandra Fiord, and the Tibetan Plateau.",
+      "temporal_scope": "A one-time soil survey assembled into 18 metagenomes.",
+      "sample_design": "Sequenced 18 soil metagenomes, reconstructed 230 dereplicated MAGs, and searched for RuBisCO and high-affinity hydrogenase genes.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Metagenomic gene abundances across 18 soils.",
+        "MAG annotation of 230 dereplicated genomes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:trace-gas-oxidation",
+        "process:carbon-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "RuBisCO form IE accounted for 68% of all RuBisCO genes identified and dominated Antarctic samples, with average relative abundances of 18% at Mitchell Peninsula, 17% at The Ridge and 8.1% at New Harbour.",
+      "Twenty-five MAGs contained both a detectable RuBisCO form IE and high-affinity hydrogenase genes; 18 of those belonged to Actinobacteriota."
+    ],
+    "limitations": [
+      "The Tibetan Plateau samples are not polar, activity was not measured in most soils, and gene co-occurrence is potential rather than demonstrated carbon fixation."
+    ],
+    "cite_for": [
+      "Cite for widespread co-occurrence of RuBisCO form IE and high-affinity hydrogenases in cold-desert MAGs, including polar soils."
+    ],
+    "do_not_overcite": [
+      "The Tibetan Plateau samples are not polar, activity was not measured in most soils, and gene co-occurrence is potential rather than demonstrated carbon fixation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561532/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-prokaryotes",
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-ocean-rare-microbial-biosphere",
+    "doi": "10.1073/pnas.0908284106",
+    "citation_key": "FLArcticOceanRareMicrobialBiosphere",
+    "title": "Ecology of the rare microbial biosphere of the Arctic Ocean",
+    "year": 2009,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Pyrosequencing of bacterial and archaeal 16S rRNA genes",
+    "study_profile": {
+      "spatial_scope": "Thirty-two bacterial and archaeal communities from contrasting locations, depths and seasons of the Arctic Ocean.",
+      "temporal_scope": "A multi-site Arctic Ocean survey; the paper does not present a single cruise year in the passages inspected.",
+      "sample_design": "Pyrosequenced 740,353 16S rRNA gene sequences and compared the distribution of rare and abundant phylotypes.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Pyrosequencing of 32 Arctic Ocean communities.",
+        "Abundance distributions across the Arctic Ocean sample set."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Rare phylotypes did not have a cosmopolitan distribution; their composition differed among Arctic Ocean sites in a way similar to the abundant members and the entire community.",
+      "The vast majority of rare phylotypes (99%) were always rare, that is, never detected as abundant in any of the samples analysed, including winter and summer, surface and deep waters."
+    ],
+    "limitations": [
+      "Rare and abundant classes depend on the authors' abundance thresholds, and 99% of rare phylotypes remaining rare is limited to the samples analysed."
+    ],
+    "cite_for": [
+      "Cite for the finding that rare Arctic Ocean phylotypes have biogeography similar to abundant members, rather than a cosmopolitan distribution."
+    ],
+    "do_not_overcite": [
+      "Rare and abundant classes depend on the authors' abundance thresholds, and 99% of rare phylotypes remaining rare is limited to the samples analysed."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2796907/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-organic-lake-virophage-algal-dynamics",
+    "doi": "10.1073/pnas.1018221108",
+    "citation_key": "FLOrganicLakeVirophageAlgalDynamics",
+    "title": "Virophage control of antarctic algal host–virus dynamics",
+    "year": 2011,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic viruses",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metaproteogenomics of a hypersaline Antarctic lake",
+    "study_profile": {
+      "spatial_scope": "Organic Lake, a hypersaline meromictic lake in Antarctica, with virophage signatures also sought in Ace Lake.",
+      "temporal_scope": "Water samples collected in December 2006 and November and December 2008.",
+      "sample_design": "Sequenced size-fractionated lake metagenomes, recovered virophage and phycodnavirus genomes, and added the virophage to a predator–prey model.",
+      "habitats": [
+        "habitat:lake"
+      ],
+      "methods": [
+        "method:viral-metagenomics",
+        "method:metaproteomics"
+      ],
+      "measured_or_derived": [
+        "Metaproteogenomic recovery of virophage and phycodnavirus genomes.",
+        "Predator–prey model with the virophage as an additional predator."
+      ],
+      "focal_taxa": [
+        "taxon:virophages"
+      ],
+      "focal_processes": [
+        "process:viral-lysis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The authors recovered a virophage, related to Sputnik, that preys on phycodnaviruses infecting prasinophyte algae in Organic Lake.",
+      "Adding the virophage to a predator–prey model indicated that it stimulates secondary production by reducing overall host mortality and increasing the frequency of blooms during polar summer light periods."
+    ],
+    "limitations": [
+      "The bloom effect is a model result, and virophage capsid proteins varied widely (25–100% identity) two years later."
+    ],
+    "cite_for": [
+      "Cite for the Organic Lake virophage that preys on phycodnaviruses of prasinophytes, and for the modelled increase in host blooms when the virophage is included."
+    ],
+    "do_not_overcite": [
+      "The bloom effect is a model result, and virophage capsid proteins varied widely (25–100% identity) two years later."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3076838/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-viruses",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-pole-to-pole-marine-bacterial-biogeography",
+    "doi": "10.1073/pnas.1208160109",
+    "citation_key": "FLPoleToPoleMarineBacterialBiogeography",
+    "title": "Pole-to-pole biogeography of surface and deep marine bacterial communities",
+    "year": 2012,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Arctic prokaryotes",
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Standardized V6 pyrosequencing of polar bacterioplankton",
+    "study_profile": {
+      "spatial_scope": "Surface and deep bacterioplankton from the Southern Ocean and Arctic Ocean, compared with lower-latitude communities.",
+      "temporal_scope": "A bipolar survey; the inspected passages do not give a single sampling year.",
+      "sample_design": "Pyrosequenced the V6 region of the SSU rRNA gene with standardized methods and compared OTU overlap, diversity and community similarity.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:surface-ocean",
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Standardized V6 pyrosequencing of polar surface communities.",
+        "Comparison of surface and deep polar and lower-latitude communities."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A clear difference between Southern and Arctic Ocean surface communities was evident, with 78% of OTUs unique to the Southern Ocean and 70% unique to the Arctic Ocean.",
+      "Deep ocean communities differed less between the poles and lower-latitude deep waters, and displayed different diversity patterns compared with the surface."
+    ],
+    "limitations": [
+      "OTU uniqueness depends on the sequencing depth and clustering used, and deep communities differed less between poles than surface communities."
+    ],
+    "cite_for": [
+      "Cite for strong bipolar endemism in surface bacterioplankton, with 78% of Southern Ocean OTUs and 70% of Arctic OTUs unique to that pole."
+    ],
+    "do_not_overcite": [
+      "OTU uniqueness depends on the sequencing depth and clustering used, and deep communities differed less between poles than surface communities."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491513/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "arctic-prokaryotes",
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-ice-sheet-ice-algae-albedo",
+    "doi": "10.1038/ismej.2012.107",
+    "citation_key": "FLGreenlandIceSheetIceAlgaeAlbedo",
+    "title": "Photophysiology and albedo-changing potential of the ice algal community on the surface of the Greenland ice sheet",
+    "year": 2012,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Field survey of ice-algal biomass, photophysiology and surface reflectance",
+    "study_profile": {
+      "spatial_scope": "Bare ice in the ablation zone of the southwest Greenland ice sheet.",
+      "temporal_scope": "A summer field campaign on the ice-sheet surface; the inspected passages focus on the sampled season rather than a multi-year series.",
+      "sample_design": "Counted ice algae, measured photosynthesis and spectral absorption of intact cells, and compared algal absorption with mineral dust.",
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:pigment-analysis",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Microscopic identification of ice-surface phototrophs.",
+        "Cell counts in melted ice-surface samples."
+      ],
+      "focal_taxa": [
+        "taxon:glacier-algae"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The ice algal community was dominated by two green algal genera, Cylindrocystis spp. and Ancylonema spp., with less frequent Mesotaenium spp. and sparse cyanobacteria.",
+      "Algal cell concentrations at station S1 ranged from 9.1 × 10^4 to 29.5 × 10^4 cells ml−1 of meltwater (n = 11)."
+    ],
+    "limitations": [
+      "Albedo effects are inferred from cell absorption and surface measurements at sampled quadrats, not from a Greenland-wide melt budget."
+    ],
+    "cite_for": [
+      "Cite for Zygnematophycean ice algae, especially Cylindrocystis and Ancylonema, on southwest Greenland bare ice and for their light absorption relative to dust."
+    ],
+    "do_not_overcite": [
+      "Albedo effects are inferred from cell absorption and surface measurements at sampled quadrats, not from a Greenland-wide melt budget."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3504962/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-south-shetland-krill-penguin-declines",
+    "doi": "10.1073/pnas.1016560108",
+    "citation_key": "FLSouthShetlandKrillPenguinDeclines",
+    "title": "Variability in krill biomass links harvesting and climate warming to penguin population changes in Antarctica",
+    "year": 2011,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long-term penguin colony counts interpreted against krill and climate records",
+    "study_profile": {
+      "spatial_scope": "Adélie and chinstrap penguin colonies in the South Shetland Islands, within the western Antarctic Peninsula and Scotia Sea region.",
+      "temporal_scope": "About 30 years of colony monitoring, with a contrast between 1977–1986 and the period since 1987.",
+      "sample_design": "Compared breeding-population trajectories of Adélie and chinstrap penguins with krill biomass, harvesting history and regional warming.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Long-term breeding-colony counts.",
+        "Synthesis of penguin counts with krill and harvesting history."
+      ],
+      "focal_taxa": [
+        "taxon:penguins",
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Adélie and chinstrap penguin populations declined more than 50% during the last 30 years at study colonies in the South Shetland Islands.",
+      "The authors attribute both historical increases and recent decreases in Adélie and chinstrap penguin populations to changes in the abundance of Antarctic krill, their main prey."
+    ],
+    "limitations": [
+      "The krill explanation is the authors' synthesis of population and prey records, not a single controlled experiment, and colony counts are from study sites rather than the entire Antarctic."
+    ],
+    "cite_for": [
+      "Cite for >50% declines of both Adélie and chinstrap penguins at South Shetland study colonies over 30 years, and for the authors' krill-based explanation."
+    ],
+    "do_not_overcite": [
+      "The krill explanation is the authors' synthesis of population and prey records, not a single controlled experiment, and colony counts are from study sites rather than the entire Antarctic."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3088573/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-blood-falls-bacterial-diversity",
+    "doi": "10.1128/aem.01396-06",
+    "citation_key": "FLBloodFallsBacterialDiversity",
+    "title": "Bacterial Diversity Associated with Blood Falls, a Subglacial Outflow from the Taylor Glacier, Antarctica",
+    "year": 2007,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:mcmurdo-dry-valleys"
+    ],
+    "expedition_ids": [],
+    "study_type": "Clone libraries, cultivation and brine geochemistry",
+    "study_profile": {
+      "spatial_scope": "Blood Falls, the surface outflow of brine from beneath Taylor Glacier in the McMurdo Dry Valleys.",
+      "temporal_scope": "Samples collected in austral summers 1999–2004; the clone library is from January 2000.",
+      "sample_design": "Analysed brine chemistry, cultured bacteria, and sequenced a 16S rRNA gene clone library from an active outflow sample.",
+      "habitats": [
+        "habitat:subglacial-brine-outflow"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:cultivation"
+      ],
+      "measured_or_derived": [
+        "Clone library and isolate 16S comparisons.",
+        "16S rRNA gene clone library from the January 2000 sample."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:sulfur-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "74% of clones and isolates from Blood Falls share high 16S rRNA gene sequence homology with phylotypes from marine systems.",
+      "The clone library was dominated by a phylotype with 99% sequence identity to Thiomicrospira arctica, accounting for 46% of the library."
+    ],
+    "limitations": [
+      "Blood Falls chemistry and community can vary with outflow timing and dilution by surface melt, and many clones are known only from related cultured taxa."
+    ],
+    "cite_for": [
+      "Cite for a marine-affinity bacterial assemblage at Blood Falls dominated by a Thiomicrospira-related sulfur oxidizer."
+    ],
+    "do_not_overcite": [
+      "Blood Falls chemistry and community can vary with outflow timing and dilution by surface melt, and many clones are known only from related cultured taxa."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1932727/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-mackay-glacier-desert-soil-trace-gases",
+    "doi": "10.1073/pnas.2025322118",
+    "citation_key": "FLMackayGlacierDesertSoilTraceGases",
+    "title": "Multiple energy sources and metabolic strategies sustain microbial diversity in Antarctic desert soils",
+    "year": 2021,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Antarctic prokaryotes"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metagenomics, biogeochemistry and cultivation of Antarctic desert soils",
+    "study_profile": {
+      "spatial_scope": "Cold desert soils of the Mackay Glacier region, Antarctica.",
+      "temporal_scope": "A regional soil survey; the inspected passages do not give a single sampling year.",
+      "sample_design": "Combined metagenomes, 451 draft genomes, soil biogeochemistry and cultures to test metabolic strategies including atmospheric H2 and CO oxidation.",
+      "habitats": [
+        "habitat:polar-soil"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:cultivation"
+      ],
+      "measured_or_derived": [
+        "Metagenomes, draft genomes and supporting biogeochemical and culture evidence.",
+        "Genome-resolved metagenomics."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:trace-gas-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The most abundant and prevalent bacterial lineages in the Mackay Glacier region are free-living mixotrophs capable of conserving energy and fixing carbon by scavenging atmospheric H2 and CO.",
+      "The study generated 451 draft genomes from Mackay Glacier region soils as a resource for Antarctic soil microbiology."
+    ],
+    "limitations": [
+      "Much of the metabolic interpretation is genomic potential plus selected assays, not a landscape-scale rate measurement."
+    ],
+    "cite_for": [
+      "Cite for abundant Antarctic desert soil bacteria that can conserve energy and fix carbon using atmospheric H2 and CO."
+    ],
+    "do_not_overcite": [
+      "Much of the metabolic interpretation is genomic potential plus selected assays, not a landscape-scale rate measurement."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8609440/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "antarctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-global-ocean-dna-viromes-pole-to-pole",
+    "doi": "10.1016/j.cell.2019.03.040",
+    "citation_key": "FLGlobalOceanDnaViromesPoleToPole",
+    "title": "Marine DNA Viral Macro- and Microdiversity from Pole to Pole",
+    "year": 2019,
+    "collection": "polar",
+    "poles": [
+      "Bipolar"
+    ],
+    "domains": [
+      "Arctic viruses",
+      "Antarctic viruses"
+    ],
+    "regions": [
+      "region:arctic-ocean",
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Global ocean DNA virome survey including polar waters",
+    "study_profile": {
+      "spatial_scope": "Global ocean viral communities, including Arctic Ocean and Southern Ocean samples from the Tara Oceans Polar Circle expedition.",
+      "temporal_scope": "Tara Oceans and Tara Oceans Polar Circle sampling; the inspected passages treat the combined dataset rather than a single polar season.",
+      "sample_design": "Assembled and clustered viral populations from a greatly expanded ocean virome dataset and analysed macro- and microdiversity across ecological zones.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:viral-metagenomics"
+      ],
+      "measured_or_derived": [
+        "Meta-community analysis of GOV 2.0 viral populations.",
+        "Macro- and microdiversity analyses across ecological zones."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Meta-community analyses revealed five ecological zones throughout the global ocean, including two distinct Arctic regions.",
+      "Across the zones, temperate and tropical surface waters and the Arctic emerged as biodiversity hotspots for viral macro- and microdiversity."
+    ],
+    "limitations": [
+      "The dataset targets abundant double-stranded DNA viruses, and polar patterns are part of a global analysis rather than a polar-only survey."
+    ],
+    "cite_for": [
+      "Cite for 195,728 viral populations, five ecological zones including two Arctic regions, and the Arctic as a viral biodiversity hotspot."
+    ],
+    "do_not_overcite": [
+      "The dataset targets abundant double-stranded DNA viruses, and polar patterns are part of a global analysis rather than a polar-only survey."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525058/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "arctic-viruses",
+        "antarctic-viruses"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-high-resolution-delayed-antarctic-sea-ice",
+    "doi": "10.1038/s41467-022-28259-y",
+    "citation_key": "FLHighResolutionDelayedAntarcticSeaIce",
+    "title": "Delayed Antarctic sea-ice decline in high-resolution climate change simulations",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "High- and low-resolution coupled climate simulations",
+    "study_profile": {
+      "spatial_scope": "Antarctic sea-ice extent and volume in the AWI-CM climate model, compared with satellite observations and coarser CMIP models.",
+      "temporal_scope": "Historical simulations from 1979 onward and projections through the twenty-first century.",
+      "sample_design": "Compared high-resolution and low-resolution AWI-CM configurations, plus mixed-resolution experiments, for Antarctic sea ice and ocean heat transport.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "High-resolution AWI-CM projections.",
+        "Satellite sea-ice extent record cited in the Introduction."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the high-resolution configuration, projected September Antarctic sea-ice extent shows no clear decline until about 2050, with only about −0.13 million km2 per decade between 2019 and 2058.",
+      "Satellite data show a much more stable Antarctic sea-ice cover on average, with a slight, statistically non-significant multi-decadal positive trend of +0.11 million km2 per decade in September for 1979 onward."
+    ],
+    "limitations": [
+      "The delayed decline is a result from one high-resolution model family, and the authors discuss other possible mechanisms besides ocean resolution."
+    ],
+    "cite_for": [
+      "Cite for a high-resolution simulation that keeps September Antarctic sea-ice extent stable until about 2050, unlike typical CMIP models."
+    ],
+    "do_not_overcite": [
+      "The delayed decline is a result from one high-resolution model family, and the authors discuss other possible mechanisms besides ocean resolution."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810850/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-shenhu-metal-driven-aom-geochemistry",
+    "doi": "10.3390/ijerph16193559",
+    "citation_key": "FLShenhuMetalDrivenAomGeochemistry",
+    "title": "Geochemical Evidence of Metal-Driven Anaerobic Oxidation of Methane in the Shenhu Area, the South China Sea",
+    "year": 2019,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:shenhu",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Sediment geochemistry of a hydrate-bearing Shenhu core",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry",
+      "sulfur"
+    ],
+    "sites": [
+      "shenhu"
+    ],
+    "study_profile": {
+      "spatial_scope": "Core SH3 from the Shenhu area of the northern South China Sea, sampled from 0 to 25 m below seafloor.",
+      "temporal_scope": "Core recovered in 2007 by the Guangzhou Marine Geological Survey.",
+      "sample_design": "Measured porewater sulfate and methane, sediment δ34S, Fe, Mn, magnetic susceptibility and carbonate mineralogy down-core.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Porewater sulfate and methane profiles plus sulfur isotopes and element ratios.",
+        "Carbonate mineralogy compared between modern and paleo SMTZ intervals."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:metal-dependent-aom",
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf.",
+      "Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage."
+    ],
+    "limitations": [
+      "The metal-AOM pathway is inferred from sediment geochemistry and mineralogy, not from measured metal-AOM rates, and the paper is a single core."
+    ],
+    "cite_for": [
+      "Cite for a modern SMTZ near 19–25 mbsf at SH3 and for the authors' two-stage interpretation of sulfate-driven then metal-driven AOM."
+    ],
+    "do_not_overcite": [
+      "The metal-AOM pathway is inferred from sediment geochemistry and mineralogy, not from measured metal-AOM rates, and the paper is a single core."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6801726/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-site-f-shinkaia-episymbiont-interactions",
+    "doi": "10.1128/msystems.00320-22",
+    "citation_key": "FLSiteFShinkaiaEpisymbiontInteractions",
+    "title": "Metabolism Interactions Promote the Overall Functioning of the Episymbiotic Chemosynthetic Community of Shinkaia crosnieri of Cold Seeps",
+    "year": 2022,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep symbioses"
+    ],
+    "regions": [
+      "region:site-f-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metagenome-guided metatranscriptomics of seep squat-lobster episymbionts",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "methane",
+      "sulfur"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Shinkaia crosnieri from the F-site cold seep, South China Sea.",
+      "temporal_scope": "A seep sampling and in situ incubation study; the inspected passages do not give a cruise year.",
+      "sample_design": "Reconstructed episymbiont MAGs, profiled transcripts, imaged sulfur with Raman microscopy, and ran an in situ hypoxic incubation.",
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:metatranscriptomics",
+        "method:fluorescence-in-situ-hybridization"
+      ],
+      "measured_or_derived": [
+        "Metagenomic community composition of setal biofilms.",
+        "MAG annotation and metatranscriptomes."
+      ],
+      "focal_taxa": [
+        "taxon:methylococcales"
+      ],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis",
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales.",
+      "Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales."
+    ],
+    "limitations": [
+      "Many interactions are inferred from complementary genes and transcripts; the in situ incubation is described as a partial test of the hypothesis."
+    ],
+    "cite_for": [
+      "Cite for Methylococcales and Thiotrichales dominance on Site F Shinkaia setae and for proposed metabolite sharing among those episymbionts."
+    ],
+    "do_not_overcite": [
+      "Many interactions are inferred from complementary genes and transcripts; the in situ incubation is described as a partial test of the hypothesis."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9426478/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-formosa-ridge-gigantidas-symbiont-evolution",
+    "doi": "10.1186/s40168-023-01695-8",
+    "citation_key": "FLFormosaRidgeGigantidasSymbiontEvolution",
+    "title": "Mosaic environment-driven evolution of the deep-sea mussel Gigantidas platifrons bacterial endosymbiont",
+    "year": 2023,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep symbioses",
+      "Cold-seep prokaryotes"
+    ],
+    "regions": [
+      "region:site-f-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Fine-scale metagenomics of mussel endosymbionts from a seep and vents",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "genomes"
+    ],
+    "sites": [
+      "site-f",
+      "comparative"
+    ],
+    "study_profile": {
+      "spatial_scope": "Gigantidas platifrons from Formosa Ridge in the South China Sea and from Iheya North and Daiyon-Yonaguni knolls in the Okinawa Trough.",
+      "temporal_scope": "A comparative sampling study; 22 individuals were Illumina-sequenced (11 from Formosa Ridge).",
+      "sample_design": "Assembled endosymbiont genomes that resolve within-species variation, compared seep and vent clades, and analysed mobile genetic elements.",
+      "habitats": [
+        "habitat:seep-symbiosis",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis",
+        "method:phylogenetics"
+      ],
+      "measured_or_derived": [
+        "Genome phylogeny of seep and vent endosymbionts.",
+        "Pangenome and evolutionary-rate analyses."
+      ],
+      "focal_taxa": [
+        "taxon:bathymodiolin-mussels"
+      ],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis",
+        "process:microbial-evolution"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Phylogenetic analysis separated the symbiont assemblies into three environment-linked clades: two vent-type clades and one seep-type clade from Formosa Ridge mussels.",
+      "Core genes essential for central metabolism and symbiosis were conserved across all clades, whereas clade-specific genes linked to heavy-metal resistance, pH homeostasis and nitrate utilization showed accelerated evolution."
+    ],
+    "limitations": [
+      "The comparison is one seep versus two Okinawa vents, and some adaptive functions are genomic potential rather than measured rates."
+    ],
+    "cite_for": [
+      "Cite for three habitat-linked symbiont clades, with the seep clade distinct from two vent clades, and for conserved core symbiosis genes."
+    ],
+    "do_not_overcite": [
+      "The comparison is one seep versus two Okinawa vents, and some adaptive functions are genomic potential rather than measured rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10652631/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-svalbard-shallow-seep-co2-uptake",
+    "doi": "10.1073/pnas.1618926114",
+    "citation_key": "FLSvalbardShallowSeepCo2Uptake",
+    "title": "Enhanced CO 2 uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane",
+    "year": 2017,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:arctic-nordic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Sea-air methane and CO2 flux survey over a shallow seep field",
+    "compartments": [
+      "water-column"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry",
+      "carbon"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "A shallow ebullitive methane seep field on the Svalbard margin, west of Prins Karls Forland.",
+      "temporal_scope": "Near-continuous surface-water gas records collected in June 2014.",
+      "sample_design": "Measured methane and CO2 concentrations, isotopes and sea-air fluxes along a 1,600-km survey that crossed the seep field.",
+      "habitats": [
+        "habitat:seep-water-column",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Sea-air flux measurements over the Svalbard seep field.",
+        "Radiative comparison of measured CO2 uptake and methane efflux."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:primary-succession"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Atmospheric CO2 uptake over the seep field was −33,300 ± 7,900 μmol m−2 d−1, twice that of surrounding waters and about 1,900 times greater than the diffusive sea-air methane efflux of 17.3 ± 4.8 μmol m−2 d−1.",
+      "The authors conclude that the negative radiative forcing from CO2 uptake overwhelmed the positive forcing from methane output, so the seep area may act as a net greenhouse-gas sink."
+    ],
+    "limitations": [
+      "The comparison uses dissolved-phase fluxes and a stated time horizon; bubble transport was judged minimal but is not a full atmospheric methane budget."
+    ],
+    "cite_for": [
+      "Cite for CO2 uptake over the seep field that exceeded the warming effect of dissolved methane efflux in the authors' radiative comparison."
+    ],
+    "do_not_overcite": [
+      "The comparison uses dissolved-phase fluxes and a stated time horizon; bubble transport was judged minimal but is not a full atmospheric methane budget."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5448205/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-us-atlantic-margin-seep-microbiome",
+    "doi": "10.1128/aem.00468-22",
+    "citation_key": "FLUsAtlanticMarginSeepMicrobiome",
+    "title": "Cold Seeps on the Passive Northern U.S. Atlantic Margin Host Globally Representative Members of the Seep Microbiome with Locally Dominant Strains of Archaea",
+    "year": 2022,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:atlantic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Paired geochemistry and 16S/mcrA amplicon surveys at four seeps",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "atlantic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Four cold seeps on the northern US Atlantic margin, sampled with nearby non-seep sediments.",
+      "temporal_scope": "A one-time sediment survey of recently discovered US Atlantic margin seeps.",
+      "sample_design": "Measured porewater geochemistry and sequenced 16S rRNA and mcrA from DNA and RNA in seep and non-seep sediments.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "16S rRNA and mcrA amplicon sequencing.",
+        "Null-model assembly indices comparing seep and non-seep sediments."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:community-assembly"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The US Atlantic margin seeps contained communities consistent with the canonical seep microbiome at the class and order levels but differed markedly at the sequence-variant level, especially within ANME archaea.",
+      "Ecological assembly indices suggest that the seep communities were assembled primarily deterministically, whereas stochastic processes dominated in surrounding non-seep sediments."
+    ],
+    "limitations": [
+      "The survey is four seeps on one margin, and assembly inferences come from ecological indices rather than experimental manipulation."
+    ],
+    "cite_for": [
+      "Cite for US Atlantic margin seep communities that match the canonical seep microbiome at class and order level but differ at sequence-variant level, especially among ANME."
+    ],
+    "do_not_overcite": [
+      "The survey is four seeps on one margin, and assembly inferences come from ecological indices rather than experimental manipulation."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-haakon-mosby-anme3-methane-oxidizers",
+    "doi": "10.1128/aem.00016-07",
+    "citation_key": "FLHaakonMosbyAnme3MethaneOxidizers",
+    "title": "Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea",
+    "year": 2007,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "16S clone libraries, mcrA sequencing and FISH of mud-volcano sediments",
+    "compartments": [
+      "sediment",
+      "carbonate"
+    ],
+    "topics": [
+      "methane",
+      "community",
+      "sulfur"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Haakon Mosby Mud Volcano in the Barents Sea, including the centre, Beggiatoa mats and the tubeworm rim.",
+      "temporal_scope": "A site survey of HMMV sediments; the inspected passages do not give a single cruise year.",
+      "sample_design": "Combined clone libraries, mcrA analysis and FISH to map aerobic and anaerobic methanotrophs across HMMV habitats.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:benthic-microbial-mat",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:fluorescence-in-situ-hybridization"
+      ],
+      "measured_or_derived": [
+        "Clone libraries, mcrA and FISH.",
+        "FISH biomass estimates."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:aerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation.",
+      "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface."
+    ],
+    "limitations": [
+      "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
+    ],
+    "cite_for": [
+      "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth."
+    ],
+    "do_not_overcite": [
+      "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1907091/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-global-seep-microbiome-dispersion",
+    "doi": "10.1073/pnas.1421865112",
+    "citation_key": "FLGlobalSeepMicrobiomeDispersion",
+    "title": "Global dispersion and local diversification of the methane seep microbiome",
+    "year": 2015,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep prokaryotes"
+    ],
+    "regions": [
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Global 16S survey of seep and non-seep seafloor communities",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane"
+    ],
+    "sites": [
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "Twenty-three globally distributed methane seeps compared with 54 other seafloor ecosystems.",
+      "temporal_scope": "A compiled global survey; the inspected passages do not give a single sampling year.",
+      "sample_design": "Compared microbial richness, endemism and community similarity among seeps and other seafloor habitats using standardized sequencing.",
+      "habitats": [
+        "habitat:seep-sediment",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "16S community comparison of 23 seeps and 54 other seafloor ecosystems.",
+        "Statistical association of community structure with environmental variables."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:community-assembly",
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Methane seeps harboured microbial communities with moderate species richness but high endemism, yet all seeps shared a core community of few species-level taxa that are globally distributed but locally selected.",
+      "Environmental controls, foremost seafloor temperature and electron-acceptor availability, were key factors associated with diversification of the global seep microbiome."
+    ],
+    "limitations": [
+      "The survey is amplicon-based and the seep set is 23 sites, so rare local taxa and activity are incompletely resolved."
+    ],
+    "cite_for": [
+      "Cite for methane seeps as island-like habitats with a shared core community that is locally selected, and for temperature and electron acceptors as key diversification factors."
+    ],
+    "do_not_overcite": [
+      "The survey is amplicon-based and the seep set is 23 sites, so rare local taxa and activity are incompletely resolved."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386351/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-vestnesa-frenulate-siboglinids",
+    "doi": "10.1002/ece3.5988",
+    "citation_key": "FLVestnesaFrenulateSiboglinids",
+    "title": "Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution",
+    "year": 2020,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:fram-strait",
+      "region:arctic-nordic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Morphology, barcoding and phylogenetics of seep frenulates",
+    "compartments": [
+      "interface"
+    ],
+    "topics": [
+      "symbioses",
+      "community"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Pockmarks on Vestnesa Ridge, western Svalbard margin, Fram Strait, at about 1,200 m depth.",
+      "temporal_scope": "A site survey of Vestnesa pockmarks; the inspected passages do not give a single cruise year.",
+      "sample_design": "Collected frenulate worms, sequenced barcodes, and compared haplotypes with other northern seep Oligobrachia.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:phylogenetics",
+        "method:seafloor-imaging"
+      ],
+      "measured_or_derived": [
+        "Barcode sequencing, phylogenetics and ABGD.",
+        "Species identification and comparison with earlier northern seep records."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Molecular analyses showed that the sampled Vestnesa pockmarks contain two species of Oligobrachia.",
+      "Oligobrachia haakonmosbiensis is present at Vestnesa, extending its known range to the high Arctic at 79°N from previous Norwegian Sea records."
+    ],
+    "limitations": [
+      "Species limits rest on morphology plus barcode gaps from a limited sample, and absence from shallower Barents Sea seeps is an observation, not a proven dispersal barrier."
+    ],
+    "cite_for": [
+      "Cite for two Oligobrachia species at Vestnesa and for the high-Arctic range extension of O. haakonmosbiensis."
+    ],
+    "do_not_overcite": [
+      "Species limits rest on morphology plus barcode gaps from a limited sample, and absence from shallower Barents Sea seeps is an observation, not a proven dispersal barrier."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7029078/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-gulf-mexico-coral-seep-nutrition",
+    "doi": "10.1111/gcb.16447",
+    "citation_key": "FLGulfMexicoCoralSeepNutrition",
+    "title": "Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization",
+    "year": 2023,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep eukaryotes",
+      "Cold-seep biogeochemistry"
+    ],
+    "regions": [
+      "region:gulf-mexico-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Coral health, isotopes, microbiomes and transcriptomes near Gulf of Mexico seeps",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "community",
+      "carbon"
+    ],
+    "sites": [
+      "gulf-mexico"
+    ],
+    "study_profile": {
+      "spatial_scope": "Callogorgia delta and Paramuricea sp. type B3 at Mississippi Canyon, Green Canyon and Atwater Valley seep and near-seep sites in the Gulf of Mexico.",
+      "temporal_scope": "ROV surveys in 2015, 2016 and 2017.",
+      "sample_design": "Compared coral condition, stable isotopes, 16S microbiomes and transcriptomes between colonies near active seepage and farther colonies.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:compound-specific-isotopes",
+        "method:host-transcriptomics"
+      ],
+      "measured_or_derived": [
+        "Stable isotopes, condition metrics and microbiome comparisons.",
+        "ROV observations at seep sites."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "C. delta and Paramuricea sp. type B3 populations living near signs of active cold seeps gained benefits from seepage, including chemosynthetic-derived nutrition, but the pattern was species specific.",
+      "C. delta and Paramuricea sp. type B3 have been observed living amid bacterial mats and near mussel beds that relied on active seepage in the Gulf of Mexico."
+    ],
+    "limitations": [
+      "Benefit was species-specific, and the mixotrophic pathway is inferred from isotopes, microbiomes and transcriptomes rather than a feeding experiment."
+    ],
+    "cite_for": [
+      "Cite for species-specific nutritional benefit from Gulf of Mexico seepage, aligned with microbiome reorganization."
+    ],
+    "do_not_overcite": [
+      "Benefit was species-specific, and the mixotrophic pathway is inferred from isotopes, microbiomes and transcriptomes rather than a feeding experiment."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092215/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-chukchi-borderland-seep-carbonates",
+    "doi": "10.1038/s41598-022-21184-6",
+    "citation_key": "FLChukchiBorderlandSeepCarbonates",
+    "title": "Metalloenzyme signatures in authigenic carbonates from the Chukchi Borderlands in the western Arctic Ocean",
+    "year": 2022,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold-seep biogeochemistry",
+      "Cold-seep prokaryotes"
+    ],
+    "regions": [
+      "region:chukchi-borderland",
+      "region:arctic-nordic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Mineralogy, isotopes, lipids and 16S of seep carbonates",
+    "compartments": [
+      "carbonate"
+    ],
+    "topics": [
+      "geochemistry",
+      "methane",
+      "community"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Authigenic carbonates from methane-seep hydrate mounds on the southwestern slope of the Chukchi Borderlands.",
+      "temporal_scope": "Carbonates collected in the context of the 2018 ARAON hydrate-mound work; the inspected passages do not give a separate carbonate cruise year.",
+      "sample_design": "Measured carbonate mineralogy, δ13C and δ18O, trace elements, lipid biomarkers and 16S rRNA communities.",
+      "habitats": [
+        "habitat:seep-carbonate",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:lipid-biomarker-analysis",
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Stable-isotope and mineralogical analyses.",
+        "Lipid biomarkers and 16S rRNA amplicon sequencing."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "δ13C values of the Chukchi Borderlands carbonates ranged from −37.0 to −32.8‰, and the carbonates were dominated by calcite with minor dolomite.",
+      "Lipid biomarkers and 16S rRNA sequences indicated dominant ANME-1; archaeal ASV032 belonging to ANME-1 reached up to 99.5% of archaeal sequences."
+    ],
+    "limitations": [
+      "ANME-1 dominance is inferred from biomarkers and sequences in carbonate samples, not from rate measurements."
+    ],
+    "cite_for": [
+      "Cite for 13C-depleted Chukchi Borderlands seep carbonates dominated by ANME-1, based on lipids and 16S sequences."
+    ],
+    "do_not_overcite": [
+      "ANME-1 dominance is inferred from biomarkers and sequences in carbonate samples, not from rate measurements."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-19",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534989/",
+      "review_packet": "config/field_reviewed_2026-12-19_release_223_polar_systems_and_seep_comparators.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
   }
 ]

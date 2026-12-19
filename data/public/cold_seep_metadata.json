@@ -42127,6 +42127,315 @@
       "relation": {},
       "article-number": "e00176-24"
     },
+    "10.1128/msystems.00320-22": {
+      "publisher": "American Society for Microbiology",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                8,
+                30
+              ]
+            ],
+            "date-time": "2022-08-30T00:00:00Z",
+            "timestamp": 1661817600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                8,
+                30
+              ]
+            ],
+            "date-time": "2022-08-30T00:00:00Z",
+            "timestamp": 1661817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            30
+          ]
+        ]
+      },
+      "DOI": "10.1128/msystems.00320-22",
+      "type": "journal-article",
+      "title": "Metabolism Interactions Promote the Overall Functioning of the Episymbiotic Chemosynthetic Community of Shinkaia crosnieri of Cold Seeps",
+      "volume": "7",
+      "author": [
+        {
+          "given": "Zheng",
+          "family": "Xu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Ecology and Environmental Science, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Ecology and Environmental Science, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huan",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wanying",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Lab of Marine Geology and Environment, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Lian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lulu",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Ecology and Environmental Science, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "Center for Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Lab of Marine Geology and Environment, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Ecology and Environmental Sciences, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "mSystems",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            30
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/msystems.00320-22",
+      "relation": {},
+      "article-number": "e00320-22"
+    },
     "10.1128/msystems.00703-21": {
       "publisher": "American Society for Microbiology",
       "issue": "5",
@@ -46572,6 +46881,229 @@
         ]
       },
       "article-number": "37"
+    },
+    "10.1186/s40168-023-01695-8": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                11,
+                16
+              ]
+            ],
+            "date-time": "2023-11-16T00:00:00Z",
+            "timestamp": 1700092800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                11,
+                16
+              ]
+            ],
+            "date-time": "2023-11-16T00:00:00Z",
+            "timestamp": 1700092800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1186/s40168-023-01695-8",
+      "type": "journal-article",
+      "title": "Mosaic environment-driven evolution of the deep-sea mussel Gigantidas platifrons bacterial endosymbiont",
+      "volume": "11",
+      "author": [
+        {
+          "given": "Yan",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Inge",
+          "family": "Seim",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianwei",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lulu",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mengna",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Song",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            16
+          ]
+        ]
+      },
+      "container-title": "Microbiome",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            16
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1186/s40168-023-01695-8",
+      "relation": {},
+      "article-number": "253"
     },
     "10.1186/s40168-023-01723-7": {
       "publisher": "Springer Science and Business Media LLC",
@@ -56091,6 +56623,171 @@
         ]
       },
       "URL": "https://doi.org/10.3390/ijerph16132299",
+      "relation": {}
+    },
+    "10.3390/ijerph16193559": {
+      "publisher": "MDPI AG",
+      "issue": "19",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                9,
+                23
+              ]
+            ],
+            "date-time": "2019-09-23T00:00:00Z",
+            "timestamp": 1569196800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.3390/ijerph16193559",
+      "type": "journal-article",
+      "page": "3559",
+      "title": "Geochemical Evidence of Metal-Driven Anaerobic Oxidation of Methane in the Shenhu Area, the South China Sea",
+      "volume": "16",
+      "author": [
+        {
+          "given": "Rui",
+          "family": "Xie",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Gas Hydrate, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, China"
+            },
+            {
+              "name": "Institution of South China Sea Ecology and Environmental Engineering, Chinese Academy of Sciences, Guangzhou 510301, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Daidai",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Gas Hydrate, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, China"
+            },
+            {
+              "name": "Institution of South China Sea Ecology and Environmental Engineering, Chinese Academy of Sciences, Guangzhou 510301, China"
+            },
+            {
+              "name": "Laboratory for Marine Mineral Resources, Pilot National Laboratory for Marine Sciences and Technology (Qingdao), Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jie",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Gas Hydrate, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, China"
+            },
+            {
+              "name": "Institution of South China Sea Ecology and Environmental Engineering, Chinese Academy of Sciences, Guangzhou 510301, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Tiantian",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Gas Hydrate, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Lihua",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Gas Hydrate, Guangzhou Institute of Energy Conversion, Chinese Academy of Sciences, Guangzhou 510640, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Nengyou",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laboratory for Marine Mineral Resources, Pilot National Laboratory for Marine Sciences and Technology (Qingdao), Qingdao 266071, China"
+            },
+            {
+              "name": "Key Laboratory of Gas Hydrate, Ministry of Natural Resources, Qingdao Institute of Marine Geology, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            23
+          ]
+        ]
+      },
+      "container-title": "International Journal of Environmental Research and Public Health",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            23
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.3390/ijerph16193559",
       "relation": {}
     },
     "10.3390/ijms23105567": {

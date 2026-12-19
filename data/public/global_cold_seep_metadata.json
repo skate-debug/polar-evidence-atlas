@@ -1161,9 +1161,7 @@
       "DOI": "10.1002/ece3.5988",
       "type": "journal-article",
       "page": "1339-1351",
-      "title": [
-        "Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution"
-      ],
+      "title": "Frenulate siboglinids at high Arctic methane seeps and insight into high latitude frenulate distribution",
       "volume": "10",
       "author": [
         {
@@ -1261,9 +1259,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Ecology and Evolution"
-      ],
+      "container-title": "Ecology and Evolution",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -1274,7 +1270,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1002/ece3.5988",
+      "URL": "http://dx.doi.org/10.1002/ece3.5988",
       "relation": {}
     },
     "10.1002/ece3.72973": {
@@ -41024,9 +41020,7 @@
       ],
       "DOI": "10.1038/s41598-022-21184-6",
       "type": "journal-article",
-      "title": [
-        "Metalloenzyme signatures in authigenic carbonates from the Chukchi Borderlands in the western Arctic Ocean"
-      ],
+      "title": "Metalloenzyme signatures in authigenic carbonates from the Chukchi Borderlands in the western Arctic Ocean",
       "volume": "12",
       "author": [
         {
@@ -41036,8 +41030,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41048,8 +41042,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41060,8 +41054,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41072,8 +41066,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41084,8 +41078,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41096,8 +41090,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41108,8 +41102,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41120,8 +41114,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         },
@@ -41132,8 +41126,8 @@
           "affiliation": [],
           "role": [
             {
-              "role": "author",
-              "vocabulary": "crossref"
+              "vocabulary": "crossref",
+              "role": "author"
             }
           ]
         }
@@ -41147,9 +41141,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Scientific Reports"
-      ],
+      "container-title": "Scientific Reports",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -41160,7 +41152,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1038/s41598-022-21184-6",
+      "URL": "http://dx.doi.org/10.1038/s41598-022-21184-6",
       "relation": {},
       "article-number": "16597"
     },
@@ -43644,6 +43636,173 @@
       "URL": "https://doi.org/10.1073/pnas.072210299",
       "relation": {}
     },
+    "10.1073/pnas.1421865112": {
+      "publisher": "National Academy of Sciences",
+      "issue": "13",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2015-03-16T00:00:00Z",
+            "timestamp": 1426464000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://www.pnas.org/site/misc/userlicense.xhtml"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            3,
+            31
+          ]
+        ]
+      },
+      "DOI": "10.1073/pnas.1421865112",
+      "type": "journal-article",
+      "page": "4015-4020",
+      "title": "Global dispersion and local diversification of the methane seep microbiome",
+      "volume": "112",
+      "author": [
+        {
+          "given": "S. Emil",
+          "family": "Ruff",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "HGF MPG Group for Deep Sea Ecology and Technology and"
+            },
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology, D-28359 Bremen, Germany;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jennifer F.",
+          "family": "Biddle",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Earth, Ocean and Environment, University of Delaware, Lewes, DE 19958;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andreas P.",
+          "family": "Teske",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Marine Sciences, University of North Carolina, Chapel Hill, NC 27599-3300;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Katrin",
+          "family": "Knittel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology, D-28359 Bremen, Germany;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Antje",
+          "family": "Boetius",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "HGF MPG Group for Deep Sea Ecology and Technology and"
+            },
+            {
+              "name": "Alfred Wegener Institute, Helmholtz Center for Polar and Marine Research, D-27570 Bremerhaven, Germany; and"
+            },
+            {
+              "name": "Center for Marine Environmental Sciences, University of Bremen, D-28359 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3437-4639",
+          "authenticated-orcid": false,
+          "given": "Alban",
+          "family": "Ramette",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "HGF MPG Group for Deep Sea Ecology and Technology and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            3,
+            16
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the National Academy of Sciences",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            3,
+            16
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1073/pnas.1421865112",
+      "relation": {}
+    },
     "10.1073/pnas.1618926114": {
       "publisher": "National Academy of Sciences",
       "issue": "21",
@@ -43677,9 +43836,7 @@
       "DOI": "10.1073/pnas.1618926114",
       "type": "journal-article",
       "page": "5355-5360",
-      "title": [
-        "Enhanced CO\n                    <sub>2</sub>\n                    uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane"
-      ],
+      "title": "Enhanced CO\n                    <sub>2</sub>\n                    uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane",
       "volume": "114",
       "author": [
         {
@@ -43830,9 +43987,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Proceedings of the National Academy of Sciences"
-      ],
+      "container-title": "Proceedings of the National Academy of Sciences",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -43843,7 +43998,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1073/pnas.1618926114",
+      "URL": "http://dx.doi.org/10.1073/pnas.1618926114",
       "relation": {}
     },
     "10.1073/pnas.1619288114": {
@@ -60071,9 +60226,7 @@
       "DOI": "10.1111/gcb.16447",
       "type": "journal-article",
       "page": "189-205",
-      "title": [
-        "Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization"
-      ],
+      "title": "Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization",
       "volume": "29",
       "author": [
         {
@@ -60286,9 +60439,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Global Change Biology"
-      ],
+      "container-title": "Global Change Biology",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -60299,7 +60450,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1111/gcb.16447",
+      "URL": "http://dx.doi.org/10.1111/gcb.16447",
       "relation": {}
     },
     "10.1111/j.1462-2920.2008.01712.x": {
@@ -63293,6 +63444,178 @@
         ]
       },
       "URL": "https://doi.org/10.1126/science.adv8438",
+      "relation": {}
+    },
+    "10.1128/aem.00016-07": {
+      "publisher": "American Society for Microbiology",
+      "issue": "10",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2007,
+                5,
+                15
+              ]
+            ],
+            "date-time": "2007-05-15T00:00:00Z",
+            "timestamp": 1179187200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2007,
+            5,
+            15
+          ]
+        ]
+      },
+      "DOI": "10.1128/aem.00016-07",
+      "type": "journal-article",
+      "page": "3348-3362",
+      "title": "Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea",
+      "volume": "73",
+      "author": [
+        {
+          "given": "Tina",
+          "family": "Lösekann",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Katrin",
+          "family": "Knittel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thierry",
+          "family": "Nadalig",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Centre IFREMER de Brest, B.P. 70, 29280 Plouzane, France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bernhard",
+          "family": "Fuchs",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Helge",
+          "family": "Niemann",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            },
+            {
+              "name": "Alfred Wegener Institute for Polar and Marine Research, 27515 Bremerhaven, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Antje",
+          "family": "Boetius",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            },
+            {
+              "name": "Alfred Wegener Institute for Polar and Marine Research, 27515 Bremerhaven, Germany"
+            },
+            {
+              "name": "International University Bremen, 28759 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rudolf",
+          "family": "Amann",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Marine Microbiology, 28359 Bremen, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Applied and Environmental Microbiology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2007,
+            5,
+            15
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/aem.00016-07",
       "relation": {}
     },
     "10.1128/aem.00399-18": {

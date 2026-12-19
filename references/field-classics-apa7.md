@@ -333,7 +333,7 @@ Yu, Z.-C., Chen, X.-L., Shen, Q.-T., Zhao, D.-L., Tang, B.-L., Su, H.-N., Wu, Z.
 
 ## Antarctic prokaryotes / 南极原核生物
 
-230 classics, 55 foundations and 1 curated baselines.
+229 classics, 55 foundations and 1 curated baselines.
 
 Abell, G. C. J., & Bowman, J. P. (2005). Ecological and biogeographic relationships of class Flavobacteria in the Southern Ocean. *FEMS Microbiology Ecology, 51*(2), 265–277. https://doi.org/10.1016/j.femsec.2004.09.001
 
@@ -883,8 +883,6 @@ Wynn-Williams, D. D. (1996). Antarctic microbial diversity: The basis of polar e
 
 Yakimov, M. M., Giuliano, L., Gentile, G., Crisafi, E., Chernikova, T. N., Abraham, W.-R., Lünsdorf, H., Timmis, K. N., & Golyshin, P. N. (2003). Oleispira antarctica gen. nov., sp. nov., a novel hydrocarbonoclastic marine bacterium isolated from Antarctic coastal sea water. *International Journal of Systematic and Evolutionary Microbiology, 53*(3), 779–785. https://doi.org/10.1099/ijs.0.02366-0
 
-Yau, S., Lauro, F. M., DeMaere, M. Z., Brown, M. V., Thomas, T., Raftery, M. J., Andrews-Pfannkoch, C., Lewis, M., Hoffman, J. M., Gibson, J. A., & Cavicchioli, R. (2011). Virophage control of antarctic algal host–virus dynamics. *Proceedings of the National Academy of Sciences, 108*(15), 6163–6168. https://doi.org/10.1073/pnas.1018221108
-
 Yergeau, E., & Kowalchuk, G. A. (2008). Responses of Antarctic soil microbial communities and associated functions to temperature and freeze–thaw cycle frequency. *Environmental Microbiology, 10*(9), 2223–2235. https://doi.org/10.1111/j.1462-2920.2008.01644.x
 
 Yergeau, E., Bokhorst, S., Huiskes, A. H. L., Boschker, H. T. S., Aerts, R., & Kowalchuk, G. A. (2006). Size and structure of bacterial, fungal and nematode communities along an Antarctic environmental gradient. *FEMS Microbiology Ecology, 59*(2), 436–451. https://doi.org/10.1111/j.1574-6941.2006.00200.x
@@ -909,7 +907,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic prokaryotes / 北极原核生物
 
-185 classics, 51 foundations and 1 curated baselines.
+184 classics, 51 foundations and 1 curated baselines.
 
 Adams, H. E., Crump, B. C., & Kling, G. W. (2010). Temperature controls on aquatic bacterial production and community dynamics in arctic lakes and streams. *Environmental Microbiology, 12*(5), 1319–1333. https://doi.org/10.1111/j.1462-2920.2010.02176.x
 
@@ -1165,8 +1163,6 @@ Lovejoy, C., Massana, R., & Pedrós-Alió, C. (2006). Diversity and distribution
 
 Lovejoy, C., Vincent, W. F., Bonilla, S., Roy, S., Martineau, M.-J., Terrado, R., Potvin, M., Massana, R., & Pedrós‐Alió, C. (2007). Distribution, phylogeny, and growth of cold‐adapted picoprasinophytes in Arctic seas1. *Journal of Phycology, 43*(1), 78–89. https://doi.org/10.1111/j.1529-8817.2006.00310.x
 
-Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07
-
 Lutz, S., Anesio, A. M., Raiswell, R., Edwards, A., Newton, R. J., Gill, F., & Benning, L. G. (2016). The biogeography of red snow microbiomes and their role in melting arctic glaciers. *Nature Communications, 7*(1), Article 11968. https://doi.org/10.1038/ncomms11968
 
 Lysnes, K., Thorseth, I. H., Steinsbu, B. O., ØVreås, L., Torsvik, T., & Pedersen, R. B. (2004). Microbial community diversity in seafloor basalt from the Arctic spreading ridges. *FEMS Microbiology Ecology, 50*(3), 213–230. https://doi.org/10.1016/j.femsec.2004.06.014
@@ -1387,7 +1383,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-445 classics, 56 foundations and 3 curated baselines.
+445 classics, 56 foundations and 4 curated baselines.
 
 Ackley, S. F., Buck, K. R., & Taguchi, S. (1979). Standing crop of algae in the sea ice of the Weddell Sea region. *Deep Sea Research Part A. Oceanographic Research Papers, 26*(3), 269–281. https://doi.org/10.1016/0198-0149(79)90024-4
 
@@ -2388,6 +2384,8 @@ Xie, D., Gong, M., Wei, W., Jin, J., Wang, X., Wang, X., & Jin, Q. (2019). Antar
 Yallop, M. L., Anesio, A. M., Perkins, R. G., Cook, J., Telling, J., Fagan, D., MacFarlane, J., Stibal, M., Barker, G., Bellas, C., Hodson, A., Tranter, M., Wadham, J., & Roberts, N. W. (2012). Photophysiology and albedo-changing potential of the ice algal community on the surface of the Greenland ice sheet. *The ISME Journal, 6*(12), 2302–2313. https://doi.org/10.1038/ismej.2012.107
 
 Yamamoto-Kawai, M., McLaughlin, F. A., Carmack, E. C., Nishino, S., & Shimada, K. (2009). Aragonite undersaturation in the Arctic Ocean: Effects of ocean acidification and sea ice melt. *Science, 326*(5956), 1098–1100. https://doi.org/10.1126/science.1174190
+
+Yau, S., Lauro, F. M., DeMaere, M. Z., Brown, M. V., Thomas, T., Raftery, M. J., Andrews-Pfannkoch, C., Lewis, M., Hoffman, J. M., Gibson, J. A., & Cavicchioli, R. (2011). Virophage control of antarctic algal host–virus dynamics. *Proceedings of the National Academy of Sciences, 108*(15), 6163–6168. https://doi.org/10.1073/pnas.1018221108 [Curated baseline]
 
 Yergeau, E., & Kowalchuk, G. A. (2008). Responses of Antarctic soil microbial communities and associated functions to temperature and freeze–thaw cycle frequency. *Environmental Microbiology, 10*(9), 2223–2235. https://doi.org/10.1111/j.1462-2920.2008.01644.x
 
@@ -4493,7 +4491,7 @@ Zwally, H. J., Comiso, J. C., Parkinson, C. L., Cavalieri, D. J., & Gloersen, P.
 
 ## South China Sea cold seeps / 南海冷泉
 
-79 classics, 136 foundations and 0 curated baselines.
+79 classics, 134 foundations and 0 curated baselines.
 
 Aharon, P., & Fu, B. (2000). Microbial sulfate reduction rates and sulfur and oxygen isotope fractionations at oil and gas seeps in deepwater Gulf of Mexico. *Geochimica et Cosmochimica Acta, 64*(2), 233–246. https://doi.org/10.1016/s0016-7037(99)00292-6 [Foundation]
 
@@ -4733,8 +4731,6 @@ Liu, C., Ye, Y., Meng, Q., He, X., Lu, H., Zhang, J., Liu, J., & Yang, S. (2012)
 
 Liu, C.-S., Schnurle, P., Wang, Y., Chung, S.-H., Chen, S.-C., & Hsiuan, T.-H. (2006). Distribution and characters of gas hydrate offshore of southwestern Taiwan. *Terrestrial, Atmospheric and Oceanic Sciences, 17*(4), 615. https://doi.org/10.3319/tao.2006.17.4.615(gh)
 
-Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07 [Foundation]
-
 Lu, H., Seo, Y.-T., Lee, J.-W., Moudrakovski, I., Ripmeester, J. A., Chapman, N. R., Coffin, R. B., Gardner, G., & Pohlman, J. (2007). Complex gas hydrate from the Cascadia margin. *Nature, 445*(7125), 303–306. https://doi.org/10.1038/nature05463 [Foundation]
 
 Luff, R., & Wallmann, K. (2003). Fluid flow, methane fluxes, carbonate precipitation and biogeochemical turnover in gas hydrate-bearing sediments at Hydrate Ridge, Cascadia Margin: Numerical modeling and mass balances. *Geochimica et Cosmochimica Acta, 67*(18), 3403–3421. https://doi.org/10.1016/s0016-7037(03)00127-3 [Foundation]
@@ -4792,8 +4788,6 @@ Rehder, G., & Suess, E. (2001). Methane and pCO2 in the Kuroshio and the South C
 Riedinger, N., Formolo, M. J., Lyons, T. W., Henkel, S., Beck, A., & Kasten, S. (2014). An inorganic geochemical argument for coupled anaerobic oxidation of methane and iron reduction in marine sediments. *Geobiology, 12*(2), 172–181. https://doi.org/10.1111/gbi.12077 [Foundation]
 
 Roberts, H. H., Feng, D., & Joye, S. B. (2010). Cold-seep carbonates of the middle and lower continental slope, northern Gulf of Mexico. *Deep Sea Research Part II: Topical Studies in Oceanography, 57*(21-23), 2040–2054. https://doi.org/10.1016/j.dsr2.2010.09.003 [Foundation]
-
-Ruff, S. E., Biddle, J. F., Teske, A. P., Knittel, K., Boetius, A., & Ramette, A. (2015). Global dispersion and local diversification of the methane seep microbiome. *Proceedings of the National Academy of Sciences, 112*(13), 4015–4020. https://doi.org/10.1073/pnas.1421865112 [Foundation]
 
 Ryu, B.-J., Collett, T. S., Riedel, M., Kim, G. Y., Chun, J.-H., Bahk, J.-J., Lee, J. Y., Kim, J.-H., & Yoo, D.-G. (2013). Scientific results of the second gas hydrate drilling expedition in the Ulleung Basin (UBGH2). *Marine and Petroleum Geology, 47*, 1–20. https://doi.org/10.1016/j.marpetgeo.2013.07.007 [Foundation]
 

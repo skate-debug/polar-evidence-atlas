@@ -22128,6 +22128,117 @@
       "publication_stage": "journal_record"
     },
     {
+      "id": "seep-candidate:10-1186-s40168-023-01695-8",
+      "doi": "10.1186/s40168-023-01695-8",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Mosaic environment-driven evolution of the deep-sea mussel Gigantidas platifrons bacterial endosymbiont",
+      "publication_date": "2023-11-16",
+      "publication_date_precision": "day",
+      "year": 2023,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Yan Sun",
+        "Minxiao Wang",
+        "Lei Cao",
+        "Inge Seim",
+        "Li Zhou",
+        "Jianwei Chen",
+        "Hao Wang",
+        "Zhaoshan Zhong",
+        "Hao Chen",
+        "Lulu Fu",
+        "Mengna Li",
+        "Chaolun Li",
+        "Song Sun"
+      ],
+      "author_records": [
+        {
+          "firstName": "Yan",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao"
+        },
+        {
+          "firstName": "Inge",
+          "lastName": "Seim"
+        },
+        {
+          "firstName": "Li",
+          "lastName": "Zhou"
+        },
+        {
+          "firstName": "Jianwei",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Chen"
+        },
+        {
+          "firstName": "Lulu",
+          "lastName": "Fu"
+        },
+        {
+          "firstName": "Mengna",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li"
+        },
+        {
+          "firstName": "Song",
+          "lastName": "Sun"
+        }
+      ],
+      "journal": "Microbiome",
+      "volume": "11",
+      "issue": "1",
+      "pages": "",
+      "pmid": "37974296",
+      "pmcid": "PMC10652631",
+      "url": "https://doi.org/10.1186/s40168-023-01695-8",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane",
+        "nitrogen",
+        "phosphorus",
+        "symbioses",
+        "geochemistry",
+        "disturbance"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T05:00:50.025773+00:00",
+      "last_seen_at": "2026-12-19T05:00:50.025773+00:00"
+    },
+    {
       "id": "seep-candidate:10-1128-spectrum-02505-23",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -30006,6 +30117,109 @@
       "last_seen_at": "2026-10-13T02:52:28.834675+00:00"
     },
     {
+      "id": "seep-candidate:10-1128-msystems-00320-22",
+      "doi": "10.1128/msystems.00320-22",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Metabolism Interactions Promote the Overall Functioning of the Episymbiotic Chemosynthetic Community of Shinkaia crosnieri of Cold Seeps",
+      "publication_date": "2022-08-08",
+      "publication_date_precision": "day",
+      "year": 2022,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Zheng Xu",
+        "Minxiao Wang",
+        "Huan Zhang",
+        "Wanying He",
+        "Lei Cao",
+        "Chao Lian",
+        "Zhaoshan Zhong",
+        "Hao Wang",
+        "Lulu Fu",
+        "Xin Zhang",
+        "Chaolun Li"
+      ],
+      "author_records": [
+        {
+          "firstName": "Zheng",
+          "lastName": "Xu"
+        },
+        {
+          "firstName": "Minxiao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Huan",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Wanying",
+          "lastName": "He"
+        },
+        {
+          "firstName": "Lei",
+          "lastName": "Cao"
+        },
+        {
+          "firstName": "Chao",
+          "lastName": "Lian"
+        },
+        {
+          "firstName": "Zhaoshan",
+          "lastName": "Zhong"
+        },
+        {
+          "firstName": "Hao",
+          "lastName": "Wang"
+        },
+        {
+          "firstName": "Lulu",
+          "lastName": "Fu"
+        },
+        {
+          "firstName": "Xin",
+          "lastName": "Zhang"
+        },
+        {
+          "firstName": "Chaolun",
+          "lastName": "Li"
+        }
+      ],
+      "journal": "mSystems",
+      "volume": "7",
+      "issue": "4",
+      "pages": "",
+      "pmid": "35938718",
+      "pmcid": "PMC9426478",
+      "url": "https://doi.org/10.1128/msystems.00320-22",
+      "compartments": [
+        "symbiosis",
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "symbioses",
+        "cultivation",
+        "methods"
+      ],
+      "sites": [
+        "regional"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T05:00:50.025773+00:00",
+      "last_seen_at": "2026-12-19T05:00:50.025773+00:00"
+    },
+    {
       "id": "seep-candidate:10-1038-s41597-022-01586-x",
       "collection": "scs-cold-seeps",
       "status": "candidate",
@@ -33021,18 +33235,18 @@
       "pmid": "34009097",
       "pmcid": "PMC8143241",
       "url": "https://doi.org/10.1080/21505594.2021.1926649",
-      "compartments": [],
+      "compartments": [
+        "symbiosis"
+      ],
       "topics": [
-        "phosphorus",
-        "viruses",
         "cultivation",
-        "disturbance"
+        "community"
       ],
       "sites": [
         "regional"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -36625,16 +36839,17 @@
       "pmid": "33253261",
       "pmcid": "PMC7703994",
       "url": "https://doi.org/10.1371/journal.pone.0242541",
-      "compartments": [],
+      "compartments": [
+        "unspecified"
+      ],
       "topics": [
-        "genomes",
-        "phosphorus"
+        "genomes"
       ],
       "sites": [
-        "regional"
+        "haima"
       ],
       "priority": "context",
-      "classification_basis": "Provisional lexical tags from title and abstract; not full-text curation",
+      "classification_basis": "Source-scoped classification from the inspected curation profile",
       "matched_queries": [
         "scs_named_seep"
       ],
@@ -39163,6 +39378,82 @@
       "discovery_source": "Crossref publisher-deposited metadata",
       "first_discovered_at": "2026-10-13T04:24:28.324104+00:00",
       "last_seen_at": "2026-10-13T04:24:28.324104+00:00"
+    },
+    {
+      "id": "seep-candidate:10-3390-ijerph16193559",
+      "doi": "10.3390/ijerph16193559",
+      "collection": "scs-cold-seeps",
+      "status": "candidate",
+      "title": "Geochemical Evidence of Metal-Driven Anaerobic Oxidation of Methane in the Shenhu Area, the South China Sea",
+      "publication_date": "2019-09-23",
+      "publication_date_precision": "day",
+      "year": 2019,
+      "publication_stage": "journal_record",
+      "authors": [
+        "Rui Xie",
+        "Daidai Wu",
+        "Jie Liu",
+        "Tiantian Sun",
+        "Lihua Liu",
+        "Nengyou Wu"
+      ],
+      "author_records": [
+        {
+          "firstName": "Rui",
+          "lastName": "Xie"
+        },
+        {
+          "firstName": "Daidai",
+          "lastName": "Wu"
+        },
+        {
+          "firstName": "Jie",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Tiantian",
+          "lastName": "Sun"
+        },
+        {
+          "firstName": "Lihua",
+          "lastName": "Liu"
+        },
+        {
+          "firstName": "Nengyou",
+          "lastName": "Wu"
+        }
+      ],
+      "journal": "International Journal of Environmental Research and Public Health",
+      "volume": "16",
+      "issue": "19",
+      "pages": "3559",
+      "pmid": "31547583",
+      "pmcid": "PMC6801726",
+      "url": "https://doi.org/10.3390/ijerph16193559",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "genomes",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "carbon",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "shenhu"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Explicit source-review shortlist; SCS sampling inspected separately from automatic topic tags",
+      "matched_queries": [
+        "inspected-scs-supplement"
+      ],
+      "discovery_source": "Primary-source citation and Methods follow-up",
+      "first_discovered_at": "2026-12-19T05:00:50.025773+00:00",
+      "last_seen_at": "2026-12-19T05:00:50.025773+00:00"
     },
     {
       "id": "seep-candidate:10-1016-j-marpetgeo-2019-05-024",

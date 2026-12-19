@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:15:58.393615+00:00",
+  "generated_at": "2026-12-19T05:00:50.286775+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {
@@ -769,6 +769,50 @@
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
+      "id": "global-seep-candidate:10-1073-pnas-1421865112",
+      "doi": "10.1073/pnas.1421865112",
+      "title": "Global dispersion and local diversification of the methane seep microbiome",
+      "publication_date": "2015-03-16",
+      "year": 2015,
+      "authors": [
+        "S. Emil Ruff",
+        "Jennifer F. Biddle",
+        "Andreas P. Teske",
+        "Katrin Knittel",
+        "Antje Boetius",
+        "Alban Ramette"
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1073/pnas.1421865112",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "25775520",
+      "pmcid": "PMC4386351",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T05:00:50.286775+00:00",
+      "last_seen_at": "2026-12-19T05:00:50.286775+00:00",
+      "archived_at": "2026-12-19T05:00:50.286775+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1111-j-1462-2920-2008-01712-x",
       "doi": "10.1111/j.1462-2920.2008.01712.x",
       "title": "Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic Cold Seep (Haakon Mosby Mud Volcano, Barents Sea)",
@@ -864,6 +908,52 @@
       "first_discovered_at": "2026-11-04T16:42:44.779167+00:00",
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1128-aem-00016-07",
+      "doi": "10.1128/aem.00016-07",
+      "title": "Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea",
+      "publication_date": "2007-03-16",
+      "year": 2007,
+      "authors": [
+        "Tina Lösekann",
+        "Katrin Knittel",
+        "Thierry Nadalig",
+        "Bernhard Fuchs",
+        "Helge Niemann",
+        "Antje Boetius",
+        "Rudolf Amann"
+      ],
+      "journal": "Applied and Environmental Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1128/aem.00016-07",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment",
+        "symbiosis"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "17369343",
+      "pmcid": "PMC1907091",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-19T05:00:50.286775+00:00",
+      "last_seen_at": "2026-12-19T05:00:50.286775+00:00",
+      "archived_at": "2026-12-19T05:00:50.286775+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {

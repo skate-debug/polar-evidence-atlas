@@ -20,6 +20,8 @@ Arias-Real, R., & de los Ríos, A. (2026). Beyond surface scraping to understand
 
 Arias-Real, R., Alcalde-Rey, I., Garrido, F., Delgado-Baquerizo, M., Panettieri, M., & de los Ríos, A. (2026). Antarctic rocky outcrops as microbial diversity and biogeochemical hotspots. *FEMS Microbiology Ecology, 102*(9), Article fiag101. https://doi.org/10.1093/femsec/fiag101
 
+Armbrecht, L., Weber, M. E., Raymo, M. E., Peck, V. L., Williams, T., Warnock, J., Kato, Y., Hernández-Almeida, I., Hoem, F., Reilly, B., Hemming, S., Bailey, I., Martos, Y. M., Gutjahr, M., Percuoco, V., Allen, C., Brachfeld, S., Cardillo, F. G., Du, Z., … Zheng, X. (2022). Ancient marine sediment DNA reveals diatom transition in Antarctica. *Nature Communications, 13*(1), Article 5787. https://doi.org/10.1038/s41467-022-33494-4
+
 Aschwanden, A., Fahnestock, M. A., Truffer, M., Brinkerhoff, D. J., Hock, R., Khroulev, C., Mottram, R., & Khan, S. A. (2019). Contribution of the Greenland Ice Sheet to sea level over the next millennium. *Science Advances, 5*(6), Article eaav9396. https://doi.org/10.1126/sciadv.aav9396
 
 Assmy, P., Fernández-Méndez, M., Duarte, P., Meyer, A., Randelhoff, A., Mundy, C. J., Olsen, L. M., Kauko, H. M., Bailey, A., Chierici, M., Cohen, L., Doulgeris, A. P., Ehn, J. K., Fransson, A., Gerland, S., Hop, H., Hudson, S. R., Hughes, N., Itkin, P., … Granskog, M. A. (2017). Leads in Arctic pack ice enable early phytoplankton blooms below snow-covered sea ice. *Scientific Reports, 7*(1), Article 40850. https://doi.org/10.1038/srep40850
@@ -128,6 +130,8 @@ Dai, Q., Xu, T., Li, Y., Sun, Y., Lin, Y., Yahagi, T., Perez, M., Qian, P.-Y., &
 
 Das, R., Malard, L., Pearce, D. A., Convey, P., & Rahlff, J. (2026). Diversity of DNA viruses in the atmosphere of sub-Antarctic South Georgia. *Frontiers in Microbiology, 16*, Article 1726848. https://doi.org/10.3389/fmicb.2025.1726848
 
+Davis, P. E. D., Nicholls, K. W., Holland, D. M., Schmidt, B. E., Washam, P., Riverman, K. L., Arthern, R. J., Vaňková, I., Eayrs, C., Smith, J. A., Anker, P. G. D., Mullen, A. D., Dichek, D., Lawrence, J. D., Meister, M. M., Clyne, E., Basinski-Ferris, A., Rignot, E., Queste, B. Y., … Makinson, K. (2023). Suppressed basal melting in the eastern thwaites glacier grounding zone. *Nature, 614*(7948), 479–485. https://doi.org/10.1038/s41586-022-05586-0
+
 Davison, B. J., Hogg, A. E., Gourmelen, N., Jakob, L., Wuite, J., Nagler, T., Greene, C. A., Andreasen, J., & Engdahl, M. E. (2023). Annual mass budget of Antarctic ice shelves from 1997 to 2021. *Science Advances, 9*(41), Article eadi0186. https://doi.org/10.1126/sciadv.adi0186
 
 Dawson, A. L., Kawaguchi, S., King, C. K., Townsend, K. A., King, R., Huston, W. M., & Bengtson Nash, S. M. (2018). Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krill. *Nature Communications, 9*(1), Article 1001. https://doi.org/10.1038/s41467-018-03465-9
@@ -194,6 +198,8 @@ Frey, B., Varliero, G., Rüthi, J., Alekseev, I., Qi, W., Povazhnyi, V., Zemlian
 
 Gaffey, C. B., Frey, K. E., Cooper, L. W., & Grebmeier, J. M. (2022). Phytoplankton bloom stages estimated from chlorophyll pigment proportions suggest delayed summer production in low sea ice years in the northern Bering Sea. *PLOS ONE, 17*(7), Article e0267586. https://doi.org/10.1371/journal.pone.0267586
 
+Galand, P. E., Casamayor, E. O., Kirchman, D. L., & Lovejoy, C. (2009). Ecology of the rare microbial biosphere of the Arctic Ocean. *Proceedings of the National Academy of Sciences, 106*(52), 22427–22432. https://doi.org/10.1073/pnas.0908284106
+
 Galbán, S., González-Herrero, S., Svarc, M., Sanz, P., Justel, A., & Quesada, A. (2026). Airborne microbial diversity over greenlandic and Antarctic plateaus reflects divergent atmospheric connectivity. *Proceedings of the National Academy of Sciences, 123*(48), Article e2611019123. https://doi.org/10.1073/pnas.2611019123
 
 Gao, Q., Tang, Y., & Zhang, J. (2024). A new species of the genus *Yoldiella* (Bivalvia, Protobranchia, Yoldiidae) from Haima cold seep, South China Sea, China. *ZooKeys, 1204*, 223–240. https://doi.org/10.3897/zookeys.1204.121088
@@ -203,6 +209,8 @@ Gao, Z.-M., Xu, T., Chen, H.-G., Lu, R., Tao, J., Wang, H.-B., Qiu, J.-W., & Wan
 Garrido-Benavent, I., Pérez-Ortega, S., Durán, J., Ascaso, C., Pointing, S. B., Rodríguez-Cielos, R., Navarro, F., & de los Ríos, A. (2020). Differential colonization and succession of microbial communities in rock and soil substrates on a maritime Antarctic glacier forefield. *Frontiers in Microbiology, 11*, Article 126. https://doi.org/10.3389/fmicb.2020.00126
 
 Gendron, E. M. S., Scholl, M., Solon, A. J., Rubin, R. R., Bergstrom, A., Sommers, P., Varsani, A., Schmidt, S. K., & Porazinska, D. L. (2026). Effects of nutrient limitation on Antarctic microbial community diversity, composition, and interactions: A cryoconite microcosm study. *Microorganisms, 14*(8), Article 1807. https://doi.org/10.3390/microorganisms14081807
+
+Ghiglione, J.-F., Galand, P. E., Pommier, T., Pedrós-Alió, C., Maas, E. W., Bakker, K., Bertilson, S., Kirchman, D. L., Lovejoy, C., Yager, P. L., & Murray, A. E. (2012). Pole-to-pole biogeography of surface and deep marine bacterial communities. *Proceedings of the National Academy of Sciences, 109*(43), 17633–17638. https://doi.org/10.1073/pnas.1208160109
 
 Gilbert, N. E., LeCleir, G. R., Pound, H. L., Strzepek, R. F., Ellwood, M. J., Twining, B. S., Roux, S., Boyd, P. W., & Wilhelm, S. W. (2023). Giant virus infection signatures are modulated by euphotic zone depth strata and iron regimes of the subantarctic Southern Ocean. *mSystems, 8*(2), Article e01260-22. https://doi.org/10.1128/msystems.01260-22
 
@@ -226,9 +234,13 @@ Gran‐Stadniczeñko, S., Anestis, K., Bunse, C., Edvardsen, B., Egbers, P., Hen
 
 Greco, C., Hawes, I., Sumner, D. Y., Mackey, T. J., Oteo-García, G., Yallop, M., Barker, G., Morgan-Kiss, R., & Jungblut, A. D. (2026). Distinct benthic and planktonic microbial communities within the stratified water column of the perennially ice-covered Lake Joyce, Antarctica. *FEMS Microbiology Ecology, 102*(8), Article fiag078. https://doi.org/10.1093/femsec/fiag078
 
+Gregory, A. C., Zayed, A. A., Conceição-Neto, N., Temperton, B., Bolduc, B., Alberti, A., Ardyna, M., Arkhipova, K., Carmichael, M., Cruaud, C., Dimier, C., Domínguez-Huerta, G., Ferland, J., Kandels, S., Liu, Y., Marec, C., Pesant, S., Picheral, M., Pisarev, S., … Sullivan, M. B. (2019). Marine DNA viral macro- and microdiversity from pole to pole. *Cell, 177*(5), 1109-1123.e14. https://doi.org/10.1016/j.cell.2019.03.040
+
 Grevesse, T., Guéguen, C., Onana, V. E., & Walsh, D. A. (2022). Degradation pathways for organic matter of terrestrial origin are widespread and expressed in Arctic Ocean microbiomes. *Microbiome, 10*(1), Article 237. https://doi.org/10.1186/s40168-022-01417-6
 
 Griffiths, H. J. (2010). Antarctic marine biodiversity – what do we know about the distribution of life in the Southern Ocean?. *PLoS ONE, 5*(8), Article e11683. https://doi.org/10.1371/journal.pone.0011683
+
+Grimwood, R. M., Waller, S. J., Wierenga, J. R., Lim, L., Dubrulle, J., Holmes, E. C., & Geoghegan, J. L. (2024). Viromes of Antarctic FISH resemble the diversity found at lower latitudes. *Virus Evolution, 10*(1), Article veae050. https://doi.org/10.1093/ve/veae050
 
 Grzymski, J. J., Riesenfeld, C. S., Williams, T. J., Dussaq, A. M., Ducklow, H., Erickson, M., Cavicchioli, R., & Murray, A. E. (2012). A metagenomic assessment of winter and summer bacterioplankton from Antarctica peninsula coastal surface waters. *The ISME Journal, 6*(10), 1901–1915. https://doi.org/10.1038/ismej.2012.31
 
@@ -282,6 +294,8 @@ Hwang, C. Y., Cho, B. C., Kang, J. K., Park, J., & Hardies, S. C. (2023). Genomi
 
 Hümmling, J., Oldenburg, E., Popa, O., Ebenhöh, O., Mock, T., Fong, A. A., Hoppe, C. J. M., Kronberg, R. M., Schulz, K., & Metfies, K. (2026). Compositional stability and seasonal specialization of microbial communities in the central Arctic Ocean. *Elem Sci Anth, 14*(1), Article 00132. https://doi.org/10.1525/elementa.2025.00132
 
+Iervolino, M., Günther, A., Begeman, L., Aguado, B., Bestebroer, T. M., Bellido-Martin, B., Coerper, A., Fornillo, M. V., Fusaro, B., Ibañez, A. E., Leijten, L., Lisovski, S., Mañez, M. B., Reade, A., van Run, P., Soto, F., Wallis, B., Dewar, M., Alcamí, A., … Kuiken, T. (2026). The expanding H5N1 avian influenza panzootic causes high mortality of skuas in Antarctica. *Scientific Reports, 16*(1), Article 4604. https://doi.org/10.1038/s41598-025-34736-3
+
 Ip, J. C.-H., Xu, T., Sun, J., Li, R., Chen, C., Lan, Y., Han, Z., Zhang, H., Wei, J., Wang, H., Tao, J., Cai, Z., Qian, P.-Y., & Qiu, J.-W. (2021). Host–endosymbiont genome integration in a deep-sea chemosymbiotic clam. *Molecular Biology and Evolution, 38*(2), 502–518. https://doi.org/10.1093/molbev/msaa241
 
 Isaksen, K., Nordli, Ø., Ivanov, B., Køltzow, M. A. Ø., Aaboe, S., Gjelten, H. M., Mezghani, A., Eastwood, S., Førland, E., Benestad, R. E., Hanssen-Bauer, I., Brækkan, R., Sviashchennikov, P., Demin, V., Revina, A., & Karandasheva, T. (2022). Exceptional warming over the Barents area. *Scientific Reports, 12*(1), Article 9371. https://doi.org/10.1038/s41598-022-13568-5
@@ -309,6 +323,8 @@ Jones, R. L., Hawkings, J. R., Meredith, M. P., Lohan, M. C., Moore, O. W., Sher
 Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of Mexico seeps are not a significant source of methane to the atmosphere. *Communications Earth & Environment, 6*(1), Article 999. https://doi.org/10.1038/s43247-025-03027-0
 
 Kadnikov, V. V., Mardanov, A. V., Beletsky, A. V., & Ravin, N. V. (2026). Metagenomic insights into microbial communities of terrestrial mud volcanos: Functional diversity of subsurface archaea and bacteria. *Frontiers in Microbiology, 17*, Article 1892847. https://doi.org/10.3389/fmicb.2026.1892847
+
+Kang, S. M., Yu, Y., Deser, C., Zhang, X., Kang, I.-S., Lee, S.-S., Rodgers, K. B., & Ceppi, P. (2023). Global impacts of recent Southern Ocean cooling. *Proceedings of the National Academy of Sciences, 120*(30), Article e2300881120. https://doi.org/10.1073/pnas.2300881120
 
 Kefela, T., Li, D., Van De Werfhorst, L. C., Reynolds, R. M., Behrens, R., Floyd, Y., Brown, J. L., Smith, J., O’Malley, M. A., & Holden, P. A. (2026). Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep. *Applied and Environmental Microbiology, 92*(7), Article e02490-25. https://doi.org/10.1128/aem.02490-25
 
@@ -352,6 +368,8 @@ Leduc, D. (2023). Six new species of free-living nematodes (nematoda: Enoplida) 
 
 Leduc, D., Rowden, A. A., Seabrook, S., Bowden, D. A., Thurber, A. R., Halliday, J., Law, C. S., Pereira, O. S., Whitten, B. G., & Marriner, A. (2025). Distribution and environmental drivers of macrofaunal nematode communities across gradients of methane seepage at cold seeps on Hikurangi Margin (New Zealand) and potential implications of disturbance from gas hydrate extraction. *Frontiers in Marine Science, 11*, Article 1486305. https://doi.org/10.3389/fmars.2024.1486305
 
+Lee, D.-H., Kim, J.-H., Lee, Y. M., Bayon, G., Kim, D., Joe, Y. J., Wang, X., Shin, K.-H., & Jin, Y. K. (2022). Metalloenzyme signatures in authigenic carbonates from the Chukchi borderlands in the western Arctic Ocean. *Scientific Reports, 12*(1), Article 16597. https://doi.org/10.1038/s41598-022-21184-6
+
 Lemieux, A., Colby, G. A., Poulain, A. J., & Aris-Brosou, S. (2022). Viral spillover risk increases with climate change in High Arctic lake sediments. *Proceedings of the Royal Society B: Biological Sciences, 289*(1985), Article 20221073. https://doi.org/10.1098/rspb.2022.1073
 
 Leprich, D. J., Flood, B. E., Schroedl, P. R., Ricci, E., Marlow, J. J., Girguis, P. R., & Bailey, J. V. (2021). Sulfur bacteria promote dissolution of authigenic carbonates at marine methane seeps. *The ISME Journal, 15*(7), 2043–2056. https://doi.org/10.1038/s41396-021-00903-3
@@ -370,6 +388,8 @@ Li, J., Zhang, L., Wang, M., & Wu, X. (2025). A new species of *Macellicephaloid
 
 Li, Y., Chen, J., Lin, Y., Zhong, C., Jing, H., & Liu, H. (2024). Thaumarchaeota from deep-sea methane seeps provide novel insights into their evolutionary history and ecological implications. *Microbiome, 12*(1), Article 197. https://doi.org/10.1186/s40168-024-01912-y
 
+Li, Y., Xue, Y., Roy Chowdhury, T., Graham, D. E., Tringe, S. G., Jansson, J. K., & Taş, N. (2024). Genomic insights into redox-driven microbial processes for carbon decomposition in thawing Arctic soils and permafrost. *mSphere, 9*(7), Article e00259-24. https://doi.org/10.1128/msphere.00259-24
+
 Lim, S. H., Kim, Y., Motta, L. C., Yang, E. J., Rhee, T. S., Hong, J. K., Han, S., & Kwon, S. Y. (2024). Near surface oxidation of elemental mercury leads to mercury exposure in the Arctic Ocean biota. *Nature Communications, 15*(1), Article 7598. https://doi.org/10.1038/s41467-024-51852-2
 
 Lin, S., Dang, Y., Wang, Y., Liu, N., Li, C., Li, P., Zhang, X., Chen, X., Xin, Y., Liao, L., McMinn, A., Zhang, Y., & Qin, Q.-L. (2026). Antarctic Circumpolar Current creates a boundary limiting the meridional dispersal of bacteria in the Southern Ocean. *mLife, 5*(4), 520–524. https://doi.org/10.1002/mlf2.70094
@@ -382,6 +402,8 @@ Liu, J., Zhou, Y., Feng, J., Cai, C., & Zhang, S. (2025). Comparative metagenomi
 
 Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
 
+Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07
+
 Lu, Y., Yang, H., Lu, H., Fang, Y., & Kuang, Z. (2022). Geochemical implications for gas hydrate occurrence and seepage at sites GMGS5-W07 and W09 in Qiongdongnan Basin, South China Sea. *Frontiers in Earth Science, 10*, Article 1003510. https://doi.org/10.3389/feart.2022.1003510
 
 Lusher, A. L., Tirelli, V., O’Connor, I., & Officer, R. (2015). Microplastics in Arctic polar waters: The first reported values of particles in surface and sub-surface samples. *Scientific Reports, 5*(1), Article 14947. https://doi.org/10.1038/srep14947
@@ -391,6 +413,8 @@ Lutz, S., Anesio, A. M., Raiswell, R., Edwards, A., Newton, R. J., Gill, F., & B
 Maat, D., Biggs, T., Evans, C., Van Bleijswijk, J., Van der Wel, N., Dutilh, B., & Brussaard, C. (2017). Characterization and temperature dependence of Arctic micromonas Polaris viruses. *Viruses, 9*(6), Article 134. https://doi.org/10.3390/v9060134
 
 Macfarlane, A. R., Mellat, M., Dadic, R., Meyer, H., Werner, M., Brunello, C. F., Jafari, M., Wever, N., Arndt, S., Krampe, D., Sturm, M., & Schneebeli, M. (2026). The contribution of sea-ice recrystallization to the Arctic snowpack. *Nature Communications, 17*(1), Article 2429. https://doi.org/10.1038/s41467-026-68762-0
+
+Magnússon, R. Í., Hamm, A., Karsanaev, S. V., Limpens, J., Kleijn, D., Frampton, A., Maximov, T. C., & Heijmans, M. M. P. D. (2022). Extremely wet summer events enhance permafrost thaw for multiple years in Siberian tundra. *Nature Communications, 13*(1), Article 1556. https://doi.org/10.1038/s41467-022-29248-x
 
 Malard, L. A., Anwar, M. Z., Jacobsen, C. S., & Pearce, D. A. (2019). Biogeographical patterns in soil bacterial communities across the Arctic region. *FEMS Microbiology Ecology, 95*(9), Article fiz128. https://doi.org/10.1093/femsec/fiz128
 
@@ -410,6 +434,8 @@ McCain, J. S. P., Jabre, L. J., Rowland, E., Jung, J., Lee, Y., Kim, T.-W., Brus
 
 Meehl, G. A., Arblaster, J. M., Chung, C. T. Y., Holland, M. M., DuVivier, A., Thompson, L., Yang, D., & Bitz, C. M. (2019). Sustained ocean changes contributed to sudden Antarctic sea ice retreat in late 2016. *Nature Communications, 10*(1), Article 14. https://doi.org/10.1038/s41467-018-07865-9
 
+Meire, L., Paulsen, M. L., Meire, P., Rysgaard, S., Hopwood, M. J., Sejr, M. K., Stuart-Lee, A., Sabbe, K., Stock, W., & Mortensen, J. (2023). Glacier retreat alters downstream fjord ecosystem structure and function in Greenland. *Nature Geoscience, 16*(8), 671–674. https://doi.org/10.1038/s41561-023-01218-y
+
 Meister, P., Wiedling, J., Lott, C., Bach, W., Kuhfuß, H., Wegener, G., Böttcher, M. E., Deusner, C., Lichtschlag, A., Bernasconi, S. M., & Weber, M. (2018). Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the tuscan archipelago (italy). *PLOS ONE, 13*(12), Article e0207305. https://doi.org/10.1371/journal.pone.0207305
 
 Melaniuk, K., Sztybor, K., Treude, T., Sommer, S., & Rasmussen, T. L. (2022). Influence of methane seepage on isotopic signatures in living deep-sea benthic foraminifera, 79° n. *Scientific Reports, 12*(1), Article 1169. https://doi.org/10.1038/s41598-022-05175-1
@@ -419,6 +445,8 @@ Mestre, M., Prior, A., Marín-Arias, C., Rodríguez-Solís, D. R., Laso-Pérez, 
 Meyer, C., Jackson, V. L. N., Harrison, K., Fouskari, I., Bolhuis, H., Artzy-Randrup, Y. A., Huisman, J., Monier, A., & Brussaard, C. P. D. (2024). Temperature modulates dominance of a superinfecting Arctic virus in its unicellular algal host. *The ISME Journal, 18*(1), Article wrae161. https://doi.org/10.1093/ismejo/wrae161
 
 Meyer, M. G., Brewin, R. J. W., Sun, X., Manno, C., Atherden, F., Kramer, S. J., Dall'Olmo, G., & Heywood, K. J. (2026). Spatial patterns in phytoplankton community composition and their relationship to carbon export on the northwest weddell sea continental shelf. *Ocean Science, 22*(6), 3521–3535. https://doi.org/10.5194/os-22-3521-2026
+
+Mikucki, J. A., & Priscu, J. C. (2007). Bacterial diversity associated with blood falls, a subglacial outflow from the taylor glacier, Antarctica. *Applied and Environmental Microbiology, 73*(12), 4029–4039. https://doi.org/10.1128/aem.01396-06
 
 Miller, K. G., Browning, J. V., Schmelz, W. J., Kopp, R. E., Mountain, G. S., & Wright, J. D. (2020). Cenozoic sea-level and cryospheric evolution from deep-sea geochemical and continental margin records. *Science Advances, 6*(20), Article eaaz1346. https://doi.org/10.1126/sciadv.aaz1346
 
@@ -466,6 +494,10 @@ Oldenburg, E., Popa, O., Wietz, M., von Appen, W.-J., Torres-Valdes, S., Bienhol
 
 Olsen, L. M., Salganik, E., Müller, O., von Albedyll, L., Assmy, P., Granskog, M. A., Hoppe, C. J. M., Campbell, R. G., Larsen, A., Leu, E., Gradinger, R., Gardner, J., Aberle, N., Divine, D. V., Høyland, K. V., Katlein, C., Lange, B. A., Tatarek, A., Wiktor, J., & Bratbak, G. (2026). Sea-ice ridge formation fuels Arctic pelagic food webs during the polar night. *Communications Earth & Environment, 7*(1), Article 509. https://doi.org/10.1038/s43247-026-03486-z
 
+Ortiz, M., Leung, P. M., Shelley, G., Jirapanjawat, T., Nauer, P. A., Van Goethem, M. W., Bay, S. K., Islam, Z. F., Jordaan, K., Vikram, S., Chown, S. L., Hogg, I. D., Makhalanyane, T. P., Grinter, R., Cowan, D. A., & Greening, C. (2021). Multiple energy sources and metabolic strategies sustain microbial diversity in Antarctic desert soils. *Proceedings of the National Academy of Sciences, 118*(45), Article e2025322118. https://doi.org/10.1073/pnas.2025322118
+
+Osman, E. O., Vohsen, S. A., Girard, F., Cruz, R., Glickman, O., Bullock, L. M., Anderson, K. E., Weinnig, A. M., Cordes, E. E., Fisher, C. R., & Baums, I. B. (2023). Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization. *Global Change Biology, 29*(1), 189–205. https://doi.org/10.1111/gcb.16447
+
 Oziel, L., Baudena, A., Ardyna, M., Massicotte, P., Randelhoff, A., Sallée, J.-B., Ingvaldsen, R. B., Devred, E., & Babin, M. (2020). Faster Atlantic currents drive poleward expansion of temperate phytoplankton in the Arctic Ocean. *Nature Communications, 11*(1), Article 1705. https://doi.org/10.1038/s41467-020-15485-5
 
 O’Connor, B. R. W., Allen, D., Quinn, M., Kozey, M., Léveillé, R. J., & Whyte, L. G. (2026). Bipolar investigation of near-surface glacial ice reveals an active microbial ecosystem driven by photosynthesis and chemolithoautotrophy. *ISME Communications, 6*(1), Article ycag105. https://doi.org/10.1093/ismeco/ycag105
@@ -508,11 +540,15 @@ Pisareva, M. N., Müller, F. L., Passaro, M., Schwatke, C., Dettmering, D., & Se
 
 Pitot, T. M., Girard, C., Rapp, J. Z., Somerville, V., Culley, A. I., Vincent, W. F., Moineau, S., & Roux, S. (2025). Viral niche-partitioning: Comparative genomics of giant viruses across environmental gradients in a High Arctic freshwater-saltwater lake. *ISME Communications, 5*(1), Article ycae155. https://doi.org/10.1093/ismeco/ycae155
 
+Pohlman, J. W., Greinert, J., Ruppel, C., Silyakova, A., Vielstädte, L., Casso, M., Mienert, J., & Bünz, S. (2017). Enhanced CO 2 uptake at a shallow Arctic Ocean seep field overwhelms the positive warming potential of emitted methane. *Proceedings of the National Academy of Sciences, 114*(21), 5355–5360. https://doi.org/10.1073/pnas.1618926114
+
 Price, E., Mahaffey, C., Stern, R., Castellani, C., & Jeffreys, R. M. (2025). Dietary flexibility of calanoid copepods in the sub‐Arctic Atlantic: The role of protistan microzooplankton. *Ecology and Evolution, 15*(3), Article e71080. https://doi.org/10.1002/ece3.71080
 
 Purgina, D., Moiseeva, Y., Malakhova, T., Toropov, A., Grinko, A., Polivanova, T., Ugolkova, E., Budnikov, A., & Gershelis, E. (2026). Submarine groundwater discharge as a driver of biogeochemical processes in methane seep sediments. *Water, 18*(16), Article 1997. https://doi.org/10.3390/w18161997
 
 Qiu, Y., & Li, X.-M. (2026). Pan-Arctic sea ice drift data at 400 m grids based on spaceborne SAR. *Scientific Data, 13*(1), Article 377. https://doi.org/10.1038/s41597-026-06683-9
+
+Rackow, T., Danilov, S., Goessling, H. F., Hellmer, H. H., Sein, D. V., Semmler, T., Sidorenko, D., & Jung, T. (2022). Delayed Antarctic sea-ice decline in high-resolution climate change simulations. *Nature Communications, 13*(1), Article 637. https://doi.org/10.1038/s41467-022-28259-y
 
 Raj, V. B. S., Lal, M. A. S., Ramesh, S., Ramesh, N. R., Gullapalli, S., Peketi, A., Gowri, R. S., Deepak, V., Vadivelan, A., & Ramakrishnan, B. (2026). Surface gas hydrates and seep features in the Krishna Godavari Basin, Bay of Bengal. *Scientific Reports, 16*(1), Article 24593. https://doi.org/10.1038/s41598-026-54088-w
 
@@ -520,11 +556,15 @@ Rappazzo, A. C., Lo Giudice, A., Giannarelli, S., Rizzo, C., Tomei, A., Ghezzi, 
 
 Rasmussen, T. L., El bani Altuna, N., & Thomsen, E. (2024). Variations in deep-sea methane seepage linked to millennial-scale changes in bottom water temperatures ~ 50–6 ka, NW Svalbard margin. *Scientific Reports, 14*(1), Article 22184. https://doi.org/10.1038/s41598-024-72865-3
 
+Ray, A. E., Zaugg, J., Benaud, N., Chelliah, D. S., Bay, S., Wong, H. L., Leung, P. M., Ji, M., Terauds, A., Montgomery, K., Greening, C., Cowan, D. A., Kong, W., Williams, T. J., Hugenholtz, P., & Ferrari, B. C. (2022). Atmospheric chemosynthesis is phylogenetically and geographically widespread and contributes significantly to carbon fixation throughout cold deserts. *The ISME Journal, 16*(11), 2547–2560. https://doi.org/10.1038/s41396-022-01298-5
+
 Redick, M. A., Cummings, M. E., Neuhaus, G. F., Ardor Bellucci, L. M., Thurber, A. R., & McPhail, K. L. (2023). Integration of untargeted metabolomics and microbial community analyses to characterize distinct deep-sea methane seeps. *Frontiers in Marine Science, 10*, Article 1197338. https://doi.org/10.3389/fmars.2023.1197338
 
 Redondo-Río, Á., Mundy, C. J., Tamames, J., & Pedrós-Alió, C. (2024). Specialized Bacteroidetes dominate the Arctic Ocean during marine spring blooms. *Frontiers in Microbiology, 15*, Article 1481702. https://doi.org/10.3389/fmicb.2024.1481702
 
 Ren, Z., Luo, W., Li, H., Ding, H., & Zhang, Y. (2025). Decrypting the phylogeny and metabolism of microbial dark matter in green and red Antarctic snow. *ISME Communications, 5*(1), Article ycaf003. https://doi.org/10.1093/ismeco/ycaf003
+
+Rignot, E., Ciracì, E., Scheuchl, B., Tolpekin, V., Wollersheim, M., & Dow, C. (2024). Widespread seawater intrusions beneath the grounded ice of thwaites glacier, west Antarctica. *Proceedings of the National Academy of Sciences, 121*(22), Article e2404766121. https://doi.org/10.1073/pnas.2404766121
 
 Rignot, E., Mouginot, J., Scheuchl, B., van den Broeke, M., van Wessem, M. J., & Morlighem, M. (2019). Four decades of Antarctic ice sheet mass balance from 1979–2017. *Proceedings of the National Academy of Sciences, 116*(4), 1095–1103. https://doi.org/10.1073/pnas.1812883116
 
@@ -545,6 +585,8 @@ Rouwendaal, S. E., Birgel, D., Natalicchio, M., Dela Pierre, F., Guibourdenche, 
 Roy-Lafontaine, A., Lee, R., Douglas, P. M. J., Whalen, D., & Pellerin, A. (2026). Addition of brackish water to tundra soils does not inhibit methane production: Implications for Arctic coastal methane production. *Biogeosciences, 23*(11), 3777–3792. https://doi.org/10.5194/bg-23-3777-2026
 
 Rubio-Portillo, E., Arias-Real, R., Rodríguez-Pérez, E., Bañeras, L., Antón, J., & de los Ríos, A. (2025). Short-term virus-host interactions and functional dynamics in recently deglaciated Antarctic tundra soils. *ISME Communications, 5*(1), Article ycaf157. https://doi.org/10.1093/ismeco/ycaf157
+
+Ruff, S. E., Biddle, J. F., Teske, A. P., Knittel, K., Boetius, A., & Ramette, A. (2015). Global dispersion and local diversification of the methane seep microbiome. *Proceedings of the National Academy of Sciences, 112*(13), 4015–4020. https://doi.org/10.1073/pnas.1421865112
 
 Rusanova, A., Mamontov, V., Ri, M., Meleshko, D., Trofimova, A., Fedorchuk, V., Ezhova, M., Finoshin, A., Lyupina, Y., Isaev, A., & Sutormin, D. (2025). Taxonomically different symbiotic communities of sympatric Arctic sponge species show functional similarity with specialization at species level. *mSystems, 10*(11), Article e01147-25. https://doi.org/10.1128/msystems.01147-25
 
@@ -568,7 +610,11 @@ Seid, C. A., Hiley, A. S., McCowin, M. F., Carvajal, J. I., Cha, H., Ahyong, S. 
 
 Sellmaier, A., Damm, E., Sachs, T., Kirbus, B., Wiekenkamp, I., Rinke, A., Pätzold, F., Nomura, D., Lampert, A., & Rex, M. (2025). New insights in atmospheric methane variability in the Arctic by ship-borne measurements during MOSAiC. *Atmospheric Chemistry and Physics, 25*(23), 17685–17700. https://doi.org/10.5194/acp-25-17685-2025
 
+Semler, A. C., Fortney, J. L., Fulweiler, R. W., & Dekas, A. E. (2022). Cold seeps on the passive northern u.s. Atlantic margin host globally representative members of the seep microbiome with locally dominant strains of archaea. *Applied and Environmental Microbiology, 88*(11), Article e00468-22. https://doi.org/10.1128/aem.00468-22
+
 Sen, A., Chitkara, C., Hong, W.-L., Lepland, A., Cochrane, S., di Primio, R., & Brunstad, H. (2019). Image based quantitative comparisons indicate heightened megabenthos diversity and abundance at a site of weak hydrocarbon seepage in the southwestern Barents Sea. *PeerJ, 7*, Article e7398. https://doi.org/10.7717/peerj.7398
+
+Sen, A., Didriksen, A., Hourdez, S., Svenning, M. M., & Rasmussen, T. L. (2020). Frenulate siboglinids at High Arctic methane seeps and insight into high latitude frenulate distribution. *Ecology and Evolution, 10*(3), 1339–1351. https://doi.org/10.1002/ece3.5988
 
 Sen, A., Duperron, S., Hourdez, S., Piquet, B., Léger, N., Gebruk, A., Le Port, A.-S., Svenning, M. M., & Andersen, A. C. (2018). Cryptic frenulates are the dominant chemosymbiotrophic fauna at Arctic and high latitude Atlantic cold seeps. *PLOS ONE, 13*(12), Article e0209273. https://doi.org/10.1371/journal.pone.0209273
 
@@ -630,6 +676,8 @@ Sun, T., Wu, D., Wu, N., & Yin, P. (2023). The effects of organic matter and ana
 
 Sun, Y., Sun, J., Yang, Y., Lan, Y., Ip, J. C.-H., Wong, W. C., Kwan, Y. H., Zhang, Y., Han, Z., Qiu, J.-W., & Qian, P.-Y. (2021). Genomic signatures supporting the symbiosis and formation of chitinous tube in the deep-sea tubeworm *Paraescarpia echinospica*. *Molecular Biology and Evolution, 38*(10), 4116–4134. https://doi.org/10.1093/molbev/msab203
 
+Sun, Y., Wang, M., Cao, L., Seim, I., Zhou, L., Chen, J., Wang, H., Zhong, Z., Chen, H., Fu, L., Li, M., Li, C., & Sun, S. (2023). MOSAiC environment-driven evolution of the deep-sea mussel *Gigantidas platifrons* bacterial endosymbiont. *Microbiome, 11*(1), Article 253. https://doi.org/10.1186/s40168-023-01695-8
+
 Sułowicz, S., Zawierucha, K., Markowicz, A., Kozioł, K., Zientak, W., Nawrot, A., Tomaszewski, K., Keuschnig, C., Luks, B., & Larose, C. (2026). Vertebrate impact on bacterial community structure of coastal Arctic spring snowpacks. *Biogeosciences, 23*(9), 3023–3038. https://doi.org/10.5194/bg-23-3023-2026
 
 Swoboda, S., Krumpen, T., Nöthig, E.-M., Metfies, K., Ramondenc, S., Wollenburg, J., Fahl, K., Peeken, I., & Iversen, M. (2024). Release of ballast material during sea-ice melt enhances carbon export in the Arctic Ocean. *PNAS Nexus, 3*(4), Article pgae081. https://doi.org/10.1093/pnasnexus/pgae081
@@ -638,11 +686,15 @@ Takahashi, M. I., Nomura, D., Sano, M., Fukuda, U., Narusawa, M., Matsuda, R., K
 
 Taş, N., Prestat, E., Wang, S., Wu, Y., Ulrich, C., Kneafsey, T., Tringe, S. G., Torn, M. S., Hubbard, S. S., & Jansson, J. K. (2018). Landscape topography structures the soil microbiome in Arctic polygonal tundra. *Nature Communications, 9*(1), Article 777. https://doi.org/10.1038/s41467-018-03089-z
 
+The GlaMBIE Team, Zemp, M., Jakob, L., Dussaillant, I., Nussbaumer, S. U., Gourmelen, N., Dubber, S., A, G., Abdullahi, S., Andreassen, L. M., Berthier, E., Bhattacharya, A., Blazquez, A., Boehm Vock, L. F., Bolch, T., Box, J., Braun, M. H., Brun, F., Cicero, E., … Zheng, W. (2025). Community estimate of global glacier mass changes from 2000 to 2023. *Nature, 639*(8054), 382–388. https://doi.org/10.1038/s41586-024-08545-z
+
 Thiele, S., Storesund, J. E., Fernández-Méndez, M., Assmy, P., & Øvreås, L. (2022). A winter-to-summer transition of bacterial and archaeal communities in Arctic sea ice. *Microorganisms, 10*(8), Article 1618. https://doi.org/10.3390/microorganisms10081618
 
 Thielecke, A. U., Krause, J. W., Torres-Valdés, S., Eggers, S. L., Bryan, N., Narberhaus, A., Rabe, B., Stefels, J., Whitehouse, M. J., Jeon, H., & Fernández-Méndez, M. (2026). Response of central Arctic primary productivity to co-limitation by silicic acid, nitrate, and light. *Elem Sci Anth, 14*(1), Article 00004. https://doi.org/10.1525/elementa.2026.00004
 
 Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
+
+Trivelpiece, W. Z., Hinke, J. T., Miller, A. K., Reiss, C. S., Trivelpiece, S. G., & Watters, G. M. (2011). Variability in krill biomass links harvesting and climate warming to penguin population changes in Antarctica. *Proceedings of the National Academy of Sciences, 108*(18), 7625–7628. https://doi.org/10.1073/pnas.1016560108
 
 Tveit, A., Schwacke, R., Svenning, M. M., & Urich, T. (2013). Organic carbon transformations in High-Arctic peat soils: Key functions and microorganisms. *The ISME Journal, 7*(2), 299–311. https://doi.org/10.1038/ismej.2012.99
 
@@ -663,6 +715,8 @@ Vigneron, A., Cruaud, P., Lovejoy, C., & Vincent, W. F. (2023). Genomic insights
 Viitamäki, S., Pessi, I. S., Virkkala, A.-M., Niittynen, P., Kemppinen, J., Eronen-Rasimus, E., Luoto, M., & Hultman, J. (2022). The activity and functions of soil microbial communities in the finnish sub-Arctic vary across vegetation types. *FEMS Microbiology Ecology, 98*(8), Article fiac079. https://doi.org/10.1093/femsec/fiac079
 
 Voermans, J. J., Liu, Q., Cao, L., Kousal, J., Heil, P., Fraser, A. D., Collins, C. O., Rabault, J., & Babanin, A. V. (2026). Inside-outward breakup of sea ice by locally generated waves in the vincennes bay polynya. *Nature Communications, 17*(1), Article 11224. https://doi.org/10.1038/s41467-026-77979-y
+
+Voigt, C., Virkkala, A.-M., Hould Gosselin, G., Bennett, K. A., Black, T. A., Detto, M., Chevrier-Dion, C., Guggenberger, G., Hashmi, W., Kohl, L., Kou, D., Marquis, C., Marsh, P., Marushchak, M. E., Nesic, Z., Nykänen, H., Saarela, T., Sauheitl, L., Walker, B., … Sonnentag, O. (2023). Arctic soil methane sink increases with drier conditions and higher ecosystem respiration. *Nature Climate Change, 13*(10), 1095–1104. https://doi.org/10.1038/s41558-023-01785-3
 
 Vrbická, K., Kohler, T. J., Falteisek, L., Hawkings, J. R., Vinšová, P., Bulínová, M., Lamarche-Gagnon, G., Hofer, S., Kellerman, A. M., Holt, A. D., Cameron, K. A., Schön, M., Wadham, J. L., & Stibal, M. (2022). Catchment characteristics and seasonality control the composition of microbial assemblages exported from three outlet glaciers of the Greenland Ice Sheet. *Frontiers in Microbiology, 13*, Article 1035197. https://doi.org/10.3389/fmicb.2022.1035197
 
@@ -708,7 +762,13 @@ Wu, T., & He, R. (2024). Gulf stream mesoscale variabilities drive bottom marine
 
 Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
 
+Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidence of metal-driven anaerobic oxidation of methane in the Shenhu area, the South China Sea. *International Journal of Environmental Research and Public Health, 16*(19), Article 3559. https://doi.org/10.3390/ijerph16193559
+
 Xu, T., Sun, J., Watanabe, H. K., Chen, C., Nakamura, M., Ji, R., Feng, D., Lv, J., Wang, S., Bao, Z., Qian, P.-Y., & Qiu, J.-W. (2018). Population genetic structure of the deep‐sea mussel *Bathymodiolus platifrons* (Bivalvia: Mytilidae) in the northwest Pacific. *Evolutionary Applications, 11*(10), 1915–1930. https://doi.org/10.1111/eva.12696
+
+Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu, L., Zhang, X., & Li, C. (2022). Metabolism interactions promote the overall functioning of the episymbiotic chemosynthetic community of *Shinkaia crosnieri* of cold seeps. *mSystems, 7*(4), Article e00320-22. https://doi.org/10.1128/msystems.00320-22
+
+Yallop, M. L., Anesio, A. M., Perkins, R. G., Cook, J., Telling, J., Fagan, D., MacFarlane, J., Stibal, M., Barker, G., Bellas, C., Hodson, A., Tranter, M., Wadham, J., & Roberts, N. W. (2012). Photophysiology and albedo-changing potential of the ice algal community on the surface of the Greenland Ice Sheet. *The ISME Journal, 6*(12), 2302–2313. https://doi.org/10.1038/ismej.2012.107
 
 Yan, X., Sun, Q., Xu, K., Zhuo, J., Sun, Y., Qian, G., Zhang, X., & Sun, L. (2025). Deep-sea cold seep Campylobacterota: Diversity, growth, metabolic characteristics, and nutrient production. *Microorganisms, 13*(5), Article 1028. https://doi.org/10.3390/microorganisms13051028
 
@@ -723,6 +783,8 @@ Yang, Y., Sun, J., Sun, Y., Kwan, Y. H., Wong, W. C., Zhang, Y., Xu, T., Feng, D
 Yao, G., Zhang, H., Xiong, P., Jia, H., Shi, Y., & He, M. (2022). Community characteristics and genetic diversity of macrobenthos in Haima cold seep. *Frontiers in Marine Science, 9*, Article 920327. https://doi.org/10.3389/fmars.2022.920327
 
 Yao, H., Panieri, G., Lehmann, M. F., Himmler, T., & Niemann, H. (2021). Biomarker and isotopic composition of seep carbonates record environmental conditions in two Arctic methane seeps. *Frontiers in Earth Science, 8*, Article 570742. https://doi.org/10.3389/feart.2020.570742
+
+Yau, S., Lauro, F. M., DeMaere, M. Z., Brown, M. V., Thomas, T., Raftery, M. J., Andrews-Pfannkoch, C., Lewis, M., Hoffman, J. M., Gibson, J. A., & Cavicchioli, R. (2011). Virophage control of Antarctic algal host–virus dynamics. *Proceedings of the National Academy of Sciences, 108*(15), 6163–6168. https://doi.org/10.1073/pnas.1018221108
 
 Yeo, I.-C., Shim, K.-Y., Min, J.-O., Kim, J.-H., Ha, S.-Y., & Jeong, C.-B. (2025). Vertical structure and functional diversity of microbial communities in the Ross Sea, Antarctica. *Microbial Ecology, 88*(1), Article 99. https://doi.org/10.1007/s00248-025-02604-2
 
@@ -771,3 +833,5 @@ de Jong, E. M., Crosta, X., Naeher, S., Duncan, B., Etourneau, J., Lee, J. I., M
 de Souza, L. M. D., Lirio, J. M., Coria, S. H., Lopes, F. A. C., Convey, P., Carvalho-Silva, M., de Oliveira, F. S., Rosa, C. A., Câmara, P. E. A. S., & Rosa, L. H. (2022). Diversity, distribution and ecology of fungal communities present in Antarctic lake sediments uncovered by DNA metabarcoding. *Scientific Reports, 12*(1), Article 8407. https://doi.org/10.1038/s41598-022-12290-6
 
 van den Heuvel-Greve, M. J., Polling, M., de Groot, G. A., Kodde, L., Mulder, I. M., Verdaat, H., Renaud, P. E., Schrøder-Nielsen, A., Torma, M., de Boer, H. J., & Mauvisseau, Q. (2026). Tracking biodiversity in changing Arctic waters: Insights from eDNA metabarcoding in Svalbard. *Polar Biology, 49*(2), Article 44. https://doi.org/10.1007/s00300-026-03488-9
+
+von Appen, W.-J., Waite, A. M., Bergmann, M., Bienhold, C., Boebel, O., Bracher, A., Cisewski, B., Hagemann, J., Hoppema, M., Iversen, M. H., Konrad, C., Krumpen, T., Lochthofen, N., Metfies, K., Niehoff, B., Nöthig, E.-M., Purser, A., Salter, I., Schaber, M., … Boetius, A. (2021). Sea-ice derived meltwater stratification slows the biological carbon pump: Results from continuous observations. *Nature Communications, 12*(1), Article 7309. https://doi.org/10.1038/s41467-021-26943-z

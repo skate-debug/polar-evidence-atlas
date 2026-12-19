@@ -1,8 +1,8 @@
 # South China Sea cold-seep literature: APA 7
 
-Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-16.
+Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-19.
 
-358 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 358 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+361 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 361 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
@@ -454,6 +454,8 @@ Sun, X., Yang, J., Zheng, M., & Zhang, X. (2021). Artificial construction of the
 
 Sun, Y., Cheng, Y., Li, C., Wang, L., Dai, X., & Yan, C. (2025). Mechanical properties research of unconsolidated hydrate-bearing sediments under the effect of clay minerals. *PLOS ONE, 20*(4), Article e0319772. https://doi.org/10.1371/journal.pone.0319772
 
+Sun, Y., Wang, M., Cao, L., Seim, I., Zhou, L., Chen, J., Wang, H., Zhong, Z., Chen, H., Fu, L., Li, M., Li, C., & Sun, S. (2023). MOSAiC environment-driven evolution of the deep-sea mussel *Gigantidas platifrons* bacterial endosymbiont. *Microbiome, 11*(1), Article 253. https://doi.org/10.1186/s40168-023-01695-8
+
 Sun, Y., Wang, M., Li, L., Zhou, L., Wang, X., Zheng, P., Yu, H., Li, C., & Sun, S. (2017). Molecular identification of methane monooxygenase and quantitative analysis of methanotrophic endosymbionts under laboratory maintenance inbathymodiolus platifronsfrom the South China Sea. *PeerJ, 5*, Article e3565. https://doi.org/10.7717/peerj.3565
 
 Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, *Gigantidas platifrons*. *Science of The Total Environment, 804*, Article 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
@@ -564,6 +566,8 @@ Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Che
 
 Xiao, Y., Wang, H., Lan, Y., Zhong, C., Yan, G., Xu, Z., Lu, G., Chen, J., Wei, T., Wong, W. C., Kwan, Y. H., & Qian, P.-Y. (2023). Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment. *Animal Microbiome, 5*(1), Article 17. https://doi.org/10.1186/s42523-023-00238-8
 
+Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidence of metal-driven anaerobic oxidation of methane in the Shenhu area, the South China Sea. *International Journal of Environmental Research and Public Health, 16*(19), Article 3559. https://doi.org/10.3390/ijerph16193559
+
 Xie, Y., Huang, Y., Feng, J., Wu, G., Xu, Z., Zhang, Z., Wang, Y., Zhou, Z., Wang, B., Zhang, S., & Yang, Z. (2024). Experimental and modeling investigations on CH4 hydrate phase equilibria in multi-ion “Haima” cold seep environment. *Gas Science and Engineering, 128*, Article 205362. https://doi.org/10.1016/j.jgsce.2024.205362
 
 Xiong, X., Li, F., Yang, H., Li, C., Chen, H., He, D., Wu, Q. L., Huang, S., & Ren, L. (2025). Seepage area of the cold seep exhibits strong homogeneous selection on prokaryotic community assembly and supports high depth variability of both archaeal and bacterial communities. *Microbiology Spectrum, 13*(7), Article e02722-24. https://doi.org/10.1128/spectrum.02722-24
@@ -585,6 +589,8 @@ Xu, Z., Chen, J., Li, Y., Shekarriz, E., Wu, W., Chen, B., & Liu, H. (2023). Hig
 Xu, Z., Chen, J., Liang, W., Chen, Z. L., Wu, W., Xia, X., Chen, B., He, D., & Liu, H. (2025). Contrasting diversity patterns between microeukaryotic and prokaryotic communities in cold-seep sediments. *ISME Communications, 5*(1), Article ycaf002. https://doi.org/10.1093/ismeco/ycaf002
 
 Xu, Z., Feng, J.-C., Jiang, S., Xie, Y., Wang, B., & Chen, X. (2025). Phase equilibria of methane hydrate in various mineral systems in the Haima cold seep area. *Energy & Fuels, 39*(17), 8061–8072. https://doi.org/10.1021/acs.energyfuels.5c00909
+
+Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu, L., Zhang, X., & Li, C. (2022). Metabolism interactions promote the overall functioning of the episymbiotic chemosynthetic community of *Shinkaia crosnieri* of cold seeps. *mSystems, 7*(4), Article e00320-22. https://doi.org/10.1128/msystems.00320-22
 
 Xue, M., Cheng, Y., Li, Y., Yan, C., Han, Z., Chen, Y., & Sun, B. (2023). Numerical analysis on gas production and geomechanical responses of natural gas hydrate reservoirs. *ACS Omega, 8*(42), 39604–39615. https://doi.org/10.1021/acsomega.3c05484
 
