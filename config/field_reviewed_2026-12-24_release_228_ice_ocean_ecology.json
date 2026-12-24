@@ -1,0 +1,6051 @@
+{
+  "reviewed_at": "2026-12-24",
+  "papers": [
+    {
+      "doi": "10.1073/pnas.2409411121",
+      "slug": "alaska-arctic-coast-land-loss-2100",
+      "title_zh": "冻土融沉、海平面上升与侵蚀正在改变阿拉斯加北极海岸带",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:utqiagvik",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:coastal-erosion-supply",
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648609/",
+      "type": [
+        "Combined coastal hazard projection",
+        "综合海岸灾害预估"
+      ],
+      "scope": [
+        "The Arctic Coastal Plain of Alaska.",
+        "阿拉斯加北极海岸平原。"
+      ],
+      "time": [
+        "Projections for 2050 and 2100.",
+        "对 2050 年和 2100 年的预估。"
+      ],
+      "design": [
+        "Added sinking ground, rising seas and coastal erosion together on a detailed elevation map.",
+        "在精细高程图上把地面沉降、海平面上升和海岸侵蚀叠加。"
+      ],
+      "use": [
+        "Cite for the land that Alaska's Arctic coast may lose when all three processes act together.",
+        "可引用于三种过程共同作用时阿拉斯加北极海岸可能损失的土地。"
+      ],
+      "limit": [
+        "Each process has a wide range, and changes in erosion rates are uncertain.",
+        "各过程的范围都较大，侵蚀速率的变化也不确定。"
+      ],
+      "findings": [
+        {
+          "id": "6638-km2-lost-by-2100",
+          "object": "driver:permafrost-thaw",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "With medium emissions, the plain loses 1,469 km² of land by 2050 and 6,638 km² by 2100; with high emissions, 8,059 km² by 2100.",
+            "在中等排放下，该平原到 2050 年损失 1,469 平方公里、到 2100 年损失 6,638 平方公里土地；高排放下到 2100 年损失 8,059 平方公里。"
+          ],
+          "basis": [
+            "Combined subsidence, sea-level and erosion model.",
+            "沉降、海平面与侵蚀综合模型。"
+          ],
+          "locator": [
+            "Results: land loss",
+            "结果: land loss"
+          ]
+        },
+        {
+          "id": "sea-level-near-one-metre-at-prudhoe-bay",
+          "object": "process:relative-sea-level-change",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Sea level at Prudhoe Bay is projected to rise by about 0.97 m by 2100 with medium emissions.",
+            "在中等排放下，普拉德霍湾海平面到 2100 年预计上升约 0.97 米。"
+          ],
+          "basis": [
+            "Published local sea-level projections.",
+            "已发表的局地海平面预估。"
+          ],
+          "locator": [
+            "Main text",
+            "正文"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.1601666",
+      "slug": "amoc-stability-bias-corrected-co2-doubling",
+      "title_zh": "变暖气候中大西洋经向翻转环流崩溃这一被忽视的可能性",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:overturning-circulation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5217057/",
+      "type": [
+        "Bias-corrected climate-model experiment",
+        "偏差校正的气候模式试验"
+      ],
+      "scope": [
+        "The Atlantic overturning circulation and the climate of the North Atlantic.",
+        "大西洋翻转环流与北大西洋气候。"
+      ],
+      "time": [
+        "Several centuries of model time after CO2 doubles.",
+        "CO2 加倍后数百年的模式时间。"
+      ],
+      "design": [
+        "Corrected a freshwater bias that makes the overturning too stable in a climate model, doubled CO2 and compared it with the uncorrected version.",
+        "校正使气候模式中翻转环流过于稳定的淡水偏差，然后将 CO2 加倍，并与未校正版本比较。"
+      ],
+      "use": [
+        "Cite for how a common model bias may hide the risk of an overturning collapse.",
+        "可引用于一种常见的模式偏差如何可能掩盖翻转环流崩溃的风险。"
+      ],
+      "limit": [
+        "One older climate model with an idealized CO2 doubling, so the timing is not a forecast.",
+        "仅为一个较早的气候模式和理想化的 CO2 加倍，因此时间并非预测。"
+      ],
+      "findings": [
+        {
+          "id": "overturning-collapses-in-corrected-model",
+          "object": "process:overturning-circulation",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "In the corrected model the overturning kept weakening after CO2 doubled and collapsed by model year 500; the uncorrected version did not collapse.",
+            "在校正后的模式中，CO2 加倍后翻转环流持续减弱，并在模式第 500 年崩溃；未校正版本没有崩溃。"
+          ],
+          "basis": [
+            "Paired CO2-doubling runs.",
+            "成对的 CO2 加倍试验。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "model-uncertainty-underestimated",
+          "object": "driver:climate-model-mean-state",
+          "predicate": "limits",
+          "evidence": "modeled",
+          "statement": [
+            "The authors conclude that CMIP5 projections understate how uncertain the overturning response is.",
+            "作者认为，CMIP5 预估低估了翻转环流响应的不确定性。"
+          ],
+          "basis": [
+            "Comparison with CMIP5 stability indicators.",
+            "与 CMIP5 稳定性指标比较。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2524380123",
+      "slug": "antarctic-grounding-line-retreat-30-years",
+      "title_zh": "南极冰川接地线三十年退缩",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica",
+        "region:west-antarctica"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12974466/",
+      "type": [
+        "Multi-satellite radar mapping",
+        "多卫星雷达制图"
+      ],
+      "scope": [
+        "The line around Antarctica where glaciers start to float.",
+        "南极周围冰川开始漂浮的界线。"
+      ],
+      "time": [
+        "1996–2025.",
+        "1996—2025 年。"
+      ],
+      "design": [
+        "Mapped the line with radar interferometry from 15 satellites and measured where it had moved inland.",
+        "利用 15 颗卫星的雷达干涉测量绘制该界线，并测量其向内陆移动的位置。"
+      ],
+      "use": [
+        "Cite for the share of Antarctica's coast that has retreated in 30 years.",
+        "可引用于 30 年间南极海岸发生退缩的比例。"
+      ],
+      "limit": [
+        "Parts of the coast that end in cliffs or rock were left out, and coverage varies between years.",
+        "以冰崖或岩石为界的海岸未纳入，且各年覆盖不同。"
+      ],
+      "findings": [
+        {
+          "id": "77-percent-stable",
+          "object": "region:antarctica",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The grounding line stayed in place along more than 77% of Antarctica's coast.",
+            "南极 77% 以上海岸的接地线保持不动。"
+          ],
+          "basis": [
+            "Radar mapping of grounding lines.",
+            "接地线雷达制图。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "west-antarctica-60-percent-retreating",
+          "object": "region:west-antarctica",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Retreat affected 60% of West Antarctica's coast, 21% of the Antarctic Peninsula's and 8% of East Antarctica's.",
+            "退缩影响了西南极 60%、南极半岛 21% 和东南极 8% 的海岸。"
+          ],
+          "basis": [
+            "Coast length with retreat, by region.",
+            "各区域发生退缩的海岸长度。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/1467-4866-9-7",
+      "slug": "antarctic-iceberg-nanoparticulate-iron",
+      "title_zh": "南大洋的生物可利用铁：冰山输送带的意义",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:glacial-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:trace-metal-analysis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:trace-metal-cycling"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440735/",
+      "type": [
+        "Iron chemistry of iceberg sediment",
+        "冰山沉积物的铁化学"
+      ],
+      "scope": [
+        "Sediment carried by icebergs and glaciers in Antarctica, applied to the ocean south of 60°S.",
+        "南极冰山和冰川携带的沉积物，并应用于 60°S 以南的海洋。"
+      ],
+      "time": [
+        "Samples from several icebergs; not a time series.",
+        "来自若干冰山的样品，不是时间序列。"
+      ],
+      "design": [
+        "Measured the most reactive iron in iceberg sediment and multiplied it by published rates of iceberg calving and sediment load.",
+        "测定冰山沉积物中最具活性的铁，并乘以已发表的冰山崩解速率和含沙量。"
+      ],
+      "use": [
+        "Cite for icebergs as a source of reactive iron to the Southern Ocean.",
+        "可引用于冰山是南大洋活性铁的来源。"
+      ],
+      "limit": [
+        "The total rests on a small number of samples and rough estimates of how much sediment icebergs carry.",
+        "总量基于少量样品以及对冰山含沙量的粗略估计。"
+      ],
+      "findings": [
+        {
+          "id": "icebergs-deliver-0-06-to-0-12-tg-iron",
+          "object": "nutrient:iron",
+          "predicate": "supplies",
+          "evidence": "inferred",
+          "statement": [
+            "Icebergs deliver an estimated 0.06–0.12 Tg of reactive nanoparticle iron per year, similar to dust (0.01–0.13 Tg) and far more than the iron dissolved in meltwater.",
+            "冰山每年输送约 0.06—0.12 Tg 活性纳米颗粒铁，与沙尘（0.01—0.13 Tg）相近，远高于融水中的溶解铁。"
+          ],
+          "basis": [
+            "Extractable iron scaled by calving rates.",
+            "可提取铁按崩解速率换算。"
+          ],
+          "locator": [
+            "Conclusion",
+            "结论"
+          ]
+        },
+        {
+          "id": "reactive-iron-0-1-percent-of-sediment",
+          "object": "nutrient:iron",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The most reactive iron made up 0.10 ± 0.11% of the sediment by weight.",
+            "最具活性的铁占沉积物重量的 0.10 ± 0.11%。"
+          ],
+          "basis": [
+            "Ascorbate extraction.",
+            "抗坏血酸提取。"
+          ],
+          "locator": [
+            "Conclusion",
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1098/rsos.221421",
+      "slug": "antarctic-krill-salp-microplastics",
+      "title_zh": "有机食物还是垃圾食品？南极磷虾与樽海鞘的微塑料污染",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula",
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049761/",
+      "type": [
+        "Laboratory analysis of field-caught animals",
+        "野外采集动物的实验室分析"
+      ],
+      "scope": [
+        "Young krill caught off South Georgia, and older krill and salps caught off the northern tip of the Antarctic Peninsula.",
+        "南乔治亚岛附近采集的幼虾，以及南极半岛北端附近采集的亚成体磷虾和樽海鞘。"
+      ],
+      "time": [
+        "Cruises in January 2016 and January 2018.",
+        "2016 年 1 月与 2018 年 1 月的航次。"
+      ],
+      "design": [
+        "Dissolved the animals, then counted and identified the plastic particles inside, with controls for contamination.",
+        "溶解动物体后，对其中的塑料颗粒计数和鉴定，并设污染对照。"
+      ],
+      "use": [
+        "Cite for microplastics in the two main grazers of the Southern Ocean.",
+        "可引用于南大洋两类主要摄食者体内的微塑料。"
+      ],
+      "limit": [
+        "Few animals of each kind were tested, from two places and years, and harm to them was not measured.",
+        "每类检测的个体很少，且来自两个地点和年份，也未测量对其造成的损害。"
+      ],
+      "findings": [
+        {
+          "id": "most-krill-contained-plastic",
+          "object": "taxon:antarctic-krill",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Plastic was found in 94% of young krill and 80% of older ones, and in 55–69% of salps.",
+            "94% 的幼虾、80% 的亚成体磷虾以及 55%—69% 的樽海鞘体内发现塑料。"
+          ],
+          "basis": [
+            "Particles identified by infrared spectroscopy.",
+            "红外光谱鉴定的颗粒。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "mostly-tiny-nylon-fibres",
+          "object": "taxon:antarctic-krill",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Fibres averaged 240 µm long, and nylon (polyamide 6) was the most common plastic at 54%.",
+            "纤维平均长 240 µm，尼龙（聚酰胺 6）最常见，占 54%。"
+          ],
+          "basis": [
+            "Size and polymer identification.",
+            "尺寸与聚合物鉴定。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-44438-x",
+      "slug": "antarctic-mpa-ocean-acidification-2100",
+      "title_zh": "21 世纪南极海洋保护区严重的海洋酸化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean",
+        "region:weddell-gyre",
+        "region:ross-sea"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10766974/",
+      "type": [
+        "Ocean biogeochemistry projections",
+        "海洋生物地球化学预估"
+      ],
+      "scope": [
+        "Adopted and proposed Marine Protected Areas around Antarctica.",
+        "南极周围已设立和拟议的海洋保护区。"
+      ],
+      "time": [
+        "1990s to 2100 under four emission scenarios.",
+        "四种排放情景下 1990 年代至 2100 年。"
+      ],
+      "design": [
+        "Projected acidity from the surface to the seabed with a model that is detailed near Antarctica and includes water under ice shelves.",
+        "用在南极附近分辨率较高并包含冰架下水体的模式，预估从表层到海底的酸度。"
+      ],
+      "use": [
+        "Cite for expected acidification in Antarctic protected waters.",
+        "可引用于南极受保护水域预计的酸化。"
+      ],
+      "limit": [
+        "It projects seawater chemistry, not how animals will respond, and uses a single model.",
+        "预估的是海水化学而非生物响应，且仅使用一个模式。"
+      ],
+      "findings": [
+        {
+          "id": "ph-below-7-8-everywhere-by-2100",
+          "object": "driver:ph",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "In the two highest-emission scenarios, pH falls below 7.8 from surface to seabed in every protected area by 2100.",
+            "在两个最高排放情景下，到 2100 年所有保护区从表层到海底的 pH 都低于 7.8。"
+          ],
+          "basis": [
+            "Simulated pH by depth and region.",
+            "按深度和区域模拟的 pH。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "surface-change-up-to-five-times-stronger",
+          "object": "driver:ph",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "In all but the lowest-emission scenario, the drop in pH is up to five times stronger at the surface than at 1,500 m.",
+            "除最低排放情景外，表层 pH 的下降幅度可达 1,500 米处的五倍。"
+          ],
+          "basis": [
+            "Simulated change by depth.",
+            "按深度模拟的变化。"
+          ],
+          "locator": [
+            "Results: more severe ocean acidification",
+            "结果: more severe ocean acidification"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-41962-8",
+      "slug": "antarctic-sea-ice-advance-drivers",
+      "title_zh": "南极海冰推进的驱动因素",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10556036/",
+      "type": [
+        "Satellite and in-water data analysis",
+        "卫星与水中数据分析"
+      ],
+      "scope": [
+        "The seasonal ice zone around Antarctica.",
+        "南极周围的季节性海冰区。"
+      ],
+      "time": [
+        "1982–2018.",
+        "1982—2018 年。"
+      ],
+      "design": [
+        "Compared the date the ice arrives each autumn with freezing, ice drift, summer sea temperature and the date it last retreated.",
+        "把每年秋季海冰到来的日期与冻结、冰漂移、夏季海温以及上次退缩日期比较。"
+      ],
+      "use": [
+        "Cite for what sets the date when Antarctic sea ice returns each year.",
+        "可引用于每年南极海冰返回日期的决定因素。"
+      ],
+      "limit": [
+        "Links are statistical, and ocean measurements under the ice edge are sparse.",
+        "各联系是统计性的，且冰缘下的海洋观测稀少。"
+      ],
+      "findings": [
+        {
+          "id": "freezing-sets-the-date-almost-everywhere",
+          "object": "driver:temperature",
+          "predicate": "drives",
+          "evidence": "reported",
+          "statement": [
+            "Local freezing sets the date of ice advance in most of the zone; drifting ice matters mainly near the outer edge.",
+            "在大部分区域，局地冻结决定海冰推进日期；漂移的海冰主要在外缘起作用。"
+          ],
+          "basis": [
+            "Budget of ice concentration after advance.",
+            "海冰推进后的密集度收支。"
+          ],
+          "locator": [
+            "Results: sea ice advance",
+            "结果: sea ice advance"
+          ]
+        },
+        {
+          "id": "late-retreat-cooler-sea",
+          "object": "driver:sea-ice-cover",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "When ice retreats late, the summer sea warms less (r = −0.6 ± 0.2).",
+            "当海冰退缩较晚时，夏季海水升温较少（r = −0.6 ± 0.2）。"
+          ],
+          "basis": [
+            "Year-to-year correlation, 1982–2018.",
+            "1982—2018 年年际相关。"
+          ],
+          "locator": [
+            "Results: from spatial to interannual variability",
+            "结果: from spatial to interannual variability"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/biology11020320",
+      "slug": "antarctic-shallow-benthic-carbon-stock",
+      "title_zh": "南极浅水底栖生物多样性、碳储存及其对气候变化的负反馈潜力",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [
+        "taxon:antarctic-benthos"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8869673/",
+      "type": [
+        "Diving survey scaled to the coast",
+        "潜水调查并推绎到海岸"
+      ],
+      "scope": [
+        "Shallow rocky and soft seabed near Rothera, scaled to the Antarctic Peninsula.",
+        "罗瑟拉附近的浅水岩质与软底海床，并推绎到南极半岛。"
+      ],
+      "time": [
+        "Samples from 2013–2015.",
+        "2013—2015 年样品。"
+      ],
+      "design": [
+        "Weighed the seafloor life collected by divers, turned it into carbon and scaled it up by coast length and seabed type.",
+        "称量潜水员采集的底栖生物，换算为碳，并按海岸长度和底质类型推绎。"
+      ],
+      "use": [
+        "Cite for how much carbon shallow Antarctic seabed life holds.",
+        "可引用于南极浅水底栖生物储存了多少碳。"
+      ],
+      "limit": [
+        "It scales a few local sites up to a long coast, so the regional total is a rough estimate.",
+        "由少数局地站点推绎到漫长海岸，因此区域总量只是粗略估计。"
+      ],
+      "findings": [
+        {
+          "id": "rock-holds-942-tonnes-per-square-km",
+          "object": "taxon:antarctic-benthos",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Life on hard seabed held about 942 tonnes of carbon per square kilometre, against 391 tonnes on soft seabed.",
+            "硬底底栖生物每平方公里约含 942 吨碳，软底为 391 吨。"
+          ],
+          "basis": [
+            "Dive samples converted to carbon.",
+            "由潜水样品换算的碳。"
+          ],
+          "locator": [
+            "Results: estimating shallow benthic carbon",
+            "结果: estimating shallow benthic carbon"
+          ]
+        },
+        {
+          "id": "rocky-seabed-grows-faster",
+          "object": "taxon:antarctic-benthos",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Leaving out seaweed, life on hard seabed also added more carbon each year: 136 tonnes per square kilometre against 82.",
+            "不计大型海藻，硬底底栖生物每年新增碳也更多：每平方公里 136 吨对 82 吨。"
+          ],
+          "basis": [
+            "Yearly production by seabed type.",
+            "按底质类型的年生产量。"
+          ],
+          "locator": [
+            "Results: estimating shallow benthic carbon",
+            "结果: estimating shallow benthic carbon"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s42003-022-03042-3",
+      "slug": "antarctic-silverfish-larvae-warming",
+      "title_zh": "气候驱动南极半岛西侧南极银鱼的长期变化",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813954/",
+      "type": [
+        "Long-term net survey",
+        "长期网采调查"
+      ],
+      "scope": [
+        "Young Antarctic Silverfish along the western Antarctic Peninsula.",
+        "南极半岛西侧的南极银鱼幼鱼。"
+      ],
+      "time": [
+        "Summers of 1993–2017.",
+        "1993—2017 年夏季。"
+      ],
+      "design": [
+        "Counted larvae caught each January and February and linked them to sea temperature and to the date sea ice formed.",
+        "统计每年 1—2 月捕获的仔鱼，并与海温和海冰形成日期关联。"
+      ],
+      "use": [
+        "Cite for how warming and later sea ice affect a key fish of Antarctic food webs.",
+        "可引用于变暖和海冰推迟如何影响南极食物网中的关键鱼类。"
+      ],
+      "limit": [
+        "Larvae are caught once a year, so changes in spawning time could look like changes in number.",
+        "仔鱼每年只采集一次，因此产卵时间的变化可能表现为数量变化。"
+      ],
+      "findings": [
+        {
+          "id": "larvae-keep-to-cold-water",
+          "object": "driver:temperature",
+          "predicate": "limits",
+          "evidence": "reported",
+          "statement": [
+            "Larvae were more abundant in colder water, and 95% were caught where the surface was below 1.5 °C.",
+            "仔鱼在较冷水中更丰富，95% 捕获于表层水温低于 1.5 °C 处。"
+          ],
+          "basis": [
+            "Net catches paired with temperature.",
+            "网采与温度配对。"
+          ],
+          "locator": [
+            "Results: ocean temperature and larval abundance",
+            "结果: ocean temperature 与 larval abundance"
+          ]
+        },
+        {
+          "id": "autumn-ice-sets-next-years-larvae",
+          "object": "driver:sea-ice-cover",
+          "predicate": "drives",
+          "evidence": "reported",
+          "statement": [
+            "The date sea ice formed in autumn controlled how many larvae were found the following year.",
+            "秋季海冰形成的日期控制了次年仔鱼的数量。"
+          ],
+          "basis": [
+            "Statistical model of the long-term record.",
+            "长期记录的统计模型。"
+          ],
+          "locator": [
+            "Results: impact of sea ice on spawning",
+            "结果: impact of sea ice on spawning"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.add7049",
+      "slug": "antarctic-slope-front-freshening-heat-transport",
+      "title_zh": "跨陆坡盐度梯度控制南极陆坡锋的热量输送",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:coastal-water-exchange"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10156111/",
+      "type": [
+        "Idealized high-resolution ocean model",
+        "理想化高分辨率海洋模式"
+      ],
+      "scope": [
+        "The Antarctic continental slope, with fresh and with dense shelf water.",
+        "南极大陆坡，分别为淡水陆架和致密水陆架情形。"
+      ],
+      "time": [
+        "Idealized steady-state runs.",
+        "理想化稳态试验。"
+      ],
+      "design": [
+        "Changed how salty the shelf water is in a model with 2 km cells and measured how much ocean heat crossed the slope.",
+        "在 2 公里网格的模式中改变陆架水的盐度，并测量有多少海洋热量越过陆坡。"
+      ],
+      "use": [
+        "Cite for how meltwater can draw more ocean heat toward Antarctic ice shelves.",
+        "可引用于融水如何把更多海洋热量引向南极冰架。"
+      ],
+      "limit": [
+        "The coast, seabed and forcing are simplified, so the results show how the process works, not real rates.",
+        "海岸、海底和强迫均经过简化，结果说明过程机制，而不是真实速率。"
+      ],
+      "findings": [
+        {
+          "id": "tides-then-eddies-carry-heat-onto-fresh-shelves",
+          "object": "process:coastal-water-exchange",
+          "predicate": "transports",
+          "evidence": "modeled",
+          "statement": [
+            "Where the shelf is fresh, tides move heat across the shelf edge, and swirling eddies then carry most of it over the shelf.",
+            "当陆架水较淡时，潮汐把热量带过陆架边缘，随后涡旋把其中大部分输送到陆架上。"
+          ],
+          "basis": [
+            "Heat budget by process in the model.",
+            "模式中按过程划分的热量收支。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "meltwater-feedback-missed-by-coarse-models",
+          "object": "driver:salinity",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "The authors conclude that more meltwater could draw in more heat and cause further melt, a feedback that coarse models miss because they do not resolve these eddies.",
+            "作者认为，更多融水会引入更多热量并造成进一步融化，而粗分辨率模式因无法分辨这些涡旋而漏掉了这一反馈。"
+          ],
+          "basis": [
+            "Runs with different shelf salinity and resolution.",
+            "不同陆架盐度和分辨率的试验。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/pnasnexus/pgaf164",
+      "slug": "antarctic-summer-sea-ice-extremes-impacts",
+      "title_zh": "南极夏季海冰极端事件的影响",
+      "fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar Earth system",
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean",
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210234/",
+      "type": [
+        "Multi-disciplinary impact analysis",
+        "多学科影响分析"
+      ],
+      "scope": [
+        "Coastal Antarctica: the ocean, ice shelves, wildlife and people.",
+        "南极沿岸的海洋、冰架、野生动物与人类活动。"
+      ],
+      "time": [
+        "Recent record-low summers against earlier decades.",
+        "近期创纪录低值的夏季与此前数十年比较。"
+      ],
+      "design": [
+        "Collected satellite, float and ship evidence of what happens when summer sea ice is unusually low.",
+        "收集夏季海冰异常偏少时的卫星、浮标和船舶证据。"
+      ],
+      "use": [
+        "Cite for the many knock-on effects of record-low Antarctic summer ice.",
+        "可引用于南极夏季海冰创新低的多种连锁影响。"
+      ],
+      "limit": [
+        "It covers many topics briefly, and few extreme summers have been seen so far.",
+        "该文涉及主题多而简略，且目前观测到的极端夏季很少。"
+      ],
+      "findings": [
+        {
+          "id": "less-ice-more-icebergs",
+          "object": "driver:sea-ice-cover",
+          "predicate": "drives",
+          "evidence": "reported",
+          "statement": [
+            "Each 100,000 km² less summer sea ice came with about six more icebergs that year.",
+            "夏季海冰每减少 10 万平方公里，当年约多出六座冰山。"
+          ],
+          "basis": [
+            "Iceberg counts compared with ice area.",
+            "冰山计数与海冰面积比较。"
+          ],
+          "locator": [
+            "Results: impacts on ice shelves",
+            "结果: impacts on ice shelves"
+          ]
+        },
+        {
+          "id": "ships-go-farther-when-ice-is-low",
+          "object": "region:antarctica",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Ships made 773 visits in a low-ice year against 546 in a high-ice year, and operators reached new areas.",
+            "海冰少的年份船只到访 773 次，海冰多的年份为 546 次，且运营方到达了新的区域。"
+          ],
+          "basis": [
+            "Ship visit records.",
+            "船舶到访记录。"
+          ],
+          "locator": [
+            "Results: shipping and access; Conclusions",
+            "结果: shipping and access；结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-29523-x",
+      "slug": "arctic-amplification-past-millennium-amo",
+      "title_zh": "大西洋多年代际振荡与温室强迫在多年代至世纪尺度上调节北极放大",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8987036/",
+      "type": [
+        "Paleoclimate reconstruction with model analysis",
+        "古气候重建与模式分析"
+      ],
+      "scope": [
+        "Arctic warming relative to the Northern Hemisphere.",
+        "北极相对于北半球的增暖。"
+      ],
+      "time": [
+        "The past millennium.",
+        "过去一千年。"
+      ],
+      "design": [
+        "Merged proxy records with climate-model output to rebuild past temperatures, then measured how strongly the Arctic amplified them.",
+        "把代用记录与气候模式输出融合以重建过去温度，并衡量北极对其放大的程度。"
+      ],
+      "use": [
+        "Cite for how Arctic amplification has varied over centuries and its link to the Atlantic.",
+        "可引用于北极放大在数百年间的变化及其与大西洋的联系。"
+      ],
+      "limit": [
+        "Early centuries rest on few records, and the link to the Atlantic is statistical.",
+        "早期数百年的记录很少，与大西洋的联系是统计性的。"
+      ],
+      "findings": [
+        {
+          "id": "amplification-weakened-over-the-millennium",
+          "object": "driver:temperature",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Reconstructed Arctic amplification weakened slightly but significantly over the past millennium, by 0.04 per century.",
+            "重建的北极放大在过去一千年中略有但显著减弱，每百年 0.04。"
+          ],
+          "basis": [
+            "Data-assimilation temperature reconstruction.",
+            "数据同化温度重建。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        },
+        {
+          "id": "moves-with-the-atlantic-multidecadal-oscillation",
+          "object": "driver:temperature",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "Over the millennium its strength rose and fell with the Atlantic Multidecadal Oscillation (r = 0.56), which the authors see as an important influence.",
+            "在这一千年中，其强度随大西洋多年代际振荡而起伏（r = 0.56），作者认为后者是重要影响因素。"
+          ],
+          "basis": [
+            "Correlation with reconstructed sea-surface temperature.",
+            "与重建海表温度的相关分析。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-37612-8",
+      "slug": "arctic-food-web-sea-ice-carbon",
+      "title_zh": "北极生态系统全年利用海冰来源的碳",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:benthos",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:lipid-biomarker-analysis"
+      ],
+      "taxa": [
+        "taxon:ice-algae"
+      ],
+      "processes": [
+        "process:ice-algal-primary-production"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081986/",
+      "type": [
+        "Pan-Arctic food-web tracer study",
+        "泛北极食物网示踪研究"
+      ],
+      "scope": [
+        "Animals from seafloor invertebrates to whales across the Arctic.",
+        "北极各地从海底无脊椎动物到鲸类的动物。"
+      ],
+      "time": [
+        "Samples from all seasons over many years.",
+        "多年各季节的样品。"
+      ],
+      "design": [
+        "Traced fats made only by ice diatoms or only by open-water algae through thousands of animals.",
+        "在数千只动物中追踪仅由冰藻硅藻或仅由开阔水藻类产生的脂质。"
+      ],
+      "use": [
+        "Cite for how widely and how long Arctic animals live on food made in sea ice.",
+        "可引用于北极动物在多大范围、多长时间内依靠海冰中生产的食物。"
+      ],
+      "limit": [
+        "The tracer shows the share of ice food against open-water food, not the amount eaten.",
+        "该示踪物反映海冰食物相对开阔水食物的份额，而不是摄食量。"
+      ],
+      "findings": [
+        {
+          "id": "96-percent-carry-ice-food-traces",
+          "object": "taxon:ice-algae",
+          "predicate": "supplies",
+          "evidence": "reported",
+          "statement": [
+            "More than 96% of the 143 species' samples carried traces of both ice algae and open-water algae.",
+            "143 个物种的样品中，96% 以上同时带有冰藻和开阔水藻类的痕迹。"
+          ],
+          "basis": [
+            "Diatom lipid tracers.",
+            "硅藻脂质示踪物。"
+          ],
+          "locator": [
+            "Results: spatial and seasonal distribution",
+            "结果: spatial 与 seasonal distribution"
+          ]
+        },
+        {
+          "id": "two-thirds-lean-on-ice-food",
+          "object": "habitat:sea-ice",
+          "predicate": "supports",
+          "evidence": "reported",
+          "statement": [
+            "In 67% of the animals sampled, the ice signal was the stronger of the two, and ice food was used all year.",
+            "在 67% 的采样动物中，冰藻信号更强，且海冰食物全年被利用。"
+          ],
+          "basis": [
+            "Index of ice against open-water tracers.",
+            "海冰与开阔水示踪物指数。"
+          ],
+          "locator": [
+            "Results: spatial and seasonal distribution",
+            "结果: spatial 与 seasonal distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-022-05205-y",
+      "slug": "arctic-ocean-co2-annual-high-shift",
+      "title_zh": "北冰洋 CO2 分压年度高值可能由冬季转至夏季",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534769/",
+      "type": [
+        "Earth-system model projections",
+        "地球系统模式预估"
+      ],
+      "scope": [
+        "Surface water of the Arctic Ocean.",
+        "北冰洋表层水。"
+      ],
+      "time": [
+        "1860–2100, with a high-emission future.",
+        "1860—2100 年，采用高排放未来。"
+      ],
+      "design": [
+        "Compared the yearly rise and fall of dissolved CO2 in climate models and separated the effects of temperature, freshwater and biology.",
+        "在气候模式中比较溶解 CO2 的年内升降，并区分温度、淡水和生物的影响。"
+      ],
+      "use": [
+        "Cite for a possible flip of the season when Arctic water is most acidic.",
+        "可引用于北极海水最酸季节可能发生的转变。"
+      ],
+      "limit": [
+        "Models disagree on Arctic warming and nutrients, and winter data to check them are scarce.",
+        "各模式对北极变暖和营养盐的模拟不一致，且用于检验的冬季数据很少。"
+      ],
+      "findings": [
+        {
+          "id": "annual-high-moves-from-winter-to-summer",
+          "object": "driver:temperature",
+          "predicate": "shifts_to",
+          "evidence": "modeled",
+          "statement": [
+            "Today CO2 pressure in Arctic surface water is lowest in summer, but with high emissions the yearly high moves to summer by 2100 as the water warms.",
+            "目前北极表层水的 CO2 分压在夏季最低，但在高排放下，随着海水变暖，年度高值到 2100 年移至夏季。"
+          ],
+          "basis": [
+            "Average of climate models.",
+            "气候模式平均。"
+          ],
+          "locator": [
+            "Results: timing of the annual cycle",
+            "结果: timing of the annual cycle"
+          ]
+        },
+        {
+          "id": "summer-acidity-15-percent-higher",
+          "object": "driver:ph",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "This change in timing alone would raise average summer acidity (hydrogen ions) by 15 ± 6%.",
+            "仅这一时间变化就会使夏季平均酸度（氢离子）升高 15 ± 6%。"
+          ],
+          "basis": [
+            "Hydrogen-ion change in the models.",
+            "模式中的氢离子变化。"
+          ],
+          "locator": [
+            "Results: other CO2 system variables",
+            "结果: other CO2 system variables"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-024-45650-z",
+      "slug": "atlantic-water-melt-79n-ice-tongue",
+      "title_zh": "大西洋水变暖加剧格陵兰东北部最后一条浮动冰舌的底部融化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland",
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:subglacial-drainage"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10879102/",
+      "type": [
+        "Ocean and ice-shelf cavity model",
+        "海洋与冰架空腔模式"
+      ],
+      "scope": [
+        "The floating tongue of 79° North Glacier (79NG), northeast Greenland.",
+        "格陵兰东北部 79°N 冰川（79NG）的浮动冰舌。"
+      ],
+      "time": [
+        "1970–2021.",
+        "1970—2021 年。"
+      ],
+      "design": [
+        "Simulated the water under the ice tongue in a global ocean model and tested how melt responds to warmer water and to more glacier runoff.",
+        "在全球海洋模式中模拟冰舌下的水体，并检验融化对海水变暖和冰川径流增加的响应。"
+      ],
+      "use": [
+        "Cite for the growing ocean-driven melt of 79° North Glacier.",
+        "可引用于 79°N 冰川由海洋驱动的融化不断增强。"
+      ],
+      "limit": [
+        "The ice tongue's shape is fixed in the model, so it cannot show the ice thinning.",
+        "模式中冰舌形状固定，因此不能反映冰的变薄。"
+      ],
+      "findings": [
+        {
+          "id": "basal-melt-rising-since-1970",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Simulated melt beneath the ice tongue rose by 2.3 km³ per year each decade between 1970 and 2021.",
+            "1970—2021 年间，冰舌底部的模拟融化量每十年增加 2.3 立方公里/年。"
+          ],
+          "basis": [
+            "Trend in simulated basal melt.",
+            "模拟底部融化的趋势。"
+          ],
+          "locator": [
+            "Results: trend and interannual variability",
+            "结果: trend 与 interannual variability"
+          ]
+        },
+        {
+          "id": "subglacial-discharge-doubled",
+          "object": "process:subglacial-drainage",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Water flowing out from under the glacier more than doubled, from 3.3 km³ per year in the 1970s to 6.7 in the 2010s.",
+            "冰川底部流出的水量由 1970 年代的每年 3.3 立方公里增至 2010 年代的 6.7 立方公里，增加一倍以上。"
+          ],
+          "basis": [
+            "Runoff forcing for the glacier.",
+            "冰川径流强迫。"
+          ],
+          "locator": [
+            "Results: trend and interannual variability",
+            "结果: trend 与 interannual variability"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adu1794",
+      "slug": "atlantification-strengthens-arctic-overturning",
+      "title_zh": "大西洋化推动北极翻转环流近期增强",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait",
+        "region:barents-sea-opening",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:atlantification",
+        "process:overturning-circulation",
+        "process:dense-water-formation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248306/",
+      "type": [
+        "High-resolution ocean reanalysis",
+        "高分辨率海洋再分析"
+      ],
+      "scope": [
+        "The Nordic Seas and Arctic Ocean, where warm Atlantic water turns into dense water.",
+        "暖大西洋水转变为致密水的北欧海和北冰洋。"
+      ],
+      "time": [
+        "1993–2020.",
+        "1993—2020 年。"
+      ],
+      "design": [
+        "Tracked where dense water forms and flows in the GLORYS12 reanalysis and checked it against ocean measurements.",
+        "在 GLORYS12 再分析中追踪致密水的形成和流动位置，并与海洋观测检验。"
+      ],
+      "use": [
+        "Cite for a strengthening Arctic branch of the overturning circulation while its southern part is expected to weaken.",
+        "可引用于翻转环流的北极分支增强，而其南部预计减弱。"
+      ],
+      "limit": [
+        "A reanalysis blends a model with data, and the record is under 30 years.",
+        "再分析是模式与数据的融合，且记录不足 30 年。"
+      ],
+      "findings": [
+        {
+          "id": "dense-water-formation-moves-north",
+          "object": "process:overturning-circulation",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Dense-water formation fell in the Nordic Seas but rose in the Arctic Ocean, so the Arctic overturning strengthened between 1993 and 2020.",
+            "北欧海的致密水形成减少，而北冰洋增加，因此 1993—2020 年北极翻转环流增强。"
+          ],
+          "basis": [
+            "Dense-water budget in the reanalysis.",
+            "再分析中的致密水收支。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "dense-water-is-warming",
+          "object": "process:dense-water-formation",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The dense water has warmed by about 0.1 °C per decade since 2000.",
+            "自 2000 年以来，致密水每十年增温约 0.1 °C。"
+          ],
+          "basis": [
+            "Reanalysis and observed trends.",
+            "再分析与观测趋势。"
+          ],
+          "locator": [
+            "Results: warming of dense waters",
+            "结果: warming of dense waters"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1029/2022gl100585",
+      "slug": "atmospheric-rivers-antarctic-precipitation",
+      "title_zh": "大气河对南极降水的贡献",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539845/",
+      "type": [
+        "Reanalysis with atmospheric-river detection",
+        "大气河识别与再分析"
+      ],
+      "scope": [
+        "The Antarctic Ice Sheet and ice shelves, north of 85°S.",
+        "南极冰盖和冰架（85°S 以北）。"
+      ],
+      "time": [
+        "Satellite era of the MERRA-2 reanalysis.",
+        "MERRA-2 再分析的卫星时代。"
+      ],
+      "design": [
+        "Detected atmospheric rivers in reanalysis moisture fields and counted the snow that fell during them.",
+        "在再分析水汽场中识别大气河，并统计其间的降雪。"
+      ],
+      "use": [
+        "Cite for how much Antarctic snowfall arrives in atmospheric rivers and where.",
+        "可引用于南极有多少降雪来自大气河，以及集中在何处。"
+      ],
+      "limit": [
+        "Results depend on the detection method and on reanalysis precipitation, which is little tested over Antarctica.",
+        "结果取决于识别方法和在南极少有检验的再分析降水。"
+      ],
+      "findings": [
+        {
+          "id": "rivers-bring-13-percent-of-snowfall",
+          "object": "habitat:glacial-ice",
+          "predicate": "supplies",
+          "evidence": "reported",
+          "statement": [
+            "Atmospheric rivers delivered 374 ± 90 Gt per year, or 13 ± 3% of all Antarctic precipitation.",
+            "大气河每年带来 374 ± 90 Gt 降水，占南极总降水的 13 ± 3%。"
+          ],
+          "basis": [
+            "Precipitation during detected atmospheric rivers.",
+            "识别出的大气河期间的降水。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "share-highest-in-east-antarctica",
+          "object": "region:east-antarctica",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The share was highest in East Antarctica (16%), compared with 9% in West Antarctica and 10% on the Antarctic Peninsula.",
+            "该比例在东南极最高（16%），西南极为 9%，南极半岛为 10%。"
+          ],
+          "basis": [
+            "Regional share of precipitation.",
+            "降水的区域份额。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2120770119",
+      "slug": "barents-kara-winter-ice-atmospheric-forcing",
+      "title_zh": "大气强迫主导巴伦支—喀拉海冬季海冰的年际至年代际变率",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:barents-sea-opening",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9457383/",
+      "type": [
+        "Nudged model experiments with observations",
+        "结合观测的松弛逼近模式试验"
+      ],
+      "scope": [
+        "Winter sea ice in the Barents and Kara seas.",
+        "巴伦支海和喀拉海的冬季海冰。"
+      ],
+      "time": [
+        "1980–2020.",
+        "1980—2020 年。"
+      ],
+      "design": [
+        "Forced a climate model to follow the observed winds and compared the effect on sea ice with that of ocean heat inflow.",
+        "使气候模式跟随观测到的风场，并把其对海冰的影响与海洋热量流入的影响比较。"
+      ],
+      "use": [
+        "Cite for the leading role of winds over ocean heat in Barents–Kara winter ice changes.",
+        "可引用于风场在巴伦支—喀拉海冬季海冰变化中的作用超过海洋热量。"
+      ],
+      "limit": [
+        "The balance between air and ocean depends on the model used, and forcing the winds hides feedbacks from the ice.",
+        "大气与海洋的相对作用取决于所用模式，且强制风场会掩盖来自海冰的反馈。"
+      ],
+      "findings": [
+        {
+          "id": "ice-concentration-falls-6-5-percent-per-decade",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Winter sea-ice concentration in the Barents–Kara region fell by 6.5% per decade in 1980–2020.",
+            "1980—2020 年巴伦支—喀拉海区冬季海冰密集度每十年下降 6.5%。"
+          ],
+          "basis": [
+            "Satellite sea-ice concentration.",
+            "卫星海冰密集度。"
+          ],
+          "locator": [
+            "Results: role of atmospheric circulation",
+            "结果: role of atmospheric circulation"
+          ]
+        },
+        {
+          "id": "ocean-heat-explains-little-year-to-year",
+          "object": "driver:wind",
+          "predicate": "drives",
+          "evidence": "inferred",
+          "statement": [
+            "Ocean heat inflow explained only 13% of year-to-year ice changes once the trend was removed; the authors conclude that a persistent high-pressure pattern was the main driver.",
+            "去除趋势后，海洋热量流入仅能解释 13% 的年际海冰变化；作者认为持续的高压型是主要驱动因素。"
+          ],
+          "basis": [
+            "Correlation analysis and wind-nudged experiments.",
+            "相关分析与风场松弛试验。"
+          ],
+          "locator": [
+            "Main text and Discussion",
+            "正文 与 讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.1813658115",
+      "slug": "bering-chukchi-ucyn-a-nitrogen-fixation",
+      "title_zh": "共生单细胞蓝细菌在北冰洋固氮",
+      "fields": [
+        "arctic-prokaryotes"
+      ],
+      "domains": [
+        "Arctic prokaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:northern-bering-sea",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:nanosims",
+        "method:stable-isotope-probing"
+      ],
+      "taxa": [
+        "taxon:ucyn-a",
+        "taxon:diazotrophs"
+      ],
+      "processes": [
+        "process:nitrogen-fixation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310837/",
+      "type": [
+        "Single-cell nitrogen fixation measurements",
+        "单细胞固氮测量"
+      ],
+      "scope": [
+        "Surface waters of the Bering, Chukchi and Beaufort seas.",
+        "白令海、楚科奇海和波弗特海表层水。"
+      ],
+      "time": [
+        "September 2016.",
+        "2016 年 9 月。"
+      ],
+      "design": [
+        "Gave seawater a labelled form of nitrogen gas and measured how much single cells took up.",
+        "向海水加入标记的氮气，并测量单个细胞的吸收量。"
+      ],
+      "use": [
+        "Cite for nitrogen fixation by a warm-water symbiosis in cold Arctic seas.",
+        "可引用于暖水共生体在寒冷北极海域固氮。"
+      ],
+      "limit": [
+        "Few cells were measured, and rates varied widely between them.",
+        "测量的细胞很少，且速率差异很大。"
+      ],
+      "findings": [
+        {
+          "id": "cells-fix-nitrogen-in-arctic-water",
+          "object": "taxon:ucyn-a",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The UCYN-A symbiosis fixed about 8–13 fmol of nitrogen per cell per day in the Bering Sea and about 1 in the colder Chukchi Sea.",
+            "UCYN-A 共生体在白令海每个细胞每天固定约 8—13 fmol 氮，在更冷的楚科奇海约为 1 fmol。"
+          ],
+          "basis": [
+            "Single-cell isotope measurements.",
+            "单细胞同位素测量。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        },
+        {
+          "id": "lives-mostly-in-ice-melt-water",
+          "object": "taxon:ucyn-a",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "It was found mainly in low-salinity water from melting ice, and extends the known range of the symbiosis into the Chukchi and Beaufort seas.",
+            "它主要出现在融冰形成的低盐水中，并把该共生体的已知分布扩展到楚科奇海和波弗特海。"
+          ],
+          "basis": [
+            "Gene counts by station.",
+            "按站位统计的基因丰度。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2206742119",
+      "slug": "bering-strait-flooding-history",
+      "title_zh": "白令海峡在末次冰盛期之前一万年仍被海水淹没",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "correction": {
+        "doi": "10.1073/pnas.2300684120",
+        "published": "2023-02-06",
+        "note": [
+          "The publisher shifted one plotted axis in Fig. 3B that was slightly out of place and corrected one reference. The notice does not change the conclusions.",
+          "出版社更正了图 3B 中略有偏移的坐标轴和一条参考文献，未更改结论。"
+        ]
+      },
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:glacial-isostatic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9910591/",
+      "type": [
+        "Sediment-core chemistry with sea-level modelling",
+        "沉积岩芯化学与海平面模拟"
+      ],
+      "scope": [
+        "The Bering Strait, seen from three cores in the western Arctic Ocean.",
+        "白令海峡（由北冰洋西部三个岩芯推断）。"
+      ],
+      "time": [
+        "The past 46,000 years.",
+        "过去 4.6 万年。"
+      ],
+      "design": [
+        "Traced Pacific water in the Arctic by the nitrogen isotopes locked in tiny shells, then used sea-level models to work out how big the ice sheets were.",
+        "用微小壳体中保存的氮同位素追踪北极的太平洋水，再用海平面模型推算冰盖规模。"
+      ],
+      "use": [
+        "Cite for when the Bering land bridge appeared and how late the great ice sheets grew.",
+        "可引用于白令陆桥何时出现，以及大冰盖增长有多晚。"
+      ],
+      "limit": [
+        "The dates depend on age models for slowly built-up sediment.",
+        "年代取决于缓慢沉积物的年龄模型。"
+      ],
+      "findings": [
+        {
+          "id": "strait-open-until-about-36000-years-ago",
+          "object": "process:relative-sea-level-change",
+          "predicate": "connects",
+          "evidence": "inferred",
+          "statement": [
+            "Pacific water still reached the Arctic from at least 46,000 to about 36,000 years ago, so the land bridge formed only after that.",
+            "至少从距今 4.6 万年到约 3.6 万年，太平洋水仍可到达北极，因此陆桥在此之后才形成。"
+          ],
+          "basis": [
+            "Nitrogen isotopes in foraminifer shells.",
+            "有孔虫壳体的氮同位素。"
+          ],
+          "locator": [
+            "Main text",
+            "正文"
+          ]
+        },
+        {
+          "id": "sea-level-higher-than-often-assumed",
+          "object": "process:relative-sea-level-change",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Sea level must then have stayed high enough to flood the strait, whose sill lies 53 m below today's sea level.",
+            "因此当时海平面必须高到足以淹没海峡，其海槛位于现今海平面以下 53 米。"
+          ],
+          "basis": [
+            "Sea-level model for the strait.",
+            "海峡的海平面模型。"
+          ],
+          "locator": [
+            "Main text",
+            "正文"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.abo2405",
+      "slug": "biomass-burning-emissions-cmip6-sea-ice",
+      "title_zh": "CMIP6 生物质燃烧排放增强了 21 世纪初北极海冰损失的模拟",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9328692/",
+      "type": [
+        "Climate-model sensitivity experiments",
+        "气候模式敏感性试验"
+      ],
+      "scope": [
+        "Simulated Arctic sea ice in the CESM2 climate model.",
+        "CESM2 气候模式中的北极海冰模拟。"
+      ],
+      "time": [
+        "1990–2020.",
+        "1990—2020 年。"
+      ],
+      "design": [
+        "Ran the model with the standard wildfire emissions and with emissions smoothed to remove their sharp ups and downs since 1997.",
+        "分别用标准野火排放和经平滑（去除 1997 年以来剧烈起伏）的排放运行模式。"
+      ],
+      "use": [
+        "Cite for how the way fires are entered in models can change simulated sea ice.",
+        "可引用于火灾在模式中的输入方式如何改变海冰模拟。"
+      ],
+      "limit": [
+        "The effect was tested mainly in one model and may be weaker in others.",
+        "该影响主要在一个模式中检验，在其他模式中可能较弱。"
+      ],
+      "findings": [
+        {
+          "id": "fires-explain-over-half-of-extra-sensitivity",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Swings in fire emissions explained more than half of the extra sea-ice loss per degree of warming between the older and newer model versions.",
+            "火灾排放的起伏解释了新旧两代模式之间每升温一度额外海冰损失的一半以上。"
+          ],
+          "basis": [
+            "Runs with and without smoothed fire emissions.",
+            "平滑与未平滑火灾排放的试验。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "short-lived-emissions-reach-the-arctic",
+          "object": "region:arctic-ocean",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "The authors conclude that how short-lived emissions are set in models can have unexpected effects in the Arctic.",
+            "作者认为，模式中短寿命排放的设定方式会对北极产生意想不到的影响。"
+          ],
+          "basis": [
+            "CESM2 ensemble comparison.",
+            "CESM2 集合比较。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41558-024-01933-3",
+      "slug": "boreal-arctic-wetland-methane-2002-2021",
+      "title_zh": "变暖与植被活动调节北方与北极湿地甲烷排放",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:peat"
+      ],
+      "methods": [
+        "method:machine-learning",
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:methanogenesis"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10927558/",
+      "type": [
+        "Machine learning on field measurements",
+        "基于野外观测的机器学习"
+      ],
+      "scope": [
+        "Wetlands of the boreal and Arctic zone.",
+        "北方与北极地区的湿地。"
+      ],
+      "time": [
+        "2002–2021.",
+        "2002—2021 年。"
+      ],
+      "design": [
+        "Trained a model on ground measurements of methane and weather, then mapped emissions and what drives them.",
+        "用甲烷和气象的地面观测训练模型，再绘制排放及其驱动因素。"
+      ],
+      "use": [
+        "Cite for wetland methane from the far north and why it is rising.",
+        "可引用于高纬湿地甲烷排放及其上升原因。"
+      ],
+      "limit": [
+        "Measurement sites are few in Siberia, and the map depends on how much wetland there is.",
+        "西伯利亚的观测站很少，且制图结果取决于湿地范围。"
+      ],
+      "findings": [
+        {
+          "id": "20-tg-of-methane-a-year",
+          "object": "process:methanogenesis",
+          "predicate": "exports",
+          "evidence": "modeled",
+          "statement": [
+            "Wetlands released 20.3 ± 0.9 Tg of methane per year, more than half of it from the West Siberian and Hudson Bay lowlands.",
+            "湿地每年释放 20.3 ± 0.9 Tg 甲烷，其中一半以上来自西西伯利亚低地和哈得孙湾低地。"
+          ],
+          "basis": [
+            "Model trained on field measurements.",
+            "以野外观测训练的模型。"
+          ],
+          "locator": [
+            "Results: multidecadal temporal dynamics",
+            "结果: multidecadal temporal dynamics"
+          ]
+        },
+        {
+          "id": "warming-and-plant-growth-drive-the-rise",
+          "object": "driver:temperature",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "Warming explained 52% of the rise in emissions and plant growth 41%.",
+            "变暖解释了排放上升的 52%，植物生长解释了 41%。"
+          ],
+          "basis": [
+            "Attribution within the model.",
+            "模型内归因。"
+          ],
+          "locator": [
+            "Results: drivers of wetland methane",
+            "结果: drivers of wetland methane"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adc9174",
+      "slug": "cape-darnley-polynya-frazil-ice",
+      "title_zh": "达恩利角冰间湖以水内冰为主的海冰生产与南极底层水形成",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:coastal-polynya"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:dense-water-formation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9581479/",
+      "type": [
+        "Moored instruments with satellite ice maps",
+        "锚系仪器与卫星海冰图"
+      ],
+      "scope": [
+        "The Cape Darnley polynya, East Antarctica, a source of Antarctic Bottom Water.",
+        "东南极达恩利角冰间湖，南极底层水的源地之一。"
+      ],
+      "time": [
+        "Moorings, with satellite ice production for 2003–2010 and 2013–2019.",
+        "锚系观测，以及 2003—2010 年和 2013—2019 年的卫星产冰量。"
+      ],
+      "design": [
+        "Used sound echoes from moored instruments to see loose ice crystals (frazil) below the surface and linked them to wind and ice production.",
+        "利用锚系仪器的声学回波观测水下松散冰晶（水内冰），并与风和产冰量联系。"
+      ],
+      "use": [
+        "Cite for how ice forms deep underwater in strong winds and makes the dense water that sinks to the deep sea.",
+        "可引用于强风下冰如何在水下深处形成，并产生沉入深海的致密水。"
+      ],
+      "limit": [
+        "Echoes show where ice crystals are, not exactly how much there is.",
+        "回波反映冰晶的位置，而不能准确给出其数量。"
+      ],
+      "findings": [
+        {
+          "id": "ice-crystals-reach-70-to-80-m",
+          "object": "habitat:coastal-polynya",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Frazil ice reached 70–80 m below the surface, and perhaps deeper.",
+            "水内冰可达水下 70—80 米，甚至更深。"
+          ],
+          "basis": [
+            "Echo strength from moored current meters.",
+            "锚系海流计的回波强度。"
+          ],
+          "locator": [
+            "Results: the dominance of underwater frazil ice",
+            "结果: the dominance of underwater frazil ice"
+          ]
+        },
+        {
+          "id": "strong-winds-needed",
+          "object": "driver:wind",
+          "predicate": "drives",
+          "evidence": "reported",
+          "statement": [
+            "More than 80% of deep frazil events, below 30 m, came with winds above 15 m per second.",
+            "超过 80% 的深层（30 米以下）水内冰事件出现在风速超过每秒 15 米时。"
+          ],
+          "basis": [
+            "Frazil depth compared with wind.",
+            "水内冰深度与风速比较。"
+          ],
+          "locator": [
+            "Results: implications",
+            "结果: implications"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-023-27957-x",
+      "slug": "central-arctic-ocean-under-ice-fauna",
+      "title_zh": "拖网与多频声学揭示北冰洋中部冰下动物的丰度与组成",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic",
+        "region:eurasia-basin",
+        "region:gakkel-ridge"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9849409/",
+      "type": [
+        "Under-ice trawl and sonar survey",
+        "冰下拖网与声呐调查"
+      ],
+      "scope": [
+        "The Eurasian Basin of the central Arctic Ocean, beneath heavy ice.",
+        "北冰洋中部欧亚海盆的厚冰之下。"
+      ],
+      "time": [
+        "Summer 2021.",
+        "2021 年夏季。"
+      ],
+      "design": [
+        "Towed fishing and plankton trawls behind an icebreaker and recorded animals by sound at several frequencies.",
+        "由破冰船拖曳渔网和浮游生物网，并用多频声学记录动物。"
+      ],
+      "use": [
+        "Cite for baseline catches under the ice before any future fishing.",
+        "可引用于未来捕捞之前冰下渔获的基线。"
+      ],
+      "limit": [
+        "Trawling behind an icebreaker is hard, and few hauls were made.",
+        "在破冰船后拖网困难，且拖网次数少。"
+      ],
+      "findings": [
+        {
+          "id": "comb-jellies-and-crustaceans-dominate",
+          "object": "region:central-arctic",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Trawls brought up 15 kinds of animal, mostly comb jellies (44% by weight) and arthropods (40%); fish made up about 1%.",
+            "拖网捕获 15 类动物，以栉水母（重量占 44%）和节肢动物（40%）为主，鱼类约占 1%。"
+          ],
+          "basis": [
+            "Catch by wet weight.",
+            "按湿重计的渔获。"
+          ],
+          "locator": [
+            "Results: organisms caught by trawls",
+            "结果: organisms caught by trawls"
+          ]
+        },
+        {
+          "id": "very-small-catches",
+          "object": "habitat:marine-water-column",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Catches were small everywhere, from 3 g per nautical mile over the Gakkel Ridge to 325 g in the Nansen Basin.",
+            "各处渔获都很小，从加克尔洋脊的每海里 3 克到南森海盆的 325 克。"
+          ],
+          "basis": [
+            "Trawl catch rates.",
+            "拖网渔获率。"
+          ],
+          "locator": [
+            "Results: organisms caught by trawls",
+            "结果: organisms caught by trawls"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-020-61948-6",
+      "slug": "central-arctic-sea-ice-microplastics",
+      "title_zh": "北冰洋海冰及冰下海水中的微塑料",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:central-arctic"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [],
+      "taxa": [],
+      "processes": [
+        "process:sea-ice-melt-export"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081216/",
+      "type": [
+        "Ice-core and seawater survey",
+        "冰芯与海水调查"
+      ],
+      "scope": [
+        "Sea ice and the water beneath it in the central Arctic Ocean.",
+        "北冰洋中部的海冰及其下方海水。"
+      ],
+      "time": [
+        "One expedition; not a time series.",
+        "一次航次，不是时间序列。"
+      ],
+      "design": [
+        "Melted 25 ice cores, filtered them and identified plastic particles by infrared spectroscopy, with strict contamination checks.",
+        "融化 25 根冰芯并过滤，用红外光谱鉴定塑料颗粒，并严格检查污染。"
+      ],
+      "use": [
+        "Cite for microplastic levels and types in central Arctic sea ice.",
+        "可引用于北冰洋中部海冰中微塑料的水平和类型。"
+      ],
+      "limit": [
+        "Particles smaller than 0.1 mm were not counted, and results differ between methods.",
+        "小于 0.1 毫米的颗粒未计入，不同方法的结果有差异。"
+      ],
+      "findings": [
+        {
+          "id": "2-to-17-particles-per-litre-of-ice",
+          "object": "habitat:sea-ice",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Sea-ice cores held 2–17 plastic particles per litre of melted ice.",
+            "冰芯每升融冰含 2—17 个塑料颗粒。"
+          ],
+          "basis": [
+            "Infrared identification of particles from 25 cores.",
+            "对 25 根冰芯颗粒的红外鉴定。"
+          ],
+          "locator": [
+            "Results: microplastic contamination in sea ice",
+            "结果: microplastic contamination in sea ice"
+          ]
+        },
+        {
+          "id": "polyester-fibres-dominate",
+          "object": "habitat:sea-ice",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Polyester was the most common type, making up 57% of particles in ice and 70% in the water below, followed by polyamide.",
+            "聚酯最常见，占冰中颗粒的 57% 和冰下水中颗粒的 70%，其次是聚酰胺。"
+          ],
+          "basis": [
+            "Polymer identification.",
+            "聚合物鉴定。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-022-05517-z",
+      "slug": "central-north-greenland-temperature-millennium",
+      "title_zh": "格陵兰中北部现代温度为过去千年最暖",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9849122/",
+      "type": [
+        "Stacked ice-core isotope record",
+        "冰芯同位素叠加记录"
+      ],
+      "scope": [
+        "High ground in central and north Greenland.",
+        "格陵兰中部和北部高地。"
+      ],
+      "time": [
+        "The years 1000 to 2011.",
+        "公元 1000—2011 年。"
+      ],
+      "design": [
+        "Re-drilled old ice-core sites to extend their records to 2011, combined them and turned oxygen isotopes into temperature.",
+        "在旧冰芯站点重新钻取以把记录延长到 2011 年，合并后把氧同位素换算为温度。"
+      ],
+      "use": [
+        "Cite for how unusual recent warmth is in the Greenland interior.",
+        "可引用于格陵兰内陆近期温暖的异常程度。"
+      ],
+      "limit": [
+        "The conversion from isotopes to temperature is uncertain by about 40%, and the record ends in 2011.",
+        "由同位素换算温度的不确定性约为 40%，且记录止于 2011 年。"
+      ],
+      "findings": [
+        {
+          "id": "2001-2011-warmest-decade-in-1000-years",
+          "object": "driver:temperature",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "The decade 2001–2011 was the warmest of the past 1,000 years, 1.7 ± 0.4 °C warmer than 1961–1990.",
+            "2001—2011 年是过去一千年中最暖的十年，比 1961—1990 年高 1.7 ± 0.4 °C。"
+          ],
+          "basis": [
+            "Stacked ice-core temperature record.",
+            "叠加的冰芯温度记录。"
+          ],
+          "locator": [
+            "Results: natural variability and recent warming",
+            "结果: natural variability 与 recent warming"
+          ]
+        },
+        {
+          "id": "long-cooling-then-fast-warming",
+          "object": "driver:temperature",
+          "predicate": "shifts_to",
+          "evidence": "reported",
+          "statement": [
+            "A slow cooling of 0.06 °C per century from 1000 to 1800 gave way to warming of 0.70 ± 0.11 °C per century.",
+            "公元 1000—1800 年每百年约 0.06 °C 的缓慢降温，转为每百年 0.70 ± 0.11 °C 的升温。"
+          ],
+          "basis": [
+            "Trends in the stacked record.",
+            "叠加记录的趋势。"
+          ],
+          "locator": [
+            "Results: natural variability and recent warming",
+            "结果: natural variability 与 recent warming"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-023-33854-0",
+      "slug": "chukchi-borderland-pelagic-benthic-coupling",
+      "title_zh": "海冰减少期间北极深海水层—底栖耦合效率下降",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:chukchi-borderland",
+        "region:canada-basin"
+      ],
+      "habitats": [
+        "habitat:deep-ocean",
+        "habitat:benthos",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:carbon-export"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10130029/",
+      "type": [
+        "Food-web isotope comparison",
+        "食物网同位素比较"
+      ],
+      "scope": [
+        "Animals of the water and the deep seafloor in the Chukchi Borderland.",
+        "楚科奇边缘地的水层动物与深海底栖动物。"
+      ],
+      "time": [
+        "2005 and 2016.",
+        "2005 年与 2016 年。"
+      ],
+      "design": [
+        "Compared the carbon and nitrogen isotopes of plankton and seafloor animals in a year with more ice and one with less.",
+        "比较冰多年份与冰少年份浮游生物和底栖动物的碳氮同位素。"
+      ],
+      "use": [
+        "Cite for weaker links between surface food and the deep seafloor when ice is low.",
+        "可引用于海冰少时表层食物与深海底的联系减弱。"
+      ],
+      "limit": [
+        "Only two years were compared, so other differences between them cannot be ruled out.",
+        "仅比较两年，不能排除两年间的其他差异。"
+      ],
+      "findings": [
+        {
+          "id": "diet-overlap-fell-from-58-to-6-percent",
+          "object": "process:carbon-export",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The isotope overlap between seafloor animals and plankton fell from 57.9% in 2005 to 5.5% in 2016.",
+            "底栖动物与浮游生物的同位素重叠由 2005 年的 57.9% 降至 2016 年的 5.5%。"
+          ],
+          "basis": [
+            "Isotope niche overlap.",
+            "同位素生态位重叠。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "weaker-link-with-less-ice",
+          "object": "driver:sea-ice-cover",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "The authors suggest that the link between surface and seafloor was stronger in 2005, when ice algae may have fed more of the plankton.",
+            "作者认为，2005 年表层与海底的联系更强，当时冰藻可能为更多浮游生物提供食物。"
+          ],
+          "basis": [
+            "Isotope comparison between years.",
+            "年际同位素比较。"
+          ],
+          "locator": [
+            "Conclusions",
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adi9014",
+      "slug": "denman-scott-subglacial-discharge-retreat",
+      "title_zh": "冰下排水加速东南极登曼与斯科特冰川未来退缩",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:subglacial-drainage"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610922/",
+      "type": [
+        "Coupled ice-sheet and subglacial water models",
+        "冰盖与冰下水耦合模式"
+      ],
+      "scope": [
+        "Denman and Scott glaciers, East Antarctica.",
+        "东南极登曼冰川和斯科特冰川。"
+      ],
+      "time": [
+        "Projections to 2300.",
+        "预估至 2300 年。"
+      ],
+      "design": [
+        "Added the melt caused by water flowing out from under the ice to an ice-sheet model and compared runs with and without it.",
+        "把冰下流出的水引起的融化加入冰盖模式，并比较有无该过程的试验。"
+      ],
+      "use": [
+        "Cite for how water beneath glaciers can speed their retreat into deep basins.",
+        "可引用于冰川底部的水如何加快其向深盆地退缩。"
+      ],
+      "limit": [
+        "The link between discharge and melt is a simple formula, and the seabed under the ice is poorly mapped.",
+        "排水与融化的关系采用简单公式，且冰下海底测绘不足。"
+      ],
+      "findings": [
+        {
+          "id": "subglacial-water-flow-up-2-8-fold",
+          "object": "process:subglacial-drainage",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Channelized water flow under the glaciers grew 2.8-fold by 2200 compared with 2017.",
+            "到 2200 年，冰川底部的沟道水流比 2017 年增加 2.8 倍。"
+          ],
+          "basis": [
+            "Subglacial hydrology model.",
+            "冰下水文模型。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "rapid-retreat-once-trench-is-reached",
+          "object": "driver:glacial-retreat",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "Under very high emissions, once the ice edge entered the deep trench in 2235 it retreated 100 km in about 20 years.",
+            "在极高排放情景下，冰缘于 2235 年进入深槽后，约 20 年内退缩 100 公里。"
+          ],
+          "basis": [
+            "Ice-sheet model with discharge-driven melt.",
+            "包含排水驱动融化的冰盖模式。"
+          ],
+          "locator": [
+            "Results: grounding line retreat",
+            "结果: grounding line retreat"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s42003-022-03148-8",
+      "slug": "drake-passage-iron-manganese-colimitation",
+      "title_zh": "德雷克海峡两处铁和锰共同限制两类优势浮游植物的生长",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:iron-addition-incubation",
+        "method:trace-metal-analysis"
+      ],
+      "taxa": [
+        "taxon:diatoms",
+        "taxon:haptophytes"
+      ],
+      "processes": [
+        "process:trace-metal-cycling"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8897415/",
+      "type": [
+        "Shipboard metal-addition experiments",
+        "船上金属添加实验"
+      ],
+      "scope": [
+        "Natural phytoplankton at a western and an eastern site in Drake Passage.",
+        "德雷克海峡西部和东部两处的天然浮游植物。"
+      ],
+      "time": [
+        "One cruise.",
+        "一次航次。"
+      ],
+      "design": [
+        "Added iron, manganese or both to seawater on deck and followed the growth of each group.",
+        "在甲板上向海水中添加铁、锰或两者，并追踪各类群的生长。"
+      ],
+      "use": [
+        "Cite for manganese as a second metal that can hold back Southern Ocean phytoplankton.",
+        "可引用于锰是可限制南大洋浮游植物的第二种金属。"
+      ],
+      "limit": [
+        "Two sites and short experiments in bottles, without deep mixing or grazing.",
+        "仅两个站点和短期瓶内实验，没有深层混合或摄食。"
+      ],
+      "findings": [
+        {
+          "id": "diatoms-need-iron-at-the-western-site",
+          "object": "nutrient:iron",
+          "predicate": "limits",
+          "evidence": "reported",
+          "statement": [
+            "At the western site, diatoms grew faster when iron was added but not when manganese was added alone.",
+            "在西部站点，添加铁时硅藻生长加快，单独添加锰时则没有。"
+          ],
+          "basis": [
+            "On-deck metal additions.",
+            "甲板金属添加。"
+          ],
+          "locator": [
+            "Results: experiment west",
+            "结果: experiment west"
+          ]
+        },
+        {
+          "id": "manganese-adds-to-the-effect-of-iron",
+          "object": "nutrient:manganese",
+          "predicate": "co_limits",
+          "evidence": "reported",
+          "statement": [
+            "With iron supplied, adding manganese raised the growth of a leading diatom in the west from 0.08 to 0.11 per day; in the east, the smallest cells also did best with both metals.",
+            "在供铁条件下，添加锰使西部站点一种优势硅藻的生长率由每天 0.08 升至 0.11；在东部站点，最小的细胞也在两种金属同时存在时生长最好。"
+          ],
+          "basis": [
+            "Growth of diatoms and small cells with both metals.",
+            "同时添加两种金属时硅藻和小型细胞的生长。"
+          ],
+          "locator": [
+            "Results: experiment west; Discussion",
+            "结果: experiment west；讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-29385-3",
+      "slug": "east-antarctic-supraglacial-lakes-variability",
+      "title_zh": "东南极冰上湖的大幅年际变化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971459/",
+      "type": [
+        "Satellite lake mapping",
+        "卫星湖泊制图"
+      ],
+      "scope": [
+        "Lakes on the surface of ice shelves and ice around East Antarctica.",
+        "东南极周围冰架及冰面上的湖泊。"
+      ],
+      "time": [
+        "January of seven melt seasons, 2014–2020.",
+        "2014—2020 年七个融化季的 1 月。"
+      ],
+      "design": [
+        "Measured lake area and volume from satellite images and compared them with weather and firn models.",
+        "用卫星影像测量湖泊面积和体积，并与天气和粒雪模型比较。"
+      ],
+      "use": [
+        "Cite for how much Antarctic surface lakes change from year to year.",
+        "可引用于南极冰面湖的年际变化幅度。"
+      ],
+      "limit": [
+        "Images show the peak of each season only, and cloud can hide lakes.",
+        "影像仅反映各季峰值，且云会遮挡湖泊。"
+      ],
+      "findings": [
+        {
+          "id": "lake-volume-varies-by-up-to-72-percent",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Total lake volume varied by up to about 72% between years, and by 200% or more on single ice shelves.",
+            "湖泊总体积年际变化最高约 72%，个别冰架可达 200% 以上。"
+          ],
+          "basis": [
+            "Lake volume from satellite images.",
+            "由卫星影像得到的湖泊体积。"
+          ],
+          "locator": [
+            "Results and Summary",
+            "结果 与 Summary"
+          ]
+        },
+        {
+          "id": "warmer-summers-mean-bigger-lakes",
+          "object": "driver:temperature",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Lakes were larger in warmer summers on every ice shelf studied but one.",
+            "除一个冰架外，所研究的各冰架在较暖的夏季湖泊都更大。"
+          ],
+          "basis": [
+            "Correlation with summer air temperature.",
+            "与夏季气温的相关分析。"
+          ],
+          "locator": [
+            "Results: climatic influences",
+            "结果: climatic influences"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-024-54508-3",
+      "slug": "first-ice-free-day-arctic-simulations",
+      "title_zh": "北冰洋首个无冰日可能在 2030 年之前出现",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615213/",
+      "type": [
+        "Large climate-model ensemble",
+        "大型气候模式集合"
+      ],
+      "scope": [
+        "Daily summer sea-ice area in the Arctic Ocean.",
+        "北冰洋夏季逐日海冰面积。"
+      ],
+      "time": [
+        "Years counted from ice conditions like those of 2023.",
+        "从类似 2023 年海冰状况起计算的年数。"
+      ],
+      "design": [
+        "Took 366 simulations from several models and scenarios, found when each matched the ice area of 2023 and counted the years to its first ice-free day.",
+        "从多个模式和情景中选取 366 次模拟，找出各自与 2023 年海冰面积相当的年份，并计算到首个无冰日的年数。"
+      ],
+      "use": [
+        "Cite for the range of possible dates of a first ice-free day, including unlikely early ones.",
+        "可引用于首个无冰日可能日期的范围，包括可能性较低的较早日期。"
+      ],
+      "limit": [
+        "The earliest dates come from a few simulations; the authors present them as possible, not likely.",
+        "最早日期来自少数模拟，作者将其视为可能而非很可能。"
+      ],
+      "findings": [
+        {
+          "id": "typical-wait-is-24-years",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Across 366 simulations the first ice-free day came a median of 24 years after 2023-like conditions, and a mean of 29.",
+            "在 366 次模拟中，首个无冰日出现在类似 2023 年状况之后的中位数为 24 年，平均 29 年。"
+          ],
+          "basis": [
+            "Time to the first ice-free day in each run.",
+            "各次模拟到首个无冰日的时间。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "nine-runs-get-there-in-3-to-6-years",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Nine simulations reached an ice-free day within three to six years.",
+            "有九次模拟在三至六年内出现无冰日。"
+          ],
+          "basis": [
+            "Fast-transition storylines.",
+            "快速转变的情景故事线。"
+          ],
+          "locator": [
+            "Results: storylines",
+            "结果: storylines"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-37434-8",
+      "slug": "foehn-atmospheric-river-melt-northeast-greenland",
+      "title_zh": "格陵兰东北部极端融化增加与焚风和大气河有关",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "correction": {
+        "doi": "10.1038/s41467-023-44592-2",
+        "published": "2024-01-03",
+        "note": [
+          "The publisher corrected one unit in the Introduction: past ice loss is about 3,900 billion tons, not 3.9 billion. The notice does not change the study's data, methods or results.",
+          "出版社更正了引言中的一个单位：以往冰损失约为 39,000 亿吨，而非 39 亿吨。勘误未更改该研究的数据、方法或结果。"
+        ]
+      },
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:regional-climate-model",
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10060376/",
+      "type": [
+        "Regional climate models with weather detection",
+        "区域气候模式与天气识别"
+      ],
+      "scope": [
+        "The Northeast Greenland Ice Stream basin and the ice around it.",
+        "格陵兰东北冰流流域及其周围冰体。"
+      ],
+      "time": [
+        "Summers of recent decades.",
+        "近几十年的夏季。"
+      ],
+      "design": [
+        "Found days with warm downslope (foehn) winds and with atmospheric rivers in two regional models and matched them with melt.",
+        "在两个区域模式中识别下坡暖风（焚风）和大气河出现的日期，并与融化匹配。"
+      ],
+      "use": [
+        "Cite for warm downslope winds as the main cause of extreme melt in northeast Greenland.",
+        "可引用于下坡暖风是格陵兰东北部极端融化的主因。"
+      ],
+      "limit": [
+        "Melt comes from models with few weather stations to test them.",
+        "融化量来自模式，用于检验的气象站很少。"
+      ],
+      "findings": [
+        {
+          "id": "extreme-melt-almost-always-during-foehn",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "In the lower part of the basin, 75–100% of the most extreme melt events happened during foehn winds.",
+            "在流域下部，75%—100% 的最极端融化事件发生在焚风期间。"
+          ],
+          "basis": [
+            "Melt above the 99th percentile matched with foehn days.",
+            "超过第 99 百分位的融化与焚风日匹配。"
+          ],
+          "locator": [
+            "Results: downsloping foehn winds",
+            "结果: downsloping foehn winds"
+          ]
+        },
+        {
+          "id": "rare-combined-events-cause-5-to-10-percent-of-melt",
+          "object": "driver:wind",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "Strong atmospheric rivers with foehn occur only 1.1% of the time but caused about 5–10% of the melt in several recent summers.",
+            "强大气河与焚风同时出现的时间仅占 1.1%，但在近年数个夏季造成约 5%—10% 的融化。"
+          ],
+          "basis": [
+            "Share of melt by weather type.",
+            "按天气型划分的融化份额。"
+          ],
+          "locator": [
+            "Results: increasing atmospheric rivers",
+            "结果: increasing atmospheric rivers"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-29470-7",
+      "slug": "fram-strait-ice-export-collapse-2018",
+      "title_zh": "2018 年北极海冰输出前所未有的下降",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:fram-strait"
+      ],
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:climate-reanalysis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:sea-ice-melt-export"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975830/",
+      "type": [
+        "Moored sonar and satellite record",
+        "锚系声呐与卫星记录"
+      ],
+      "scope": [
+        "Sea ice leaving the Arctic Ocean through Fram Strait.",
+        "经弗拉姆海峡离开北冰洋的海冰。"
+      ],
+      "time": [
+        "1990s to 2018.",
+        "1990 年代至 2018 年。"
+      ],
+      "design": [
+        "Multiplied ice thickness from upward-looking sonars by satellite ice drift to get the volume leaving each year.",
+        "把仰视声呐测得的冰厚与卫星冰漂移相乘，得到每年输出体积。"
+      ],
+      "use": [
+        "Cite for the size of the 2018 drop in Arctic sea-ice export.",
+        "可引用于 2018 年北极海冰输出下降的幅度。"
+      ],
+      "limit": [
+        "The sonar line has gaps in space and time, and one extreme year does not show a trend.",
+        "声呐断面在时空上有缺口，且一个极端年份不能说明趋势。"
+      ],
+      "findings": [
+        {
+          "id": "export-down-60-percent-in-2018",
+          "object": "process:sea-ice-melt-export",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Only 590 km³ of ice left through Fram Strait in 2018, 60% less than the 2000–2017 average and 75% less than in the 1990s.",
+            "2018 年仅有 590 立方公里海冰经弗拉姆海峡流出，比 2000—2017 年平均少 60%，比 1990 年代少 75%。"
+          ],
+          "basis": [
+            "Sonar thickness combined with satellite drift.",
+            "声呐冰厚与卫星漂移结合。"
+          ],
+          "locator": [
+            "Results: sea ice volume transport",
+            "结果: sea ice volume transport"
+          ]
+        },
+        {
+          "id": "lowest-since-records-began",
+          "object": "region:fram-strait",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "It was the lowest export since observations began in the 1990s.",
+            "这是自 1990 年代开始观测以来的最低输出量。"
+          ],
+          "basis": [
+            "Moored sonar record since the 1990s.",
+            "1990 年代以来的锚系声呐记录。"
+          ],
+          "locator": [
+            "Introduction",
+            "引言"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-40774-0",
+      "slug": "global-phytoplankton-nutrient-colimitation",
+      "title_zh": "全球海洋浮游植物营养限制分析揭示共同限制普遍存在",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Global"
+      ],
+      "regions": [],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435517/",
+      "type": [
+        "Global compilation of growth experiments",
+        "全球生长实验汇编"
+      ],
+      "scope": [
+        "Surface waters of all oceans, including the Southern Ocean.",
+        "所有大洋的表层水，包括南大洋。"
+      ],
+      "time": [
+        "An earlier published compilation, roughly doubled in size with newer experiments.",
+        "在早期已发表汇编的基础上加入新实验，数量约增加一倍。"
+      ],
+      "design": [
+        "Gathered experiments that added nutrients to seawater and worked out which one, or which mix, limited growth.",
+        "汇集向海水添加营养盐的实验，并判断是哪一种或哪些营养盐组合限制生长。"
+      ],
+      "use": [
+        "Cite for which nutrients limit phytoplankton across the world's oceans.",
+        "可引用于哪些营养盐限制全球海洋浮游植物。"
+      ],
+      "limit": [
+        "Experiments cluster in some regions, and not all of them tested pairs of nutrients.",
+        "实验集中在部分海区，且并非都检验了营养盐组合。"
+      ],
+      "findings": [
+        {
+          "id": "nitrogen-and-iron-limit-most-waters",
+          "object": "nutrient:iron",
+          "predicate": "limits",
+          "evidence": "synthesized",
+          "statement": [
+            "Nitrogen alone came first in 39% of the experiments and iron in 32%, with the two together in 9%.",
+            "在 39% 的实验中氮首先限制生长，32% 为铁，两者共同限制占 9%。"
+          ],
+          "basis": [
+            "Compiled addition experiments.",
+            "添加实验汇编。"
+          ],
+          "locator": [
+            "Results: patterns of nutrient limitation",
+            "结果: patterns of nutrient limitation"
+          ]
+        },
+        {
+          "id": "two-nutrients-matter-in-43-percent",
+          "object": "driver:nutrient-availability",
+          "predicate": "co_limits",
+          "evidence": "synthesized",
+          "statement": [
+            "In 43% of the experiments more than one nutrient held back growth.",
+            "在 43% 的实验中，不止一种营养盐限制了生长。"
+          ],
+          "basis": [
+            "Compiled addition experiments.",
+            "添加实验汇编。"
+          ],
+          "locator": [
+            "Results: outlook",
+            "结果: outlook"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-34524-x",
+      "slug": "greenland-firn-peak-refreezing",
+      "title_zh": "未来变暖情景下格陵兰粒雪层的再冻结峰值",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:firn"
+      ],
+      "methods": [
+        "method:regional-climate-model",
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652464/",
+      "type": [
+        "Regional climate projections",
+        "区域气候预估"
+      ],
+      "scope": [
+        "The snow and firn layer that soaks up meltwater on the Greenland Ice Sheet.",
+        "格陵兰冰盖上吸收融水的积雪和粒雪层。"
+      ],
+      "time": [
+        "Projections to 2100, with an outlook to 2300.",
+        "预估至 2100 年，并展望至 2300 年。"
+      ],
+      "design": [
+        "Simulated melt, refreezing and runoff in low- and high-emission scenarios to find when the firn stops holding more water.",
+        "在低排放和高排放情景下模拟融化、再冻结和径流，以确定粒雪何时不再能容纳更多水。"
+      ],
+      "use": [
+        "Cite for when parts of Greenland's firn may lose their capacity to hold meltwater.",
+        "可引用于格陵兰部分粒雪何时可能失去储存融水的能力。"
+      ],
+      "limit": [
+        "The authors call the timing an upper bound, because some processes that fill the firn are left out.",
+        "作者将该时间视为上限，因为未考虑某些填充粒雪的过程。"
+      ],
+      "findings": [
+        {
+          "id": "southwest-peaks-before-2100",
+          "object": "region:greenland",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "With very high emissions, refreezing in the southwest peaks before 2100 in all eight runs; no other sector passes its peak by then, although the southeast comes close.",
+            "在极高排放下，全部八次模拟中西南部的再冻结在 2100 年前达到峰值；其他区域届时均未越过峰值，东南部接近峰值。"
+          ],
+          "basis": [
+            "Refreezing by sector in eight simulations.",
+            "八次模拟中各区域的再冻结量。"
+          ],
+          "locator": [
+            "Results: peak refreezing",
+            "结果: peak refreezing"
+          ]
+        },
+        {
+          "id": "mitigation-avoids-ice-sheet-wide-peak",
+          "object": "habitat:firn",
+          "predicate": "supports",
+          "evidence": "modeled",
+          "statement": [
+            "With strong or moderate emission cuts, the ice sheet as a whole does not reach peak refreezing.",
+            "在强力或中等减排下，整个冰盖不会达到再冻结峰值。"
+          ],
+          "basis": [
+            "Low and middle emission scenarios.",
+            "低排放与中等排放情景。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1029/2021jf006505",
+      "slug": "greenland-mass-trends-altimetry-2011-2020",
+      "title_zh": "2011—2020 年机载与卫星测高得到的格陵兰质量变化趋势",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9286656/",
+      "type": [
+        "Combined radar and laser altimetry",
+        "雷达与激光测高结合"
+      ],
+      "scope": [
+        "The Greenland Ice Sheet on a 1 km grid, without its peripheral glaciers.",
+        "格陵兰冰盖（1 公里网格），不含外围冰川。"
+      ],
+      "time": [
+        "April 2011 to April 2020.",
+        "2011 年 4 月至 2020 年 4 月。"
+      ],
+      "design": [
+        "Merged CryoSat-2, ICESat-2 and NASA airborne laser data into yearly height changes, then converted them to mass.",
+        "把 CryoSat-2、ICESat-2 和 NASA 机载激光数据合并为逐年高程变化，再换算为质量。"
+      ],
+      "use": [
+        "Cite for yearly Greenland ice loss in the 2010s, including the record melt year 2019.",
+        "可引用于 2010 年代格陵兰逐年冰损失，包括创纪录的 2019 融化年。"
+      ],
+      "limit": [
+        "Turning height into mass needs firn and bedrock corrections, which add uncertainty in the snow-covered interior.",
+        "由高程换算质量需要粒雪和基岩校正，在积雪覆盖的内陆增加了不确定性。"
+      ],
+      "findings": [
+        {
+          "id": "average-loss-273-gt-per-year",
+          "object": "habitat:glacial-ice",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The ice sheet lost 273.2 ± 17.1 Gt per year on average from April 2011 to April 2020.",
+            "2011 年 4 月至 2020 年 4 月，冰盖平均每年损失 273.2 ± 17.1 Gt。"
+          ],
+          "basis": [
+            "Altimetry height change corrected and converted to mass.",
+            "经校正并换算为质量的测高高程变化。"
+          ],
+          "locator": [
+            "Discussion and Conclusions",
+            "讨论 与 结论"
+          ]
+        },
+        {
+          "id": "record-498-gt-in-2019-2020",
+          "object": "process:relative-sea-level-change",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Between April 2019 and April 2020 it lost 498 ± 45 Gt, raising sea level by 1.4 mm in a single year.",
+            "2019 年 4 月至 2020 年 4 月间损失 498 ± 45 Gt，仅一年就使海平面上升 1.4 毫米。"
+          ],
+          "basis": [
+            "One-year mass change.",
+            "单年质量变化。"
+          ],
+          "locator": [
+            "Discussion and Conclusions",
+            "讨论 与 结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-024-08096-3",
+      "slug": "greenland-meltwater-storage-bedrock-motion",
+      "title_zh": "基岩垂直位移揭示格陵兰冰盖夏季储水",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:subglacial-drainage",
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540852/",
+      "type": [
+        "GPS record of bedrock motion",
+        "基岩运动的 GPS 记录"
+      ],
+      "scope": [
+        "The melting margin of the Greenland Ice Sheet.",
+        "格陵兰冰盖的消融边缘。"
+      ],
+      "time": [
+        "Summers of 2009–2015.",
+        "2009—2015 年夏季。"
+      ],
+      "design": [
+        "Used 22 GPS stations on rock to sense the weight of water held in and under the ice each summer.",
+        "利用 22 个岩石上的 GPS 站感知每年夏季储存在冰内和冰下的水重量。"
+      ],
+      "use": [
+        "Cite for how long meltwater stays in the ice sheet before it runs off.",
+        "可引用于融水在流走之前在冰盖中停留多久。"
+      ],
+      "limit": [
+        "The water's weight is separated from other loads by models, and stations sit only near the coast.",
+        "水的重量需用模型与其他负荷区分，且测站仅位于沿海。"
+      ],
+      "findings": [
+        {
+          "id": "storage-peaks-in-july",
+          "object": "process:subglacial-drainage",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Stored water peaked in July and then drained away.",
+            "储水量在 7 月达到峰值，随后逐渐排出。"
+          ],
+          "basis": [
+            "Seasonal bedrock motion.",
+            "基岩季节性运动。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "water-stays-about-eight-weeks",
+          "object": "process:surface-melt",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Water stayed in the ice sheet for about eight weeks on average.",
+            "水在冰盖中平均停留约八周。"
+          ],
+          "basis": [
+            "Runoff compared with GPS storage.",
+            "径流与 GPS 储水量比较。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41558-022-01371-z",
+      "slug": "greenland-runoff-limit-rise-firn",
+      "title_zh": "格陵兰粒雪区表面径流增加",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:firn",
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:surface-melt"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7613031/",
+      "type": [
+        "Satellite mapping of surface meltwater",
+        "地表融水的卫星制图"
+      ],
+      "scope": [
+        "The highest places on the Greenland Ice Sheet where surface water can be seen running off.",
+        "格陵兰冰盖上可见地表水流走的最高位置。"
+      ],
+      "time": [
+        "1985–2020.",
+        "1985—2020 年。"
+      ],
+      "design": [
+        "Mapped streams and lakes in Landsat images to find the upper limit of visible runoff each year, then compared it with two regional climate models.",
+        "在 Landsat 影像中绘制溪流和湖泊，确定每年可见径流的上限，并与两个区域气候模式比较。"
+      ],
+      "use": [
+        "Cite for how far runoff has spread into snow-covered parts of Greenland that used to hold meltwater.",
+        "可引用于径流已向过去能够储存融水的格陵兰积雪区扩展多远。"
+      ],
+      "limit": [
+        "Only runoff visible at the surface is mapped; water moving inside the snow is missed.",
+        "仅绘制地表可见径流，雪层内部流动的水未计入。"
+      ],
+      "findings": [
+        {
+          "id": "runoff-limit-climbs-up-to-242-m",
+          "object": "process:surface-melt",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Between 1985–1992 and 2013–2020 the runoff limit rose by 242 m on average in the west, 194 m in the north and 59 m in the northeast.",
+            "1985—1992 年至 2013—2020 年间，径流上限在西部平均升高 242 米，北部 194 米，东北部 59 米。"
+          ],
+          "basis": [
+            "Visible runoff limits from Landsat.",
+            "由 Landsat 得到的可见径流上限。"
+          ],
+          "locator": [
+            "Results: rising visible runoff limits",
+            "结果: rising visible runoff limits"
+          ]
+        },
+        {
+          "id": "runoff-area-grows-29-percent",
+          "object": "habitat:firn",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The area that sheds visible runoff grew by about 29%, or 47,400 km².",
+            "可见径流区面积扩大约 29%，即 47,400 平方公里。"
+          ],
+          "basis": [
+            "Area below the mapped limits.",
+            "制图上限以下的面积。"
+          ],
+          "locator": [
+            "Results: rising visible runoff limits",
+            "结果: rising visible runoff limits"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1029/2022ef002751",
+      "slug": "high-end-sea-level-rise-estimate-practitioners",
+      "title_zh": "面向实践者的海平面上升高端估计",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic",
+        "Antarctic"
+      ],
+      "regions": [
+        "region:greenland",
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787942/",
+      "type": [
+        "Expert synthesis for planners",
+        "面向规划者的专家综合"
+      ],
+      "scope": [
+        "Global sea level, with contributions from glaciers, Greenland, Antarctica and ocean warming.",
+        "全球海平面，包括冰川、格陵兰、南极和海洋增温的贡献。"
+      ],
+      "time": [
+        "2100 and 2300.",
+        "2100 年和 2300 年。"
+      ],
+      "design": [
+        "Combined the high-end estimate of each source under set warming levels, assuming the sources either move together or independently.",
+        "在给定升温水平下综合各来源的高端估计，并分别假设各来源同步变化或相互独立。"
+      ],
+      "use": [
+        "Cite for a high-end sea-level figure to plan for, rather than a most likely value.",
+        "可引用于用于规划的海平面高端数值，而不是最可能值。"
+      ],
+      "limit": [
+        "It is a judgement about the upper tail, not a probability forecast, and the 2300 values rest on poorly known ice processes.",
+        "这是对高端尾部的判断，不是概率预测；2300 年的数值依赖认识不足的冰过程。"
+      ],
+      "findings": [
+        {
+          "id": "high-end-0-86-to-1-55-m-by-2100",
+          "object": "process:relative-sea-level-change",
+          "predicate": "increases",
+          "evidence": "synthesized",
+          "statement": [
+            "If all contributions move together, the high-end rise by 2100 is 0.86 m at 2 °C of warming and 1.55 m at 5 °C.",
+            "若各贡献同步变化，到 2100 年的高端上升在升温 2 °C 时为 0.86 米，5 °C 时为 1.55 米。"
+          ],
+          "basis": [
+            "Sum of high-end component estimates.",
+            "高端分量估计之和。"
+          ],
+          "locator": [
+            "Results: lines of evidence",
+            "结果: lines of evidence"
+          ]
+        },
+        {
+          "id": "up-to-10-m-by-2300",
+          "object": "process:relative-sea-level-change",
+          "predicate": "increases",
+          "evidence": "synthesized",
+          "statement": [
+            "By 2300 the high-end rise reaches 2.5 m at 2 °C and 10.4 m at 8–10 °C of warming.",
+            "到 2300 年，高端上升在升温 2 °C 时达 2.5 米，8—10 °C 时达 10.4 米。"
+          ],
+          "basis": [
+            "Sum of high-end component estimates.",
+            "高端分量估计之和。"
+          ],
+          "locator": [
+            "Results: lines of evidence",
+            "结果: lines of evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41597-024-04278-w",
+      "slug": "ibcao-version-5-arctic-bathymetry",
+      "title_zh": "国际北冰洋海底地形图 5.0 版",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:multibeam-bathymetry"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663226/",
+      "type": [
+        "Gridded bathymetry data set",
+        "网格化水深数据集"
+      ],
+      "scope": [
+        "The seafloor of the Arctic Ocean.",
+        "北冰洋海底。"
+      ],
+      "time": [
+        "Released in 2024, replacing version 4.0.",
+        "2024 年发布，取代 4.0 版。"
+      ],
+      "design": [
+        "Added new soundings and a finer 100 m grid, down from 200 m in version 4.0.",
+        "加入新的测深数据，并采用更细的 100 米网格（4.0 版为 200 米）。"
+      ],
+      "use": [
+        "Cite as the current standard depth map of the Arctic Ocean.",
+        "可作为当前标准的北冰洋水深图引用。"
+      ],
+      "limit": [
+        "Three-quarters of the area is still filled in between soundings.",
+        "约四分之三的区域仍由测深点之间插值填充。"
+      ],
+      "findings": [
+        {
+          "id": "25-5-percent-mapped",
+          "object": "driver:bathymetry",
+          "predicate": "catalogues",
+          "evidence": "reported",
+          "statement": [
+            "Measurements now cover 25.5% of the area, about 1.4 million km² more than before.",
+            "实测覆盖率达 25.5%，比此前增加约 140 万平方公里。"
+          ],
+          "basis": [
+            "Share of grid cells with depth data.",
+            "含水深数据的网格单元比例。"
+          ],
+          "locator": [
+            "Background and Summary",
+            "Background 与 Summary"
+          ]
+        },
+        {
+          "id": "multibeam-over-20-percent",
+          "object": "driver:bathymetry",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Modern multibeam sonar accounts for more than 20% of the mapped area.",
+            "现代多波束声呐覆盖率超过 20%。"
+          ],
+          "basis": [
+            "Estimated multibeam share.",
+            "估算的多波束份额。"
+          ],
+          "locator": [
+            "Background and Summary",
+            "Background 与 Summary"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adi7638",
+      "slug": "ice-shelf-basal-crevasse-melt-freeze",
+      "title_zh": "冰架底部裂隙中融化、冻结与海洋环流的直接观测",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610921/",
+      "type": [
+        "Underwater vehicle survey beneath ice",
+        "冰下水下航行器调查"
+      ],
+      "scope": [
+        "A crack in the underside of an Antarctic ice shelf, close to where it starts to float.",
+        "南极冰架底部靠近开始漂浮处的一条裂隙。"
+      ],
+      "time": [
+        "One field survey.",
+        "一次野外调查。"
+      ],
+      "design": [
+        "Used an underwater vehicle to map the crack and measure water flow, heat and salt inside it.",
+        "用水下航行器绘制裂隙，并测量其中的水流、热量和盐分。"
+      ],
+      "use": [
+        "Cite for direct evidence of melting and freezing side by side in one ice-shelf crack.",
+        "可引用于同一冰架裂隙中融化与冻结并存的直接证据。"
+      ],
+      "limit": [
+        "One crack visited once, so the rates may not apply to others.",
+        "仅调查一条裂隙一次，速率未必适用于其他裂隙。"
+      ],
+      "findings": [
+        {
+          "id": "melts-below-and-freezes-above",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The crack melted at up to 0.21 ± 0.06 m per year near its base while ice formed at up to 0.18 ± 0.08 m per year on its roof.",
+            "裂隙底部附近融化速率最高达每年 0.21 ± 0.06 米，而顶部结冰速率最高达每年 0.18 ± 0.08 米。"
+          ],
+          "basis": [
+            "Ocean measurements turned into melt rates.",
+            "由海洋测量换算的融化速率。"
+          ],
+          "locator": [
+            "Results: variable melting and freezing rates",
+            "结果: variable melting 与 freezing rates"
+          ]
+        },
+        {
+          "id": "loose-crystals-do-most-of-the-freezing",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "At the roof, 63–71% of the new ice came from crystals formed in the water.",
+            "在顶部，63%—71% 的新冰来自水中形成的冰晶。"
+          ],
+          "basis": [
+            "Split between crystals in the water and direct freezing.",
+            "水中冰晶与直接冻结的划分。"
+          ],
+          "locator": [
+            "Results: variable melting and freezing rates",
+            "结果: variable melting 与 freezing rates"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/ece3.11606",
+      "slug": "kongsfjorden-kelp-forest-25-years",
+      "title_zh": "北极变暖 25 年间孔斯峡湾（斯瓦尔巴）海带林的群落结构与种群",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard",
+        "region:ny-alesund"
+      ],
+      "habitats": [
+        "habitat:fjord",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199086/",
+      "type": [
+        "Repeated diving survey",
+        "重复潜水调查"
+      ],
+      "scope": [
+        "Kelp forest in Kongsfjorden, Svalbard.",
+        "斯瓦尔巴孔斯峡湾的海带林。"
+      ],
+      "time": [
+        "1996/1998, 2012–2014 and 2021.",
+        "1996/1998 年、2012—2014 年与 2021 年。"
+      ],
+      "design": [
+        "Divers returned to the same spot over 25 years to record how deep kelps grow, their mass and their ages.",
+        "潜水员在 25 年间多次返回同一地点，记录海带的生长深度、生物量和年龄。"
+      ],
+      "use": [
+        "Cite for kelp moving into shallower water in a warming Arctic fjord.",
+        "可引用于变暖的北极峡湾中海带向浅水移动。"
+      ],
+      "limit": [
+        "One site, visited only a few times.",
+        "仅为一个站点，且调查次数很少。"
+      ],
+      "findings": [
+        {
+          "id": "kelp-now-stops-at-5-m",
+          "object": "habitat:fjord",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "The deepest digitate kelps moved up from 15 m in 1996/1998 to 10 m in 2014 and 5 m in 2021.",
+            "掌状海带的最大生长深度由 1996/1998 年的 15 米上移至 2014 年的 10 米和 2021 年的 5 米。"
+          ],
+          "basis": [
+            "Diving survey of kelp depth.",
+            "海带深度的潜水调查。"
+          ],
+          "locator": [
+            "Results: lower depth distribution",
+            "结果: lower depth distribution"
+          ]
+        },
+        {
+          "id": "sugar-kelp-seven-metres-shallower",
+          "object": "habitat:benthos",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Sugar kelp moved up by 7 m, from 16 m to 9 m, over the same time.",
+            "同期糖海带上移 7 米，由 16 米至 9 米。"
+          ],
+          "basis": [
+            "Diving survey of kelp depth.",
+            "海带深度的潜水调查。"
+          ],
+          "locator": [
+            "Results: lower depth distribution",
+            "结果: lower depth distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adh4584",
+      "slug": "krill-abundance-environmental-drivers",
+      "title_zh": "南极磷虾丰度的驱动力",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:western-antarctic-peninsula"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [],
+      "taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10848738/",
+      "type": [
+        "Population models fitted to long-term records",
+        "拟合长期记录的种群模型"
+      ],
+      "scope": [
+        "Antarctic krill off the western Antarctic Peninsula.",
+        "南极半岛西侧的南极磷虾。"
+      ],
+      "time": [
+        "27 years of yearly surveys, to 2019.",
+        "27 年的年度调查，至 2019 年。"
+      ],
+      "design": [
+        "Tested whether crowding or the environment explains the ups and downs of krill, using population models that let losses of young vary each year.",
+        "利用允许幼体损失逐年变化的种群模型，检验磷虾起伏是由密度还是环境解释。"
+      ],
+      "use": [
+        "Cite for the role of climate in swings of krill numbers.",
+        "可引用于气候在磷虾数量波动中的作用。"
+      ],
+      "limit": [
+        "The links are statistical and depend on the model chosen.",
+        "这些联系是统计性的，并取决于所选模型。"
+      ],
+      "findings": [
+        {
+          "id": "models-explain-up-to-70-percent",
+          "object": "taxon:antarctic-krill",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "With environmental factors included, the models explained about 60–70% of the changes in young krill.",
+            "加入环境因子后，模型可解释幼体磷虾约 60%—70% 的变化。"
+          ],
+          "basis": [
+            "Population models with yearly losses.",
+            "含逐年损失的种群模型。"
+          ],
+          "locator": [
+            "Results: disentangling environment effects",
+            "结果: disentangling environment effects"
+          ]
+        },
+        {
+          "id": "losses-linked-to-the-southern-annular-mode",
+          "object": "driver:southern-annular-mode",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "In one of the two models, losses of larvae rose with the Southern Annular Mode from October to June and fell when November and February were warmer; the other model showed similar trends.",
+            "在两种模型之一中，仔虾损失在 10 月至次年 6 月随南半球环状模增强而增加，并在 11 月和 2 月较暖时减少；另一模型显示类似趋势。"
+          ],
+          "basis": [
+            "Correlation with climate indices.",
+            "与气候指数的相关分析。"
+          ],
+          "locator": [
+            "Results: correlations between annual loss and climate",
+            "结果: correlations between annual loss 与 climate"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adn1470",
+      "slug": "mantle-viscosity-antarctic-sea-level-projections",
+      "title_zh": "三维地幔黏度对南极未来海平面贡献的影响",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica",
+        "region:west-antarctica"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model",
+        "method:glacial-isostatic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11296330/",
+      "type": [
+        "Coupled ice-sheet and solid-Earth model",
+        "冰盖与固体地球耦合模式"
+      ],
+      "scope": [
+        "The Antarctic Ice Sheet and the ground beneath it.",
+        "南极冰盖及其下方地壳。"
+      ],
+      "time": [
+        "Projections to 2500 under three emission scenarios.",
+        "三种排放情景下预估至 2500 年。"
+      ],
+      "design": [
+        "Let the ground rise as ice melts, with realistic differences in mantle stiffness, and compared the result with a rigid Earth.",
+        "使地面随冰融化而抬升，并采用真实的地幔黏度差异，再与刚性地球比较。"
+      ],
+      "use": [
+        "Cite for how rising ground can slow or speed up Antarctic ice loss.",
+        "可引用于地面抬升如何减缓或加速南极冰损失。"
+      ],
+      "limit": [
+        "Mantle properties under Antarctica are uncertain, and the extreme scenarios include a disputed cliff-collapse process.",
+        "南极地幔性质不确定，且极端情景包含有争议的冰崖崩塌过程。"
+      ],
+      "findings": [
+        {
+          "id": "rising-ground-cuts-loss-by-up-to-40-percent",
+          "object": "driver:glacial-isostatic-adjustment",
+          "predicate": "limits",
+          "evidence": "modeled",
+          "statement": [
+            "With low emissions, rising ground cut Antarctica's sea-level contribution by up to about 40%.",
+            "在低排放下，地面抬升使南极的海平面贡献减少多达约 40%。"
+          ],
+          "basis": [
+            "Runs with and without solid-Earth feedback.",
+            "有无固体地球反馈的试验。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        },
+        {
+          "id": "effect-reverses-at-very-high-emissions",
+          "object": "process:relative-sea-level-change",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "With very high emissions, retreat outpaced the rising ground, and water pushed out by the rebounding seabed raised sea level instead.",
+            "在极高排放下，退缩快于地面抬升，回弹的海床排出海水，反而使海平面上升。"
+          ],
+          "basis": [
+            "Runs with and without solid-Earth feedback.",
+            "有无固体地球反馈的试验。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-42198-2",
+      "slug": "north-greenland-ice-shelves-weakening",
+      "title_zh": "格陵兰北部冰架快速瓦解与减弱",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10630314/",
+      "type": [
+        "Long satellite and airborne record",
+        "长期卫星与航空记录"
+      ],
+      "scope": [
+        "The floating ice shelves of north Greenland.",
+        "格陵兰北部的浮动冰架。"
+      ],
+      "time": [
+        "1978–2022.",
+        "1978—2022 年。"
+      ],
+      "design": [
+        "Tracked ice-shelf size, thickness and flow and split their losses between melt and breaking off.",
+        "追踪冰架的面积、厚度和流动，并把其损失划分为融化和崩解。"
+      ],
+      "use": [
+        "Cite for ocean melt as the main cause of ice-shelf loss in north Greenland.",
+        "可引用于海洋融化是格陵兰北部冰架损失的主因。"
+      ],
+      "limit": [
+        "Melt is worked out from the mass budget, and early records are sparse.",
+        "融化由质量收支推算，且早期记录稀少。"
+      ],
+      "findings": [
+        {
+          "id": "ocean-melt-exceeds-calving",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "From 2001 to 2021 the shelves lost 331 ± 53 Gt to melting from below and 223 ± 56 Gt to icebergs breaking off.",
+            "2001—2021 年，冰架因底部融化损失 331 ± 53 Gt，因冰山崩解损失 223 ± 56 Gt。"
+          ],
+          "basis": [
+            "Ice-shelf mass budget.",
+            "冰架质量收支。"
+          ],
+          "locator": [
+            "Results: partitioning of ice shelf mass loss",
+            "结果: partitioning of ice shelf mass loss"
+          ]
+        },
+        {
+          "id": "79-north-glacier-speeds-up",
+          "object": "driver:glacial-retreat",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Ice flowing from 79° North Glacier into the sea grew by 14% from 2000 to 2022.",
+            "2000—2022 年，79°N 冰川流入海洋的冰量增加 14%。"
+          ],
+          "basis": [
+            "Ice discharge across the grounding line.",
+            "跨接地线的冰排放。"
+          ],
+          "locator": [
+            "Results: glacier dynamical response",
+            "结果: glacier dynamical response"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1029/2022gl098915",
+      "slug": "north-greenland-peripheral-glacier-loss-2003-2021",
+      "title_zh": "格陵兰北部外围冰川冰损失加速",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9286807/",
+      "type": [
+        "Satellite laser altimetry",
+        "卫星激光测高"
+      ],
+      "scope": [
+        "Glaciers around the edge of Greenland that are separate from the ice sheet.",
+        "格陵兰边缘独立于冰盖的外围冰川。"
+      ],
+      "time": [
+        "February 2003 to December 2021, in three periods.",
+        "2003 年 2 月至 2021 年 12 月，分为三个时期。"
+      ],
+      "design": [
+        "Compared height changes from ICESat and ICESat-2 on a 500 m grid by region.",
+        "按区域比较 ICESat 与 ICESat-2 在 500 米网格上的高程变化。"
+      ],
+      "use": [
+        "Cite for the rapid rise in ice loss from north Greenland's peripheral glaciers.",
+        "可引用于格陵兰北部外围冰川冰损失的快速增加。"
+      ],
+      "limit": [
+        "There is a gap between the two laser missions, and small glaciers are sparsely sampled.",
+        "两次激光任务之间存在空档，且小冰川采样稀疏。"
+      ],
+      "findings": [
+        {
+          "id": "north-loss-quadruples-to-26-gt-per-year",
+          "object": "driver:glacial-retreat",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "In north Greenland, loss rose from 6.7 ± 1.6 Gt per year in 2003–2009 to 11.7 ± 1.4 in 2008–2019 and 26.1 ± 1.4 in 2018–2021.",
+            "格陵兰北部的冰损失由 2003—2009 年的每年 6.7 ± 1.6 Gt 增至 2008—2019 年的 11.7 ± 1.4 Gt 和 2018—2021 年的 26.1 ± 1.4 Gt。"
+          ],
+          "basis": [
+            "Regional mass change from laser altimetry.",
+            "激光测高得到的区域质量变化。"
+          ],
+          "locator": [
+            "Results: complex regional ice loss patterns",
+            "结果: complex regional ice loss patterns"
+          ]
+        },
+        {
+          "id": "northeast-loss-slowed",
+          "object": "driver:glacial-retreat",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The northeast went the other way, with loss falling from 11.8 ± 2.2 to 6.4 ± 2.3 Gt per year.",
+            "东北部则相反，冰损失由每年 11.8 ± 2.2 Gt 降至 6.4 ± 2.3 Gt。"
+          ],
+          "basis": [
+            "Regional mass change from laser altimetry.",
+            "激光测高得到的区域质量变化。"
+          ],
+          "locator": [
+            "Results: complex regional ice loss patterns",
+            "结果: complex regional ice loss patterns"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-022-33231-x",
+      "slug": "northern-hemisphere-glacier-frontal-ablation",
+      "title_zh": "2000—2020 年北半球入海冰川未被量化的质量损失",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland",
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553960/",
+      "type": [
+        "Glacier-by-glacier satellite inventory",
+        "逐冰川卫星清单"
+      ],
+      "scope": [
+        "Every Northern Hemisphere glacier that ends in the sea, apart from the Greenland Ice Sheet.",
+        "北半球所有入海冰川（格陵兰冰盖除外）。"
+      ],
+      "time": [
+        "2000–2010 and 2010–2020.",
+        "2000—2010 年与 2010—2020 年。"
+      ],
+      "design": [
+        "Measured the thickness, speed and retreat of each glacier's front to find how much ice it lost to the sea.",
+        "测量每条冰川前缘的厚度、速度和退缩，以确定其损失入海的冰量。"
+      ],
+      "use": [
+        "Cite for the ice that smaller Arctic glaciers lose directly to the sea.",
+        "可引用于较小的北极冰川直接损失入海的冰量。"
+      ],
+      "limit": [
+        "Thickness is estimated for many glaciers rather than measured.",
+        "许多冰川的厚度是估算而非实测。"
+      ],
+      "findings": [
+        {
+          "id": "ice-flow-makes-up-four-fifths",
+          "object": "habitat:glacial-ice",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Ice flowing into the sea made up about 80% of the loss at glacier fronts, and retreat of the fronts the rest.",
+            "冰流入海约占冰川前缘损失的 80%，其余为前缘退缩。"
+          ],
+          "basis": [
+            "Discharge and retreat for each glacier.",
+            "各冰川的排放与退缩。"
+          ],
+          "locator": [
+            "Results: complete hemispheric estimates",
+            "结果: complete hemispheric estimates"
+          ]
+        },
+        {
+          "id": "retreat-matters-most-in-arctic-canada",
+          "object": "driver:glacial-retreat",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Retreat mattered most in southern Arctic Canada (67% of the loss) and least in Alaska (8%).",
+            "退缩在加拿大北极南部最重要（占损失的 67%），在阿拉斯加最小（8%）。"
+          ],
+          "basis": [
+            "Share of loss by region.",
+            "各区域的损失份额。"
+          ],
+          "locator": [
+            "Results: role of ice discharge",
+            "结果: role of ice discharge"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0261418",
+      "slug": "pacific-arctic-spring-bloom-types",
+      "title_zh": "2003—2019 年太平洋扇区北极春季浮游植物水华随冰退时间的变化",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:northern-bering-sea",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675671/",
+      "type": [
+        "Satellite bloom classification",
+        "卫星水华分类"
+      ],
+      "scope": [
+        "The northern Bering, Chukchi and Beaufort seas.",
+        "白令海北部、楚科奇海和波弗特海。"
+      ],
+      "time": [
+        "2003–2019.",
+        "2003—2019 年。"
+      ],
+      "design": [
+        "Sorted spring blooms by whether they started under the ice, at its edge or probably under it, and compared them with the date the ice left.",
+        "按水华始于冰下、冰缘或可能始于冰下进行分类，并与冰退日期比较。"
+      ],
+      "use": [
+        "Cite for how earlier ice retreat shifts blooms from under the ice to its edge.",
+        "可引用于冰退提前如何使水华由冰下转向冰缘。"
+      ],
+      "limit": [
+        "Satellites cannot see under ice, so under-ice blooms are inferred from what appears afterwards.",
+        "卫星无法观测冰下，因此冰下水华由之后的信号推断。"
+      ],
+      "findings": [
+        {
+          "id": "most-blooms-probably-start-under-ice",
+          "object": "process:phytoplankton-bloom-phenology",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "About 59% of blooms probably started under the ice, 25% clearly did and 17% began at the ice edge.",
+            "约 59% 的水华可能始于冰下，25% 明确始于冰下，17% 始于冰缘。"
+          ],
+          "basis": [
+            "Bloom types from satellite chlorophyll.",
+            "由卫星叶绿素划分的水华类型。"
+          ],
+          "locator": [
+            "Results: spatial patterns in spring bloom types",
+            "结果: spatial patterns in spring bloom types"
+          ]
+        },
+        {
+          "id": "ice-edge-blooms-are-increasing",
+          "object": "driver:sea-ice-cover",
+          "predicate": "shifts_to",
+          "evidence": "reported",
+          "statement": [
+            "As the ice left earlier, under-ice blooms became less common and ice-edge blooms more common.",
+            "随着海冰退缩提前，冰下水华减少，冰缘水华增多。"
+          ],
+          "basis": [
+            "Trends in bloom type.",
+            "水华类型的趋势。"
+          ],
+          "locator": [
+            "Results: long term trend",
+            "结果: long term trend"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2220924120",
+      "slug": "petermann-grounding-zone-melt",
+      "title_zh": "格陵兰彼得曼冰川公里级接地带在退缩前后的融化速率",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10193949/",
+      "type": [
+        "Radar satellite time series",
+        "雷达卫星时间序列"
+      ],
+      "scope": [
+        "The zone where Petermann Glacier, northwest Greenland, starts to float.",
+        "格陵兰西北部彼得曼冰川开始漂浮的地带。"
+      ],
+      "time": [
+        "2011–2021.",
+        "2011—2021 年。"
+      ],
+      "design": [
+        "Used 302 monthly elevation maps and radar interferometry to follow the grounding line through the tides and to measure melt.",
+        "利用 302 幅逐月高程图和雷达干涉测量，追踪接地线随潮汐的变化并测量融化。"
+      ],
+      "use": [
+        "Cite for very high melt where a glacier first meets the sea, and for how far that line moves with the tides.",
+        "可引用于冰川初入海处的极高融化，以及该界线随潮汐移动的距离。"
+      ],
+      "limit": [
+        "Melt is worked out from changes in height and speed rather than measured in the water.",
+        "融化由高程和速度变化推算，而不是在水中直接测量。"
+      ],
+      "findings": [
+        {
+          "id": "grounding-line-moves-2-to-6-km-with-tides",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "The grounding line moved over 2–6 km with the tides, not the few hundred metres expected.",
+            "接地线随潮汐移动 2—6 公里，而不是预期的数百米。"
+          ],
+          "basis": [
+            "Radar interferometry through tidal cycles.",
+            "贯穿潮汐周期的雷达干涉测量。"
+          ],
+          "locator": [
+            "Conclusions",
+            "结论"
+          ]
+        },
+        {
+          "id": "highest-melt-60-to-100-m-per-year",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Melt in this zone was the fastest anywhere on the ice shelf: 60 ± 15 m per year at the centre and 80–100 m at the sides.",
+            "该地带的融化是整个冰架上最快的：中央每年 60 ± 15 米，两侧 80—100 米。"
+          ],
+          "basis": [
+            "Elevation change followed with the moving ice.",
+            "随冰移动追踪的高程变化。"
+          ],
+          "locator": [
+            "Conclusions",
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/biology12030368",
+      "slug": "polar-night-plankton-arctic-shelves",
+      "title_zh": "极夜期间的海洋浮游生物：空间变异的环境预测因子",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044718/",
+      "type": [
+        "Winter research cruise",
+        "冬季科考航次"
+      ],
+      "scope": [
+        "Two Arctic shelf regions in the polar night.",
+        "极夜中的两个北极陆架海区。"
+      ],
+      "time": [
+        "24 November to 18 December 2021.",
+        "2021 年 11 月 24 日至 12 月 18 日。"
+      ],
+      "design": [
+        "Sampled bacteria, algae and zooplankton with water chemistry at many stations and compared the two regions.",
+        "在多个站位采集细菌、藻类、浮游动物和水化学样品，并比较两个海区。"
+      ],
+      "use": [
+        "Cite for rare data on Arctic plankton in midwinter.",
+        "可引用于罕见的隆冬北极浮游生物数据。"
+      ],
+      "limit": [
+        "One cruise, so it cannot separate usual winter conditions from that year's.",
+        "仅一个航次，无法区分通常的冬季状况与当年状况。"
+      ],
+      "findings": [
+        {
+          "id": "copepods-dominate-and-sort-by-size",
+          "object": "habitat:marine-water-column",
+          "predicate": "harbours",
+          "evidence": "reported",
+          "statement": [
+            "Copepods dominated the zooplankton, with small kinds near the surface and larger ones mostly below 50 m.",
+            "桡足类在浮游动物中占优势，小型种类位于近表层，较大种类多在 50 米以下。"
+          ],
+          "basis": [
+            "Net samples by depth.",
+            "按深度的网采样品。"
+          ],
+          "locator": [
+            "Conclusions",
+            "结论"
+          ]
+        },
+        {
+          "id": "nutrients-high-in-the-dark",
+          "object": "nutrient:nitrate",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Without light to feed algae, nitrate stayed high in the top 50 m, at 6–10 µM.",
+            "由于没有光照供藻类生长，上层 50 米的硝酸盐保持较高，为 6—10 µM。"
+          ],
+          "basis": [
+            "Water chemistry in the upper layer.",
+            "上层水化学。"
+          ],
+          "locator": [
+            "Results: dissolved oxygen and nutrients",
+            "结果: dissolved oxygen 与 nutrients"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-018-05521-w",
+      "slug": "red-snow-algae-bipolar-dispersal",
+      "title_zh": "红雪藻的两极扩散",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic",
+        "Antarctic"
+      ],
+      "regions": [
+        "region:greenland",
+        "region:svalbard",
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "taxa": [
+        "taxon:snow-algae"
+      ],
+      "processes": [
+        "process:microbial-dispersal"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6079020/",
+      "type": [
+        "Genetic survey of red snow",
+        "红雪遗传调查"
+      ],
+      "scope": [
+        "Red snow collected in the Arctic and in Antarctica.",
+        "北极和南极采集的红雪。"
+      ],
+      "time": [
+        "Samples from several seasons; not a time series.",
+        "来自多个季节的样品，不是时间序列。"
+      ],
+      "design": [
+        "Sequenced a fast-changing DNA marker from snow algae to tell which kinds live at one pole and which at both.",
+        "对雪藻中快速变化的 DNA 标记测序，以区分仅见于一极和两极共有的类型。"
+      ],
+      "use": [
+        "Cite for snow algae that travel between the poles.",
+        "可引用于在两极之间扩散的雪藻。"
+      ],
+      "limit": [
+        "DNA shows that the same type lives at both poles but not how or when it travelled.",
+        "DNA 表明同一类型见于两极，但不能说明其何时、如何扩散。"
+      ],
+      "findings": [
+        {
+          "id": "a-few-kinds-found-at-both-poles-dominate",
+          "object": "taxon:snow-algae",
+          "predicate": "connects",
+          "evidence": "reported",
+          "statement": [
+            "Of 22 algal groups, 15 lived at one pole only but made up just 6% of the DNA; the few groups found at both poles made up the rest.",
+            "在 22 个藻类类群中，15 个仅见于一极，但仅占 DNA 的 6%；两极共有的少数类群占其余部分。"
+          ],
+          "basis": [
+            "Groups defined from the DNA marker.",
+            "由 DNA 标记划分的类群。"
+          ],
+          "locator": [
+            "Results: endemic distribution",
+            "结果: endemic distribution"
+          ]
+        },
+        {
+          "id": "half-of-sequences-local",
+          "object": "process:microbial-dispersal",
+          "predicate": "limits",
+          "evidence": "reported",
+          "statement": [
+            "About 55% of the individual DNA types were found in one region only.",
+            "约 55% 的单个 DNA 类型仅见于一个区域。"
+          ],
+          "basis": [
+            "Unique sequences by region.",
+            "按区域统计的独特序列。"
+          ],
+          "locator": [
+            "Results: endemic distribution",
+            "结果: endemic distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41586-024-08394-w",
+      "slug": "ronne-ice-shelf-last-interglacial",
+      "title_zh": "龙尼冰架在末次间冰期得以保存",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "correction": {
+        "doi": "10.1038/s41586-025-08806-5",
+        "published": "2025-02-24",
+        "note": [
+          "The publisher corrected the DOI of one data reference. The notice does not change the data or results.",
+          "出版社更正了一条数据引文的 DOI，未更改数据或结果。"
+        ]
+      },
+      "regions": [
+        "region:west-antarctica",
+        "region:weddell-gyre"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:ice-sheet-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11798827/",
+      "type": [
+        "Ice-core sea-salt and isotope record",
+        "冰芯海盐与同位素记录"
+      ],
+      "scope": [
+        "Skytrain Ice Rise, next to the Ronne Ice Shelf in West Antarctica.",
+        "西南极龙尼冰架旁的 Skytrain 冰隆。"
+      ],
+      "time": [
+        "The last interglacial, about 125,000 years ago, compared with the Holocene.",
+        "约 12.5 万年前的末次间冰期，并与全新世比较。"
+      ],
+      "design": [
+        "Read sea salt in an ice core as a sign of how close open sea was, and water isotopes as a sign of ice height.",
+        "把冰芯中的海盐作为开阔海面距离的指标，把水同位素作为冰面高度的指标。"
+      ],
+      "use": [
+        "Cite for evidence that this large ice shelf did not vanish the last time Earth was warmer than today.",
+        "可引用于该大型冰架在地球上一次比现今更暖时并未消失的证据。"
+      ],
+      "limit": [
+        "One core at the edge of the ice shelf; it cannot say what happened in the rest of West Antarctica.",
+        "仅为冰架边缘的一个冰芯，不能说明西南极其他地区的情况。"
+      ],
+      "findings": [
+        {
+          "id": "no-salt-peak-so-the-shelf-survived",
+          "object": "habitat:ice-shelf-cavity",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "Sea salt in the core never reached the roughly 400 µg per kg expected had the Ronne Ice Shelf broken up, so the authors conclude it survived.",
+            "冰芯中的海盐从未达到龙尼冰架解体时预期的约 400 µg/kg，因此作者认为冰架得以保存。"
+          ],
+          "basis": [
+            "Sea-salt sodium compared with present-day snow.",
+            "海盐钠与现代降雪比较。"
+          ],
+          "locator": [
+            "Results: sea salt record",
+            "结果: sea salt record"
+          ]
+        },
+        {
+          "id": "ice-surface-only-60-to-150-m-lower",
+          "object": "habitat:glacial-ice",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "Isotopes suggest the ice surface there was only about 60 to 150 m lower than now, depending on assumptions.",
+            "同位素表明，当时该处冰面仅比现在低约 60 至 150 米，取决于所用假设。"
+          ],
+          "basis": [
+            "Water-isotope change turned into height.",
+            "由水同位素变化换算的高度。"
+          ],
+          "locator": [
+            "Results: water isotope record",
+            "结果: water isotope record"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-024-57378-3",
+      "slug": "scotia-sea-fin-whale-krill-consumption",
+      "title_zh": "2018/2019 年夏季斯科舍海长须鲸的估计数量与磷虾消耗",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [],
+      "taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10980806/",
+      "type": [
+        "Ship-based whale survey",
+        "船载鲸类调查"
+      ],
+      "scope": [
+        "The Scotia Sea and waters around the northern Antarctic Peninsula.",
+        "斯科舍海及南极半岛北部周边水域。"
+      ],
+      "time": [
+        "Summer 2018/2019.",
+        "2018/2019 年夏季。"
+      ],
+      "design": [
+        "Counted fin whales along transects from three krill-survey ships, estimated their number and multiplied it by published feeding rates.",
+        "在三艘磷虾调查船上沿样线计数长须鲸，估计其数量，再乘以已发表的摄食率。"
+      ],
+      "use": [
+        "Cite for the return of fin whales to the Scotia Sea and their need for krill.",
+        "可引用于长须鲸重返斯科舍海及其对磷虾的需求。"
+      ],
+      "limit": [
+        "The krill figure rests on many untested assumptions, and the authors ask that it be used with care.",
+        "磷虾数字依赖许多未经检验的假设，作者提醒谨慎使用。"
+      ],
+      "findings": [
+        {
+          "id": "about-54000-fin-whales",
+          "object": "region:southern-ocean",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "An estimated 53,873 fin whales (95% range 40,233–72,138) used the survey area in summer.",
+            "估计夏季有 53,873 头长须鲸（95% 范围 40,233—72,138）使用调查区域。"
+          ],
+          "basis": [
+            "Line-transect estimate.",
+            "样线估计。"
+          ],
+          "locator": [
+            "Results: design-based estimates",
+            "结果: design-based estimates"
+          ]
+        },
+        {
+          "id": "eat-20-times-the-fishery-catch",
+          "object": "taxon:antarctic-krill",
+          "predicate": "associated_with",
+          "evidence": "inferred",
+          "statement": [
+            "They would eat roughly 8 million tonnes of krill a year, about 20 times the regional fishery catch.",
+            "它们每年约消耗 800 万吨磷虾，约为该区域渔获量的 20 倍。"
+          ],
+          "basis": [
+            "Whale numbers multiplied by feeding rates.",
+            "鲸类数量乘以摄食率。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1126/sciadv.adq5235",
+      "slug": "sea-ice-decline-drives-atlantification-2010s",
+      "title_zh": "近期出现的北极大西洋化主要由气候变暖驱动",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:eurasia-basin"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:atlantification"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11601200/",
+      "type": [
+        "Ocean and ice model experiments",
+        "海洋与海冰模式试验"
+      ],
+      "scope": [
+        "The Eurasian Basin of the Arctic Ocean.",
+        "北冰洋欧亚海盆。"
+      ],
+      "time": [
+        "Mainly the 2010s.",
+        "主要为 2010 年代。"
+      ],
+      "design": [
+        "Switched single drivers such as winds and sea-ice decline on and off in a model to see which one warmed the basin.",
+        "在模式中分别开启或关闭风、海冰减少等单一驱动，以确定何者使海盆变暖。"
+      ],
+      "use": [
+        "Cite for sea-ice loss as the main cause of recent Atlantification in the deep Arctic.",
+        "可引用于海冰减少是北极深海盆近期大西洋化的主因。"
+      ],
+      "limit": [
+        "One model, and the drivers are not fully independent.",
+        "仅为一个模式，且各驱动因素并非完全独立。"
+      ],
+      "findings": [
+        {
+          "id": "ice-loss-explains-half-of-the-warming",
+          "object": "driver:sea-ice-cover",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "Sea-ice decline alone caused about half of the extra heat gained by the upper 600 m of the basin in the 2010s.",
+            "仅海冰减少就造成了 2010 年代海盆上层 600 米约一半的额外热量。"
+          ],
+          "basis": [
+            "Runs with single drivers.",
+            "单一驱动试验。"
+          ],
+          "locator": [
+            "Results: warming of the Arctic Ocean",
+            "结果: warming of the Arctic Ocean"
+          ]
+        },
+        {
+          "id": "not-explained-by-the-arctic-dipole",
+          "object": "driver:wind",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "The change in air pressure behind it does not match the natural back-and-forth of the Arctic Dipole.",
+            "与之相关的气压变化并不符合北极偶极子的自然振荡。"
+          ],
+          "basis": [
+            "Pattern analysis of air pressure.",
+            "气压型态分析。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/gcb.16494",
+      "slug": "southeast-greenland-ecosystem-regime-shift",
+      "title_zh": "格陵兰东南部海洋生态系统的状态转变",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099497/",
+      "type": [
+        "Long-term synthesis of ice, ocean and animal records",
+        "海冰、海洋与动物长期记录综合"
+      ],
+      "scope": [
+        "The shelf and coastal sea off southeast Greenland.",
+        "格陵兰东南部陆架与近岸海域。"
+      ],
+      "time": [
+        "Ice records from 1820 and ocean records from 1971, to 2021.",
+        "1820 年起的海冰记录与 1971 年起的海洋记录，至 2021 年。"
+      ],
+      "design": [
+        "Put sea-ice, temperature, fish, whale and hunting records side by side and looked for a lasting change.",
+        "并列比较海冰、温度、鱼类、鲸类和捕猎记录，寻找持久变化。"
+      ],
+      "use": [
+        "Cite for an Arctic shelf ecosystem that has already changed state.",
+        "可引用于一个已发生状态转变的北极陆架生态系统。"
+      ],
+      "limit": [
+        "The animal records are short and patchy, so the link from ice to wildlife is drawn from timing.",
+        "动物记录短且零散，因此海冰与野生动物的联系由时间先后推断。"
+      ],
+      "findings": [
+        {
+          "id": "heavy-ice-years-have-vanished",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Between the old and new states, years with very heavy ice fell from 29% to none and years with very little ice rose from 18% to 95%.",
+            "由旧状态转为新状态后，冰情极重的年份由 29% 降至零，冰情极轻的年份由 18% 升至 95%。"
+          ],
+          "basis": [
+            "Sea-ice index since 1820.",
+            "1820 年以来的海冰指数。"
+          ],
+          "locator": [
+            "Results: physical changes",
+            "结果: physical changes"
+          ]
+        },
+        {
+          "id": "new-state-not-seen-for-200-years",
+          "object": "region:greenland",
+          "predicate": "shifts_to",
+          "evidence": "inferred",
+          "statement": [
+            "The authors conclude that this shelf has entered a state not seen there for at least 200 years, as ice retreated and the nearby sea warmed by 0.8 °C between 1990 and 2010.",
+            "作者认为，随着海冰退缩以及邻近海域在 1990—2010 年间升温 0.8 °C，该陆架进入了至少 200 年未见的状态。"
+          ],
+          "basis": [
+            "Ice, temperature and animal records together.",
+            "综合海冰、温度和动物记录。"
+          ],
+          "locator": [
+            "Conclusion and Results: physical changes",
+            "结论 与 结果: physical changes"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2217909120",
+      "slug": "southern-ocean-biogenic-carbon-pools",
+      "title_zh": "生物碳库生产维持南大洋碳汇",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:biological-carbon-pump",
+        "process:carbon-export"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10160987/",
+      "type": [
+        "Robotic float data",
+        "机器人浮标数据"
+      ],
+      "scope": [
+        "The Southern Ocean south of 35°S.",
+        "35°S 以南的南大洋。"
+      ],
+      "time": [
+        "Yearly cycles measured by profiling floats.",
+        "剖面浮标测得的年循环。"
+      ],
+      "design": [
+        "Used biogeochemical floats to split newly made carbon into particles, dissolved matter and shells.",
+        "用生物地球化学浮标把新生碳分为颗粒物、溶解物和壳体。"
+      ],
+      "use": [
+        "Cite for how much marine life helps the Southern Ocean absorb CO2.",
+        "可引用于海洋生物在多大程度上帮助南大洋吸收 CO2。"
+      ],
+      "limit": [
+        "Particle carbon is estimated from light sensors, which can read too high during shell-forming blooms.",
+        "颗粒碳由光学传感器估算，在成壳藻华期间可能偏高。"
+      ],
+      "findings": [
+        {
+          "id": "life-adds-2-8-pg-carbon-uptake",
+          "object": "process:biological-carbon-pump",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Making organic matter raised yearly CO2 uptake by 2.80 ± 0.28 Pg of carbon compared with a lifeless ocean, while shell formation lowered it by 0.27 ± 0.21 Pg.",
+            "与无生命海洋相比，有机质生产使每年 CO2 吸收增加 2.80 ± 0.28 Pg 碳，而成壳作用使其减少 0.27 ± 0.21 Pg。"
+          ],
+          "basis": [
+            "Float-based carbon budget.",
+            "基于浮标的碳收支。"
+          ],
+          "locator": [
+            "Results: influence of biology",
+            "结果: influence of biology"
+          ]
+        },
+        {
+          "id": "particles-dominate-near-the-pole",
+          "object": "process:carbon-export",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "In the productive season, particles made up about 85% of new carbon in the colder zones, whereas dissolved matter made up about 75% in the subtropical zone.",
+            "在生产季节，颗粒物约占较冷海区新生碳的 85%，而溶解物在副热带海区约占 75%。"
+          ],
+          "basis": [
+            "Carbon pools by zone.",
+            "按海区划分的碳库。"
+          ],
+          "locator": [
+            "Results: productive season",
+            "结果: productive season"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1029/2021gb007156",
+      "slug": "southern-ocean-old-carbon-outgassing",
+      "title_zh": "深海的碳排气口",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:deep-ocean",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:upwelling",
+        "process:overturning-circulation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9540790/",
+      "type": [
+        "Global hydrographic data synthesis",
+        "全球水文数据综合"
+      ],
+      "scope": [
+        "The Southern Ocean surface and the deep waters that feed it.",
+        "南大洋表层及为其补给的深层水。"
+      ],
+      "time": [
+        "Ship data from 1972 to 2013, with float data.",
+        "1972—2013 年船测数据，并结合浮标数据。"
+      ],
+      "design": [
+        "Calculated how much CO2 pressure deep water would have if brought to the surface and traced where the highest values come from.",
+        "计算深层水上升到表层时的 CO2 分压，并追溯最高值的来源。"
+      ],
+      "use": [
+        "Cite for evidence that old deep carbon still escapes to the air through the Southern Ocean.",
+        "可引用于古老深海碳仍经南大洋逸入大气的证据。"
+      ],
+      "limit": [
+        "The study shows where outgassing can occur rather than measuring the yearly flux.",
+        "该研究说明排气可能发生的位置，而不是测量年通量。"
+      ],
+      "findings": [
+        {
+          "id": "deep-pacific-water-800-uatm-above-air",
+          "object": "habitat:deep-ocean",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Mid-depth water of the northern Indo-Pacific would exceed the CO2 level of today's air by more than 800 µatm if it reached the surface.",
+            "印太北部中层水若到达表层，其 CO2 分压将比当今大气高出 800 µatm 以上。"
+          ],
+          "basis": [
+            "CO2 pressure calculated from ship measurements.",
+            "由船测数据计算的 CO2 分压。"
+          ],
+          "locator": [
+            "Summary and Conclusions",
+            "Summary 与 结论"
+          ]
+        },
+        {
+          "id": "pre-industrial-carbon-still-escapes",
+          "object": "region:southern-ocean",
+          "predicate": "exports",
+          "evidence": "inferred",
+          "statement": [
+            "The authors conclude that a substantial amount of old, pre-industrial CO2 still moves from the deep ocean to the air through the Southern Ocean.",
+            "作者认为，仍有大量古老的工业化前 CO2 经南大洋由深海进入大气。"
+          ],
+          "basis": [
+            "Link between the deep CO2 maximum and surface fluxes.",
+            "深层 CO2 极大值与海表通量的联系。"
+          ],
+          "locator": [
+            "Summary and Conclusions",
+            "Summary 与 结论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2500440122",
+      "slug": "southern-ocean-surface-salinity-rise-2015",
+      "title_zh": "表层盐度上升与海冰减少：卫星揭示的南大洋新状态",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12260588/",
+      "type": [
+        "Satellite salinity record with floats",
+        "卫星盐度记录与浮标"
+      ],
+      "scope": [
+        "The polar Southern Ocean.",
+        "极地南大洋。"
+      ],
+      "time": [
+        "2011–2023.",
+        "2011—2023 年。"
+      ],
+      "design": [
+        "Made a new satellite map series of surface salinity and checked it against measurements in the water.",
+        "制作新的卫星表层盐度图序列，并用水中实测检验。"
+      ],
+      "use": [
+        "Cite for the switch to saltier surface water around Antarctica since 2015.",
+        "可引用于 2015 年以来南极周围表层水转为更咸的变化。"
+      ],
+      "limit": [
+        "Satellite salinity is least accurate in cold water near ice, and the record covers only 12 years.",
+        "卫星盐度在靠近海冰的冷水中精度最低，且记录仅 12 年。"
+      ],
+      "findings": [
+        {
+          "id": "surface-turned-saltier-after-2015",
+          "object": "driver:salinity",
+          "predicate": "increases",
+          "evidence": "reported",
+          "statement": [
+            "Surface water around Antarctica turned saltier abruptly in 2015–2016 and has stayed so, with the largest change in the top 100–200 m.",
+            "南极周围表层水在 2015—2016 年突然变咸并一直保持，变化最大的是上层 100—200 米。"
+          ],
+          "basis": [
+            "Satellite and in-water salinity records.",
+            "卫星与水中盐度记录。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        },
+        {
+          "id": "weaker-layering-and-less-ice",
+          "object": "driver:sea-ice-cover",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Since then the upper ocean has been less layered, sea ice has reached several record lows and open-water polynyas have returned.",
+            "此后上层海洋层结减弱，海冰多次创新低，开阔水冰间湖重新出现。"
+          ],
+          "basis": [
+            "Combined satellite and float evidence.",
+            "卫星与浮标综合证据。"
+          ],
+          "locator": [
+            "Main text",
+            "正文"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-021-27780-w",
+      "slug": "storm-driven-co2-outgassing-subpolar-southern-ocean",
+      "title_zh": "风暴驱动亚极地南大洋的 CO2 排气",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:southern-ocean"
+      ],
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:ocean-biogeochemical-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:upwelling"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748750/",
+      "type": [
+        "Autonomous vehicles at sea",
+        "海上自主观测平台"
+      ],
+      "scope": [
+        "The Atlantic part of the subpolar Southern Ocean, near 54°S, 0°E.",
+        "亚极地南大洋大西洋扇区，约 54°S、0°E。"
+      ],
+      "time": [
+        "A two-month deployment.",
+        "为期两个月的布放。"
+      ],
+      "design": [
+        "A surface robot measured CO2 and wind while an underwater glider measured mixing, showing how passing storms change the exchange of CO2.",
+        "水面机器人测量 CO2 和风，水下滑翔机测量混合，揭示过境风暴如何改变 CO2 交换。"
+      ],
+      "use": [
+        "Cite for how single storms can offset ocean carbon uptake.",
+        "可引用于单次风暴如何抵消海洋碳吸收。"
+      ],
+      "limit": [
+        "One site in one season; the wider estimate relies on a simple model.",
+        "仅为一个站点、一个季节；更大范围的估计依赖简单模型。"
+      ],
+      "findings": [
+        {
+          "id": "two-events-halve-the-uptake",
+          "object": "region:southern-ocean",
+          "predicate": "decreases",
+          "evidence": "reported",
+          "statement": [
+            "Two storm events of CO2 release halved the average uptake over the record, from 0.12 to 0.06 mol of carbon per square metre per year.",
+            "两次风暴引起的 CO2 释放使整个记录的平均吸收减半，由每年每平方米 0.12 降至 0.06 摩尔碳。"
+          ],
+          "basis": [
+            "Air–sea CO2 flux with and without the two events.",
+            "计入与不计入两次事件的海气 CO2 通量。"
+          ],
+          "locator": [
+            "Results: high-resolution observations",
+            "结果: high-resolution observations"
+          ]
+        },
+        {
+          "id": "mixing-brings-up-carbon-rich-water",
+          "object": "driver:turbulence",
+          "predicate": "drives",
+          "evidence": "inferred",
+          "statement": [
+            "Storms stir carbon-rich water up into the surface layer, which the authors link to short bursts of CO2 release.",
+            "风暴把富碳水搅入表层，作者将其与短暂的 CO2 释放相联系。"
+          ],
+          "basis": [
+            "Glider turbulence measurements and a mixed-layer model.",
+            "滑翔机湍流测量与混合层模型。"
+          ],
+          "locator": [
+            "Results: a dynamical model",
+            "结果: a dynamical model"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-025-58375-4",
+      "slug": "subglacial-water-pressure-antarctic-projections",
+      "title_zh": "冰下水放大南极对海平面上升的贡献",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:antarctica"
+      ],
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:subglacial-drainage",
+        "process:relative-sea-level-change"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976955/",
+      "type": [
+        "Ice-sheet model comparison of basal water",
+        "基底水的冰盖模式比较"
+      ],
+      "scope": [
+        "The Antarctic Ice Sheet under very high emissions.",
+        "极高排放下的南极冰盖。"
+      ],
+      "time": [
+        "Projections to 2300.",
+        "预估至 2300 年。"
+      ],
+      "design": [
+        "Changed only how water pressure under the ice is represented and compared the ice loss it caused.",
+        "仅改变冰下水压的表示方式，并比较其造成的冰损失。"
+      ],
+      "use": [
+        "Cite for water under the ice as a major unknown in Antarctic sea-level projections.",
+        "可引用于冰下水是南极海平面预估中的重大未知因素。"
+      ],
+      "limit": [
+        "One ice-sheet model under one scenario, and real water pressure under the ice is almost never measured.",
+        "仅为一个冰盖模式和一个情景，且冰下实际水压几乎没有测量。"
+      ],
+      "findings": [
+        {
+          "id": "loss-ranges-from-18-cm-to-2-m",
+          "object": "process:relative-sea-level-change",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "With high emissions, Antarctica added between about 0.18 m and 2 m to sea level by 2300, depending on how water pressure under the ice was represented.",
+            "在高排放下，到 2300 年南极使海平面上升约 0.18 米至 2 米，取决于冰下水压的表示方式。"
+          ],
+          "basis": [
+            "Same model with different water-pressure schemes.",
+            "同一模式采用不同水压方案。"
+          ],
+          "locator": [
+            "Results: subglacial effective pressure",
+            "结果: subglacial effective pressure"
+          ]
+        },
+        {
+          "id": "sliding-near-the-grounding-line-matters-most",
+          "object": "process:subglacial-drainage",
+          "predicate": "drives",
+          "evidence": "modeled",
+          "statement": [
+            "How easily the ice slides near the grounding line is poorly known, yet it can greatly change long-term projections.",
+            "冰在接地线附近滑动的难易程度尚不清楚，却能显著改变长期预估。"
+          ],
+          "basis": [
+            "Runs with different water pressure near the coast.",
+            "近岸水压不同的试验。"
+          ],
+          "locator": [
+            "Results: subglacial effective pressure",
+            "结果: subglacial effective pressure"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-023-36471-z",
+      "slug": "subsea-permafrost-carbon-stock",
+      "title_zh": "海底多年冻土有机碳储量巨大且以低活性为主",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:siberian-shelves",
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:reactive-transport-model"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:organic-matter-degradation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256719/",
+      "type": [
+        "Carbon and permafrost model",
+        "碳与冻土模型"
+      ],
+      "scope": [
+        "Frozen sediment beneath the Arctic shelf seas.",
+        "北极陆架海底的冻结沉积物。"
+      ],
+      "time": [
+        "The past 450,000 years.",
+        "过去 45 万年。"
+      ],
+      "design": [
+        "Built up shelf sediment over four ice ages in a model and followed how fast its carbon broke down when frozen and thawed.",
+        "在模型中模拟四次冰期的陆架沉积物积累，并追踪冻结和融化时碳的分解速度。"
+      ],
+      "use": [
+        "Cite for how much carbon lies in subsea permafrost and how slowly it breaks down.",
+        "可引用于海底多年冻土中有多少碳及其分解有多慢。"
+      ],
+      "limit": [
+        "The model has few cores to check it, and the total spans a wide range.",
+        "用于检验模型的岩芯很少，且总量范围很大。"
+      ],
+      "findings": [
+        {
+          "id": "2822-pg-of-carbon",
+          "object": "habitat:permafrost",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Subsea sediments hold an estimated 2,822 Pg of organic carbon (range 1,518–4,982 Pg).",
+            "海底沉积物估计含 2,822 Pg 有机碳（范围 1,518—4,982 Pg）。"
+          ],
+          "basis": [
+            "Carbon model over four glacial cycles.",
+            "四个冰期旋回的碳模型。"
+          ],
+          "locator": [
+            "Results: decomposition of organic matter",
+            "结果: decomposition of organic matter"
+          ]
+        },
+        {
+          "id": "freezing-saves-only-3-percent",
+          "object": "driver:permafrost-thaw",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "Freezing preserved only about 3% more carbon, because most of it breaks down slowly either way.",
+            "冻结仅多保存约 3% 的碳，因为大部分碳无论是否冻结都分解缓慢。"
+          ],
+          "basis": [
+            "Runs with and without permafrost.",
+            "有无多年冻土的试验。"
+          ],
+          "locator": [
+            "Results: preservation of organic matter",
+            "结果: preservation of organic matter"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1098/rsbl.2008.0484",
+      "slug": "svalbard-zooplankton-polar-night-migration",
+      "title_zh": "极夜期间北极浮游动物的昼夜垂直迁移",
+      "fields": [
+        "polar-eukaryotes"
+      ],
+      "domains": [
+        "Polar eukaryotes"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:svalbard"
+      ],
+      "habitats": [
+        "habitat:fjord",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:biological-carbon-pump"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2657746/",
+      "type": [
+        "Moored acoustic record",
+        "锚系声学记录"
+      ],
+      "scope": [
+        "Zooplankton in Kongsfjorden and Rijpfjorden, Svalbard, at 79° and 80°N.",
+        "斯瓦尔巴孔斯峡湾与 Rijp 峡湾（79°N 与 80°N）的浮游动物。"
+      ],
+      "time": [
+        "Through the dark Arctic winter.",
+        "贯穿黑暗的北极冬季。"
+      ],
+      "design": [
+        "Used upward-looking sound instruments to follow animals moving up and down each day.",
+        "用仰视声学仪器追踪动物每日的上下移动。"
+      ],
+      "use": [
+        "Cite for animals keeping a daily rhythm in the polar night.",
+        "可引用于动物在极夜中仍保持昼夜节律。"
+      ],
+      "limit": [
+        "Sound does not show which species moved.",
+        "声学信号不能说明是哪些物种在移动。"
+      ],
+      "findings": [
+        {
+          "id": "daily-migration-goes-on-in-the-dark",
+          "object": "habitat:marine-water-column",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "At both sites zooplankton migrated daily through most of the winter, even when no change in light could be measured.",
+            "两处的浮游动物在冬季大部分时间都进行昼夜迁移，即使测不到光照变化。"
+          ],
+          "basis": [
+            "Daily rhythm in acoustic echoes.",
+            "声学回波中的昼夜节律。"
+          ],
+          "locator": [
+            "Results",
+            "结果"
+          ]
+        },
+        {
+          "id": "less-ice-may-strengthen-the-carbon-pump",
+          "object": "process:biological-carbon-pump",
+          "predicate": "increases",
+          "evidence": "inferred",
+          "statement": [
+            "The authors expect this activity to carry more carbon down as winter sea ice shrinks.",
+            "作者预计，随着冬季海冰减少，这一活动将把更多碳带向深处。"
+          ],
+          "basis": [
+            "Interpretation of the winter migration.",
+            "对冬季迁移的解释。"
+          ],
+          "locator": [
+            "Discussion",
+            "讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-023-39764-z",
+      "slug": "totten-trough-warm-water-on-shelf",
+      "title_zh": "暖水在陆架上向东南极托滕冰架的环流",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Antarctic"
+      ],
+      "regions": [
+        "region:east-antarctica"
+      ],
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:hydrodynamic-modeling"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:coastal-water-exchange"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435550/",
+      "type": [
+        "Ship and airborne survey with ocean model",
+        "船载与航空调查，结合海洋模式"
+      ],
+      "scope": [
+        "The continental shelf in front of the Totten Ice Shelf.",
+        "托滕冰架前方的大陆架。"
+      ],
+      "time": [
+        "Observations including 2018 and 2019–2020.",
+        "包括 2018 年和 2019—2020 年的观测。"
+      ],
+      "design": [
+        "Made a new depth map of the shelf from ship and airborne data, then measured temperature, salinity and currents in the troughs.",
+        "利用船载和航空数据绘制新的陆架水深图，并在海槽中测量温度、盐度和海流。"
+      ],
+      "use": [
+        "Cite for the route that warm water takes to the Totten Ice Shelf.",
+        "可引用于暖水到达托滕冰架的路径。"
+      ],
+      "limit": [
+        "Surveys were made in a few summers, and water temperature varied strongly between years.",
+        "调查仅在少数夏季进行，且水温年际变化很大。"
+      ],
+      "findings": [
+        {
+          "id": "trough-1100-m-deep-leads-to-the-ice",
+          "object": "driver:bathymetry",
+          "predicate": "connects",
+          "evidence": "reported",
+          "statement": [
+            "A trough up to 1,100 m deep and 20 km wide runs at least 40 km out from the ice front.",
+            "一条最深 1,100 米、宽 20 公里的海槽从冰前缘向外延伸至少 40 公里。"
+          ],
+          "basis": [
+            "New compilation of depth data.",
+            "新的水深数据汇编。"
+          ],
+          "locator": [
+            "Results: updated bathymetry",
+            "结果: updated bathymetry"
+          ]
+        },
+        {
+          "id": "water-2-7-degrees-above-freezing",
+          "object": "water:circumpolar-deep-water",
+          "predicate": "supplies",
+          "evidence": "reported",
+          "statement": [
+            "In March 2018 warm deep water in the trough was more than 2.7 °C above the freezing point at the depth of the ice front.",
+            "2018 年 3 月，海槽中的暖深层水比冰前缘深度处的冰点高 2.7 °C 以上。"
+          ],
+          "basis": [
+            "Ship temperature profiles.",
+            "船测温度剖面。"
+          ],
+          "locator": [
+            "Results: evidence of meltwater outflow",
+            "结果: evidence of meltwater outflow"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2212171120",
+      "slug": "tundra-drying-limits-thaw-acceleration",
+      "title_zh": "冻原景观变干将限制沉降引起的多年冻土加速融化",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:utqiagvik"
+      ],
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974406/",
+      "type": [
+        "Detailed permafrost and water model",
+        "精细冻土与水文模型"
+      ],
+      "scope": [
+        "Polygon tundra near Utqiaġvik, Alaska.",
+        "阿拉斯加乌特恰格维克附近的多边形冻原。"
+      ],
+      "time": [
+        "Projections to 2100 under very high emissions.",
+        "极高排放下预估至 2100 年。"
+      ],
+      "design": [
+        "Used new measurements of ground ice in a model that lets the ground sink as ice melts and moves water across the land.",
+        "把新的地下冰测量用于模型，模型允许地面随冰融化下沉，并在地表输送水分。"
+      ],
+      "use": [
+        "Cite for why ground sinking may not speed up thaw as much as feared.",
+        "可引用于为何地面下沉可能不像担心的那样加速融化。"
+      ],
+      "limit": [
+        "One site, and sudden events such as slumps are not included.",
+        "仅为一个站点，且未包含滑塌等突发事件。"
+      ],
+      "findings": [
+        {
+          "id": "subsidence-adds-only-20-cm-of-thaw",
+          "object": "driver:permafrost-thaw",
+          "predicate": "associated_with",
+          "evidence": "modeled",
+          "statement": [
+            "By 2100 the ground thaws to 1.8 m each summer when sinking is included, against 1.6 m when it is not.",
+            "到 2100 年，若考虑下沉，夏季融深为 1.8 米；若不考虑则为 1.6 米。"
+          ],
+          "basis": [
+            "Runs with and without subsidence.",
+            "有无下沉的试验。"
+          ],
+          "locator": [
+            "Conclusions",
+            "结论"
+          ]
+        },
+        {
+          "id": "ground-sinks-39-to-87-cm",
+          "object": "habitat:permafrost",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "The ground sinks by 39–87 cm by 2100, depending on how much ice it holds.",
+            "到 2100 年地面下沉 39—87 厘米，取决于含冰量。"
+          ],
+          "basis": [
+            "Runs with low, median and high ground ice.",
+            "低、中、高含冰量的试验。"
+          ],
+          "locator": [
+            "Results and Discussion",
+            "结果 与 讨论"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41467-024-50874-0",
+      "slug": "weaker-sea-ice-raises-arctic-ocean-stress",
+      "title_zh": "未来海冰变弱放大风驱动的表面应力趋势和北冰洋自旋加强",
+      "fields": [
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:arctic-ocean"
+      ],
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "taxa": [],
+      "processes": [],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11319342/",
+      "type": [
+        "Multi-model climate projections",
+        "多模式气候预估"
+      ],
+      "scope": [
+        "The surface of the Arctic Ocean and its ice cover.",
+        "北冰洋表面及其冰盖。"
+      ],
+      "time": [
+        "Trends for 2015–2060, with the full century shown.",
+        "2015—2060 年趋势，并显示整个世纪。"
+      ],
+      "design": [
+        "Compared projected winds with the stress that reaches the ocean through the ice in CMIP6 models, by season.",
+        "在 CMIP6 模式中按季节比较预估风速与透过海冰传到海洋的应力。"
+      ],
+      "use": [
+        "Cite for why Arctic waters may speed up faster than the winds that drive them.",
+        "可引用于为何北极海水加速可能快于驱动它的风。"
+      ],
+      "limit": [
+        "Models treat the drag between ice, air and water differently, and the trend levels off late in the century.",
+        "各模式对冰、气、水之间阻力的处理不同，且趋势在世纪末趋缓。"
+      ],
+      "findings": [
+        {
+          "id": "winter-stress-grows-5-percent-per-decade",
+          "object": "driver:wind",
+          "predicate": "increases",
+          "evidence": "modeled",
+          "statement": [
+            "In 2020–2060, winter stress on the ocean surface grows by 5.1% per decade, although winter winds strengthen by only 1.2% per decade.",
+            "2020—2060 年，冬季海洋表面应力每十年增加 5.1%，而冬季风速每十年仅增强 1.2%。"
+          ],
+          "basis": [
+            "CMIP6 multi-model trends.",
+            "CMIP6 多模式趋势。"
+          ],
+          "locator": [
+            "Results: projected change in ocean stress",
+            "结果: projected change in ocean stress"
+          ]
+        },
+        {
+          "id": "september-ice-concentration-falls-to-2-percent",
+          "object": "driver:sea-ice-cover",
+          "predicate": "decreases",
+          "evidence": "modeled",
+          "statement": [
+            "Average September ice concentration falls from 37% early in the century to 2% at its end, and March concentration from 91% to 48%.",
+            "9 月平均海冰密集度由本世纪初的 37% 降至世纪末的 2%，3 月由 91% 降至 48%。"
+          ],
+          "basis": [
+            "CMIP6 multi-model mean.",
+            "CMIP6 多模式平均。"
+          ],
+          "locator": [
+            "Results: changing seasonal disparities",
+            "结果: changing seasonal disparities"
+          ]
+        }
+      ]
+    },
+    {
+      "doi": "10.1073/pnas.2207024119",
+      "slug": "young-sound-fjord-metabolism-meltwater",
+      "title_zh": "冰川融水决定格陵兰峡湾自养与异养过程的平衡",
+      "fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ],
+      "domains": [
+        "Polar eukaryotes",
+        "Polar Earth system"
+      ],
+      "poles": [
+        "Arctic"
+      ],
+      "regions": [
+        "region:greenland"
+      ],
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:primary-production-assay",
+        "method:in-situ-monitoring"
+      ],
+      "taxa": [],
+      "processes": [
+        "process:organic-matter-degradation"
+      ],
+      "access": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907075/",
+      "type": [
+        "Field measurements along a fjord",
+        "沿峡湾的野外测量"
+      ],
+      "scope": [
+        "Young Sound, northeast Greenland, from the glacier rivers to the sea.",
+        "格陵兰东北部 Young Sound，从冰川河流到外海。"
+      ],
+      "time": [
+        "Mooring from August 2011 to August 2012, with summer sampling.",
+        "2011 年 8 月至 2012 年 8 月锚系，并结合夏季采样。"
+      ],
+      "design": [
+        "Measured how much oxygen the plankton made and used along the fjord, with nutrients, light and runoff.",
+        "沿峡湾测量浮游生物产氧与耗氧量，以及营养盐、光照和径流。"
+      ],
+      "use": [
+        "Cite for how muddy glacier runoff turns part of a fjord from taking up to giving off CO2.",
+        "可引用于浑浊的冰川径流如何使峡湾部分区域由吸收 CO2 转为释放 CO2。"
+      ],
+      "limit": [
+        "One fjord in few seasons; fjords fed by glaciers that reach the sea behave differently.",
+        "仅为一个峡湾、少数季节；有入海冰川的峡湾表现不同。"
+      ],
+      "findings": [
+        {
+          "id": "inner-fjord-breathes-outer-fjord-grows",
+          "object": "habitat:fjord",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "About 50 km from the head of the fjord plankton used more oxygen than they made, but some 20 km farther out they were net producers.",
+            "距峡湾源头约 50 公里处，浮游生物耗氧多于产氧；再向外约 20 公里则为净生产。"
+          ],
+          "basis": [
+            "Oxygen production and use in water samples.",
+            "水样中的产氧与耗氧。"
+          ],
+          "locator": [
+            "Results: water column structure and productivity",
+            "结果: water column structure 与 productivity"
+          ]
+        },
+        {
+          "id": "small-cells-inside-large-cells-outside",
+          "object": "habitat:fjord",
+          "predicate": "associated_with",
+          "evidence": "reported",
+          "statement": [
+            "Small cells under 10 µm dominated the inner 40 km, and large cells over 50 µm the mouth of the fjord.",
+            "内侧 40 公里以小于 10 µm 的小细胞为主，峡湾口以大于 50 µm 的大细胞为主。"
+          ],
+          "basis": [
+            "Chlorophyll by cell size.",
+            "按粒级测定的叶绿素。"
+          ],
+          "locator": [
+            "Results: water column structure and productivity",
+            "结果: water column structure 与 productivity"
+          ]
+        }
+      ]
+    }
+  ]
+}

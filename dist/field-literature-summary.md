@@ -1,9 +1,9 @@
 # Field literature library: recent works and highly cited classics
 # 领域文献库：近期文献与高被引经典文献
 
-As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 1029 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
+As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 1095 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
 
-共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 1029 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
+共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 1095 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
 
 > Discovery inventory, not a systematic review and not evidence. Every record awaits source review unless it links to a curated profile. Citation counts come from Crossref as retrieved (2026-11-26 – 2026-11-30, UTC) and are lower than Scopus or Google Scholar counts; they rank works within a field and are not quality scores.
 >
@@ -16,9 +16,9 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 1029 
 | Antarctic viruses / 南极病毒 | 2021-11-26 → 2026-11-26 | 124 | 62 | 30 | 1 | 61 | ≥30 | 40 | ≥4 |
 | Arctic viruses / 北极病毒 | 2021-11-26 → 2026-11-26 | 88 | 44 | 21 | 0 | 43 | ≥30 | 40 | ≥4 |
 | Antarctic prokaryotes / 南极原核生物 | 2021-11-26 → 2026-11-26 | 786 | 229 | 54 | 1 | 107 | ≥75 | 40 | ≥8 |
-| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 612 | 184 | 51 | 1 | 168 | ≥75 | 40 | ≥8 |
-| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2211 | 445 | 56 | 5 | 211 | ≥100 | 30 | ≥12 |
-| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8099 | 911 | 128 | 9 | 296 | ≥150 | 25 | ≥25 |
+| Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 612 | 184 | 51 | 1 | 169 | ≥75 | 40 | ≥8 |
+| Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2215 | 445 | 56 | 5 | 229 | ≥100 | 30 | ≥12 |
+| Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8091 | 911 | 128 | 9 | 346 | ≥150 | 25 | ≥25 |
 | South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 778 | 79 | 134 | 0 | 271 | ≥30 | 40 | ≥12 |
 | Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2752 | 586 | 75 | 1 | 276 | ≥75 | 40 | ≥12 |
 
@@ -454,7 +454,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic prokaryotes / 北极原核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **612** · Classic / 经典 **184** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **168**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **612** · Classic / 经典 **184** · Foundation / 基础 **51** · Baseline / 基线 **1** · Curated / 已建档 **169**
 
 Classic routes / 经典入选途径：query rank / 检索排名 161 · cited by recent field papers / 近期领域文献引用 21 · editorial / 编辑补充 2. Reference lists / 参考文献列表：528 of 544 recent journal records / 篇近期期刊记录。
 
@@ -600,7 +600,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2211** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **5** · Curated / 已建档 **211**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **2215** · Classic / 经典 **445** · Foundation / 基础 **56** · Baseline / 基线 **5** · Curated / 已建档 **229**
 
 Classic routes / 经典入选途径：query rank / 检索排名 332 · cited by recent field papers / 近期领域文献引用 112 · editorial / 编辑补充 1. Reference lists / 参考文献列表：1941 of 2007 recent journal records / 篇近期期刊记录。
 
@@ -687,7 +687,7 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 
 | Citations / 被引 | First published / 首次发表 | Paper / 文献 | Status / 状态 |
 |---:|---|---|---|
-| 214 | 2023-08-17 | [Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation](https://doi.org/10.1038/s41467-023-40774-0) | awaiting screening / 待筛查 |
+| 214 | 2023-08-17 | [Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation](https://doi.org/10.1038/s41467-023-40774-0) | curated profile / 已建档 |
 | 140 | 2022-03-29 | [Microplastic ingestion in zooplankton from the Fram Strait in the Arctic](https://doi.org/10.1016/j.scitotenv.2022.154886) | awaiting screening / 待筛查 |
 | 128 | 2023-08-28 | [Widespread changes in Southern Ocean phytoplankton blooms linked to climate drivers](https://doi.org/10.1038/s41558-023-01768-4) | awaiting screening / 待筛查 |
 | 107 | 2023-03-02 | [The enormous repetitive Antarctic krill genome reveals environmental adaptations and population insights](https://doi.org/10.1016/j.cell.2023.02.005) | awaiting screening / 待筛查 |
@@ -698,10 +698,10 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 86 | 2023-06-09 | [Genomics of cold adaptations in the Antarctic notothenioid fish radiation](https://doi.org/10.1038/s41467-023-38567-6) | awaiting screening / 待筛查 |
 | 84 | 2022-07-15 | [Macro- and Microplastics in the Antarctic Environment: Ongoing Assessment and Perspectives](https://doi.org/10.3390/environments9070093) | awaiting screening / 待筛查 |
 | 83 | 2022-06-18 | [Microbial Community Composition of the Antarctic Ecosystems: Review of the Bacteria, Fungi, and Archaea Identified through an NGS-Based Metagenomics Approach](https://doi.org/10.3390/life12060916) | awaiting screening / 待筛查 |
+| 74 | 2022-11-21 | [A regime shift in the Southeast Greenland marine ecosystem](https://doi.org/10.1111/gcb.16494) | curated profile / 已建档 |
 | 73 | 2024-11 | [Different stages of flavor variations among canned Antarctic krill (Euphausia superba): Based on GC-IMS and PLS-DA](https://doi.org/10.1016/j.foodchem.2024.140465) | awaiting screening / 待筛查 |
 | 73 | 2023-12-19 | [Climate change impacts on Antarctic krill behaviour and population dynamics](https://doi.org/10.1038/s43017-023-00504-y) | awaiting screening / 待筛查 |
 | 72 | 2023-06-29 | [Glacier retreat alters downstream fjord ecosystem structure and function in Greenland](https://doi.org/10.1038/s41561-023-01218-y) | curated profile / 已建档 |
-| 67 | 2023-02-01 | [Cryptophytes: An emerging algal group in the rapidly changing Antarctic Peninsula marine environments](https://doi.org/10.1111/gcb.16602) | awaiting screening / 待筛查 |
 
 <details><summary>Query log / 检索记录</summary>
 
@@ -770,7 +770,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8099** · Classic / 经典 **911** · Foundation / 基础 **128** · Baseline / 基线 **9** · Curated / 已建档 **296**
+Recent window / 近期窗口：2021-11-26 → 2026-11-26 · Recent / 近期 **8091** · Classic / 经典 **911** · Foundation / 基础 **128** · Baseline / 基线 **9** · Curated / 已建档 **346**
 
 Classic routes / 经典入选途径：query rank / 检索排名 524 · cited by recent field papers / 近期领域文献引用 387 · editorial / 编辑补充 0. Reference lists / 参考文献列表：6453 of 6980 recent journal records / 篇近期期刊记录。
 
@@ -867,11 +867,11 @@ Older works that the field's recent papers cite repeatedly but whose titles do n
 | 262 | 2022-09-07 | [Systematic Climate Model Biases in the Large‐Scale Patterns of Recent Sea‐Surface Temperature and Sea‐Level Pressure Change](https://doi.org/10.1029/2022gl100011) | awaiting screening / 待筛查 |
 | 247 | 2025-02-19 | [Community estimate of global glacier mass changes from 2000 to 2023](https://doi.org/10.1038/s41586-024-08545-z) | curated profile / 已建档 |
 | 215 | 2022-02-07 | [Overview of the MOSAiC expedition: Snow and sea ice](https://doi.org/10.1525/elementa.2021.000046) | awaiting screening / 待筛查 |
-| 214 | 2023-08-17 | [Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation](https://doi.org/10.1038/s41467-023-40774-0) | awaiting screening / 待筛查 |
 | 214 | 2023-03-15 | [Regime shift in Arctic Ocean sea ice thickness](https://doi.org/10.1038/s41586-022-05686-x) | curated profile / 已建档 |
 | 207 | 2022-11-03 | [Unprecedented fire activity above the Arctic Circle linked to rising temperatures](https://doi.org/10.1126/science.abn9768) | awaiting screening / 待筛查 |
 | 203 | 2023-08-16 | [Future emergence of new ecosystems caused by glacial retreat](https://doi.org/10.1038/s41586-023-06302-2) | awaiting screening / 待筛查 |
 | 198 | 2022-01-11 | [Drivers, dynamics and impacts of changing Arctic coasts](https://doi.org/10.1038/s43017-021-00232-1) | awaiting screening / 待筛查 |
+| 197 | 2022-06-15 | [Exceptional warming over the Barents area](https://doi.org/10.1038/s41598-022-13568-5) | curated profile / 已建档 |
 
 <details><summary>Query log / 检索记录</summary>
 
