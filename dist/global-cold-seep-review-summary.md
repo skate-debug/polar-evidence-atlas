@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-12-19–2026-12-19. 533 active DOI records; 229 persistent curated comparisons; 27 archived records.
+Window: 2016-12-19–2026-12-19. 533 active DOI records; 232 persistent curated comparisons; 27 archived records.
 
-Access: 66 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 148 inspected full-text passages. / 核查材料：66 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，148 篇已核查相关全文段落。
+Access: 66 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 151 inspected full-text passages. / 核查材料：66 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，151 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 264 |
-| curated | 204 |
+| awaiting_source_review | 261 |
+| curated | 207 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -234,8 +234,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
 - [A scalable practice for deep-sea metagenomic studies](https://doi.org/10.21203/rs.3.rs-3819266/v1) (2024; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
 - [Mollusks (Gastropoda, Bivalvia) from Miocene cold-seep deposits in northern Italy: revisions and additions](https://doi.org/10.5852/ejt.2023.910.2365) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation.](https://doi.org/10.1073/pnas.2302156120) (2023; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Shallow gas seeps in the Golfo Dulce, South Pacific of Costa Rica: geological, physicochemical, and biological characterization](https://doi.org/10.21203/rs.3.rs-3631742/v1) (2023; version_check). Preprint status identified in DOI metadata; the source and any peer-reviewed successor still require review. DOI 出版信息识别为预印本；原文及可能的同行评议后续版本仍待核查。
   Next action: Resolve official version relations, confirm sample scope and inspect supported findings before promotion.
@@ -539,11 +537,7 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Elevated trace elements in sediments and seagrasses at CO2 seeps.](https://doi.org/10.1016/j.marenvres.2019.104810) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Characteristics and Evolution of sill-driven off-axis hydrothermalism in Guaymas Basin - the Ringvent site.](https://doi.org/10.1038/s41598-019-50200-5) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [New records of Swiftia (Cnidaria, Anthozoa, Octocorallia) from off the Pacific Costa Rican margin, including a new species from methane seeps.](https://doi.org/10.11646/zootaxa.4671.3.6) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis.](https://doi.org/10.1371/journal.pone.0221887) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Metabolic Potential of As-yet-uncultured Archaeal Lineages of Candidatus Hydrothermarchaeota Thriving in Deep-sea Metal Sulfide Deposits.](https://doi.org/10.1264/jsme2.me19021) (2019; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.

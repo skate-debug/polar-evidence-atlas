@@ -2,21 +2,21 @@
 
 Publication window / 发表时间范围：2016-10-12–2026-11-05.
 
-364 inventory DOI records; 260 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
+364 inventory DOI records; 261 curated profiles. DOI records are not necessarily distinct studies: notices and retained preprints are counted separately.
 
 DOI 记录数不等于独立研究数：勘误及保留的预印本单独计数。原文初筛、摘要证据提取与全文核查分别记录，背景初筛不产生图谱论断。
 
 | Review stage / 核查阶段 | Records / 记录数 |
 | --- | ---: |
-| Curated evidence / 已建立证据档案 | 260 |
+| Curated evidence / 已建立证据档案 | 261 |
 | Awaiting source review / 待核查原文 | 0 |
 | Source text needed / 需获取支持性原文 | 40 |
-| Screened context / 已初筛背景文献 | 43 |
+| Screened context / 已初筛背景文献 | 42 |
 | Excluded / 已排除 | 11 |
 | Linked correction / 已关联勘误 | 3 |
 | Publication version check / 需核查发表版本 | 7 |
 
-Curated access / 精选档案核查材料：106 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；140 inspected full-text excerpts / 已核查相关全文段落。
+Curated access / 精选档案核查材料：106 abstract-scoped / 限于摘要；14 bibliographic-record only / 仅有经核验书目记录；141 inspected full-text excerpts / 已核查相关全文段落。
 
 A full-text-excerpt label identifies the sections actually inspected; it does not claim that every figure or supplement was reviewed. Abstract-scoped packets must be narrowed to explicit abstract findings. Neither DOI verification nor title screening is treated as claim verification.
 
@@ -168,8 +168,6 @@ A full-text-excerpt label identifies the sections actually inspected; it does no
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
 - [A preliminary study of macrofaunal communities and their carbon and nitrogen stable isotopes in the Haima cold seeps, South China Sea](https://doi.org/10.1016/j.dsr.2022.103774) (2022). Title screened: macrofaunal taxonomy, host genetics, biodiversity or host physiology. Retained as seep context outside the priority microbial-evidence extraction. 标题初筛属于大型动物分类、宿主遗传、生物多样性或宿主生理，作为冷泉背景保留，暂不纳入优先微生物证据提取。
   Next action: Use for fauna/host context only after source-specific extraction; inspect microbiome components separately.
-- [Long-Term In-Situ Monitoring and Analysis of Terrain in Gas Hydrate Trial Harvesting Area.](https://doi.org/10.3390/s22041351) (2022). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
-  Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [Seismic Diffraction Analysis of a Fluid Escape Pipe beneath the Submarine Gas Bubble Plume in the Haima Cold Seep Area](https://doi.org/10.1155/2021/9945548) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。
   Next action: Inspect the abstract and relevant Methods/results before adding a context evidence profile.
 - [A Deep Learning Model to Recognize and Quantitatively Analyze Cold Seep Substrates and the Dominant Associated Species](https://doi.org/10.3389/fmars.2021.775433) (2021). Title screened; retained as environmental or methodological context. Source-specific scientific findings have not been extracted. 已进行标题初筛，保留为环境或方法背景；尚未提取可用于图谱的原文研究发现。

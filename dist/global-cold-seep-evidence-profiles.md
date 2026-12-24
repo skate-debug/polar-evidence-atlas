@@ -4760,6 +4760,42 @@ Evidence locator / 证据位置：Results, Methanogenic activity, Supplementary 
 
 [Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10244519/) · `src:fl-cadiz-mud-volcano-methanogenesis` · Regional comparison / 区域比较
 
+## Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation
+
+厌氧甲烷氧化联合体促使二氧化硅沉淀
+
+Osorio-Rodriguez, D., Metcalfe, K. S., McGlynn, S. E., Yu, H., Dekas, A. E., Ellisman, M., Deerinck, T., Aristilde, L., Grotzinger, J. P., & Orphan, V. J. (2023). Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation. *Proceedings of the National Academy of Sciences, 120*(51), Article e2302156120. https://doi.org/10.1073/pnas.2302156120
+
+**Study scope / 研究范围**: Methane-oxidizing consortia from seeps in the Eel River and Santa Monica basins off California and off Costa Rica.
+
+来自加利福尼亚外海 Eel River 海盆、圣莫尼卡海盆以及哥斯达黎加外海冷泉的甲烷氧化联合体。
+
+**Design / 研究设计**: Compared the minerals on consortia taken from native sediment, from sediment-free cultures and from seep carbonates kept in the laboratory with the particles around them.
+
+比较来自天然沉积物、无沉积物培养物以及实验室保存的冷泉碳酸盐中联合体表面的矿物与其周围颗粒的矿物。
+
+**Finding / 发现**: Mineral coatings on the consortia usually held 5–20 atom % silicon with little aluminium or iron, less of all three than the sediment particles around them. The authors conclude that methane-oxidizing consortia play a direct part in precipitating silica minerals, a route by which microbes could be preserved as fossils.
+
+联合体上的矿物包壳通常含 5%—20%（原子百分比）的硅，铝和铁很少，三者均低于周围沉积物颗粒。 作者认为，甲烷氧化联合体直接参与二氧化硅矿物的沉淀，这可能是微生物保存为化石的一条途径。
+
+**Citation limits / 引用边界**: Part of the evidence comes from laboratory cultures, and how common such coatings are at natural seeps and in the rock record is still open.
+
+部分证据来自实验室培养物；此类包壳在天然冷泉和岩石记录中的普遍程度仍不清楚。
+
+**Discussion use / 讨论用途**: Cite for evidence that methane-oxidizing microbes at seeps can form silica-rich mineral coatings, which may help preserve them as fossils.
+
+可引用于冷泉甲烷氧化微生物能形成富硅矿物包壳、并可能有助于其成为化石的证据。
+
+Sampling time / 采样时间：Samples collected in 2006, 2013 and 2017. 样品采集于 2006 年、2013 年和 2017 年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-24.
+
+Evidence locator / 证据位置：Results: Si-rich phase on AOM consortia
+
+结果: Si-rich phase on AOM consortia
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10743459/) · `src:fl-methane-oxidizing-consortia-silica-precipitation` · Mechanistic precedent / 机制先例
+
 ## Six new species of free-living nematodes (Nematoda: Enoplida) from deep-sea cold seeps on Hikurangi Margin, New Zealand
 
 希库朗伊陆缘冷泉的自由生活线虫新种
@@ -6474,6 +6510,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/31431553) · `src:gcs-gom-methanoliparia` · Regional comparison / 区域比较
 
+## Characteristics and Evolution of sill-driven off-axis hydrothermalism in Guaymas Basin – the Ringvent site
+
+瓜伊马斯海盆 Ringvent：岩席驱动的离轴热液活动
+
+Teske, A., McKay, L. J., Ravelo, A. C., Aiello, I., Mortera, C., Núñez-Useche, F., Canet, C., Chanton, J. P., Brunner, B., Hensen, C., Ramírez, G. A., Sibert, R. J., Turner, T., White, D., Chambers, C. R., Buckley, A., Joye, S. B., Soule, S. A., & Lizarralde, D. (2019). Characteristics and evolution of sill-driven off-axis hydrothermalism in Guaymas Basin – the ringvent site. *Scientific Reports, 9*(1), Article 13847. https://doi.org/10.1038/s41598-019-50200-5
+
+**Study scope / 研究范围**: Ringvent, a circular hydrothermal structure away from the spreading axis of the Guaymas Basin, Gulf of California.
+
+Ringvent，加利福尼亚湾瓜伊马斯海盆扩张轴之外的环形热液构造。
+
+**Design / 研究设计**: Mapped the site, sampled it by submersible and cores, and analysed carbonate, pore water and microbes.
+
+对该地点制图，用潜水器和岩芯采样，并分析碳酸盐、孔隙水和微生物。
+
+**Finding / 发现**: Ringvent is a large circular hydrothermal formation lying over a buried, saucer-shaped sill. In one core, methane-oxidizing archaea and sulfate-reducing bacteria each made up about 4% of sequences, while the archaea were almost absent (0.01%) in another.
+
+Ringvent 是位于埋藏的碟状岩席之上的大型环形热液构造。 在一个岩芯中，厌氧甲烷氧化古菌和硫酸盐还原菌各占序列约 4%，而在另一个岩芯中这些古菌几乎不存在（0.01%）。
+
+**Citation limits / 引用边界**: Microbial shares come from two cores, and gene counts show presence rather than activity.
+
+微生物比例来自两个岩芯；基因计数反映存在而非活性。
+
+**Discussion use / 讨论用途**: Cite for hydrothermal activity driven by a buried sill, as a comparison with cold seeps in the same basin.
+
+可引用于由埋藏岩席驱动的热液活动，并与同一海盆的冷泉比较。
+
+Sampling time / 采样时间：A present-day survey; the structure's age is estimated from sedimentation rates. 现代调查；构造年龄由沉积速率估算。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-24.
+
+Evidence locator / 证据位置：Introduction
+
+引言
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6761151/) · `src:fl-guaymas-ringvent-off-axis-hydrothermalism` · Habitat context / 生境背景
+
 ## Contrasting Pathways for Anaerobic Methane Oxidation in Gulf of Mexico Cold Seep Sediments
 
 墨西哥湾不同流体组成冷泉的 AOM 转录差异
@@ -6647,6 +6719,42 @@ Evidence locator / 证据位置：Results: "Presence of three…" (host identifi
 结果："Presence of three…"（宿主鉴定）。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6417655/) · `src:fl-us-atlantic-margin-bathymodiolus-gill-symbionts` · Regional comparison / 区域比较
+
+## Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis
+
+古代烃类冷泉中腕足类与双壳类的资源分配假说
+
+Kiel, S., & Peckmann, J. (2019). Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis. *PLOS ONE, 14*(9), Article e0221887. https://doi.org/10.1371/journal.pone.0221887
+
+**Study scope / 研究范围**: Fossil seep deposits worldwide from the Paleozoic to the Cenozoic.
+
+全球古生代至新生代的化石冷泉沉积。
+
+**Design / 研究设计**: Compiled the genera of brachiopods and bivalves found at ancient seeps, compared them with chemical signs of the seep fluid, and proposed how the two groups shared the energy supply.
+
+汇编古代冷泉中的腕足类和双壳类属，与冷泉流体的化学指标比较，并提出两类群如何分享能量来源。
+
+**Finding / 发现**: Few bivalve genera lived at Paleozoic seeps, but their diversity has risen steadily since the Triassic. The authors propose that dimerelloid brachiopods and chemosymbiotic bivalves coexisted at Paleozoic and Mesozoic seeps by using different parts of the available chemical fuel.
+
+古生代冷泉中的双壳类属很少，但自三叠纪以来其多样性持续上升。 作者提出，在古生代和中生代冷泉，dimerelloid 类腕足动物与化能共生双壳类通过利用不同的化学能源而共存。
+
+**Citation limits / 引用边界**: The authors present it as a hypothesis; feeding by symbionts in extinct brachiopods cannot be observed directly.
+
+作者将其作为假说提出；已灭绝腕足类是否依靠共生菌取食无法直接观测。
+
+**Discussion use / 讨论用途**: Cite for the long-term rise of bivalves at seeps and for one explanation of how brachiopods once lived alongside them.
+
+可引用于冷泉双壳类的长期兴起，以及腕足类曾与之共存的一种解释。
+
+Sampling time / 采样时间：Paleozoic to Cenozoic. 古生代至新生代。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-24.
+
+Evidence locator / 证据位置：Results: diversity pattern
+
+结果: diversity pattern
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6728048/) · `src:fl-ancient-seep-brachiopod-bivalve-partitioning` · Habitat context / 生境背景
 
 ## Anaerobic methane oxidation inducing carbonate precipitation at abiogenic methane seeps in the Tuscan archipelago (Italy)
 

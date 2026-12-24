@@ -62187,9 +62187,7 @@
       "DOI": "10.3390/s22041351",
       "type": "journal-article",
       "page": "1351",
-      "title": [
-        "Long-Term In-Situ Monitoring and Analysis of Terrain in Gas Hydrate Trial Harvesting Area"
-      ],
+      "title": "Long-Term In-Situ Monitoring and Analysis of Terrain in Gas Hydrate Trial Harvesting Area",
       "volume": "22",
       "author": [
         {
@@ -62339,9 +62337,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Sensors"
-      ],
+      "container-title": "Sensors",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -62352,7 +62348,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.3390/s22041351",
+      "URL": "http://dx.doi.org/10.3390/s22041351",
       "relation": {}
     },
     "10.3390/s23031741": {
@@ -64233,9 +64229,8 @@
       "metadata_verification_basis": "Publisher article page inspected"
     },
     "10.6620/zs.2024.63-41": {
-      "volume": "無",
-      "issue": "63",
-      "container-title": "Zoological Studies",
+      "DOI": "10.6620/zs.2024.63-41",
+      "title": "A New Species of Natsushima (Annelida: Chrysopetalidae) Living in the Mantle Cavity of a Deep-Sea Solemyid Clam",
       "author": [
         {
           "literal": "Fan Hui"
@@ -64253,9 +64248,9 @@
           "literal": "Yanan Sun"
         }
       ],
-      "language": "en",
-      "type": "journal-article",
-      "title": "A New Species of Natsushima (Annelida: Chrysopetalidae) Living in the Mantle Cavity of a Deep-Sea Solemyid Clam",
+      "container-title": "Zoological Studies",
+      "volume": "無",
+      "article-number": "41",
       "issued": {
         "date-parts": [
           [
@@ -64265,8 +64260,12 @@
           ]
         ]
       },
-      "URL": "",
-      "DOI": "10.6620/zs.2024.63-41"
+      "type": "journal-article",
+      "metadata_verification_url": "https://zoolstud.sinica.edu.tw/Journals/63/63-41.pdf",
+      "metadata_verification_basis": "Publisher PDF first page inspected",
+      "issue": "63",
+      "language": "en",
+      "URL": ""
     },
     "10.7717/peerj.3565": {
       "publisher": "PeerJ",

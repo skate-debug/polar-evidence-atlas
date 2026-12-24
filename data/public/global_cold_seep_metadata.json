@@ -39895,9 +39895,7 @@
       ],
       "DOI": "10.1038/s41598-019-50200-5",
       "type": "journal-article",
-      "title": [
-        "Characteristics and Evolution of sill-driven off-axis hydrothermalism in Guaymas Basin – the Ringvent site"
-      ],
+      "title": "Characteristics and Evolution of sill-driven off-axis hydrothermalism in Guaymas Basin – the Ringvent site",
       "volume": "9",
       "author": [
         {
@@ -40144,9 +40142,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Scientific Reports"
-      ],
+      "container-title": "Scientific Reports",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -40157,7 +40153,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1038/s41598-019-50200-5",
+      "URL": "http://dx.doi.org/10.1038/s41598-019-50200-5",
       "relation": {},
       "article-number": "13847"
     },
@@ -45090,9 +45086,7 @@
       },
       "DOI": "10.1073/pnas.2302156120",
       "type": "journal-article",
-      "title": [
-        "Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation"
-      ],
+      "title": "Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation",
       "volume": "120",
       "author": [
         {
@@ -45286,9 +45280,7 @@
           ]
         ]
       },
-      "container-title": [
-        "Proceedings of the National Academy of Sciences"
-      ],
+      "container-title": "Proceedings of the National Academy of Sciences",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -45299,7 +45291,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1073/pnas.2302156120",
+      "URL": "http://dx.doi.org/10.1073/pnas.2302156120",
       "relation": {},
       "article-number": "e2302156120"
     },
@@ -76738,9 +76730,7 @@
       "DOI": "10.1371/journal.pone.0221887",
       "type": "journal-article",
       "page": "e0221887",
-      "title": [
-        "Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis"
-      ],
+      "title": "Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis",
       "volume": "14",
       "author": [
         {
@@ -76779,9 +76769,7 @@
           ]
         ]
       },
-      "container-title": [
-        "PLOS ONE"
-      ],
+      "container-title": "PLOS ONE",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -76792,7 +76780,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1371/journal.pone.0221887",
+      "URL": "http://dx.doi.org/10.1371/journal.pone.0221887",
       "relation": {}
     },
     "10.1371/journal.pone.0227053": {

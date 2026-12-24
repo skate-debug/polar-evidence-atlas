@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-229 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 229 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+232 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 232 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
@@ -164,6 +164,8 @@ Khan, R., Bhardwaj, T., Li, C., Chakraborty, A., Seoane, J. M., Brooks, J. M., B
 
 Kiel, S. (2026). A persistent subtropical dip in the diversity at deep-sea cold-seeps. *Biology Letters, 22*(7), Article 20260095. https://doi.org/10.1098/rsbl.2026.0095
 
+Kiel, S., & Peckmann, J. (2019). Resource partitioning among brachiopods and bivalves at ancient hydrocarbon seeps: A hypothesis. *PLOS ONE, 14*(9), Article e0221887. https://doi.org/10.1371/journal.pone.0221887
+
 Kim, J., Soerensen, A. L., Jeong, H., Jeong, S., Kim, E., Lee, Y. M., Jin, Y. K., Rhee, T. S., Hong, J. K., & Han, S. (2024). Cross-shelf processes of terrigenous organic matter drive mercury speciation on the East Siberian shelf in the Arctic Ocean. *Environmental Pollution, 343*, Article 123270. https://doi.org/10.1016/j.envpol.2023.123270
 
 Kim, J., Soerensen, A. L., Kim, M. S., Eom, S., Rhee, T. S., Jin, Y. K., & Han, S. (2020). Mass budget of methylmercury in the East Siberian Sea: The importance of sediment sources. *Environmental Science & Technology, 54*(16), 9949–9957. https://doi.org/10.1021/acs.est.0c00154
@@ -249,6 +251,8 @@ Orphan, V. J., Hinrichs, K.-U., Ussler, W., Paull, C. K., Taylor, L. T., Sylva, 
 Orphan, V. J., House, C. H., Hinrichs, K.-U., McKeegan, K. D., & DeLong, E. F. (2002). Multiple archaeal groups mediate methane oxidation in anoxic cold seep sediments. *Proceedings of the National Academy of Sciences, 99*(11), 7663–7668. https://doi.org/10.1073/pnas.072210299
 
 Osman, E. O., Vohsen, S. A., Girard, F., Cruz, R., Glickman, O., Bullock, L. M., Anderson, K. E., Weinnig, A. M., Cordes, E. E., Fisher, C. R., & Baums, I. B. (2023). Capacity of deep‐sea corals to obtain nutrition from cold seeps aligned with microbiome reorganization. *Global Change Biology, 29*(1), 189–205. https://doi.org/10.1111/gcb.16447
+
+Osorio-Rodriguez, D., Metcalfe, K. S., McGlynn, S. E., Yu, H., Dekas, A. E., Ellisman, M., Deerinck, T., Aristilde, L., Grotzinger, J. P., & Orphan, V. J. (2023). Microbially induced precipitation of silica by anaerobic methane-oxidizing consortia and implications for microbial fossil preservation. *Proceedings of the National Academy of Sciences, 120*(51), Article e2302156120. https://doi.org/10.1073/pnas.2302156120
 
 Panieri, G., Argentino, C., Ramalho, S. P., Vulcano, F., Savini, A., Fallati, L., Brekke, T., Galimberti, G., Riva, F., Balsa, J., Eilertsen, M. H., Stokke, R., Steen, I. H., Sahy, D., Kalenitchenko, D., Büenz, S., & Mattingsdal, R. (2024). An Arctic natural oil seep investigated from space to the seafloor. *Science of The Total Environment, 907*, Article 167788. https://doi.org/10.1016/j.scitotenv.2023.167788
 
@@ -381,6 +385,8 @@ Tang, Y., Lu, H., & Yang, H. (2024). Magnesium geochemistry of authigenic carbon
 Tarnovetskii, I. Y., Merkel, A. Y., Kanapatskiy, T. A., Ivanova, E. A., Gulin, M. B., Toshchakov, S., & Pimenov, N. V. (2018). Decoupling between sulfate reduction and the anaerobic oxidation of methane in the shallow methane seep of the Black Sea. *FEMS Microbiology Letters, 365*(21). https://doi.org/10.1093/femsle/fny235
 
 Teske, A. (2026). Cold seep seafloor observatories revise the notion of ‘life in the slow lane’. *National Science Review, 13*(12), Article nwag267. https://doi.org/10.1093/nsr/nwag267
+
+Teske, A., McKay, L. J., Ravelo, A. C., Aiello, I., Mortera, C., Núñez-Useche, F., Canet, C., Chanton, J. P., Brunner, B., Hensen, C., Ramírez, G. A., Sibert, R. J., Turner, T., White, D., Chambers, C. R., Buckley, A., Joye, S. B., Soule, S. A., & Lizarralde, D. (2019). Characteristics and evolution of sill-driven off-axis hydrothermalism in Guaymas Basin – the ringvent site. *Scientific Reports, 9*(1), Article 13847. https://doi.org/10.1038/s41598-019-50200-5
 
 Teske, A., Wegener, G., Chanton, J. P., White, D., MacGregor, B., Hoer, D., de Beer, D., Zhuang, G., Saxton, M. A., Joye, S. B., Lizarralde, D., Soule, S. A., & Ruff, S. E. (2021). Microbial communities under distinct thermal and geochemical regimes in axial and off-axis sediments of Guaymas Basin. *Frontiers in Microbiology, 12*, Article 633649. https://doi.org/10.3389/fmicb.2021.633649
 

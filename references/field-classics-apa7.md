@@ -2395,7 +2395,7 @@ Zheng, H., Beamer, S. K., Matak, K. E., & Jaczynski, J. (2019). Effect of κ-car
 
 ## Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流
 
-911 classics, 128 foundations and 5 curated baselines.
+911 classics, 128 foundations and 9 curated baselines.
 
 A. Woodgate, R., & Peralta‐Ferriz, C. (2021). Warming and freshening of the Pacific inflow to the Arctic from 1990‐2019 implying dramatic shoaling in Pacific winter water ventilation of the Arctic water column. *Geophysical Research Letters, 48*(9), Article e2021GL092528. https://doi.org/10.1029/2021gl092528
 
@@ -2432,6 +2432,8 @@ Angelis, M. D., Barkov, N. I., & Petrov, V. N. (1987). Aerosol concentrations ov
 Ardyna, M., Babin, M., Gosselin, M., Devred, E., Bélanger, S., Matsuoka, A., & Tremblay, J.-É. (2013). Parameterization of vertical chlorophyll a in the Arctic Ocean: Impact of the subsurface chlorophyll maximum on regional, seasonal, and annual primary production estimates. *Biogeosciences, 10*(6), 4383–4404. https://doi.org/10.5194/bg-10-4383-2013
 
 Ardyna, M., Babin, M., Gosselin, M., Devred, E., Rainville, L., & Tremblay, J.-É. (2014). Recent Arctic Ocean sea ice loss triggers novel fall phytoplankton blooms. *Geophysical Research Letters, 41*(17), 6207–6212. https://doi.org/10.1002/2014gl061047
+
+Ardyna, M., Lacour, L., Sergi, S., d’Ovidio, F., Sallée, J.-B., Rembauville, M., Blain, S., Tagliabue, A., Schlitzer, R., Jeandel, C., Arrigo, K. R., & Claustre, H. (2019). Hydrothermal vents trigger massive phytoplankton blooms in the Southern Ocean. *Nature Communications, 10*(1), Article 2451. https://doi.org/10.1038/s41467-019-09973-6 [Curated baseline]
 
 Armitage, T. W. K., Bacon, S., Ridout, A. L., Thomas, S. F., Aksenov, Y., & Wingham, D. J. (2016). Arctic sea surface height variability and change from satellite radar altimetry and GRACE, 2003–2014. *Journal of Geophysical Research: Oceans, 121*(6), 4303–4322. https://doi.org/10.1002/2015jc011579
 
@@ -2750,6 +2752,8 @@ Curran, M. A. J., van Ommen, T. D., Morgan, V. I., Phillips, K. L., & Palmer, A.
 Cózar, A., Martí, E., Duarte, C. M., García-de-Lomas, J., van Sebille, E., Ballatore, T. J., Eguíluz, V. M., González-Gordillo, J. I., Pedrotti, M. L., Echevarría, F., Troublè, R., & Irigoien, X. (2017). The Arctic Ocean as a dead end for floating plastics in the North Atlantic branch of the Thermohaline Circulation. *Science Advances, 3*(4), Article e1600582. https://doi.org/10.1126/sciadv.1600582
 
 Dai, A., Luo, D., Song, M., & Liu, J. (2019). Arctic amplification is caused by sea-ice loss under increasing CO2. *Nature Communications, 10*(1), Article 121. https://doi.org/10.1038/s41467-018-07954-9
+
+Dalpadado, P., Arrigo, K. R., Hjøllo, S. S., Rey, F., Ingvaldsen, R. B., Sperfeld, E., van Dijken, G. L., Stige, L. C., Olsen, A., & Ottersen, G. (2014). Productivity in the Barents Sea - response to recent climate variability. *PLoS ONE, 9*(5), Article e95273. https://doi.org/10.1371/journal.pone.0095273 [Curated baseline]
 
 Dalziel, I. W. D. (1991). Pacific margins of Laurentia and East Antarctica-Australia as a conjugate rift pair: Evidence and implications for an Eocambrian supercontinent. *Geology, 19*(6), 598. https://doi.org/10.1130/0091-7613(1991)019<0598:pmolae>2.3.co;2
 
@@ -3475,6 +3479,8 @@ McConnell, J. R., Aristarain, A. J., Banta, J. R., Edwards, P. R., & Simões, J.
 
 McCusker, K. E., Fyfe, J. C., & Sigmond, M. (2016). Twenty-five winters of unexpected Eurasian cooling unlikely due to Arctic sea-ice loss. *Nature Geoscience, 9*(11), 838–842. https://doi.org/10.1038/ngeo2820
 
+McCutcheon, J., Lutz, S., Williamson, C., Cook, J. M., Tedstone, A. J., Vanderstraeten, A., Wilson, S., Stockdale, A., Bonneville, S., Anesio, A. M., Yallop, M. L., McQuaid, J. B., Tranter, M., & Benning, L. G. (2021). Mineral phosphorus drives glacier algal blooms on the Greenland Ice Sheet. *Nature Communications, 12*(1), Article 570. https://doi.org/10.1038/s41467-020-20627-w [Curated baseline]
+
 McGuire, A. D., Anderson, L. G., Christensen, T. R., Dallimore, S., Guo, L., Hayes, D. J., Heimann, M., Lorenson, T. D., Macdonald, R. W., & Roulet, N. (2009). Sensitivity of the carbon cycle in the Arctic to climate change. *Ecological Monographs, 79*(4), 523–555. https://doi.org/10.1890/08-2025.1
 
 McGuire, A. D., Lawrence, D. M., Koven, C., Clein, J. S., Burke, E., Chen, G., Jafarov, E., MacDougall, A. H., Marchenko, S., Nicolsky, D., Peng, S., Rinke, A., Ciais, P., Gouttevin, I., Hayes, D. J., Ji, D., Krinner, G., Moore, J. C., Romanovsky, V., … Zhuang, Q. (2018). Dependence of the evolution of carbon dynamics in the northern permafrost region on the trajectory of climate change. *Proceedings of the National Academy of Sciences, 115*(15), 3882–3887. https://doi.org/10.1073/pnas.1719903115
@@ -4190,6 +4196,8 @@ Tarnocai, C., Canadell, J. G., Schuur, E. A. G., Kuhry, P., Mazhitova, G., & Zim
 Tatebe, H., Ogura, T., Nitta, T., Komuro, Y., Ogochi, K., Takemura, T., Sudo, K., Sekiguchi, M., Abe, M., Saito, F., Chikira, M., Watanabe, S., Mori, M., Hirota, N., Kawatani, Y., Mochizuki, T., Yoshimura, K., Takata, K., O'ishi, R., … Kimoto, M. (2019). Description and basic evaluation of simulated mean state, internal variability, and climate sensitivity in MIROC6. *Geoscientific Model Development, 12*(7), 2727–2765. https://doi.org/10.5194/gmd-12-2727-2019 [Foundation]
 
 Taylor, P. C., Cai, M., Hu, A., Meehl, J., Washington, W., & Zhang, G. J. (2013). A decomposition of feedback contributions to polar warming amplification. *Journal of Climate, 26*(18), 7023–7043. https://doi.org/10.1175/jcli-d-12-00696.1 [Foundation]
+
+Tedesco, L., Vichi, M., & Scoccimarro, E. (2019). Sea-ice algal phenology in a warmer Arctic. *Science Advances, 5*(5), Article eaav4830. https://doi.org/10.1126/sciadv.aav4830 [Curated baseline]
 
 Tedesco, M., & Fettweis, X. (2020). Unprecedented atmospheric conditions (1948–2019) drive the 2019 exceptional melting season over the Greenland ice sheet. *The Cryosphere, 14*(4), 1209–1223. https://doi.org/10.5194/tc-14-1209-2020
 
