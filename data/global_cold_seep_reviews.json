@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-24",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -3645,13 +3645,29 @@
     {
       "doi": "10.1038/s41598-019-50200-5",
       "candidate_id": "global-seep-candidate:10-1038-s41598-019-50200-5",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-guaymas-ringvent-off-axis-hydrothermalism",
+      "status": "curated",
+      "reviewed_at": "2026-12-24",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761151/",
+      "locator": "Introduction",
+      "reason": "Cite for hydrothermal activity driven by a buried sill, as a comparison with cold seeps in the same basin.",
+      "reason_zh": "可引用于由埋藏岩席驱动的热液活动，并与同一海盆的冷泉比较。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "community"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1038/s41598-020-58353-4",
@@ -4379,13 +4395,30 @@
     {
       "doi": "10.1073/pnas.2302156120",
       "candidate_id": "global-seep-candidate:10-1073-pnas-2302156120",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-methane-oxidizing-consortia-silica-precipitation",
+      "status": "curated",
+      "reviewed_at": "2026-12-24",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10743459/",
+      "locator": "Results: Si-rich phase on AOM consortia",
+      "reason": "Cite for evidence that methane-oxidizing microbes at seeps can form silica-rich mineral coatings, which may help preserve them as fossils.",
+      "reason_zh": "可引用于冷泉甲烷氧化微生物能形成富硅矿物包壳、并可能有助于其成为化石的证据。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "costa-rica"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1073/pnas.2316878121",
@@ -7548,13 +7581,28 @@
     {
       "doi": "10.1371/journal.pone.0221887",
       "candidate_id": "global-seep-candidate:10-1371-journal-pone-0221887",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-ancient-seep-brachiopod-bivalve-partitioning",
+      "status": "curated",
+      "reviewed_at": "2026-12-24",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6728048/",
+      "locator": "Results: diversity pattern",
+      "reason": "Cite for the long-term rise of bivalves at seeps and for one explanation of how brachiopods once lived alongside them.",
+      "reason_zh": "可引用于冷泉双壳类的长期兴起，以及腕足类曾与之共存的一种解释。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "symbioses"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "contextual_habitat"
     },
     {
       "doi": "10.1371/journal.pone.0227053",

@@ -5052,7 +5052,7 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 生活在深海蛭螂蛤外套腔中的一个新种幽蚊鳞虫
 
-Fan Hui, Yi-Tao Lin, Maeva Perez, Jian-Wen Qiu, & Yanan Sun. (2024). A new species of Natsushima (Annelida: Chrysopetalidae) living in the mantle cavity of a deep-sea solemyid clam. *Zoological Studies, 無*(63), Article e41. https://doi.org/10.6620/zs.2024.63-41
+Fan Hui, Yi-Tao Lin, Maeva Perez, Jian-Wen Qiu, & Yanan Sun. (2024). A new species of Natsushima (Annelida: Chrysopetalidae) living in the mantle cavity of a deep-sea solemyid clam. *Zoological Studies, 無*(63), Article 41. https://doi.org/10.6620/zs.2024.63-41
 
 **Design / 研究设计**: Described the new species from morphology and molecular phylogeny of worms living in the mantle cavity of a solemyid clam.
 
@@ -8337,6 +8337,48 @@ Evidence locator / 证据位置：Materials and Methods, Sample Collection and S
 材料与方法：样品采集与保存及脂质提取和分析；结果：脂肪酸，图 3—5 和表 1—2。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.831286/full) · `src:scs-bivalve-lipid-nutrition`
+
+## Long-Term In-Situ Monitoring and Analysis of Terrain in Gas Hydrate Trial Harvesting Area
+
+天然气水合物试采区海底地形的长期原位监测
+
+Cao, C., Wang, H., Ge, Y., Wang, W., Guo, J., Zhou, P., Gao, F., & Chen, J. (2022). Long-term in-situ monitoring and analysis of terrain in gas hydrate trial harvesting area. *Sensors, 22*(4), Article 1351. https://doi.org/10.3390/s22041351
+
+**Design / 研究设计**: Left a 10 m array of tilt sensors on the seabed and rebuilt the shape of the seafloor from each reading.
+
+在海床上布放 10 米长的倾角传感器阵列，并由每次读数重建海底形态。
+
+**Sampling scope / 采样范围**: The Shenhu gas-hydrate test production area, northern South China Sea, at about 1,200 m.
+
+南海北部神狐天然气水合物试采区，水深约 1,200 米。
+
+**Time / 时间**: 20 November 2020 to 29 May 2021.
+
+2020 年 11 月 20 日至 2021 年 5 月 29 日。
+
+**Methods / 方法**: In situ seabed monitoring
+
+海底原位监测
+
+**Measured or derived / 测量或推导指标**: Seafloor shape rebuilt from the sensor array.
+
+由传感器阵列重建的海底形态。
+
+**Findings / 发现**: Over six months the seafloor changed slowly, with at most 12.3 cm of subsidence and 2.75 cm of uplift across 193 surveys.
+
+六个月间海底变化缓慢，193 次测量中最大沉降 12.3 厘米、最大隆起 2.75 厘米。
+
+**Citation limits / 引用边界**: The array covers 10 m of seabed at one spot for six months, so it cannot show subsidence across the whole production area.
+
+阵列仅覆盖一处 10 米海床、历时六个月，不能反映整个试采区的沉降。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-24.
+
+Evidence locator / 证据位置：Conclusions
+
+结论
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8963085/) · `src:fl-shenhu-hydrate-test-seafloor-subsidence-monitoring`
 
 ## Magnesium Isotopes in Pore Water of Active Methane Seeps of the South China Sea
 
