@@ -71454,5 +71454,4269 @@
         "polar-eukaryotes"
       ]
     }
+  },
+  {
+    "id": "src:fl-alaska-arctic-coast-land-loss-2100",
+    "doi": "10.1073/pnas.2409411121",
+    "citation_key": "FLAlaskaArcticCoastLandLoss2100",
+    "title": "Permafrost thaw subsidence, sea-level rise, and erosion are transforming Alaska’s Arctic coastal zone",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:utqiagvik",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Combined coastal hazard projection",
+    "study_profile": {
+      "spatial_scope": "The Arctic Coastal Plain of Alaska.",
+      "temporal_scope": "Projections for 2050 and 2100.",
+      "sample_design": "Added sinking ground, rising seas and coastal erosion together on a detailed elevation map.",
+      "habitats": [
+        "habitat:permafrost"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Combined subsidence, sea-level and erosion model.",
+        "Published local sea-level projections."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:coastal-erosion-supply",
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "With medium emissions, the plain loses 1,469 km² of land by 2050 and 6,638 km² by 2100; with high emissions, 8,059 km² by 2100.",
+      "Sea level at Prudhoe Bay is projected to rise by about 0.97 m by 2100 with medium emissions."
+    ],
+    "limitations": [
+      "Each process has a wide range, and changes in erosion rates are uncertain."
+    ],
+    "cite_for": [
+      "Cite for the land that Alaska's Arctic coast may lose when all three processes act together."
+    ],
+    "do_not_overcite": [
+      "Each process has a wide range, and changes in erosion rates are uncertain."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648609/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-amoc-stability-bias-corrected-co2-doubling",
+    "doi": "10.1126/sciadv.1601666",
+    "citation_key": "FLAmocStabilityBiasCorrectedCo2Doubling",
+    "title": "Overlooked possibility of a collapsed Atlantic Meridional Overturning Circulation in warming climate",
+    "year": 2017,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Bias-corrected climate-model experiment",
+    "study_profile": {
+      "spatial_scope": "The Atlantic overturning circulation and the climate of the North Atlantic.",
+      "temporal_scope": "Several centuries of model time after CO2 doubles.",
+      "sample_design": "Corrected a freshwater bias that makes the overturning too stable in a climate model, doubled CO2 and compared it with the uncorrected version.",
+      "habitats": [
+        "habitat:deep-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Paired CO2-doubling runs.",
+        "Comparison with CMIP5 stability indicators."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:overturning-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the corrected model the overturning kept weakening after CO2 doubled and collapsed by model year 500; the uncorrected version did not collapse.",
+      "The authors conclude that CMIP5 projections understate how uncertain the overturning response is."
+    ],
+    "limitations": [
+      "One older climate model with an idealized CO2 doubling, so the timing is not a forecast."
+    ],
+    "cite_for": [
+      "Cite for how a common model bias may hide the risk of an overturning collapse."
+    ],
+    "do_not_overcite": [
+      "One older climate model with an idealized CO2 doubling, so the timing is not a forecast."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5217057/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-grounding-line-retreat-30-years",
+    "doi": "10.1073/pnas.2524380123",
+    "citation_key": "FLAntarcticGroundingLineRetreat30Years",
+    "title": "Thirty years of glacier grounding line retreat in Antarctica",
+    "year": 2026,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:west-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Multi-satellite radar mapping",
+    "study_profile": {
+      "spatial_scope": "The line around Antarctica where glaciers start to float.",
+      "temporal_scope": "1996–2025.",
+      "sample_design": "Mapped the line with radar interferometry from 15 satellites and measured where it had moved inland.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Radar mapping of grounding lines.",
+        "Coast length with retreat, by region."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The grounding line stayed in place along more than 77% of Antarctica's coast.",
+      "Retreat affected 60% of West Antarctica's coast, 21% of the Antarctic Peninsula's and 8% of East Antarctica's."
+    ],
+    "limitations": [
+      "Parts of the coast that end in cliffs or rock were left out, and coverage varies between years."
+    ],
+    "cite_for": [
+      "Cite for the share of Antarctica's coast that has retreated in 30 years."
+    ],
+    "do_not_overcite": [
+      "Parts of the coast that end in cliffs or rock were left out, and coverage varies between years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12974466/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-iceberg-nanoparticulate-iron",
+    "doi": "10.1186/1467-4866-9-7",
+    "citation_key": "FLAntarcticIcebergNanoparticulateIron",
+    "title": "Bioavailable iron in the Southern Ocean: the significance of the iceberg conveyor belt",
+    "year": 2008,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Iron chemistry of iceberg sediment",
+    "study_profile": {
+      "spatial_scope": "Sediment carried by icebergs and glaciers in Antarctica, applied to the ocean south of 60°S.",
+      "temporal_scope": "Samples from several icebergs; not a time series.",
+      "sample_design": "Measured the most reactive iron in iceberg sediment and multiplied it by published rates of iceberg calving and sediment load.",
+      "habitats": [
+        "habitat:glacial-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:trace-metal-analysis"
+      ],
+      "measured_or_derived": [
+        "Extractable iron scaled by calving rates.",
+        "Ascorbate extraction."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:trace-metal-cycling"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Icebergs deliver an estimated 0.06–0.12 Tg of reactive nanoparticle iron per year, similar to dust (0.01–0.13 Tg) and far more than the iron dissolved in meltwater.",
+      "The most reactive iron made up 0.10 ± 0.11% of the sediment by weight."
+    ],
+    "limitations": [
+      "The total rests on a small number of samples and rough estimates of how much sediment icebergs carry."
+    ],
+    "cite_for": [
+      "Cite for icebergs as a source of reactive iron to the Southern Ocean."
+    ],
+    "do_not_overcite": [
+      "The total rests on a small number of samples and rough estimates of how much sediment icebergs carry."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440735/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-krill-salp-microplastics",
+    "doi": "10.1098/rsos.221421",
+    "citation_key": "FLAntarcticKrillSalpMicroplastics",
+    "title": "Organic or junk food? Microplastic contamination in Antarctic krill and salps",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:antarctic-peninsula",
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Laboratory analysis of field-caught animals",
+    "study_profile": {
+      "spatial_scope": "Young krill caught off South Georgia, and older krill and salps caught off the northern tip of the Antarctic Peninsula.",
+      "temporal_scope": "Cruises in January 2016 and January 2018.",
+      "sample_design": "Dissolved the animals, then counted and identified the plastic particles inside, with controls for contamination.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Particles identified by infrared spectroscopy.",
+        "Size and polymer identification."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Plastic was found in 94% of young krill and 80% of older ones, and in 55–69% of salps.",
+      "Fibres averaged 240 µm long, and nylon (polyamide 6) was the most common plastic at 54%."
+    ],
+    "limitations": [
+      "Few animals of each kind were tested, from two places and years, and harm to them was not measured."
+    ],
+    "cite_for": [
+      "Cite for microplastics in the two main grazers of the Southern Ocean."
+    ],
+    "do_not_overcite": [
+      "Few animals of each kind were tested, from two places and years, and harm to them was not measured."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049761/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-mpa-ocean-acidification-2100",
+    "doi": "10.1038/s41467-023-44438-x",
+    "citation_key": "FLAntarcticMpaOceanAcidification2100",
+    "title": "Severe 21st-century ocean acidification in Antarctic Marine Protected Areas",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean",
+      "region:weddell-gyre",
+      "region:ross-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ocean biogeochemistry projections",
+    "study_profile": {
+      "spatial_scope": "Adopted and proposed Marine Protected Areas around Antarctica.",
+      "temporal_scope": "1990s to 2100 under four emission scenarios.",
+      "sample_design": "Projected acidity from the surface to the seabed with a model that is detailed near Antarctica and includes water under ice shelves.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:ocean-biogeochemical-model"
+      ],
+      "measured_or_derived": [
+        "Simulated pH by depth and region.",
+        "Simulated change by depth."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the two highest-emission scenarios, pH falls below 7.8 from surface to seabed in every protected area by 2100.",
+      "In all but the lowest-emission scenario, the drop in pH is up to five times stronger at the surface than at 1,500 m."
+    ],
+    "limitations": [
+      "It projects seawater chemistry, not how animals will respond, and uses a single model."
+    ],
+    "cite_for": [
+      "Cite for expected acidification in Antarctic protected waters."
+    ],
+    "do_not_overcite": [
+      "It projects seawater chemistry, not how animals will respond, and uses a single model."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10766974/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-sea-ice-advance-drivers",
+    "doi": "10.1038/s41467-023-41962-8",
+    "citation_key": "FLAntarcticSeaIceAdvanceDrivers",
+    "title": "Drivers of Antarctic sea ice advance",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite and in-water data analysis",
+    "study_profile": {
+      "spatial_scope": "The seasonal ice zone around Antarctica.",
+      "temporal_scope": "1982–2018.",
+      "sample_design": "Compared the date the ice arrives each autumn with freezing, ice drift, summer sea temperature and the date it last retreated.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Budget of ice concentration after advance.",
+        "Year-to-year correlation, 1982–2018."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Local freezing sets the date of ice advance in most of the zone; drifting ice matters mainly near the outer edge.",
+      "When ice retreats late, the summer sea warms less (r = −0.6 ± 0.2)."
+    ],
+    "limitations": [
+      "Links are statistical, and ocean measurements under the ice edge are sparse."
+    ],
+    "cite_for": [
+      "Cite for what sets the date when Antarctic sea ice returns each year."
+    ],
+    "do_not_overcite": [
+      "Links are statistical, and ocean measurements under the ice edge are sparse."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10556036/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-shallow-benthic-carbon-stock",
+    "doi": "10.3390/biology11020320",
+    "citation_key": "FLAntarcticShallowBenthicCarbonStock",
+    "title": "Benthic Biodiversity, Carbon Storage and the Potential for Increasing Negative Feedbacks on Climate Change in Shallow Waters of the Antarctic Peninsula",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Diving survey scaled to the coast",
+    "study_profile": {
+      "spatial_scope": "Shallow rocky and soft seabed near Rothera, scaled to the Antarctic Peninsula.",
+      "temporal_scope": "Samples from 2013–2015.",
+      "sample_design": "Weighed the seafloor life collected by divers, turned it into carbon and scaled it up by coast length and seabed type.",
+      "habitats": [
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Dive samples converted to carbon.",
+        "Yearly production by seabed type."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-benthos"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Life on hard seabed held about 942 tonnes of carbon per square kilometre, against 391 tonnes on soft seabed.",
+      "Leaving out seaweed, life on hard seabed also added more carbon each year: 136 tonnes per square kilometre against 82."
+    ],
+    "limitations": [
+      "It scales a few local sites up to a long coast, so the regional total is a rough estimate."
+    ],
+    "cite_for": [
+      "Cite for how much carbon shallow Antarctic seabed life holds."
+    ],
+    "do_not_overcite": [
+      "It scales a few local sites up to a long coast, so the regional total is a rough estimate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8869673/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-silverfish-larvae-warming",
+    "doi": "10.1038/s42003-022-03042-3",
+    "citation_key": "FLAntarcticSilverfishLarvaeWarming",
+    "title": "Climate drives long-term change in Antarctic Silverfish along the western Antarctic Peninsula",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long-term net survey",
+    "study_profile": {
+      "spatial_scope": "Young Antarctic Silverfish along the western Antarctic Peninsula.",
+      "temporal_scope": "Summers of 1993–2017.",
+      "sample_design": "Counted larvae caught each January and February and linked them to sea temperature and to the date sea ice formed.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Net catches paired with temperature.",
+        "Statistical model of the long-term record."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Larvae were more abundant in colder water, and 95% were caught where the surface was below 1.5 °C.",
+      "The date sea ice formed in autumn controlled how many larvae were found the following year."
+    ],
+    "limitations": [
+      "Larvae are caught once a year, so changes in spawning time could look like changes in number."
+    ],
+    "cite_for": [
+      "Cite for how warming and later sea ice affect a key fish of Antarctic food webs."
+    ],
+    "do_not_overcite": [
+      "Larvae are caught once a year, so changes in spawning time could look like changes in number."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813954/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-slope-front-freshening-heat-transport",
+    "doi": "10.1126/sciadv.add7049",
+    "citation_key": "FLAntarcticSlopeFrontFresheningHeatTransport",
+    "title": "Heat transport across the Antarctic Slope Front controlled by cross-slope salinity gradients",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Idealized high-resolution ocean model",
+    "study_profile": {
+      "spatial_scope": "The Antarctic continental slope, with fresh and with dense shelf water.",
+      "temporal_scope": "Idealized steady-state runs.",
+      "sample_design": "Changed how salty the shelf water is in a model with 2 km cells and measured how much ocean heat crossed the slope.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "Heat budget by process in the model.",
+        "Runs with different shelf salinity and resolution."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:coastal-water-exchange"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Where the shelf is fresh, tides move heat across the shelf edge, and swirling eddies then carry most of it over the shelf.",
+      "The authors conclude that more meltwater could draw in more heat and cause further melt, a feedback that coarse models miss because they do not resolve these eddies."
+    ],
+    "limitations": [
+      "The coast, seabed and forcing are simplified, so the results show how the process works, not real rates."
+    ],
+    "cite_for": [
+      "Cite for how meltwater can draw more ocean heat toward Antarctic ice shelves."
+    ],
+    "do_not_overcite": [
+      "The coast, seabed and forcing are simplified, so the results show how the process works, not real rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10156111/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-antarctic-summer-sea-ice-extremes-impacts",
+    "doi": "10.1093/pnasnexus/pgaf164",
+    "citation_key": "FLAntarcticSummerSeaIceExtremesImpacts",
+    "title": "Impacts of Antarctic summer sea-ice extremes",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system",
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:southern-ocean",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Multi-disciplinary impact analysis",
+    "study_profile": {
+      "spatial_scope": "Coastal Antarctica: the ocean, ice shelves, wildlife and people.",
+      "temporal_scope": "Recent record-low summers against earlier decades.",
+      "sample_design": "Collected satellite, float and ship evidence of what happens when summer sea ice is unusually low.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Iceberg counts compared with ice area.",
+        "Ship visit records."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Each 100,000 km² less summer sea ice came with about six more icebergs that year.",
+      "Ships made 773 visits in a low-ice year against 546 in a high-ice year, and operators reached new areas."
+    ],
+    "limitations": [
+      "It covers many topics briefly, and few extreme summers have been seen so far."
+    ],
+    "cite_for": [
+      "Cite for the many knock-on effects of record-low Antarctic summer ice."
+    ],
+    "do_not_overcite": [
+      "It covers many topics briefly, and few extreme summers have been seen so far."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210234/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system",
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-amplification-past-millennium-amo",
+    "doi": "10.1038/s41467-022-29523-x",
+    "citation_key": "FLArcticAmplificationPastMillenniumAmo",
+    "title": "Arctic amplification modulated by Atlantic Multidecadal Oscillation and greenhouse forcing on multidecadal to century scales",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Paleoclimate reconstruction with model analysis",
+    "study_profile": {
+      "spatial_scope": "Arctic warming relative to the Northern Hemisphere.",
+      "temporal_scope": "The past millennium.",
+      "sample_design": "Merged proxy records with climate-model output to rebuild past temperatures, then measured how strongly the Arctic amplified them.",
+      "habitats": [],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Data-assimilation temperature reconstruction.",
+        "Correlation with reconstructed sea-surface temperature."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Reconstructed Arctic amplification weakened slightly but significantly over the past millennium, by 0.04 per century.",
+      "Over the millennium its strength rose and fell with the Atlantic Multidecadal Oscillation (r = 0.56), which the authors see as an important influence."
+    ],
+    "limitations": [
+      "Early centuries rest on few records, and the link to the Atlantic is statistical."
+    ],
+    "cite_for": [
+      "Cite for how Arctic amplification has varied over centuries and its link to the Atlantic."
+    ],
+    "do_not_overcite": [
+      "Early centuries rest on few records, and the link to the Atlantic is statistical."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8987036/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-food-web-sea-ice-carbon",
+    "doi": "10.1038/s41467-023-37612-8",
+    "citation_key": "FLArcticFoodWebSeaIceCarbon",
+    "title": "Year-round utilization of sea ice-associated carbon in Arctic ecosystems",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Pan-Arctic food-web tracer study",
+    "study_profile": {
+      "spatial_scope": "Animals from seafloor invertebrates to whales across the Arctic.",
+      "temporal_scope": "Samples from all seasons over many years.",
+      "sample_design": "Traced fats made only by ice diatoms or only by open-water algae through thousands of animals.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:benthos",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:lipid-biomarker-analysis"
+      ],
+      "measured_or_derived": [
+        "Diatom lipid tracers.",
+        "Index of ice against open-water tracers."
+      ],
+      "focal_taxa": [
+        "taxon:ice-algae"
+      ],
+      "focal_processes": [
+        "process:ice-algal-primary-production"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "More than 96% of the 143 species' samples carried traces of both ice algae and open-water algae.",
+      "In 67% of the animals sampled, the ice signal was the stronger of the two, and ice food was used all year."
+    ],
+    "limitations": [
+      "The tracer shows the share of ice food against open-water food, not the amount eaten."
+    ],
+    "cite_for": [
+      "Cite for how widely and how long Arctic animals live on food made in sea ice."
+    ],
+    "do_not_overcite": [
+      "The tracer shows the share of ice food against open-water food, not the amount eaten."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081986/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-arctic-ocean-co2-annual-high-shift",
+    "doi": "10.1038/s41586-022-05205-y",
+    "citation_key": "FLArcticOceanCo2AnnualHighShift",
+    "title": "Arctic Ocean annual high in $${{\\boldsymbol{p}}}_{{{\\bf{CO}}}_{{\\bf{2}}}}$$ could shift from winter to summer",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Earth-system model projections",
+    "study_profile": {
+      "spatial_scope": "Surface water of the Arctic Ocean.",
+      "temporal_scope": "1860–2100, with a high-emission future.",
+      "sample_design": "Compared the yearly rise and fall of dissolved CO2 in climate models and separated the effects of temperature, freshwater and biology.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Average of climate models.",
+        "Hydrogen-ion change in the models."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Today CO2 pressure in Arctic surface water is lowest in summer, but with high emissions the yearly high moves to summer by 2100 as the water warms.",
+      "This change in timing alone would raise average summer acidity (hydrogen ions) by 15 ± 6%."
+    ],
+    "limitations": [
+      "Models disagree on Arctic warming and nutrients, and winter data to check them are scarce."
+    ],
+    "cite_for": [
+      "Cite for a possible flip of the season when Arctic water is most acidic."
+    ],
+    "do_not_overcite": [
+      "Models disagree on Arctic warming and nutrients, and winter data to check them are scarce."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534769/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-atlantic-water-melt-79n-ice-tongue",
+    "doi": "10.1038/s41467-024-45650-z",
+    "citation_key": "FLAtlanticWaterMelt79NIceTongue",
+    "title": "Atlantic Water warming increases melt below Northeast Greenland’s last floating ice tongue",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland",
+      "region:fram-strait"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ocean and ice-shelf cavity model",
+    "study_profile": {
+      "spatial_scope": "The floating tongue of 79° North Glacier (79NG), northeast Greenland.",
+      "temporal_scope": "1970–2021.",
+      "sample_design": "Simulated the water under the ice tongue in a global ocean model and tested how melt responds to warmer water and to more glacier runoff.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "Trend in simulated basal melt.",
+        "Runoff forcing for the glacier."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:subglacial-drainage"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Simulated melt beneath the ice tongue rose by 2.3 km³ per year each decade between 1970 and 2021.",
+      "Water flowing out from under the glacier more than doubled, from 3.3 km³ per year in the 1970s to 6.7 in the 2010s."
+    ],
+    "limitations": [
+      "The ice tongue's shape is fixed in the model, so it cannot show the ice thinning."
+    ],
+    "cite_for": [
+      "Cite for the growing ocean-driven melt of 79° North Glacier."
+    ],
+    "do_not_overcite": [
+      "The ice tongue's shape is fixed in the model, so it cannot show the ice thinning."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10879102/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-atlantification-strengthens-arctic-overturning",
+    "doi": "10.1126/sciadv.adu1794",
+    "citation_key": "FLAtlantificationStrengthensArcticOverturning",
+    "title": "Atlantification drives recent strengthening of the Arctic overturning circulation",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:fram-strait",
+      "region:barents-sea-opening",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "High-resolution ocean reanalysis",
+    "study_profile": {
+      "spatial_scope": "The Nordic Seas and Arctic Ocean, where warm Atlantic water turns into dense water.",
+      "temporal_scope": "1993–2020.",
+      "sample_design": "Tracked where dense water forms and flows in the GLORYS12 reanalysis and checked it against ocean measurements.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "measured_or_derived": [
+        "Dense-water budget in the reanalysis.",
+        "Reanalysis and observed trends."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:atlantification",
+        "process:overturning-circulation",
+        "process:dense-water-formation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Dense-water formation fell in the Nordic Seas but rose in the Arctic Ocean, so the Arctic overturning strengthened between 1993 and 2020.",
+      "The dense water has warmed by about 0.1 °C per decade since 2000."
+    ],
+    "limitations": [
+      "A reanalysis blends a model with data, and the record is under 30 years."
+    ],
+    "cite_for": [
+      "Cite for a strengthening Arctic branch of the overturning circulation while its southern part is expected to weaken."
+    ],
+    "do_not_overcite": [
+      "A reanalysis blends a model with data, and the record is under 30 years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248306/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-atmospheric-rivers-antarctic-precipitation",
+    "doi": "10.1029/2022gl100585",
+    "citation_key": "FLAtmosphericRiversAntarcticPrecipitation",
+    "title": "Contribution of Atmospheric Rivers to Antarctic Precipitation",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Reanalysis with atmospheric-river detection",
+    "study_profile": {
+      "spatial_scope": "The Antarctic Ice Sheet and ice shelves, north of 85°S.",
+      "temporal_scope": "Satellite era of the MERRA-2 reanalysis.",
+      "sample_design": "Detected atmospheric rivers in reanalysis moisture fields and counted the snow that fell during them.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:climate-reanalysis"
+      ],
+      "measured_or_derived": [
+        "Precipitation during detected atmospheric rivers.",
+        "Regional share of precipitation."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Atmospheric rivers delivered 374 ± 90 Gt per year, or 13 ± 3% of all Antarctic precipitation.",
+      "The share was highest in East Antarctica (16%), compared with 9% in West Antarctica and 10% on the Antarctic Peninsula."
+    ],
+    "limitations": [
+      "Results depend on the detection method and on reanalysis precipitation, which is little tested over Antarctica."
+    ],
+    "cite_for": [
+      "Cite for how much Antarctic snowfall arrives in atmospheric rivers and where."
+    ],
+    "do_not_overcite": [
+      "Results depend on the detection method and on reanalysis precipitation, which is little tested over Antarctica."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539845/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-barents-kara-winter-ice-atmospheric-forcing",
+    "doi": "10.1073/pnas.2120770119",
+    "citation_key": "FLBarentsKaraWinterIceAtmosphericForcing",
+    "title": "Atmospheric forcing dominates winter Barents-Kara sea ice variability on interannual to decadal time scales",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:barents-sea-opening",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Nudged model experiments with observations",
+    "study_profile": {
+      "spatial_scope": "Winter sea ice in the Barents and Kara seas.",
+      "temporal_scope": "1980–2020.",
+      "sample_design": "Forced a climate model to follow the observed winds and compared the effect on sea ice with that of ocean heat inflow.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:climate-reanalysis",
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Satellite sea-ice concentration.",
+        "Correlation analysis and wind-nudged experiments."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Winter sea-ice concentration in the Barents–Kara region fell by 6.5% per decade in 1980–2020.",
+      "Ocean heat inflow explained only 13% of year-to-year ice changes once the trend was removed; the authors conclude that a persistent high-pressure pattern was the main driver."
+    ],
+    "limitations": [
+      "The balance between air and ocean depends on the model used, and forcing the winds hides feedbacks from the ice."
+    ],
+    "cite_for": [
+      "Cite for the leading role of winds over ocean heat in Barents–Kara winter ice changes."
+    ],
+    "do_not_overcite": [
+      "The balance between air and ocean depends on the model used, and forcing the winds hides feedbacks from the ice."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9457383/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-bering-chukchi-ucyn-a-nitrogen-fixation",
+    "doi": "10.1073/pnas.1813658115",
+    "citation_key": "FLBeringChukchiUcynANitrogenFixation",
+    "title": "Symbiotic unicellular cyanobacteria fix nitrogen in the Arctic Ocean",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Arctic prokaryotes"
+    ],
+    "regions": [
+      "region:northern-bering-sea",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Single-cell nitrogen fixation measurements",
+    "study_profile": {
+      "spatial_scope": "Surface waters of the Bering, Chukchi and Beaufort seas.",
+      "temporal_scope": "September 2016.",
+      "sample_design": "Gave seawater a labelled form of nitrogen gas and measured how much single cells took up.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:nanosims",
+        "method:stable-isotope-probing"
+      ],
+      "measured_or_derived": [
+        "Single-cell isotope measurements.",
+        "Gene counts by station."
+      ],
+      "focal_taxa": [
+        "taxon:ucyn-a",
+        "taxon:diazotrophs"
+      ],
+      "focal_processes": [
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The UCYN-A symbiosis fixed about 8–13 fmol of nitrogen per cell per day in the Bering Sea and about 1 in the colder Chukchi Sea.",
+      "It was found mainly in low-salinity water from melting ice, and extends the known range of the symbiosis into the Chukchi and Beaufort seas."
+    ],
+    "limitations": [
+      "Few cells were measured, and rates varied widely between them."
+    ],
+    "cite_for": [
+      "Cite for nitrogen fixation by a warm-water symbiosis in cold Arctic seas."
+    ],
+    "do_not_overcite": [
+      "Few cells were measured, and rates varied widely between them."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310837/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "arctic-prokaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-bering-strait-flooding-history",
+    "doi": "10.1073/pnas.2206742119",
+    "citation_key": "FLBeringStraitFloodingHistory",
+    "title": "The Bering Strait was flooded 10,000 years before the Last Glacial Maximum",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Sediment-core chemistry with sea-level modelling",
+    "study_profile": {
+      "spatial_scope": "The Bering Strait, seen from three cores in the western Arctic Ocean.",
+      "temporal_scope": "The past 46,000 years.",
+      "sample_design": "Traced Pacific water in the Arctic by the nitrogen isotopes locked in tiny shells, then used sea-level models to work out how big the ice sheets were.",
+      "habitats": [
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:glacial-isostatic-modeling"
+      ],
+      "measured_or_derived": [
+        "Nitrogen isotopes in foraminifer shells.",
+        "Sea-level model for the strait."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Pacific water still reached the Arctic from at least 46,000 to about 36,000 years ago, so the land bridge formed only after that.",
+      "Sea level must then have stayed high enough to flood the strait, whose sill lies 53 m below today's sea level."
+    ],
+    "limitations": [
+      "The dates depend on age models for slowly built-up sediment."
+    ],
+    "cite_for": [
+      "Cite for when the Bering land bridge appeared and how late the great ice sheets grew."
+    ],
+    "do_not_overcite": [
+      "The dates depend on age models for slowly built-up sediment."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9910591/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ],
+      "correction": {
+        "doi": "10.1073/pnas.2300684120",
+        "published": "2023-02-06",
+        "note": [
+          "The publisher shifted one plotted axis in Fig. 3B that was slightly out of place and corrected one reference. The notice does not change the conclusions.",
+          "出版社更正了图 3B 中略有偏移的坐标轴和一条参考文献，未更改结论。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "src:fl-biomass-burning-emissions-cmip6-sea-ice",
+    "doi": "10.1126/sciadv.abo2405",
+    "citation_key": "FLBiomassBurningEmissionsCmip6SeaIce",
+    "title": "Enhanced simulated early 21st century Arctic sea ice loss due to CMIP6 biomass burning emissions",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Climate-model sensitivity experiments",
+    "study_profile": {
+      "spatial_scope": "Simulated Arctic sea ice in the CESM2 climate model.",
+      "temporal_scope": "1990–2020.",
+      "sample_design": "Ran the model with the standard wildfire emissions and with emissions smoothed to remove their sharp ups and downs since 1997.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Runs with and without smoothed fire emissions.",
+        "CESM2 ensemble comparison."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Swings in fire emissions explained more than half of the extra sea-ice loss per degree of warming between the older and newer model versions.",
+      "The authors conclude that how short-lived emissions are set in models can have unexpected effects in the Arctic."
+    ],
+    "limitations": [
+      "The effect was tested mainly in one model and may be weaker in others."
+    ],
+    "cite_for": [
+      "Cite for how the way fires are entered in models can change simulated sea ice."
+    ],
+    "do_not_overcite": [
+      "The effect was tested mainly in one model and may be weaker in others."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9328692/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-boreal-arctic-wetland-methane-2002-2021",
+    "doi": "10.1038/s41558-024-01933-3",
+    "citation_key": "FLBorealArcticWetlandMethane20022021",
+    "title": "Boreal–Arctic wetland methane emissions modulated by warming and vegetation activity",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Machine learning on field measurements",
+    "study_profile": {
+      "spatial_scope": "Wetlands of the boreal and Arctic zone.",
+      "temporal_scope": "2002–2021.",
+      "sample_design": "Trained a model on ground measurements of methane and weather, then mapped emissions and what drives them.",
+      "habitats": [
+        "habitat:peat"
+      ],
+      "methods": [
+        "method:machine-learning",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Model trained on field measurements.",
+        "Attribution within the model."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:methanogenesis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Wetlands released 20.3 ± 0.9 Tg of methane per year, more than half of it from the West Siberian and Hudson Bay lowlands.",
+      "Warming explained 52% of the rise in emissions and plant growth 41%."
+    ],
+    "limitations": [
+      "Measurement sites are few in Siberia, and the map depends on how much wetland there is."
+    ],
+    "cite_for": [
+      "Cite for wetland methane from the far north and why it is rising."
+    ],
+    "do_not_overcite": [
+      "Measurement sites are few in Siberia, and the map depends on how much wetland there is."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10927558/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-cape-darnley-polynya-frazil-ice",
+    "doi": "10.1126/sciadv.adc9174",
+    "citation_key": "FLCapeDarnleyPolynyaFrazilIce",
+    "title": "Dominant frazil ice production in the Cape Darnley polynya leading to Antarctic Bottom Water formation",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Moored instruments with satellite ice maps",
+    "study_profile": {
+      "spatial_scope": "The Cape Darnley polynya, East Antarctica, a source of Antarctic Bottom Water.",
+      "temporal_scope": "Moorings, with satellite ice production for 2003–2010 and 2013–2019.",
+      "sample_design": "Used sound echoes from moored instruments to see loose ice crystals (frazil) below the surface and linked them to wind and ice production.",
+      "habitats": [
+        "habitat:coastal-polynya"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Echo strength from moored current meters.",
+        "Frazil depth compared with wind."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:dense-water-formation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Frazil ice reached 70–80 m below the surface, and perhaps deeper.",
+      "More than 80% of deep frazil events, below 30 m, came with winds above 15 m per second."
+    ],
+    "limitations": [
+      "Echoes show where ice crystals are, not exactly how much there is."
+    ],
+    "cite_for": [
+      "Cite for how ice forms deep underwater in strong winds and makes the dense water that sinks to the deep sea."
+    ],
+    "do_not_overcite": [
+      "Echoes show where ice crystals are, not exactly how much there is."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9581479/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-central-arctic-ocean-under-ice-fauna",
+    "doi": "10.1038/s41598-023-27957-x",
+    "citation_key": "FLCentralArcticOceanUnderIceFauna",
+    "title": "Under-ice observations by trawls and multi-frequency acoustics in the Central Arctic Ocean reveals abundance and composition of pelagic fauna",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:central-arctic",
+      "region:eurasia-basin",
+      "region:gakkel-ridge"
+    ],
+    "expedition_ids": [],
+    "study_type": "Under-ice trawl and sonar survey",
+    "study_profile": {
+      "spatial_scope": "The Eurasian Basin of the central Arctic Ocean, beneath heavy ice.",
+      "temporal_scope": "Summer 2021.",
+      "sample_design": "Towed fishing and plankton trawls behind an icebreaker and recorded animals by sound at several frequencies.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Catch by wet weight.",
+        "Trawl catch rates."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Trawls brought up 15 kinds of animal, mostly comb jellies (44% by weight) and arthropods (40%); fish made up about 1%.",
+      "Catches were small everywhere, from 3 g per nautical mile over the Gakkel Ridge to 325 g in the Nansen Basin."
+    ],
+    "limitations": [
+      "Trawling behind an icebreaker is hard, and few hauls were made."
+    ],
+    "cite_for": [
+      "Cite for baseline catches under the ice before any future fishing."
+    ],
+    "do_not_overcite": [
+      "Trawling behind an icebreaker is hard, and few hauls were made."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9849409/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-central-arctic-sea-ice-microplastics",
+    "doi": "10.1038/s41598-020-61948-6",
+    "citation_key": "FLCentralArcticSeaIceMicroplastics",
+    "title": "Microplastics in sea ice and seawater beneath ice floes from the Arctic Ocean",
+    "year": 2020,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:central-arctic"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ice-core and seawater survey",
+    "study_profile": {
+      "spatial_scope": "Sea ice and the water beneath it in the central Arctic Ocean.",
+      "temporal_scope": "One expedition; not a time series.",
+      "sample_design": "Melted 25 ice cores, filtered them and identified plastic particles by infrared spectroscopy, with strict contamination checks.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Infrared identification of particles from 25 cores.",
+        "Polymer identification."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:sea-ice-melt-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sea-ice cores held 2–17 plastic particles per litre of melted ice.",
+      "Polyester was the most common type, making up 57% of particles in ice and 70% in the water below, followed by polyamide."
+    ],
+    "limitations": [
+      "Particles smaller than 0.1 mm were not counted, and results differ between methods."
+    ],
+    "cite_for": [
+      "Cite for microplastic levels and types in central Arctic sea ice."
+    ],
+    "do_not_overcite": [
+      "Particles smaller than 0.1 mm were not counted, and results differ between methods."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7081216/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-central-north-greenland-temperature-millennium",
+    "doi": "10.1038/s41586-022-05517-z",
+    "citation_key": "FLCentralNorthGreenlandTemperatureMillennium",
+    "title": "Modern temperatures in central–north Greenland warmest in past millennium",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Stacked ice-core isotope record",
+    "study_profile": {
+      "spatial_scope": "High ground in central and north Greenland.",
+      "temporal_scope": "The years 1000 to 2011.",
+      "sample_design": "Re-drilled old ice-core sites to extend their records to 2011, combined them and turned oxygen isotopes into temperature.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Stacked ice-core temperature record.",
+        "Trends in the stacked record."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The decade 2001–2011 was the warmest of the past 1,000 years, 1.7 ± 0.4 °C warmer than 1961–1990.",
+      "A slow cooling of 0.06 °C per century from 1000 to 1800 gave way to warming of 0.70 ± 0.11 °C per century."
+    ],
+    "limitations": [
+      "The conversion from isotopes to temperature is uncertain by about 40%, and the record ends in 2011."
+    ],
+    "cite_for": [
+      "Cite for how unusual recent warmth is in the Greenland interior."
+    ],
+    "do_not_overcite": [
+      "The conversion from isotopes to temperature is uncertain by about 40%, and the record ends in 2011."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9849122/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-chukchi-borderland-pelagic-benthic-coupling",
+    "doi": "10.1038/s41598-023-33854-0",
+    "citation_key": "FLChukchiBorderlandPelagicBenthicCoupling",
+    "title": "Reduced efficiency of pelagic–benthic coupling in the Arctic deep sea during lower ice cover",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:chukchi-borderland",
+      "region:canada-basin"
+    ],
+    "expedition_ids": [],
+    "study_type": "Food-web isotope comparison",
+    "study_profile": {
+      "spatial_scope": "Animals of the water and the deep seafloor in the Chukchi Borderland.",
+      "temporal_scope": "2005 and 2016.",
+      "sample_design": "Compared the carbon and nitrogen isotopes of plankton and seafloor animals in a year with more ice and one with less.",
+      "habitats": [
+        "habitat:deep-ocean",
+        "habitat:benthos",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Isotope niche overlap.",
+        "Isotope comparison between years."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:carbon-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The isotope overlap between seafloor animals and plankton fell from 57.9% in 2005 to 5.5% in 2016.",
+      "The authors suggest that the link between surface and seafloor was stronger in 2005, when ice algae may have fed more of the plankton."
+    ],
+    "limitations": [
+      "Only two years were compared, so other differences between them cannot be ruled out."
+    ],
+    "cite_for": [
+      "Cite for weaker links between surface food and the deep seafloor when ice is low."
+    ],
+    "do_not_overcite": [
+      "Only two years were compared, so other differences between them cannot be ruled out."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10130029/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-denman-scott-subglacial-discharge-retreat",
+    "doi": "10.1126/sciadv.adi9014",
+    "citation_key": "FLDenmanScottSubglacialDischargeRetreat",
+    "title": "Subglacial discharge accelerates future retreat of Denman and Scott Glaciers, East Antarctica",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Coupled ice-sheet and subglacial water models",
+    "study_profile": {
+      "spatial_scope": "Denman and Scott glaciers, East Antarctica.",
+      "temporal_scope": "Projections to 2300.",
+      "sample_design": "Added the melt caused by water flowing out from under the ice to an ice-sheet model and compared runs with and without it.",
+      "habitats": [
+        "habitat:ice-shelf-cavity",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model"
+      ],
+      "measured_or_derived": [
+        "Subglacial hydrology model.",
+        "Ice-sheet model with discharge-driven melt."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:subglacial-drainage"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Channelized water flow under the glaciers grew 2.8-fold by 2200 compared with 2017.",
+      "Under very high emissions, once the ice edge entered the deep trench in 2235 it retreated 100 km in about 20 years."
+    ],
+    "limitations": [
+      "The link between discharge and melt is a simple formula, and the seabed under the ice is poorly mapped."
+    ],
+    "cite_for": [
+      "Cite for how water beneath glaciers can speed their retreat into deep basins."
+    ],
+    "do_not_overcite": [
+      "The link between discharge and melt is a simple formula, and the seabed under the ice is poorly mapped."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610922/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-drake-passage-iron-manganese-colimitation",
+    "doi": "10.1038/s42003-022-03148-8",
+    "citation_key": "FLDrakePassageIronManganeseColimitation",
+    "title": "Iron and manganese co-limit the growth of two phytoplankton groups dominant at two locations of the Drake Passage",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Shipboard metal-addition experiments",
+    "study_profile": {
+      "spatial_scope": "Natural phytoplankton at a western and an eastern site in Drake Passage.",
+      "temporal_scope": "One cruise.",
+      "sample_design": "Added iron, manganese or both to seawater on deck and followed the growth of each group.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:iron-addition-incubation",
+        "method:trace-metal-analysis"
+      ],
+      "measured_or_derived": [
+        "On-deck metal additions.",
+        "Growth of diatoms and small cells with both metals."
+      ],
+      "focal_taxa": [
+        "taxon:diatoms",
+        "taxon:haptophytes"
+      ],
+      "focal_processes": [
+        "process:trace-metal-cycling"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "At the western site, diatoms grew faster when iron was added but not when manganese was added alone.",
+      "With iron supplied, adding manganese raised the growth of a leading diatom in the west from 0.08 to 0.11 per day; in the east, the smallest cells also did best with both metals."
+    ],
+    "limitations": [
+      "Two sites and short experiments in bottles, without deep mixing or grazing."
+    ],
+    "cite_for": [
+      "Cite for manganese as a second metal that can hold back Southern Ocean phytoplankton."
+    ],
+    "do_not_overcite": [
+      "Two sites and short experiments in bottles, without deep mixing or grazing."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8897415/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-east-antarctic-supraglacial-lakes-variability",
+    "doi": "10.1038/s41467-022-29385-3",
+    "citation_key": "FLEastAntarcticSupraglacialLakesVariability",
+    "title": "Large interannual variability in supraglacial lakes around East Antarctica",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite lake mapping",
+    "study_profile": {
+      "spatial_scope": "Lakes on the surface of ice shelves and ice around East Antarctica.",
+      "temporal_scope": "January of seven melt seasons, 2014–2020.",
+      "sample_design": "Measured lake area and volume from satellite images and compared them with weather and firn models.",
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Lake volume from satellite images.",
+        "Correlation with summer air temperature."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Total lake volume varied by up to about 72% between years, and by 200% or more on single ice shelves.",
+      "Lakes were larger in warmer summers on every ice shelf studied but one."
+    ],
+    "limitations": [
+      "Images show the peak of each season only, and cloud can hide lakes."
+    ],
+    "cite_for": [
+      "Cite for how much Antarctic surface lakes change from year to year."
+    ],
+    "do_not_overcite": [
+      "Images show the peak of each season only, and cloud can hide lakes."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971459/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-first-ice-free-day-arctic-simulations",
+    "doi": "10.1038/s41467-024-54508-3",
+    "citation_key": "FLFirstIceFreeDayArcticSimulations",
+    "title": "The first ice-free day in the Arctic Ocean could occur before 2030",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Large climate-model ensemble",
+    "study_profile": {
+      "spatial_scope": "Daily summer sea-ice area in the Arctic Ocean.",
+      "temporal_scope": "Years counted from ice conditions like those of 2023.",
+      "sample_design": "Took 366 simulations from several models and scenarios, found when each matched the ice area of 2023 and counted the years to its first ice-free day.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Time to the first ice-free day in each run.",
+        "Fast-transition storylines."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Across 366 simulations the first ice-free day came a median of 24 years after 2023-like conditions, and a mean of 29.",
+      "Nine simulations reached an ice-free day within three to six years."
+    ],
+    "limitations": [
+      "The earliest dates come from a few simulations; the authors present them as possible, not likely."
+    ],
+    "cite_for": [
+      "Cite for the range of possible dates of a first ice-free day, including unlikely early ones."
+    ],
+    "do_not_overcite": [
+      "The earliest dates come from a few simulations; the authors present them as possible, not likely."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615213/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-foehn-atmospheric-river-melt-northeast-greenland",
+    "doi": "10.1038/s41467-023-37434-8",
+    "citation_key": "FLFoehnAtmosphericRiverMeltNortheastGreenland",
+    "title": "Increasing extreme melt in northeast Greenland linked to foehn winds and atmospheric rivers",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Regional climate models with weather detection",
+    "study_profile": {
+      "spatial_scope": "The Northeast Greenland Ice Stream basin and the ice around it.",
+      "temporal_scope": "Summers of recent decades.",
+      "sample_design": "Found days with warm downslope (foehn) winds and with atmospheric rivers in two regional models and matched them with melt.",
+      "habitats": [
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:regional-climate-model",
+        "method:climate-reanalysis"
+      ],
+      "measured_or_derived": [
+        "Melt above the 99th percentile matched with foehn days.",
+        "Share of melt by weather type."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the lower part of the basin, 75–100% of the most extreme melt events happened during foehn winds.",
+      "Strong atmospheric rivers with foehn occur only 1.1% of the time but caused about 5–10% of the melt in several recent summers."
+    ],
+    "limitations": [
+      "Melt comes from models with few weather stations to test them."
+    ],
+    "cite_for": [
+      "Cite for warm downslope winds as the main cause of extreme melt in northeast Greenland."
+    ],
+    "do_not_overcite": [
+      "Melt comes from models with few weather stations to test them."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10060376/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ],
+      "correction": {
+        "doi": "10.1038/s41467-023-44592-2",
+        "published": "2024-01-03",
+        "note": [
+          "The publisher corrected one unit in the Introduction: past ice loss is about 3,900 billion tons, not 3.9 billion. The notice does not change the study's data, methods or results.",
+          "出版社更正了引言中的一个单位：以往冰损失约为 39,000 亿吨，而非 39 亿吨。勘误未更改该研究的数据、方法或结果。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "src:fl-fram-strait-ice-export-collapse-2018",
+    "doi": "10.1038/s41467-022-29470-7",
+    "citation_key": "FLFramStraitIceExportCollapse2018",
+    "title": "Unprecedented decline of Arctic sea ice outflow in 2018",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:fram-strait"
+    ],
+    "expedition_ids": [],
+    "study_type": "Moored sonar and satellite record",
+    "study_profile": {
+      "spatial_scope": "Sea ice leaving the Arctic Ocean through Fram Strait.",
+      "temporal_scope": "1990s to 2018.",
+      "sample_design": "Multiplied ice thickness from upward-looking sonars by satellite ice drift to get the volume leaving each year.",
+      "habitats": [
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:climate-reanalysis"
+      ],
+      "measured_or_derived": [
+        "Sonar thickness combined with satellite drift.",
+        "Moored sonar record since the 1990s."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:sea-ice-melt-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Only 590 km³ of ice left through Fram Strait in 2018, 60% less than the 2000–2017 average and 75% less than in the 1990s.",
+      "It was the lowest export since observations began in the 1990s."
+    ],
+    "limitations": [
+      "The sonar line has gaps in space and time, and one extreme year does not show a trend."
+    ],
+    "cite_for": [
+      "Cite for the size of the 2018 drop in Arctic sea-ice export."
+    ],
+    "do_not_overcite": [
+      "The sonar line has gaps in space and time, and one extreme year does not show a trend."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8975830/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-global-phytoplankton-nutrient-colimitation",
+    "doi": "10.1038/s41467-023-40774-0",
+    "citation_key": "FLGlobalPhytoplanktonNutrientColimitation",
+    "title": "Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Global"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [],
+    "expedition_ids": [],
+    "study_type": "Global compilation of growth experiments",
+    "study_profile": {
+      "spatial_scope": "Surface waters of all oceans, including the Southern Ocean.",
+      "temporal_scope": "An earlier published compilation, roughly doubled in size with newer experiments.",
+      "sample_design": "Gathered experiments that added nutrients to seawater and worked out which one, or which mix, limited growth.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "measured_or_derived": [
+        "Compiled addition experiments.",
+        "Compiled addition experiments."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Nitrogen alone came first in 39% of the experiments and iron in 32%, with the two together in 9%.",
+      "In 43% of the experiments more than one nutrient held back growth."
+    ],
+    "limitations": [
+      "Experiments cluster in some regions, and not all of them tested pairs of nutrients."
+    ],
+    "cite_for": [
+      "Cite for which nutrients limit phytoplankton across the world's oceans."
+    ],
+    "do_not_overcite": [
+      "Experiments cluster in some regions, and not all of them tested pairs of nutrients."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435517/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-firn-peak-refreezing",
+    "doi": "10.1038/s41467-022-34524-x",
+    "citation_key": "FLGreenlandFirnPeakRefreezing",
+    "title": "Peak refreezing in the Greenland firn layer under future warming scenarios",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Regional climate projections",
+    "study_profile": {
+      "spatial_scope": "The snow and firn layer that soaks up meltwater on the Greenland Ice Sheet.",
+      "temporal_scope": "Projections to 2100, with an outlook to 2300.",
+      "sample_design": "Simulated melt, refreezing and runoff in low- and high-emission scenarios to find when the firn stops holding more water.",
+      "habitats": [
+        "habitat:firn"
+      ],
+      "methods": [
+        "method:regional-climate-model",
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "Refreezing by sector in eight simulations.",
+        "Low and middle emission scenarios."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "With very high emissions, refreezing in the southwest peaks before 2100 in all eight runs; no other sector passes its peak by then, although the southeast comes close.",
+      "With strong or moderate emission cuts, the ice sheet as a whole does not reach peak refreezing."
+    ],
+    "limitations": [
+      "The authors call the timing an upper bound, because some processes that fill the firn are left out."
+    ],
+    "cite_for": [
+      "Cite for when parts of Greenland's firn may lose their capacity to hold meltwater."
+    ],
+    "do_not_overcite": [
+      "The authors call the timing an upper bound, because some processes that fill the firn are left out."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9652464/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-mass-trends-altimetry-2011-2020",
+    "doi": "10.1029/2021jf006505",
+    "citation_key": "FLGreenlandMassTrendsAltimetry20112020",
+    "title": "Greenland Mass Trends From Airborne and Satellite Altimetry During 2011–2020",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Combined radar and laser altimetry",
+    "study_profile": {
+      "spatial_scope": "The Greenland Ice Sheet on a 1 km grid, without its peripheral glaciers.",
+      "temporal_scope": "April 2011 to April 2020.",
+      "sample_design": "Merged CryoSat-2, ICESat-2 and NASA airborne laser data into yearly height changes, then converted them to mass.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Altimetry height change corrected and converted to mass.",
+        "One-year mass change."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The ice sheet lost 273.2 ± 17.1 Gt per year on average from April 2011 to April 2020.",
+      "Between April 2019 and April 2020 it lost 498 ± 45 Gt, raising sea level by 1.4 mm in a single year."
+    ],
+    "limitations": [
+      "Turning height into mass needs firn and bedrock corrections, which add uncertainty in the snow-covered interior."
+    ],
+    "cite_for": [
+      "Cite for yearly Greenland ice loss in the 2010s, including the record melt year 2019."
+    ],
+    "do_not_overcite": [
+      "Turning height into mass needs firn and bedrock corrections, which add uncertainty in the snow-covered interior."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9286656/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-meltwater-storage-bedrock-motion",
+    "doi": "10.1038/s41586-024-08096-3",
+    "citation_key": "FLGreenlandMeltwaterStorageBedrockMotion",
+    "title": "Vertical bedrock shifts reveal summer water storage in Greenland ice sheet",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "GPS record of bedrock motion",
+    "study_profile": {
+      "spatial_scope": "The melting margin of the Greenland Ice Sheet.",
+      "temporal_scope": "Summers of 2009–2015.",
+      "sample_design": "Used 22 GPS stations on rock to sense the weight of water held in and under the ice each summer.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "measured_or_derived": [
+        "Seasonal bedrock motion.",
+        "Runoff compared with GPS storage."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:subglacial-drainage",
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Stored water peaked in July and then drained away.",
+      "Water stayed in the ice sheet for about eight weeks on average."
+    ],
+    "limitations": [
+      "The water's weight is separated from other loads by models, and stations sit only near the coast."
+    ],
+    "cite_for": [
+      "Cite for how long meltwater stays in the ice sheet before it runs off."
+    ],
+    "do_not_overcite": [
+      "The water's weight is separated from other loads by models, and stations sit only near the coast."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11540852/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-greenland-runoff-limit-rise-firn",
+    "doi": "10.1038/s41558-022-01371-z",
+    "citation_key": "FLGreenlandRunoffLimitRiseFirn",
+    "title": "Increasing surface runoff from Greenland’s firn areas",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite mapping of surface meltwater",
+    "study_profile": {
+      "spatial_scope": "The highest places on the Greenland Ice Sheet where surface water can be seen running off.",
+      "temporal_scope": "1985–2020.",
+      "sample_design": "Mapped streams and lakes in Landsat images to find the upper limit of visible runoff each year, then compared it with two regional climate models.",
+      "habitats": [
+        "habitat:firn",
+        "habitat:ice-cap-surface"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "measured_or_derived": [
+        "Visible runoff limits from Landsat.",
+        "Area below the mapped limits."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:surface-melt"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Between 1985–1992 and 2013–2020 the runoff limit rose by 242 m on average in the west, 194 m in the north and 59 m in the northeast.",
+      "The area that sheds visible runoff grew by about 29%, or 47,400 km²."
+    ],
+    "limitations": [
+      "Only runoff visible at the surface is mapped; water moving inside the snow is missed."
+    ],
+    "cite_for": [
+      "Cite for how far runoff has spread into snow-covered parts of Greenland that used to hold meltwater."
+    ],
+    "do_not_overcite": [
+      "Only runoff visible at the surface is mapped; water moving inside the snow is missed."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7613031/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-high-end-sea-level-rise-estimate-practitioners",
+    "doi": "10.1029/2022ef002751",
+    "citation_key": "FLHighEndSeaLevelRiseEstimatePractitioners",
+    "title": "A High‐End Estimate of Sea Level Rise for Practitioners",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic",
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Expert synthesis for planners",
+    "study_profile": {
+      "spatial_scope": "Global sea level, with contributions from glaciers, Greenland, Antarctica and ocean warming.",
+      "temporal_scope": "2100 and 2300.",
+      "sample_design": "Combined the high-end estimate of each source under set warming levels, assuming the sources either move together or independently.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "measured_or_derived": [
+        "Sum of high-end component estimates.",
+        "Sum of high-end component estimates."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "If all contributions move together, the high-end rise by 2100 is 0.86 m at 2 °C of warming and 1.55 m at 5 °C.",
+      "By 2300 the high-end rise reaches 2.5 m at 2 °C and 10.4 m at 8–10 °C of warming."
+    ],
+    "limitations": [
+      "It is a judgement about the upper tail, not a probability forecast, and the 2300 values rest on poorly known ice processes."
+    ],
+    "cite_for": [
+      "Cite for a high-end sea-level figure to plan for, rather than a most likely value."
+    ],
+    "do_not_overcite": [
+      "It is a judgement about the upper tail, not a probability forecast, and the 2300 values rest on poorly known ice processes."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9787942/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-ibcao-version-5-arctic-bathymetry",
+    "doi": "10.1038/s41597-024-04278-w",
+    "citation_key": "FLIbcaoVersion5ArcticBathymetry",
+    "title": "The International Bathymetric Chart of the Arctic Ocean Version 5.0",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Gridded bathymetry data set",
+    "study_profile": {
+      "spatial_scope": "The seafloor of the Arctic Ocean.",
+      "temporal_scope": "Released in 2024, replacing version 4.0.",
+      "sample_design": "Added new soundings and a finer 100 m grid, down from 200 m in version 4.0.",
+      "habitats": [
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:multibeam-bathymetry"
+      ],
+      "measured_or_derived": [
+        "Share of grid cells with depth data.",
+        "Estimated multibeam share."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Measurements now cover 25.5% of the area, about 1.4 million km² more than before.",
+      "Modern multibeam sonar accounts for more than 20% of the mapped area."
+    ],
+    "limitations": [
+      "Three-quarters of the area is still filled in between soundings."
+    ],
+    "cite_for": [
+      "Cite as the current standard depth map of the Arctic Ocean."
+    ],
+    "do_not_overcite": [
+      "Three-quarters of the area is still filled in between soundings."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663226/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-ice-shelf-basal-crevasse-melt-freeze",
+    "doi": "10.1126/sciadv.adi7638",
+    "citation_key": "FLIceShelfBasalCrevasseMeltFreeze",
+    "title": "Direct observations of melting, freezing, and ocean circulation in an ice shelf basal crevasse",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Underwater vehicle survey beneath ice",
+    "study_profile": {
+      "spatial_scope": "A crack in the underside of an Antarctic ice shelf, close to where it starts to float.",
+      "temporal_scope": "One field survey.",
+      "sample_design": "Used an underwater vehicle to map the crack and measure water flow, heat and salt inside it.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Ocean measurements turned into melt rates.",
+        "Split between crystals in the water and direct freezing."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The crack melted at up to 0.21 ± 0.06 m per year near its base while ice formed at up to 0.18 ± 0.08 m per year on its roof.",
+      "At the roof, 63–71% of the new ice came from crystals formed in the water."
+    ],
+    "limitations": [
+      "One crack visited once, so the rates may not apply to others."
+    ],
+    "cite_for": [
+      "Cite for direct evidence of melting and freezing side by side in one ice-shelf crack."
+    ],
+    "do_not_overcite": [
+      "One crack visited once, so the rates may not apply to others."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610921/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-kongsfjorden-kelp-forest-25-years",
+    "doi": "10.1002/ece3.11606",
+    "citation_key": "FLKongsfjordenKelpForest25Years",
+    "title": "Kelp forest community structure and demography in Kongsfjorden (Svalbard) across 25 years of Arctic warming",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:svalbard",
+      "region:ny-alesund"
+    ],
+    "expedition_ids": [],
+    "study_type": "Repeated diving survey",
+    "study_profile": {
+      "spatial_scope": "Kelp forest in Kongsfjorden, Svalbard.",
+      "temporal_scope": "1996/1998, 2012–2014 and 2021.",
+      "sample_design": "Divers returned to the same spot over 25 years to record how deep kelps grow, their mass and their ages.",
+      "habitats": [
+        "habitat:fjord",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Diving survey of kelp depth.",
+        "Diving survey of kelp depth."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The deepest digitate kelps moved up from 15 m in 1996/1998 to 10 m in 2014 and 5 m in 2021.",
+      "Sugar kelp moved up by 7 m, from 16 m to 9 m, over the same time."
+    ],
+    "limitations": [
+      "One site, visited only a few times."
+    ],
+    "cite_for": [
+      "Cite for kelp moving into shallower water in a warming Arctic fjord."
+    ],
+    "do_not_overcite": [
+      "One site, visited only a few times."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199086/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-krill-abundance-environmental-drivers",
+    "doi": "10.1126/sciadv.adh4584",
+    "citation_key": "FLKrillAbundanceEnvironmentalDrivers",
+    "title": "Driving forces of Antarctic krill abundance",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:western-antarctic-peninsula"
+    ],
+    "expedition_ids": [],
+    "study_type": "Population models fitted to long-term records",
+    "study_profile": {
+      "spatial_scope": "Antarctic krill off the western Antarctic Peninsula.",
+      "temporal_scope": "27 years of yearly surveys, to 2019.",
+      "sample_design": "Tested whether crowding or the environment explains the ups and downs of krill, using population models that let losses of young vary each year.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Population models with yearly losses.",
+        "Correlation with climate indices."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "With environmental factors included, the models explained about 60–70% of the changes in young krill.",
+      "In one of the two models, losses of larvae rose with the Southern Annular Mode from October to June and fell when November and February were warmer; the other model showed similar trends."
+    ],
+    "limitations": [
+      "The links are statistical and depend on the model chosen."
+    ],
+    "cite_for": [
+      "Cite for the role of climate in swings of krill numbers."
+    ],
+    "do_not_overcite": [
+      "The links are statistical and depend on the model chosen."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10848738/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-mantle-viscosity-antarctic-sea-level-projections",
+    "doi": "10.1126/sciadv.adn1470",
+    "citation_key": "FLMantleViscosityAntarcticSeaLevelProjections",
+    "title": "The influence of realistic 3D mantle viscosity on Antarctica’s contribution to future global sea levels",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica",
+      "region:west-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Coupled ice-sheet and solid-Earth model",
+    "study_profile": {
+      "spatial_scope": "The Antarctic Ice Sheet and the ground beneath it.",
+      "temporal_scope": "Projections to 2500 under three emission scenarios.",
+      "sample_design": "Let the ground rise as ice melts, with realistic differences in mantle stiffness, and compared the result with a rigid Earth.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model",
+        "method:glacial-isostatic-modeling"
+      ],
+      "measured_or_derived": [
+        "Runs with and without solid-Earth feedback.",
+        "Runs with and without solid-Earth feedback."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "With low emissions, rising ground cut Antarctica's sea-level contribution by up to about 40%.",
+      "With very high emissions, retreat outpaced the rising ground, and water pushed out by the rebounding seabed raised sea level instead."
+    ],
+    "limitations": [
+      "Mantle properties under Antarctica are uncertain, and the extreme scenarios include a disputed cliff-collapse process."
+    ],
+    "cite_for": [
+      "Cite for how rising ground can slow or speed up Antarctic ice loss."
+    ],
+    "do_not_overcite": [
+      "Mantle properties under Antarctica are uncertain, and the extreme scenarios include a disputed cliff-collapse process."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11296330/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-north-greenland-ice-shelves-weakening",
+    "doi": "10.1038/s41467-023-42198-2",
+    "citation_key": "FLNorthGreenlandIceShelvesWeakening",
+    "title": "Rapid disintegration and weakening of ice shelves in North Greenland",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long satellite and airborne record",
+    "study_profile": {
+      "spatial_scope": "The floating ice shelves of north Greenland.",
+      "temporal_scope": "1978–2022.",
+      "sample_design": "Tracked ice-shelf size, thickness and flow and split their losses between melt and breaking off.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing",
+        "method:regional-climate-model"
+      ],
+      "measured_or_derived": [
+        "Ice-shelf mass budget.",
+        "Ice discharge across the grounding line."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "From 2001 to 2021 the shelves lost 331 ± 53 Gt to melting from below and 223 ± 56 Gt to icebergs breaking off.",
+      "Ice flowing from 79° North Glacier into the sea grew by 14% from 2000 to 2022."
+    ],
+    "limitations": [
+      "Melt is worked out from the mass budget, and early records are sparse."
+    ],
+    "cite_for": [
+      "Cite for ocean melt as the main cause of ice-shelf loss in north Greenland."
+    ],
+    "do_not_overcite": [
+      "Melt is worked out from the mass budget, and early records are sparse."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10630314/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-north-greenland-peripheral-glacier-loss-2003-2021",
+    "doi": "10.1029/2022gl098915",
+    "citation_key": "FLNorthGreenlandPeripheralGlacierLoss20032021",
+    "title": "Accelerating Ice Loss From Peripheral Glaciers in North Greenland",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite laser altimetry",
+    "study_profile": {
+      "spatial_scope": "Glaciers around the edge of Greenland that are separate from the ice sheet.",
+      "temporal_scope": "February 2003 to December 2021, in three periods.",
+      "sample_design": "Compared height changes from ICESat and ICESat-2 on a 500 m grid by region.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Regional mass change from laser altimetry.",
+        "Regional mass change from laser altimetry."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In north Greenland, loss rose from 6.7 ± 1.6 Gt per year in 2003–2009 to 11.7 ± 1.4 in 2008–2019 and 26.1 ± 1.4 in 2018–2021.",
+      "The northeast went the other way, with loss falling from 11.8 ± 2.2 to 6.4 ± 2.3 Gt per year."
+    ],
+    "limitations": [
+      "There is a gap between the two laser missions, and small glaciers are sparsely sampled."
+    ],
+    "cite_for": [
+      "Cite for the rapid rise in ice loss from north Greenland's peripheral glaciers."
+    ],
+    "do_not_overcite": [
+      "There is a gap between the two laser missions, and small glaciers are sparsely sampled."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9286807/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-northern-hemisphere-glacier-frontal-ablation",
+    "doi": "10.1038/s41467-022-33231-x",
+    "citation_key": "FLNorthernHemisphereGlacierFrontalAblation",
+    "title": "The unquantified mass loss of Northern Hemisphere marine-terminating glaciers from 2000–2020",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland",
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Glacier-by-glacier satellite inventory",
+    "study_profile": {
+      "spatial_scope": "Every Northern Hemisphere glacier that ends in the sea, apart from the Greenland Ice Sheet.",
+      "temporal_scope": "2000–2010 and 2010–2020.",
+      "sample_design": "Measured the thickness, speed and retreat of each glacier's front to find how much ice it lost to the sea.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Discharge and retreat for each glacier.",
+        "Share of loss by region."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Ice flowing into the sea made up about 80% of the loss at glacier fronts, and retreat of the fronts the rest.",
+      "Retreat mattered most in southern Arctic Canada (67% of the loss) and least in Alaska (8%)."
+    ],
+    "limitations": [
+      "Thickness is estimated for many glaciers rather than measured."
+    ],
+    "cite_for": [
+      "Cite for the ice that smaller Arctic glaciers lose directly to the sea."
+    ],
+    "do_not_overcite": [
+      "Thickness is estimated for many glaciers rather than measured."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553960/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-pacific-arctic-spring-bloom-types",
+    "doi": "10.1371/journal.pone.0261418",
+    "citation_key": "FLPacificArcticSpringBloomTypes",
+    "title": "Variability in spring phytoplankton blooms associated with ice retreat timing in the Pacific Arctic from 2003–2019",
+    "year": 2021,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:northern-bering-sea",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite bloom classification",
+    "study_profile": {
+      "spatial_scope": "The northern Bering, Chukchi and Beaufort seas.",
+      "temporal_scope": "2003–2019.",
+      "sample_design": "Sorted spring blooms by whether they started under the ice, at its edge or probably under it, and compared them with the date the ice left.",
+      "habitats": [
+        "habitat:surface-ocean",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Bloom types from satellite chlorophyll.",
+        "Trends in bloom type."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:phytoplankton-bloom-phenology"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "About 59% of blooms probably started under the ice, 25% clearly did and 17% began at the ice edge.",
+      "As the ice left earlier, under-ice blooms became less common and ice-edge blooms more common."
+    ],
+    "limitations": [
+      "Satellites cannot see under ice, so under-ice blooms are inferred from what appears afterwards."
+    ],
+    "cite_for": [
+      "Cite for how earlier ice retreat shifts blooms from under the ice to its edge."
+    ],
+    "do_not_overcite": [
+      "Satellites cannot see under ice, so under-ice blooms are inferred from what appears afterwards."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675671/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-petermann-grounding-zone-melt",
+    "doi": "10.1073/pnas.2220924120",
+    "citation_key": "FLPetermannGroundingZoneMelt",
+    "title": "Melt rates in the kilometer-size grounding zone of Petermann Glacier, Greenland, before and during a retreat",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Radar satellite time series",
+    "study_profile": {
+      "spatial_scope": "The zone where Petermann Glacier, northwest Greenland, starts to float.",
+      "temporal_scope": "2011–2021.",
+      "sample_design": "Used 302 monthly elevation maps and radar interferometry to follow the grounding line through the tides and to measure melt.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Radar interferometry through tidal cycles.",
+        "Elevation change followed with the moving ice."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The grounding line moved over 2–6 km with the tides, not the few hundred metres expected.",
+      "Melt in this zone was the fastest anywhere on the ice shelf: 60 ± 15 m per year at the centre and 80–100 m at the sides."
+    ],
+    "limitations": [
+      "Melt is worked out from changes in height and speed rather than measured in the water."
+    ],
+    "cite_for": [
+      "Cite for very high melt where a glacier first meets the sea, and for how far that line moves with the tides."
+    ],
+    "do_not_overcite": [
+      "Melt is worked out from changes in height and speed rather than measured in the water."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10193949/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-polar-night-plankton-arctic-shelves",
+    "doi": "10.3390/biology12030368",
+    "citation_key": "FLPolarNightPlanktonArcticShelves",
+    "title": "Marine Plankton during the Polar Night: Environmental Predictors of Spatial Variability",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Winter research cruise",
+    "study_profile": {
+      "spatial_scope": "Two Arctic shelf regions in the polar night.",
+      "temporal_scope": "24 November to 18 December 2021.",
+      "sample_design": "Sampled bacteria, algae and zooplankton with water chemistry at many stations and compared the two regions.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Net samples by depth.",
+        "Water chemistry in the upper layer."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Copepods dominated the zooplankton, with small kinds near the surface and larger ones mostly below 50 m.",
+      "Without light to feed algae, nitrate stayed high in the top 50 m, at 6–10 µM."
+    ],
+    "limitations": [
+      "One cruise, so it cannot separate usual winter conditions from that year's."
+    ],
+    "cite_for": [
+      "Cite for rare data on Arctic plankton in midwinter."
+    ],
+    "do_not_overcite": [
+      "One cruise, so it cannot separate usual winter conditions from that year's."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044718/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-red-snow-algae-bipolar-dispersal",
+    "doi": "10.1038/s41467-018-05521-w",
+    "citation_key": "FLRedSnowAlgaeBipolarDispersal",
+    "title": "Bipolar dispersal of red-snow algae",
+    "year": 2018,
+    "collection": "polar",
+    "poles": [
+      "Arctic",
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:greenland",
+      "region:svalbard",
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Genetic survey of red snow",
+    "study_profile": {
+      "spatial_scope": "Red snow collected in the Arctic and in Antarctica.",
+      "temporal_scope": "Samples from several seasons; not a time series.",
+      "sample_design": "Sequenced a fast-changing DNA marker from snow algae to tell which kinds live at one pole and which at both.",
+      "habitats": [
+        "habitat:polar-snowpack"
+      ],
+      "methods": [
+        "method:amplicon-sequencing"
+      ],
+      "measured_or_derived": [
+        "Groups defined from the DNA marker.",
+        "Unique sequences by region."
+      ],
+      "focal_taxa": [
+        "taxon:snow-algae"
+      ],
+      "focal_processes": [
+        "process:microbial-dispersal"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Of 22 algal groups, 15 lived at one pole only but made up just 6% of the DNA; the few groups found at both poles made up the rest.",
+      "About 55% of the individual DNA types were found in one region only."
+    ],
+    "limitations": [
+      "DNA shows that the same type lives at both poles but not how or when it travelled."
+    ],
+    "cite_for": [
+      "Cite for snow algae that travel between the poles."
+    ],
+    "do_not_overcite": [
+      "DNA shows that the same type lives at both poles but not how or when it travelled."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6079020/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-ronne-ice-shelf-last-interglacial",
+    "doi": "10.1038/s41586-024-08394-w",
+    "citation_key": "FLRonneIceShelfLastInterglacial",
+    "title": "The Ronne Ice Shelf survived the last interglacial",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:west-antarctica",
+      "region:weddell-gyre"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ice-core sea-salt and isotope record",
+    "study_profile": {
+      "spatial_scope": "Skytrain Ice Rise, next to the Ronne Ice Shelf in West Antarctica.",
+      "temporal_scope": "The last interglacial, about 125,000 years ago, compared with the Holocene.",
+      "sample_design": "Read sea salt in an ice core as a sign of how close open sea was, and water isotopes as a sign of ice height.",
+      "habitats": [
+        "habitat:ice-shelf-cavity",
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:ice-sheet-model"
+      ],
+      "measured_or_derived": [
+        "Sea-salt sodium compared with present-day snow.",
+        "Water-isotope change turned into height."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sea salt in the core never reached the roughly 400 µg per kg expected had the Ronne Ice Shelf broken up, so the authors conclude it survived.",
+      "Isotopes suggest the ice surface there was only about 60 to 150 m lower than now, depending on assumptions."
+    ],
+    "limitations": [
+      "One core at the edge of the ice shelf; it cannot say what happened in the rest of West Antarctica."
+    ],
+    "cite_for": [
+      "Cite for evidence that this large ice shelf did not vanish the last time Earth was warmer than today."
+    ],
+    "do_not_overcite": [
+      "One core at the edge of the ice shelf; it cannot say what happened in the rest of West Antarctica."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11798827/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ],
+      "correction": {
+        "doi": "10.1038/s41586-025-08806-5",
+        "published": "2025-02-24",
+        "note": [
+          "The publisher corrected the DOI of one data reference. The notice does not change the data or results.",
+          "出版社更正了一条数据引文的 DOI，未更改数据或结果。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "src:fl-scotia-sea-fin-whale-krill-consumption",
+    "doi": "10.1038/s41598-024-57378-3",
+    "citation_key": "FLScotiaSeaFinWhaleKrillConsumption",
+    "title": "Estimated summer abundance and krill consumption of fin whales throughout the Scotia Sea during the 2018/2019 summer season",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ship-based whale survey",
+    "study_profile": {
+      "spatial_scope": "The Scotia Sea and waters around the northern Antarctic Peninsula.",
+      "temporal_scope": "Summer 2018/2019.",
+      "sample_design": "Counted fin whales along transects from three krill-survey ships, estimated their number and multiplied it by published feeding rates.",
+      "habitats": [
+        "habitat:marine-water-column"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Line-transect estimate.",
+        "Whale numbers multiplied by feeding rates."
+      ],
+      "focal_taxa": [
+        "taxon:antarctic-krill"
+      ],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "An estimated 53,873 fin whales (95% range 40,233–72,138) used the survey area in summer.",
+      "They would eat roughly 8 million tonnes of krill a year, about 20 times the regional fishery catch."
+    ],
+    "limitations": [
+      "The krill figure rests on many untested assumptions, and the authors ask that it be used with care."
+    ],
+    "cite_for": [
+      "Cite for the return of fin whales to the Scotia Sea and their need for krill."
+    ],
+    "do_not_overcite": [
+      "The krill figure rests on many untested assumptions, and the authors ask that it be used with care."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10980806/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-sea-ice-decline-drives-atlantification-2010s",
+    "doi": "10.1126/sciadv.adq5235",
+    "citation_key": "FLSeaIceDeclineDrivesAtlantification2010S",
+    "title": "Recent emergence of Arctic atlantification dominated by climate warming",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:eurasia-basin"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ocean and ice model experiments",
+    "study_profile": {
+      "spatial_scope": "The Eurasian Basin of the Arctic Ocean.",
+      "temporal_scope": "Mainly the 2010s.",
+      "sample_design": "Switched single drivers such as winds and sea-ice decline on and off in a model to see which one warmed the basin.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "Runs with single drivers.",
+        "Pattern analysis of air pressure."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:atlantification"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Sea-ice decline alone caused about half of the extra heat gained by the upper 600 m of the basin in the 2010s.",
+      "The change in air pressure behind it does not match the natural back-and-forth of the Arctic Dipole."
+    ],
+    "limitations": [
+      "One model, and the drivers are not fully independent."
+    ],
+    "cite_for": [
+      "Cite for sea-ice loss as the main cause of recent Atlantification in the deep Arctic."
+    ],
+    "do_not_overcite": [
+      "One model, and the drivers are not fully independent."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11601200/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southeast-greenland-ecosystem-regime-shift",
+    "doi": "10.1111/gcb.16494",
+    "citation_key": "FLSoutheastGreenlandEcosystemRegimeShift",
+    "title": "A regime shift in the Southeast Greenland marine ecosystem",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Long-term synthesis of ice, ocean and animal records",
+    "study_profile": {
+      "spatial_scope": "The shelf and coastal sea off southeast Greenland.",
+      "temporal_scope": "Ice records from 1820 and ocean records from 1971, to 2021.",
+      "sample_design": "Put sea-ice, temperature, fish, whale and hunting records side by side and looked for a lasting change.",
+      "habitats": [
+        "habitat:marine-water-column",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:review-synthesis"
+      ],
+      "measured_or_derived": [
+        "Sea-ice index since 1820.",
+        "Ice, temperature and animal records together."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Between the old and new states, years with very heavy ice fell from 29% to none and years with very little ice rose from 18% to 95%.",
+      "The authors conclude that this shelf has entered a state not seen there for at least 200 years, as ice retreated and the nearby sea warmed by 0.8 °C between 1990 and 2010."
+    ],
+    "limitations": [
+      "The animal records are short and patchy, so the link from ice to wildlife is drawn from timing."
+    ],
+    "cite_for": [
+      "Cite for an Arctic shelf ecosystem that has already changed state."
+    ],
+    "do_not_overcite": [
+      "The animal records are short and patchy, so the link from ice to wildlife is drawn from timing."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099497/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-biogenic-carbon-pools",
+    "doi": "10.1073/pnas.2217909120",
+    "citation_key": "FLSouthernOceanBiogenicCarbonPools",
+    "title": "Biogenic carbon pool production maintains the Southern Ocean carbon sink",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Robotic float data",
+    "study_profile": {
+      "spatial_scope": "The Southern Ocean south of 35°S.",
+      "temporal_scope": "Yearly cycles measured by profiling floats.",
+      "sample_design": "Used biogeochemical floats to split newly made carbon into particles, dissolved matter and shells.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Float-based carbon budget.",
+        "Carbon pools by zone."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:biological-carbon-pump",
+        "process:carbon-export"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Making organic matter raised yearly CO2 uptake by 2.80 ± 0.28 Pg of carbon compared with a lifeless ocean, while shell formation lowered it by 0.27 ± 0.21 Pg.",
+      "In the productive season, particles made up about 85% of new carbon in the colder zones, whereas dissolved matter made up about 75% in the subtropical zone."
+    ],
+    "limitations": [
+      "Particle carbon is estimated from light sensors, which can read too high during shell-forming blooms."
+    ],
+    "cite_for": [
+      "Cite for how much marine life helps the Southern Ocean absorb CO2."
+    ],
+    "do_not_overcite": [
+      "Particle carbon is estimated from light sensors, which can read too high during shell-forming blooms."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10160987/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-old-carbon-outgassing",
+    "doi": "10.1029/2021gb007156",
+    "citation_key": "FLSouthernOceanOldCarbonOutgassing",
+    "title": "The Deep Ocean's Carbon Exhaust",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Global hydrographic data synthesis",
+    "study_profile": {
+      "spatial_scope": "The Southern Ocean surface and the deep waters that feed it.",
+      "temporal_scope": "Ship data from 1972 to 2013, with float data.",
+      "sample_design": "Calculated how much CO2 pressure deep water would have if brought to the surface and traced where the highest values come from.",
+      "habitats": [
+        "habitat:deep-ocean",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "CO2 pressure calculated from ship measurements.",
+        "Link between the deep CO2 maximum and surface fluxes."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:upwelling",
+        "process:overturning-circulation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Mid-depth water of the northern Indo-Pacific would exceed the CO2 level of today's air by more than 800 µatm if it reached the surface.",
+      "The authors conclude that a substantial amount of old, pre-industrial CO2 still moves from the deep ocean to the air through the Southern Ocean."
+    ],
+    "limitations": [
+      "The study shows where outgassing can occur rather than measuring the yearly flux."
+    ],
+    "cite_for": [
+      "Cite for evidence that old deep carbon still escapes to the air through the Southern Ocean."
+    ],
+    "do_not_overcite": [
+      "The study shows where outgassing can occur rather than measuring the yearly flux."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9540790/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-southern-ocean-surface-salinity-rise-2015",
+    "doi": "10.1073/pnas.2500440122",
+    "citation_key": "FLSouthernOceanSurfaceSalinityRise2015",
+    "title": "Rising surface salinity and declining sea ice: A new Southern Ocean state revealed by satellites",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Satellite salinity record with floats",
+    "study_profile": {
+      "spatial_scope": "The polar Southern Ocean.",
+      "temporal_scope": "2011–2023.",
+      "sample_design": "Made a new satellite map series of surface salinity and checked it against measurements in the water.",
+      "habitats": [
+        "habitat:surface-ocean",
+        "habitat:sea-ice"
+      ],
+      "methods": [
+        "method:remote-sensing"
+      ],
+      "measured_or_derived": [
+        "Satellite and in-water salinity records.",
+        "Combined satellite and float evidence."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Surface water around Antarctica turned saltier abruptly in 2015–2016 and has stayed so, with the largest change in the top 100–200 m.",
+      "Since then the upper ocean has been less layered, sea ice has reached several record lows and open-water polynyas have returned."
+    ],
+    "limitations": [
+      "Satellite salinity is least accurate in cold water near ice, and the record covers only 12 years."
+    ],
+    "cite_for": [
+      "Cite for the switch to saltier surface water around Antarctica since 2015."
+    ],
+    "do_not_overcite": [
+      "Satellite salinity is least accurate in cold water near ice, and the record covers only 12 years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12260588/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-storm-driven-co2-outgassing-subpolar-southern-ocean",
+    "doi": "10.1038/s41467-021-27780-w",
+    "citation_key": "FLStormDrivenCo2OutgassingSubpolarSouthernOcean",
+    "title": "Storms drive outgassing of CO2 in the subpolar Southern Ocean",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:southern-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Autonomous vehicles at sea",
+    "study_profile": {
+      "spatial_scope": "The Atlantic part of the subpolar Southern Ocean, near 54°S, 0°E.",
+      "temporal_scope": "A two-month deployment.",
+      "sample_design": "A surface robot measured CO2 and wind while an underwater glider measured mixing, showing how passing storms change the exchange of CO2.",
+      "habitats": [
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:in-situ-monitoring",
+        "method:ocean-biogeochemical-model"
+      ],
+      "measured_or_derived": [
+        "Air–sea CO2 flux with and without the two events.",
+        "Glider turbulence measurements and a mixed-layer model."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:upwelling"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Two storm events of CO2 release halved the average uptake over the record, from 0.12 to 0.06 mol of carbon per square metre per year.",
+      "Storms stir carbon-rich water up into the surface layer, which the authors link to short bursts of CO2 release."
+    ],
+    "limitations": [
+      "One site in one season; the wider estimate relies on a simple model."
+    ],
+    "cite_for": [
+      "Cite for how single storms can offset ocean carbon uptake."
+    ],
+    "do_not_overcite": [
+      "One site in one season; the wider estimate relies on a simple model."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8748750/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-subglacial-water-pressure-antarctic-projections",
+    "doi": "10.1038/s41467-025-58375-4",
+    "citation_key": "FLSubglacialWaterPressureAntarcticProjections",
+    "title": "Subglacial water amplifies Antarctic contributions to sea-level rise",
+    "year": 2025,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ice-sheet model comparison of basal water",
+    "study_profile": {
+      "spatial_scope": "The Antarctic Ice Sheet under very high emissions.",
+      "temporal_scope": "Projections to 2300.",
+      "sample_design": "Changed only how water pressure under the ice is represented and compared the ice loss it caused.",
+      "habitats": [
+        "habitat:glacial-ice"
+      ],
+      "methods": [
+        "method:ice-sheet-model"
+      ],
+      "measured_or_derived": [
+        "Same model with different water-pressure schemes.",
+        "Runs with different water pressure near the coast."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:subglacial-drainage",
+        "process:relative-sea-level-change"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "With high emissions, Antarctica added between about 0.18 m and 2 m to sea level by 2300, depending on how water pressure under the ice was represented.",
+      "How easily the ice slides near the grounding line is poorly known, yet it can greatly change long-term projections."
+    ],
+    "limitations": [
+      "One ice-sheet model under one scenario, and real water pressure under the ice is almost never measured."
+    ],
+    "cite_for": [
+      "Cite for water under the ice as a major unknown in Antarctic sea-level projections."
+    ],
+    "do_not_overcite": [
+      "One ice-sheet model under one scenario, and real water pressure under the ice is almost never measured."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11976955/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-subsea-permafrost-carbon-stock",
+    "doi": "10.1038/s41598-023-36471-z",
+    "citation_key": "FLSubseaPermafrostCarbonStock",
+    "title": "Subsea permafrost organic carbon stocks are large and of dominantly low reactivity",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:siberian-shelves",
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Carbon and permafrost model",
+    "study_profile": {
+      "spatial_scope": "Frozen sediment beneath the Arctic shelf seas.",
+      "temporal_scope": "The past 450,000 years.",
+      "sample_design": "Built up shelf sediment over four ice ages in a model and followed how fast its carbon broke down when frozen and thawed.",
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:marine-sediment"
+      ],
+      "methods": [
+        "method:reactive-transport-model"
+      ],
+      "measured_or_derived": [
+        "Carbon model over four glacial cycles.",
+        "Runs with and without permafrost."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Subsea sediments hold an estimated 2,822 Pg of organic carbon (range 1,518–4,982 Pg).",
+      "Freezing preserved only about 3% more carbon, because most of it breaks down slowly either way."
+    ],
+    "limitations": [
+      "The model has few cores to check it, and the total spans a wide range."
+    ],
+    "cite_for": [
+      "Cite for how much carbon lies in subsea permafrost and how slowly it breaks down."
+    ],
+    "do_not_overcite": [
+      "The model has few cores to check it, and the total spans a wide range."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256719/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-svalbard-zooplankton-polar-night-migration",
+    "doi": "10.1098/rsbl.2008.0484",
+    "citation_key": "FLSvalbardZooplanktonPolarNightMigration",
+    "title": "Diel vertical migration of Arctic zooplankton during the polar night",
+    "year": 2009,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes"
+    ],
+    "regions": [
+      "region:svalbard"
+    ],
+    "expedition_ids": [],
+    "study_type": "Moored acoustic record",
+    "study_profile": {
+      "spatial_scope": "Zooplankton in Kongsfjorden and Rijpfjorden, Svalbard, at 79° and 80°N.",
+      "temporal_scope": "Through the dark Arctic winter.",
+      "sample_design": "Used upward-looking sound instruments to follow animals moving up and down each day.",
+      "habitats": [
+        "habitat:fjord",
+        "habitat:marine-water-column"
+      ],
+      "methods": [
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Daily rhythm in acoustic echoes.",
+        "Interpretation of the winter migration."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:biological-carbon-pump"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "At both sites zooplankton migrated daily through most of the winter, even when no change in light could be measured.",
+      "The authors expect this activity to carry more carbon down as winter sea ice shrinks."
+    ],
+    "limitations": [
+      "Sound does not show which species moved."
+    ],
+    "cite_for": [
+      "Cite for animals keeping a daily rhythm in the polar night."
+    ],
+    "do_not_overcite": [
+      "Sound does not show which species moved."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2657746/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-totten-trough-warm-water-on-shelf",
+    "doi": "10.1038/s41467-023-39764-z",
+    "citation_key": "FLTottenTroughWarmWaterOnShelf",
+    "title": "On-shelf circulation of warm water toward the Totten Ice Shelf in East Antarctica",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Antarctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:east-antarctica"
+    ],
+    "expedition_ids": [],
+    "study_type": "Ship and airborne survey with ocean model",
+    "study_profile": {
+      "spatial_scope": "The continental shelf in front of the Totten Ice Shelf.",
+      "temporal_scope": "Observations including 2018 and 2019–2020.",
+      "sample_design": "Made a new depth map of the shelf from ship and airborne data, then measured temperature, salinity and currents in the troughs.",
+      "habitats": [
+        "habitat:ice-shelf-cavity"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:hydrodynamic-modeling"
+      ],
+      "measured_or_derived": [
+        "New compilation of depth data.",
+        "Ship temperature profiles."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:coastal-water-exchange"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A trough up to 1,100 m deep and 20 km wide runs at least 40 km out from the ice front.",
+      "In March 2018 warm deep water in the trough was more than 2.7 °C above the freezing point at the depth of the ice front."
+    ],
+    "limitations": [
+      "Surveys were made in a few summers, and water temperature varied strongly between years."
+    ],
+    "cite_for": [
+      "Cite for the route that warm water takes to the Totten Ice Shelf."
+    ],
+    "do_not_overcite": [
+      "Surveys were made in a few summers, and water temperature varied strongly between years."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435550/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-tundra-drying-limits-thaw-acceleration",
+    "doi": "10.1073/pnas.2212171120",
+    "citation_key": "FLTundraDryingLimitsThawAcceleration",
+    "title": "Drying of tundra landscapes will limit subsidence-induced acceleration of permafrost thaw",
+    "year": 2023,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:utqiagvik"
+    ],
+    "expedition_ids": [],
+    "study_type": "Detailed permafrost and water model",
+    "study_profile": {
+      "spatial_scope": "Polygon tundra near Utqiaġvik, Alaska.",
+      "temporal_scope": "Projections to 2100 under very high emissions.",
+      "sample_design": "Used new measurements of ground ice in a model that lets the ground sink as ice melts and moves water across the land.",
+      "habitats": [
+        "habitat:permafrost",
+        "habitat:active-layer-soil"
+      ],
+      "methods": [],
+      "measured_or_derived": [
+        "Runs with and without subsidence.",
+        "Runs with low, median and high ground ice."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "By 2100 the ground thaws to 1.8 m each summer when sinking is included, against 1.6 m when it is not.",
+      "The ground sinks by 39–87 cm by 2100, depending on how much ice it holds."
+    ],
+    "limitations": [
+      "One site, and sudden events such as slumps are not included."
+    ],
+    "cite_for": [
+      "Cite for why ground sinking may not speed up thaw as much as feared."
+    ],
+    "do_not_overcite": [
+      "One site, and sudden events such as slumps are not included."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9974406/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-weaker-sea-ice-raises-arctic-ocean-stress",
+    "doi": "10.1038/s41467-024-50874-0",
+    "citation_key": "FLWeakerSeaIceRaisesArcticOceanStress",
+    "title": "Future sea ice weakening amplifies wind-driven trends in surface stress and Arctic Ocean spin-up",
+    "year": 2024,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:arctic-ocean"
+    ],
+    "expedition_ids": [],
+    "study_type": "Multi-model climate projections",
+    "study_profile": {
+      "spatial_scope": "The surface of the Arctic Ocean and its ice cover.",
+      "temporal_scope": "Trends for 2015–2060, with the full century shown.",
+      "sample_design": "Compared projected winds with the stress that reaches the ocean through the ice in CMIP6 models, by season.",
+      "habitats": [
+        "habitat:sea-ice",
+        "habitat:surface-ocean"
+      ],
+      "methods": [
+        "method:coupled-climate-model"
+      ],
+      "measured_or_derived": [
+        "CMIP6 multi-model trends.",
+        "CMIP6 multi-model mean."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In 2020–2060, winter stress on the ocean surface grows by 5.1% per decade, although winter winds strengthen by only 1.2% per decade.",
+      "Average September ice concentration falls from 37% early in the century to 2% at its end, and March concentration from 91% to 48%."
+    ],
+    "limitations": [
+      "Models treat the drag between ice, air and water differently, and the trend levels off late in the century."
+    ],
+    "cite_for": [
+      "Cite for why Arctic waters may speed up faster than the winds that drive them."
+    ],
+    "do_not_overcite": [
+      "Models treat the drag between ice, air and water differently, and the trend levels off late in the century."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11319342/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-young-sound-fjord-metabolism-meltwater",
+    "doi": "10.1073/pnas.2207024119",
+    "citation_key": "FLYoungSoundFjordMetabolismMeltwater",
+    "title": "Glacial meltwater determines the balance between autotrophic and heterotrophic processes in a Greenland fjord",
+    "year": 2022,
+    "collection": "polar",
+    "poles": [
+      "Arctic"
+    ],
+    "domains": [
+      "Polar eukaryotes",
+      "Polar Earth system"
+    ],
+    "regions": [
+      "region:greenland"
+    ],
+    "expedition_ids": [],
+    "study_type": "Field measurements along a fjord",
+    "study_profile": {
+      "spatial_scope": "Young Sound, northeast Greenland, from the glacier rivers to the sea.",
+      "temporal_scope": "Mooring from August 2011 to August 2012, with summer sampling.",
+      "sample_design": "Measured how much oxygen the plankton made and used along the fjord, with nutrients, light and runoff.",
+      "habitats": [
+        "habitat:fjord"
+      ],
+      "methods": [
+        "method:primary-production-assay",
+        "method:in-situ-monitoring"
+      ],
+      "measured_or_derived": [
+        "Oxygen production and use in water samples.",
+        "Chlorophyll by cell size."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:organic-matter-degradation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "About 50 km from the head of the fjord plankton used more oxygen than they made, but some 20 km farther out they were net producers.",
+      "Small cells under 10 µm dominated the inner 40 km, and large cells over 50 µm the mouth of the fjord."
+    ],
+    "limitations": [
+      "One fjord in few seasons; fjords fed by glaciers that reach the sea behave differently."
+    ],
+    "cite_for": [
+      "Cite for how muddy glacier runoff turns part of a fjord from taking up to giving off CO2."
+    ],
+    "do_not_overcite": [
+      "One fjord in few seasons; fjords fed by glaciers that reach the sea behave differently."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-24",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907075/",
+      "review_packet": "config/field_reviewed_2026-12-24_release_228_ice_ocean_ecology.json",
+      "verified_fields": [
+        "polar-eukaryotes",
+        "polar-earth-system"
+      ]
+    }
   }
 ]
