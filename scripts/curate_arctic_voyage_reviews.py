@@ -19,6 +19,7 @@ from citation_utils import bibliographic_date_parts
 from export_cold_seep_references import one, reference
 from update_global_cold_seep_candidates import load, publication, in_window
 from update_zh_translations import source_payload, claim_payload, concept_payload, digest
+from evidence_tiers import stamp_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -215,6 +216,7 @@ def materialize(packets, context, refresh_owned=False):
         if correction:
             reviews[-1]['publication_status_check']['verified_correction'] = correction
     metadata['generated_at'] = context['as_of']
+    stamp_sources(sources, {item['doi'].lower(): item for item in load('sources.json', [])})
     for name, value in [('sources', sources), ('claims', claims), ('concepts', concepts), ('metadata', metadata), ('i18n.zh-CN', translations)]:
         write(DATA / (name + '.json'), value)
     if global_metadata_changed:

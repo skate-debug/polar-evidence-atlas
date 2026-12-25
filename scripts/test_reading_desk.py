@@ -272,7 +272,8 @@ def run(browser, url, captures=None):
     page.locator("#startFullText").click()
     assert page.locator("#statReviewed").inner_text() in page.locator("#sourceCount").inner_text()
     assert page.locator("#fullTextFilter").get_attribute("aria-pressed") == "true"
-    assert page.locator("#sourceList .review-note").count() == 0
+    assert page.locator("#sourceList .review-note-abstract_only").count() == 0
+    assert page.locator("#sourceList .review-note-full_text").count() > 0
     page.locator("[data-more-papers]").click()
     assert page.locator("[data-source-id]").count() > 48
     for i in range(3):

@@ -13,6 +13,7 @@ from curate_cold_seep_reviews import HABITATS
 from update_zh_translations import claim_payload, source_payload, concept_payload, digest
 from update_global_cold_seep_candidates import load, export_inventory
 from update_cold_seep_candidates import write_json
+from evidence_tiers import stamp_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -185,6 +186,7 @@ def main():
         old_reviews.setdefault(item["doi"], {"doi": item["doi"], "candidate_id": item["id"], "status": "awaiting_source_review", "access_level": "unreviewed",
             "metadata_status": "verified" if item["doi"] in checked else "unresolved", "support_status": "unresolved", "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
             "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。", "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."})
+    stamp_sources(sources, {item["doi"].lower(): item for item in load("sources.json", [])})
     for name, value in (("sources", sources), ("claims", claims), ("concepts", concepts), ("i18n.zh-CN", translations), ("metadata", metadata), ("global_cold_seep_candidates", inventory)):
         write_json(DATA / (name + ".json"), value)
     write_json(DATA / "global_cold_seep_reviews.json", {"schema_version": "1.0", "updated_at": args.review_date or CHECKED, "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.", "reviews": sorted(old_reviews.values(), key=lambda item: item["doi"])})

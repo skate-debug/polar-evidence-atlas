@@ -532,16 +532,34 @@ input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 2px 
 .desk-modes button[aria-pressed=true] { color: var(--text); background: var(--surface-3); }
 .desk-modes button:hover, .text-button:hover { color: var(--arctic); }
 .mode-count { font-variant-numeric: tabular-nums; color: var(--earth); }
-.desk-sort { display: inline-flex; align-items: center; gap: 6px; font-size: .875rem; color: var(--muted); white-space: nowrap; }
-.desk-sort select { max-width: 12rem; }
+.desk-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 100%; min-width: 0; }
+.desk-tools .text-button { white-space: normal; }
+.desk-sort { display: inline-flex; align-items: center; gap: 6px; font-size: .875rem; color: var(--muted); white-space: nowrap; max-width: 100%; }
+.desk-sort select { max-width: min(12rem, 100%); }
 .stage-grid { display: block; min-width: 0; }
 .detail, .comparison-panel { position: static; max-height: none; min-width: 0; overflow: hidden; }
 .detail-body { padding: 0; max-width: none; }
 .paper-heading, .desk-legend, .comparison-empty { padding: clamp(20px,3vw,44px); }
 .comparison-empty p { margin-bottom: 0; color: var(--muted); max-width: 55ch; }
 .paper-nav { justify-content: space-between; }
-/* Most curated papers were read in full, so only the exceptions are marked. */
 .review-note { color: var(--warning); font: italic .86rem/1.4 var(--sans); }
+.review-note-full_text { color: var(--muted); font-style: normal; }
+.tier-filter { display: grid; gap: 6px; margin-top: 10px; font: .86rem/1.4 var(--sans); color: var(--muted); }
+.tier-banner { margin: 12px 0 0; padding: 10px 12px; border-inline-start: 3px solid var(--border-strong); background: var(--surface-2); font: .92rem/1.45 var(--sans); }
+.tier-banner-abstract_only, .tier-banner-limited { border-inline-start-color: var(--warning); }
+.claim-jump { margin: 8px 0 0; font: .88rem/1.45 var(--sans); color: var(--muted); }
+.claim-jump .link-button { margin-inline-end: 8px; }
+.claim-jump-unavailable { color: var(--warning); }
+.related-claims, .related-empty { margin-top: 8px; font: .88rem/1.45 var(--sans); }
+.related-claims ul, .related-claim-list { margin: 6px 0 0; padding-inline-start: 1.1em; }
+.related-claim-list li { margin: 0 0 14px; }
+.timeline-controls { margin: 0 0 16px; }
+.timeline-controls label { display: grid; gap: 6px; max-width: 36rem; font: .9rem/1.4 var(--sans); }
+.timeline-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.timeline-list button { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 4px 12px; width: 100%; padding: 8px 0; border: 0; background: none; text-align: start; color: inherit; }
+.timeline-bar { display: block; height: 10px; background: var(--arctic); align-self: center; }
+.timeline-counts { grid-column: 2; color: var(--muted); font: .86rem/1.4 var(--sans); }
+.timeline-panel, .related-panel { padding: clamp(20px,3vw,44px); }
 .paper-heading { border-block-end: 1px solid var(--border); }
 .paper-heading h2 { font-size: clamp(1.6rem,2.6vw,2.65rem); max-width: 40ch; margin-block: 20px 12px; }
 .paper-nav .text-button { padding-inline-start: 0; color: var(--arctic); }

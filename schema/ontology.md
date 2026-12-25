@@ -57,6 +57,16 @@ Predicates are verbs in lower snake case. Their inverse is not automatically ass
 
 `locator` should be specific enough to retrieve the evidence: abstract, named Results/Methods section, figure, table, supplementary item, or page.
 
+## Evidence tiers and open access
+
+Review depth and open-access status are stored separately.
+
+- `curation.access_level` records what was actually inspected: full-text extracts, an abstract, a bibliographic record, or another limited scope. It is not an open-access flag.
+- `curation.evidence_tier` is the reader-facing label derived from that review depth: `full_text`, `abstract_only`, or `limited`. Full-text records keep located claims. Abstract-only records keep abstract findings and must not present those findings as located full-text claims. Limited records are bibliographic-only, opening-only, or lack a recorded `access_level`.
+- `open_access.status` is `gold`, `hybrid`, `green`, `diamond`, `bronze`, `closed`, or `unknown`. Bronze papers are free to read without an open license. If a bronze or closed paper was actually reviewed in full text, it stays in the full-text tier. Unconfirmed status is `unknown`.
+
+Open-access papers are eligible for full-text claim extraction. Subscription or otherwise non-open-access papers may be included from the abstract and the findings stated there, tagged `abstract_only`.
+
 ## Citation safety
 
 Each source profile contains:

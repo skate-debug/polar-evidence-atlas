@@ -258,6 +258,7 @@ kbd { border-radius: 3px; background: var(--surface-2); box-shadow: none; font: 
 .paper-nav { gap: 12px; }
 .paper-access { color: var(--muted); font: .85rem/1.45 var(--sans); }
 .review-note { color: var(--warning); }
+.review-note-full_text { color: var(--muted); }
 .paper-nav .text-button { padding: 0; color: var(--muted); text-decoration: none; }
 .paper-nav .text-button::before { content: "← "; }
 .paper-nav .text-button:hover { color: var(--text); }
@@ -395,7 +396,7 @@ kbd { border-radius: 3px; background: var(--surface-2); box-shadow: none; font: 
   .globe-stage { aspect-ratio: 1.35; }
   .globe-readout { align-items: start; }
   .globe-tabs { gap: 0 14px; }
-  .desk-modes, .index-choices { gap: 0 18px; }
+  .desk-modes, .index-choices { gap: 0 18px; flex-wrap: wrap; }
   .desk-modes button { flex: none; padding-inline: 0; }
   .project-grid { gap: 6px; }
   .release-paper { padding-inline-end: 0; }

@@ -8,6 +8,7 @@ import re
 from datetime import date
 from pathlib import Path
 from citation_utils import bibliographic_date_parts
+from evidence_tiers import stamp_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -118,6 +119,7 @@ def main():
     args = parser.parse_args()
     specs = read(ROOT / "config" / "cold_seep_seed.json")
     sources = read(DATA / "sources.json")
+    previous_sources = {item["doi"].lower(): item for item in sources}
     claims = read(DATA / "claims.json")
     concepts = read(DATA / "concepts.json")
     metadata = read(DATA / "metadata.json", read(DATA / "public" / "metadata.json", {"records": {}}))
@@ -183,6 +185,7 @@ def main():
                 "predicate": spec.get("predicate", "associated_with"), "object": spec["object"], "statement": spec["finding"], "scope": spec["space"],
                 "evidence_type": spec["claim_type"], "evidence_basis": spec["design"], "locator": spec["locator"],
                 "confidence": "moderate", "confidence_note": spec["limit"]})
+    stamp_sources(sources, previous_sources)
     write(DATA / "sources.json", sources)
     write(DATA / "claims.json", claims)
     write(DATA / "concepts.json", concepts)
