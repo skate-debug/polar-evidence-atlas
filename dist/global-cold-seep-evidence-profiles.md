@@ -2670,6 +2670,42 @@ OpenAlex 摘要：1300 m 与 1900 m 的特化动物群及与 Loki's Castle 共�
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.dsr.2025.104594) · `src:gcs-vestnesa-svyatogor-fauna` · Regional comparison / 区域比较
 
+## Flourishing chemosynthetic life at the greatest depths of hadal trenches
+
+深渊海沟最大深度处繁盛的化能合成生命
+
+Peng, X., Du, M., Gebruk, A., Liu, S., Gao, Z., Glud, R. N., Zhou, P., Wang, R., Rowden, A. A., Kamenev, G. M., Maiorova, A. S., Papineau, D., Chen, S., Gao, J., Liu, H., He, Y., Alalykina, I. L., Dolmatov, I. Y., Zhang, H., … Adrianov, A. V. (2025). Flourishing chemosynthetic life at the greatest depths of hadal trenches. *Nature, 645*(8081), 679–685. https://doi.org/10.1038/s41586-025-09317-z
+
+**Study scope / 研究范围**: Cold-seep communities in the Kuril-Kamchatka Trench, the Kamchatka-Aleutian Transition and the western Aleutian Trench, from 5,662 m to 9,533 m.
+
+千岛—堪察加海沟、堪察加—阿留申过渡带与西阿留申海沟的冷泉群落，水深 5,662—9,533 米。
+
+**Design / 研究设计**: Mapped seep communities by submersible, measured methane isotopes and pore-water profiles, and compared community composition among trench sectors.
+
+用载人潜水器填图冷泉群落，测定甲烷同位素与孔隙水剖面，并比较不同海沟区段的群落组成。
+
+**Finding / 发现**: A dense chemosynthetic community dominated by frenulate siboglinids was observed at 9,533 m in the Kuril-Kamchatka Trench, the deepest seep site reported in the study. Methane made up 100% of hydrocarbons in seep head gases and sediments, with δ13C from −78.1‰ to −95.7‰, indicating a microbial carbonate-reduction origin. Headspace methane reached 118,882 ppm.
+
+在千岛—堪察加海沟 9,533 米处观察到以须腕动物为主的密集化能合成群落，这是该研究报道的最深冷泉站点。 冷泉顶空气与沉积物中甲烷占烃类的 100%，δ13C 为 −78.1‰ 至 −95.7‰，指示微生物碳酸盐还原来源。顶空甲烷达到 118,882 ppm。
+
+**Citation limits / 引用边界**: Community densities are visual counts from dives. Hydrate occurrence is inferred from methane concentration and stability modelling, not from recovered hydrate.
+
+群落密度是潜次中的目视计数。水合物的存在是根据甲烷浓度与稳定性模拟推断的，并非采获的水合物。
+
+**Discussion use / 讨论用途**: Cite for widespread hadal cold-seep communities and microbial methane in Kuril-Kamchatka and Aleutian trench sediments.
+
+可引用于千岛—堪察加与阿留申海沟沉积物中广泛分布的深渊冷泉群落与微生物甲烷。
+
+Sampling time / 采样时间：Dives were conducted from 8 July to 17 August 2024 from R/V Tansuoyihao with the Fendouzhe submersible. 潜次于 2024 年 7 月 8 日至 8 月 17 日由探索一号船与奋斗者号载人潜水器完成。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: discovery of hadal seep communities, Figures 1 and 2a.
+
+结果：深渊冷泉群落的发现，图 1 与图 2a。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12443634/) · `src:fl-hadal-trench-cold-seep-communities` · Regional comparison / 区域比较
+
 ## Global Distribution Patterns of Dark Matter Fungi in Cold Seep: A Metagenomic Meta-Analysis
 
 全球冷泉真菌的宏基因组地理分布比较
@@ -2703,6 +2739,42 @@ Evidence locator / 证据位置：Methods 2.1 Data Collection; Discussion 4.3 Li
 方法 2.1 数据收集；讨论 4.3 研究局限；摘要。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41440703) · `src:gcs-global-fungal-biogeography` · Regional comparison / 区域比较
+
+## Identification of key steps in the evolution of anaerobic methanotrophy in Candidatus Methanovorans (ANME-3) archaea
+
+厌氧甲烷氧化古菌 Methanovorans（ANME-3）演化中的关键步骤
+
+Woods, P. H., Speth, D. R., Laso-Pérez, R., Utter, D. R., Ruff, S. E., & Orphan, V. J. (2025). Identification of key steps in the evolution of anaerobic methanotrophy in *Candidatus* methanovorans (ANME-3) archaea. *Science Advances, 11*(25), Article eadq5232. https://doi.org/10.1126/sciadv.adq5232
+
+**Study scope / 研究范围**: Twenty-one Methanovorans genomes from at least seven locations, including Haakon Mosby Mud Volcano, the Scotian Basin and Jaco Scar. Jaco Scar is described as a hydrothermal seep on the Costa Rica margin.
+
+来自至少七个地点的 21 个 Methanovorans 基因组，包括哈康莫斯比泥火山、斯科舍盆地与哈科斯卡。哈科斯卡被描述为哥斯达黎加陆缘的热液泉。
+
+**Design / 研究设计**: Compared ANI, phylogeny, methylamine-pathway remnants, MCR sequences and nitrogenase genes across Methanovorans and related methanogens and ANME-2.
+
+比较 Methanovorans 及相关产甲烷菌和 ANME-2 的 ANI、系统发育、甲胺途径残余、MCR 序列与固氮酶基因。
+
+**Finding / 发现**: The 21 Methanovorans genomes have median completeness of 88.56% and represent 11 species at ANI values of 80.3–99.9%. Seven of the 21 Methanovorans genomes retained relicts of methylamine metabolism or pyrrolysine biosynthesis, and TAG stop-codon usage in Methanovorans was about 17%, similar to taxa that do not use pyrrolysine.
+
+21 个 Methanovorans 基因组的完整度中位数为 88.56%，在 ANI 为 80.3—99.9% 时代表 11 个物种。 21 个 Methanovorans 基因组中有 7 个保留甲胺代谢或吡咯赖氨酸生物合成的残余，且 Methanovorans 的 TAG 终止密码子使用率约为 17%，接近不使用吡咯赖氨酸的类群。
+
+**Citation limits / 引用边界**: Most conclusions are comparative-genomic inferences. One source site, Jaco Scar, is a hydrothermal seep, so the genome set is not exclusively from cold seeps.
+
+多数结论是比较基因组推断。其中一个来源站点哈科斯卡是热液泉，因此该基因组集并不全部来自冷泉。
+
+**Discussion use / 讨论用途**: Cite for genomic evidence that Methanovorans lost methylamine methanogenesis while retaining ANME-like methane-oxidation features.
+
+可引用于 Methanovorans 失去甲胺产甲烷能力、同时保留类似 ANME 的甲烷氧化特征的基因组证据。
+
+Sampling time / 采样时间：The genome set combines published MAGs with new assemblies. New Jaco Scar carbonates were collected on 18 October 2018. The paper was issued on 20 June 2025. 基因组集结合了已发表的 MAG 与新组装。新的哈科斯卡碳酸盐于 2018 年 10 月 18 日采集。论文发布于 2025 年 6 月 20 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: reference set of Methanovorans MAGs, Figure 1.
+
+结果：Methanovorans MAG 参考集，图 1。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12180501/) · `src:fl-anme3-methanovorans-evolution` · Mechanistic precedent / 机制先例
 
 ## In Situ Metabolic Rates of Alkane‐Degrading Sulphate‐Reducing Bacteria in Hydrocarbon Seep Sediments Revealed by Combining CARD ‐ FISH , NanoSIMS , and Mathematical Modelling
 
@@ -5010,6 +5082,42 @@ Evidence locator / 证据位置：Abstract.
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195934/) · `src:fl-santa-monica-sediment-free-anme-enrichment` · Mechanistic precedent / 机制先例
 
+## Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site
+
+培养与生物地球化学分析揭示生物成因天然气水合物站点深部沉积物中的产甲烷作用
+
+Katayama, T., Yoshioka, H., Kaneko, M., Amo, M., Fujii, T., Takahashi, H. A., Yoshida, S., & Sakata, S. (2022). Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site. *The ISME Journal, 16*(5), 1464–1472. https://doi.org/10.1038/s41396-021-01175-7
+
+**Study scope / 研究范围**: Boreholes AT1-GT1 and AT1-C at Daini Atsumi Knoll, 33°56′N, 137°19′E, in the eastern Nankai Trough, at about 997–999 m water depth.
+
+东南海海槽第二渥美海丘钻孔 AT1-GT1 与 AT1-C（33°56′N，137°19′E），水深约 997—999 米。
+
+**Design / 研究设计**: Measured methane isotopes and 14C methanogenesis potentials, sequenced archaeal 16S genes, and isolated methanogens from enrichment cultures.
+
+测定甲烷同位素与 14C 产甲烷潜力，测序古菌 16S 基因，并从富集培养中分离产甲烷菌。
+
+**Finding / 发现**: Potential hydrogenotrophic methanogenesis was detected in 21 of 30 sediment samples from near the surface to the BSR, with rates of 0.31–170 pmol cm−3 d−1. Methane δ13C in the studied sediments ranged from −82.4 to −61.1‰ and was on average 73‰ lighter than DIC, which the authors interpret as dominantly hydrogenotrophic methanogenesis.
+
+从表层附近到似海底反射层的 30 个沉积物样品中，有 21 个检出潜在氢营养产甲烷作用，速率为 0.31—170 pmol cm−3 d−1。 所研究沉积物中甲烷 δ13C 为 −82.4‰ 至 −61.1‰，平均比溶解无机碳轻 73‰；作者将其解释为以氢营养产甲烷作用为主。
+
+**Citation limits / 引用边界**: The radiotracer rates are potential activities in slurries. Contamination tracers could not be used during coring, and the paper notes that risk.
+
+放射性示踪速率是泥浆中的潜在活性。取芯时无法使用污染示踪剂，论文指出了这一风险。
+
+**Discussion use / 讨论用途**: Cite for hydrogenotrophic methanogenesis potentials and cultured methanogens in Nankai hydrate-bearing sediments.
+
+可引用于南海海槽含水合物沉积物中的氢营养产甲烷潜力与培养产甲烷菌。
+
+Sampling time / 采样时间：Cores span sediment from near the surface to the concentrated hydrate zone at 271–330 mbsf. Enrichments were incubated for up to about two years. 岩芯覆盖近表层至海底以下 271—330 米的水合物富集带。富集培养最长约两年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: potential methanogenic activity rates, Figure 1b.
+
+结果：潜在产甲烷活性速率，图 1b。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038717/) · `src:fl-nankai-atsumi-hydrate-methanogen-cultures` · Regional comparison / 区域比较
+
 ## Deposit-feeding of Nonionellina labradorica (foraminifera) from an Arctic methane seep site and possible association with a methanotroph
 
 北极冷泉有孔虫 Nonionellina labradorica 的沉积取食与甲烷氧化菌联系检验
@@ -5297,6 +5405,42 @@ Evidence locator / 证据位置：Results: dynamic changes in AOM activity.
 结果：厌氧甲烷氧化活性的动态变化。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8941925/) · `src:fl-simulated-cadiz-cold-seep-eruption-aom` · Mechanistic precedent / 机制先例
+
+## Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens
+
+厌氧甲烷氧化古菌与产甲烷菌对无定形碳的生物形成
+
+Allen, K. D., Wegener, G., Matthew Sublett, D., Bodnar, R. J., Feng, X., Wendt, J., & White, R. H. (2021). Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens. *Science Advances, 7*(44), Article eabg9739. https://doi.org/10.1126/sciadv.abg9739
+
+**Study scope / 研究范围**: The AOM20 enrichment came from cold seeps at the Nile deep-sea fan and was dominated by ANME-2a/c and Seep-SRB. A second enrichment came from Guaymas Basin hydrothermal vents.
+
+AOM20 富集培养来自尼罗深海扇冷泉，以 ANME-2a/c 与冷泉硫酸盐还原菌为主。另一富集培养来自瓜伊马斯盆地热液喷口。
+
+**Design / 研究设计**: Isolated black particles from AOM biomass, characterized them by Raman, XPS and SEM/EDS, and traced carbon sources with 13C-methane and 13C-DIC.
+
+从甲烷厌氧氧化生物量中分离黑色颗粒，用拉曼、X 射线光电子能谱与扫描电镜/能谱表征，并用 13C 甲烷与 13C 溶解无机碳追踪碳源。
+
+**Finding / 发现**: ANME-2a/c and Seep-SRB consortia enriched from Nile deep-sea fan cold seeps produced black amorphous carbon; about 3.2% of dried ANME-2 biomass was recovered as a black pellet. In 20-day labeling incubations, 5% of the amorphous carbon formed from dissolved inorganic carbon and 1.2% formed from methane.
+
+从尼罗深海扇冷泉富集的 ANME-2a/c 与冷泉硫酸盐还原菌联合体产生了黑色无定形碳；干燥 ANME-2 生物量中约 3.2% 被回收为黑色沉淀。 在 20 天标记培养中，无定形碳有 5% 来自溶解无机碳，1.2% 来自甲烷。
+
+**Citation limits / 引用边界**: The carbon was observed in laboratory enrichments, not quantified in undisturbed seep sediment. The Guaymas enrichment is hydrothermal, not a cold seep.
+
+这些碳是在实验室富集培养中观察到的，并未在未扰动冷泉沉积物中定量。瓜伊马斯富集培养来自热液环境，不是冷泉。
+
+**Discussion use / 讨论用途**: Cite for amorphous carbon produced by ANME-2 consortia enriched from Nile deep-sea fan cold seeps.
+
+可引用于尼罗深海扇冷泉富集的 ANME-2 联合体产生的无定形碳。
+
+Sampling time / 采样时间：The paper reports laboratory enrichments derived from seep and vent samples. It was issued in 2021. 论文报告来自冷泉与热液样品的实验室富集培养。论文发布于 2021 年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: quantitative assessment of amorphous carbon in AOM cultures.
+
+结果：甲烷厌氧氧化培养中无定形碳的定量评估。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8550235/) · `src:fl-nile-fan-anme-amorphous-carbon` · Mechanistic precedent / 机制先例
 
 ## Biomarker and Isotopic Composition of Seep Carbonates Record Environmental Conditions in Two Arctic Methane Seeps
 
@@ -5971,6 +6115,42 @@ Evidence locator / 证据位置：Results.
 结果。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7029078/) · `src:fl-vestnesa-frenulate-siboglinids` · Regional comparison / 区域比较
+
+## Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere
+
+南半球天然气水合物分解与当代海洋变暖相关
+
+Ketzer, M., Praeg, D., Rodrigues, L. F., Augustin, A., Pivel, M. A. G., Rahmati-Abkenar, M., Miller, D. J., Viana, A. R., & Cupertino, J. A. (2020). Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere. *Nature Communications, 11*(1), Article 3788. https://doi.org/10.1038/s41467-020-17289-z
+
+**Study scope / 研究范围**: The upper-slope pockmark field on the Rio Grande Cone, southern Brazilian margin, in water depths of 520–660 m, immediately downslope of a BSR outcrop at 515–520 m.
+
+巴西南缘里奥格兰德锥上陆坡麻坑区，水深 520—660 米，紧邻 515—520 米处出露的似海底反射层下坡一侧。
+
+**Design / 研究设计**: Mapped the BSR and flares, sampled bubbles, hydrate and pore water, and compared advective flare fluxes with diffusive methane fluxes from sulfate profiles.
+
+绘制似海底反射层与羽流，采集气泡、水合物与孔隙水，并将羽流的平流通量与由硫酸盐剖面得到的甲烷扩散通量比较。
+
+**Finding / 发现**: Advective methane flux in the flares was 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1. The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m.
+
+羽流中的甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。 麻坑区与羽流位于 515—520 米似海底反射层出露处的下坡，而现今温度把天然气水合物稳定域上限界于 550—585 米。
+
+**Citation limits / 引用边界**: The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations.
+
+与当代海洋变暖的联系是基于水团变暖与现今水合物稳定域深度的解释，不是水合物损失的直接时间序列。气泡通量来自短时遥控潜水器观察。
+
+**Discussion use / 讨论用途**: Cite for large advective methane fluxes at the Rio Grande Cone hydrate feather edge and for the mismatch with present-day hydrate stability.
+
+可引用于里奥格兰德锥水合物稳定域边缘的巨大甲烷平流通量，及其与现今水合物稳定性的不一致。
+
+Sampling time / 采样时间：The CONEGAS project ran from 2010 to 2019. Historical temperature records indicate warming of Antarctic Intermediate Water since at least the 1970s. CONEGAS 项目时间为 2010—2019 年。历史温度记录显示南极中层水至少自 1970 年代起变暖。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: advective versus diffusive gas fluxes.
+
+结果：平流与扩散气体通量。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC7391661/) · `src:fl-rio-grande-cone-hydrate-feather-edge-seepage` · Regional comparison / 区域比较
 
 ## Genomic and enzymatic evidence of acetogenesis by anaerobic methanotrophic archaea
 
@@ -7006,6 +7186,42 @@ Evidence locator / 证据位置：Results, Sampling and Sediment and pore water 
 
 [Inspected source / 核查来源](https://www.nature.com/articles/s41467-017-02550-9) · `src:gcs-svalbard-isostatic-hydrate` · Regional comparison / 区域比较
 
+## Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation
+
+冰川沉积脉冲触发冰后期天然气水合物分解
+
+Karstens, J., Haflidason, H., Becker, L. W. M., Berndt, C., Rüpke, L., Planke, S., Liebetrau, V., Schmidt, M., & Mienert, J. (2018). Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation. *Nature Communications, 9*(1), Article 635. https://doi.org/10.1038/s41467-018-03043-z
+
+**Study scope / 研究范围**: The Nyegga pockmark field on the southern Vøring Plateau, northern sidewall of the Storegga Slide, Norwegian margin.
+
+挪威陆缘斯托雷加滑坡北侧壁、南沃林高原的尼耶加麻坑区。
+
+**Design / 研究设计**: Reconstructed sedimentation from seismic reflections and cores, modelled hydrate stability, and compared the model with dated seep fauna and carbonates.
+
+根据地震反射与岩芯重建沉积过程，模拟水合物稳定性，并与定年的冷泉动物群和碳酸盐对照。
+
+**Finding / 发现**: In the combined simulation, sedimentation alone would have shoaled the hydrate stability zone by about 47 m, and all factors together produced a net dissociation of about 40 m between 30,000 and 15,000 years BP. The modelled maximum of gas-hydrate dissociation at about 17,800 years BP coincides with radiocarbon ages of seep fauna and carbonates that mark enhanced seepage at Nyegga.
+
+在综合模拟中，仅沉积作用就会使水合物稳定域变浅约 47 米；所有因素合计在距今 30,000—15,000 年间造成约 40 米的净分解。 模拟的天然气水合物分解峰值约在距今 17,800 年，与标志尼耶加增强渗漏的冷泉动物群和碳酸盐放射性碳年龄吻合。
+
+**Citation limits / 引用边界**: The 40 m dissociation thickness and the 26–212 Mt seepage potential are model results for part of the hydrate province. The paper states that methane release to the water column is likely but not directly measured.
+
+40 米分解厚度与 26—212 Mt 渗漏潜力是对该水合物区一部分的模拟结果。论文说明甲烷进入水柱是可能的，但未被直接测量。
+
+**Discussion use / 讨论用途**: Cite for post-glacial hydrate dissociation at Nyegga linked to rapid glacigenic sedimentation rather than to bottom-water warming alone.
+
+可引用于尼耶加冰后期水合物分解与快速冰川沉积的联系，而非仅归因于底层水变暖。
+
+Sampling time / 采样时间：The simulations cover 30,000–15,000 years BP. Enhanced seepage indicators and the modelled dissociation maximum cluster around 17,800 years BP. 模拟覆盖距今 30,000—15,000 年。增强渗漏指标与模拟分解峰值集中在距今约 17,800 年。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: modelling the dynamic changes of the hydrate stability zone, Figure 4.
+
+结果：水合物稳定域动态变化模拟，图 4。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809418/) · `src:fl-nyegga-glacigenic-hydrate-dissociation` · Regional comparison / 区域比较
+
 ## Methane cold seeps as biological oases in the high‐Arctic deep sea
 
 高北极深海甲烷冷泉作为底栖生物绿洲
@@ -7183,6 +7399,42 @@ Evidence locator / 证据位置：Results: CO2 flux and net global warming poten
 结果：二氧化碳通量与净全球增温潜势。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5448205/) · `src:fl-svalbard-shallow-seep-co2-uptake` · Regional comparison / 区域比较
+
+## Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge
+
+基因组缩减与微生物—宿主相互作用驱动一种冷泉海绵硫氧化细菌的适应
+
+Tian, R.-M., Zhang, W., Cai, L., Wong, Y.-H., Ding, W., & Qian, P.-Y. (2017). Genome reduction and microbe-host interactions drive adaptation of a sulfur-oxidizing bacterium associated with a cold seep sponge. *mSystems, 2*(2), Article e00184-16. https://doi.org/10.1128/msystems.00184-16
+
+**Study scope / 研究范围**: A Suberites sponge collected at Thuwal Seep II in the central Red Sea at 850 m.
+
+在红海中部图瓦尔二号冷泉、水深 850 米采集的一株 Suberites 海绵。
+
+**Design / 研究设计**: Sequenced sponge metagenomes, binned a dominant sulfur-oxidizing gammaproteobacterium, and compared its genome with clam symbionts and free-living sulfur oxidizers.
+
+测序海绵宏基因组，分箱优势硫氧化 γ-变形菌，并将其基因组与蛤类共生体及自由生活硫氧化菌比较。
+
+**Finding / 发现**: The dominant sponge-associated sulfur oxidizer, called Gsub, was recovered as a 1,371,853 bp genome in 14 contigs and shares 94.5% 16S identity with the clam symbiont Candidatus Ruthia magnifica. The Gsub genome contains the reverse dissimilatory sulfate-reduction pathway, the SOX sulfur-oxidation system and the Calvin-Benson cycle, and it lacks flagellar and chemotaxis genes.
+
+海绵相关优势硫氧化菌 Gsub 被组装为 14 个重叠群、1,371,853 bp 的基因组，与蛤类共生体 Candidatus Ruthia magnifica 的 16S 一致性为 94.5%。 Gsub 基因组含有反向异化硫酸盐还原途径、SOX 硫氧化系统与卡尔文循环，并缺少鞭毛与趋化基因。
+
+**Citation limits / 引用边界**: The genome is a metagenomic bin from one sponge. Pathway presence is genomic potential, not a measured sulfide-oxidation rate.
+
+该基因组是一只海绵的宏基因组箱。途径存在是基因组潜力，不是实测硫氧化速率。
+
+**Discussion use / 讨论用途**: Cite for a reduced sulfur-oxidizer genome associated with a Red Sea seep sponge.
+
+可引用于与红海冷泉海绵相关的缩减硫氧化菌基因组。
+
+Sampling time / 采样时间：The sponge was collected in May 2013 during a KAUST cruise. The paper was issued on 21 April 2017. 海绵于 2013 年 5 月在阿卜杜拉国王科技大学航次采集。论文发布于 2017 年 4 月 21 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: metagenome information and genome binning; phylogenetic placement.
+
+结果：宏基因组信息与基因组分箱；系统发育位置。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5361782/) · `src:fl-red-sea-seep-sponge-symbiont-genome` · Regional comparison / 区域比较
 
 ## Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor
 
@@ -7492,6 +7744,42 @@ Evidence locator / 证据位置：Abstract: design and principal findings.
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/27762306) · `src:gcs-cadiz-bacteria-protist-communities` · Regional comparison / 区域比较
 
+## Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures
+
+甲烷冷泉碳酸盐的团簇同位素信号与形成温度不平衡
+
+Loyd, S. J., Sample, J., Tripati, R. E., Defliese, W. F., Brooks, K., Hovland, M., Torres, M., Marlow, J., Hancock, L. G., Martin, R., Lyons, T., & Tripati, A. E. (2016). Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures. *Nature Communications, 7*(1), Article 12274. https://doi.org/10.1038/ncomms12274
+
+**Study scope / 研究范围**: Modern carbonates from Hydrate Ridge, offshore Costa Rica, the Eel River Basin and the Norwegian Sea, plus ancient seep carbonates from several North American formations.
+
+来自水合物脊、哥斯达黎加近海、鳗鱼河盆地和挪威海的现代碳酸盐，以及若干北美地层中的古代冷泉碳酸盐。
+
+**Design / 研究设计**: Microdrilled micritic and fibrous carbonate, measured Δ47, δ13C and δ18O, and compared apparent temperatures with measured bottom-water temperatures.
+
+微钻泥晶与纤维状碳酸盐，测定 Δ47、δ13C 与 δ18O，并将表观温度与实测底层水温比较。
+
+**Finding / 发现**: Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea, lower than equilibrium values expected for 1–5 °C water. The Δ47 offset is on the order of 0.1‰ below equilibrium and translates to apparent carbonate formation temperatures up to 52 °C warmer than ambient bottom water.
+
+现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰，低于 1—5 °C 水体的预期平衡值。 Δ47 偏离平衡值约 0.1‰，换算后的碳酸盐表观形成温度可比周围底层水高出最多 52 °C。
+
+**Citation limits / 引用边界**: The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures.
+
+该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。
+
+**Discussion use / 讨论用途**: Cite for disequilibrium clumped-isotope temperatures in modern seep carbonates, which can appear up to about 50 °C warmer than ambient water.
+
+可引用于现代冷泉碳酸盐团簇同位素温度的不平衡，其表观温度可比周围水体高出最多约 50 °C。
+
+Sampling time / 采样时间：Modern samples are recently forming seep carbonates. Bottom-water temperatures at the modern sites are about 0–5 °C. The paper was published on 22 July 2016. 现代样品为近期形成的冷泉碳酸盐。现代站点底层水温约 0—5 °C。论文发表于 2016 年 7 月 22 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: modern cold seep carbonates, Figure 5 and Tables 1–2.
+
+结果：现代冷泉碳酸盐，图 5 与表 1—2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4961868/) · `src:fl-seep-carbonate-clumped-isotope-disequilibrium` · Regional comparison / 区域比较
+
 ## Global dispersion and local diversification of the methane seep microbiome
 
 甲烷冷泉微生物组的全球扩散与局地多样化
@@ -7595,6 +7883,78 @@ Evidence locator / 证据位置：Nature publisher abstract: replacement of cold
 《自然》出版方摘要：西斯瓦尔巴冷而富甲烷氧化菌的水体在数天内被替换。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/ngeo2420) · `src:gcs-svalbard-methanotroph-switch` · Regional comparison / 区域比较
+
+## Diverse sulfate-reducing bacteria of the Desulfosarcina/Desulfococcus clade are the key alkane degraders at marine seeps
+
+Desulfosarcina/Desulfococcus 分支的多样硫酸盐还原菌是海洋冷泉的关键烷烃降解者
+
+Kleindienst, S., Herbst, F.-A., Stagars, M., von Netzer, F., von Bergen, M., Seifert, J., Peplies, J., Amann, R., Musat, F., Lueders, T., & Knittel, K. (2014). Diverse sulfate-reducing bacteria of the *Desulfosarcina/Desulfococcus* clade are the key alkane degraders at marine seeps. *The ISME Journal, 8*(10), 2029–2044. https://doi.org/10.1038/ismej.2014.51
+
+**Study scope / 研究范围**: Sediments from Amon mud volcano on the Nile deep-sea fan, a gas seep at 1,122 m, and hydrocarbon-rich sediments from Guaymas Basin.
+
+尼罗深海扇阿蒙泥火山沉积物，水深 1,122 米的气体冷泉，以及瓜伊马斯盆地富烃沉积物。
+
+**Design / 研究设计**: Incubated anoxic sediments with 13C-labeled butane or dodecane under sulfate-reducing conditions and identified labeled taxa by DNA-, RNA- and protein-SIP.
+
+在硫酸盐还原条件下用 13C 标记丁烷或十二烷培养缺氧沉积物，并用 DNA、RNA 与蛋白质稳定同位素探针鉴定被标记类群。
+
+**Finding / 发现**: Amon mud-volcano sediments incubated with butane consumed nearly all of the butane by day 29, producing 6 mM sulfide and 15% 13C-DIC. DNA- and rRNA-SIP identified four specialized Desulfobacteraceae clades within Desulfosarcina/Desulfococcus that were active in short- and long-chain alkane oxidation.
+
+用丁烷培养的阿蒙泥火山沉积物在第 29 天几乎耗尽丁烷，产生 6 mM 硫化物和 15% 的 13C 溶解无机碳。 DNA 与 rRNA 稳定同位素探针鉴定出 Desulfosarcina/Desulfococcus 内四个特化的 Desulfobacteraceae 分支，它们活跃于短链与长链烷烃氧化。
+
+**Citation limits / 引用边界**: Guaymas Basin samples are petroleum-rich hydrothermal sediments, not a cold seep. SIP incubations identify active degraders in slurries, not in situ rates.
+
+瓜伊马斯盆地样品是富石油热液沉积物，不是冷泉。稳定同位素探针培养识别的是泥浆中的活跃降解者，不是原位速率。
+
+**Discussion use / 讨论用途**: Cite for Desulfosarcina/Desulfococcus alkane degraders in Amon mud-volcano seep sediments. Crossref citations: 222.
+
+可引用于阿蒙泥火山冷泉沉积物中的 Desulfosarcina/Desulfococcus 烷烃降解菌。Crossref 引用 222 次。
+
+Sampling time / 采样时间：Sediments were collected in 2009 on cruises MSM13-3 and AT15-56. Incubations lasted up to 309 days. 沉积物于 2009 年 MSM13-3 与 AT15-56 航次采集。培养最长持续 309 天。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: alkane-dependent microbial activity, Figure 2.
+
+结果：依赖烷烃的微生物活性，图 2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4184016/) · `src:fl-amon-guaymas-dss-alkane-degraders` · Regional comparison / 区域比较
+
+## Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps
+
+铁氧化物促进冷泉中硫酸盐驱动的甲烷厌氧氧化
+
+Sivan, O., Antler, G., Turchyn, A. V., Marlow, J. J., & Orphan, V. J. (2014). Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps. *Proceedings of the National Academy of Sciences, 111*(40). https://doi.org/10.1073/pnas.1412269111
+
+**Study scope / 研究范围**: Methane-seep sediments from Hydrate Ridge South on the Cascadia margin.
+
+卡斯卡迪亚陆缘南水合物脊的甲烷冷泉沉积物。
+
+**Design / 研究设计**: Incubated seep slurries with 13C-labeled methane or glucose, with and without 12.5 mM hematite, and tracked sulfate, DIC and sulfate isotopes.
+
+用 13C 标记甲烷或葡萄糖培养冷泉泥浆，加或不加 12.5 mM 赤铁矿，并追踪硫酸盐、溶解无机碳与硫酸盐同位素。
+
+**Finding / 发现**: Adding hematite to Hydrate Ridge seep slurries increased δ13C of dissolved inorganic carbon above the methane-only treatment, and mass balance indicated that all labeled methane was converted to labeled DIC. Hematite addition lowered sulfur and oxygen isotope fractionation in sulfate by about 50%, while the δ18OSO4 versus δ34SSO4 slope stayed at 0.50.
+
+向水合物脊冷泉泥浆加入赤铁矿后，溶解无机碳的 δ13C 高于仅加甲烷的处理；质量平衡表明全部标记甲烷转化为标记溶解无机碳。 加入赤铁矿使硫酸盐的硫、氧同位素分馏降低约 50%，而 δ18OSO4 对 δ34SSO4 的斜率仍为 0.50。
+
+**Citation limits / 引用边界**: These are slurry incubations, not in situ rates. The paper infers indirect iron stimulation of sulfate-driven AOM rather than direct iron-driven AOM.
+
+这些是泥浆培养，不是原位速率。论文推断的是铁间接促进硫酸盐驱动的甲烷厌氧氧化，而非直接的铁驱动甲烷厌氧氧化。
+
+**Discussion use / 讨论用途**: Cite for hematite stimulation of sulfate-driven AOM in Hydrate Ridge seep sediments. Crossref citations: 135.
+
+可引用于赤铁矿促进水合物脊冷泉沉积物中硫酸盐驱动的甲烷厌氧氧化。Crossref 引用 135 次。
+
+Sampling time / 采样时间：Microcosm incubations ran for about 6 months. The paper was published in 2014. 微宇宙培养持续约 6 个月。论文发表于 2014 年。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: isotope measurements for DIC and sulfate, Figure 2.
+
+结果：溶解无机碳与硫酸盐的同位素测定，图 2。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4209987/) · `src:fl-hydrate-ridge-iron-oxides-stimulate-aom` · Regional comparison / 区域比较
 
 ## Temporal Constraints on Hydrate-Controlled Methane Seepage off Svalbard
 
@@ -7769,6 +8129,42 @@ Evidence locator / 证据位置：Publisher abstract: plume counts, depth range,
 出版方摘要：羽流数量、水深范围与甲烷组成。
 
 [Inspected source / 核查来源](https://doi.org/10.1029/2009gl039191) · `src:gcs-west-spitsbergen-methane-plumes` · Regional comparison / 区域比较
+
+## Ocean methane hydrates as a slow tipping point in the global carbon cycle
+
+海洋甲烷水合物是全球碳循环中的缓慢临界点
+
+Archer, D., Buffett, B., & Brovkin, V. (2009). Ocean methane hydrates as a slow tipping point in the global carbon cycle. *Proceedings of the National Academy of Sciences, 106*(49), 20596–20601. https://doi.org/10.1073/pnas.0800885105
+
+**Study scope / 研究范围**: A global model of stratigraphic methane hydrate and bubble inventories in ocean sediments, used as hydrate context for seep and hydrate systems.
+
+海洋沉积物中层状甲烷水合物与气泡储量的全球模式，用作冷泉与水合物系统的水合物背景。
+
+**Design / 研究设计**: Coupled a one-dimensional hydrate column model to global bathymetry and the CLIMBER climate model under fossil-fuel CO2 scenarios.
+
+将一维水合物柱模式与全球水深及 CLIMBER 气候模式耦合，并施加化石燃料二氧化碳情景。
+
+**Finding / 发现**: The bathymetric model estimates the present ocean methane-hydrate inventory at about 1,700 Pg of carbon, within a reported range of about 1,600–2,000 Pg C. In the CLIMBER simulations, hydrate methane was released over several thousand years, and the authors conclude that a large release on a human timescale of the coming century has no identified mechanism.
+
+水深模式估计现今海洋甲烷水合物储量约为 1,700 Pg 碳，报告范围为约 1,600—2,000 Pg 碳。 在 CLIMBER 模拟中，水合物甲烷在数千年内释放；作者认为，在未来一个世纪的人类时间尺度上大量释放尚无已知机制。
+
+**Citation limits / 引用边界**: This is a global model, not a seep observation. The authors state that the results are a progress report and that structural hydrate deposits were neglected.
+
+这是全球模式，不是冷泉观测。作者说明结果是进展报告，并且忽略了构造型水合物矿藏。
+
+**Discussion use / 讨论用途**: Cite for a modeled ocean hydrate inventory of about 1,600–2,000 Pg C and for millennial-scale hydrate release. Crossref citations: 340.
+
+可引用于约 1,600—2,000 Pg C 的模式海洋水合物储量，以及千年尺度的水合物释放。Crossref 引用 340 次。
+
+Sampling time / 采样时间：The model uses present-day ocean temperature and oxygen fields and climate simulations over millennia. The paper was published in 2008. 该模式使用现今海洋温度与氧气场，以及千年尺度气候模拟。论文发表于 2008 年。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Abstract and Results: global inventory, Figures 1 and 3.
+
+摘要与结果：全球储量，图 1 与图 3。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/) · `src:fl-ocean-hydrates-slow-tipping-point` · Mechanistic precedent / 机制先例
 
 ## Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic Cold Seep (Haakon Mosby Mud Volcano, Barents Sea)
 
@@ -8081,6 +8477,42 @@ Evidence locator / 证据位置：Crossref abstract: FISH-SIMS activity of ANME-
 Crossref 摘要：ANME-1 与 ANME-2 的 FISH-SIMS 活性，包括单种类 ANME-1。
 
 [Inspected source / 核查来源](https://doi.org/10.1073/pnas.072210299) · `src:gcs-anme-fish-sims` · Mechanistic precedent / 机制先例
+
+## Bacteria and Archaea Physically Associated with Gulf of Mexico Gas Hydrates
+
+与墨西哥湾天然气水合物物理相关的细菌与古菌
+
+Lanoil, B. D., Sassen, R., La Duc, M. T., Sweet, S. T., & Nealson, K. H. (2001). *Bacteria* and *Archaea* physically associated with Gulf of Mexico gas hydrates. *Applied and Environmental Microbiology, 67*(11), 5143–5153. https://doi.org/10.1128/aem.67.11.5143-5153.2001
+
+**Study scope / 研究范围**: Gas hydrate and associated sediments from the northern Gulf of Mexico continental slope, at water depths of about 540–2,000 m.
+
+墨西哥湾北部大陆坡的天然气水合物及相关沉积物，水深约 540—2,000 米。
+
+**Design / 研究设计**: Counted DAPI-stained cells in hydrate and sediment, measured hydrate-gas isotopes, and sequenced bacterial and archaeal SSU rRNA clones from hydrate sample AT425.
+
+计数水合物与沉积物中的 DAPI 染色细胞，测定水合物气体同位素，并对水合物样品 AT425 的细菌与古菌 SSU rRNA 克隆测序。
+
+**Finding / 发现**: DAPI counts averaged about 1.0 × 10^6 cells ml−1 in Gulf of Mexico gas hydrate and 1.5 × 10^9 cells g−1 in hydrate-associated sediments. Archaeal clones from sediment-free hydrate AT425 included ANME-1 and ANME-2 sequences, groups previously associated with anaerobic methane oxidation.
+
+墨西哥湾天然气水合物中 DAPI 计数平均约 1.0 × 10^6 个细胞/毫升，水合物相关沉积物中约 1.5 × 10^9 个细胞/克。 无沉积物附着的水合物 AT425 的古菌克隆包含 ANME-1 与 ANME-2 序列，这些类群先前与甲烷厌氧氧化相关。
+
+**Citation limits / 引用边界**: Clone libraries show presence, not activity. Cell counts are minima because hydrocarbons caused high fluorescence background.
+
+克隆文库显示的是存在而非活性。由于烃类造成高荧光背景，细胞计数是最低估计。
+
+**Discussion use / 讨论用途**: Cite for microbes physically associated with Gulf of Mexico gas hydrates, including ANME-1 and ANME-2. Crossref citations: 213.
+
+可引用于与墨西哥湾天然气水合物物理相关的微生物，包括 ANME-1 与 ANME-2。Crossref 引用 213 次。
+
+Sampling time / 采样时间：Samples were collected on research cruises from 1998 to 2000. The paper was published in November 2001. 样品于 1998—2000 年研究航次采集。论文发表于 2001 年 11 月。
+
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Abstract and Results: direct microscopic counts, Table 3.
+
+摘要与结果：直接显微计数，表 3。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/) · `src:fl-gulf-mexico-hydrate-associated-microbes` · Regional comparison / 区域比较
 
 ## Comparative Analysis of Methane-Oxidizing Archaea and Sulfate-Reducing Bacteria in Anoxic Marine Sediments
 

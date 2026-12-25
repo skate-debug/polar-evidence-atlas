@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "policy": "International discussion comparisons; sources shared with other collections are reused by DOI, never duplicated.",
   "reviews": [
     {
@@ -2566,6 +2566,34 @@
       "comparison_role": "regional_comparison"
     },
     {
+      "doi": "10.1038/ismej.2014.51",
+      "candidate_id": "global-seep-candidate:10-1038-ismej-2014-51",
+      "source_id": "src:fl-amon-guaymas-dss-alkane-degraders",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4184016/",
+      "locator": "Results: alkane-dependent microbial activity, Figure 2.",
+      "reason": "Cite for Desulfosarcina/Desulfococcus alkane degraders in Amon mud-volcano seep sediments. Crossref citations: 222.",
+      "reason_zh": "可引用于阿蒙泥火山冷泉沉积物中的 Desulfosarcina/Desulfococcus 烷烃降解菌。Crossref 引用 222 次。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "sulfur",
+        "methane"
+      ],
+      "sites": [
+        "mediterranean",
+        "comparative"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1038/nature05227",
       "candidate_id": "global-seep-candidate:10-1038-nature05227",
       "source_id": "src:gcs-haakon-mosby-methane-sink",
@@ -2592,6 +2620,32 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1038/ncomms12274",
+      "candidate_id": "global-seep-candidate:10-1038-ncomms12274",
+      "source_id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961868/",
+      "locator": "Results: modern cold seep carbonates, Figure 5 and Tables 1–2.",
+      "reason": "Cite for disequilibrium clumped-isotope temperatures in modern seep carbonates, which can appear up to about 50 °C warmer than ambient water.",
+      "reason_zh": "可引用于现代冷泉碳酸盐团簇同位素温度的不平衡，其表观温度可比周围水体高出最多约 50 °C。",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "geochemistry",
+        "methane"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/ncomms15745",
@@ -2898,6 +2952,33 @@
       "comparison_role": "mechanistic_context"
     },
     {
+      "doi": "10.1038/s41396-021-01175-7",
+      "candidate_id": "global-seep-candidate:10-1038-s41396-021-01175-7",
+      "source_id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038717/",
+      "locator": "Results: potential methanogenic activity rates, Figure 1b.",
+      "reason": "Cite for hydrogenotrophic methanogenesis potentials and cultured methanogens in Nankai hydrate-bearing sediments.",
+      "reason_zh": "可引用于南海海槽含水合物沉积物中的氢营养产甲烷潜力与培养产甲烷菌。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "cultivation",
+        "community"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
       "doi": "10.1038/s41396-022-01355-z",
       "candidate_id": "global-seep-candidate:10-1038-s41396-022-01355-z",
       "status": "awaiting_source_review",
@@ -2934,6 +3015,33 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": "ccc59f6f8f11d26cc10897927870ac27bb5fcbaf23224a629ea990b524834cbd"
+    },
+    {
+      "doi": "10.1038/s41467-018-03043-z",
+      "candidate_id": "global-seep-candidate:10-1038-s41467-018-03043-z",
+      "source_id": "src:fl-nyegga-glacigenic-hydrate-dissociation",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809418/",
+      "locator": "Results: modelling the dynamic changes of the hydrate stability zone, Figure 4.",
+      "reason": "Cite for post-glacial hydrate dissociation at Nyegga linked to rapid glacigenic sedimentation rather than to bottom-water warming alone.",
+      "reason_zh": "可引用于尼耶加冰后期水合物分解与快速冰川沉积的联系，而非仅归因于底层水变暖。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41467-018-07418-0",
@@ -2989,6 +3097,34 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1038/s41467-020-17289-z",
+      "candidate_id": "global-seep-candidate:10-1038-s41467-020-17289-z",
+      "source_id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7391661/",
+      "locator": "Results: advective versus diffusive gas fluxes.",
+      "reason": "Cite for large advective methane fluxes at the Rio Grande Cone hydrate feather edge and for the mismatch with present-day hydrate stability.",
+      "reason_zh": "可引用于里奥格兰德锥水合物稳定域边缘的巨大甲烷平流通量，及其与现今水合物稳定性的不一致。",
+      "compartments": [
+        "sediment",
+        "bottom-water",
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "atlantic-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41467-020-17860-8",
@@ -3481,6 +3617,35 @@
       ],
       "comparison_role": "regional_comparison",
       "inspected_abstract_sha256": null
+    },
+    {
+      "doi": "10.1038/s41586-025-09317-z",
+      "candidate_id": "global-seep-candidate:10-1038-s41586-025-09317-z",
+      "source_id": "src:fl-hadal-trench-cold-seep-communities",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12443634/",
+      "locator": "Results: discovery of hadal seep communities, Figures 1 and 2a.",
+      "reason": "Cite for widespread hadal cold-seep communities and microbial methane in Kuril-Kamchatka and Aleutian trench sediments.",
+      "reason_zh": "可引用于千岛—堪察加与阿留申海沟沉积物中广泛分布的深渊冷泉群落与微生物甲烷。",
+      "compartments": [
+        "sediment",
+        "interface"
+      ],
+      "topics": [
+        "symbioses",
+        "methane",
+        "geochemistry",
+        "microeukaryotes"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1038/s41596-022-00735-1",
@@ -4252,6 +4417,59 @@
       ],
       "comparison_role": "mechanistic_context",
       "inspected_abstract_sha256": "ec3bd7b7b84b03a5db1e7f1d6ee8373f73a3231041e67fdab5af8dfc343e5b66"
+    },
+    {
+      "doi": "10.1073/pnas.0800885105",
+      "candidate_id": "global-seep-candidate:10-1073-pnas-0800885105",
+      "source_id": "src:fl-ocean-hydrates-slow-tipping-point",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/",
+      "locator": "Abstract and Results: global inventory, Figures 1 and 3.",
+      "reason": "Cite for a modeled ocean hydrate inventory of about 1,600–2,000 Pg C and for millennial-scale hydrate release. Crossref citations: 340.",
+      "reason_zh": "可引用于约 1,600—2,000 Pg C 的模式海洋水合物储量，以及千年尺度的水合物释放。Crossref 引用 340 次。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
+    },
+    {
+      "doi": "10.1073/pnas.1412269111",
+      "candidate_id": "global-seep-candidate:10-1073-pnas-1412269111",
+      "source_id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209987/",
+      "locator": "Results: isotope measurements for DIC and sulfate, Figure 2.",
+      "reason": "Cite for hematite stimulation of sulfate-driven AOM in Hydrate Ridge seep sediments. Crossref citations: 135.",
+      "reason_zh": "可引用于赤铁矿促进水合物脊冷泉沉积物中硫酸盐驱动的甲烷厌氧氧化。Crossref 引用 135 次。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1073/pnas.1421865112",
@@ -5970,6 +6188,33 @@
       "comparison_role": "mechanistic_context"
     },
     {
+      "doi": "10.1126/sciadv.abg9739",
+      "candidate_id": "global-seep-candidate:10-1126-sciadv-abg9739",
+      "source_id": "src:fl-nile-fan-anme-amorphous-carbon",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550235/",
+      "locator": "Results: quantitative assessment of amorphous carbon in AOM cultures.",
+      "reason": "Cite for amorphous carbon produced by ANME-2 consortia enriched from Nile deep-sea fan cold seeps.",
+      "reason_zh": "可引用于尼罗深海扇冷泉富集的 ANME-2 联合体产生的无定形碳。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "carbon",
+        "cultivation"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
+    },
+    {
       "doi": "10.1126/sciadv.add6688",
       "candidate_id": "global-seep-candidate:10-1126-sciadv-add6688",
       "source_id": "src:fl-pythia-oasis-cascadia-warm-seafloor-seep",
@@ -6021,6 +6266,33 @@
       ],
       "next_action": "Use the located findings within the stated study scope.",
       "comparison_role": "regional_comparison"
+    },
+    {
+      "doi": "10.1126/sciadv.adq5232",
+      "candidate_id": "global-seep-candidate:10-1126-sciadv-adq5232",
+      "source_id": "src:fl-anme3-methanovorans-evolution",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180501/",
+      "locator": "Results: reference set of Methanovorans MAGs, Figure 1.",
+      "reason": "Cite for genomic evidence that Methanovorans lost methylamine methanogenesis while retaining ANME-like methane-oxidation features.",
+      "reason_zh": "可引用于 Methanovorans 失去甲胺产甲烷能力、同时保留类似 ANME 的甲烷氧化特征的基因组证据。",
+      "compartments": [
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "genomes",
+        "methane"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
     },
     {
       "doi": "10.1126/sciadv.adw4289",
@@ -6306,6 +6578,33 @@
       ],
       "sites": [
         "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
+    },
+    {
+      "doi": "10.1128/aem.67.11.5143-5153.2001",
+      "candidate_id": "global-seep-candidate:10-1128-aem-67-11-5143-5153-2001",
+      "source_id": "src:fl-gulf-mexico-hydrate-associated-microbes",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "publisher_full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/",
+      "locator": "Abstract and Results: direct microscopic counts, Table 3.",
+      "reason": "Cite for microbes physically associated with Gulf of Mexico gas hydrates, including ANME-1 and ANME-2. Crossref citations: 213.",
+      "reason_zh": "可引用于与墨西哥湾天然气水合物物理相关的微生物，包括 ANME-1 与 ANME-2。Crossref 引用 213 次。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "genomes"
+      ],
+      "sites": [
+        "gulf-mexico"
       ],
       "next_action": "Use the located findings within the stated study scope.",
       "comparison_role": "regional_comparison"
@@ -6599,13 +6898,29 @@
     {
       "doi": "10.1128/msystems.00184-16",
       "candidate_id": "global-seep-candidate:10-1128-msystems-00184-16",
-      "status": "awaiting_source_review",
-      "access_level": "unreviewed",
+      "source_id": "src:fl-red-sea-seep-sponge-symbiont-genome",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
       "metadata_status": "verified",
-      "support_status": "unresolved",
-      "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
-      "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
-      "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5361782/",
+      "locator": "Results: metagenome information and genome binning; phylogenetic placement.",
+      "reason": "Cite for a reduced sulfur-oxidizer genome associated with a Red Sea seep sponge.",
+      "reason_zh": "可引用于与红海冷泉海绵相关的缩减硫氧化菌基因组。",
+      "compartments": [
+        "symbiosis"
+      ],
+      "topics": [
+        "symbioses",
+        "sulfur",
+        "genomes"
+      ],
+      "sites": [
+        "red-sea"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1128/msystems.00320-22",

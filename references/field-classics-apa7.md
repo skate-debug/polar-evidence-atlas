@@ -4497,15 +4497,13 @@ Zwally, H. J., Comiso, J. C., Parkinson, C. L., Cavalieri, D. J., & Gloersen, P.
 
 ## South China Sea cold seeps / 南海冷泉
 
-79 classics, 134 foundations and 0 curated baselines.
+79 classics, 133 foundations and 0 curated baselines.
 
 Aharon, P., & Fu, B. (2000). Microbial sulfate reduction rates and sulfur and oxygen isotope fractionations at oil and gas seeps in deepwater Gulf of Mexico. *Geochimica et Cosmochimica Acta, 64*(2), 233–246. https://doi.org/10.1016/s0016-7037(99)00292-6 [Foundation]
 
 Aharon, P., Schwarcz, H. P., & Roberts, H. H. (1997). Radiometric dating of submarine hydrocarbon seeps in the Gulf of Mexico. *Geological Society of America Bulletin, 109*(5), 568–579. https://doi.org/10.1130/0016-7606(1997)109<0568:rdoshs>2.3.co;2 [Foundation]
 
 Aloisi, G., Pierre, C., Rouchy, J.-M., Foucher, J.-P., & Woodside, J. (2000). Methane-related authigenic carbonates of eastern Mediterranean Sea mud volcanoes and their possible relation to gas hydrate destabilisation. *Earth and Planetary Science Letters, 184*(1), 321–338. https://doi.org/10.1016/s0012-821x(00)00322-8 [Foundation]
-
-Archer, D., Buffett, B., & Brovkin, V. (2009). Ocean methane hydrates as a slow tipping point in the global carbon cycle. *Proceedings of the National Academy of Sciences, 106*(49), 20596–20601. https://doi.org/10.1073/pnas.0800885105 [Foundation]
 
 Barnes, R. O., & Goldberg, E. D. (1976). Methane production and consumption in anoxic marine sediments. *Geology, 4*(5), 297. https://doi.org/10.1130/0091-7613(1976)4<297:mpacia>2.0.co;2 [Foundation]
 

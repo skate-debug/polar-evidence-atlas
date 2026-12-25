@@ -61,6 +61,7 @@
     {"id": "atlantic-seeps", "label": "Atlantic margins", "zh": "大西洋陆缘", "concept_id": "region:atlantic-seeps"},
     {"id": "antarctic-seeps", "label": "Antarctic seep sites", "zh": "南极冷泉", "concept_id": "region:antarctic-seeps"},
     {"id": "global-comparison", "label": "Multiple ocean regions", "zh": "多海区比较", "concept_id": "region:global-seeps"},
+    {"id": "red-sea", "label": "Red Sea seeps", "zh": "红海冷泉", "concept_id": "region:red-sea-seeps"},
     {"id": "global-unspecified", "label": "International site to be checked", "zh": "国际站位待核查", "concept_id": "region:global-seeps"}
   ]
 }

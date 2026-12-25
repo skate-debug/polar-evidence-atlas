@@ -2505,5 +2505,11 @@
     "type": "Region",
     "label": "Guaymas Basin",
     "description": "Sedimented rift basin in the Gulf of California with hydrothermal sediments and off-axis cold seeps, including the Central Seep at Octopus Mound."
+  },
+  {
+    "id": "region:red-sea-seeps",
+    "type": "Region",
+    "label": "Red Sea cold seeps",
+    "description": "Cold-seep comparison area in the Red Sea, including the Thuwal seep field. Exact stations follow each source."
   }
 ]

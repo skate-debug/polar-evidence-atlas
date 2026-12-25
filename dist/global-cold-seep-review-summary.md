@@ -1,15 +1,15 @@
 # International seep review queue / 国际冷泉核查队列
 
-Window: 2016-12-19–2026-12-19. 533 active DOI records; 232 persistent curated comparisons; 27 archived records.
+Window: 2016-12-25–2026-12-25. 539 active DOI records; 244 persistent curated comparisons; 34 archived records.
 
-Access: 66 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 151 inspected full-text passages. / 核查材料：66 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，151 篇已核查相关全文段落。
+Access: 66 abstract-scoped, 14 bibliographic-record only, 1 opening-only, 163 inspected full-text passages. / 核查材料：66 篇限于摘要，14 篇仅有经核验书目记录，1 篇仅检查开放的正文开头，163 篇已核查相关全文段落。
 
 Shared DOI sources are counted once in the atlas, even when they appear in multiple collections. Candidates have no scientific claim until inspected. / 跨专题共享 DOI 在全图谱仅计一次；候选文献经核查后才产生科学论断。
 
 | Status / 状态 | Records / 记录数 |
 |---|---:|
-| awaiting_source_review | 261 |
-| curated | 207 |
+| awaiting_source_review | 260 |
+| curated | 214 |
 | excluded | 10 |
 | version_check | 55 |
 
@@ -655,8 +655,6 @@ Shared DOI sources are counted once in the atlas, even when they appear in multi
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Microbial and Isotopic Evidence for Methane Cycling in Hydrocarbon-Containing Groundwater from the Pennsylvania Region.](https://doi.org/10.3389/fmicb.2017.00593) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
-- [Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge.](https://doi.org/10.1128/msystems.00184-16) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
-  Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Recognition of Hydrocarbon Microseepage Using Microbial and Adsorbed Soil Gas Indicators in the Petroliferous Region of Krishna-Godavari Basin, India](https://doi.org/10.18520/cs/v112/i03/560-568) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
   Next action: Read source material, confirm non-SCS sampling, record design and extract a supported comparison.
 - [Hindcast modeling of oil slick persistence from natural seeps](https://doi.org/10.1016/j.rse.2016.11.003) (2017; awaiting_source_review). Discovered comparison candidate; sample geography and scientific claim support await editorial inspection. 发现的比较候选文献；采样地域与科学论断支持范围待人工核查。
@@ -790,19 +788,26 @@ Older source profiles and decisions remain available after their discovery recor
 - [Methane-consuming archaebacteria in marine sediments](https://doi.org/10.1038/19751): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [A marine microbial consortium apparently mediating anaerobic oxidation of methane](https://doi.org/10.1038/35036572): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Archaeal and anaerobic methane oxidizer communities in the Sonora Margin cold seeps, Guaymas Basin (Gulf of California)](https://doi.org/10.1038/ismej.2013.18): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Diverse sulfate-reducing bacteria of the Desulfosarcina/Desulfococcus clade are the key alkane degraders at marine seeps](https://doi.org/10.1038/ismej.2014.51): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses](https://doi.org/10.1038/ismej.2015.145): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Novel microbial communities of the Haakon Mosby mud volcano and their role as a methane sink](https://doi.org/10.1038/nature05227): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures](https://doi.org/10.1038/ncomms12274): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Seafloor oxygen consumption fuelled by methane from cold seeps](https://doi.org/10.1038/ngeo1926): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Water column methanotrophy controlled by a rapid oceanographic switch](https://doi.org/10.1038/ngeo2420): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Integrated analysis of bacterial and microeukaryotic communities from differentially active mud volcanoes in the Gulf of Cadiz.](https://doi.org/10.1038/srep35272): Outside the current rolling discovery window; evidence and reviews remain available.
 - [Membrane lipid patterns typify distinct anaerobic methanotrophic consortia](https://doi.org/10.1073/pnas.0401188101): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Multiple archaeal groups mediate methane oxidation in anoxic cold seep sediments](https://doi.org/10.1073/pnas.072210299): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Ocean methane hydrates as a slow tipping point in the global carbon cycle](https://doi.org/10.1073/pnas.0800885105): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps](https://doi.org/10.1073/pnas.1412269111): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Global dispersion and local diversification of the methane seep microbiome](https://doi.org/10.1073/pnas.1421865112): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Endosymbioses between bacteria and deep‐sea siboglinid tubeworms from an Arctic Cold Seep (Haakon Mosby Mud Volcano, Barents Sea)](https://doi.org/10.1111/j.1462-2920.2008.01712.x): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Temporal Constraints on Hydrate-Controlled Methane Seepage off Svalbard](https://doi.org/10.1126/science.1246298): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Diversity and Abundance of Aerobic and Anaerobic Methane Oxidizers at the Haakon Mosby Mud Volcano, Barents Sea](https://doi.org/10.1128/aem.00016-07): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Bacteria and Archaea Physically Associated with Gulf of Mexico Gas Hydrates](https://doi.org/10.1128/aem.67.11.5143-5153.2001): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Comparative Analysis of Methane-Oxidizing Archaea and Sulfate-Reducing Bacteria in Anoxic Marine Sediments](https://doi.org/10.1128/aem.67.4.1922-1934.2001): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Identification of Methyl Coenzyme M Reductase A ( mcrA ) Genes Associated with Methane-Oxidizing Archaea](https://doi.org/10.1128/aem.69.9.5483-5491.2003): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Diversity and Distribution of Methanotrophic Archaea at Cold Seeps](https://doi.org/10.1128/aem.71.1.467-479.2005): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
+- [Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages](https://doi.org/10.1128/mbio.01348-15): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Anaerobic Oxidation of Methane: Progress with an Unknown Process](https://doi.org/10.1146/annurev.micro.61.080706.093130): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
 - [Lucinid bivalves of Guadeloupe: diversity and systematics in the context of the tropical Western Atlantic (Mollusca: Bivalvia: Lucinidae).](https://doi.org/10.11646/zootaxa.4196.3.1): Outside the current rolling discovery window; evidence and reviews remain available.
 - [Ecology of Cold Seep Sediments](https://doi.org/10.1201/9781420037449.ch1): Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation..
