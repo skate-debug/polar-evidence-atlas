@@ -564,6 +564,7 @@ input:focus, select:focus, button:focus-visible, a:focus-visible { outline: 2px 
 .paper-heading h2 { font-size: clamp(1.6rem,2.6vw,2.65rem); max-width: 40ch; margin-block: 20px 12px; }
 .paper-nav .text-button { padding-inline-start: 0; color: var(--arctic); }
 .paper-heading .citation { font-size: 1rem; overflow-wrap: anywhere; }
+.paper-context code { overflow-wrap: anywhere; }
 .paper-heading .detail-actions { margin-bottom: 0; }
 .detail-actions .button, .detail-actions .link-button, .compare-tools .button { min-height: 40px; padding: 7px 12px; font-size: .875rem; }
 .pin-button { color: var(--earth); }

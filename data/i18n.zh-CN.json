@@ -49677,6 +49677,10 @@
       "tier_full_text": "Full-text evidence",
       "tier_abstract_only": "Abstract-only evidence",
       "tier_limited": "Limited review",
+      "tier_full_text_abstract_locators": "Full-text review; claims located to the abstract",
+      "full_text_abstract_locator_notice": "This profile is recorded as full-text reviewed, but every claim locator is the abstract. Those findings are not located full-text claims. Cite the paper by DOI.",
+      "recorded_review_scope": "Recorded review scope",
+      "jump_unavailable_passage": "The recorded locator is not a passage or sentence location, so there is no exact full-text sentence to open.",
       "full_text_notice": "Full-text evidence: claims were extracted from inspected passages and keep their locators.",
       "abstract_only_notice": "Abstract-only evidence. The findings below come from the abstract and are not located full-text claims. Cite the paper by DOI.",
       "limited_notice": "Limited review. This record is not full-text evidence and is not an abstract-only finding set. Check the recorded review scope before citing.",
@@ -50093,6 +50097,10 @@
       "tier_full_text": "全文证据",
       "tier_abstract_only": "仅摘要证据",
       "tier_limited": "有限核查",
+      "tier_full_text_abstract_locators": "已核查全文；论断仅定位到摘要",
+      "full_text_abstract_locator_notice": "该档案记录为全文核查，但每条论断的证据位置都是摘要。这些发现不是已定位的全文论断。请通过 DOI 引用该论文。",
+      "recorded_review_scope": "记录的核查范围",
+      "jump_unavailable_passage": "已记录的位置不是段落或句子位置，因此没有可打开的全文原句。",
       "full_text_notice": "全文证据：论断摘自已核查段落，并保留证据位置。",
       "abstract_only_notice": "仅摘要证据。下列发现来自摘要，不是已定位的全文论断。请通过 DOI 引用该论文。",
       "limited_notice": "有限核查。该记录既不是全文证据，也不是仅摘要发现集。引用前请核对其记录的核查范围。",
@@ -50223,6 +50231,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-25T16:43:21.922474+00:00",
+  "generated_at": "2026-12-25T16:58:17.291171+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }

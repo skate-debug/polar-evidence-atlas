@@ -802,12 +802,18 @@
     return true;
   }
 
+  const claimsFor = source => claimsBySource.get(source.id) || [];
+  const abstractLocatedOnly = source => {
+    const claims = claimsFor(source);
+    return claims.length > 0 && claims.every(claim => abstractOnlyLocator(claim.locator));
+  };
+
   function reviewLabel(source) {
     const tier = evidenceTier(source);
+    if (tier === "full_text" && abstractLocatedOnly(source)) return t("tier_full_text_abstract_locators");
     if (tier === "full_text") return t("tier_full_text");
     if (tier === "abstract_only") return t("tier_abstract_only");
-    const level = source.curation?.access_level || "";
-    return t(level === "bibliographic_record" ? "bibliographic_label" : "limited_label");
+    return t("tier_limited");
   }
 
   function openAccessLabel(source) {
@@ -824,6 +830,7 @@
     const tier = evidenceTier(source);
     if (tier === "abstract_only") return t("abstract_only_notice");
     if (tier === "limited") return t("limited_notice");
+    if (abstractLocatedOnly(source)) return t("full_text_abstract_locator_notice");
     return t("full_text_notice");
   }
 
@@ -1242,7 +1249,7 @@
         <dt>${escapeHTML(t("methods"))}</dt><dd>${escapeHTML((source.study_profile.methods || []).map(labelFor).join(isChinese() ? "；" : "; "))}</dd>
         <dt>${escapeHTML(t("variables"))}</dt><dd>${escapeHTML((profile.measured_or_derived || []).join(isChinese() ? "；" : "; "))}</dd>
       </dl>
-      <h3>${escapeHTML(t(isAbstractOnly(source) ? (claims.length === 1 ? "abstract_finding" : "abstract_findings") : claims.length === 1 ? "atomic_claim" : "atomic_claims"))}</h3>${claims.map(claim => {
+      <h3>${escapeHTML(t((isAbstractOnly(source) || abstractLocatedOnly(source)) ? (claims.length === 1 ? "abstract_finding" : "abstract_findings") : claims.length === 1 ? "atomic_claim" : "atomic_claims"))}</h3>${claims.map(claim => {
         const claimText = claimView(claim);
         const confidenceText = isChinese()
           ? `${t("confidence")}：${mappedLabel("confidence", claim.confidence)}`
@@ -1263,6 +1270,7 @@
         <dt>${escapeHTML(t("accessions"))}</dt><dd>${escapeHTML(source.data_accessions.length ? source.data_accessions.join("; ") : t("none_recorded"))}</dd>
         <dt>${escapeHTML(t("checked"))}</dt><dd>${escapeHTML(source.curation.last_verified)}</dd>
         <dt>${escapeHTML(t("evidence_tier_filter"))}</dt><dd>${escapeHTML(reviewLabel(source))}</dd>
+        ${evidenceTier(source) === "limited" ? `<dt>${escapeHTML(t("recorded_review_scope"))}</dt><dd>${escapeHTML(t(source.curation?.access_level === "bibliographic_record" ? "bibliographic_label" : "limited_label"))}</dd>` : ""}
         <dt>${escapeHTML(t("open_access_status"))}</dt><dd>${escapeHTML(openAccessLabel(source))}</dd>
         <dt>${escapeHTML(t("basis"))}</dt><dd>${escapeHTML(view.curationBasis)}</dd>
         <dt>${escapeHTML(t("key"))}</dt><dd><code>${escapeHTML(source.citation_key)}</code></dd>
@@ -1317,6 +1325,11 @@
     if (clear) clearFilters();
     state.mode = "papers";
     state.selectedSource = id;
+    const url = new URL(location.href);
+    url.searchParams.set("source", id);
+    url.searchParams.set("lang", root.lang);
+    url.hash = "paperPanel";
+    history.replaceState(null, "", url);
     render();
     jump(els.paperPanel, {focus: true});
     revealCurrentCard();
@@ -1429,8 +1442,9 @@
   const httpsURL = value => /^https:\/\//.test(value || "") ? value : "";
   const abstractOnlyLocator = locator => {
     const text = String(locator || "").toLowerCase();
-    return /\babstract\b/.test(text) && !/\b(results?|methods?|fig(?:ure)?s?|tables?|discussion|data records|technical validation|conclusions?)\b/.test(text);
+    return /\babstract\b/.test(text) && !passageLocator(locator);
   };
+  const passageLocator = locator => /\b(results?|methods?|fig(?:ure)?s?|tables?|discussion|conclusions?|sections?|pages?|sampling|samples?|data records?|technical validation|introduction|main text|summary|announcement|study (?:area|site|sites|objects)|supplement|opening|materials|experiments?|analysis|collection|measurements?)\b|\b\d+(?:\.\d+)+\b/i.test(String(locator || ""));
 
   function claimJump(source, claim) {
     const locator = claimView(claim).locator || claim.locator || "";
@@ -1439,6 +1453,7 @@
     if (evidenceTier(source) !== "full_text") return {ok: false, message: t("jump_unavailable_limited")};
     if (!String(claim.locator || "").trim()) return {ok: false, message: t("jump_unavailable_locator")};
     if (abstractOnlyLocator(claim.locator)) return {ok: false, message: t("jump_unavailable_abstract_locator")};
+    if (!passageLocator(claim.locator)) return {ok: false, message: t("jump_unavailable_passage")};
     if (!url) return {ok: false, message: t("jump_unavailable_url")};
     return {ok: true, url, locator, message: t("jump_passage_note")};
   }
