@@ -352,7 +352,7 @@ kbd { border-radius: 3px; background: var(--surface-2); box-shadow: none; font: 
 @media (max-width: 1100px) {
   :root { --header-height: 96px; }
   .site-header-inner { flex-wrap: wrap; gap: 0; padding-block: 6px 0; }
-  .site-nav { order: 3; display: grid; width: 100%; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0; }
+  .site-nav { order: 3; display: grid; width: 100%; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; }
   .site-nav a { display: grid; align-items: center; min-height: 38px; padding: 4px 1px; text-align: center; font-size: .86rem; }
   .brand { max-width: none; }
   .site-search, .language-button, .theme-button { min-height: 38px; }

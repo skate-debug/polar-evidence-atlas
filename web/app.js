@@ -77,6 +77,7 @@
     sortChosen: false,
     pinned: [],
     timelineTopic: "view",
+    timelineYear: "",
     relatedConcept: "",
     habitat: "ice",
     commandOpen: false,
@@ -700,7 +701,7 @@
     els.statAbstractOnly.textContent = number(data.sources.filter(isAbstractOnly).length);
     els.explorerSummary.textContent = t("explorer_totals", {count: number(data.claims.length)});
     els.discoverySummary.textContent = t("discovery_totals", {count: number(fieldLibrary.paper_count ?? fieldPapers.length)});
-    document.querySelectorAll("[data-region-link]").forEach(link => {
+    document.querySelectorAll("[data-region-link], [data-timeline-link]").forEach(link => {
       const url = new URL(link.href);
       url.searchParams.set("lang", root.lang);
       link.href = url.href;
@@ -1357,6 +1358,7 @@
     else if (state.fullText) url.searchParams.set("review", "full-text");
     if (state.conceptFocus) url.searchParams.set("concept", state.conceptFocus);
     if (state.mode !== "papers") url.searchParams.set("view", state.mode);
+    if (state.mode === "timeline" && state.timelineYear) url.searchParams.set("year", state.timelineYear);
     if (state.releaseFilter) {
       url.searchParams.set("batch", state.releaseFilter.version);
       if (state.releaseFilter.kind !== "all") url.searchParams.set("change", state.releaseFilter.kind);
@@ -1383,6 +1385,8 @@
     if (concept && data.concepts.some(item => item.id === concept)) { state.conceptFocus = concept; applied = true; }
     const view = params.get("view");
     if (["graph", "compare", "coverage", "timeline", "related"].includes(view)) { state.mode = view; applied = true; }
+    const timelineYear = params.get("year");
+    if (view === "timeline" && /^\d{4}$/.test(timelineYear || "")) { state.timelineYear = timelineYear; applied = true; }
     const sort = params.get("sort");
     if (sort && els.curatedSort.value === sort) state.sortChosen = sort !== "relevance";
     syncSortToSearch();
@@ -1560,15 +1564,49 @@
       };
     });
     const peak = Math.max(1, ...rows.map(row => row.claims || row.papers));
-    els.timelineBody.innerHTML = `<p>${escapeHTML(t("timeline_summary", {papers: papers.length, claims: papers.reduce((sum, source) => sum + (claimsBySource.get(source.id) || []).length, 0)}))}</p>
-      <ol class="timeline-list">${rows.map(row => {
-        const width = Math.round(8 + 92 * ((row.claims || row.papers) / peak));
-        return `<li><button type="button" data-desk-action="timeline-year" data-year="${row.year}" aria-label="${escapeHTML(t("timeline_year_label", row))}">
-          <span class="timeline-year">${row.year}</span>
-          <span class="timeline-bar" style="width:${width}%"></span>
-          <span class="timeline-counts">${escapeHTML(t("timeline_year_counts", row))}</span>
-        </button></li>`;
-      }).join("")}</ol>`;
+    const yearSet = new Set(rows.map(row => String(row.year)));
+    if (!yearSet.has(String(state.timelineYear))) state.timelineYear = String(rows.at(-1).year);
+    const selected = rows.find(row => String(row.year) === String(state.timelineYear));
+    const axisStart = rows[0].year;
+    const axisEnd = rows.at(-1).year;
+    const byYear = new Map(rows.map(row => [row.year, row]));
+    const marks = [];
+    for (let year = axisStart; year <= axisEnd; year += 1) marks.push(byYear.get(year) || {year, papers: 0, claims: 0, full: 0, abstract: 0});
+    const yearPapers = papers.filter(source => String(source.year) === String(state.timelineYear))
+      .sort((a, b) => sourceTitle(a).localeCompare(sourceTitle(b), locale()));
+    els.timelineBody.innerHTML = `<p class="timeline-summary">${escapeHTML(t("timeline_summary", {papers: papers.length, claims: papers.reduce((sum, source) => sum + (claimsBySource.get(source.id) || []).length, 0)}))}</p>
+      <div class="horizon" role="group" aria-label="${escapeHTML(t("timeline_axis"))}">
+        <div class="horizon-stage">
+          <div class="horizon-track">${marks.map(row => {
+            const height = row.claims || row.papers ? Math.round(18 + 86 * ((row.claims || row.papers) / peak)) : 4;
+            const active = String(row.year) === String(state.timelineYear);
+            if (!row.papers) return `<span class="horizon-gap" aria-hidden="true"><span class="horizon-stem" style="height:${height}px"></span><span class="horizon-year">${row.year}</span></span>`;
+            return `<button type="button" class="horizon-year-button" data-desk-action="timeline-year" data-year="${row.year}" aria-pressed="${active}" aria-label="${escapeHTML(t("timeline_year_label", row))}">
+              <span class="horizon-count">${row.claims}</span>
+              <span class="horizon-stem" style="height:${height}px"><span style="height:${Math.round(100 * row.full / row.papers)}%"></span></span>
+              <span class="horizon-year">${row.year}</span>
+            </button>`;
+          }).join("")}</div>
+          <div class="horizon-axis" aria-hidden="true"><span>${axisStart}</span><span>${escapeHTML(t("timeline_axis"))}</span><span>${axisEnd}</span></div>
+        </div>
+      </div>
+      <section class="timeline-year-panel" aria-labelledby="timelineYearTitle">
+        <header>
+          <h3 id="timelineYearTitle">${escapeHTML(t("timeline_year_heading", {year: selected.year}))}</h3>
+          <p>${escapeHTML(t("timeline_year_counts", selected))}</p>
+        </header>
+        <ol class="timeline-evidence">${yearPapers.map(source => {
+          const claims = claimsBySource.get(source.id) || [];
+          const href = "?" + new URLSearchParams({source: source.id, lang: root.lang}) + "#paperPanel";
+          return `<li>
+            <a class="timeline-paper" href="${escapeHTML(href)}">${escapeHTML(sourceTitle(source))}</a>
+            <p class="timeline-paper-meta">${escapeHTML(source.bibliographic.author_short || source.citation_key)} · ${source.year} · ${escapeHTML(reviewLabel(source))}</p>
+            ${claims.map(claim => `<div class="timeline-claim"><p>${escapeHTML(claimView(claim).statement)}</p><p class="claim-locator">${escapeHTML(claimView(claim).locator)}</p></div>`).join("")}
+          </li>`;
+        }).join("")}</ol>
+      </section>`;
+    const active = els.timelineBody.querySelector('.horizon-year-button[aria-pressed="true"]');
+    if (active && state.timelineYear) active.scrollIntoView({inline: "nearest", block: "nearest", behavior: "instant"});
   }
 
   function relatedConceptOptions(sources) {
@@ -2015,6 +2053,20 @@
   }
 
   modeButtons.forEach(b => b.addEventListener("click", () => { state.mode = b.dataset.deskMode; render(); }));
+  document.querySelectorAll("[data-timeline-link]").forEach(link => link.addEventListener("click", event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+    event.preventDefault();
+    state.mode = "timeline";
+    state.selectedSource = null;
+    const url = new URL(location.href);
+    url.searchParams.set("view", "timeline");
+    url.searchParams.set("lang", root.lang);
+    if (state.timelineYear) url.searchParams.set("year", state.timelineYear);
+    url.hash = "timelinePanel";
+    history.replaceState(null, "", url);
+    render();
+    jump(els.timelinePanel, {focus: true});
+  }));
   habitatButtons.forEach(b => b.addEventListener("click", () => { state.habitat = b.dataset.habitatChoice; renderPlate(); }));
   // The drawing is a pointer shortcut to the same accessible keyboard controls.
   els.fieldPlate.addEventListener("click", e => {
@@ -2179,12 +2231,24 @@
       render();
       return;
     }
-    if (op === "coverage-year" || op === "timeline-year") {
+    if (op === "coverage-year") {
       const pressed = button.getAttribute("aria-pressed") === "true";
       els.yearFilter.value = pressed ? "" : button.dataset.year;
       state.selectedSource = null;
       state.paperLimit = PAPER_PAGE_SIZE;
-      if (op === "timeline-year") state.mode = "papers";
+      render();
+      return;
+    }
+    if (op === "timeline-year") {
+      state.timelineYear = button.dataset.year;
+      state.mode = "timeline";
+      state.selectedSource = null;
+      const url = new URL(location.href);
+      url.searchParams.set("view", "timeline");
+      url.searchParams.set("year", state.timelineYear);
+      url.searchParams.set("lang", root.lang);
+      url.hash = "timelinePanel";
+      history.replaceState(null, "", url);
       render();
       return;
     }
