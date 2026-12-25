@@ -376,9 +376,9 @@ Han, Y., Liao, J., Li, C., Xing, F., Peng, J., Liu, X., Xie, W., Wu, F., Jian, H
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Methods: Metagenomic datasets
+Evidence locator / 证据位置：Results and discussion: candidate defense systems and experimental validation, including plaque assays in Figure 1b.
 
-摘要；方法：宏基因组数据集
+结果与讨论：候选防御系统与实验验证，包括图 1b 的噬菌斑实验。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-025-68174-6) · `src:scs-seep-defense-systems`
 
@@ -464,9 +464,9 @@ Evidence locator / 证据位置：Results: Raman spectroscopy analysis reveals s
 
 结果：拉曼光谱分析揭示甲烷匮乏期间的亚细胞代谢失调。
 
-Evidence locator / 证据位置：Results: quantitative spectral analysis of metabolic reprogramming during methane deprivation.
+Evidence locator / 证据位置：Results: Quantitative spectral analysis elucidates metabolic reprogramming during methane deprivation, Des-4w to Des-10w.
 
-结果：甲烷匮乏期间代谢重编程的定量光谱分析。
+结果：定量光谱分析阐明甲烷匮乏期间的代谢重编程，Des-4w 至 Des-10w。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12854740/) · `src:fl-site-f-mussel-methane-deprivation-raman`
 
@@ -1648,9 +1648,9 @@ Lan, Y., Yan, G., Wang, H., Gao, K., Lin, Y., Bhardwaj, T., Lian, C., Wu, B.-Z.,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract
+Evidence locator / 证据位置：Results and discussion: Symbiont abundance responses to moderate (HM-3) and severe (HM-2) sulfide depletion; Host responses.
 
-摘要
+结果与讨论：中度（HM-3）与重度（HM-2）硫化物耗竭下的共生菌丰度响应；宿主响应。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aed8728) · `src:scs-haima-clam-sulfide-2026`
 
@@ -1946,9 +1946,9 @@ Sui, W., Deng, L., Wu, B.-Z., Zhuang, G.-C., Tong, Z., Lu, N., Huang, D., Xiong,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and geochemical analysis
+Evidence locator / 证据位置：Results: Potential rates of nitrate/nitrite-coupled methane oxidation; Methane-stimulated N2O production.
 
-摘要；样品采集和地球化学分析
+结果：硝酸盐/亚硝酸盐耦合甲烷氧化的潜在速率；甲烷刺激的 N2O 产生。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/mbio.01446-26) · `src:scs-seep-nitrogen-methane-n2o`
 
@@ -4198,9 +4198,9 @@ LucaPCycle 扩展了磷循环蛋白检出范围，揭示古菌及病毒相关遗
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Metagenomic and metatranscriptomic datasets and processing
+Evidence locator / 证据位置：Results and discussion: Remote homology detection of alkaline phosphatases; Archaea are key players; viral phosphorus-cycling AMGs.
 
-摘要； 宏基因组和宏转录组数据集和处理
+结果与讨论：碱性磷酸酶的远程同源检测；古菌是关键参与者；病毒磷循环辅助代谢基因。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-025-60142-4) · `src:scs-phosphorus-lucapcycle`
 
@@ -5392,13 +5392,13 @@ F 站位贻贝从约 40 μM 甲烷的富甲烷位点移到约 0.054 μM 的甲�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: cell-type-specific acclimatisation; Materials and methods: in situ transplant.
+Evidence locator / 证据位置：Results: Cell-type-specific response to environmental stresses; Materials and methods: in situ transplant.
 
-结果：细胞类型特异性驯化；材料与方法：原位移植。
+结果：对环境胁迫的细胞类型特异性响应；材料与方法：原位移植。
 
-Evidence locator / 证据位置：Results: reconstitution after return to the methane-rich site.
+Evidence locator / 证据位置：Results: reconstitution after return to the methane-rich site, fatty-acid metabolism genes including ACSBG2-like, ELOVL7-like and FADS1-like.
 
-结果：回到富甲烷位点后的重建。
+结果：返回富甲烷站位后的重建，脂肪酸代谢基因包括 ACSBG2-like、ELOVL7-like 与 FADS1-like。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11299980/) · `src:fl-site-f-mussel-gill-single-nucleus`
 
@@ -6154,13 +6154,13 @@ Lin, Y.-T., Ip, J. C.-H., He, X., Gao, Z.-M., Perez, M., Xu, T., Sun, J., Qian, 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: symbionts are thiotrophic and located outside the scallop gill cells; scallop gill harbors one dominant thiotrophic symbiont strain.
+Evidence locator / 证据位置：Results: Symbionts are thiotrophic and located outside the scallop’s gill cells; Scallop gill harbors one dominant thiotrophic symbiont strain, Figures 1 and 3.
 
-结果：共生体为硫营养型并位于扇贝鳃细胞之外；扇贝鳃含有一种优势硫营养共生菌株。
+结果：共生体为硫营养型并位于扇贝鳃细胞之外；扇贝鳃含有一个优势硫营养共生菌株，图 1 与图 3。
 
-Evidence locator / 证据位置：Results: glass scallop ectosymbiont genome; chemosynthetic capabilities; sulfur metabolism.
+Evidence locator / 证据位置：Results: Glass scallop ectosymbiont genome and chemosynthetic capabilities, Figures 3, 6 and 7.
 
-结果：玻璃扇贝外共生体基因组；化能合成能力；硫代谢。
+结果：玻璃扇贝外共生体基因组与化能合成能力，图 3、图 6 与图 7。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10999363/) · `src:fl-haima-scallop-thiotrophic-ectosymbiont`
 
@@ -6244,13 +6244,13 @@ Wang, H., Xiao, H., Feng, B., Lan, Y., Fung, C. W., Zhang, H., Yan, G., Lian, C.
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: bacteriocytes and microniches in the trophosome, Figure 4.
+Evidence locator / 证据位置：Results: Bacteriocytes and microniches in the trophosome, Figure 4A–B.
 
-结果：营养体中的含菌细胞与微生境，图 4。
+结果：营养体中的含菌细胞与微生境，图 4A—B。
 
-Evidence locator / 证据位置：Results: bacteriocytes and microniches, Figure 4B and 4I–J.
+Evidence locator / 证据位置：Results: Bacteriocytes and microniches in the trophosome, Figure 4B and 4I–J.
 
-结果：含菌细胞与微生境，图 4B 与图 4I—J。
+结果：营养体中的含菌细胞与微生境，图 4B 与图 4I—J。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11268408/) · `src:fl-site-f-tubeworm-trophosome-microniches`
 
@@ -7062,9 +7062,9 @@ Dong, X., Peng, Y., Wang, M., Woods, L., Wu, W., Wang, Y., Xiao, X., Li, J., Jia
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Methods: Metagenomes for deep-sea cold seep sediments
+Evidence locator / 证据位置：Results: Genomic variations across different phylogenetic groups; depth-dependent microdiversity.
 
-摘要；方法：深海冷泉沉积物的宏基因组
+结果：不同系统发育类群的基因组变异；随深度变化的微多样性。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-023-36877-3) · `src:scs-seep-population-evolution`
 
@@ -7576,9 +7576,9 @@ Sun, Q.-L., Xu, K., Cao, L., Du, Z., Wang, M., & Sun, L. (2023). Nitrogen and su
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling and
+Evidence locator / 证据位置：Results: Hydrogen oxidation; Sulfur oxidation; Microbe-mediated nitrate consumption; Metatranscriptomic analysis.
 
-摘要；取样和
+结果：氢氧化；硫氧化；微生物介导的硝酸盐消耗；宏转录组分析。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/mbio.00117-23) · `src:scs-campylobacterota-interface`
 
@@ -7964,9 +7964,9 @@ Peng, Y., Lu, Z., Pan, D., Shi, L.-D., Zhao, Z., Liu, Q., Zhang, C., Jia, K., Li
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample description, metagenomic sequencing and analysis
+Evidence locator / 证据位置：Results and discussion: Novel viral genomes linked to 36 microbial phyla; Cold seep viruses are genetically conserved.
 
-摘要；样品描述，宏基因组测序与分析
+结果与讨论：与 36 个微生物门相关的新病毒基因组；冷泉病毒在遗传上保守。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41396-023-01491-0) · `src:scs-haima-viral-evolution`
 
@@ -8256,9 +8256,9 @@ Cai, R., He, W., Liu, R., Zhang, J., Zhang, X., & Sun, C. (2022). Deep-sea *In S
 
 原位透析培养，以及扫描电镜/透射电镜、能谱与拉曼对硫的鉴定。；对三个深度段冷泉沉积物的宏基因组调查。
 
-**Findings / 发现**: After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur, while the ΔsoxB mutant did not. In 0–40 cm seep sediments, metagenome-assembled genomes containing both tsdA and soxB homologs made up about 25% of bacterial metagenomes.
+**Findings / 发现**: After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant. In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes.
 
-在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了零价硫，而 ΔsoxB 突变株没有产生。 在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组组装基因组约占细菌宏基因组的 25%。
+在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了鉴定为 S8 的零价硫，而 ΔsoxB 突变株上几乎检测不到零价硫。 在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组约占全部细菌宏基因组的 25%。
 
 **Citation limits / 引用边界**: The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text.
 
@@ -8266,11 +8266,11 @@ Cai, R., He, W., Liu, R., Zhang, J., Zhang, X., & Sun, C. (2022). Deep-sea *In S
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: E. flavus 21-3 is capable of producing ZVS in the deep-sea cold seep, Figures 1 and 2.
+Evidence locator / 证据位置：Results: in situ ZVS formation by E. flavus 21-3, Figures 1 and 2.
 
-结果：E. flavus 21-3 能在深海冷泉产生零价硫，图 1 与图 2。
+结果：E. flavus 21-3 的原位零价硫形成，图 1 与图 2。
 
-Evidence locator / 证据位置：Results: broad distribution of the novel thiosulfate oxidation pathway, Figure 7.
+Evidence locator / 证据位置：Results: Broad distribution of the novel thiosulfate oxidation pathway, Figure 7.
 
 结果：新型硫代硫酸盐氧化途径的广泛分布，图 7。
 
@@ -10896,9 +10896,9 @@ GMGS2-08 岩芯冷泉碳酸盐胶结物的铀钍年龄为距今 133,300 ± 500 �
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Abstract and Results section 3.2, Carbonate U-Th ages.
+Evidence locator / 证据位置：Results section 3.2, Carbonate U-Th ages, Table S3 and Figure 4.
 
-摘要与结果第 3.2 节：碳酸盐铀钍年龄。
+结果第 3.2 节：碳酸盐铀钍年龄，表 S3 与图 4。
 
 Evidence locator / 证据位置：Results section 3.1 and Discussion section 4.1.
 

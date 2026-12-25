@@ -15387,7 +15387,7 @@
         "method:nanosims"
       ],
       "measured_or_derived": [
-        "CO turnover, sulfate consumption and cell-specific isotope incorporation"
+        "Anoxic microcosms with CO, isotope tracers, metatranscriptomics and FISH–NanoSIMS measurements."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -15820,7 +15820,7 @@
         "method:nanosims"
       ],
       "measured_or_derived": [
-        "partner association, nifH transcripts and cell-specific 15N"
+        "Use 310 amplicon libraries to infer partners, then test associations with sorted consortia, FISH, transcripts and 15N2 NanoSIMS."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -16950,7 +16950,7 @@
         "method:shotgun-metagenomics"
       ],
       "measured_or_derived": [
-        "viral genomes, inferred hosts and candidate AMGs"
+        "Recover viral sequences, gene-sharing groups, predicted hosts and candidate auxiliary metabolic genes."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -62367,13 +62367,13 @@
     },
     "key_findings": [
       "In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation.",
-      "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface."
+      "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV."
     ],
     "limitations": [
       "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
     ],
     "cite_for": [
-      "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth."
+      "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% ± 2% of microbial biomass below those mats."
     ],
     "do_not_overcite": [
       "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
@@ -82341,7 +82341,7 @@
       "Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements."
     ],
     "cite_for": [
-      "Cite for subcellular metabolic changes in Site F mussel gills after experimental methane deprivation."
+      "Cite for subcellular metabolic changes in Gigantidas platifrons gills from a South China Sea cold seep at 22°06′N, 119°17′E after experimental methane deprivation."
     ],
     "do_not_overcite": [
       "Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements."
@@ -82489,14 +82489,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea, lower than equilibrium values expected for 1–5 °C water.",
-      "The Δ47 offset is on the order of 0.1‰ below equilibrium and translates to apparent carbonate formation temperatures up to 52 °C warmer than ambient bottom water."
+      "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water.",
+      "The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C."
     ],
     "limitations": [
       "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
     ],
     "cite_for": [
-      "Cite for disequilibrium clumped-isotope temperatures in modern seep carbonates, which can appear up to about 50 °C warmer than ambient water."
+      "Cite for disequilibrium clumped-isotope signatures in modern seep carbonates, which yield apparent formation temperatures from −3 to 52 °C while bottom waters are below 5 °C."
     ],
     "do_not_overcite": [
       "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
@@ -82557,7 +82557,7 @@
         "method:seismic-reflection-profiling"
       ],
       "measured_or_derived": [
-        "ROV bubble-stream observations and sulfate-profile diffusion calculations.",
+        "ROV bubble-stream observations extrapolated to the mapped flare field, and sulfate-profile diffusion calculations.",
         "Seismic mapping of the BSR, flare locations and water-column temperature measurements."
       ],
       "focal_taxa": [],
@@ -82567,7 +82567,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Advective methane flux in the flares was 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
+      "After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
       "The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m."
     ],
     "limitations": [
@@ -83037,8 +83037,8 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur, while the ΔsoxB mutant did not.",
-      "In 0–40 cm seep sediments, metagenome-assembled genomes containing both tsdA and soxB homologs made up about 25% of bacterial metagenomes."
+      "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant.",
+      "In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes."
     ],
     "limitations": [
       "The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text."
@@ -83435,6 +83435,173 @@
       "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-12-25",
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "doi": "10.1128/mbio.01348-15",
+    "citation_key": "FLHydrateRidgeCarbonateMicrobialAssemblages",
+    "title": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+    "year": 2015,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:northeast-pacific-seeps",
+      "region:costa-rica-seeps",
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "16S iTag survey and 13-month seafloor carbonate transplants",
+    "compartments": [
+      "carbonate",
+      "sediment",
+      "bottom-water"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "sulfur"
+    ],
+    "sites": [
+      "northeast-pacific",
+      "costa-rica",
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "Most samples (114 of 134) are from Hydrate Ridge, Cascadia margin. Additional carbonates came from the Costa Rica margin and the Eel River Basin.",
+      "temporal_scope": "Native samples and 13-month seafloor transplantation and colonization experiments. The paper was first published on 31 December 2015.",
+      "sample_design": "Compared microbial assemblages among carbonates, sediments, nodules, bottom water and wood, then transplanted carbonates between active and low-activity seep stations for 13 months.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-carbonate",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-transplant"
+      ],
+      "measured_or_derived": [
+        "16S iTag sequencing and ordination of 134 native and experimental seep samples.",
+        "OTU overlap between native active carbonates and carbonates transplanted to low-activity stations."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:community-assembly",
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study.",
+      "After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations."
+    ],
+    "limitations": [
+      "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+    ],
+    "cite_for": [
+      "Cite for distinct carbonate-hosted seep assemblages and for OTU loss after carbonates were moved from active to low-activity stations."
+    ],
+    "do_not_overcite": [
+      "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4701829/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "doi": "10.1038/ismej.2015.145",
+    "citation_key": "FLCostaRicaAnmeDssFishNanosims",
+    "title": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+    "year": 2016,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:costa-rica-seeps",
+      "region:northeast-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Methane and argon incubations with RNA surveys and FISH-NanoSIMS",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "sulfur",
+      "nitrogen",
+      "community"
+    ],
+    "sites": [
+      "costa-rica",
+      "northeast-pacific"
+    ],
+    "study_profile": {
+      "spatial_scope": "Sediment incubations from Mound 12, Costa Rica. ANME-1 FISH-NanoSIMS used Eel River Basin sediment because Mound 12 had few ANME-1 cells.",
+      "temporal_scope": "Costa Rica cores were collected in January 2010 and incubated for up to 275 days. Eel River Basin cores were collected in October 2006. The paper was first published online on 22 September 2015.",
+      "sample_design": "Incubated seep sediment with methane or argon and 15N2 or 15NH4+, then compared DNA and RNA surveys with single-cell FISH-NanoSIMS.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:fluorescence-in-situ-hybridization",
+        "method:nanosims",
+        "method:in-situ-incubation"
+      ],
+      "measured_or_derived": [
+        "FISH-NanoSIMS of ANME-2-DSS consortia in the argon and 15NH4+ incubation CR18.",
+        "CARD-FISH and NanoSIMS of single DSS and DSB cells in incubation CR18."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells).",
+      "In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+."
+    ],
+    "limitations": [
+      "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
+    ],
+    "cite_for": [
+      "Cite for methane-dependent anabolic activity of ANME-2-DSS consortia and for continued ammonium uptake by some single DSS and DSB cells without methane."
+    ],
+    "do_not_overcite": [
+      "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817681/",
       "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
       "verified_fields": [
         "global-cold-seeps"

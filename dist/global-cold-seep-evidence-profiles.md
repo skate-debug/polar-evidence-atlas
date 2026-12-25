@@ -2700,9 +2700,9 @@ Sampling time / 采样时间：Dives were conducted from 8 July to 17 August 202
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: discovery of hadal seep communities, Figures 1 and 2a.
+Evidence locator / 证据位置：Results: Chemosynthetic community distribution and diversity, Figures 1 and 2; dive FDZ 271.
 
-结果：深渊冷泉群落的发现，图 1 与图 2a。
+结果：化能合成群落的分布与多样性，图 1 与图 2；FDZ 271 潜次。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12443634/) · `src:fl-hadal-trench-cold-seep-communities` · Regional comparison / 区域比较
 
@@ -2772,7 +2772,7 @@ Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2
 
 Evidence locator / 证据位置：Results: reference set of Methanovorans MAGs, Figure 1.
 
-结果：Methanovorans MAG 参考集，图 1。
+结果：Methanovorans 宏基因组组装基因组参考集，图 1。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12180501/) · `src:fl-anme3-methanovorans-evolution` · Mechanistic precedent / 机制先例
 
@@ -5040,9 +5040,9 @@ Sampling time / 采样时间：A one-time sediment survey of recently discovered
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract.
+Evidence locator / 证据位置：Results: class- and order-level seep communities and ANME sequence-variant differences, Figures 3 and 4.
 
-摘要。
+结果：纲与目水平的冷泉群落及 ANME 序列变异差异，图 3 与图 4。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/) · `src:fl-us-atlantic-margin-seep-microbiome` · Regional comparison / 区域比较
 
@@ -5112,7 +5112,7 @@ Sampling time / 采样时间：Cores span sediment from near the surface to the 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: potential methanogenic activity rates, Figure 1b.
+Evidence locator / 证据位置：Results: Potential methanogenic activity rates, Figure 1b.
 
 结果：潜在产甲烷活性速率，图 1b。
 
@@ -5436,9 +5436,9 @@ Sampling time / 采样时间：The paper reports laboratory enrichments derived 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: quantitative assessment of amorphous carbon in AOM cultures.
+Evidence locator / 证据位置：Results: Quantitative assessment of amorphous carbon in AOM cultures.
 
-结果：甲烷厌氧氧化培养中无定形碳的定量评估。
+结果：厌氧甲烷氧化培养物中无定形碳的定量评估。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC8550235/) · `src:fl-nile-fan-anme-amorphous-carbon` · Mechanistic precedent / 机制先例
 
@@ -6130,9 +6130,9 @@ Ketzer, M., Praeg, D., Rodrigues, L. F., Augustin, A., Pivel, M. A. G., Rahmati-
 
 绘制似海底反射层与羽流，采集气泡、水合物与孔隙水，并将羽流的平流通量与由硫酸盐剖面得到的甲烷扩散通量比较。
 
-**Finding / 发现**: Advective methane flux in the flares was 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1. The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m.
+**Finding / 发现**: After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1. The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m.
 
-羽流中的甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。 麻坑区与羽流位于 515—520 米似海底反射层出露处的下坡，而现今温度把天然气水合物稳定域上限界于 550—585 米。
+在把观测到的气泡流速率用于全部 394 个已填图羽流、并假定每个羽流含五条气泡流之后，论文估算甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。 麻坑区与羽流位于 515—520 米似海底反射层出露处的下坡，而现今温度把天然气水合物稳定域上限界于 550—585 米。
 
 **Citation limits / 引用边界**: The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations.
 
@@ -6146,7 +6146,7 @@ Sampling time / 采样时间：The CONEGAS project ran from 2010 to 2019. Histor
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: advective versus diffusive gas fluxes.
+Evidence locator / 证据位置：Results: Advective vs diffusive gas fluxes.
 
 结果：平流与扩散气体通量。
 
@@ -7216,7 +7216,7 @@ Sampling time / 采样时间：The simulations cover 30,000–15,000 years BP. E
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: modelling the dynamic changes of the hydrate stability zone, Figure 4.
+Evidence locator / 证据位置：Results: Modelling the dynamic changes of the hydrate stability zone, Figure 4.
 
 结果：水合物稳定域动态变化模拟，图 4。
 
@@ -7430,9 +7430,9 @@ Sampling time / 采样时间：The sponge was collected in May 2013 during a KAU
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: metagenome information and genome binning; phylogenetic placement.
+Evidence locator / 证据位置：Results: Metagenome information and genome binning; Phylogeny of Gsub.
 
-结果：宏基因组信息与基因组分箱；系统发育位置。
+结果：宏基因组信息与基因组分箱；Gsub 的系统发育。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC5361782/) · `src:fl-red-sea-seep-sponge-symbiont-genome` · Regional comparison / 区域比较
 
@@ -7676,6 +7676,42 @@ Crossref 摘要：次表层甲基汞产生，以及表层的大气与河流输�
 
 [Inspected source / 核查来源](https://doi.org/10.1002/2015gb005280) · `src:gcs-arctic-mercury-budget` · Habitat context / 生境背景
 
+## Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses
+
+用平行转录与 FISH-NanoSIMS 评估甲烷冷泉微生物的活性与相互作用
+
+Dekas, A. E., Connon, S. A., Chadwick, G. L., Trembath-Reichert, E., & Orphan, V. J. (2016). Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses. *The ISME Journal, 10*(3), 678–692. https://doi.org/10.1038/ismej.2015.145
+
+**Study scope / 研究范围**: Sediment incubations from Mound 12, Costa Rica. ANME-1 FISH-NanoSIMS used Eel River Basin sediment because Mound 12 had few ANME-1 cells.
+
+哥斯达黎加 12 号丘的沉积物培养。ANME-1 的 FISH-NanoSIMS 使用鳗鱼河盆地沉积物，因为 12 号丘的 ANME-1 细胞很少。
+
+**Design / 研究设计**: Incubated seep sediment with methane or argon and 15N2 or 15NH4+, then compared DNA and RNA surveys with single-cell FISH-NanoSIMS.
+
+用甲烷或氩气以及 15N2 或 15NH4+ 培养冷泉沉积物，再将 DNA 与 RNA 调查同单细胞 FISH-NanoSIMS 对照。
+
+**Finding / 发现**: ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells). In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+.
+
+ANME-2-DSS 联合体在无甲烷时仍然存在，但这些联合体在无甲烷培养后的 15NH4+ 摄取低于检测限（n = 4 个联合体，约 550 个细胞）。 在同一无甲烷培养中，所测 7 个单独 DSS 细胞全部、7 个单独 DSB 细胞中有 4 个因摄取 15NH4+ 而富集 15N。
+
+**Citation limits / 引用边界**: FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded.
+
+FISH-NanoSIMS 只检查了少量细胞。作者指出，不能排除未测 ANME-2 或 ANME 相关 DSS 细胞中存在未检出的铵摄取。
+
+**Discussion use / 讨论用途**: Cite for methane-dependent anabolic activity of ANME-2-DSS consortia and for continued ammonium uptake by some single DSS and DSB cells without methane.
+
+可引用于 ANME-2-DSS 联合体依赖甲烷的合成代谢活性，以及部分单独 DSS 与 DSB 细胞在无甲烷时仍摄取铵。
+
+Sampling time / 采样时间：Costa Rica cores were collected in January 2010 and incubated for up to 275 days. Eel River Basin cores were collected in October 2006. The paper was first published online on 22 September 2015. 哥斯达黎加岩芯于 2010 年 1 月采集，培养最长 275 天。鳗鱼河盆地岩芯于 2006 年 10 月采集。论文于 2015 年 9 月 22 日在线首次发表。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: anabolic activity of ANME-2-DSS consortia without methane, Figures 2c and 3a.
+
+结果：无甲烷时 ANME-2-DSS 联合体的合成代谢活性，图 2c 与图 3a。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4817681/) · `src:fl-costa-rica-anme-dss-fish-nanosims` · Mechanistic precedent / 机制先例
+
 ## Effects of climate change on methane emissions from seafloor sediments in the Arctic Ocean: A review
 
 气候变化对北冰洋海底甲烷排放影响的综述
@@ -7758,23 +7794,23 @@ Loyd, S. J., Sample, J., Tripati, R. E., Defliese, W. F., Brooks, K., Hovland, M
 
 微钻泥晶与纤维状碳酸盐，测定 Δ47、δ13C 与 δ18O，并将表观温度与实测底层水温比较。
 
-**Finding / 发现**: Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea, lower than equilibrium values expected for 1–5 °C water. The Δ47 offset is on the order of 0.1‰ below equilibrium and translates to apparent carbonate formation temperatures up to 52 °C warmer than ambient bottom water.
+**Finding / 发现**: Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water. The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C.
 
-现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰，低于 1—5 °C 水体的预期平衡值。 Δ47 偏离平衡值约 0.1‰，换算后的碳酸盐表观形成温度可比周围底层水高出最多 52 °C。
+现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰。作者报告这些组成换算出的温度始终高于周围底层水。 Δ47 比平衡沉淀的预期值低约 0.1‰。这种不平衡换算出的表观形成温度为 −3 至 52 °C，而现代冷泉附近底层水均低于 5 °C。
 
 **Citation limits / 引用边界**: The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures.
 
 该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。
 
-**Discussion use / 讨论用途**: Cite for disequilibrium clumped-isotope temperatures in modern seep carbonates, which can appear up to about 50 °C warmer than ambient water.
+**Discussion use / 讨论用途**: Cite for disequilibrium clumped-isotope signatures in modern seep carbonates, which yield apparent formation temperatures from −3 to 52 °C while bottom waters are below 5 °C.
 
-可引用于现代冷泉碳酸盐团簇同位素温度的不平衡，其表观温度可比周围水体高出最多约 50 °C。
+可引用于现代冷泉碳酸盐的团簇同位素不平衡：表观形成温度为 −3 至 52 °C，而底层水低于 5 °C。
 
 Sampling time / 采样时间：Modern samples are recently forming seep carbonates. Bottom-water temperatures at the modern sites are about 0–5 °C. The paper was published on 22 July 2016. 现代样品为近期形成的冷泉碳酸盐。现代站点底层水温约 0—5 °C。论文发表于 2016 年 7 月 22 日。
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Results: modern cold seep carbonates, Figure 5 and Tables 1–2.
+Evidence locator / 证据位置：Results: Modern cold seep carbonates, Figure 5 and Tables 1–2.
 
 结果：现代冷泉碳酸盐，图 5 与表 1—2。
 
@@ -7815,6 +7851,42 @@ Evidence locator / 证据位置：Conclusion.
 结论。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4386351/) · `src:fl-global-seep-microbiome-dispersion` · Regional comparison / 区域比较
+
+## Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages
+
+甲烷冷泉碳酸盐承载独特、多样且动态的微生物群落
+
+Case, D. H., Pasulka, A. L., Marlow, J. J., Grupe, B. M., Levin, L. A., & Orphan, V. J. (2015). Methane seep carbonates host distinct, diverse, and dynamic microbial assemblages. *mBio, 6*(6), Article e01348-15. https://doi.org/10.1128/mbio.01348-15
+
+**Study scope / 研究范围**: Most samples (114 of 134) are from Hydrate Ridge, Cascadia margin. Additional carbonates came from the Costa Rica margin and the Eel River Basin.
+
+134 个样品中有 114 个来自卡斯卡迪亚陆缘的水合物脊。另有碳酸盐来自哥斯达黎加陆缘和鳗鱼河盆地。
+
+**Design / 研究设计**: Compared microbial assemblages among carbonates, sediments, nodules, bottom water and wood, then transplanted carbonates between active and low-activity seep stations for 13 months.
+
+比较碳酸盐、沉积物、结核、底层水与沉木的微生物群落，再把碳酸盐在活动与低活动冷泉站位之间移植 13 个月。
+
+**Finding / 发现**: Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study. After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations.
+
+微生物群落最强的分异因素是生境基质（R = 0.49；P < 0.001），且碳酸盐的 OTU 丰富度高于本研究中的其他基质。 经过 13 个月，从水合物脊活动站位移到低活动站位的碳酸盐，在配对的 HR-3/-4 与 HR-7/-8 站位分别丢失了原生活动对照碳酸盐所检出 OTU 的 68% 和 52%。
+
+**Citation limits / 引用边界**: The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover.
+
+iTag 方案可能低估 ANME-2、略高估 ANME-1。移植结果来自水合物脊的四块碳酸盐，不是全球群落更替速率。
+
+**Discussion use / 讨论用途**: Cite for distinct carbonate-hosted seep assemblages and for OTU loss after carbonates were moved from active to low-activity stations.
+
+可引用于碳酸盐承载的独特冷泉群落，以及碳酸盐从活动站位移到低活动站位后的 OTU 丢失。
+
+Sampling time / 采样时间：Native samples and 13-month seafloor transplantation and colonization experiments. The paper was first published on 31 December 2015. 原位样品以及为期 13 个月的海底移植与定殖实验。论文首次发表于 2015 年 12 月 31 日。
+
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: Carbonates host distinct and diverse seep microbial assemblages, Figures 1A and 2A.
+
+结果：碳酸盐承载独特且多样的冷泉微生物群落，图 1A 与图 2A。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4701829/) · `src:fl-hydrate-ridge-carbonate-microbial-assemblages` · Regional comparison / 区域比较
 
 ## Role of tectonic stress in seepage evolution along the gas hydrate‐charged Vestnesa Ridge, Fram Strait
 
@@ -7916,7 +7988,7 @@ Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查
 
 Evidence locator / 证据位置：Results: alkane-dependent microbial activity, Figure 2.
 
-结果：依赖烷烃的微生物活性，图 2。
+结果：烷烃依赖的微生物活性，图 2。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4184016/) · `src:fl-amon-guaymas-dss-alkane-degraders` · Regional comparison / 区域比较
 
@@ -7952,7 +8024,7 @@ Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查
 
 Evidence locator / 证据位置：Results: isotope measurements for DIC and sulfate, Figure 2.
 
-结果：溶解无机碳与硫酸盐的同位素测定，图 2。
+结果：溶解无机碳与硫酸盐的同位素测量，图 2。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC4209987/) · `src:fl-hydrate-ridge-iron-oxides-stimulate-aom` · Regional comparison / 区域比较
 
@@ -8160,9 +8232,9 @@ Sampling time / 采样时间：The model uses present-day ocean temperature and 
 
 Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Abstract and Results: global inventory, Figures 1 and 3.
+Evidence locator / 证据位置：Results: global inventory of 1,700 Pg of C, Figures 1 and 3.
 
-摘要与结果：全球储量，图 1 与图 3。
+结果：全球储量 1,700 Pg C，图 1 与图 3。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/) · `src:fl-ocean-hydrates-slow-tipping-point` · Mechanistic precedent / 机制先例
 
@@ -8214,25 +8286,25 @@ Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., &
 
 结合克隆文库、mcrA 分析与 FISH，绘制 HMMV 各生境的好氧与厌氧甲烷氧化菌。
 
-**Finding / 发现**: In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation. ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.
+**Finding / 发现**: In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation. ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV.
 
-在环绕 HMMV 中心的贝日阿托氏菌席之下的沉积物中，ANME-3 分支的甲烷氧化古菌主导厌氧甲烷氧化带。 ANME-3/脱硫球茎菌聚集体在表层以下 2—3 厘米处最高占微生物总生物量的 94% ± 2%。
+在环绕 HMMV 中心的贝日阿托氏菌席之下的沉积物中，ANME-3 分支的甲烷氧化古菌主导厌氧甲烷氧化带。 在 HMMV 贝日阿托氏菌席之下，ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。
 
 **Citation limits / 引用边界**: The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey.
 
 生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。
 
-**Discussion use / 讨论用途**: Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth.
+**Discussion use / 讨论用途**: Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% ± 2% of microbial biomass below those mats.
 
-可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。
+可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及这些菌席之下 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。
 
 Sampling time / 采样时间：A site survey of HMMV sediments; the inspected passages do not give a single cruise year. HMMV 沉积物站点调查；所核查段落未给出单一航次年。
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract.
+Evidence locator / 证据位置：Results and Discussion: Habitat and diversity of anaerobic methanotrophs.
 
-摘要。
+结果与讨论：厌氧甲烷氧化菌的生境与多样性。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC1907091/) · `src:fl-haakon-mosby-anme3-methane-oxidizers` · Regional comparison / 区域比较
 
@@ -8508,9 +8580,9 @@ Sampling time / 采样时间：Samples were collected on research cruises from 1
 
 Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Abstract and Results: direct microscopic counts, Table 3.
+Evidence locator / 证据位置：Abstract and Results: Direct microscopic counts of cells in hydrate, Table 3.
 
-摘要与结果：直接显微计数，表 3。
+摘要与结果：水合物中细胞的直接显微计数，表 3。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/) · `src:fl-gulf-mexico-hydrate-associated-microbes` · Regional comparison / 区域比较
 

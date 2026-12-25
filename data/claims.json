@@ -1578,7 +1578,7 @@
     "scope": "Six global seep sites, including Haima, Site F, and Haiyang 4; sediments to 430 cm.",
     "evidence_type": "inferred",
     "evidence_basis": "Microdiversity and selection analysis for 39 abundant methane-oxidizing and sulfate-reducing species from 68 metagenomes.",
-    "locator": "Abstract; Methods: Metagenomes for deep-sea cold seep sediments",
+    "locator": "Results: Genomic variations across different phylogenetic groups; depth-dependent microdiversity.",
     "confidence": "moderate",
     "confidence_note": "Global aggregate results must be distinguished from SCS-specific populations; sampling and read coverage affect microdiversity recovery."
   },
@@ -1620,7 +1620,7 @@
     "scope": "Formosa cold seep, seawater–sediment interface and reduced sediment.",
     "evidence_type": "inferred",
     "evidence_basis": "Sulfurovum/Sulfurimonas isolates integrated with comparative genomes, transcripts, geochemistry, and gas-tight in situ sampling.",
-    "locator": "Abstract; Sampling and",
+    "locator": "Results: Hydrogen oxidation; Sulfur oxidation; Microbe-mediated nitrate consumption; Metatranscriptomic analysis.",
     "confidence": "moderate",
     "confidence_note": "Functions of cultured representatives and expressed pathways should not be assigned uniformly to all Campylobacterota."
   },
@@ -1634,7 +1634,7 @@
     "scope": "Two active and one extinct Haima seep site; upper 18–20 cm sediments.",
     "evidence_type": "inferred",
     "evidence_basis": "Viral genomes, predicted hosts, defense systems, and population nucleotide diversity recovered from bulk sediment metagenomes.",
-    "locator": "Abstract; Sample description, metagenomic sequencing and analysis",
+    "locator": "Results and discussion: Novel viral genomes linked to 36 microbial phyla; Cold seep viruses are genetically conserved.",
     "confidence": "moderate",
     "confidence_note": "Host links and auxiliary functions are computational predictions; sequence recovery does not demonstrate active infection."
   },
@@ -1760,7 +1760,7 @@
     "scope": "Sixteen global seep sites, including Haima and Qiongdongnan samples.",
     "evidence_type": "inferred",
     "evidence_basis": "Protein-model classification integrated with genomes, transcripts, porewater chemistry, metabolomics, and enzyme validation.",
-    "locator": "Abstract; Metagenomic and metatranscriptomic datasets and processing",
+    "locator": "Results and discussion: Remote homology detection of alkaline phosphatases; Archaea are key players; viral phosphorus-cycling AMGs.",
     "confidence": "moderate",
     "confidence_note": "Global protein-family totals are not SCS-specific counts; annotations do not establish phosphorus flux for every host."
   },
@@ -1816,7 +1816,7 @@
     "scope": "Seventeen global seep sites; SCS sequences contribute to the comparative catalog.",
     "evidence_type": "inferred",
     "evidence_basis": "Microbial defense and viral anti-defense genes compared across genomes; selected candidate defenses experimentally tested.",
-    "locator": "Abstract; Methods: Metagenomic datasets",
+    "locator": "Results and discussion: candidate defense systems and experimental validation, including plaque assays in Figure 1b.",
     "confidence": "moderate",
     "confidence_note": "Laboratory validation covers selected systems; co-occurrence does not establish synergism or infection rates in seep sediment."
   },
@@ -1858,7 +1858,7 @@
     "scope": "Early-stage and mature South China Sea seep sediments.",
     "evidence_type": "reported",
     "evidence_basis": "14C labeling, omics, and gas-production analyses tested nitrate/nitrite-linked methane oxidation and N2O formation.",
-    "locator": "Abstract; Sample collection and geochemical analysis",
+    "locator": "Results: Potential rates of nitrate/nitrite-coupled methane oxidation; Methane-stimulated N2O production.",
     "confidence": "moderate",
     "confidence_note": "Potential rates and amendment responses cannot be treated as continuous natural emissions or global climate offsets."
   },
@@ -1900,7 +1900,7 @@
     "scope": "Archivesica marissinica and sulfur-oxidizing symbionts at Haima, including HM-2 and HM-3.",
     "evidence_type": "reported",
     "evidence_basis": "In situ clam transplantation with host/symbiont molecular profiling under moderate and severe sulfide shortage.",
-    "locator": "Abstract",
+    "locator": "Results and discussion: Symbiont abundance responses to moderate (HM-3) and severe (HM-2) sulfide depletion; Host responses.",
     "confidence": "moderate",
     "confidence_note": "Molecular associations support a proposed buffering mechanism but do not directly measure symbiont carbon transfer or long-term resilience."
   },
@@ -3384,7 +3384,7 @@
     "scope": "Jaco Scar seep sediments off Costa Rica, collected at 1,811 m water depth.",
     "evidence_type": "reported",
     "evidence_basis": "Anoxic microcosms with CO, isotope tracers, metatranscriptomics and FISH–NanoSIMS measurements.",
-    "locator": "Abstract; Methods: Sediment collection and processing and Medium composition.",
+    "locator": "Results: ANME-SRB consortia can respire CO and sulfate; CO oxidation includes an additional electron sink; FISH–nanoSIMS anabolic activity.",
     "confidence": "moderate",
     "confidence_note": "CO-amended microcosms establish metabolic flexibility, without showing the field prevalence or flux contribution of this pathway in SCS seeps."
   },
@@ -3468,7 +3468,7 @@
     "scope": "Costa Rica methane-seep sediments from the 2017 ROC HITS expedition.",
     "evidence_type": "reported",
     "evidence_basis": "Use 310 amplicon libraries to infer partners, then test associations with sorted consortia, FISH, transcripts and 15N2 NanoSIMS.",
-    "locator": "Abstract; Methods: Sample origin and processing.",
+    "locator": "Results: FISH association of SEEP-SRB1g with ANME-2b; 15N2 FISH-nanoSIMS of consortium-specific nitrogen fixation.",
     "confidence": "moderate",
     "confidence_note": "Validated partnerships are consortium-specific; network correlations alone cannot identify direct interactions in another dataset."
   },
@@ -3692,7 +3692,7 @@
     "scope": "Twenty-eight sediment metagenomes across seven Arctic, Pacific, Atlantic, Gulf of Mexico and Mediterranean seep areas, without SCS samples in this compilation.",
     "evidence_type": "inferred",
     "evidence_basis": "Recover viral sequences, gene-sharing groups, predicted hosts and candidate auxiliary metabolic genes.",
-    "locator": "Abstract; Methods: Collection of metagenomic data sets for deep sea cold seeps.",
+    "locator": "Results and discussion: Viruses from cold seep sediments are diverse and novel; Virus–host linkages.",
     "confidence": "moderate",
     "confidence_note": "Host predictions, lifestyle ratios and AMG annotations do not demonstrate infection, lysis or changed host metabolic flux."
   },
@@ -16068,7 +16068,7 @@
     "scope": "Four cold seeps on the northern US Atlantic margin, sampled with nearby non-seep sediments.",
     "evidence_type": "reported",
     "evidence_basis": "16S rRNA and mcrA amplicon sequencing.",
-    "locator": "Abstract.",
+    "locator": "Results: class- and order-level seep communities and ANME sequence-variant differences, Figures 3 and 4.",
     "confidence": "moderate",
     "confidence_note": "The survey is four seeps on one margin, and assembly inferences come from ecological indices rather than experimental manipulation."
   },
@@ -16082,7 +16082,7 @@
     "scope": "Four cold seeps on the northern US Atlantic margin, sampled with nearby non-seep sediments.",
     "evidence_type": "inferred",
     "evidence_basis": "Null-model assembly indices comparing seep and non-seep sediments.",
-    "locator": "Abstract.",
+    "locator": "Results: Influence of deterministic versus stochastic processes in Seep and non-Seep community assembly.",
     "confidence": "moderate",
     "confidence_note": "The survey is four seeps on one margin, and assembly inferences come from ecological indices rather than experimental manipulation."
   },
@@ -16096,7 +16096,7 @@
     "scope": "Haakon Mosby Mud Volcano in the Barents Sea, including the centre, Beggiatoa mats and the tubeworm rim.",
     "evidence_type": "reported",
     "evidence_basis": "Clone libraries, mcrA and FISH.",
-    "locator": "Abstract.",
+    "locator": "Results and Discussion: Habitat and diversity of anaerobic methanotrophs.",
     "confidence": "moderate",
     "confidence_note": "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
   },
@@ -16106,11 +16106,11 @@
     "subject": "src:fl-haakon-mosby-anme3-methane-oxidizers",
     "predicate": "harbours",
     "object": "taxon:anme",
-    "statement": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.",
+    "statement": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV.",
     "scope": "Haakon Mosby Mud Volcano in the Barents Sea, including the centre, Beggiatoa mats and the tubeworm rim.",
     "evidence_type": "reported",
     "evidence_basis": "FISH biomass estimates.",
-    "locator": "Abstract.",
+    "locator": "Discussion: Habitat and diversity of anaerobic methanotrophs.",
     "confidence": "moderate",
     "confidence_note": "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
   },
@@ -24482,7 +24482,7 @@
     "scope": "GMGS2-08 drill site in the Dongsha area, northern South China Sea, at about 800 m water depth. Two seep-carbonate layers in core 08F were sampled at 58.95–59.46 mbsf and 61.52–62.55 mbsf.",
     "evidence_type": "reported",
     "evidence_basis": "U/Th dating of 36 cement samples and five matrix samples from two carbonate layers.",
-    "locator": "Abstract and Results section 3.2, Carbonate U-Th ages.",
+    "locator": "Results section 3.2, Carbonate U-Th ages, Table S3 and Figure 4.",
     "confidence": "moderate",
     "confidence_note": "The ages date carbonate precipitation at one drill site. The methane-flux estimate uses assumed hydrate area, thickness and saturation, and the paper states that past methane fluxes remain inaccurate."
   },
@@ -24510,7 +24510,7 @@
     "scope": "Three Catillopecten margaritatus individuals collected at the Haima seep, 16°54.04′N, 110°28.47′E, at 1,433–1,441 m.",
     "evidence_type": "reported",
     "evidence_basis": "Gill 16S amplicon sequencing plus HE, FISH and TEM imaging.",
-    "locator": "Results: symbionts are thiotrophic and located outside the scallop gill cells; scallop gill harbors one dominant thiotrophic symbiont strain.",
+    "locator": "Results: Symbionts are thiotrophic and located outside the scallop’s gill cells; Scallop gill harbors one dominant thiotrophic symbiont strain, Figures 1 and 3.",
     "confidence": "moderate",
     "confidence_note": "The study describes three individuals from one seep. Transcript abundance is not a measured sulfide-oxidation or carbon-fixation rate, and mixotrophy is inferred from the digestive gland and a published δ15N value."
   },
@@ -24524,7 +24524,7 @@
     "scope": "Three Catillopecten margaritatus individuals collected at the Haima seep, 16°54.04′N, 110°28.47′E, at 1,433–1,441 m.",
     "evidence_type": "inferred",
     "evidence_basis": "Hybrid genome assembly and gill metatranscriptomes from two replicates.",
-    "locator": "Results: glass scallop ectosymbiont genome; chemosynthetic capabilities; sulfur metabolism.",
+    "locator": "Results: Glass scallop ectosymbiont genome and chemosynthetic capabilities, Figures 3, 6 and 7.",
     "confidence": "moderate",
     "confidence_note": "The study describes three individuals from one seep. Transcript abundance is not a measured sulfide-oxidation or carbon-fixation rate, and mixotrophy is inferred from the digestive gland and a published δ15N value."
   },
@@ -24538,7 +24538,7 @@
     "scope": "Paraescarpia echinospica. The single-cell specimen was fixed in situ at Site F, 22.11618°N, 119.2853°E, at 1,145 m. Additional worms for other experiments came from Haima.",
     "evidence_type": "reported",
     "evidence_basis": "10X Chromium single-cell RNA sequencing of FACS-sorted trophosome cells, with spatial validation of marker transcripts.",
-    "locator": "Results: bacteriocytes and microniches in the trophosome, Figure 4.",
+    "locator": "Results: Bacteriocytes and microniches in the trophosome, Figure 4A–B.",
     "confidence": "moderate",
     "confidence_note": "The single-cell atlas is from one trophosome. The polyadenylate-capture method mainly recovered host transcripts, not symbiont transcripts, and the functional split between periphery and center is inferred from marker genes."
   },
@@ -24552,7 +24552,7 @@
     "scope": "Paraescarpia echinospica. The single-cell specimen was fixed in situ at Site F, 22.11618°N, 119.2853°E, at 1,145 m. Additional worms for other experiments came from Haima.",
     "evidence_type": "reported",
     "evidence_basis": "Differential expression between bacteriocyte clusters and in situ hybridization of cathepsin markers.",
-    "locator": "Results: bacteriocytes and microniches, Figure 4B and 4I–J.",
+    "locator": "Results: Bacteriocytes and microniches in the trophosome, Figure 4B and 4I–J.",
     "confidence": "moderate",
     "confidence_note": "The single-cell atlas is from one trophosome. The polyadenylate-capture method mainly recovered host transcripts, not symbiont transcripts, and the functional split between periphery and center is inferred from marker genes."
   },
@@ -24580,7 +24580,7 @@
     "scope": "Gigantidas platifrons collected from an active South China Sea cold seep at 22°06′N, 119°17′E, 1,113 m.",
     "evidence_type": "reported",
     "evidence_basis": "Normalized Raman peak areas compared with LC–MS and GC–MS metabolomics.",
-    "locator": "Results: quantitative spectral analysis of metabolic reprogramming during methane deprivation.",
+    "locator": "Results: Quantitative spectral analysis elucidates metabolic reprogramming during methane deprivation, Des-4w to Des-10w.",
     "confidence": "moderate",
     "confidence_note": "Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements."
   },
@@ -24594,7 +24594,7 @@
     "scope": "Gigantidas platifrons at the Site F cold seep. The methane-rich Fanmao site was at 22°06′55.425″N, 119°17′08.287″E and 1,117 m; the starvation site was nearby at 1,147.42 m.",
     "evidence_type": "reported",
     "evidence_basis": "In situ transplant and single-nucleus RNA sequencing of gill tissue.",
-    "locator": "Results: cell-type-specific acclimatisation; Materials and methods: in situ transplant.",
+    "locator": "Results: Cell-type-specific response to environmental stresses; Materials and methods: in situ transplant.",
     "confidence": "moderate",
     "confidence_note": "Each state pooled three mussels before sequencing. The transplant lasted only 14 days, and the paper describes the reconstitution result as preliminary."
   },
@@ -24608,7 +24608,7 @@
     "scope": "Gigantidas platifrons at the Site F cold seep. The methane-rich Fanmao site was at 22°06′55.425″N, 119°17′08.287″E and 1,117 m; the starvation site was nearby at 1,147.42 m.",
     "evidence_type": "reported",
     "evidence_basis": "Differential expression between reconstituted and starved gill states.",
-    "locator": "Results: reconstitution after return to the methane-rich site.",
+    "locator": "Results: reconstitution after return to the methane-rich site, fatty-acid metabolism genes including ACSBG2-like, ELOVL7-like and FADS1-like.",
     "confidence": "moderate",
     "confidence_note": "Each state pooled three mussels before sequencing. The transplant lasted only 14 days, and the paper describes the reconstitution result as preliminary."
   },
@@ -24618,11 +24618,11 @@
     "subject": "src:fl-seep-carbonate-clumped-isotope-disequilibrium",
     "predicate": "associated_with",
     "object": "habitat:seep-carbonate",
-    "statement": "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea, lower than equilibrium values expected for 1–5 °C water.",
+    "statement": "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water.",
     "scope": "Modern carbonates from Hydrate Ridge, offshore Costa Rica, the Eel River Basin and the Norwegian Sea, plus ancient seep carbonates from several North American formations.",
     "evidence_type": "reported",
     "evidence_basis": "Clumped-isotope measurements of microdrilled modern seep carbonates.",
-    "locator": "Results: modern cold seep carbonates, Figure 5 and Tables 1–2.",
+    "locator": "Results: Modern cold seep carbonates, Figure 5 and Tables 1–2.",
     "confidence": "moderate",
     "confidence_note": "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
   },
@@ -24632,11 +24632,11 @@
     "subject": "src:fl-seep-carbonate-clumped-isotope-disequilibrium",
     "predicate": "associated_with",
     "object": "habitat:seep-carbonate",
-    "statement": "The Δ47 offset is on the order of 0.1‰ below equilibrium and translates to apparent carbonate formation temperatures up to 52 °C warmer than ambient bottom water.",
+    "statement": "The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C.",
     "scope": "Modern carbonates from Hydrate Ridge, offshore Costa Rica, the Eel River Basin and the Norwegian Sea, plus ancient seep carbonates from several North American formations.",
     "evidence_type": "inferred",
     "evidence_basis": "Comparison of measured Δ47 with equilibrium calibrations at the measured bottom-water temperatures.",
-    "locator": "Discussion: clumped-isotope disequilibrium and Table 3.",
+    "locator": "Discussion and conclusion: clumped-isotope disequilibrium, Figure 5 and Table 3.",
     "confidence": "moderate",
     "confidence_note": "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
   },
@@ -24646,11 +24646,11 @@
     "subject": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage",
     "predicate": "exports",
     "object": "habitat:cold-seep",
-    "statement": "Advective methane flux in the flares was 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
+    "statement": "After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
     "scope": "The upper-slope pockmark field on the Rio Grande Cone, southern Brazilian margin, in water depths of 520–660 m, immediately downslope of a BSR outcrop at 515–520 m.",
     "evidence_type": "reported",
-    "evidence_basis": "ROV bubble-stream observations and sulfate-profile diffusion calculations.",
-    "locator": "Results: advective versus diffusive gas fluxes.",
+    "evidence_basis": "ROV bubble-stream observations extrapolated to the mapped flare field, and sulfate-profile diffusion calculations.",
+    "locator": "Results: Advective vs diffusive gas fluxes.",
     "confidence": "moderate",
     "confidence_note": "The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations."
   },
@@ -24664,7 +24664,7 @@
     "scope": "The upper-slope pockmark field on the Rio Grande Cone, southern Brazilian margin, in water depths of 520–660 m, immediately downslope of a BSR outcrop at 515–520 m.",
     "evidence_type": "inferred",
     "evidence_basis": "Seismic mapping of the BSR, flare locations and water-column temperature measurements.",
-    "locator": "Results: degassing along the edge of gas hydrate stability; Discussion of contemporary warming.",
+    "locator": "Results: Degassing along the edge of gas hydrate stability, Figures 1 and 2.",
     "confidence": "moderate",
     "confidence_note": "The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations."
   },
@@ -24678,7 +24678,7 @@
     "scope": "Boreholes AT1-GT1 and AT1-C at Daini Atsumi Knoll, 33°56′N, 137°19′E, in the eastern Nankai Trough, at about 997–999 m water depth.",
     "evidence_type": "reported",
     "evidence_basis": "14C-bicarbonate radiotracer incubations of sediment slurries.",
-    "locator": "Results: potential methanogenic activity rates, Figure 1b.",
+    "locator": "Results: Potential methanogenic activity rates, Figure 1b.",
     "confidence": "moderate",
     "confidence_note": "The radiotracer rates are potential activities in slurries. Contamination tracers could not be used during coring, and the paper notes that risk."
   },
@@ -24692,7 +24692,7 @@
     "scope": "Boreholes AT1-GT1 and AT1-C at Daini Atsumi Knoll, 33°56′N, 137°19′E, in the eastern Nankai Trough, at about 997–999 m water depth.",
     "evidence_type": "reported",
     "evidence_basis": "Stable-carbon-isotope measurements of methane and dissolved inorganic carbon.",
-    "locator": "Results: geochemistry of gas and porewater.",
+    "locator": "Results: geochemistry of gas and porewater, Supplementary Table S2.",
     "confidence": "moderate",
     "confidence_note": "The radiotracer rates are potential activities in slurries. Contamination tracers could not be used during coring, and the paper notes that risk."
   },
@@ -24706,7 +24706,7 @@
     "scope": "The Nyegga pockmark field on the southern Vøring Plateau, northern sidewall of the Storegga Slide, Norwegian margin.",
     "evidence_type": "modeled",
     "evidence_basis": "Finite-difference heat-flow and hydrate-stability simulations driven by the reconstructed sedimentation history.",
-    "locator": "Results: modelling the dynamic changes of the hydrate stability zone, Figure 4.",
+    "locator": "Results: Modelling the dynamic changes of the hydrate stability zone, Figure 4.",
     "confidence": "moderate",
     "confidence_note": "The 40 m dissociation thickness and the 26–212 Mt seepage potential are model results for part of the hydrate province. The paper states that methane release to the water column is likely but not directly measured."
   },
@@ -24720,7 +24720,7 @@
     "scope": "The Nyegga pockmark field on the southern Vøring Plateau, northern sidewall of the Storegga Slide, Norwegian margin.",
     "evidence_type": "inferred",
     "evidence_basis": "Comparison of the dissociation model with radiocarbon-dated seep indicators.",
-    "locator": "Results: timing of enhanced seepage; Discussion, Figure 4.",
+    "locator": "Results: Timing of enhanced seepage from radiocarbon analysis; Discussion, Figure 4.",
     "confidence": "moderate",
     "confidence_note": "The 40 m dissociation thickness and the 26–212 Mt seepage potential are model results for part of the hydrate province. The paper states that methane release to the water column is likely but not directly measured."
   },
@@ -24734,7 +24734,7 @@
     "scope": "A Suberites sponge collected at Thuwal Seep II in the central Red Sea at 850 m.",
     "evidence_type": "reported",
     "evidence_basis": "Metagenomic assembly, coverage binning and 16S phylogeny.",
-    "locator": "Results: metagenome information and genome binning; phylogenetic placement.",
+    "locator": "Results: Metagenome information and genome binning; Phylogeny of Gsub.",
     "confidence": "moderate",
     "confidence_note": "The genome is a metagenomic bin from one sponge. Pathway presence is genomic potential, not a measured sulfide-oxidation rate."
   },
@@ -24748,7 +24748,7 @@
     "scope": "A Suberites sponge collected at Thuwal Seep II in the central Red Sea at 850 m.",
     "evidence_type": "inferred",
     "evidence_basis": "Genome annotation of the Gsub bin.",
-    "locator": "Results: functional profile of Gsub; motility.",
+    "locator": "Results: Chemoautotrophic metabolism; genome reduction and motility.",
     "confidence": "moderate",
     "confidence_note": "The genome is a metagenomic bin from one sponge. Pathway presence is genomic potential, not a measured sulfide-oxidation rate."
   },
@@ -24790,7 +24790,7 @@
     "scope": "Cold-seep communities in the Kuril-Kamchatka Trench, the Kamchatka-Aleutian Transition and the western Aleutian Trench, from 5,662 m to 9,533 m.",
     "evidence_type": "reported",
     "evidence_basis": "Manned-submersible observations during dive FDZ 271.",
-    "locator": "Results: discovery of hadal seep communities, Figures 1 and 2a.",
+    "locator": "Results: Chemosynthetic community distribution and diversity, Figures 1 and 2; dive FDZ 271.",
     "confidence": "moderate",
     "confidence_note": "Community densities are visual counts from dives. Hydrate occurrence is inferred from methane concentration and stability modelling, not from recovered hydrate."
   },
@@ -24804,7 +24804,7 @@
     "scope": "Cold-seep communities in the Kuril-Kamchatka Trench, the Kamchatka-Aleutian Transition and the western Aleutian Trench, from 5,662 m to 9,533 m.",
     "evidence_type": "reported",
     "evidence_basis": "Hydrocarbon composition and stable-isotope measurements of push-core gases and sediments.",
-    "locator": "Results: molecular and isotopic composition of seep gases, Figure 3a.",
+    "locator": "Results: Pore-water and carbonate geochemistry; gas molecular and isotopic composition, Figure 3a.",
     "confidence": "moderate",
     "confidence_note": "Community densities are visual counts from dives. Hydrate occurrence is inferred from methane concentration and stability modelling, not from recovered hydrate."
   },
@@ -24814,11 +24814,11 @@
     "subject": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur",
     "predicate": "associated_with",
     "object": "habitat:cold-seep",
-    "statement": "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur, while the ΔsoxB mutant did not.",
+    "statement": "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant.",
     "scope": "A South China Sea cold seep where Erythrobacter flavus 21-3 was isolated. The main text does not name Haima or Site F; the incubation used the ROV of R/V Kexue.",
     "evidence_type": "reported",
     "evidence_basis": "In situ dialysis incubations, SEM/TEM, EDS and Raman identification of sulfur.",
-    "locator": "Results: E. flavus 21-3 is capable of producing ZVS in the deep-sea cold seep, Figures 1 and 2.",
+    "locator": "Results: in situ ZVS formation by E. flavus 21-3, Figures 1 and 2.",
     "confidence": "moderate",
     "confidence_note": "The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text."
   },
@@ -24828,11 +24828,11 @@
     "subject": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur",
     "predicate": "harbours",
     "object": "habitat:seep-sediment",
-    "statement": "In 0–40 cm seep sediments, metagenome-assembled genomes containing both tsdA and soxB homologs made up about 25% of bacterial metagenomes.",
+    "statement": "In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes.",
     "scope": "A South China Sea cold seep where Erythrobacter flavus 21-3 was isolated. The main text does not name Haima or Site F; the incubation used the ROV of R/V Kexue.",
     "evidence_type": "reported",
     "evidence_basis": "Metagenomic survey of seep sediments from three depth intervals.",
-    "locator": "Results: broad distribution of the novel thiosulfate oxidation pathway, Figure 7.",
+    "locator": "Results: Broad distribution of the novel thiosulfate oxidation pathway, Figure 7.",
     "confidence": "moderate",
     "confidence_note": "The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text."
   },
@@ -24860,7 +24860,7 @@
     "scope": "Methane-seep sediments from Hydrate Ridge South on the Cascadia margin.",
     "evidence_type": "reported",
     "evidence_basis": "Sulfate sulfur and oxygen isotope measurements across incubation treatments.",
-    "locator": "Discussion: hematite addition and Figures 3 and 5.",
+    "locator": "Discussion: hematite addition lowered sulfate sulfur and oxygen isotope fractionation by about 50%, Figures 3 and 5.",
     "confidence": "moderate",
     "confidence_note": "These are slurry incubations, not in situ rates. The paper infers indirect iron stimulation of sulfate-driven AOM rather than direct iron-driven AOM."
   },
@@ -24874,7 +24874,7 @@
     "scope": "Gas hydrate and associated sediments from the northern Gulf of Mexico continental slope, at water depths of about 540–2,000 m.",
     "evidence_type": "reported",
     "evidence_basis": "DAPI direct counts of decomposed hydrate fluids and associated sediments.",
-    "locator": "Abstract and Results: direct microscopic counts, Table 3.",
+    "locator": "Abstract and Results: Direct microscopic counts of cells in hydrate, Table 3.",
     "confidence": "moderate",
     "confidence_note": "Clone libraries show presence, not activity. Cell counts are minima because hydrocarbons caused high fluorescence background."
   },
@@ -24888,7 +24888,7 @@
     "scope": "Gas hydrate and associated sediments from the northern Gulf of Mexico continental slope, at water depths of about 540–2,000 m.",
     "evidence_type": "reported",
     "evidence_basis": "Archaeal SSU rRNA clone library from hydrate sample AT425.",
-    "locator": "Results: Archaea, Figure 3 and Table 4.",
+    "locator": "Results: Archaea from sediment-free hydrate AT425, Figure 3 and Table 4.",
     "confidence": "moderate",
     "confidence_note": "Clone libraries show presence, not activity. Cell counts are minima because hydrocarbons caused high fluorescence background."
   },
@@ -24916,7 +24916,7 @@
     "scope": "Sediments from Amon mud volcano on the Nile deep-sea fan, a gas seep at 1,122 m, and hydrocarbon-rich sediments from Guaymas Basin.",
     "evidence_type": "reported",
     "evidence_basis": "Stable-isotope probing of 13C-butane and 13C-dodecane incubations.",
-    "locator": "Results: four DSS clades are key degraders of butane and dodecane.",
+    "locator": "Results: Four DSS clades are key degraders of butane and dodecane.",
     "confidence": "moderate",
     "confidence_note": "Guaymas Basin samples are petroleum-rich hydrothermal sediments, not a cold seep. SIP incubations identify active degraders in slurries, not in situ rates."
   },
@@ -24930,7 +24930,7 @@
     "scope": "The AOM20 enrichment came from cold seeps at the Nile deep-sea fan and was dominated by ANME-2a/c and Seep-SRB. A second enrichment came from Guaymas Basin hydrothermal vents.",
     "evidence_type": "reported",
     "evidence_basis": "Microscopy, Raman spectroscopy and gravimetric extraction of AOM biomass.",
-    "locator": "Results: quantitative assessment of amorphous carbon in AOM cultures.",
+    "locator": "Results: Quantitative assessment of amorphous carbon in AOM cultures.",
     "confidence": "moderate",
     "confidence_note": "The carbon was observed in laboratory enrichments, not quantified in undisturbed seep sediment. The Guaymas enrichment is hydrothermal, not a cold seep."
   },
@@ -24958,7 +24958,7 @@
     "scope": "A global model of stratigraphic methane hydrate and bubble inventories in ocean sediments, used as hydrate context for seep and hydrate systems.",
     "evidence_type": "modeled",
     "evidence_basis": "Global bathymetric hydrate model using ETOPO2 and Levitus temperature and oxygen fields.",
-    "locator": "Abstract and Results: global inventory, Figures 1 and 3.",
+    "locator": "Results: global inventory of 1,700 Pg of C, Figures 1 and 3.",
     "confidence": "moderate",
     "confidence_note": "This is a global model, not a seep observation. The authors state that the results are a progress report and that structural hydrate deposits were neglected."
   },
@@ -24972,8 +24972,64 @@
     "scope": "A global model of stratigraphic methane hydrate and bubble inventories in ocean sediments, used as hydrate context for seep and hydrate systems.",
     "evidence_type": "modeled",
     "evidence_basis": "CLIMBER climate simulations with fossil-fuel CO2 forcing and a critical bubble-fraction threshold.",
-    "locator": "Results and concluding discussion, Figure 8.",
+    "locator": "Results and concluding discussion: methane released over several thousand years, Figure 8.",
     "confidence": "moderate",
     "confidence_note": "This is a global model, not a seep observation. The authors state that the results are a progress report and that structural hydrate deposits were neglected."
+  },
+  {
+    "id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-carbonate-assemblages-differ-by-substrate",
+    "source_id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "subject": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "predicate": "associated_with",
+    "object": "habitat:seep-carbonate",
+    "statement": "Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study.",
+    "scope": "Most samples (114 of 134) are from Hydrate Ridge, Cascadia margin. Additional carbonates came from the Costa Rica margin and the Eel River Basin.",
+    "evidence_type": "reported",
+    "evidence_basis": "16S iTag sequencing and ordination of 134 native and experimental seep samples.",
+    "locator": "Results: Carbonates host distinct and diverse seep microbial assemblages, Figures 1A and 2A.",
+    "confidence": "moderate",
+    "confidence_note": "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+  },
+  {
+    "id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-transplant-to-low-activity-loses-native-otus",
+    "source_id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "subject": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "predicate": "decreases",
+    "object": "habitat:seep-carbonate",
+    "statement": "After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations.",
+    "scope": "Most samples (114 of 134) are from Hydrate Ridge, Cascadia margin. Additional carbonates came from the Costa Rica margin and the Eel River Basin.",
+    "evidence_type": "reported",
+    "evidence_basis": "OTU overlap between native active carbonates and carbonates transplanted to low-activity stations.",
+    "locator": "Results: Demonstration of successional dynamics: transplantation experiments, Figure 4B and C and Table S3.",
+    "confidence": "moderate",
+    "confidence_note": "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+  },
+  {
+    "id": "claim:fl-costa-rica-anme-dss-fish-nanosims-anme2-dss-dormant-without-methane",
+    "source_id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "subject": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "predicate": "associated_with",
+    "object": "taxon:anme",
+    "statement": "ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells).",
+    "scope": "Sediment incubations from Mound 12, Costa Rica. ANME-1 FISH-NanoSIMS used Eel River Basin sediment because Mound 12 had few ANME-1 cells.",
+    "evidence_type": "reported",
+    "evidence_basis": "FISH-NanoSIMS of ANME-2-DSS consortia in the argon and 15NH4+ incubation CR18.",
+    "locator": "Results: anabolic activity of ANME-2-DSS consortia without methane, Figures 2c and 3a.",
+    "confidence": "moderate",
+    "confidence_note": "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
+  },
+  {
+    "id": "claim:fl-costa-rica-anme-dss-fish-nanosims-single-dss-and-dsb-active-without-methane",
+    "source_id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "subject": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "predicate": "associated_with",
+    "object": "habitat:seep-sediment",
+    "statement": "In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+.",
+    "scope": "Sediment incubations from Mound 12, Costa Rica. ANME-1 FISH-NanoSIMS used Eel River Basin sediment because Mound 12 had few ANME-1 cells.",
+    "evidence_type": "reported",
+    "evidence_basis": "CARD-FISH and NanoSIMS of single DSS and DSB cells in incubation CR18.",
+    "locator": "Results: single-cell 15NH4+ uptake without methane, Figures 2c and 3b–c.",
+    "confidence": "moderate",
+    "confidence_note": "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
   }
 ]

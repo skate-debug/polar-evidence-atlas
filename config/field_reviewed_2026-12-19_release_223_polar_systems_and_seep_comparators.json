@@ -2538,8 +2538,8 @@
             "16S rRNA 与 mcrA 扩增子测序。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: class- and order-level seep communities and ANME sequence-variant differences, Figures 3 and 4.",
+            "结果：纲与目水平的冷泉群落及 ANME 序列变异差异，图 3 与图 4。"
           ]
         },
         {
@@ -2556,8 +2556,8 @@
             "比较冷泉与非冷泉沉积物的零模型组装指数。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: Influence of deterministic versus stochastic processes in Seep and non-Seep community assembly.",
+            "结果：确定性与随机过程对冷泉及非冷泉群落组装的影响。"
           ]
         }
       ],
@@ -2625,8 +2625,8 @@
         "结合克隆文库、mcrA 分析与 FISH，绘制 HMMV 各生境的好氧与厌氧甲烷氧化菌。"
       ],
       "use": [
-        "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth.",
-        "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。"
+        "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% ± 2% of microbial biomass below those mats.",
+        "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及这些菌席之下 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。"
       ],
       "limit": [
         "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey.",
@@ -2647,8 +2647,8 @@
             "克隆文库、mcrA 与 FISH。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results and Discussion: Habitat and diversity of anaerobic methanotrophs.",
+            "结果与讨论：厌氧甲烷氧化菌的生境与多样性。"
           ]
         },
         {
@@ -2657,16 +2657,16 @@
           "predicate": "harbours",
           "evidence": "reported",
           "statement": [
-            "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.",
-            "ANME-3/脱硫球茎菌聚集体在表层以下 2—3 厘米处最高占微生物总生物量的 94% ± 2%。"
+            "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV.",
+            "在 HMMV 贝日阿托氏菌席之下，ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。"
           ],
           "basis": [
             "FISH biomass estimates.",
             "FISH 生物量估计。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Discussion: Habitat and diversity of anaerobic methanotrophs.",
+            "讨论：厌氧甲烷氧化菌的生境与多样性。"
           ]
         }
       ],

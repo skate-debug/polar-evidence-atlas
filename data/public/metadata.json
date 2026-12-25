@@ -44776,6 +44776,162 @@
       "URL": "http://dx.doi.org/10.1038/ismej.2015.125",
       "relation": {}
     },
+    "10.1038/ismej.2015.145": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ],
+            "date-time": "2024-01-18T00:00:00Z",
+            "timestamp": 1705536000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3040,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                22
+              ]
+            ],
+            "date-time": "2015-09-22T00:00:00Z",
+            "timestamp": 1442880000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            3,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1038/ismej.2015.145",
+      "type": "journal-article",
+      "page": "678-692",
+      "title": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Anne E",
+          "family": "Dekas",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stephanie A",
+          "family": "Connon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Grayson L",
+          "family": "Chadwick",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elizabeth",
+          "family": "Trembath-Reichert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victoria J",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            22
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            22
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/ismej.2015.145",
+      "relation": {}
+    },
     "10.1038/ismej.2015.239": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "7",
@@ -175766,6 +175922,169 @@
       "URL": "https://doi.org/10.1128/mbio.01098-14",
       "relation": {},
       "article-number": "e01098-14"
+    },
+    "10.1128/mbio.01348-15": {
+      "publisher": "American Society for Microbiology",
+      "issue": "6",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                22
+              ]
+            ],
+            "date-time": "2015-12-22T00:00:00Z",
+            "timestamp": 1450742400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                31
+              ]
+            ],
+            "date-time": "2015-12-31T00:00:00Z",
+            "timestamp": 1451520000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            31
+          ]
+        ]
+      },
+      "DOI": "10.1128/mbio.01348-15",
+      "type": "journal-article",
+      "title": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+      "volume": "6",
+      "author": [
+        {
+          "given": "David H.",
+          "family": "Case",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexis L.",
+          "family": "Pasulka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeffrey J.",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Benjamin M.",
+          "family": "Grupe",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Marine Biodiversity and Conservation, Scripps Institution of Oceanography, University of California—San Diego, La Jolla, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lisa A.",
+          "family": "Levin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Marine Biodiversity and Conservation, Scripps Institution of Oceanography, University of California—San Diego, La Jolla, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "mBio",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            31
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/mbio.01348-15",
+      "relation": {},
+      "article-number": "e01348-15"
     },
     "10.1128/mbio.01446-26": {
       "publisher": "American Society for Microbiology",

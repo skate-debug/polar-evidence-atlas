@@ -2594,6 +2594,35 @@
       "comparison_role": "regional_comparison"
     },
     {
+      "doi": "10.1038/ismej.2015.145",
+      "candidate_id": "global-seep-candidate:10-1038-ismej-2015-145",
+      "source_id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817681/",
+      "locator": "Results: anabolic activity of ANME-2-DSS consortia without methane, Figures 2c and 3a.",
+      "reason": "Cite for methane-dependent anabolic activity of ANME-2-DSS consortia and for continued ammonium uptake by some single DSS and DSB cells without methane.",
+      "reason_zh": "可引用于 ANME-2-DSS 联合体依赖甲烷的合成代谢活性，以及部分单独 DSS 与 DSB 细胞在无甲烷时仍摄取铵。",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "nitrogen",
+        "community"
+      ],
+      "sites": [
+        "costa-rica",
+        "northeast-pacific"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "mechanistic_context"
+    },
+    {
       "doi": "10.1038/nature05227",
       "candidate_id": "global-seep-candidate:10-1038-nature05227",
       "source_id": "src:gcs-haakon-mosby-methane-sink",
@@ -2817,7 +2846,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "full_text_extracts",
       "evidence_url": "https://europepmc.org/article/MED/33060828",
-      "locator": "Abstract; Methods: Sample origin and processing.",
+      "locator": "Results: FISH association of SEEP-SRB1g with ANME-2b; 15N2 FISH-nanoSIMS of consortium-specific nitrogen fixation.",
       "reason": "Provide a strong experimental comparison for SCS syntrophy and nitrogen fixation and an example of validating co-occurrence networks.",
       "reason_zh": "为南海互营与固氮提供实验比较，并作为验证共现网络的实例。",
       "next_action": "Add further figure-specific comparisons when relevant.",
@@ -2903,7 +2932,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "full_text_extracts",
       "evidence_url": "https://europepmc.org/article/MED/33649554",
-      "locator": "Abstract; Methods: Collection of metagenomic data sets for deep sea cold seeps.",
+      "locator": "Results and discussion: Viruses from cold seep sediments are diverse and novel; Virus–host linkages.",
       "reason": "Offer an independent non-SCS viral baseline for diversity and host/AMG comparisons.",
       "reason_zh": "为病毒多样性及宿主／AMG 比较提供独立的非南海基线。",
       "next_action": "Add further figure-specific comparisons when relevant.",
@@ -3471,7 +3500,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "full_text_extracts",
       "evidence_url": "https://europepmc.org/article/MED/41980960",
-      "locator": "Abstract; Methods: Sediment collection and processing and Medium composition.",
+      "locator": "Results: ANME-SRB consortia can respire CO and sulfate; CO oxidation includes an additional electron sink; FISH–nanoSIMS anabolic activity.",
       "reason": "Use a recent experimental precedent for ANME persistence under changing substrate supply, with growth and maintenance distinguished.",
       "reason_zh": "为底物供应改变时 ANME 的持续存在提供近期实验先例，并区分生长与维持。",
       "next_action": "Add further figure-specific comparisons when relevant.",
@@ -4428,7 +4457,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/",
-      "locator": "Abstract and Results: global inventory, Figures 1 and 3.",
+      "locator": "Results: global inventory of 1,700 Pg of C, Figures 1 and 3.",
       "reason": "Cite for a modeled ocean hydrate inventory of about 1,600–2,000 Pg C and for millennial-scale hydrate release. Crossref citations: 340.",
       "reason_zh": "可引用于约 1,600—2,000 Pg C 的模式海洋水合物储量，以及千年尺度的水合物释放。Crossref 引用 340 次。",
       "compartments": [
@@ -6455,7 +6484,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "full_text_extracts",
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1907091/",
-      "locator": "Abstract.",
+      "locator": "Results and Discussion: Habitat and diversity of anaerobic methanotrophs.",
       "reason": "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth.",
       "reason_zh": "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。",
       "compartments": [
@@ -6510,7 +6539,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "full_text_extracts",
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9195954/",
-      "locator": "Abstract.",
+      "locator": "Results: class- and order-level seep communities and ANME sequence-variant differences, Figures 3 and 4.",
       "reason": "Cite for US Atlantic margin seep communities that match the canonical seep microbiome at class and order level but differ at sequence-variant level, especially among ANME.",
       "reason_zh": "可引用于美国大西洋边缘冷泉群落在纲与目水平上符合典型冷泉微生物组，但在序列变异水平尤其是 ANME 上不同。",
       "compartments": [
@@ -6592,7 +6621,7 @@
       "support_status": "supported_after_narrowing",
       "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/",
-      "locator": "Abstract and Results: direct microscopic counts, Table 3.",
+      "locator": "Abstract and Results: Direct microscopic counts of cells in hydrate, Table 3.",
       "reason": "Cite for microbes physically associated with Gulf of Mexico gas hydrates, including ANME-1 and ANME-2. Crossref citations: 213.",
       "reason_zh": "可引用于与墨西哥湾天然气水合物物理相关的微生物，包括 ANME-1 与 ANME-2。Crossref 引用 213 次。",
       "compartments": [
@@ -6801,6 +6830,37 @@
       "reason": "Discovered comparison candidate; sample geography and scientific claim support await editorial inspection.",
       "reason_zh": "发现的比较候选文献；采样地域与科学论断支持范围待人工核查。",
       "next_action": "Read source material, confirm non-SCS sampling, record design and extract a supported comparison."
+    },
+    {
+      "doi": "10.1128/mbio.01348-15",
+      "candidate_id": "global-seep-candidate:10-1128-mbio-01348-15",
+      "source_id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+      "status": "curated",
+      "reviewed_at": "2026-12-25",
+      "metadata_status": "verified",
+      "support_status": "supported_after_narrowing",
+      "access_level": "full_text_extracts",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4701829/",
+      "locator": "Results: Carbonates host distinct and diverse seep microbial assemblages, Figures 1A and 2A.",
+      "reason": "Cite for distinct carbonate-hosted seep assemblages and for OTU loss after carbonates were moved from active to low-activity stations.",
+      "reason_zh": "可引用于碳酸盐承载的独特冷泉群落，以及碳酸盐从活动站位移到低活动站位后的 OTU 丢失。",
+      "compartments": [
+        "carbonate",
+        "sediment",
+        "bottom-water"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur"
+      ],
+      "sites": [
+        "northeast-pacific",
+        "costa-rica",
+        "global-comparison"
+      ],
+      "next_action": "Use the located findings within the stated study scope.",
+      "comparison_role": "regional_comparison"
     },
     {
       "doi": "10.1128/mbio.01814-19",

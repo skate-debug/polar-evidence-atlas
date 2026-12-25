@@ -4925,7 +4925,7 @@ Zhuang, C., Chen, F., Cheng, S., Lu, H., Wu, C., Cao, J., & Duan, X. (2016). Lig
 
 ## Cold seeps across regions / 全球冷泉比较
 
-586 classics, 75 foundations and 1 curated baselines.
+586 classics, 75 foundations and 3 curated baselines.
 
 Abrajano, T. A., Sturchio, N. C., Bohlke, J. K., Lyon, G. L., Poreda, R. J., & Stevens, C. M. (1988). Methane-hydrogen gas seeps, zambales ophiolite, philippines: Deep or shallow origin? *Chemical Geology, 71*(1-3), 211–222. https://doi.org/10.1016/0009-2541(88)90116-7
 
@@ -5081,6 +5081,8 @@ Cartwright, J., & Santamarina, C. (2015). Seismic characteristics of fluid escap
 
 Cary, S. C., & Giovannoni, S. J. (1993). Transovarial inheritance of endosymbiotic bacteria in clams inhabiting deep-sea hydrothermal vents and cold seeps. *Proceedings of the National Academy of Sciences, 90*(12), 5695–5699. https://doi.org/10.1073/pnas.90.12.5695
 
+Case, D. H., Pasulka, A. L., Marlow, J. J., Grupe, B. M., Levin, L. A., & Orphan, V. J. (2015). Methane seep carbonates host distinct, diverse, and dynamic microbial assemblages. *mBio, 6*(6). https://doi.org/10.1128/mbio.01348-15 [Curated baseline]
+
 Cathles, L. M., Su, Z., & Chen, D. (2010). The physics of gas chimney and pockmark formation, with implications for assessment of seafloor hazards and gas sequestration. *Marine and Petroleum Geology, 27*(1), 82–91. https://doi.org/10.1016/j.marpetgeo.2009.09.010
 
 Cavagna, S., Clari, P., & Martire, L. (1999). The role of bacteria in the formation of cold seep carbonates: Geological evidence from Monferrato (Tertiary, NW Italy). *Sedimentary Geology, 126*(1-4), 253–270. https://doi.org/10.1016/s0037-0738(99)00044-5
@@ -5158,6 +5160,8 @@ de Beer, D., Sauter, E., Niemann, H., Kaul, N., Foucher, J.-P., Witte, U., Schl�
 De Beukelaer, S. M., MacDonald, I. R., Guinnasso, N. L., & Murray, J. A. (2003). Distinct side-scan sonar, RADARSAT SAR, and acoustic profiler signatures of gas and oil seeps on the Gulf of Mexico slope. *Geo-Marine Letters, 23*(3-4), 177–186. https://doi.org/10.1007/s00367-003-0139-9
 
 Dekas, A. E., Chadwick, G. L., Bowles, M. W., Joye, S. B., & Orphan, V. J. (2013). Spatial distribution of nitrogen fixation in methane seep sediment and the role of the ANME archaea. *Environmental Microbiology, 16*(10), 3012–3029. https://doi.org/10.1111/1462-2920.12247
+
+Dekas, A. E., Connon, S. A., Chadwick, G. L., Trembath-Reichert, E., & Orphan, V. J. (2016). Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses. *The ISME Journal, 10*(3), 678–692. https://doi.org/10.1038/ismej.2015.145 [Curated baseline]
 
 Dekas, A. E., Poretsky, R. S., & Orphan, V. J. (2009). Deep-sea archaea fix and share nitrogen in methane-consuming microbial consortia. *Science, 326*(5951), 422–426. https://doi.org/10.1126/science.1178223 [Foundation]
 

@@ -142,6 +142,8 @@ Cao, C., Wang, H., Ge, Y., Wang, W., Guo, J., Zhou, P., Gao, F., & Chen, J. (202
 
 Cao, L., Lian, C., Ran, X., Zhang, H., Wang, H., Zhou, L., Chen, H., Zhong, Z., Wang, M., & Li, C. (2026). In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea. *The Innovation Geoscience, 4*(1), Article 100192. https://doi.org/10.59717/j.xinn-geo.2026.100192
 
+Case, D. H., Pasulka, A. L., Marlow, J. J., Grupe, B. M., Levin, L. A., & Orphan, V. J. (2015). Methane seep carbonates host distinct, diverse, and dynamic microbial assemblages. *mBio, 6*(6), Article e01348-15. https://doi.org/10.1128/mbio.01348-15
+
 Cavan, E. L., Mackay, N., Hill, S. L., Atkinson, A., Belcher, A., & Visser, A. (2024). Antarctic krill sequester similar amounts of carbon to key coastal blue carbon habitats. *Nature Communications, 15*(1), Article 7842. https://doi.org/10.1038/s41467-024-52135-6
 
 Chakraborty, A., Ruff, S. E., Dong, X., Ellefson, E. D., Li, C., Brooks, J. M., McBee, J., Bernard, B. B., & Hubert, C. R. J. (2020). Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres. *Proceedings of the National Academy of Sciences, 117*(20), 11029–11037. https://doi.org/10.1073/pnas.2002289117
@@ -255,6 +257,8 @@ De Schepper, S., Cordier, T., Skaar, K. S., Ray, J. L., Sadatzki, H., & Risebrob
 DeRepentigny, P., Jahn, A., Holland, M. M., Kay, J. E., Fasullo, J., Lamarque, J.-F., Tilmes, S., Hannay, C., Mills, M. J., Bailey, D. A., & Barrett, A. P. (2022). Enhanced simulated early 21st century Arctic sea ice loss due to CMIP6 biomass burning emissions. *Science Advances, 8*(30), Article eabo2405. https://doi.org/10.1126/sciadv.abo2405
 
 Debeljak, P., Bayer, B., Sun, Y., Herndl, G. J., & Obernosterer, I. (2023). Seasonal patterns in microbial carbon and iron transporter expression in the Southern Ocean. *Microbiome, 11*(1), Article 187. https://doi.org/10.1186/s40168-023-01600-3
+
+Dekas, A. E., Connon, S. A., Chadwick, G. L., Trembath-Reichert, E., & Orphan, V. J. (2016). Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses. *The ISME Journal, 10*(3), 678–692. https://doi.org/10.1038/ismej.2015.145
 
 Demina, T. A., Luhtanen, A.-M., Roux, S., & Oksanen, H. M. (2022). Virus-host interactions and genetic diversity of Antarctic sea ice bacteriophages. *mBio, 13*(3), Article e00651-22. https://doi.org/10.1128/mbio.00651-22
 

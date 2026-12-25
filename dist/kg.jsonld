@@ -12414,6 +12414,22 @@
       "schema:sameAs": "https://doi.org/10.1073/pnas.0800885105"
     },
     {
+      "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.1128/mbio.01348-15",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.01348-15"
+    },
+    {
+      "@id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ismej.2015.145",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2015.145"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -31762,7 +31778,7 @@
     {
       "@id": "claim:fl-haakon-mosby-anme3-methane-oxidizers-anme3-dbb-aggregates-up-to-94-percent",
       "@type": "pkg:Claim",
-      "schema:text": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.",
+      "schema:text": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV.",
       "pkg:subject": {
         "@id": "src:fl-haakon-mosby-anme3-methane-oxidizers"
       },
@@ -42098,7 +42114,7 @@
     {
       "@id": "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-modern-seep-carbonates-have-low-delta47",
       "@type": "pkg:Claim",
-      "schema:text": "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea, lower than equilibrium values expected for 1–5 °C water.",
+      "schema:text": "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water.",
       "pkg:subject": {
         "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
       },
@@ -42115,7 +42131,7 @@
     {
       "@id": "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-disequilibrium-implies-apparent-temperatures-too-warm",
       "@type": "pkg:Claim",
-      "schema:text": "The Δ47 offset is on the order of 0.1‰ below equilibrium and translates to apparent carbonate formation temperatures up to 52 °C warmer than ambient bottom water.",
+      "schema:text": "The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C.",
       "pkg:subject": {
         "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
       },
@@ -42132,7 +42148,7 @@
     {
       "@id": "claim:fl-rio-grande-cone-hydrate-feather-edge-seepage-rio-grande-advective-flux-exceeds-diffusion",
       "@type": "pkg:Claim",
-      "schema:text": "Advective methane flux in the flares was 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
+      "schema:text": "After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
       "pkg:subject": {
         "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage"
       },
@@ -42336,7 +42352,7 @@
     {
       "@id": "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-eflavus-forms-zvs-in-situ",
       "@type": "pkg:Claim",
-      "schema:text": "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur, while the ΔsoxB mutant did not.",
+      "schema:text": "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant.",
       "pkg:subject": {
         "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
       },
@@ -42353,7 +42369,7 @@
     {
       "@id": "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-tsda-soxb-in-quarter-of-mags",
       "@type": "pkg:Claim",
-      "schema:text": "In 0–40 cm seep sediments, metagenome-assembled genomes containing both tsdA and soxB homologs made up about 25% of bacterial metagenomes.",
+      "schema:text": "In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes.",
       "pkg:subject": {
         "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
       },
@@ -42535,6 +42551,74 @@
         "@id": "src:fl-ocean-hydrates-slow-tipping-point"
       },
       "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-carbonate-assemblages-differ-by-substrate",
+      "@type": "pkg:Claim",
+      "schema:text": "Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-transplant-to-low-activity-loses-native-otus",
+      "@type": "pkg:Claim",
+      "schema:text": "After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-anme-dss-fish-nanosims-anme2-dss-dormant-without-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells).",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-anme-dss-fish-nanosims-single-dss-and-dsb-active-without-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

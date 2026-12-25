@@ -1,6 +1,6 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-244 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 244 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+246 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 246 篇已核查比较档案，7 篇按 DOI 复用已有来源。
 
 Allen, K. D., Wegener, G., Matthew Sublett, D., Bodnar, R. J., Feng, X., Wendt, J., & White, R. H. (2021). Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens. *Science Advances, 7*(44), Article eabg9739. https://doi.org/10.1126/sciadv.abg9739
 
@@ -54,6 +54,8 @@ Brzechffa, C., & Goffredi, S. K. (2021). Contrasting influences on bacterial sym
 
 Carrier, V., Svenning, M. M., Gründger, F., Niemann, H., Dessandier, P.-A., Panieri, G., & Kalenitchenko, D. (2020). The impact of methane on microbial communities at marine Arctic gas hydrate bearing sediment. *Frontiers in Microbiology, 11*, Article 1932. https://doi.org/10.3389/fmicb.2020.01932
 
+Case, D. H., Pasulka, A. L., Marlow, J. J., Grupe, B. M., Levin, L. A., & Orphan, V. J. (2015). Methane seep carbonates host distinct, diverse, and dynamic microbial assemblages. *mBio, 6*(6), Article e01348-15. https://doi.org/10.1128/mbio.01348-15
+
 Chakraborty, A., Ruff, S. E., Dong, X., Ellefson, E. D., Li, C., Brooks, J. M., McBee, J., Bernard, B. B., & Hubert, C. R. J. (2020). Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres. *Proceedings of the National Academy of Sciences, 117*(20), 11029–11037. https://doi.org/10.1073/pnas.2002289117
 
 Chen, J., Li, Y., Zhong, C., Xu, Z., Lu, G., Jing, H., & Liu, H. (2023). Genomic insights into niche partitioning across sediment depth among anaerobic methane-oxidizing archaea in global methane seeps. *mSystems, 8*(2), Article e01179-22. https://doi.org/10.1128/msystems.01179-22
@@ -87,6 +89,8 @@ Dal Bó, B., Guo, Y., Mayr, M. J., Pereira, O. S., Levin, L. A., Orphan, V. J., 
 de Groot, T. R., Kalenitchenko, D., Moser, M., Argentino, C., Panieri, G., Lindgren, M., Dølven, K. O., Ferré, B., Svenning, M. M., & Niemann, H. (2024). Methanotroph activity and connectivity between two seep systems north off Svalbard. *Frontiers in Earth Science, 12*, Article 1287226. https://doi.org/10.3389/feart.2024.1287226
 
 de Groot, T. R., Menoud, M., van Bleijswijk, J., van Leeuwen, S. M., van der Molen, J., Hernando-Morales, V., Czerski, H., Maazallahi, H., Walter, S., Rush, D., Röckmann, T., & Niemann, H. (2024). Tidal and seasonal influence on cold seep activity and methanotroph efficiency in the North Sea. *Communications Earth & Environment, 5*(1), Article 368. https://doi.org/10.1038/s43247-024-01483-8
+
+Dekas, A. E., Connon, S. A., Chadwick, G. L., Trembath-Reichert, E., & Orphan, V. J. (2016). Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses. *The ISME Journal, 10*(3), 678–692. https://doi.org/10.1038/ismej.2015.145
 
 Delpech, L.-M., Tveit, A. T., Hodson, A. J., Hand, K. P., & Kalenitchenko, D. (2024). Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep. *The ISME Journal, 18*(1), Article wrae170. https://doi.org/10.1093/ismejo/wrae170
 

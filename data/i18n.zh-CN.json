@@ -7428,7 +7428,7 @@
         "temporal_scope": "2017 年 5 月样品，2026 年发表。",
         "sample_design": "采用 CO 厌氧微宇宙、同位素示踪、宏转录组及 FISH–NanoSIMS 测量。",
         "measured_or_derived": [
-          "CO 周转、硫酸盐消耗与单细胞同位素掺入"
+          "采用 CO 厌氧微宇宙、同位素示踪、宏转录组及 FISH–NanoSIMS 测量。"
         ]
       },
       "key_findings": [
@@ -7445,7 +7445,7 @@
         "CO 添加微宇宙证明代谢灵活性，未确定该途径在南海冷泉的现场普遍性或通量贡献。"
       ],
       "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
-      "_source_hash": "4ecc88fd06f86492"
+      "_source_hash": "2b8d9e99ca777385"
     },
     "src:gcs-cadiz-deep-biofilm": {
       "title": "Ginsburg 泥火山深部生物膜的简化甲烷氧化群落",
@@ -7617,7 +7617,7 @@
         "temporal_scope": "所核查材料未提取采样日期。",
         "sample_design": "以 310 个扩增子文库推断伙伴，再用分选联合体、FISH、转录信号及 15N2 NanoSIMS 验证。",
         "measured_or_derived": [
-          "伙伴关联、nifH 转录及单细胞 15N"
+          "以 310 个扩增子文库推断伙伴，再用分选联合体、FISH、转录信号及 15N2 NanoSIMS 验证。"
         ]
       },
       "key_findings": [
@@ -7634,7 +7634,7 @@
         "验证的伙伴关系具有联合体特异性；其他数据集中的网络相关本身不能确定直接互作。"
       ],
       "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
-      "_source_hash": "d259af5500638d45"
+      "_source_hash": "c3243cbcb4c299e3"
     },
     "src:gcs-pacific-seep-ecotones": {
       "title": "东北太平洋冷泉至非冷泉群落的生态过渡带",
@@ -8319,7 +8319,7 @@
         "temporal_scope": "所核查材料未提取采样日期。",
         "sample_design": "恢复病毒序列、基因共享分组、预测宿主与候选辅助代谢基因。",
         "measured_or_derived": [
-          "病毒基因组、推定宿主与候选 AMG"
+          "恢复病毒序列、基因共享分组、预测宿主与候选辅助代谢基因。"
         ]
       },
       "key_findings": [
@@ -8336,7 +8336,7 @@
         "宿主预测、生活史比率及 AMG 注释未证明感染、裂解或宿主代谢通量改变。"
       ],
       "curation_basis": "已核查国际比较文献；仅核查论断证据位置记录的相关全文段落。",
-      "_source_hash": "d561809b08f7a3cf"
+      "_source_hash": "3f56b944c6e21fe8"
     },
     "src:gcs-monterey-scarce-anme": {
       "title": "蒙特雷湾冷泉 ANME 稀少与甲烷过滤证据",
@@ -25115,19 +25115,19 @@
       },
       "key_findings": [
         "在环绕 HMMV 中心的贝日阿托氏菌席之下的沉积物中，ANME-3 分支的甲烷氧化古菌主导厌氧甲烷氧化带。",
-        "ANME-3/脱硫球茎菌聚集体在表层以下 2—3 厘米处最高占微生物总生物量的 94% ± 2%。"
+        "在 HMMV 贝日阿托氏菌席之下，ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。"
       ],
       "limitations": [
         "生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。"
       ],
       "cite_for": [
-        "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及 2—3 厘米深处 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94%。"
+        "可引用于 HMMV 贝日阿托氏菌席下 ANME-3 占优势，以及这些菌席之下 ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。"
       ],
       "do_not_overcite": [
         "生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。"
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
-      "_source_hash": "633317c63121677f"
+      "_source_hash": "d0c0407e3ed0c74d"
     },
     "src:fl-global-seep-microbiome-dispersion": {
       "title": "甲烷冷泉微生物组的全球扩散与局地多样化",
@@ -33475,13 +33475,13 @@
         "甲烷匮乏是在船上和实验室水槽中施加的，并非在冷泉现场停止渗漏。若干代谢物归属是拉曼峰解释并有代谢组学支持，不是直接通量测量。"
       ],
       "cite_for": [
-        "可引用于实验性甲烷匮乏后 F 站位贻贝鳃的亚细胞代谢变化。"
+        "可引用于实验性甲烷匮乏后，南海冷泉（22°06′N，119°17′E）Gigantidas platifrons 鳃的亚细胞代谢变化。"
       ],
       "do_not_overcite": [
         "甲烷匮乏是在船上和实验室水槽中施加的，并非在冷泉现场停止渗漏。若干代谢物归属是拉曼峰解释并有代谢组学支持，不是直接通量测量。"
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
-      "_source_hash": "b08b0532cc4b64d8"
+      "_source_hash": "a4408e14b15cef75"
     },
     "src:fl-site-f-mussel-gill-single-nucleus": {
       "title": "单核 RNA 测序解析深海化能合成共生",
@@ -33524,20 +33524,20 @@
         ]
       },
       "key_findings": [
-        "现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰，低于 1—5 °C 水体的预期平衡值。",
-        "Δ47 偏离平衡值约 0.1‰，换算后的碳酸盐表观形成温度可比周围底层水高出最多 52 °C。"
+        "现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰。作者报告这些组成换算出的温度始终高于周围底层水。",
+        "Δ47 比平衡沉淀的预期值低约 0.1‰。这种不平衡换算出的表观形成温度为 −3 至 52 °C，而现代冷泉附近底层水均低于 5 °C。"
       ],
       "limitations": [
         "该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。"
       ],
       "cite_for": [
-        "可引用于现代冷泉碳酸盐团簇同位素温度的不平衡，其表观温度可比周围水体高出最多约 50 °C。"
+        "可引用于现代冷泉碳酸盐的团簇同位素不平衡：表观形成温度为 −3 至 52 °C，而底层水低于 5 °C。"
       ],
       "do_not_overcite": [
         "该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。"
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
-      "_source_hash": "0503f0c7d138d917"
+      "_source_hash": "5e2c732346d778bb"
     },
     "src:fl-rio-grande-cone-hydrate-feather-edge-seepage": {
       "title": "南半球天然气水合物分解与当代海洋变暖相关",
@@ -33547,12 +33547,12 @@
         "temporal_scope": "CONEGAS 项目时间为 2010—2019 年。历史温度记录显示南极中层水至少自 1970 年代起变暖。",
         "sample_design": "绘制似海底反射层与羽流，采集气泡、水合物与孔隙水，并将羽流的平流通量与由硫酸盐剖面得到的甲烷扩散通量比较。",
         "measured_or_derived": [
-          "遥控潜水器气泡流观察与硫酸盐剖面扩散计算。",
+          "遥控潜水器气泡流观察外推到已填图羽流区，以及硫酸盐剖面扩散计算。",
           "似海底反射层地震填图、羽流位置与水柱温度测量。"
         ]
       },
       "key_findings": [
-        "羽流中的甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。",
+        "在把观测到的气泡流速率用于全部 394 个已填图羽流、并假定每个羽流含五条气泡流之后，论文估算甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。",
         "麻坑区与羽流位于 515—520 米似海底反射层出露处的下坡，而现今温度把天然气水合物稳定域上限界于 550—585 米。"
       ],
       "limitations": [
@@ -33565,7 +33565,7 @@
         "与当代海洋变暖的联系是基于水团变暖与现今水合物稳定域深度的解释，不是水合物损失的直接时间序列。气泡通量来自短时遥控潜水器观察。"
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
-      "_source_hash": "3e398552143e5626"
+      "_source_hash": "e0b8202030404c77"
     },
     "src:fl-nankai-atsumi-hydrate-methanogen-cultures": {
       "title": "培养与生物地球化学分析揭示生物成因天然气水合物站点深部沉积物中的产甲烷作用",
@@ -33720,8 +33720,8 @@
         ]
       },
       "key_findings": [
-        "在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了零价硫，而 ΔsoxB 突变株没有产生。",
-        "在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组组装基因组约占细菌宏基因组的 25%。"
+        "在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了鉴定为 S8 的零价硫，而 ΔsoxB 突变株上几乎检测不到零价硫。",
+        "在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组约占全部细菌宏基因组的 25%。"
       ],
       "limitations": [
         "培养细胞是送回冷泉的实验室分离株，不是未扰动群落速率。论文正文未给出冷泉区名称。"
@@ -33733,7 +33733,7 @@
         "培养细胞是送回冷泉的实验室分离株，不是未扰动群落速率。论文正文未给出冷泉区名称。"
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
-      "_source_hash": "3519ae227a7b122d"
+      "_source_hash": "64163732cc6f0c8c"
     },
     "src:fl-hydrate-ridge-iron-oxides-stimulate-aom": {
       "title": "铁氧化物促进冷泉中硫酸盐驱动的甲烷厌氧氧化",
@@ -33874,6 +33874,62 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "72b264200d04dfa9"
+    },
+    "src:fl-hydrate-ridge-carbonate-microbial-assemblages": {
+      "title": "甲烷冷泉碳酸盐承载独特、多样且动态的微生物群落",
+      "study_type": "16S iTag 调查与为期 13 个月的海底碳酸盐移植",
+      "study_profile": {
+        "spatial_scope": "134 个样品中有 114 个来自卡斯卡迪亚陆缘的水合物脊。另有碳酸盐来自哥斯达黎加陆缘和鳗鱼河盆地。",
+        "temporal_scope": "原位样品以及为期 13 个月的海底移植与定殖实验。论文首次发表于 2015 年 12 月 31 日。",
+        "sample_design": "比较碳酸盐、沉积物、结核、底层水与沉木的微生物群落，再把碳酸盐在活动与低活动冷泉站位之间移植 13 个月。",
+        "measured_or_derived": [
+          "对 134 个原位与实验冷泉样品的 16S iTag 测序与排序分析。",
+          "原生活动碳酸盐与移植到低活动站位的碳酸盐之间的 OTU 重叠。"
+        ]
+      },
+      "key_findings": [
+        "微生物群落最强的分异因素是生境基质（R = 0.49；P < 0.001），且碳酸盐的 OTU 丰富度高于本研究中的其他基质。",
+        "经过 13 个月，从水合物脊活动站位移到低活动站位的碳酸盐，在配对的 HR-3/-4 与 HR-7/-8 站位分别丢失了原生活动对照碳酸盐所检出 OTU 的 68% 和 52%。"
+      ],
+      "limitations": [
+        "iTag 方案可能低估 ANME-2、略高估 ANME-1。移植结果来自水合物脊的四块碳酸盐，不是全球群落更替速率。"
+      ],
+      "cite_for": [
+        "可引用于碳酸盐承载的独特冷泉群落，以及碳酸盐从活动站位移到低活动站位后的 OTU 丢失。"
+      ],
+      "do_not_overcite": [
+        "iTag 方案可能低估 ANME-2、略高估 ANME-1。移植结果来自水合物脊的四块碳酸盐，不是全球群落更替速率。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "70e9bc9f42c6c0fb"
+    },
+    "src:fl-costa-rica-anme-dss-fish-nanosims": {
+      "title": "用平行转录与 FISH-NanoSIMS 评估甲烷冷泉微生物的活性与相互作用",
+      "study_type": "甲烷与氩气培养，结合 RNA 调查与 FISH-NanoSIMS",
+      "study_profile": {
+        "spatial_scope": "哥斯达黎加 12 号丘的沉积物培养。ANME-1 的 FISH-NanoSIMS 使用鳗鱼河盆地沉积物，因为 12 号丘的 ANME-1 细胞很少。",
+        "temporal_scope": "哥斯达黎加岩芯于 2010 年 1 月采集，培养最长 275 天。鳗鱼河盆地岩芯于 2006 年 10 月采集。论文于 2015 年 9 月 22 日在线首次发表。",
+        "sample_design": "用甲烷或氩气以及 15N2 或 15NH4+ 培养冷泉沉积物，再将 DNA 与 RNA 调查同单细胞 FISH-NanoSIMS 对照。",
+        "measured_or_derived": [
+          "对氩气与 15NH4+ 培养 CR18 中 ANME-2-DSS 联合体的 FISH-NanoSIMS。",
+          "对培养 CR18 中单独 DSS 与 DSB 细胞的 CARD-FISH 与 NanoSIMS。"
+        ]
+      },
+      "key_findings": [
+        "ANME-2-DSS 联合体在无甲烷时仍然存在，但这些联合体在无甲烷培养后的 15NH4+ 摄取低于检测限（n = 4 个联合体，约 550 个细胞）。",
+        "在同一无甲烷培养中，所测 7 个单独 DSS 细胞全部、7 个单独 DSB 细胞中有 4 个因摄取 15NH4+ 而富集 15N。"
+      ],
+      "limitations": [
+        "FISH-NanoSIMS 只检查了少量细胞。作者指出，不能排除未测 ANME-2 或 ANME 相关 DSS 细胞中存在未检出的铵摄取。"
+      ],
+      "cite_for": [
+        "可引用于 ANME-2-DSS 联合体依赖甲烷的合成代谢活性，以及部分单独 DSS 与 DSB 细胞在无甲烷时仍摄取铵。"
+      ],
+      "do_not_overcite": [
+        "FISH-NanoSIMS 只检查了少量细胞。作者指出，不能排除未测 ANME-2 或 ANME 相关 DSS 细胞中存在未检出的铵摄取。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "31d85a1099bfcc89"
     }
   },
   "claims": {
@@ -34681,9 +34737,9 @@
       "statement": "种群基因组总体呈较低同源重组与较强纯化选择，关键代谢基因的分化还随沉积深度变化。",
       "scope": "全球六处冷泉，包括海马、F 站位及海洋四号冷泉区；沉积物深度达 430 cm。",
       "evidence_basis": "从 68 个宏基因组分析 39 个优势甲烷氧化及硫酸盐还原物种的微多样性与选择特征。",
-      "locator": "摘要；方法：深海冷泉沉积物的宏基因组",
+      "locator": "结果：不同系统发育类群的基因组变异；随深度变化的微多样性。",
       "confidence_note": "应区分全球汇总结果与南海特定种群；采样和测序覆盖度会影响微多样性识别。",
-      "_source_hash": "a913ec72f1f81c6b"
+      "_source_hash": "c59606accaffd3fe"
     },
     "claim:scs-metal-dependent-aom": {
       "statement": "地球化学、组学和模型证据支持产甲烷带中存在与铁、锰还原相关的补充甲烷消耗途径。",
@@ -34705,17 +34761,17 @@
       "statement": "培养和转录证据将弯曲菌门与界面的氢利用、硫转化及硝酸盐消耗联系起来。",
       "scope": "福尔摩沙冷泉的海水–沉积物界面及还原性沉积物。",
       "evidence_basis": "结合 Sulfurovum／Sulfurimonas 分离株、比较基因组、转录证据、地球化学及气密原位采样。",
-      "locator": "摘要；取样和",
+      "locator": "结果：氢氧化；硫氧化；微生物介导的硝酸盐消耗；宏转录组分析。",
       "confidence_note": "培养代表株及已表达通路的功能，不能统一归于所有弯曲菌门微生物。",
-      "_source_hash": "1deb553ee2ada318"
+      "_source_hash": "31e9f00e3d06ef1d"
     },
     "claim:scs-haima-viral-evolution": {
       "statement": "研究恢复 338 个 vOTU，识别候选病毒持续存在策略，并观察到较低的种群内核苷酸多样性。",
       "scope": "海马两处活跃及一处消亡冷泉站位，沉积物上部 18–20 cm。",
       "evidence_basis": "从整体沉积物宏基因组恢复病毒基因组，分析预测宿主、防御系统及种群核苷酸多样性。",
-      "locator": "摘要；样品描述，宏基因组测序与分析",
+      "locator": "结果与讨论：与 36 个微生物门相关的新病毒基因组；冷泉病毒在遗传上保守。",
       "confidence_note": "宿主及辅助功能由计算推断；恢复病毒序列不能证明正在发生感染。",
-      "_source_hash": "519150397acd6f3a"
+      "_source_hash": "f8c4b2c45b361cfa"
     },
     "claim:scs-haima-fungal-networks": {
       "statement": "真菌序列在网络中具有较多连接，沉积物中存在真菌基因转录，支持将真菌纳入冷泉微生物组研究。",
@@ -34785,9 +34841,9 @@
       "statement": "LucaPCycle 扩展了磷循环蛋白检出范围，揭示古菌及病毒相关遗传潜力，并验证了部分先前未注释磷酸酶。",
       "scope": "全球十六处冷泉，包括海马和琼东南样品。",
       "evidence_basis": "将蛋白质模型分类与基因组、转录、孔隙水、代谢组及酶活验证相结合。",
-      "locator": "摘要； 宏基因组和宏转录组数据集和处理",
+      "locator": "结果与讨论：碱性磷酸酶的远程同源检测；古菌是关键参与者；病毒磷循环辅助代谢基因。",
       "confidence_note": "全球蛋白家族总数不是南海特有数量；注释不能确定每个宿主的磷通量。",
-      "_source_hash": "529594f41f3029b6"
+      "_source_hash": "a177172347fa68cd"
     },
     "claim:scs-seep-dehalogenation": {
       "statement": "多种古菌和细菌具有还原脱卤酶样基因，化学及实验结果共同支持有机卤化物转化潜力。",
@@ -34817,9 +34873,9 @@
       "statement": "比较目录揭示丰富的防御及反防御系统，部分微生物候选系统在室内实验中可抵御病毒感染。",
       "scope": "全球十七处冷泉；南海序列参与比较目录。",
       "evidence_basis": "比较微生物防御和病毒反防御基因，并实验测试部分候选防御系统。",
-      "locator": "摘要；方法：宏基因组数据集",
+      "locator": "结果与讨论：候选防御系统与实验验证，包括图 1b 的噬菌斑实验。",
       "confidence_note": "验证仅覆盖部分系统；共存不能证明协同作用或沉积物中的感染速率。",
-      "_source_hash": "b757157d1a152702"
+      "_source_hash": "07bddbb27807066a"
     },
     "claim:scs-site-f-water-spatial-2026": {
       "statement": "近渗漏口和较深水体中，甲烷及硫相关微生物与基因更突出，显示代谢潜力具有空间结构。",
@@ -34841,9 +34897,9 @@
       "statement": "早期冷泉中硝酸盐／亚硝酸盐耦合甲烷氧化的潜在贡献较成熟冷泉更高；同时添加硝酸盐与甲烷可增加净 N₂O 产生。",
       "scope": "南海早期及成熟冷泉沉积物。",
       "evidence_basis": "使用 ¹⁴C 标记、组学及气体分析，测试氮相关甲烷氧化和 N₂O 形成。",
-      "locator": "摘要；样品采集和地球化学分析",
+      "locator": "结果：硝酸盐/亚硝酸盐耦合甲烷氧化的潜在速率；甲烷刺激的 N2O 产生。",
       "confidence_note": "潜在速率与添加响应不能当作持续天然排放或全球气候效应抵消量。",
-      "_source_hash": "c8220c73010af140"
+      "_source_hash": "f844f71909dbbfa6"
     },
     "claim:scs-newborn-seep-biofilter": {
       "statement": "所监测新生冷泉约一至两年内形成甲烷消耗型动物–微生物群落，包含好氧和厌氧甲烷氧化微生物及生物扰动动物。",
@@ -34865,9 +34921,9 @@
       "statement": "中度短缺下共生菌丰度保持稳定，重度短缺下丰度降低且宿主溶酶体途径变化；硫代谢响应显示共生体系的灵活性。",
       "scope": "海马 HM-2 和 HM-3 站位的 Archivesica marissinica 及硫氧化共生菌。",
       "evidence_basis": "在中度和重度硫化物短缺条件下开展原位蛤移植，并分析宿主及共生菌的分子响应。",
-      "locator": "摘要",
+      "locator": "结果与讨论：中度（HM-3）与重度（HM-2）硫化物耗竭下的共生菌丰度响应；宿主响应。",
       "confidence_note": "分子关联支持所提出的缓冲机制，但不能直接量化共生菌碳转移或长期韧性。",
-      "_source_hash": "0026f2247ff4da9e"
+      "_source_hash": "5a9235fa67e0840f"
     },
     "claim:scs-site-f-sponge-host-specificity": {
       "statement": "六种海绵的细菌群落不同，多数样品中 SUP05 较突出。",
@@ -35969,9 +36025,9 @@
       "statement": "ANME–SRB 联合体在无甲烷时氧化 CO；硫酸盐可用性改变电子汇，单细胞结果偏向细胞维持而非活跃生长。",
       "scope": "哥斯达黎加外海 Jaco Scar 冷泉沉积物，采样水深 1,811 m。",
       "evidence_basis": "采用 CO 厌氧微宇宙、同位素示踪、宏转录组及 FISH–NanoSIMS 测量。",
-      "locator": "摘要；方法：沉积物采集处理与培养基组成。",
+      "locator": "结果：ANME-SRB 联合体可呼吸 CO 与硫酸盐；CO 氧化包含硫酸盐以外的电子汇；FISH–nanoSIMS 合成代谢活性。",
       "confidence_note": "CO 添加微宇宙证明代谢灵活性，未确定该途径在南海冷泉的现场普遍性或通量贡献。",
-      "_source_hash": "503a2be0d5843084"
+      "_source_hash": "b4ffcb217cee73e0"
     },
     "claim:gcs-cadiz-deep-biofilm": {
       "statement": "深埋 SMTZ 生物膜由 ANME-1b 占优，伴随较少 Seep-SRB1c 伙伴及少数推定异养微生物。",
@@ -36025,9 +36081,9 @@
       "statement": "ANME-2b 与 SEEP-SRB1g 关联，不同联合体内古菌及细菌伙伴的氮同位素掺入存在差异。",
       "scope": "2017 年 ROC HITS 航次的哥斯达黎加甲烷冷泉沉积物。",
       "evidence_basis": "以 310 个扩增子文库推断伙伴，再用分选联合体、FISH、转录信号及 15N2 NanoSIMS 验证。",
-      "locator": "摘要；方法：样品来源与处理。",
+      "locator": "结果：SEEP-SRB1g 与 ANME-2b 的 FISH 关联；联合体特异固氮的 15N2 FISH-nanoSIMS。",
       "confidence_note": "验证的伙伴关系具有联合体特异性；其他数据集中的网络相关本身不能确定直接互作。",
-      "_source_hash": "886628785adeb45d"
+      "_source_hash": "9c1cd5a331abd48a"
     },
     "claim:gcs-pacific-seep-ecotones": {
       "statement": "群落组成随远离冷泉而改变，并存在多样的过渡带；非冷泉群落也随水深变化。",
@@ -36233,9 +36289,9 @@
       "statement": "冷泉沉积物病毒显示大量序列新颖性及站位特定模式，并具有预测微生物宿主联系与潜在代谢贡献。",
       "scope": "跨北极、太平洋、大西洋、墨西哥湾及地中海七区域的 28 份沉积物宏基因组，该汇编未含南海样品。",
       "evidence_basis": "恢复病毒序列、基因共享分组、预测宿主与候选辅助代谢基因。",
-      "locator": "摘要；方法：深海冷泉宏基因组数据汇集。",
+      "locator": "结果与讨论：冷泉沉积物病毒多样且新颖；病毒—宿主联系。",
       "confidence_note": "宿主预测、生活史比率及 AMG 注释未证明感染、裂解或宿主代谢通量改变。",
-      "_source_hash": "04556f859c7ca1c8"
+      "_source_hash": "f5b5a34cf8fc779f"
     },
     "claim:gcs-monterey-scarce-anme": {
       "statement": "ANME 信号异常稀少；Clam Field 的低转录、未出现甲烷依赖硫酸盐还原响应及孔隙水剖面支持较弱甲烷氧化。",
@@ -42993,33 +43049,33 @@
       "statement": "美国大西洋边缘冷泉群落在纲与目水平上与典型冷泉微生物组一致，但在序列变异水平上差异显著，尤其是 ANME 古菌。",
       "scope": "美国北大西洋边缘北部的四个冷泉，并采集邻近非冷泉沉积物。",
       "evidence_basis": "16S rRNA 与 mcrA 扩增子测序。",
-      "locator": "摘要。",
+      "locator": "结果：纲与目水平的冷泉群落及 ANME 序列变异差异，图 3 与图 4。",
       "confidence_note": "调查仅覆盖同一边缘的四个冷泉；组装推断来自生态学指数，而不是实验操纵。",
-      "_source_hash": "dbab5f27ff3906fa"
+      "_source_hash": "f52d8d88783c5e45"
     },
     "claim:fl-us-atlantic-margin-seep-microbiome-seep-assembly-deterministic-nonseep-stochastic": {
       "statement": "生态组装指数表明冷泉群落主要由确定性过程组装，而周围非冷泉沉积物以随机过程为主。",
       "scope": "美国北大西洋边缘北部的四个冷泉，并采集邻近非冷泉沉积物。",
       "evidence_basis": "比较冷泉与非冷泉沉积物的零模型组装指数。",
-      "locator": "摘要。",
+      "locator": "结果：确定性与随机过程对冷泉及非冷泉群落构建的影响。",
       "confidence_note": "调查仅覆盖同一边缘的四个冷泉；组装推断来自生态学指数，而不是实验操纵。",
-      "_source_hash": "275bc288d98eff7a"
+      "_source_hash": "b4b2b874808a2514"
     },
     "claim:fl-haakon-mosby-anme3-methane-oxidizers-anme3-dominates-below-beggiatoa": {
       "statement": "在环绕 HMMV 中心的贝日阿托氏菌席之下的沉积物中，ANME-3 分支的甲烷氧化古菌主导厌氧甲烷氧化带。",
       "scope": "巴伦支海哈康莫斯比泥火山，包括中心、贝日阿托氏菌席与管虫边缘。",
       "evidence_basis": "克隆文库、mcrA 与 FISH。",
-      "locator": "摘要。",
+      "locator": "结果与讨论：厌氧甲烷氧化菌的生境与多样性。",
       "confidence_note": "生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。",
-      "_source_hash": "074cb27e0ba748a7"
+      "_source_hash": "6a342aaa411a7cb2"
     },
     "claim:fl-haakon-mosby-anme3-methane-oxidizers-anme3-dbb-aggregates-up-to-94-percent": {
-      "statement": "ANME-3/脱硫球茎菌聚集体在表层以下 2—3 厘米处最高占微生物总生物量的 94% ± 2%。",
+      "statement": "在 HMMV 贝日阿托氏菌席之下，ANME-3/脱硫球茎菌聚集体最高占微生物生物量的 94% ± 2%。",
       "scope": "巴伦支海哈康莫斯比泥火山，包括中心、贝日阿托氏菌席与管虫边缘。",
       "evidence_basis": "FISH 生物量估计。",
-      "locator": "摘要。",
+      "locator": "讨论：厌氧甲烷氧化菌的生境与多样性。",
       "confidence_note": "生物量估计来自一座泥火山的一个贝日阿托氏菌覆盖带；多样性比较是 HMMV 内部生境之间的比较，而不是全球冷泉调查。",
-      "_source_hash": "f80dcb5ae1e1ae87"
+      "_source_hash": "9044bb7d2cebea48"
     },
     "claim:fl-global-seep-microbiome-dispersion-seeps-island-like-with-core-community": {
       "statement": "甲烷冷泉的微生物群落物种丰富度中等但特有性高；然而所有冷泉共享一个由少数物种级类群组成的核心群落，这些类群全球分布但被局地选择。",
@@ -47769,9 +47825,9 @@
       "statement": "GMGS2-08 岩芯冷泉碳酸盐胶结物的铀钍年龄为距今 133,300 ± 500 年至 112,700 ± 400 年，与 MIS 5e 高海平面期吻合。",
       "scope": "南海北部东沙海域 GMGS2-08 钻位，水深约 800 米。08F 岩芯中两层冷泉碳酸盐分别采自海底以下 58.95—59.46 米和 61.52—62.55 米。",
       "evidence_basis": "对两层碳酸盐中 36 个胶结物样品和 5 个基质样品的铀钍定年。",
-      "locator": "摘要与结果第 3.2 节：碳酸盐铀钍年龄。",
+      "locator": "结果第 3.2 节：碳酸盐铀钍年龄，表 S3 与图 4。",
       "confidence_note": "年龄记录的是一个钻位的碳酸盐沉淀。甲烷通量估算依赖假定的水合物面积、厚度与饱和度，论文也说明过去甲烷通量估计仍不准确。",
-      "_source_hash": "0d868cbac42212b5"
+      "_source_hash": "f9b306e512a540f7"
     },
     "claim:fl-dongsha-hydrate-dissociation-mis5e-dongsha-carbonates-are-methane-derived-and-oxygen-18-enriched": {
       "statement": "两层碳酸盐以文石为主，平均 δ13C 分别为 −49.9 ± 2.1‰ 和 −46.6 ± 3.8‰，δ18O 约为 2.9—4.2‰；作者将其与甲烷氧化及水合物来源的富 18O 流体联系起来。",
@@ -47785,33 +47841,33 @@
       "statement": "硫营养 γ-变形菌 Thiodubiliella 分别占三个海马扇贝鳃样品 16S 读段的 72.5%、62.8% 和 74.6%，细菌位于鳃上皮微绒毛表面及之间。",
       "scope": "在海马冷泉（16°54.04′N，110°28.47′E，水深 1,433—1,441 米）采集的三只 Catillopecten margaritatus。",
       "evidence_basis": "鳃 16S 扩增子测序，以及 HE、荧光原位杂交和透射电镜成像。",
-      "locator": "结果：共生体为硫营养型并位于扇贝鳃细胞之外；扇贝鳃含有一种优势硫营养共生菌株。",
+      "locator": "结果：共生体为硫营养型并位于扇贝鳃细胞之外；扇贝鳃含有一个优势硫营养共生菌株，图 1 与图 3。",
       "confidence_note": "研究仅描述一个冷泉的三个个体。转录丰度不是实测的硫氧化或固碳速率；混合营养是根据消化腺和已发表的 δ15N 值推断的。",
-      "_source_hash": "cb20cf8d74348ced"
+      "_source_hash": "41b528b7ccb4b3e1"
     },
     "claim:fl-haima-scallop-thiotrophic-ectosymbiont-haima-scallop-symbiont-genome-encodes-sulfur-oxidation": {
       "statement": "闭合外共生体基因组为 1.54 Mb，编码硫氧化与卡尔文循环固碳途径；在鳃宏转录组中，硫氧化是表达最高的代谢过程。",
       "scope": "在海马冷泉（16°54.04′N，110°28.47′E，水深 1,433—1,441 米）采集的三只 Catillopecten margaritatus。",
       "evidence_basis": "混合基因组组装与两个重复的鳃宏转录组。",
-      "locator": "结果：玻璃扇贝外共生体基因组；化能合成能力；硫代谢。",
+      "locator": "结果：玻璃扇贝外共生体基因组与化能合成能力，图 3、图 6 与图 7。",
       "confidence_note": "研究仅描述一个冷泉的三个个体。转录丰度不是实测的硫氧化或固碳速率；混合营养是根据消化腺和已发表的 δ15N 值推断的。",
-      "_source_hash": "168db3c7f82b11fd"
+      "_source_hash": "9e516050664e664b"
     },
     "claim:fl-site-f-tubeworm-trophosome-microniches-site-f-trophosome-has-two-bacteriocyte-clusters": {
       "statement": "对 F 站位 Paraescarpia echinospica 营养体的单细胞 RNA 测序分辨出两类含菌细胞，一类富集于小叶边缘，一类富集于小叶中心。",
       "scope": "研究对象为 Paraescarpia echinospica。单细胞标本在 F 站位（22.11618°N，119.2853°E，水深 1,145 米）原位固定。其他实验用蠕虫采自海马。",
       "evidence_basis": "对流式分选营养体细胞进行 10X Chromium 单细胞 RNA 测序，并对标记转录本做空间验证。",
-      "locator": "结果：营养体中的含菌细胞与微生境，图 4。",
+      "locator": "结果：营养体中的含菌细胞与微生境，图 4A—B。",
       "confidence_note": "单细胞图谱来自一个营养体。多聚腺苷酸捕获主要获得宿主转录本而非共生体转录本；边缘与中心的功能分工是根据标记基因推断的。",
-      "_source_hash": "67f4ca3b9a867342"
+      "_source_hash": "23c77ae0e4ead04d"
     },
     "claim:fl-site-f-tubeworm-trophosome-microniches-peripheral-bacteriocytes-express-cathepsins": {
       "statement": "边缘含菌细胞表达更高水平的溶酶体组织蛋白酶转录本，原位杂交显示这些转录本位于小叶边缘附近的含菌细胞中。",
       "scope": "研究对象为 Paraescarpia echinospica。单细胞标本在 F 站位（22.11618°N，119.2853°E，水深 1,145 米）原位固定。其他实验用蠕虫采自海马。",
       "evidence_basis": "含菌细胞簇之间的差异表达，以及组织蛋白酶标记的原位杂交。",
-      "locator": "结果：含菌细胞与微生境，图 4B 与图 4I—J。",
+      "locator": "结果：营养体中的含菌细胞与微生境，图 4B 与图 4I—J。",
       "confidence_note": "单细胞图谱来自一个营养体。多聚腺苷酸捕获主要获得宿主转录本而非共生体转录本；边缘与中心的功能分工是根据标记基因推断的。",
-      "_source_hash": "c881b5ca4707ca42"
+      "_source_hash": "dae9abf9ed4115de"
     },
     "claim:fl-site-f-mussel-methane-deprivation-raman-methane-deprivation-reduces-gill-symbionts": {
       "statement": "在甲烷匮乏培养下，G. platifrons 鳃细胞中的共生体数量逐渐下降，1,441 cm−1 处的拉曼脂质峰减弱。",
@@ -47825,57 +47881,57 @@
       "statement": "甲烷匮乏期间，苯丙氨酸在拉曼与代谢组数据中持续升高；到第 10 周脯氨酸升高，而早期下降的谷氨酰胺和碳水化合物信号已经回升。",
       "scope": "采自南海活动冷泉（22°06′N，119°17′E，水深 1,113 米）的 Gigantidas platifrons。",
       "evidence_basis": "归一化拉曼峰面积与液相色谱—质谱及气相色谱—质谱代谢组的比较。",
-      "locator": "结果：甲烷匮乏期间代谢重编程的定量光谱分析。",
+      "locator": "结果：定量光谱分析阐明甲烷匮乏期间的代谢重编程，Des-4w 至 Des-10w。",
       "confidence_note": "甲烷匮乏是在船上和实验室水槽中施加的，并非在冷泉现场停止渗漏。若干代谢物归属是拉曼峰解释并有代谢组学支持，不是直接通量测量。",
-      "_source_hash": "f8f1139548c27ff2"
+      "_source_hash": "a390dec12a499dbe"
     },
     "claim:fl-site-f-mussel-gill-single-nucleus-site-f-mussel-transplant-changes-bacteriocyte-state": {
       "statement": "F 站位贻贝从约 40 μM 甲烷的富甲烷位点移到约 0.054 μM 的甲烷限制位点 14 天后，饥饿贻贝更活跃地通过养殖途径消耗内共生菌。",
       "scope": "F 站位冷泉的 Gigantidas platifrons。富甲烷繁茂位点位于 22°06′55.425″N，119°17′08.287″E，水深 1,117 米；饥饿位点在附近，水深 1,147.42 米。",
       "evidence_basis": "原位移植与鳃组织单核 RNA 测序。",
-      "locator": "结果：细胞类型特异性驯化；材料与方法：原位移植。",
+      "locator": "结果：对环境胁迫的细胞类型特异性响应；材料与方法：原位移植。",
       "confidence_note": "每个状态在测序前合并了三只贻贝。移植仅持续 14 天，论文将重建结果表述为初步发现。",
-      "_source_hash": "d745c831790a6f58"
+      "_source_hash": "76a66278161e012d"
     },
     "claim:fl-site-f-mussel-gill-single-nucleus-returned-mussels-raise-fatty-acid-genes": {
       "statement": "回到富甲烷位点 3 天的贻贝，其脂肪酸代谢基因（包括 ACSBG2 样、ELOVL7 样和 FADS1 样基因）表达高于饥饿贻贝。",
       "scope": "F 站位冷泉的 Gigantidas platifrons。富甲烷繁茂位点位于 22°06′55.425″N，119°17′08.287″E，水深 1,117 米；饥饿位点在附近，水深 1,147.42 米。",
       "evidence_basis": "重建状态与饥饿状态鳃之间的差异表达。",
-      "locator": "结果：回到富甲烷位点后的重建。",
+      "locator": "结果：返回富甲烷站位后的重建，脂肪酸代谢基因包括 ACSBG2-like、ELOVL7-like 与 FADS1-like。",
       "confidence_note": "每个状态在测序前合并了三只贻贝。移植仅持续 14 天，论文将重建结果表述为初步发现。",
-      "_source_hash": "c9b47edcf53f6c43"
+      "_source_hash": "d272e0906060ba9a"
     },
     "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-modern-seep-carbonates-have-low-delta47": {
-      "statement": "现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰，低于 1—5 °C 水体的预期平衡值。",
+      "statement": "现代冷泉碳酸盐的 Δ47 在水合物脊为 0.620—0.679‰，哥斯达黎加近海为 0.639—0.677‰，鳗鱼河盆地为 0.706—0.740‰，挪威海为 0.705—0.783‰。作者报告这些组成换算出的温度始终高于周围底层水。",
       "scope": "来自水合物脊、哥斯达黎加近海、鳗鱼河盆地和挪威海的现代碳酸盐，以及若干北美地层中的古代冷泉碳酸盐。",
       "evidence_basis": "对微钻现代冷泉碳酸盐的团簇同位素测定。",
       "locator": "结果：现代冷泉碳酸盐，图 5 与表 1—2。",
       "confidence_note": "该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。",
-      "_source_hash": "672d3c2bca8b1d7c"
+      "_source_hash": "6228452ab01e064f"
     },
     "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-disequilibrium-implies-apparent-temperatures-too-warm": {
-      "statement": "Δ47 偏离平衡值约 0.1‰，换算后的碳酸盐表观形成温度可比周围底层水高出最多 52 °C。",
+      "statement": "Δ47 比平衡沉淀的预期值低约 0.1‰。这种不平衡换算出的表观形成温度为 −3 至 52 °C，而现代冷泉附近底层水均低于 5 °C。",
       "scope": "来自水合物脊、哥斯达黎加近海、鳗鱼河盆地和挪威海的现代碳酸盐，以及若干北美地层中的古代冷泉碳酸盐。",
       "evidence_basis": "将实测 Δ47 与实测底层水温下的平衡校准进行比较。",
-      "locator": "讨论：团簇同位素不平衡与表 3。",
+      "locator": "讨论与结论：团簇同位素不平衡，图 5 与表 3。",
       "confidence_note": "该研究证明存在不平衡，但没有分离出单一原因。古代超过 100 °C 的表观温度不被接受为形成温度。",
-      "_source_hash": "ff968f768a4f71bf"
+      "_source_hash": "8bc2276a6fe7fe00"
     },
     "claim:fl-rio-grande-cone-hydrate-feather-edge-seepage-rio-grande-advective-flux-exceeds-diffusion": {
-      "statement": "羽流中的甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。",
+      "statement": "在把观测到的气泡流速率用于全部 394 个已填图羽流、并假定每个羽流含五条气泡流之后，论文估算甲烷平流通量为 25.2—115.9 mmol cm−2 year−1，比计算出的最大甲烷扩散通量 35.6 × 10−3 mmol cm−2 year−1 高出最多三个数量级。",
       "scope": "巴西南缘里奥格兰德锥上陆坡麻坑区，水深 520—660 米，紧邻 515—520 米处出露的似海底反射层下坡一侧。",
-      "evidence_basis": "遥控潜水器气泡流观察与硫酸盐剖面扩散计算。",
+      "evidence_basis": "遥控潜水器气泡流观察外推到已填图羽流区，以及硫酸盐剖面扩散计算。",
       "locator": "结果：平流与扩散气体通量。",
       "confidence_note": "与当代海洋变暖的联系是基于水团变暖与现今水合物稳定域深度的解释，不是水合物损失的直接时间序列。气泡通量来自短时遥控潜水器观察。",
-      "_source_hash": "86f70c913e8c72bf"
+      "_source_hash": "a329c329e573996b"
     },
     "claim:fl-rio-grande-cone-hydrate-feather-edge-seepage-rio-grande-hydrate-edge-shallower-than-present-ghsz": {
       "statement": "麻坑区与羽流位于 515—520 米似海底反射层出露处的下坡，而现今温度把天然气水合物稳定域上限界于 550—585 米。",
       "scope": "巴西南缘里奥格兰德锥上陆坡麻坑区，水深 520—660 米，紧邻 515—520 米处出露的似海底反射层下坡一侧。",
       "evidence_basis": "似海底反射层地震填图、羽流位置与水柱温度测量。",
-      "locator": "结果：沿水合物稳定域边缘的脱气；关于当代变暖的讨论。",
+      "locator": "结果：沿天然气水合物稳定域边缘的脱气，图 1 与图 2。",
       "confidence_note": "与当代海洋变暖的联系是基于水团变暖与现今水合物稳定域深度的解释，不是水合物损失的直接时间序列。气泡通量来自短时遥控潜水器观察。",
-      "_source_hash": "c02654b2756c5201"
+      "_source_hash": "fb08302fbb931f32"
     },
     "claim:fl-nankai-atsumi-hydrate-methanogen-cultures-atsumi-hydrogenotrophic-rates-reach-170": {
       "statement": "从表层附近到似海底反射层的 30 个沉积物样品中，有 21 个检出潜在氢营养产甲烷作用，速率为 0.31—170 pmol cm−3 d−1。",
@@ -47883,15 +47939,15 @@
       "evidence_basis": "沉积物泥浆的 14C 碳酸氢盐放射性示踪培养。",
       "locator": "结果：潜在产甲烷活性速率，图 1b。",
       "confidence_note": "放射性示踪速率是泥浆中的潜在活性。取芯时无法使用污染示踪剂，论文指出了这一风险。",
-      "_source_hash": "2c106a501d783935"
+      "_source_hash": "15ea2a67694f55fd"
     },
     "claim:fl-nankai-atsumi-hydrate-methanogen-cultures-atsumi-methane-isotopes-indicate-biogenic-origin": {
       "statement": "所研究沉积物中甲烷 δ13C 为 −82.4‰ 至 −61.1‰，平均比溶解无机碳轻 73‰；作者将其解释为以氢营养产甲烷作用为主。",
       "scope": "东南海海槽第二渥美海丘钻孔 AT1-GT1 与 AT1-C（33°56′N，137°19′E），水深约 997—999 米。",
       "evidence_basis": "甲烷与溶解无机碳的稳定碳同位素测定。",
-      "locator": "结果：气体与孔隙水地球化学。",
+      "locator": "结果：气体与孔隙水地球化学，补充表 S2。",
       "confidence_note": "放射性示踪速率是泥浆中的潜在活性。取芯时无法使用污染示踪剂，论文指出了这一风险。",
-      "_source_hash": "e53afd73d7d9f1f1"
+      "_source_hash": "dc064cb5281762c1"
     },
     "claim:fl-nyegga-glacigenic-hydrate-dissociation-nyegga-sedimentation-drives-forty-metre-dissociation": {
       "statement": "在综合模拟中，仅沉积作用就会使水合物稳定域变浅约 47 米；所有因素合计在距今 30,000—15,000 年间造成约 40 米的净分解。",
@@ -47899,37 +47955,37 @@
       "evidence_basis": "以重建沉积史驱动的有限差分热流与水合物稳定性模拟。",
       "locator": "结果：水合物稳定域动态变化模拟，图 4。",
       "confidence_note": "40 米分解厚度与 26—212 Mt 渗漏潜力是对该水合物区一部分的模拟结果。论文说明甲烷进入水柱是可能的，但未被直接测量。",
-      "_source_hash": "8eaa774fa7321255"
+      "_source_hash": "80e53e6c58ab6a96"
     },
     "claim:fl-nyegga-glacigenic-hydrate-dissociation-nyegga-dissociation-peak-matches-seepage-timing": {
       "statement": "模拟的天然气水合物分解峰值约在距今 17,800 年，与标志尼耶加增强渗漏的冷泉动物群和碳酸盐放射性碳年龄吻合。",
       "scope": "挪威陆缘斯托雷加滑坡北侧壁、南沃林高原的尼耶加麻坑区。",
       "evidence_basis": "将分解模型与经放射性碳定年的冷泉指标进行比较。",
-      "locator": "结果：增强渗漏的时间；讨论，图 4。",
+      "locator": "结果：由放射性碳分析得到的增强渗漏时间；讨论，图 4。",
       "confidence_note": "40 米分解厚度与 26—212 Mt 渗漏潜力是对该水合物区一部分的模拟结果。论文说明甲烷进入水柱是可能的，但未被直接测量。",
-      "_source_hash": "3fbf0bacd8a5711e"
+      "_source_hash": "d30e7aaafa45a9f6"
     },
     "claim:fl-red-sea-seep-sponge-symbiont-genome-thuwal-sponge-symbiont-genome-is-1-37-mb": {
       "statement": "海绵相关优势硫氧化菌 Gsub 被组装为 14 个重叠群、1,371,853 bp 的基因组，与蛤类共生体 Candidatus Ruthia magnifica 的 16S 一致性为 94.5%。",
       "scope": "在红海中部图瓦尔二号冷泉、水深 850 米采集的一株 Suberites 海绵。",
       "evidence_basis": "宏基因组组装、覆盖度分箱与 16S 系统发育。",
-      "locator": "结果：宏基因组信息与基因组分箱；系统发育位置。",
+      "locator": "结果：宏基因组信息与基因组分箱；Gsub 的系统发育。",
       "confidence_note": "该基因组是一只海绵的宏基因组箱。途径存在是基因组潜力，不是实测硫氧化速率。",
-      "_source_hash": "19c1dceab3ccb88b"
+      "_source_hash": "23664ccc1101d434"
     },
     "claim:fl-red-sea-seep-sponge-symbiont-genome-thuwal-gsub-encodes-sulfur-oxidation-and-cbb": {
       "statement": "Gsub 基因组含有反向异化硫酸盐还原途径、SOX 硫氧化系统与卡尔文循环，并缺少鞭毛与趋化基因。",
       "scope": "在红海中部图瓦尔二号冷泉、水深 850 米采集的一株 Suberites 海绵。",
       "evidence_basis": "对 Gsub 基因组箱的注释。",
-      "locator": "结果：Gsub 的功能概况；运动能力。",
+      "locator": "结果：化能自养代谢；基因组缩减与运动能力。",
       "confidence_note": "该基因组是一只海绵的宏基因组箱。途径存在是基因组潜力，不是实测硫氧化速率。",
-      "_source_hash": "881585d58f8449d4"
+      "_source_hash": "724b45f3adcc3ee0"
     },
     "claim:fl-anme3-methanovorans-evolution-methanovorans-genomes-represent-eleven-species": {
       "statement": "21 个 Methanovorans 基因组的完整度中位数为 88.56%，在 ANI 为 80.3—99.9% 时代表 11 个物种。",
       "scope": "来自至少七个地点的 21 个 Methanovorans 基因组，包括哈康莫斯比泥火山、斯科舍盆地与哈科斯卡。哈科斯卡被描述为哥斯达黎加陆缘的热液泉。",
       "evidence_basis": "基因组质量评估与平均核苷酸一致性聚类。",
-      "locator": "结果：Methanovorans MAG 参考集，图 1。",
+      "locator": "结果：Methanovorans 宏基因组组装基因组参考集，图 1。",
       "confidence_note": "多数结论是比较基因组推断。其中一个来源站点哈科斯卡是热液泉，因此该基因组集并不全部来自冷泉。",
       "_source_hash": "964acc742d01a7ff"
     },
@@ -47937,7 +47993,7 @@
       "statement": "21 个 Methanovorans 基因组中有 7 个保留甲胺代谢或吡咯赖氨酸生物合成的残余，且 Methanovorans 的 TAG 终止密码子使用率约为 17%，接近不使用吡咯赖氨酸的类群。",
       "scope": "来自至少七个地点的 21 个 Methanovorans 基因组，包括哈康莫斯比泥火山、斯科舍盆地与哈科斯卡。哈科斯卡被描述为哥斯达黎加陆缘的热液泉。",
       "evidence_basis": "对该基因组集的途径注释与终止密码子使用分析。",
-      "locator": "结果：从甲基营养产甲烷的转变，图 2。",
+      "locator": "结果：从甲基营养型产甲烷的转变，图 2。",
       "confidence_note": "多数结论是比较基因组推断。其中一个来源站点哈科斯卡是热液泉，因此该基因组集并不全部来自冷泉。",
       "_source_hash": "705b6f17ab50c59a"
     },
@@ -47945,39 +48001,39 @@
       "statement": "在千岛—堪察加海沟 9,533 米处观察到以须腕动物为主的密集化能合成群落，这是该研究报道的最深冷泉站点。",
       "scope": "千岛—堪察加海沟、堪察加—阿留申过渡带与西阿留申海沟的冷泉群落，水深 5,662—9,533 米。",
       "evidence_basis": "FDZ 271 潜次的载人潜水器观察。",
-      "locator": "结果：深渊冷泉群落的发现，图 1 与图 2a。",
+      "locator": "结果：化能合成群落的分布与多样性，图 1 与图 2；FDZ 271 潜次。",
       "confidence_note": "群落密度是潜次中的目视计数。水合物的存在是根据甲烷浓度与稳定性模拟推断的，并非采获的水合物。",
-      "_source_hash": "0d5d077ed653e3e9"
+      "_source_hash": "ef820a1eba5ded25"
     },
     "claim:fl-hadal-trench-cold-seep-communities-hadal-seep-methane-is-microbial": {
       "statement": "冷泉顶空气与沉积物中甲烷占烃类的 100%，δ13C 为 −78.1‰ 至 −95.7‰，指示微生物碳酸盐还原来源。顶空甲烷达到 118,882 ppm。",
       "scope": "千岛—堪察加海沟、堪察加—阿留申过渡带与西阿留申海沟的冷泉群落，水深 5,662—9,533 米。",
       "evidence_basis": "插管气体与沉积物的烃类组成及稳定同位素测定。",
-      "locator": "结果：冷泉气体的分子与同位素组成，图 3a。",
+      "locator": "结果：孔隙水与碳酸盐地球化学；气体分子与同位素组成，图 3a。",
       "confidence_note": "群落密度是潜次中的目视计数。水合物的存在是根据甲烷浓度与稳定性模拟推断的，并非采获的水合物。",
-      "_source_hash": "7795c4022168dcb7"
+      "_source_hash": "ebecd5d15a247507"
     },
     "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-eflavus-forms-zvs-in-situ": {
-      "statement": "在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了零价硫，而 ΔsoxB 突变株没有产生。",
+      "statement": "在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了鉴定为 S8 的零价硫，而 ΔsoxB 突变株上几乎检测不到零价硫。",
       "scope": "分离到 Erythrobacter flavus 21-3 的南海冷泉。正文未点名海马或 F 站位；培养使用科学号遥控潜水器。",
       "evidence_basis": "原位透析培养，以及扫描电镜/透射电镜、能谱与拉曼对硫的鉴定。",
-      "locator": "结果：E. flavus 21-3 能在深海冷泉产生零价硫，图 1 与图 2。",
+      "locator": "结果：E. flavus 21-3 的原位零价硫形成，图 1 与图 2。",
       "confidence_note": "培养细胞是送回冷泉的实验室分离株，不是未扰动群落速率。论文正文未给出冷泉区名称。",
-      "_source_hash": "b45e2493b17e6edb"
+      "_source_hash": "881de881838f3eb8"
     },
     "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-tsda-soxb-in-quarter-of-mags": {
-      "statement": "在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组组装基因组约占细菌宏基因组的 25%。",
+      "statement": "在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组约占全部细菌宏基因组的 25%。",
       "scope": "分离到 Erythrobacter flavus 21-3 的南海冷泉。正文未点名海马或 F 站位；培养使用科学号遥控潜水器。",
       "evidence_basis": "对三个深度段冷泉沉积物的宏基因组调查。",
       "locator": "结果：新型硫代硫酸盐氧化途径的广泛分布，图 7。",
       "confidence_note": "培养细胞是送回冷泉的实验室分离株，不是未扰动群落速率。论文正文未给出冷泉区名称。",
-      "_source_hash": "fc55e14bcdbb8a35"
+      "_source_hash": "cda70570f93767ec"
     },
     "claim:fl-hydrate-ridge-iron-oxides-stimulate-aom-hematite-increases-labeled-dic-from-methane": {
       "statement": "向水合物脊冷泉泥浆加入赤铁矿后，溶解无机碳的 δ13C 高于仅加甲烷的处理；质量平衡表明全部标记甲烷转化为标记溶解无机碳。",
       "scope": "卡斯卡迪亚陆缘南水合物脊的甲烷冷泉沉积物。",
       "evidence_basis": "加或不加赤铁矿、使用 13C 标记甲烷的 6 个月微宇宙培养。",
-      "locator": "结果：溶解无机碳与硫酸盐的同位素测定，图 2。",
+      "locator": "结果：溶解无机碳与硫酸盐的同位素测量，图 2。",
       "confidence_note": "这些是泥浆培养，不是原位速率。论文推断的是铁间接促进硫酸盐驱动的甲烷厌氧氧化，而非直接的铁驱动甲烷厌氧氧化。",
       "_source_hash": "3e2209bac3a1d641"
     },
@@ -47985,31 +48041,31 @@
       "statement": "加入赤铁矿使硫酸盐的硫、氧同位素分馏降低约 50%，而 δ18OSO4 对 δ34SSO4 的斜率仍为 0.50。",
       "scope": "卡斯卡迪亚陆缘南水合物脊的甲烷冷泉沉积物。",
       "evidence_basis": "各培养处理中硫酸盐硫、氧同位素测定。",
-      "locator": "讨论：赤铁矿添加与图 3、图 5。",
+      "locator": "讨论：加入赤铁矿使硫酸盐硫、氧同位素分馏降低约 50%，图 3 与图 5。",
       "confidence_note": "这些是泥浆培养，不是原位速率。论文推断的是铁间接促进硫酸盐驱动的甲烷厌氧氧化，而非直接的铁驱动甲烷厌氧氧化。",
-      "_source_hash": "a5fa74fdd7f64615"
+      "_source_hash": "b611797534916715"
     },
     "claim:fl-gulf-mexico-hydrate-associated-microbes-gom-hydrate-contains-about-million-cells": {
       "statement": "墨西哥湾天然气水合物中 DAPI 计数平均约 1.0 × 10^6 个细胞/毫升，水合物相关沉积物中约 1.5 × 10^9 个细胞/克。",
       "scope": "墨西哥湾北部大陆坡的天然气水合物及相关沉积物，水深约 540—2,000 米。",
       "evidence_basis": "对分解后水合物流体及相关沉积物的 DAPI 直接计数。",
-      "locator": "摘要与结果：直接显微计数，表 3。",
+      "locator": "摘要与结果：水合物中细胞的直接显微计数，表 3。",
       "confidence_note": "克隆文库显示的是存在而非活性。由于烃类造成高荧光背景，细胞计数是最低估计。",
-      "_source_hash": "9383b6b42f99b672"
+      "_source_hash": "78411ba216fb11e4"
     },
     "claim:fl-gulf-mexico-hydrate-associated-microbes-gom-hydrate-at425-contains-anme": {
       "statement": "无沉积物附着的水合物 AT425 的古菌克隆包含 ANME-1 与 ANME-2 序列，这些类群先前与甲烷厌氧氧化相关。",
       "scope": "墨西哥湾北部大陆坡的天然气水合物及相关沉积物，水深约 540—2,000 米。",
       "evidence_basis": "水合物样品 AT425 的古菌 SSU rRNA 克隆文库。",
-      "locator": "结果：古菌，图 3 与表 4。",
+      "locator": "结果：无沉积物附着水合物 AT425 中的古菌，图 3 与表 4。",
       "confidence_note": "克隆文库显示的是存在而非活性。由于烃类造成高荧光背景，细胞计数是最低估计。",
-      "_source_hash": "ec6fed1a9d006dcd"
+      "_source_hash": "69a3e567f1755db1"
     },
     "claim:fl-amon-guaymas-dss-alkane-degraders-amon-butane-consumed-within-29-days": {
       "statement": "用丁烷培养的阿蒙泥火山沉积物在第 29 天几乎耗尽丁烷，产生 6 mM 硫化物和 15% 的 13C 溶解无机碳。",
       "scope": "尼罗深海扇阿蒙泥火山沉积物，水深 1,122 米的气体冷泉，以及瓜伊马斯盆地富烃沉积物。",
       "evidence_basis": "阿蒙沉积物在硫酸盐还原条件下用标记与未标记丁烷的培养。",
-      "locator": "结果：依赖烷烃的微生物活性，图 2。",
+      "locator": "结果：烷烃依赖的微生物活性，图 2。",
       "confidence_note": "瓜伊马斯盆地样品是富石油热液沉积物，不是冷泉。稳定同位素探针培养识别的是泥浆中的活跃降解者，不是原位速率。",
       "_source_hash": "c933ae604d1a6392"
     },
@@ -48019,15 +48075,15 @@
       "evidence_basis": "对 13C 丁烷与 13C 十二烷培养的稳定同位素探针分析。",
       "locator": "结果：四个 DSS 分支是丁烷与十二烷的关键降解者。",
       "confidence_note": "瓜伊马斯盆地样品是富石油热液沉积物，不是冷泉。稳定同位素探针培养识别的是泥浆中的活跃降解者，不是原位速率。",
-      "_source_hash": "5d368a2d465ff9fd"
+      "_source_hash": "a4acfbd68217eeb7"
     },
     "claim:fl-nile-fan-anme-amorphous-carbon-nile-aom-enrichment-makes-amorphous-carbon": {
       "statement": "从尼罗深海扇冷泉富集的 ANME-2a/c 与冷泉硫酸盐还原菌联合体产生了黑色无定形碳；干燥 ANME-2 生物量中约 3.2% 被回收为黑色沉淀。",
       "scope": "AOM20 富集培养来自尼罗深海扇冷泉，以 ANME-2a/c 与冷泉硫酸盐还原菌为主。另一富集培养来自瓜伊马斯盆地热液喷口。",
       "evidence_basis": "对甲烷厌氧氧化生物量的显微观察、拉曼光谱与重量法提取。",
-      "locator": "结果：甲烷厌氧氧化培养中无定形碳的定量评估。",
+      "locator": "结果：厌氧甲烷氧化培养物中无定形碳的定量评估。",
       "confidence_note": "这些碳是在实验室富集培养中观察到的，并未在未扰动冷泉沉积物中定量。瓜伊马斯富集培养来自热液环境，不是冷泉。",
-      "_source_hash": "87975910c94e5247"
+      "_source_hash": "8cf71ff9033a5751"
     },
     "claim:fl-nile-fan-anme-amorphous-carbon-amorphous-carbon-incorporates-methane-and-dic": {
       "statement": "在 20 天标记培养中，无定形碳有 5% 来自溶解无机碳，1.2% 来自甲烷。",
@@ -48041,17 +48097,49 @@
       "statement": "水深模式估计现今海洋甲烷水合物储量约为 1,700 Pg 碳，报告范围为约 1,600—2,000 Pg 碳。",
       "scope": "海洋沉积物中层状甲烷水合物与气泡储量的全球模式，用作冷泉与水合物系统的水合物背景。",
       "evidence_basis": "使用 ETOPO2 与 Levitus 温度和氧气场的全球水深水合物模式。",
-      "locator": "摘要与结果：全球储量，图 1 与图 3。",
+      "locator": "结果：全球储量 1,700 Pg C，图 1 与图 3。",
       "confidence_note": "这是全球模式，不是冷泉观测。作者说明结果是进展报告，并且忽略了构造型水合物矿藏。",
-      "_source_hash": "4c206b0a567d009b"
+      "_source_hash": "0181e2617b4adff2"
     },
     "claim:fl-ocean-hydrates-slow-tipping-point-hydrate-release-modeled-over-millennia": {
       "statement": "在 CLIMBER 模拟中，水合物甲烷在数千年内释放；作者认为，在未来一个世纪的人类时间尺度上大量释放尚无已知机制。",
       "scope": "海洋沉积物中层状甲烷水合物与气泡储量的全球模式，用作冷泉与水合物系统的水合物背景。",
       "evidence_basis": "带有化石燃料二氧化碳强迫与临界气泡分数阈值的 CLIMBER 气候模拟。",
-      "locator": "结果与结论讨论，图 8。",
+      "locator": "结果与结论讨论：甲烷在数千年内释放，图 8。",
       "confidence_note": "这是全球模式，不是冷泉观测。作者说明结果是进展报告，并且忽略了构造型水合物矿藏。",
-      "_source_hash": "fc3a3fe67810b0c7"
+      "_source_hash": "cfec9082a36f089c"
+    },
+    "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-carbonate-assemblages-differ-by-substrate": {
+      "statement": "微生物群落最强的分异因素是生境基质（R = 0.49；P < 0.001），且碳酸盐的 OTU 丰富度高于本研究中的其他基质。",
+      "scope": "134 个样品中有 114 个来自卡斯卡迪亚陆缘的水合物脊。另有碳酸盐来自哥斯达黎加陆缘和鳗鱼河盆地。",
+      "evidence_basis": "对 134 个原位与实验冷泉样品的 16S iTag 测序与排序分析。",
+      "locator": "结果：碳酸盐承载独特且多样的冷泉微生物群落，图 1A 与图 2A。",
+      "confidence_note": "iTag 方案可能低估 ANME-2、略高估 ANME-1。移植结果来自水合物脊的四块碳酸盐，不是全球群落更替速率。",
+      "_source_hash": "ed84a8a44ec35f3b"
+    },
+    "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-transplant-to-low-activity-loses-native-otus": {
+      "statement": "经过 13 个月，从水合物脊活动站位移到低活动站位的碳酸盐，在配对的 HR-3/-4 与 HR-7/-8 站位分别丢失了原生活动对照碳酸盐所检出 OTU 的 68% 和 52%。",
+      "scope": "134 个样品中有 114 个来自卡斯卡迪亚陆缘的水合物脊。另有碳酸盐来自哥斯达黎加陆缘和鳗鱼河盆地。",
+      "evidence_basis": "原生活动碳酸盐与移植到低活动站位的碳酸盐之间的 OTU 重叠。",
+      "locator": "结果：演替动态：移植实验，图 4B、C 与表 S3。",
+      "confidence_note": "iTag 方案可能低估 ANME-2、略高估 ANME-1。移植结果来自水合物脊的四块碳酸盐，不是全球群落更替速率。",
+      "_source_hash": "a8712a24ea5fba3a"
+    },
+    "claim:fl-costa-rica-anme-dss-fish-nanosims-anme2-dss-dormant-without-methane": {
+      "statement": "ANME-2-DSS 联合体在无甲烷时仍然存在，但这些联合体在无甲烷培养后的 15NH4+ 摄取低于检测限（n = 4 个联合体，约 550 个细胞）。",
+      "scope": "哥斯达黎加 12 号丘的沉积物培养。ANME-1 的 FISH-NanoSIMS 使用鳗鱼河盆地沉积物，因为 12 号丘的 ANME-1 细胞很少。",
+      "evidence_basis": "对氩气与 15NH4+ 培养 CR18 中 ANME-2-DSS 联合体的 FISH-NanoSIMS。",
+      "locator": "结果：无甲烷时 ANME-2-DSS 联合体的合成代谢活性，图 2c 与图 3a。",
+      "confidence_note": "FISH-NanoSIMS 只检查了少量细胞。作者指出，不能排除未测 ANME-2 或 ANME 相关 DSS 细胞中存在未检出的铵摄取。",
+      "_source_hash": "163357cd52c5ea9a"
+    },
+    "claim:fl-costa-rica-anme-dss-fish-nanosims-single-dss-and-dsb-active-without-methane": {
+      "statement": "在同一无甲烷培养中，所测 7 个单独 DSS 细胞全部、7 个单独 DSB 细胞中有 4 个因摄取 15NH4+ 而富集 15N。",
+      "scope": "哥斯达黎加 12 号丘的沉积物培养。ANME-1 的 FISH-NanoSIMS 使用鳗鱼河盆地沉积物，因为 12 号丘的 ANME-1 细胞很少。",
+      "evidence_basis": "对培养 CR18 中单独 DSS 与 DSB 细胞的 CARD-FISH 与 NanoSIMS。",
+      "locator": "结果：无甲烷时单细胞 15NH4+ 摄取，图 2c 与图 3b—c。",
+      "confidence_note": "FISH-NanoSIMS 只检查了少量细胞。作者指出，不能排除未测 ANME-2 或 ANME 相关 DSS 细胞中存在未检出的铵摄取。",
+      "_source_hash": "d55aae2f102111a3"
     }
   },
   "concepts": {
@@ -50918,6 +51006,6 @@
       "Concept": "概念"
     }
   },
-  "generated_at": "2026-12-25T16:54:59.062906+00:00",
+  "generated_at": "2026-12-25T17:13:23.153989+00:00",
   "translation_note": "Terminology-normalized Simplified-Chinese reading translation; English evidence records remain canonical."
 }
