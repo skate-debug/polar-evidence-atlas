@@ -30626,6 +30626,2750 @@
       ],
       "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
       "_source_hash": "5a5c57d5e6db82fa"
+    },
+    "src:fl-alaska-permafrost-shallow-groundwater": {
+      "title": "连续多年冻土环境中浅层地下水资源的主导与增长",
+      "study_type": "野外与卫星研究",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加北部的泉水、河流与河冰（涎流冰）。",
+        "temporal_scope": "夏季与 4 月采水；1986—2022 年卫星冰面图。",
+        "sample_design": "用天然示踪剂测定水龄，并将冬季冰原面积与温度比较。",
+        "measured_or_derived": [
+          "水龄示踪剂与水化学。",
+          "卫星冰面积与气温比较。"
+        ]
+      },
+      "key_findings": [
+        "补给河流、泉水与河冰的水以来自当地雨雪的年轻水为主。",
+        "阿拉斯加北部的河冰（涎流冰）在温暖年份之后往往更大；四处冰原中有两处关系显著。"
+      ],
+      "limitations": [
+        "仅四处冰原和少量泉水。"
+      ],
+      "cite_for": [
+        "可引用于连续多年冻土区的水源。"
+      ],
+      "do_not_overcite": [
+        "仅四处冰原和少量泉水。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4a62b01272d27bea"
+    },
+    "src:fl-amoc-weakening-reduces-arctic-warming": {
+      "title": "大西洋经向翻转环流减弱对北极放大的影响",
+      "study_type": "气候模式试验",
+      "study_profile": {
+        "spatial_scope": "北极与北大西洋。",
+        "temporal_scope": "极高排放下的 1981—2100 年。",
+        "sample_design": "比较大西洋翻转环流减弱与保持稳定的试验。",
+        "measured_or_derived": [
+          "成对的模式集合。",
+          "成对的模式集合。"
+        ]
+      },
+      "key_findings": [
+        "翻转环流减弱时，北极每十年升温 0.72 °C；保持稳定时为 0.85 °C。",
+        "翻转环流减弱使北极大部分地区在 2081—2100 年的升温少约 2 °C。"
+      ],
+      "limitations": [
+        "单一气候模式和单一排放情景。"
+      ],
+      "cite_for": [
+        "可引用于翻转环流减弱如何减缓北极变暖。"
+      ],
+      "do_not_overcite": [
+        "单一气候模式和单一排放情景。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9550e6ca2f360d01"
+    },
+    "src:fl-antarctic-basal-thaw-mass-loss-sensitivity": {
+      "title": "冰量损失对南极冰盖底部热状态的敏感性",
+      "study_type": "冰盖模式敏感性试验",
+      "study_profile": {
+        "spatial_scope": "整个南极冰盖的底部。",
+        "temporal_scope": "100 年模式试验。",
+        "sample_design": "让冻结的冰床逐步融化，并计算 100 年内额外损失的冰量。",
+        "measured_or_derived": [
+          "不同融化程度的试验。",
+          "不同融化程度的试验。"
+        ]
+      },
+      "key_findings": [
+        "恩德比—肯普地和乔治五世—阿黛利地最敏感，在最强融化试验中每年损失约 20 Gt。",
+        "已在快速失冰的阿蒙森海湾对底部进一步融化反应很小。"
+      ],
+      "limitations": [
+        "融化为一次性施加，因此反映敏感性而非预测。"
+      ],
+      "cite_for": [
+        "可引用于南极哪些区域对底部融化最敏感。"
+      ],
+      "do_not_overcite": [
+        "融化为一次性施加，因此反映敏感性而非预测。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "95c8583ec5aa58af"
+    },
+    "src:fl-antarctic-coastal-exposure-1979-2020": {
+      "title": "1979—2020 年南极海岸暴露的变化与变率",
+      "study_type": "海冰卫星记录",
+      "study_profile": {
+        "spatial_scope": "整个南极海岸。",
+        "temporal_scope": "1979—2020 年，逐日。",
+        "sample_design": "测量每天有多长的海岸前方没有海冰。",
+        "measured_or_derived": [
+          "逐日卫星海冰图。",
+          "逐日趋势。"
+        ]
+      },
+      "key_findings": [
+        "在 2 月下旬的年度峰值，约一半南极海岸（17,850 公里中的 8,950 ± 1,210 公里）前方没有海冰。",
+        "只有阿蒙森—别林斯高晋海扇区的无冰南极海岸长度在全年大部分时间明显增加，峰值达每年 44 公里。"
+      ],
+      "limitations": [
+        "仅统计海冰是否存在，不反映厚度或海浪作用。"
+      ],
+      "cite_for": [
+        "可引用于南极海岸和冰架面对开阔水的频率。"
+      ],
+      "do_not_overcite": [
+        "仅统计海冰是否存在，不反映厚度或海浪作用。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "27337df3f0965b69"
+    },
+    "src:fl-antarctic-environmental-change-biological-responses": {
+      "title": "南极环境变化与生物响应",
+      "study_type": "综述",
+      "study_profile": {
+        "spatial_scope": "南极陆地与海底的生物。",
+        "temporal_scope": "截至 2019 年的已发表证据。",
+        "sample_design": "汇总气候变化和人类活动如何影响南极陆地与海洋生物的研究。",
+        "measured_or_derived": [
+          "已发表的海底增温实验。",
+          "已发表的气候记录与预估。"
+        ]
+      },
+      "key_findings": [
+        "在南极海底的加热板上，升温 1 °C 使生长速率加倍，但升温 2 °C 使一些物种达到或超过其耐受极限。",
+        "南极半岛的强烈增温自 2000 年前后暂停，但预计将恢复。"
+      ],
+      "limitations": [
+        "证据主要来自南极半岛和少数研究充分的地点。"
+      ],
+      "cite_for": [
+        "可引用于概述南极生物如何响应变暖。"
+      ],
+      "do_not_overcite": [
+        "证据主要来自南极半岛和少数研究充分的地点。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "6728c32c70ac0128"
+    },
+    "src:fl-antarctic-ice-discharge-variability-buttressing": {
+      "title": "南极冰通量的高时空变率与冰架支撑及冰床形态有关",
+      "study_type": "冰流卫星记录",
+      "study_profile": {
+        "spatial_scope": "东、西南极 148 个溢出冰川流域。",
+        "temporal_scope": "1999—2018 年。",
+        "sample_design": "制作 12 幅冰速图，并结合冰厚得到各冰川的入海冰量。",
+        "measured_or_derived": [
+          "冰速与冰厚。",
+          "冰速与冰厚。"
+        ]
+      },
+      "key_findings": [
+        "思韦茨冰川的冰通量增加 21 ± 2%，派恩岛冰川 14 ± 2%，史密斯冰川 29 ± 6%。",
+        "东南极的三个大型冰川 Cook、Ninnis 和 Mertz 变化很小。"
+      ],
+      "limitations": [
+        "早期年份为长时段平均，且近岸冰厚了解不足。"
+      ],
+      "cite_for": [
+        "可引用于 1999 年以来哪些南极冰川加速最多。"
+      ],
+      "do_not_overcite": [
+        "早期年份为长时段平均，且近岸冰厚了解不足。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "789e48e339f38af9"
+    },
+    "src:fl-antarctic-ice-loss-climate-model-uncertainty": {
+      "title": "气候模式差异为未来南极失冰带来深度不确定性",
+      "study_type": "由 36 个气候模式驱动的单一冰盖模式",
+      "study_profile": {
+        "spatial_scope": "南极冰盖。",
+        "temporal_scope": "极高排放下至 2100 年的预估。",
+        "sample_design": "用 36 个 CMIP6 模式的气候输出驱动同一冰盖模式，并分别考虑、不考虑高冰崖崩塌。",
+        "measured_or_derived": [
+          "有、无冰崖崩塌的试验。",
+          "与现今气候比较。"
+        ]
+      },
+      "key_findings": [
+        "到 2100 年，计入冰崖崩塌时南极对海平面上升的中位贡献接近 0.3 米，不计入时为 0.02 米。",
+        "一些气候模式使冰架上空气温偏高多达 8 °C。"
+      ],
+      "limitations": [
+        "高冰崖是否以此方式崩塌仍有争议。"
+      ],
+      "cite_for": [
+        "可引用于气候模式的选择是南极海平面预估的重要不确定来源。"
+      ],
+      "do_not_overcite": [
+        "高冰崖是否以此方式崩塌仍有争议。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "febe7c8d9bf0df60"
+    },
+    "src:fl-antarctic-polynya-daily-edges-dataset": {
+      "title": "南极每个冰间湖逐日边界数据集",
+      "study_type": "数据集论文",
+      "study_profile": {
+        "spatial_scope": "环南极海冰中的开阔水域（冰间湖）。",
+        "temporal_scope": "2003—2022 年，2011—2012 年部分缺失。",
+        "sample_design": "由 6.25 公里网格的卫星海冰图逐日划出每个冰间湖的边界。",
+        "measured_or_derived": [
+          "逐日卫星海冰图。",
+          "逐日卫星海冰图。"
+        ]
+      },
+      "key_findings": [
+        "数据集在环南极识别出 174 个冰间湖，为传统数量的三倍。",
+        "约 80% 的沿岸冰间湖每年开放不足 120 天，而约 20% 频繁出现的冰间湖约占总面积的 80%。"
+      ],
+      "limitations": [
+        "小型冰间湖可能小于 6.25 公里网格而被漏掉。"
+      ],
+      "cite_for": [
+        "可引用为南极冰间湖边界数据源。"
+      ],
+      "do_not_overcite": [
+        "小型冰间湖可能小于 6.25 公里网格而被漏掉。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "111d75331008f958"
+    },
+    "src:fl-antarctic-polynya-trends-and-cycles": {
+      "title": "南极冰间湖正在显现的长期趋势与年代际周期",
+      "study_type": "卫星记录分析",
+      "study_profile": {
+        "spatial_scope": "环南极海冰中的开阔水域（冰间湖）。",
+        "temporal_scope": "1979—2022 年。",
+        "sample_design": "测量每年沿岸与外海开口面积，并与气候指数比较。",
+        "measured_or_derived": [
+          "卫星海冰图。",
+          "卫星图时间序列分析。"
+        ]
+      },
+      "key_findings": [
+        "44 年间，除阿蒙森与别林斯高晋扇区外，各扇区冰间湖面积均增加，主要因为沿岸冰间湖变大而非数量增多。",
+        "罗斯扇区沿岸冰间湖呈约 16 年的周期。"
+      ],
+      "limitations": [
+        "卫星网格会漏掉小型开口，且与气候指数的联系属统计性质。"
+      ],
+      "cite_for": [
+        "可引用于南极冰间湖的长期增长与周期。"
+      ],
+      "do_not_overcite": [
+        "卫星网格会漏掉小型开口，且与气候指数的联系属统计性质。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4ada5dc1bd31afda"
+    },
+    "src:fl-antarctic-sea-ice-decadal-prediction": {
+      "title": "年代际振荡为南极海冰提供有效的多年预测",
+      "study_type": "统计预测研究",
+      "study_profile": {
+        "spatial_scope": "罗斯—阿蒙森海扇区的海冰。",
+        "temporal_scope": "1981—2020 年。",
+        "sample_design": "找出海冰的缓慢周期，将其与太平洋相联系并用于提前数年预测。",
+        "measured_or_derived": [
+          "卫星海冰与海温分析。",
+          "以历史数据检验的预测。"
+        ]
+      },
+      "key_findings": [
+        "罗斯—阿蒙森扇区海冰以 8—16 年周期波动，以 12—14 年最强，并与太平洋的缓慢周期同步。",
+        "基于这一缓慢周期的统计模型可提前至多 7 年预测罗斯—阿蒙森扇区海冰。"
+      ],
+      "limitations": [
+        "40 年仅包含 12—14 年周期的寥寥数个循环。"
+      ],
+      "cite_for": [
+        "可引用于南极海冰的多年预测。"
+      ],
+      "do_not_overcite": [
+        "40 年仅包含 12—14 年周期的寥寥数个循环。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3c7d97f107f607a8"
+    },
+    "src:fl-antarctic-sea-ice-variability-human-influence": {
+      "title": "气候模式中人为强迫在南极海冰变率中的作用",
+      "study_type": "气候模式试验",
+      "study_profile": {
+        "spatial_scope": "南极海冰的逐年波动。",
+        "temporal_scope": "模式中的 1921—2100 年。",
+        "sample_design": "在有、无人为变化条件下运行气候模式，比较驱动海冰波动的因素。",
+        "measured_or_derived": [
+          "长期气候模式试验。",
+          "强迫增强的气候模式试验。"
+        ]
+      },
+      "key_findings": [
+        "人为影响保持不变时，南大洋深对流在海冰波动中作用最大。",
+        "随着人为影响增强，深对流减弱，南半球环状模（西风带模态）的作用增大。"
+      ],
+      "limitations": [
+        "主要基于一个不解析小尺度海洋涡旋的模式。"
+      ],
+      "cite_for": [
+        "可引用于人为影响如何可能改变南极海冰的控制因素。"
+      ],
+      "do_not_overcite": [
+        "主要基于一个不解析小尺度海洋涡旋的模式。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7a0f5f2fd73200a0"
+    },
+    "src:fl-antarctic-shelf-bathymetry-gravity": {
+      "title": "由环南极重力异常及其他数据推算的南极陆架与冰架腔水深",
+      "study_type": "基于重力数据的制图",
+      "study_profile": {
+        "spatial_scope": "南极周边海底，包括漂浮冰架之下。",
+        "temporal_scope": "汇编至 2021 年的重力与水深数据。",
+        "sample_design": "利用重力的微小变化估算船只无法到达处的海底深度。",
+        "measured_or_derived": [
+          "重力水深模型与 IBCSO v2 比较。",
+          "水深模型结合海洋数据。"
+        ]
+      },
+      "key_findings": [
+        "重力数据显示，Abbot 冰架下有一条宽 100 公里、深 1500 米的海槽，Brunt 冰架下有两条深 1500 米的水道，比此前图件（IBCSO v2）深 300—400 米。",
+        "在 Brunt–Stancomb 冰架，暖水位于约 800 米深处，低于 400—600 米深的陆架边缘，因而较难进入。"
+      ],
+      "limitations": [
+        "重力只能给出平滑图像，并依赖对下伏岩石的假设。"
+      ],
+      "cite_for": [
+        "可引用于南极冰架下比既有图件更深的海槽。"
+      ],
+      "do_not_overcite": [
+        "重力只能给出平滑图像，并依赖对下伏岩石的假设。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "6ea7b81d4141459f"
+    },
+    "src:fl-antarctica-last-interglacial-sea-level": {
+      "title": "约束南极冰盖对末次间冰期海平面的贡献",
+      "study_type": "结合模拟的海平面重建",
+      "study_profile": {
+        "spatial_scope": "以西北欧海平面数据反推南极冰盖。",
+        "temporal_scope": "末次间冰期，约 13 万—11.5 万年前。",
+        "sample_design": "将西北欧海平面数据与陆海对冰量响应的模型相结合。",
+        "measured_or_derived": [
+          "以大量模式试验拟合海平面数据。",
+          "与西南极冰量比较。"
+        ]
+      },
+      "key_findings": [
+        "南极对海平面的贡献峰值约为 5.7 米（68% 区间 3.6—8.7 米），很可能出现在 12.6 万年前之前。",
+        "仅由西南极提供这一水量的概率低于 12%。"
+      ],
+      "limitations": [
+        "结果取决于古海岸线年代与假设的冰量历史。"
+      ],
+      "cite_for": [
+        "可引用于末次间冰期南极对海平面上升的贡献量。"
+      ],
+      "do_not_overcite": [
+        "结果取决于古海岸线年代与假设的冰量历史。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "fb6361e1cbf1f4ec"
+    },
+    "src:fl-arctic-atmospheric-river-trends-ocean-cycles": {
+      "title": "年代际气候振荡在北极大气河流趋势中的作用",
+      "study_type": "结合模式集合的趋势分析",
+      "study_profile": {
+        "spatial_scope": "到达北极的大气河流。",
+        "temporal_scope": "1981—2021 年，并预估未来数十年。",
+        "sample_design": "将再分析趋势与大样本模式试验比较，以区分缓慢的海洋循环与人类影响。",
+        "measured_or_derived": [
+          "ERA5 再分析；第二套数据一致。",
+          "50 个成员的模式集合。"
+        ]
+      },
+      "key_findings": [
+        "1981—2021 年，北极大气河频率在大西洋一侧每十年增加 0.42%，太平洋一侧为 0.19%。",
+        "去除两种缓慢的海洋循环后，北极大气河预估趋势的离散度缩小 24%。"
+      ],
+      "limitations": [
+        "相对于所研究的海洋循环，四十年偏短。"
+      ],
+      "cite_for": [
+        "可引用于北极各地大气河流增加的不均匀性。"
+      ],
+      "do_not_overcite": [
+        "相对于所研究的海洋循环，四十年偏短。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9932b8d218713c4d"
+    },
+    "src:fl-arctic-char-ringed-seal-diet-change": {
+      "title": "环境变化改变两种北极关键海洋捕食者的摄食生态",
+      "study_type": "长期食性研究",
+      "study_profile": {
+        "spatial_scope": "加拿大拉布拉多北部的北极红点鲑与环斑海豹。",
+        "temporal_scope": "红点鲑 2006—2019 年；海豹 2002—2020 年。",
+        "sample_design": "由红点鲑肌肉与海豹爪中的稳定同位素推断食性，并与海冰、海温和浮游植物比较。",
+        "measured_or_derived": [
+          "碳同位素与卫星海洋数据比较。",
+          "同位素趋势与卫星海洋数据比较。"
+        ]
+      },
+      "key_findings": [
+        "在海水较冷、浮游植物较多的年份，环斑海豹更多在开阔水域摄食。",
+        "作者将两种动物的食性变化与海冰、海温和浮游植物生产力相联系。"
+      ],
+      "limitations": [
+        "统计联系较弱，且同位素无法指明猎物种类。"
+      ],
+      "cite_for": [
+        "可引用于海洋变化下北极鱼类与海豹的食性变化。"
+      ],
+      "do_not_overcite": [
+        "统计联系较弱，且同位素无法指明猎物种类。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e03c1d41dd6733ec"
+    },
+    "src:fl-arctic-climate-trends-from-space": {
+      "title": "从太空观测到的北极气候趋势",
+      "study_type": "综述",
+      "study_profile": {
+        "spatial_scope": "64°N 以北的北极、其海冰及格陵兰冰盖。",
+        "temporal_scope": "1979 年至约 2012 年的卫星记录。",
+        "sample_design": "综述温度、海冰、积雪、冰川和格陵兰冰盖的卫星记录。",
+        "measured_or_derived": [
+          "已发表的卫星温度记录。",
+          "已发表的卫星海冰记录。"
+        ]
+      },
+      "key_findings": [
+        "1981—2012 年，卫星显示 64°N 以北每十年升温约 0.6 °C，全球约为 0.2 °C。",
+        "年均海冰范围每十年减少 3.8%，而能度过夏季的多年冰每十年减少 11.5%。"
+      ],
+      "limitations": [
+        "趋势止于 2012 年前后，此后已有更新。"
+      ],
+      "cite_for": [
+        "可引用于概述截至 2012 年卫星所见的北极变化。"
+      ],
+      "do_not_overcite": [
+        "趋势止于 2012 年前后，此后已有更新。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e7391ad91fa76bd1"
+    },
+    "src:fl-arctic-coastal-aquifers-carbon-nitrogen": {
+      "title": "北极冻土上部沿海含水层及其可观的地下水、碳与氮通量",
+      "study_type": "野外观测结合模拟",
+      "study_profile": {
+        "spatial_scope": "阿拉斯加波弗特海岸的两处潟湖海滩。",
+        "temporal_scope": "2019 至 2023 年间的夏季。",
+        "sample_design": "测量冻土之上的浅层地下水，并模拟其入海量。",
+        "measured_or_derived": [
+          "野外数据与地下水模型。",
+          "浓度结合模拟流量。"
+        ]
+      },
+      "key_findings": [
+        "每公里海岸每天入海的淡地下水中位数，实测为 1700 立方米，模型为 2900 立方米，低纬度地区为 214 立方米。",
+        "在阿拉斯加两处站点，淡地下水每天每公里海岸入海的溶解有机碳中位数为 225 与 101 千克，溶解有机氮为 10 与 5 千克。"
+      ],
+      "limitations": [
+        "仅两个站点，且仅限夏季。"
+      ],
+      "cite_for": [
+        "可引用于地下水作为北极海岸夏季碳氮来源。"
+      ],
+      "do_not_overcite": [
+        "仅两个站点，且仅限夏季。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "94e01f5a7f353d33"
+    },
+    "src:fl-arctic-freshwater-amoc-status-prospects": {
+      "title": "北极淡水对大西洋经向翻转环流的影响：现状与展望",
+      "study_type": "结合新模式分析的综述",
+      "study_profile": {
+        "spatial_scope": "北冰洋与北大西洋副极地海域。",
+        "temporal_scope": "1960 年代以来的淡水事件。",
+        "sample_design": "综述淡水变化，并追踪虚拟水质点以判断淡水来源。",
+        "measured_or_derived": [
+          "已发表的淡水估算。",
+          "海洋状态估计中的质点追踪。"
+        ]
+      },
+      "key_findings": [
+        "北大西洋副极地海域在约 1965、1980 和 2010 年开始出现持续十年的淡化期，每次涉及约 10,000 立方公里淡水。",
+        "在追踪流入北大西洋副极地东部水体的模式中，淡水年 2016 年来自北极的水比咸水年 2008 年多 27%。"
+      ],
+      "limitations": [
+        "作者强调北极在近期淡化中的作用仍不清楚。"
+      ],
+      "cite_for": [
+        "可引用于北极淡水与大西洋翻转环流关系的已有认识。"
+      ],
+      "do_not_overcite": [
+        "作者强调北极在近期淡化中的作用仍不清楚。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4d7bb0a1c55bb545"
+    },
+    "src:fl-arctic-ice-factories-rise-and-fall": {
+      "title": "北冰洋“制冰工厂”海冰产量的兴衰",
+      "study_type": "气候模式分析",
+      "study_profile": {
+        "spatial_scope": "北极陆架冬季海冰生长，主要为喀拉海与拉普捷夫海。",
+        "temporal_scope": "模式为 1920—2080 年，并有近几十年观测。",
+        "sample_design": "在同一气候模式的多次试验中追踪每年冬季冰的生成地点与数量。",
+        "measured_or_derived": [
+          "同一气候模式（CESM-LE）的多次试验。",
+          "同一气候模式（CESM-LE）的多次试验。"
+        ]
+      },
+      "key_findings": [
+        "模式中喀拉海与拉普捷夫海的产冰量在 2020 年前后达峰，其占北极总量的份额由 20 世纪的 25% 降至 2080 年的 19%。",
+        "喀拉海与拉普捷夫海的产冰量在约 1970 至 2010 年间先缓慢上升，因为较薄的冰生长更快。"
+      ],
+      "limitations": [
+        "仅一个模式；海冰生长观测为间接。"
+      ],
+      "cite_for": [
+        "可引用于北极海冰产量达峰后下降。"
+      ],
+      "do_not_overcite": [
+        "仅一个模式；海冰生长观测为间接。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c4b54b4c58ff7e5b"
+    },
+    "src:fl-arctic-ice-loss-strong-el-nino-frequency": {
+      "title": "预计北极海冰减少将导致更频繁的强厄尔尼诺事件",
+      "study_type": "气候模式试验",
+      "study_profile": {
+        "spatial_scope": "北极与热带太平洋。",
+        "temporal_scope": "以过去、减少及季节性无冰条件的试验。",
+        "sample_design": "在气候模式中仅改变北极海冰，并统计强厄尔尼诺事件。",
+        "measured_or_derived": [
+          "耦合模式试验。",
+          "耦合模式试验。"
+        ]
+      },
+      "key_findings": [
+        "在北极季节性无冰时，强厄尔尼诺事件出现频率由 14% 升至 21%。",
+        "较小的北极海冰减少对强厄尔尼诺事件的发生频率没有显著影响。"
+      ],
+      "limitations": [
+        "模式对此联系存在分歧；另有试验得到 ENSO 强度相反的变化。"
+      ],
+      "cite_for": [
+        "可引用于北极夏季无冰对厄尔尼诺的可能影响。"
+      ],
+      "do_not_overcite": [
+        "模式对此联系存在分歧；另有试验得到 ENSO 强度相反的变化。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "227f90acbe37180e"
+    },
+    "src:fl-arctic-organic-aerosol-sources": {
+      "title": "北极有机气溶胶：夏季天然来源与冬季人为来源丰度相当",
+      "study_type": "八个站点的全年测量",
+      "study_profile": {
+        "spatial_scope": "北极各地八个观测站。",
+        "temporal_scope": "2014—2019 年样品。",
+        "sample_design": "用质谱分析 350 份滤膜样品，并按来源划分有机颗粒。",
+        "measured_or_derived": [
+          "滤膜样品的来源划分。",
+          "滤膜样品的来源划分。"
+        ]
+      },
+      "key_findings": [
+        "全年平均，北极大气中的人为有机颗粒（115 ng/m³）与天然有机颗粒（140 ng/m³）丰度大致相当。",
+        "夏季，由植物挥发物形成的颗粒在 Pallas 和 Tiksi 占有机气溶胶的 40%，在 Utqiaġvik 和 Zeppelin 占 20%，其他站点约 9%。"
+      ],
+      "limitations": [
+        "站点少，且来源划分依赖统计方法。"
+      ],
+      "cite_for": [
+        "可引用于北极空气中有机颗粒的来源。"
+      ],
+      "do_not_overcite": [
+        "站点少，且来源划分依赖统计方法。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d3f0ac592e8ac553"
+    },
+    "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon": {
+      "title": "水生生物量是大型北极河流颗粒有机物输出的主要来源",
+      "study_type": "六条河流的同位素溯源",
+      "study_profile": {
+        "spatial_scope": "鄂毕河、叶尼塞河、勒拿河、科雷马河、育空河与马更些河。",
+        "temporal_scope": "2012—2019 年。",
+        "sample_design": "利用碳同位素和碳氮比判断河水颗粒物的来源。",
+        "measured_or_derived": [
+          "同位素混合模型。",
+          "同位素混合模型。"
+        ]
+      },
+      "key_findings": [
+        "水中自生物质约占六条北极河流每年输出的 4391 Gg 颗粒有机碳的 51%（39%—60%）。",
+        "在同样六条河流中，来自古老岩石的碳占颗粒有机碳的 9%，主要源于马更些河；浅层土壤占 8%。"
+      ],
+      "limitations": [
+        "各来源的数值有重叠，因此份额范围较宽。"
+      ],
+      "cite_for": [
+        "可引用于河流自生藻类是北极河流入海碳的重要部分。"
+      ],
+      "do_not_overcite": [
+        "各来源的数值有重叠，因此份额范围较宽。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b3f2bf9cfa6441f5"
+    },
+    "src:fl-arctic-sea-ice-air-interactions-weaken-enso": {
+      "title": "北极海冰—大气相互作用减弱厄尔尼诺—南方涛动",
+      "study_type": "气候模式试验",
+      "study_profile": {
+        "spatial_scope": "北极与热带太平洋。",
+        "temporal_scope": "长期工业化前模式试验。",
+        "sample_design": "比较海冰与大气相互作用的试验与切断该联系的试验。",
+        "measured_or_derived": [
+          "耦合与固定海冰试验。",
+          "试验的增长率分析。"
+        ]
+      },
+      "key_findings": [
+        "在北极海冰—大气相互作用下，中太平洋的厄尔尼诺与拉尼娜信号减弱 12%—17%。",
+        "在北极海冰—大气相互作用下，厄尔尼诺与拉尼娜事件 6—9 月的增长速率约降低 8.5%。"
+      ],
+      "limitations": [
+        "单一模式，且为工业化前条件。"
+      ],
+      "cite_for": [
+        "可引用于北极海冰对厄尔尼诺的影响。"
+      ],
+      "do_not_overcite": [
+        "单一模式，且为工业化前条件。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "35a6e6fca7416d1c"
+    },
+    "src:fl-arctic-solar-absorption-trends": {
+      "title": "北极太阳辐射吸收的新兴趋势",
+      "study_type": "卫星记录分析",
+      "study_profile": {
+        "spatial_scope": "60°N 以北的陆地与海洋。",
+        "temporal_scope": "2000—2020 年。",
+        "sample_design": "测量有云与无云条件下吸收日照的趋势，以及其显现所需时间。",
+        "measured_or_derived": [
+          "CERES 卫星辐射记录。",
+          "有云与无云趋势比较。"
+        ]
+      },
+      "key_findings": [
+        "21 年数据已足以表明北极吸收的日照增多，且海洋趋势大于陆地。",
+        "在海洋上，云使检出吸收日照上升所需时间由 11 ± 3 年延长至 16 ± 4 年。"
+      ],
+      "limitations": [
+        "21 年对于气候趋势而言偏短。"
+      ],
+      "cite_for": [
+        "可引用于北极吸收日照增多的卫星证据。"
+      ],
+      "do_not_overcite": [
+        "21 年对于气候趋势而言偏短。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d25d314a2b2b6f88"
+    },
+    "src:fl-arctic-summer-mercury-reemission-isotopes": {
+      "title": "汞同位素证明北极夏季冰冻圈汞再释放",
+      "study_type": "全年同位素测量",
+      "study_profile": {
+        "spatial_scope": "加拿大 Alert、格陵兰 Villum 与斯瓦尔巴 Zeppelin 的大气。",
+        "temporal_scope": "2018 年 3 月至 2019 年 6 月。",
+        "sample_design": "全年测量大气汞同位素，追踪夏季峰值的来源。",
+        "measured_or_derived": [
+          "汞同位素的季节变化。",
+          "大气与河水同位素比较。"
+        ]
+      },
+      "key_findings": [
+        "北极大气汞的同位素信号由 6 月峰值降至 7—8 月低值，与春季沉降于雪中的汞再次释放的预期一致。",
+        "北极大气汞同位素未显示夏季峰值来自河流输送的陆地汞。"
+      ],
+      "limitations": [
+        "仅三个站点，且部分来源的同位素特征重叠。"
+      ],
+      "cite_for": [
+        "可引用于冰雪是北极夏季大气汞的来源。"
+      ],
+      "do_not_overcite": [
+        "仅三个站点，且部分来源的同位素特征重叠。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d36930ae699e97b9"
+    },
+    "src:fl-arctic-trail-access-projected-decrease": {
+      "title": "北极出行路径可通行性预计下降",
+      "study_type": "气候预估结合通行模型",
+      "study_profile": {
+        "spatial_scope": "加拿大北部因纽特社区使用的路径。",
+        "temporal_scope": "2015—2100 年。",
+        "sample_design": "将气候预估与冰上、陆上、水上路径安全可用时间的模型相结合。",
+        "measured_or_derived": [
+          "由气候预估驱动的路径模型。",
+          "由气候预估驱动的路径模型。"
+        ]
+      },
+      "key_findings": [
+        "在加拿大北部，到本世纪末冰上路径适宜出行的天数由目前每年约 146 天降至中等排放下的 105 天或极高排放下的 61 天。",
+        "在加拿大北部，水上路径适宜出行的天数由每年约 86 天升至中等排放下的 117 天或极高排放下的 148 天。"
+      ],
+      "limitations": [
+        "模型仅使用几类固定的路径使用者，简化了人们的实际出行方式。"
+      ],
+      "cite_for": [
+        "可引用于变暖如何可能改变因纽特家园的出行。"
+      ],
+      "do_not_overcite": [
+        "模型仅使用几类固定的路径使用者，简化了人们的实际出行方式。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "bf6b8d8ccc09acb0"
+    },
+    "src:fl-barents-kara-ice-variability-enso": {
+      "title": "巴伦支—喀拉海冰年际变率的起源：受厄尔尼诺—南方涛动大西洋途径调制",
+      "study_type": "长期气候记录分析",
+      "study_profile": {
+        "spatial_scope": "巴伦支海与喀拉海的冬季海冰。",
+        "temporal_scope": "1950—2019 年。",
+        "sample_design": "滤除缓慢变化，追踪海冰、大西洋温度与厄尔尼诺的逐年波动。",
+        "measured_or_derived": [
+          "滤波后的海冰记录。",
+          "气候记录的超前—滞后分析。"
+        ]
+      },
+      "key_findings": [
+        "巴伦支海与喀拉海冬季海冰在 1990—2019 年的逐年波动远大于 1950—1989 年：滤波记录的标准差由 0.58 升至 1.51。",
+        "厄尔尼诺波动从 1950—1989 年到 1990—2019 年增强约 20%，作者认为其通过大西洋与巴伦支—喀拉海海冰波动增大相联系。"
+      ],
+      "limitations": [
+        "卫星时代之前的海冰数据较弱，且部分联系连作者也尚不清楚。"
+      ],
+      "cite_for": [
+        "可引用于巴伦支—喀拉海冬季海冰逐年波动增大。"
+      ],
+      "do_not_overcite": [
+        "卫星时代之前的海冰数据较弱，且部分联系连作者也尚不清楚。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1ee3edc8c95bd704"
+    },
+    "src:fl-barents-sea-methane-and-oil-leakage": {
+      "title": "北极海底储层广泛的天然甲烷与石油泄漏",
+      "study_type": "船舶与卫星调查",
+      "study_profile": {
+        "spatial_scope": "巴伦支海北部的 Sentralbanken 高地及邻近区域。",
+        "temporal_scope": "2018—2021 年四个航次。",
+        "sample_design": "用回声测深仪绘制气泡、测量海水中气体，并从太空寻找油膜。",
+        "measured_or_derived": [
+          "多波束测深调查。",
+          "地震资料与海底图。"
+        ]
+      },
+      "key_findings": [
+        "在约 660 平方公里的测绘海底范围内，回声测深仪发现 Sentralbanken 高地有 4137 处气泡流。",
+        "作者将泄漏与油气储层上方岩层的抬升和冰川侵蚀相联系；卫星影像也显示海面存在持续的油膜。"
+      ],
+      "limitations": [
+        "调查只覆盖海底的窄条带。"
+      ],
+      "cite_for": [
+        "可引用于曾被冰川覆盖陆架上的大规模天然油气渗漏。"
+      ],
+      "do_not_overcite": [
+        "调查只覆盖海底的窄条带。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e08869d1b75b1e30"
+    },
+    "src:fl-beaufort-seafloor-permafrost-changes": {
+      "title": "与北极海底多年冻土退化相关的快速海底变化",
+      "study_type": "重复海底测绘",
+      "study_profile": {
+        "spatial_scope": "加拿大波弗特海陆架边缘。",
+        "temporal_scope": "2010—2019 年四次测量。",
+        "sample_design": "对同一片海底测绘四次，寻找下沉或隆起之处。",
+        "measured_or_derived": [
+          "重复海底图的差异。",
+          "海底图、岩芯与温度记录。"
+        ]
+      },
+      "key_findings": [
+        "波弗特海陆架边缘的重复测量之间形成了陡壁凹坑，最大者深达 29 米、长 225 米、宽 95 米。",
+        "作者认为，在陆架边缘上升的地下水融化了埋藏的冻土冰，从而留下凹坑。"
+      ],
+      "limitations": [
+        "四次重复测绘的区域仅 4.8 平方公里。"
+      ],
+      "cite_for": [
+        "可引用于下伏古老冻土的海底快速变化。"
+      ],
+      "do_not_overcite": [
+        "四次重复测绘的区域仅 4.8 平方公里。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f18f0d7dff8ab076"
+    },
+    "src:fl-bowhead-migration-sea-ice-bering-strait": {
+      "title": "海冰主导弓头鲸穿越白令海峡物候的变化",
+      "study_type": "长期声学记录",
+      "study_profile": {
+        "spatial_scope": "穿越白令海峡的弓头鲸。",
+        "temporal_scope": "2009—2021 年。",
+        "sample_design": "用锚系录音设备监听鲸鸣，并将通过日期与海冰比较。",
+        "measured_or_derived": [
+          "鲸鸣与卫星海冰面积比较。",
+          "两次通过之间鲸鸣稀少或缺失的天数。"
+        ]
+      },
+      "key_findings": [
+        "楚科奇海冰较少时，弓头鲸在秋季更晚南下、春季更早北上；各年日期相差约三周。",
+        "2011 至 2021 年间，白令海峡冬季少有或没有弓头鲸鸣叫的间隔缩短。"
+      ],
+      "limitations": [
+        "仅一个录音站位；不发声的鲸未被计入。"
+      ],
+      "cite_for": [
+        "可引用于海冰影响弓头鲸洄游时间。"
+      ],
+      "do_not_overcite": [
+        "仅一个录音站位；不发声的鲸未被计入。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "350f27285552d801"
+    },
+    "src:fl-cadman-glacier-ocean-driven-speed-up": {
+      "title": "海洋变暖驱动西南极半岛入海冰川快速动力激活",
+      "study_type": "卫星研究",
+      "study_profile": {
+        "spatial_scope": "南极半岛西部 Cadman 冰川。",
+        "temporal_scope": "1991—2022 年。",
+        "sample_design": "追踪冰川 31 年间的流速、高程与前缘，并与海温比较。",
+        "measured_or_derived": [
+          "卫星冰速与影像。",
+          "冰川变化与海温比较。"
+        ]
+      },
+      "key_findings": [
+        "自 2018 年 11 月起，Cadman 冰川接地冰加速 44%（每年 0.96 公里），前方冰架至 2021 年 3 月完全崩解。",
+        "作者将 Cadman 冰川的变化归因于深层暖水，2016—2021 年较常年高出达 2 °C；浅海槛之后的邻近冰川受影响较小。"
+      ],
+      "limitations": [
+        "仅一条冰川；海温来自经邻近陆架船测数据检验的再分析资料。"
+      ],
+      "cite_for": [
+        "可引用于海水变暖使平静冰川转为活跃。"
+      ],
+      "do_not_overcite": [
+        "仅一条冰川；海温来自经邻近陆架船测数据检验的再分析资料。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f4a821282955c9f6"
+    },
+    "src:fl-canadian-arctic-deglacial-petrogenic-carbon": {
+      "title": "加拿大北极冰消期岩石源碳与多年冻土碳的释放影响碳循环",
+      "study_type": "沉积岩芯结合碳循环模型",
+      "study_profile": {
+        "spatial_scope": "加拿大波弗特海陆坡 ARA04C/37 岩芯。",
+        "temporal_scope": "过去 1.4 万年。",
+        "sample_design": "测定岩芯有机质和植物标志物的年龄，再模拟冰盖退缩时释放的 CO2。",
+        "measured_or_derived": [
+          "岩芯堆积速率。",
+          "碳循环模型。"
+        ]
+      },
+      "key_findings": [
+        "冰消期加拿大波弗特海陆坡有机碳的堆积速率约为晚全新世的六倍。",
+        "在模型中，岩石碳与冻土碳共同使大气 CO2 升高 8 ppm，约为重建变化的 10%。"
+      ],
+      "limitations": [
+        "全球估算将一个河流系统的速率外推到大范围。"
+      ],
+      "cite_for": [
+        "可引用于冰盖退缩时古老岩石碳是 CO2 来源。"
+      ],
+      "do_not_overcite": [
+        "全球估算将一个河流系统的速率外推到大范围。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "948dd022fcb15466"
+    },
+    "src:fl-central-arctic-aerosol-warm-air-intrusion": {
+      "title": "暖空气入侵触发北极中部极端气溶胶事件",
+      "study_type": "MOSAiC 漂流个例研究",
+      "study_profile": {
+        "spatial_scope": "北极中部浮冰上空的空气。",
+        "temporal_scope": "2020 年 4 月，并与整个 MOSAiC 年度比较。",
+        "sample_design": "在来自南方的暖空气涌入期间测量空气中的颗粒物。",
+        "measured_or_derived": [
+          "漂流船上的颗粒物测量。",
+          "云凝结核计数。"
+        ]
+      },
+      "key_findings": [
+        "2020 年 4 月暖空气入侵期间，北极中部细颗粒物质量在两个峰值分别增至 4 倍和 6 倍。",
+        "事件期间，能形成云滴的颗粒物中位数为每立方厘米 371 个，是 MOSAiC 全部日期中位数（88 个）的 4.2 倍。"
+      ],
+      "limitations": [
+        "仅为单一漂流站点的一次事件。"
+      ],
+      "cite_for": [
+        "可引用于单次暖空气事件如何改变北极中部可形成云的颗粒物。"
+      ],
+      "do_not_overcite": [
+        "仅为单一漂流站点的一次事件。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "8ab66c6c54020b3a"
+    },
+    "src:fl-central-arctic-ice-nucleating-particles-annual-cycle": {
+      "title": "北冰洋中部云中可成冰气溶胶的年循环观测",
+      "study_type": "全年颗粒物测量",
+      "study_profile": {
+        "spatial_scope": "北冰洋中部漂流海冰上方的大气。",
+        "temporal_scope": "2019—2020 年 MOSAiC 年。",
+        "sample_design": "逐日按粒径收集颗粒并冷冻，统计可在云中引发成冰的颗粒。",
+        "measured_or_derived": [
+          "颗粒计数结合气流路径与海冰图。",
+          "颗粒计数结合气象记录。"
+        ]
+      },
+      "key_findings": [
+        "夏季，北极中部上空的成冰颗粒可能来自浮冰区内或附近开阔水中的生物活动，而非更南的无冰海洋。",
+        "冬季表面冻结，北极中部上空的成冰颗粒最可能来自远处。"
+      ],
+      "limitations": [
+        "仅一年、一条漂流轨迹，来源由气流路径推断。"
+      ],
+      "cite_for": [
+        "可引用于北冰洋中部海冰上首个全年成冰颗粒记录。"
+      ],
+      "do_not_overcite": [
+        "仅一年、一条漂流轨迹，来源由气流路径推断。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "626766fe0f435b5f"
+    },
+    "src:fl-dotson-ice-shelf-seasonal-circulation": {
+      "title": "南极多森冰架附近海洋环流的季节变化",
+      "study_type": "锚系观测研究",
+      "study_profile": {
+        "spatial_scope": "阿蒙森海多森冰架前缘。",
+        "temporal_scope": "2014—2015 年。",
+        "sample_design": "锚系仪器连续两年追踪暖水流入与融水流出。",
+        "measured_or_derived": [
+          "锚系海流与温度。",
+          "锚系融水含量与海流。"
+        ]
+      },
+      "key_findings": [
+        "输向多森冰架的热量为每米前缘 51—182 MW，夏季为冬季的三倍以上。",
+        "多森冰架西侧流出的融水在秋季达峰，比东侧暖水流入峰值晚约两个月。"
+      ],
+      "limitations": [
+        "仅一处冰架两年数据。"
+      ],
+      "cite_for": [
+        "可引用于暖水到达冰架的季节循环。"
+      ],
+      "do_not_overcite": [
+        "仅一处冰架两年数据。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "1e2bda176be07f68"
+    },
+    "src:fl-east-antarctica-ancient-river-landscape": {
+      "title": "东南极冰盖下保存的古老河流地貌",
+      "study_type": "冰下地形雷达制图",
+      "study_profile": {
+        "spatial_scope": "东南极登曼冰川与托滕冰川内陆的 Highland A。",
+        "temporal_scope": "形成于 1400 多万年前的地表。",
+        "sample_design": "结合冰面卫星影像与雷达绘制其下的山丘与谷地。",
+        "measured_or_derived": [
+          "雷达剖面与冰面卫星影像。",
+          "地貌形态与南极气候历史比较。"
+        ]
+      },
+      "key_findings": [
+        "三块被谷地切割的高地可能曾是同一片面积超过 3.2 万平方公里的地表。",
+        "该地表最后一次被切割在约 1400 万年前之前，可能恰在 3400 万年前大规模冰盖首次形成之前。"
+      ],
+      "limitations": [
+        "年代由气候历史推断，并非直接测定。"
+      ],
+      "cite_for": [
+        "可引用于东南极冰盖下古老地貌得以保存。"
+      ],
+      "do_not_overcite": [
+        "年代由气候历史推断，并非直接测定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7c25ee645953b827"
+    },
+    "src:fl-east-antarctica-warm-water-mass-loss": {
+      "title": "暖水入侵增加可能在未来 200 年导致东南极冰量损失",
+      "study_type": "冰盖模式试验",
+      "study_profile": {
+        "spatial_scope": "东南极冰盖。",
+        "temporal_scope": "未来 200 年。",
+        "sample_design": "在海水保持偏冷或被暖深层水占据两种条件下运行冰盖模式。",
+        "measured_or_derived": [
+          "相对于现今参照试验的模式试验。",
+          "相对于现今参照试验的模式试验。"
+        ]
+      },
+      "key_findings": [
+        "若陆架水保持偏冷，东南极冰盖在 200 年内增冰，中等排放下使海平面下降 33 毫米，极高排放下下降 74 毫米。",
+        "若暖深层水占据陆架，东南极冰盖转为失冰，中等排放下使海平面上升 48 毫米，极高排放下因降雪增加抵消更多损失而上升 4 毫米。"
+      ],
+      "limitations": [
+        "海洋变化由人为设定，而非预测所得。"
+      ],
+      "cite_for": [
+        "可引用于海水温度决定东南极冰量增减。"
+      ],
+      "do_not_overcite": [
+        "海洋变化由人为设定，而非预测所得。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7128431afc96667c"
+    },
+    "src:fl-eurasian-arctic-nutrient-pathways": {
+      "title": "欧亚北冰洋的营养盐路径及其对过去和未来变化的敏感性",
+      "study_type": "结合新数据的计划综合",
+      "study_profile": {
+        "spatial_scope": "巴伦支海、弗拉姆海峡与西伯利亚河水。",
+        "temporal_scope": "2017—2019 年航次及更早记录。",
+        "sample_design": "结合新的营养盐剖面与历史数据，观察藻类营养供给的变化。",
+        "measured_or_derived": [
+          "合并记录的线性趋势。",
+          "孔隙水通量。"
+        ]
+      },
+      "key_findings": [
+        "1994—2019 年，巴伦支海与弗拉姆海峡东部夏季上层 100 米硝酸盐每年下降 0.090 ± 0.017 µM。",
+        "欧亚北极大西洋水与北极水影响站点之间的海底营养盐释放没有明显差异。"
+      ],
+      "limitations": [
+        "各记录的季节和方法不同，原因仅为推测。"
+      ],
+      "cite_for": [
+        "可引用于巴伦支海营养盐储量下降。"
+      ],
+      "do_not_overcite": [
+        "各记录的季节和方法不同，原因仅为推测。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "cf9eb6920e34c98d"
+    },
+    "src:fl-expert-judgement-sea-level-uncertainty": {
+      "title": "驱动未来海平面上升预估不确定性的冰盖与气候过程：结构化专家判断结果",
+      "study_type": "结构化专家调查",
+      "study_profile": {
+        "spatial_scope": "格陵兰与南极冰盖。",
+        "temporal_scope": "至 2100、2200 与 2300 年的预估。",
+        "sample_design": "2018 年请 22 位冰盖专家给出范围，再按其对已知量判断的准确度加权。",
+        "measured_or_derived": [
+          "加权专家判断。",
+          "加权专家判断。"
+        ]
+      },
+      "key_findings": [
+        "专家认为，西南极冰流加速与格陵兰融水径流是未来海平面最大的不确定性来源。",
+        "高升温情景下至 2100 年，西南极冰流的中位数为 15 厘米（5%—95% 范围 0.1—91 厘米），格陵兰径流为 11 厘米（0.2—74 厘米）。"
+      ],
+      "limitations": [
+        "这些是判断，而非测量或模式输出。"
+      ],
+      "cite_for": [
+        "可引用于专家眼中未来海平面最大的未知因素。"
+      ],
+      "do_not_overcite": [
+        "这些是判断，而非测量或模式输出。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "db23911d13869506"
+    },
+    "src:fl-fur-seal-population-history-krill": {
+      "title": "南极海狗种群历史重建支持磷虾过剩假说",
+      "study_type": "种群大小的遗传重建",
+      "study_profile": {
+        "spatial_scope": "南乔治亚伯德岛的南极海狗。",
+        "temporal_scope": "1996—2001 年采样；重建近几个世纪的历史。",
+        "sample_design": "利用 70 头海狗的 DNA 估算商业捕猎前、中、后的种群大小。",
+        "measured_or_derived": [
+          "以 DNA 数据拟合的种群模型。",
+          "以 DNA 数据拟合的种群模型。"
+        ]
+      },
+      "key_findings": [
+        "南乔治亚南极海狗的遗传学有效种群由捕猎前的约 12500 降至最低时的约 530。",
+        "捕猎停止后，有效种群增至约 29300，约为此前的两倍，符合捕鲸后留给海狗的磷虾增多的假说。"
+      ],
+      "limitations": [
+        "遗传学数量远低于实际头数，且可能存在其他原因。"
+      ],
+      "cite_for": [
+        "可引用于南极海狗的骤减与恢复。"
+      ],
+      "do_not_overcite": [
+        "遗传学数量远低于实际头数，且可能存在其他原因。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "5909519940dfb52b"
+    },
+    "src:fl-greenland-basal-melt-from-surface-water": {
+      "title": "地表融水排泄造成格陵兰冰盖底部快速融化",
+      "study_type": "单站雷达测量",
+      "study_profile": {
+        "spatial_scope": "西格陵兰一条大型溢出冰川，内陆 30 公里处、约 600 米厚冰下。",
+        "temporal_scope": "2014 年 8—12 月。",
+        "sample_design": "用雷达逐日测量冰体底部融化速率。",
+        "measured_or_derived": [
+          "重复雷达测量。",
+          "融化速率与可能热源比较。"
+        ]
+      },
+      "key_findings": [
+        "在格陵兰一条大型溢出冰川下，底部融化夏季平均每天 20 ± 2.5 毫米，冬季 9.8 ± 0.9 毫米，峰值达 57 ± 10 毫米。",
+        "作者认为，使冰体底部融化的热量来自排入冰床的地表融水。"
+      ],
+      "limitations": [
+        "仅一个站位四个月的数据，可能不具代表性。"
+      ],
+      "cite_for": [
+        "可引用于地表水作为格陵兰冰盖底部热源。"
+      ],
+      "do_not_overcite": [
+        "仅一个站位四个月的数据，可能不具代表性。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "64f2066eb018c17c"
+    },
+    "src:fl-greenland-clouds-darkening-ice-melt": {
+      "title": "地表反照率降低意味着云对格陵兰冰盖融水产生的重要性上升",
+      "study_type": "卫星研究与预估",
+      "study_profile": {
+        "spatial_scope": "格陵兰冰盖上空的夏季云。",
+        "temporal_scope": "2003—2020 年，并预估至 2100 年。",
+        "sample_design": "用两类卫星数据训练模型，逐日绘制云对冰面的加热或遮蔽作用。",
+        "measured_or_derived": [
+          "基于卫星的辐射图。",
+          "卫星结果结合 CMIP6 预估。"
+        ]
+      },
+      "key_findings": [
+        "2003—2020 年，夏季云的增温与遮蔽作用在格陵兰消融区大致相互抵消。",
+        "极高排放下到 2100 年，云量每变化 1%，吸收的日照变化 1.94 W/m²，而云向下的热辐射变化为 1.55 W/m²。"
+      ],
+      "limitations": [
+        "未来云量本身也不确定。"
+      ],
+      "cite_for": [
+        "可引用于冰面变暗后云对格陵兰融化作用增强。"
+      ],
+      "do_not_overcite": [
+        "未来云量本身也不确定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "6207d575001bcd1b"
+    },
+    "src:fl-greenland-glacial-dust-sources": {
+      "title": "格陵兰冰芯记录的末次冰期粉尘来源与大气环流",
+      "study_type": "冰芯粉尘研究",
+      "study_profile": {
+        "spatial_scope": "NGRIP 冰芯中的粉尘，以及 GISP2 与 GRIP 冰芯中的黏土。",
+        "temporal_scope": "末次冰期，约 25600—24900 年前。",
+        "sample_design": "将冰芯粉尘的化学成分与黏土类型同可能源区比较。",
+        "measured_or_derived": [
+          "粉尘化学与可能源区对比。",
+          "黏土矿物测量。"
+        ]
+      },
+      "key_findings": [
+        "结果不支持此前关于格陵兰冰期粉尘来自特定明确源区的说法；三种相互竞争的解释仍然可能。",
+        "格陵兰冰期粉尘中的黏土以伊利石为主（54 ± 6%），并含绿泥石（27 ± 3%）和高岭石（17 ± 5%）。"
+      ],
+      "limitations": [
+        "样品只覆盖冰期中的一小段时间。"
+      ],
+      "cite_for": [
+        "可引用于格陵兰冰期粉尘来源仍存在的不确定性。"
+      ],
+      "do_not_overcite": [
+        "样品只覆盖冰期中的一小段时间。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "629186259cedbc09"
+    },
+    "src:fl-greenland-outlet-glaciers-temperate-ice": {
+      "title": "含底部温冰的格陵兰溢出冰川复杂运动",
+      "study_type": "精细冰川模拟",
+      "study_profile": {
+        "spatial_scope": "西格陵兰 Sermeq Kujalleq（Store 冰川）与 Isunnguata Sermia 的三个小区域。",
+        "temporal_scope": "现今条件。",
+        "sample_design": "在逼真的粗糙冰床上模拟冰流，并与钻孔数据比较。",
+        "measured_or_derived": [
+          "三维冰流模拟。",
+          "西格陵兰钻孔周边的模拟。"
+        ]
+      },
+      "key_findings": [
+        "格陵兰两条溢出冰川的冰体滑动与内部变形在不足一公里的距离上差异很大。",
+        "在冰床凹处形成厚达 90 米以上、处于融点的冰层，滑动减至每年 15 米以下，而表面仍以每年约 500 米运动。"
+      ],
+      "limitations": [
+        "冰床形态部分为统计生成，因为尚无足够精细的测量。"
+      ],
+      "cite_for": [
+        "可引用于粗糙冰床如何使冰体滑动与变形不均。"
+      ],
+      "do_not_overcite": [
+        "冰床形态部分为统计生成，因为尚无足够精细的测量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9bf7b24cd2767711"
+    },
+    "src:fl-greenland-summer-circulation-snow-cover": {
+      "title": "格陵兰夏季大气环流对北极放大和春季积雪减少的响应",
+      "study_type": "再分析结合理想化模式试验",
+      "study_profile": {
+        "spatial_scope": "格陵兰与北大西洋的夏季天气型。",
+        "temporal_scope": "1979—2022 年。",
+        "sample_design": "测量夏季气流的弯曲程度，与格陵兰上空高压比较，并在模式中检验春季少雪的影响。",
+        "measured_or_derived": [
+          "两种环流指数的相关。",
+          "回归分析与理想化模式试验。"
+        ]
+      },
+      "key_findings": [
+        "北大西洋夏季气流越弯曲，格陵兰上空高压越强（r = 0.77）。",
+        "观测和模式均将北美春季少雪与格陵兰夏季更多高压相联系。"
+      ],
+      "limitations": [
+        "模式试验为初步结果，土壤水分的联系在统计上并不稳固。"
+      ],
+      "cite_for": [
+        "可引用于春季积雪减少与格陵兰夏季高压的联系。"
+      ],
+      "do_not_overcite": [
+        "模式试验为初步结果，土壤水分的联系在统计上并不稳固。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "efa2d13e292c1916"
+    },
+    "src:fl-grounding-line-stability-no-general-rule": {
+      "title": "存在反馈时海洋性冰盖接地线无普适稳定条件",
+      "study_type": "理论与模式示例",
+      "study_profile": {
+        "spatial_scope": "边缘坐落于海平面以下基岩上的冰盖。",
+        "temporal_scope": "理论研究，不对应特定时间。",
+        "sample_design": "推导冰体开始漂浮处的方程，并加入冰面高度与降雪、融化的联系。",
+        "measured_or_derived": [
+          "数学分析。",
+          "数学分析。"
+        ]
+      },
+      "key_findings": [
+        "一旦降雪或融化取决于冰面高度，判断冰体起浮线是否稳定的常用规则通常不再成立。",
+        "仅凭冰盖的稳态形状无法得出普适的稳定性规则。"
+      ],
+      "limitations": [
+        "针对简化冰盖，而非特定冰川。"
+      ],
+      "cite_for": [
+        "可引用于简单稳定性规则在真实冰盖中可能失效的原因。"
+      ],
+      "do_not_overcite": [
+        "针对简化冰盖，而非特定冰川。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e85a0edb80da4076"
+    },
+    "src:fl-helheim-glacier-speed-runoff-front": {
+      "title": "赫尔海姆冰川流速变率在不同时间尺度上响应径流与末端位置变化",
+      "study_type": "时间序列分析",
+      "study_profile": {
+        "spatial_scope": "格陵兰东南部赫尔海姆冰川。",
+        "temporal_scope": "2009—2017 年。",
+        "sample_design": "将冰速与融水、降雪及冰川前缘位置比较。",
+        "measured_or_derived": [
+          "2009—2017 年滞后相关分析。",
+          "2009—2017 年滞后相关分析。"
+        ]
+      },
+      "key_findings": [
+        "在季节尺度上，赫尔海姆冰川流速与融水径流的关系比与前缘位置更密切。",
+        "在多年尺度上，赫尔海姆冰川流速与前缘位置的关系比与径流更密切。"
+      ],
+      "limitations": [
+        "仅一条冰川的相关分析；原因为推断。"
+      ],
+      "cite_for": [
+        "可引用于季节与多年尺度上冰川流速的不同控制因素。"
+      ],
+      "do_not_overcite": [
+        "仅一条冰川的相关分析；原因为推断。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "86ae0521c49dc9fa"
+    },
+    "src:fl-holocene-thinning-central-greenland": {
+      "title": "格陵兰东北冰流控制全新世格陵兰中部变薄",
+      "study_type": "冰盖模式集合试验",
+      "study_profile": {
+        "spatial_scope": "格陵兰中北部与东北部，包括 NGRIP 冰芯站点。",
+        "temporal_scope": "过去约 1.2 万年。",
+        "sample_design": "对末次冰期以来的冰盖进行 3000 次模拟，保留与野外数据相符者。",
+        "measured_or_derived": [
+          "与冰芯及野外数据匹配的模拟。",
+          "与冰芯及野外数据匹配的模拟。"
+        ]
+      },
+      "key_findings": [
+        "NGRIP 站点约 200 米的变薄始于格陵兰东北冰流形成之时。",
+        "随着东北部冰缘在 11700—10200 年前由外海岸退至内海岸，其影响向内陆扩展，格陵兰中部变薄加剧。"
+      ],
+      "limitations": [
+        "仅一个冰盖模式，且冰流区域为预先设定。"
+      ],
+      "cite_for": [
+        "可引用于冰流使格陵兰中部变薄。"
+      ],
+      "do_not_overcite": [
+        "仅一个冰盖模式，且冰流区域为预先设定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "52b41b7624f413c7"
+    },
+    "src:fl-ice-sheet-freshwater-competing-feedbacks": {
+      "title": "变暖世界中冰盖淡水排放的竞争性气候反馈",
+      "study_type": "耦合模式试验",
+      "study_profile": {
+        "spatial_scope": "南极冰盖及其周围的海洋与大气。",
+        "temporal_scope": "现今至 2500 年及以后。",
+        "sample_design": "在允许或关闭冰盖融水反馈气候的条件下运行并比较。",
+        "measured_or_derived": [
+          "有、无融水联系的试验。",
+          "有、无融水联系的试验。"
+        ]
+      },
+      "key_findings": [
+        "在中等变暖下，融水加快失冰，使南极到 2500 年对海平面的贡献加倍。",
+        "在极强变暖下，融水在 2100 年前加快失冰，此后则减缓：23 世纪中叶西南极的贡献约减少 30%。"
+      ],
+      "limitations": [
+        "仅一套模式系统，海洋分辨率较粗。"
+      ],
+      "cite_for": [
+        "可引用于融水如何既能加快又能减缓南极失冰。"
+      ],
+      "do_not_overcite": [
+        "仅一套模式系统，海洋分辨率较粗。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "2e241791933828ed"
+    },
+    "src:fl-icelines-ice-shelf-front-positions": {
+      "title": "IceLines：南极冰架前缘位置新数据集",
+      "study_type": "数据集论文",
+      "study_profile": {
+        "spatial_scope": "环南极冰架前缘。",
+        "temporal_scope": "2014 年起，每月更新。",
+        "sample_design": "用神经网络在 Sentinel-1 雷达影像中描绘冰架前缘。",
+        "measured_or_derived": [
+          "Sentinel-1 雷达影像。",
+          "与人工描绘前缘比较。"
+        ]
+      },
+      "key_findings": [
+        "IceLines 数据集涵盖 2014 年以来的南极冰架前缘位置，并每月自动更新。",
+        "在 IceLines 中，前缘移动的精度，双极化影像为 63 ± 68 米，单极化影像为 107 ± 126 米。"
+      ],
+      "limitations": [
+        "前缘附近的海冰、冰山与碎冰可能误导该方法。"
+      ],
+      "cite_for": [
+        "可引用为冰架前缘位置数据源。"
+      ],
+      "do_not_overcite": [
+        "前缘附近的海冰、冰山与碎冰可能误导该方法。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7a3a391409367bd1"
+    },
+    "src:fl-indian-ocean-antarctic-spring-sea-ice": {
+      "title": "气候变化下西印度洋对南极海冰变率主导作用减弱",
+      "study_type": "结合模式的气候分析",
+      "study_profile": {
+        "spatial_scope": "南极春季海冰与热带西印度洋。",
+        "temporal_scope": "卫星时代，以 1999 年为界。",
+        "sample_design": "将春季海冰主要型态与热带海温相联系，并在气候模式中检验。",
+        "measured_or_derived": [
+          "海冰与海温的统计分析。",
+          "滑动 21 年窗口的相关分析。"
+        ]
+      },
+      "key_findings": [
+        "主导南极春季海冰主要型态的是热带西印度洋，而非厄尔尼诺。",
+        "西印度洋海温与海冰主要型态的相关系数由 1999 年前的 0.64 降至此后的 0.21。"
+      ],
+      "limitations": [
+        "两个 21 年窗口对于气候波动而言偏短。"
+      ],
+      "cite_for": [
+        "可引用于印度洋对南极海冰影响的减弱。"
+      ],
+      "do_not_overcite": [
+        "两个 21 年窗口对于气候波动而言偏短。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7f306cb6b882e8b1"
+    },
+    "src:fl-kara-laptev-winter-freshwater-transport": {
+      "title": "现场观测揭示欧亚北极冰期强烈的纬向淡水输运",
+      "study_type": "锚系观测研究",
+      "study_profile": {
+        "spatial_scope": "喀拉海与拉普捷夫海之间的维利基茨基海峡。",
+        "temporal_scope": "2020 年 10 月至 2021 年 7 月。",
+        "sample_design": "锚系仪器在近一年中测量冰下盐度与海流。",
+        "measured_or_derived": [
+          "锚系盐度与海流记录。",
+          "流速结合冲淡水体积。"
+        ]
+      },
+      "key_findings": [
+        "鄂毕河与叶尼塞河的淡水在冰下流经该海峡 3—4 个月，由 10 月中旬至 1—2 月。",
+        "以 0.32 米/秒计，整个冲淡水体可在 110—140 天内由喀拉海进入拉普捷夫海。"
+      ],
+      "limitations": [
+        "仅一个冬季、一处海峡。"
+      ],
+      "cite_for": [
+        "可引用于河水在冬季冰下沿西伯利亚海岸输运。"
+      ],
+      "do_not_overcite": [
+        "仅一个冬季、一处海峡。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3a3b0b0b57997254"
+    },
+    "src:fl-larsen-c-melt-tropical-pacific": {
+      "title": "热带中太平洋对流驱动南极半岛拉森 C 冰架极端高温与表面融化",
+      "study_type": "气候分析",
+      "study_profile": {
+        "spatial_scope": "南极半岛的拉森 C 冰架与 Esperanza 站。",
+        "temporal_scope": "近几十年夏季，并含 2015 年与 2020 年事件。",
+        "sample_design": "将冰架融化与热带太平洋雷暴活动进行比较。",
+        "measured_or_derived": [
+          "融化与卫星云资料的相关分析。",
+          "台站记录与天气图。"
+        ]
+      },
+      "key_findings": [
+        "拉森 C 冰架夏季融化与热带中太平洋雷暴活动相关（r = −0.63），但与南半球环状模无显著关系。",
+        "在 Esperanza 站两次创纪录高温日也出现同样的热带太平洋型态：2015 年 3 月 24 日 17.5 °C 与 2020 年 2 月 6 日 18.3 °C。"
+      ],
+      "limitations": [
+        "相关性表明联系，但单凭其不能证明因果。"
+      ],
+      "cite_for": [
+        "可引用于南极半岛融化的热带驱动因素。"
+      ],
+      "do_not_overcite": [
+        "相关性表明联系，但单凭其不能证明因果。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "3b4ef36496cf0170"
+    },
+    "src:fl-lena-delta-seasonal-nitrogen": {
+      "title": "勒拿河三角洲的季节性氮通量",
+      "study_type": "全年河流采样",
+      "study_profile": {
+        "spatial_scope": "西伯利亚勒拿河三角洲。",
+        "temporal_scope": "2018 年 9 月至 2019 年 9 月。",
+        "sample_design": "全年在三角洲采集河水，并与上游站位比较。",
+        "measured_or_derived": [
+          "浓度结合河流流量。",
+          "三角洲样品与上游站位比较。"
+        ]
+      },
+      "key_findings": [
+        "采样年度勒拿河输送总氮 242.1 Gg，其中硝酸盐 24.5 Gg。",
+        "勒拿河三角洲的氮通量比上游实测平均值高 15%，作者认为其融化的地表是氮的来源之一。"
+      ],
+      "limitations": [
+        "仅一条河流一年的数据。"
+      ],
+      "cite_for": [
+        "可引用于勒拿河向北冰洋输送的氮。"
+      ],
+      "do_not_overcite": [
+        "仅一条河流一年的数据。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4ed954970fe813bd"
+    },
+    "src:fl-marginal-ice-zone-summer-mercury": {
+      "title": "边缘冰区是北极中部夏季大气汞的主要源区",
+      "study_type": "MOSAiC 漂流观测",
+      "study_profile": {
+        "spatial_scope": "北冰洋中部上空的汞。",
+        "temporal_scope": "2020 年 6 月 9 日至 9 月 30 日。",
+        "sample_design": "测量空气中的汞，并用统计模型对可能来源排序。",
+        "measured_or_derived": [
+          "可解释 63.3% 变化的统计模型。",
+          "综合气团轨迹、海冰图与统计模型。"
+        ]
+      },
+      "key_findings": [
+        "在北极中部夏季大气汞的统计模型中，邻近开阔水域权重最大（52%），天气至多占 37%。",
+        "作者认为，边缘冰区从海水逸出的汞是北极中部大气夏季的主要来源。"
+      ],
+      "limitations": [
+        "模型仍有约三分之一的变化未能解释。"
+      ],
+      "cite_for": [
+        "可引用于海洋作为北极夏季大气汞来源。"
+      ],
+      "do_not_overcite": [
+        "模型仍有约三分之一的变化未能解释。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "673d01e249b31e4d"
+    },
+    "src:fl-maud-rise-polynya-wind-driven-salt": {
+      "title": "埃克曼盐输运是莫德隆起开阔海冰间湖形成的关键机制",
+      "study_type": "海洋状态估计研究",
+      "study_profile": {
+        "spatial_scope": "威德尔海东部莫德隆起海山。",
+        "temporal_scope": "2017 年开口前后数年。",
+        "sample_design": "用拟合海洋观测的模式分析 2017 年开口形成的条件。",
+        "measured_or_derived": [
+          "拟合海洋模式中的盐收支。",
+          "拟合海洋模式中的层结。"
+        ]
+      },
+      "key_findings": [
+        "风力将盐分输运越过锋面是 2017 年莫德隆起冰间湖形成的关键触发因素。",
+        "莫德隆起海洋层结的减弱可追溯至 2017 年开口之前至多两年。"
+      ],
+      "limitations": [
+        "结果来自单一拟合海洋模式。"
+      ],
+      "cite_for": [
+        "可引用于风与盐如何打开莫德隆起冰间湖。"
+      ],
+      "do_not_overcite": [
+        "结果来自单一拟合海洋模式。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "f268edb4059be0ab"
+    },
+    "src:fl-mid-holocene-river-heat-arctic-sea-ice": {
+      "title": "中全新世河流热量输送增加控制北极海冰融化加剧",
+      "study_type": "沉积岩芯重建",
+      "study_profile": {
+        "spatial_scope": "东西伯利亚北极陆架的两个岩芯。",
+        "temporal_scope": "约 8200 年前至今，重点为 7500—4000 年前。",
+        "sample_design": "由沉积物中的化学痕迹重建过去的河流流量、水温与海冰。",
+        "measured_or_derived": [
+          "河流流量与温度的沉积记录。",
+          "河流与海冰记录对比。"
+        ]
+      },
+      "key_findings": [
+        "在 7500—4000 年前的中全新世，俄罗斯北极河流向陆架输送了更多、更暖的水。",
+        "作者认为，中全新世额外的河流热量促进了初夏海冰融化，是夏季日照增强的间接效应。"
+      ],
+      "limitations": [
+        "以两个岩芯代表非常宽广的陆架。"
+      ],
+      "cite_for": [
+        "可引用于温暖河水在过去北极海冰减少中的作用。"
+      ],
+      "do_not_overcite": [
+        "以两个岩芯代表非常宽广的陆架。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a792da747ac6de43"
+    },
+    "src:fl-mosaic-surface-energy-budget-dataset": {
+      "title": "MOSAiC 期间北极海冰表面能量收支与气象的连续观测",
+      "study_type": "观测数据集",
+      "study_profile": {
+        "spatial_scope": "北冰洋中部的漂流海冰。",
+        "temporal_scope": "自 2019 年 10 月起的 MOSAiC 漂流期。",
+        "sample_design": "全年在冰面上维持一座气象塔、一根桅杆和三个移动站的运行。",
+        "measured_or_derived": [
+          "仪器网络。",
+          "质量控制统计。"
+        ]
+      },
+      "key_findings": [
+        "在 MOSAiC 浮冰上，塔上 2、6、10 米处及三个移动站的传感器记录了气象、辐射、雪深和热通量。",
+        "质量控制平均剔除 10.5% 的 MOSAiC 湍流热通量数据，初夏为 0.6%，早春为 23.6%。"
+      ],
+      "limitations": [
+        "海冰运动迫使站点搬迁，结冰造成数据缺口。"
+      ],
+      "cite_for": [
+        "可作为北极冰—气热交换的参考数据引用。"
+      ],
+      "do_not_overcite": [
+        "海冰运动迫使站点搬迁，结冰造成数据缺口。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "cb73f3558e2a5726"
+    },
+    "src:fl-mosaic-year-of-ocean-turbulence": {
+      "title": "2019—2020 年北冰洋漂流考察全年湍流观测",
+      "study_type": "数据集论文",
+      "study_profile": {
+        "spatial_scope": "MOSAiC 漂流浮冰下方上层 350 米海洋。",
+        "temporal_scope": "2019—2020 年大部分时间。",
+        "sample_design": "多次将小型探头穿过冰层下放，测量湍流、温度与盐度。",
+        "measured_or_derived": [
+          "穿冰下放的微结构探头。",
+          "剖面的日平均。"
+        ]
+      },
+      "key_findings": [
+        "数据集包含 MOSAiC 漂流期间的 1684 条湍流、温度与盐度剖面。",
+        "在 MOSAiC 浮冰下，强湍流大多局限于上层 30 米，即使在漂流后期表层混合层较浅时也是如此。"
+      ],
+      "limitations": [
+        "极弱湍流低于探头检测下限。"
+      ],
+      "cite_for": [
+        "可引用为北极中部冰下混合数据源。"
+      ],
+      "do_not_overcite": [
+        "极弱湍流低于探头检测下限。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "dcaacc17a38f0e0b"
+    },
+    "src:fl-mosaic-year-round-trace-gases": {
+      "title": "MOSAiC 考察期间北极中部全年痕量气体观测",
+      "study_type": "数据集论文",
+      "study_profile": {
+        "spatial_scope": "MOSAiC 漂流沿线北极中部上空的空气。",
+        "temporal_scope": "2019 年 10 月至 2020 年秋。",
+        "sample_design": "在船上集装箱与冰上塔台测量痕量气体，并比对仪器。",
+        "measured_or_derived": [
+          "2019 年 10 月 4 日开始的 MOSAiC 漂流期间的测量。",
+          "仪器并行比对。"
+        ]
+      },
+      "key_findings": [
+        "MOSAiC 数据集涵盖 CO2、甲烷、氧化亚氮、臭氧、一氧化碳、二甲基硫、二氧化硫和汞，以及部分挥发性有机物。",
+        "MOSAiC 仪器比对显示，一组一氧化碳数据偏低 17.5%，一组臭氧数据偏低 19.0%。"
+      ],
+      "limitations": [
+        "单艘漂流船无法代表整个北冰洋。"
+      ],
+      "cite_for": [
+        "可引用为北极中部全年痕量气体数据源。"
+      ],
+      "do_not_overcite": [
+        "单艘漂流船无法代表整个北冰洋。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "bafe2ba0870c0ff4"
+    },
+    "src:fl-nivl-lazarev-ice-shelf-bathymetry": {
+      "title": "毛德皇后地中部近岸水深控制冰架稳定性",
+      "study_type": "基于重力数据的制图",
+      "study_profile": {
+        "spatial_scope": "毛德皇后地中部的 Nivl 与 Lazarev 冰架。",
+        "temporal_scope": "现今海底。",
+        "sample_design": "结合航空重力、地震与船测数据绘制冰架下海底。",
+        "measured_or_derived": [
+          "以地震资料检验的重力海底模型。"
+        ]
+      },
+      "key_findings": [
+        "Nivl 冰架前缘下海底仅深约 200 米，开阔大洋与其后深达 950 米的腔体之间没有真正的通道。"
+      ],
+      "limitations": [
+        "重力给出的海底较平滑，精度约 160 米。"
+      ],
+      "cite_for": [
+        "可引用于对这些冰架起保护作用的海底地形。"
+      ],
+      "do_not_overcite": [
+        "重力给出的海底较平滑，精度约 160 米。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d653a822a9f8ddaf"
+    },
+    "src:fl-northeast-greenland-ice-crystal-hardening": {
+      "title": "晶体取向组构各向异性使格陵兰东北冰流定向硬化",
+      "study_type": "冰晶体雷达研究",
+      "study_profile": {
+        "spatial_scope": "EGRIP 营地周边的格陵兰东北冰流。",
+        "temporal_scope": "2017—2019 年雷达测量。",
+        "sample_design": "用雷达绘制冰晶体排列方向，并推算其对冰体硬度的影响。",
+        "measured_or_derived": [
+          "由雷达所得晶体取向换算的硬度。",
+          "与温度对硬度影响的比较。"
+        ]
+      },
+      "key_findings": [
+        "在格陵兰东北冰流内部，冰沿流向拉伸的难度约为外部冰体的 5—25 倍。",
+        "温度无法解释这部分冰为何更硬：它需要低 15—30 °C 才行。"
+      ],
+      "limitations": [
+        "晶体组构由雷达推断，仅以一个冰芯检验。"
+      ],
+      "cite_for": [
+        "可引用于晶体定向排列使快速冰体在某一方向更硬。"
+      ],
+      "do_not_overcite": [
+        "晶体组构由雷达推断，仅以一个冰芯检验。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d55f69c4f51c2167"
+    },
+    "src:fl-northeast-greenland-ice-stream-onset-speeding-up": {
+      "title": "格陵兰东北冰流起始段冰流加速",
+      "study_type": "卫星与 GPS 研究",
+      "study_profile": {
+        "spatial_scope": "格陵兰东北冰流，由海岸至内陆起始处。",
+        "temporal_scope": "1985—2018 年。",
+        "sample_design": "由 1985—2018 年卫星数据及 2015—2019 年 GPS 标杆测量冰速变化。",
+        "measured_or_derived": [
+          "1985—2018 年卫星冰速。",
+          "卫星与 GPS 冰速。"
+        ]
+      },
+      "key_findings": [
+        "始于格陵兰东北冰流海岸端的加速已向内陆扩展约 100 公里。",
+        "更内陆处，格陵兰东北冰流边缘的冰也在加速，意味着冰流正在变宽。"
+      ],
+      "limitations": [
+        "内陆信号较小，且数据不足 10 年的位置已被剔除。"
+      ],
+      "cite_for": [
+        "可引用于变化已深入格陵兰内陆。"
+      ],
+      "do_not_overcite": [
+        "内陆信号较小，且数据不足 10 年的位置已被剔除。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a44f448f1c77b460"
+    },
+    "src:fl-northeast-greenland-ice-stream-young-margins": {
+      "title": "格陵兰东北冰流上半段剪切边界形成于两千年前",
+      "study_type": "冰层雷达研究",
+      "study_profile": {
+        "spatial_scope": "格陵兰东北冰流上半段，EGRIP 营地周边。",
+        "temporal_scope": "过去数千年。",
+        "sample_design": "用雷达追踪冰内褶皱层，推算褶皱停止生长的时间。",
+        "measured_or_derived": [
+          "有年代的雷达反射层。",
+          "表面流速测量。"
+        ]
+      },
+      "key_findings": [
+        "冰内褶皱显示，格陵兰东北冰流上游段的现有边界约 2000 年前才形成。",
+        "冰流速度由分冰岭附近的约每年 3 米升至 EGRIP 营地的 55 米，比两侧冰体每年快约 40 米。"
+      ],
+      "limitations": [
+        "年代取决于对褶皱的解读。"
+      ],
+      "cite_for": [
+        "可引用于该冰流现今形态形成较晚。"
+      ],
+      "do_not_overcite": [
+        "年代取决于对褶皱的解读。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "8b1073190e030f44"
+    },
+    "src:fl-northeast-greenland-shelf-atlantic-water-warming": {
+      "title": "格陵兰东北陆架主要水团的垂向重新分布",
+      "study_type": "长期海洋剖面",
+      "study_profile": {
+        "spatial_scope": "格陵兰东北部陆架与峡湾。",
+        "temporal_scope": "1931 年以来的峡湾记录与至 2019 年的陆架剖面。",
+        "sample_design": "综合 4247 个温盐剖面，追踪冷的极地水层及其下方的暖大西洋水。",
+        "measured_or_derived": [
+          "按年代统计的陆架剖面。",
+          "重复的峡湾剖面。"
+        ]
+      },
+      "key_findings": [
+        "格陵兰东北陆架的大西洋水目前比 1990 年代末高 1 °C 以上。",
+        "在格陵兰东北部两个大型峡湾中，最冷水层厚度由 1931 年的近 200 米缩至 2018 年的 90 米。"
+      ],
+      "limitations": [
+        "冬季数据少，早期记录仅来自个别年份。"
+      ],
+      "cite_for": [
+        "可引用于暖大西洋水在格陵兰东北部冰川附近增强。"
+      ],
+      "do_not_overcite": [
+        "冬季数据少，早期记录仅来自个别年份。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b8bd37d6263a5ce1"
+    },
+    "src:fl-pacific-swings-antarctic-sea-ice-decline": {
+      "title": "太平洋次年代际海温变化促成近期南极海冰减少趋势",
+      "study_type": "气候模式试验",
+      "study_profile": {
+        "spatial_scope": "南极海冰与太平洋海温。",
+        "temporal_scope": "2013 年中至 2023 年中。",
+        "sample_design": "令气候模式跟随观测到的太平洋海温，考察其对海冰的影响。",
+        "measured_or_derived": [
+          "跟随观测太平洋海温的模式试验。",
+          "跟随观测太平洋海温的模式试验。"
+        ]
+      },
+      "key_findings": [
+        "类拉尼娜的太平洋海温是近期南大洋风场变化以及南大西洋和印度洋扇区表层增温的主要驱动因素。",
+        "近期的太平洋趋势也促进了南大洋次表层增温。"
+      ],
+      "limitations": [
+        "模式未能在每个季节再现全部观测到的减少。"
+      ],
+      "cite_for": [
+        "可引用于太平洋在近期南极海冰减少中的作用。"
+      ],
+      "do_not_overcite": [
+        "模式未能在每个季节再现全部观测到的减少。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a1b0ecd51e7cbfe2"
+    },
+    "src:fl-pan-arctic-marine-species-richness-trends": {
+      "title": "近期气候下泛北极海洋生物多样性与物种共现格局",
+      "study_type": "物种分布模拟",
+      "study_profile": {
+        "spatial_scope": "北极各地 26 种顶级捕食者与 43 种中级捕食者。",
+        "temporal_scope": "2000—2019 年。",
+        "sample_design": "模拟许多海洋物种每年的适宜分布，并统计丰富度变化。",
+        "measured_or_derived": [
+          "物种分布模型。",
+          "模型图与卫星图的重叠。"
+        ]
+      },
+      "key_findings": [
+        "就北极平均而言，顶级捕食者、中级捕食者及全部类群的物种数均上升。",
+        "物种增加区与气候和生产力变化热点的重叠在波弗特海（31%）和大西洋扇区北极（26%）最高。"
+      ],
+      "limitations": [
+        "地图显示适宜区，而非确认的观察记录。"
+      ],
+      "cite_for": [
+        "可引用于北极海域哪些地方物种增加。"
+      ],
+      "do_not_overcite": [
+        "地图显示适宜区，而非确认的观察记录。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "42557b7ec6d27880"
+    },
+    "src:fl-past-warm-deep-water-ross-ice-shelf": {
+      "title": "过去绕极深层水入侵罗斯海：对古罗斯冰架的影响",
+      "study_type": "沉积岩芯重建",
+      "study_profile": {
+        "spatial_scope": "罗斯海 JOIDES 海槽的岩芯。",
+        "temporal_scope": "约 4 万年前至今。",
+        "sample_design": "利用藻类与微生物留下的分子重建冰覆盖与水温。",
+        "measured_or_derived": [
+          "有年代沉积物中的藻类分子。",
+          "有年代沉积物中的温度指标。"
+        ]
+      },
+      "key_findings": [
+        "罗斯海冰架边缘约 16600 年前位于 JOIDES 海槽岩芯处，随后在 16000—11000 年前转为开阔、高产的水域。",
+        "冰架变化期间次表层水温升高约 2 °C，作者将其归因于暖深层水进入 JOIDES 海槽。"
+      ],
+      "limitations": [
+        "仅一个岩芯，温度由间接指标推断。"
+      ],
+      "cite_for": [
+        "可引用于末次冰期后罗斯海暖深层水与冰架后退。"
+      ],
+      "do_not_overcite": [
+        "仅一个岩芯，温度由间接指标推断。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "b7f36ba215be1b6f"
+    },
+    "src:fl-permafrost-carbon-degradation-kolyma-lena": {
+      "title": "退化的多年冻土流域及其对北冰洋近岸过程的影响",
+      "study_type": "培养实验结合河流预估",
+      "study_profile": {
+        "spatial_scope": "西伯利亚的科雷马河与勒拿河及其汇入的近岸海域。",
+        "temporal_scope": "至 2020 年的河流记录与至 2100 年的预估。",
+        "sample_design": "向河水中加入融化的冻土碳以观察其分解速度，再预估未来河流流量。",
+        "measured_or_derived": [
+          "河水培养实验。",
+          "河流测站记录。"
+        ]
+      },
+      "key_findings": [
+        "仅向河水中加入 1% 的冻土碳，就使有机碳损失加快 20%—60%，视碳类型而定。",
+        "2010—2020 年科雷马河年流量比 1971—2000 年高 27.7%，勒拿河高 9.9%。"
+      ],
+      "limitations": [
+        "以瓶内实验和简单推算代表整条河流。"
+      ],
+      "cite_for": [
+        "可引用于冻土融化和河流流量增加如何改变北极河流的碳损失。"
+      ],
+      "do_not_overcite": [
+        "以瓶内实验和简单推算代表整条河流。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "cf4fc5349bcd63cc"
+    },
+    "src:fl-russian-arctic-sea-ice-siberian-wildfires": {
+      "title": "俄罗斯北极夏季海冰快速减少加剧近年东西伯利亚野火风险",
+      "study_type": "气候分析",
+      "study_profile": {
+        "spatial_scope": "东西伯利亚夏季天气与野火，以及俄罗斯以北海冰。",
+        "temporal_scope": "2004—2021 年。",
+        "sample_design": "将夏季干热趋势分为与海冰减少相关和与阻塞高压相关的两部分。",
+        "measured_or_derived": [
+          "趋势的统计分解。",
+          "趋势的统计分解。"
+        ]
+      },
+      "key_findings": [
+        "2004—2021 年东西伯利亚夏季空气干燥度上升的约 79% 来自与俄罗斯北极海冰减少相关的背景增温，约 21% 来自阻塞高压。",
+        "东西伯利亚日最高气温上升中，约 85% 来自与海冰减少相关的背景增温，15% 来自阻塞高压。"
+      ],
+      "limitations": [
+        "记录较短，且划分结果取决于方法。"
+      ],
+      "cite_for": [
+        "可引用于海冰减少与西伯利亚火险天气的联系。"
+      ],
+      "do_not_overcite": [
+        "记录较短，且划分结果取决于方法。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "44243f8093706ac0"
+    },
+    "src:fl-russian-rivers-mercury-sediment-decline": {
+      "title": "泛北极流域俄罗斯河流颗粒汞与泥沙输出的数十年下降",
+      "study_type": "长期河流监测",
+      "study_profile": {
+        "spatial_scope": "从奥涅加河到科雷马河的八条俄罗斯大河。",
+        "temporal_scope": "1970 年代至 2010 年代末。",
+        "sample_design": "利用 1300 组泥沙与汞的配对测量，并校正河流流量变化。",
+        "measured_or_derived": [
+          "流量校正趋势分析。",
+          "趋势与沉降模型和水库比较。"
+        ]
+      },
+      "key_findings": [
+        "在俄罗斯大型北极河流中，除奥涅加河和科雷马河外，泥沙年均浓度平均下降 51%，颗粒态汞平均下降 53%。",
+        "作者将俄罗斯河流汞的下降归因于大气汞沉降减少、工业污染减少以及水库拦截泥沙。"
+      ],
+      "limitations": [
+        "采样稀疏，且方法在数十年间有变化。"
+      ],
+      "cite_for": [
+        "可引用于俄罗斯北极河流汞与泥沙负荷的下降。"
+      ],
+      "do_not_overcite": [
+        "采样稀疏，且方法在数十年间有变化。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e9559a12c0bb1951"
+    },
+    "src:fl-scotia-sea-dust-and-productivity": {
+      "title": "过去 150 万年南极带粉尘沉降与生产力的反相变化",
+      "study_type": "沉积岩芯重建",
+      "study_profile": {
+        "spatial_scope": "斯科舍海 U1537 钻孔站位。",
+        "temporal_scope": "过去 150 万年。",
+        "sample_design": "在长岩芯中测量粉尘与硅质浮游生物遗骸。",
+        "measured_or_derived": [
+          "岩芯中的磁性、钙与铁信号。",
+          "岩芯中的生物硅。"
+        ]
+      },
+      "key_findings": [
+        "到达斯科舍海的粉尘主要在海平面较低的寒冷冰期达到峰值。",
+        "过去 150 万年间，斯科舍海浮游生物生产力在温暖间冰期较高，与粉尘相反。"
+      ],
+      "limitations": [
+        "仅一条长记录；粉尘与浮游生物由间接指标推断。"
+      ],
+      "cite_for": [
+        "可引用于南极附近粉尘与浮游生物此消彼长。"
+      ],
+      "do_not_overcite": [
+        "仅一条长记录；粉尘与浮游生物由间接指标推断。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7682758d1816281c"
+    },
+    "src:fl-sea-ice-air-interactions-multidecadal-variability": {
+      "title": "海冰—大气相互作用放大北大西洋与北极地区的多年代际变率",
+      "study_type": "结合观测的气候模式试验",
+      "study_profile": {
+        "spatial_scope": "北大西洋及其邻近的北极海域。",
+        "temporal_scope": "长期控制试验，并有 1950—2020 年观测。",
+        "sample_design": "在有、无海冰变化与上方大气联系的条件下运行同一模式。",
+        "measured_or_derived": [
+          "有、无该联系的模式试验。",
+          "有、无该联系的模式试验。"
+        ]
+      },
+      "key_findings": [
+        "切断冰—气联系后，拉布拉多海与戴维斯海峡冬季气温的缓慢波动减弱约 36%，巴伦支海与喀拉海减弱约 49%。",
+        "切断海冰与大气的联系后，40°N 以北大西洋翻转环流的缓慢波动减弱约 20%。"
+      ],
+      "limitations": [
+        "结果来自单一气候模式。"
+      ],
+      "cite_for": [
+        "可引用于海冰放大大西洋与北极缓慢气候波动的作用。"
+      ],
+      "do_not_overcite": [
+        "结果来自单一气候模式。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "45d47cb184b4170f"
+    },
+    "src:fl-southern-ocean-carbon-heat-impact-climate": {
+      "title": "南大洋碳与热量对气候的影响",
+      "study_type": "研究计划综述",
+      "study_profile": {
+        "spatial_scope": "南大洋的热量与碳。",
+        "temporal_scope": "截至 2022 年发表的研究，部分记录始于 1970 年。",
+        "sample_design": "总结 SO-CHIC 项目及相关研究在混合、海冰、热量与碳方面的成果。",
+        "measured_or_derived": [
+          "1970 年以来的已发表趋势。",
+          "已发表的模式结果。"
+        ]
+      },
+      "key_findings": [
+        "南大洋夏季表层混合层通常每十年加深 5—10 米，尽管其下方的层结增强。",
+        "水团与环流变化抵消了 CO2 上升所致额外碳吸收的约 25%。"
+      ],
+      "limitations": [
+        "以单一项目成果为主，对其他研究着墨较少。"
+      ],
+      "cite_for": [
+        "可引用于概述南大洋如何储存热量与碳。"
+      ],
+      "do_not_overcite": [
+        "以单一项目成果为主，对其他研究着墨较少。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "89e09325228875a9"
+    },
+    "src:fl-southern-ocean-co2-sink-climate-variability": {
+      "title": "气候驱动的南大洋 CO2 汇变率",
+      "study_type": "海洋模式比较",
+      "study_profile": {
+        "spatial_scope": "南大洋与大气间的 CO2 交换。",
+        "temporal_scope": "1985—2018 年。",
+        "sample_design": "将十个海洋模式与基于观测的估计比较。",
+        "measured_or_derived": [
+          "十个模式与基于观测的估计比较。",
+          "模式输出与气候指数比较。"
+        ]
+      },
+      "key_findings": [
+        "在十个海洋模式中，南大洋 CO2 汇的年代际波动偏小 24%—77%，且没有一个能显著再现观测到的波动。",
+        "南大洋 CO2 汇的逐年波动主要取决于冬季亚南极锋以南有多少深层水到达表面。"
+      ],
+      "limitations": [
+        "冬季观测稀少，基于观测的估计同样不确定。"
+      ],
+      "cite_for": [
+        "可引用于海洋模式追踪南大洋碳汇的局限。"
+      ],
+      "do_not_overcite": [
+        "冬季观测稀少，基于观测的估计同样不确定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9c5c72c717f20f2d"
+    },
+    "src:fl-southern-ocean-direct-co2-uptake": {
+      "title": "南大洋强劲 CO2 吸收的直接观测证据",
+      "study_type": "船载测量",
+      "study_profile": {
+        "spatial_scope": "大气与南大洋间的 CO2 交换。",
+        "temporal_scope": "2019—2020 年 11 月至 4 月间的七个航次。",
+        "sample_design": "在船上直接测量海气 CO2 交换，并与常用估计比较。",
+        "measured_or_derived": [
+          "直接通量测量与基于 SOCAT 的图件比较。",
+          "直接通量测量与校正后图件比较。"
+        ]
+      },
+      "key_findings": [
+        "实测南大洋 CO2 吸收量比同时同地的常用船基估计高 25%。",
+        "对船基估计进行校正后，实测 CO2 吸收量仍高 14%。"
+      ],
+      "limitations": [
+        "航次仅在 11 月至 4 月进行，未涵盖冬季。"
+      ],
+      "cite_for": [
+        "可引用于南大洋强劲吸收 CO2 的直接证据。"
+      ],
+      "do_not_overcite": [
+        "航次仅在 11 月至 4 月进行，未涵盖冬季。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9a627a74183c4809"
+    },
+    "src:fl-southern-ocean-freshening-glacier-melt": {
+      "title": "21 世纪初南极周边冰川融化造成的强烈海水淡化",
+      "study_type": "海洋化学记录分析",
+      "study_profile": {
+        "spatial_scope": "60°S 以南环南极近岸水域。",
+        "temporal_scope": "1926—2016 年，主要为 1960 年后。",
+        "sample_design": "利用海水化学区分冰川融水与其他淡水。",
+        "measured_or_derived": [
+          "基于海水样品化学的估算。",
+          "基于海水样品化学的估算。"
+        ]
+      },
+      "key_findings": [
+        "进入南大洋的冰川融水在 20 世纪末至 21 世纪初达峰，每年 268 ± 134 Gt。",
+        "1960—2016 年，冰川融化约占南大洋大西洋扇区淡化的 63%，印度洋扇区 28%，太平洋扇区 92%。"
+      ],
+      "limitations": [
+        "不确定性很大，约为最佳估计的一半。"
+      ],
+      "cite_for": [
+        "可引用于冰川融化作为南极周边海水淡化来源。"
+      ],
+      "do_not_overcite": [
+        "不确定性很大，约为最佳估计的一半。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "265f121153c75c0f"
+    },
+    "src:fl-southern-ocean-respired-carbon-millennial-co2": {
+      "title": "南大洋生物与物理过程对过去千年尺度大气 CO2 变化的控制",
+      "study_type": "沉积岩芯重建",
+      "study_profile": {
+        "spatial_scope": "亚南极大西洋深层水，3770 米水深的 MD07-3076Q 岩芯。",
+        "temporal_scope": "末次冰期及其结束期。",
+        "sample_design": "由微量金属和壳体重建深层水含氧量，再换算为储存的碳。",
+        "measured_or_derived": [
+          "由含氧量重建换算的碳。",
+          "综合含氧量、放射性碳和生产力记录。"
+        ]
+      },
+      "key_findings": [
+        "亚南极大西洋深层水中由分解留下的碳，在大气 CO2 最高时约为 110 µmol/kg，最低时约为 185 µmol/kg。",
+        "仅凭浮游生物生产力变化无法解释冰期 CO2 波动；作者认为深海通风增强也使 CO2 在南极附近逸出。"
+      ],
+      "limitations": [
+        "以一个岩芯代表大范围深海。"
+      ],
+      "cite_for": [
+        "可引用于南大洋深层作为冰期中开合的碳储库。"
+      ],
+      "do_not_overcite": [
+        "以一个岩芯代表大范围深海。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "80234af5b28a1b2c"
+    },
+    "src:fl-southern-ocean-role-climate-response-cmip6": {
+      "title": "南大洋在全球气候对碳排放响应中的作用",
+      "study_type": "气候模式比较",
+      "study_profile": {
+        "spatial_scope": "36°S 以南的南大洋及全球。",
+        "temporal_scope": "理想化试验中 140 年的 CO2 上升。",
+        "sample_design": "比较 CMIP6 模式在 CO2 稳步上升或突然跃升时的热量和碳吸收。",
+        "measured_or_derived": [
+          "CMIP6 模式平均。",
+          "CMIP6 模式平均。"
+        ]
+      },
+      "key_findings": [
+        "南大洋吸收了进入全球海洋的人为碳的 44 ± 2% 和热量的 40 ± 5%，而其面积仅占 25.5%。",
+        "121—140 年后，36°S 以南气温升高 3.3 °C，全球为 4.1 °C。"
+      ],
+      "limitations": [
+        "情景为理想化设定，不对应真实历史。"
+      ],
+      "cite_for": [
+        "可引用于南大洋在热量与碳吸收中超出面积比例的份额。"
+      ],
+      "do_not_overcite": [
+        "情景为理想化设定，不对应真实历史。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "e631a6a60ca3e624"
+    },
+    "src:fl-southern-ocean-sea-level-under-ice-dataset": {
+      "title": "多卫星观测的南大洋海冰覆盖区海平面异常",
+      "study_type": "数据集论文",
+      "study_profile": {
+        "spatial_scope": "50°S 以南的南大洋，包括海冰覆盖区。",
+        "temporal_scope": "2013 年 4 月至 2019 年 7 月。",
+        "sample_design": "合并多颗测高卫星，并在浮冰间的裂隙中测量海面高度。",
+        "measured_or_derived": [
+          "合并的卫星测高数据。",
+          "网格图的误差估计。"
+        ]
+      },
+      "key_findings": [
+        "25 公里网格的逐日图覆盖 2013 年 4 月至 2019 年 7 月 50°S 以南的海平面，包括海冰覆盖区。",
+        "南大洋海平面图的误差在开阔海域约 1 厘米，季节性海冰区约 2 厘米，常年海冰区约 8 厘米。"
+      ],
+      "limitations": [
+        "常年有冰处误差最大。"
+      ],
+      "cite_for": [
+        "可引用为包含冰覆盖水域的海平面图数据源。"
+      ],
+      "do_not_overcite": [
+        "常年有冰处误差最大。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "99f03f44f398b7ef"
+    },
+    "src:fl-spinning-floes-arctic-eddies": {
+      "title": "旋转浮冰揭示北冰洋西部中尺度涡增强",
+      "study_type": "卫星影像结合模式研究",
+      "study_profile": {
+        "spatial_scope": "北冰洋西部的波弗特环流。",
+        "temporal_scope": "2003—2020 年春夏。",
+        "sample_design": "在卫星影像中测量浮冰旋转速度，并用模式推断其下涡旋。",
+        "measured_or_derived": [
+          "由浮冰旋转速率换算的涡旋能量。",
+          "海冰覆盖与涡旋的观测联系。"
+        ]
+      },
+      "key_findings": [
+        "涡旋能量随波弗特环流强弱起伏：2008—2010 年与 2016—2018 年较高，2005—2006 年与 2013 年较低。",
+        "作者预计，随着海冰减少，波弗特环流中的海流与涡旋将变得更加活跃。"
+      ],
+      "limitations": [
+        "云层遮挡许多浮冰，且仅能利用春夏季影像。"
+      ],
+      "cite_for": [
+        "可引用于通过浮冰旋转追踪海洋涡旋。"
+      ],
+      "do_not_overcite": [
+        "云层遮挡许多浮冰，且仅能利用春夏季影像。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "a4f3de529d484d24"
+    },
+    "src:fl-spring-arctic-cyclones-climate-change": {
+      "title": "近期与未来气候变化对春季北极气旋的影响",
+      "study_type": "天气模式试验",
+      "study_profile": {
+        "spatial_scope": "北极海冰上空的九次春季风暴。",
+        "temporal_scope": "3 月和 4 月的风暴，置于过去、现在与未来气候中。",
+        "sample_design": "在约一个世纪前、现今及 2070—2099 年的气候中重演真实风暴。",
+        "measured_or_derived": [
+          "在过去与现今气候中重演的风暴。",
+          "在未来气候中重演的风暴。"
+        ]
+      },
+      "key_findings": [
+        "迄今的变暖尚不足以显著改变北极春季气旋。",
+        "在 2070—2099 年气候下，北极春季气旋更强、更持久，平均风速高出 1.5—8 米/秒。"
+      ],
+      "limitations": [
+        "仅重演九次风暴，可能遗漏较少见的类型。"
+      ],
+      "cite_for": [
+        "可引用于变暖如何可能增强北极春季风暴。"
+      ],
+      "do_not_overcite": [
+        "仅重演九次风暴，可能遗漏较少见的类型。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "07d64d153aa8b32b"
+    },
+    "src:fl-steenstrup-glacier-atlantic-water-retreat": {
+      "title": "大西洋水入侵触发此前稳定的格陵兰冰川快速后退与状态转变",
+      "study_type": "卫星研究",
+      "study_profile": {
+        "spatial_scope": "格陵兰东南部冰川 K.I.V. Steenstrups Nordre Bræ。",
+        "temporal_scope": "1985—2022 年，以 2016—2021 年为中心。",
+        "sample_design": "追踪冰川前缘、流速与冰量损失，并与海温及水深比较。",
+        "measured_or_derived": [
+          "卫星影像中的前缘位置。",
+          "冰川变化与海洋再分析比较。"
+        ]
+      },
+      "key_findings": [
+        "前缘稳定数十年后，Steenstrup 冰川 2018 年后退约 3.2 公里，2019 年后退约 3 公里。",
+        "作者认为触发 Steenstrup 冰川后退的是异常温暖的大西洋水，2018 年 7 月深层水温较常年高 3.3 °C。"
+      ],
+      "limitations": [
+        "海温主要来自填补空缺的模式资料。"
+      ],
+      "cite_for": [
+        "可引用于暖水到达后稳定冰川的快速后退。"
+      ],
+      "do_not_overcite": [
+        "海温主要来自填补空缺的模式资料。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7fb7b76136458e9d"
+    },
+    "src:fl-terra-nova-bay-salty-shelf-water-rate": {
+      "title": "由高分辨率盐度观测得出的罗斯海特拉诺瓦湾高盐陆架水生成速率",
+      "study_type": "锚系观测研究",
+      "study_profile": {
+        "spatial_scope": "西罗斯海特拉诺瓦湾冰间湖。",
+        "temporal_scope": "2017 年。",
+        "sample_design": "利用锚系仪器的盐度推算每年冬季高盐重水的生成速度。",
+        "measured_or_derived": [
+          "锚系盐度结合海湾体积。",
+          "与已发表速率比较。"
+        ]
+      },
+      "key_findings": [
+        "2017 年特拉诺瓦湾高盐陆架水平均生成速率为 0.43 Sv（范围 0.34—0.55 Sv）。",
+        "特拉诺瓦湾的新速率明显低于此前 1.2 Sv 的估计。"
+      ],
+      "limitations": [
+        "仅一年、少数锚系的数据。"
+      ],
+      "cite_for": [
+        "可引用于特拉诺瓦湾重水生成量。"
+      ],
+      "do_not_overcite": [
+        "仅一年、少数锚系的数据。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "d8e0c5a3292363d9"
+    },
+    "src:fl-three-poles-amplification-cmip6": {
+      "title": "基于 CMIP6 地表气温的不同社会经济情景下地球三极放大比较",
+      "study_type": "气候模式比较",
+      "study_profile": {
+        "spatial_scope": "北极、南极与第三极（青藏高原地区）。",
+        "temporal_scope": "至 2100 年的预估。",
+        "sample_design": "比较 CMIP6 模式在多种排放路径下三个寒冷地区的变暖。",
+        "measured_or_derived": [
+          "CMIP6 模式平均。",
+          "CMIP6 模式平均。"
+        ]
+      },
+      "key_findings": [
+        "在极高排放（SSP5-8.5）下，北极每十年升温 1.55 °C，第三极 0.84 °C，南极 0.65 °C。",
+        "全球变暖由 2 °C 升至 3 °C 时，各情景下北极全年再升温超过 2.3 °C，冬季超过 3 °C。"
+      ],
+      "limitations": [
+        "各模式在极区差异很大。"
+      ],
+      "cite_for": [
+        "可引用于预计北极变暖快于南极的程度。"
+      ],
+      "do_not_overcite": [
+        "各模式在极区差异很大。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4ef4dc95a297c057"
+    },
+    "src:fl-thwaites-glacier-geological-sketch-map": {
+      "title": "综合航空地球物理观测的西南极思韦茨冰川地质草图及其对冰流的意义",
+      "study_type": "航空测量",
+      "study_profile": {
+        "spatial_scope": "西南极思韦茨冰川的冰床。",
+        "temporal_scope": "2018—2020 年飞行测量。",
+        "sample_design": "综合重力、磁力与雷达数据绘制冰下岩石与沉积物分布。",
+        "measured_or_derived": [
+          "重力、磁力与雷达测量。",
+          "对地质图的解释。"
+        ]
+      },
+      "key_findings": [
+        "在思韦茨冰川下，厚层沉积盆地位于内陆 150—200 公里的带状区域，约占流速超过每年 40 米处冰床的 20%。",
+        "作者认为，思韦茨冰川大部分区域下方缺少沉积物，可能使冰底保留更多水。"
+      ],
+      "limitations": [
+        "岩性由空中推断，直接取样极少。"
+      ],
+      "cite_for": [
+        "可引用于思韦茨冰川滑动所经的地质。"
+      ],
+      "do_not_overcite": [
+        "岩性由空中推断，直接取样极少。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "8ca215e9ffd33f08"
+    },
+    "src:fl-thwaites-subglacial-lake-discharge-melt": {
+      "title": "冰下湖排水对思韦茨冰川冰架融化与接地线后退的影响",
+      "study_type": "卫星研究结合模式",
+      "study_profile": {
+        "spatial_scope": "思韦茨冰川下的湖泊及其前缘浮冰。",
+        "temporal_scope": "2010—2020 年，以 2013 年为中心。",
+        "sample_design": "用卫星追踪冰川下湖泊排水与边缘融化，再用模式检验其联系。",
+        "measured_or_derived": [
+          "卫星高程变化。",
+          "卫星融化速率与模式检验。"
+        ]
+      },
+      "key_findings": [
+        "思韦茨冰川下七个湖泊于 2013 年排水，流量峰值达每秒 630 立方米，为通常的八倍。",
+        "思韦茨冰川前缘附近融化近乎加倍，由每年 17.5 ± 0.7 米升至 31.0 ± 0.7 米，邻近接地冰同时加速变薄。"
+      ],
+      "limitations": [
+        "仅一次由太空观测的排水事件，缺少冰下实测。"
+      ],
+      "cite_for": [
+        "可引用于湖泊排水加剧思韦茨冰川融化。"
+      ],
+      "do_not_overcite": [
+        "仅一次由太空观测的排水事件，缺少冰下实测。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "7fad55c2c30ed329"
+    },
+    "src:fl-totten-ice-shelf-1960s-speed-up": {
+      "title": "卫星记录揭示东南极托滕冰架在 1960 年代加速",
+      "study_type": "早期卫星影像研究",
+      "study_profile": {
+        "spatial_scope": "东南极托滕冰川及其冰架。",
+        "temporal_scope": "1963—1989 年，并与至 2018 年的记录对照。",
+        "sample_design": "由解密卫星与早期 Landsat 影像测量冰速。",
+        "measured_or_derived": [
+          "由早期卫星影像所得冰速。",
+          "冰通量与降雪比较。",
+          "冰速与海洋及融化数据比较。"
+        ]
+      },
+      "key_findings": [
+        "1963—1973 年至 1973—1989 年间，托滕冰川漂浮冰体流速每年加快 60 ± 11 米（约 7%）。",
+        "强降雪使托滕冰川流域在 1963—1989 年间仍净增 130 ± 27 Gt 冰量。",
+        "作者将托滕冰川接地线附近的长期加速归因于暖深层水造成的底部融化。"
+      ],
+      "limitations": [
+        "早期影像稀少，且难以精确配准。"
+      ],
+      "cite_for": [
+        "可引用于现代卫星时代之前托滕冰架的加速。"
+      ],
+      "do_not_overcite": [
+        "早期影像稀少，且难以精确配准。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "abd71fbdaa9ea5d5"
+    },
+    "src:fl-upper-arctic-ocean-warming-summer-atmosphere": {
+      "title": "夏季大气过程加速近期北冰洋上层变暖",
+      "study_type": "结合观测与模式试验的归因研究",
+      "study_profile": {
+        "spatial_scope": "北冰洋上层 50 米。",
+        "temporal_scope": "1979—2018 年。",
+        "sample_design": "强迫气候模式跟随观测到的夏季风场，并与温室气体造成的增温比较。",
+        "measured_or_derived": [
+          "模式试验与海洋再分析比较。",
+          "模式试验与海洋再分析比较。"
+        ]
+      },
+      "key_findings": [
+        "过去 40 年北冰洋上层增温的 53% 归因于人为强迫，24% 归因于风场驱动的自然变率。",
+        "2000—2018 年，风场驱动的自然变率约解释北冰洋上层增温的 60%。"
+      ],
+      "limitations": [
+        "作者将风场驱动的份额视为上限。"
+      ],
+      "cite_for": [
+        "可引用于自然风场变化对北冰洋增温的贡献。"
+      ],
+      "do_not_overcite": [
+        "作者将风场驱动的份额视为上限。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "98dbdfade4367f28"
+    },
+    "src:fl-upper-ocean-eddies-marginal-ice-zone": {
+      "title": "上层海洋涡旋对边缘冰区减弱的北极海冰的显著影响",
+      "study_type": "高分辨率冰—海模拟",
+      "study_profile": {
+        "spatial_scope": "理想化模式中的北极边缘冰区。",
+        "temporal_scope": "季节性模式试验。",
+        "sample_design": "模拟气候模式无法分辨的小尺度涡旋，并计算其带给海冰的热量。",
+        "measured_or_derived": [
+          "高分辨率模拟。",
+          "模拟与简单反馈估算。"
+        ]
+      },
+      "key_findings": [
+        "在模拟的北极冰缘一个涡旋附近，海洋向海冰的热通量超过 30 W/m²，几乎是模拟区域平均值的十倍。",
+        "随着海冰融化，涡旋持续更久并带上更多热量，进一步融冰；作者认为该反馈弱于辐射反馈。"
+      ],
+      "limitations": [
+        "设定为理想化，数值仅反映量级和方向，而非实际总量。"
+      ],
+      "cite_for": [
+        "可引用于小尺度海洋涡旋是融化海冰的热源。"
+      ],
+      "do_not_overcite": [
+        "设定为理想化，数值仅反映量级和方向，而非实际总量。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "338c43e408cc898c"
+    },
+    "src:fl-weddell-dense-water-export-warm-inflow": {
+      "title": "威德尔海高密度水输出驱动向陆架热输送的观测证据",
+      "study_type": "锚系海流记录",
+      "study_profile": {
+        "spatial_scope": "威德尔海南部、菲尔希纳海槽以西的陆坡。",
+        "temporal_scope": "锚系仪器记录。",
+        "sample_design": "比较海底脊旁沿坡向下与向上的海流。",
+        "measured_or_derived": [
+          "两个锚系的滤波海流记录。",
+          "由已有理论和模式结果估算。"
+        ]
+      },
+      "key_findings": [
+        "在威德尔海南部陆坡，向下的高密度冷水与向上的较暖水同步增强（r = −0.65）。",
+        "若威德尔海陆坡向上的暖水流量与该海脊可承载的 0.3 Sv 高密度水相当，则约为某模式中环南极此类总流量的 4%。"
+      ],
+      "limitations": [
+        "仅在一条海脊旁的少数锚系，沿岸总量不确定。"
+      ],
+      "cite_for": [
+        "可引用于下沉冷水把暖水引向冰架的直接证据。"
+      ],
+      "do_not_overcite": [
+        "仅在一条海脊旁的少数锚系，沿岸总量不确定。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c32e855ca00097ca"
+    },
+    "src:fl-west-antarctic-snowfall-tropical-links": {
+      "title": "热带遥相关引起的西南极百年积雪变化",
+      "study_type": "冰芯分析结合气候模式试验",
+      "study_profile": {
+        "spatial_scope": "西南极与南极半岛的降雪。",
+        "temporal_scope": "20 世纪。",
+        "sample_design": "将冰芯降雪趋势与热带海温比较，并在模式中检验其联系。",
+        "measured_or_derived": [
+          "冰芯记录的趋势。",
+          "改变热带海温的大气模式试验。"
+        ]
+      },
+      "key_findings": [
+        "20 世纪期间，南极半岛与埃尔斯沃思地降雪增加，而玛丽·伯德地减少。",
+        "模式中，赤道太平洋变冷与热带大西洋变暖都会加深阿蒙森海低压，使南极半岛降雪增多而玛丽·伯德地减少。"
+      ],
+      "limitations": [
+        "冰芯数量少，早期船测海温记录稀疏。"
+      ],
+      "cite_for": [
+        "可引用于热带海洋影响西南极百年降雪。"
+      ],
+      "do_not_overcite": [
+        "冰芯数量少，早期船测海温记录稀疏。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "4f387886271914bd"
+    },
+    "src:fl-west-antarctica-holocene-seasons": {
+      "title": "全新世西南极季节温度",
+      "study_type": "冰芯重建",
+      "study_profile": {
+        "spatial_scope": "西南极 WAIS Divide 冰芯。",
+        "temporal_scope": "过去 1.1 万年。",
+        "sample_design": "在高分辨率水同位素冰芯记录中区分夏季与冬季。",
+        "measured_or_derived": [
+          "季节性水同位素记录。",
+          "记录与计算日照及气候模式比较。"
+        ]
+      },
+      "key_findings": [
+        "有超过 95% 的概率，夏季在 1.1 万至 4000 年前升温超过 0.7 °C，此后降温超过 0.6 °C。",
+        "夏季温度随夏季最强日照的变化而变化。"
+      ],
+      "limitations": [
+        "仅一个冰芯，且信号因雪层中的缓慢混合而模糊。"
+      ],
+      "cite_for": [
+        "可引用于西南极季节温度历史。"
+      ],
+      "do_not_overcite": [
+        "仅一个冰芯，且信号因雪层中的缓慢混合而模糊。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "9e3521b95b89473c"
+    },
+    "src:fl-west-greenland-lakes-after-atmospheric-rivers": {
+      "title": "大气河相关复合气候极端事件后西格陵兰湖泊的突变",
+      "study_type": "湖泊前后对比研究",
+      "study_profile": {
+        "spatial_scope": "西格陵兰康克鲁斯瓦格周边的十个湖泊。",
+        "temporal_scope": "2013—2022 年与 2023 年夏季比较。",
+        "sample_design": "比较同一批湖泊在 2022 年 9 月创纪录高温与降水前后的状况。",
+        "measured_or_derived": [
+          "同一湖泊的配对检验。",
+          "同一湖泊的配对检验。"
+        ]
+      },
+      "key_findings": [
+        "经历 2022 年秋季极端天气后，十个西格陵兰湖泊的夏季 CO2 通量由吸收（−3.21 mmol/m²·天）转为释放（6.87 mmol/m²·天）。",
+        "在十个西格陵兰湖泊中，2023 年夏季光照透入深度比 2013—2019 年减少 49%，总磷增加 66%。"
+      ],
+      "limitations": [
+        "仅涵盖事件后的首个夏季。"
+      ],
+      "cite_for": [
+        "可引用于一季极端天气如何改变北极湖泊。"
+      ],
+      "do_not_overcite": [
+        "仅涵盖事件后的首个夏季。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "ff5e1e1e4c7a28a4"
+    },
+    "src:fl-wilkes-basin-ice-sheet-past-interglacials": {
+      "title": "晚更新世间冰期威尔克斯冰下盆地冰盖对南大洋变暖的响应",
+      "study_type": "冰芯结合模式研究",
+      "study_profile": {
+        "spatial_scope": "威尔克斯冰下盆地附近的 Talos Dome 冰芯。",
+        "temporal_scope": "过去 35 万年中的间冰期。",
+        "sample_design": "由冰中水同位素推断过去冰面高度，并用冰盖模式检验原因。",
+        "measured_or_derived": [
+          "冰芯中的水同位素。",
+          "冰盖模式试验。"
+        ]
+      },
+      "key_findings": [
+        "在两个过去的间冰期（MIS 5.5 与 9.3），Talos Dome 冰面下降约 100—300 米。",
+        "在冰盖模式中，浮冰底部融化仅增加 5% 就足以使威尔克斯冰下盆地的冰缘大幅后退。"
+      ],
+      "limitations": [
+        "高度变化取决于同位素换算为米的方法。"
+      ],
+      "cite_for": [
+        "可引用于东南极冰体在过去间冰期变薄。"
+      ],
+      "do_not_overcite": [
+        "高度变化取决于同位素换算为米的方法。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "62031726feac1a5c"
+    },
+    "src:fl-wilkes-basin-last-interglacial-ice-loss": {
+      "title": "末次间冰期威尔克斯冰下盆地多次失冰",
+      "study_type": "沉积岩芯重建",
+      "study_profile": {
+        "spatial_scope": "东南极威尔克斯地外海 3687 米水深处的岩芯。",
+        "temporal_scope": "末次间冰期，约 13 万—11.5 万年前。",
+        "sample_design": "利用海底泥中侵蚀岩屑与融水的化学指纹追踪内陆失冰。",
+        "measured_or_derived": [
+          "岩芯中的钕与铍同位素。",
+          "基于已有冰盖模式结果的估计。"
+        ]
+      },
+      "key_findings": [
+        "威尔克斯冰下盆地有两次较明显的失冰，分别在 12.9 万—12.6 万年前和 12.2 万—11.8 万年前，且后一次似乎更强。",
+        "威尔克斯冰下盆地后一次失冰可能相当于约 0.4—0.8 米海平面，仅占当时高海平面的一小部分。"
+      ],
+      "limitations": [
+        "仅一个岩芯站位；失冰量为间接估计。"
+      ],
+      "cite_for": [
+        "可引用于威尔克斯冰下盆地在末次间冰期的失冰。"
+      ],
+      "do_not_overcite": [
+        "仅一个岩芯站位；失冰量为间接估计。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "c9dd1f50d377c14c"
+    },
+    "src:fl-winter-water-thinning-antarctic-sea-ice-decline": {
+      "title": "冬季水变薄为风触发的南极海冰减少创造条件",
+      "study_type": "海洋观测分析",
+      "study_profile": {
+        "spatial_scope": "季节性海冰覆盖的南大洋。",
+        "temporal_scope": "2005—2021 年。",
+        "sample_design": "利用大量海洋剖面追踪冷的冬季水层及其下方的暖深层水。",
+        "measured_or_derived": [
+          "温盐剖面。",
+          "剖面结合风场数据。"
+        ]
+      },
+      "key_findings": [
+        "2005 至 2015 年间，冷的冬季水层每年变薄 1.7 米，厚度减少 20%，同时暖深层水上抬。",
+        "2015 年冬季，异常强风将暖深层水混合上来，提供了融化海冰的热量。"
+      ],
+      "limitations": [
+        "冰下冬季观测仍然稀少。"
+      ],
+      "cite_for": [
+        "可引用于 2015—2016 年南极海冰骤减之前的海洋变化。"
+      ],
+      "do_not_overcite": [
+        "冰下冬季观测仍然稀少。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "723270d8f6e02446"
+    },
+    "src:fl-yukon-delta-ocean-organic-carbon-model": {
+      "title": "有机碳在北极河流—三角洲—海洋连续体中的转化与输出",
+      "study_type": "近岸生物地球化学模式",
+      "study_profile": {
+        "spatial_scope": "育空河、其三角洲与白令海北部。",
+        "temporal_scope": "以河流和船舶数据检验的模式试验。",
+        "sample_design": "追踪河流碳经三角洲入海，并逐一关闭单个过程。",
+        "measured_or_derived": [
+          "降低沉降的模式试验。",
+          "去除各过程的试验。"
+        ]
+      },
+      "key_findings": [
+        "在育空河羽流模型中，沉降占河流与外侧羽流之间颗粒碳损失的 46%。",
+        "在育空河羽流中，微生物去除的溶解碳最多，光照使流出量减少 9.6%。"
+      ],
+      "limitations": [
+        "许多过程速率来自其他地区，可用于检验的船舶样品很少。"
+      ],
+      "cite_for": [
+        "可引用于河流碳在北极三角洲与外海之间的去向。"
+      ],
+      "do_not_overcite": [
+        "许多过程速率来自其他地区，可用于检验的船舶样品很少。"
+      ],
+      "curation_basis": "已核查方法、结果及指定原始证据。领域归属以实际采样和研究对象为准，不沿用检索词推断。",
+      "_source_hash": "630d5ba46bacdc5c"
     }
   },
   "claims": {
@@ -42948,6 +45692,1574 @@
       "locator": "结果: water column structure 与 productivity",
       "confidence_note": "仅为一个峡湾、少数季节；有入海冰川的峡湾表现不同。",
       "_source_hash": "968215e28dc2ed6a"
+    },
+    "claim:fl-alaska-permafrost-shallow-groundwater-young-local-water-dominates": {
+      "statement": "补给河流、泉水与河冰的水以来自当地雨雪的年轻水为主。",
+      "scope": "阿拉斯加北部的泉水、河流与河冰（涎流冰）。",
+      "evidence_basis": "水龄示踪剂与水化学。",
+      "locator": "结果: modern water dominates; 结论",
+      "confidence_note": "仅四处冰原和少量泉水。",
+      "_source_hash": "a8f847449fc09402"
+    },
+    "claim:fl-alaska-permafrost-shallow-groundwater-warm-years-feed-next-winters-ice": {
+      "statement": "阿拉斯加北部的河冰（涎流冰）在温暖年份之后往往更大；四处冰原中有两处关系显著。",
+      "scope": "阿拉斯加北部的泉水、河流与河冰（涎流冰）。",
+      "evidence_basis": "卫星冰面积与气温比较。",
+      "locator": "结果: variability in aufeis size",
+      "confidence_note": "仅四处冰原和少量泉水。",
+      "_source_hash": "ff18ced5e36b9eb8"
+    },
+    "claim:fl-amoc-weakening-reduces-arctic-warming-arctic-warms-more-slowly": {
+      "statement": "翻转环流减弱时，北极每十年升温 0.72 °C；保持稳定时为 0.85 °C。",
+      "scope": "北极与北大西洋。",
+      "evidence_basis": "成对的模式集合。",
+      "locator": "结果: AMOC impact on Arctic amplification",
+      "confidence_note": "单一气候模式和单一排放情景。",
+      "_source_hash": "0b750c0bc51f602d"
+    },
+    "claim:fl-amoc-weakening-reduces-arctic-warming-two-degrees-less-by-late-century": {
+      "statement": "翻转环流减弱使北极大部分地区在 2081—2100 年的升温少约 2 °C。",
+      "scope": "北极与北大西洋。",
+      "evidence_basis": "成对的模式集合。",
+      "locator": "结果: AMOC impact on Arctic amplification",
+      "confidence_note": "单一气候模式和单一排放情景。",
+      "_source_hash": "0655fbb448785490"
+    },
+    "claim:fl-antarctic-basal-thaw-mass-loss-sensitivity-two-east-antarctic-regions-lose-most": {
+      "statement": "恩德比—肯普地和乔治五世—阿黛利地最敏感，在最强融化试验中每年损失约 20 Gt。",
+      "scope": "整个南极冰盖的底部。",
+      "evidence_basis": "不同融化程度的试验。",
+      "locator": "结果: effect of basal thaw",
+      "confidence_note": "融化为一次性施加，因此反映敏感性而非预测。",
+      "_source_hash": "f6053363838271c7"
+    },
+    "claim:fl-antarctic-basal-thaw-mass-loss-sensitivity-amundsen-sea-barely-responds": {
+      "statement": "已在快速失冰的阿蒙森海湾对底部进一步融化反应很小。",
+      "scope": "整个南极冰盖的底部。",
+      "evidence_basis": "不同融化程度的试验。",
+      "locator": "结果: effect of basal thaw",
+      "confidence_note": "融化为一次性施加，因此反映敏感性而非预测。",
+      "_source_hash": "a5ea5717e572ef8b"
+    },
+    "claim:fl-antarctic-coastal-exposure-1979-2020-half-the-coast-open-in-february": {
+      "statement": "在 2 月下旬的年度峰值，约一半南极海岸（17,850 公里中的 8,950 ± 1,210 公里）前方没有海冰。",
+      "scope": "整个南极海岸。",
+      "evidence_basis": "逐日卫星海冰图。",
+      "locator": "结果: climatological patterns",
+      "confidence_note": "仅统计海冰是否存在，不反映厚度或海浪作用。",
+      "_source_hash": "bd456c26367f2ad5"
+    },
+    "claim:fl-antarctic-coastal-exposure-1979-2020-only-amundsen-bellingshausen-clearly-more-open": {
+      "statement": "只有阿蒙森—别林斯高晋海扇区的无冰南极海岸长度在全年大部分时间明显增加，峰值达每年 44 公里。",
+      "scope": "整个南极海岸。",
+      "evidence_basis": "逐日趋势。",
+      "locator": "结果: trends in coastal exposure",
+      "confidence_note": "仅统计海冰是否存在，不反映厚度或海浪作用。",
+      "_source_hash": "7374cf8df88ab0fa"
+    },
+    "claim:fl-antarctic-environmental-change-biological-responses-one-degree-doubled-growth": {
+      "statement": "在南极海底的加热板上，升温 1 °C 使生长速率加倍，但升温 2 °C 使一些物种达到或超过其耐受极限。",
+      "scope": "南极陆地与海底的生物。",
+      "evidence_basis": "已发表的海底增温实验。",
+      "locator": "Marine",
+      "confidence_note": "证据主要来自南极半岛和少数研究充分的地点。",
+      "_source_hash": "e43358d062f5f0be"
+    },
+    "claim:fl-antarctic-environmental-change-biological-responses-peninsula-warming-paused": {
+      "statement": "南极半岛的强烈增温自 2000 年前后暂停，但预计将恢复。",
+      "scope": "南极陆地与海底的生物。",
+      "evidence_basis": "已发表的气候记录与预估。",
+      "locator": "引言",
+      "confidence_note": "证据主要来自南极半岛和少数研究充分的地点。",
+      "_source_hash": "24a07a1c1668d111"
+    },
+    "claim:fl-antarctic-ice-discharge-variability-buttressing-amundsen-glaciers-gained-most": {
+      "statement": "思韦茨冰川的冰通量增加 21 ± 2%，派恩岛冰川 14 ± 2%，史密斯冰川 29 ± 6%。",
+      "scope": "东、西南极 148 个溢出冰川流域。",
+      "evidence_basis": "冰速与冰厚。",
+      "locator": "结果: spatial 与 temporal variability",
+      "confidence_note": "早期年份为长时段平均，且近岸冰厚了解不足。",
+      "_source_hash": "07bce454334cded2"
+    },
+    "claim:fl-antarctic-ice-discharge-variability-buttressing-cook-ninnis-mertz-steady": {
+      "statement": "东南极的三个大型冰川 Cook、Ninnis 和 Mertz 变化很小。",
+      "scope": "东、西南极 148 个溢出冰川流域。",
+      "evidence_basis": "冰速与冰厚。",
+      "locator": "结果: spatial 与 temporal variability",
+      "confidence_note": "早期年份为长时段平均，且近岸冰厚了解不足。",
+      "_source_hash": "de6f3fef2bf87bb6"
+    },
+    "claim:fl-antarctic-ice-loss-climate-model-uncertainty-cliff-collapse-changes-the-answer": {
+      "statement": "到 2100 年，计入冰崖崩塌时南极对海平面上升的中位贡献接近 0.3 米，不计入时为 0.02 米。",
+      "scope": "南极冰盖。",
+      "evidence_basis": "有、无冰崖崩塌的试验。",
+      "locator": "Projected changes in Antarctic climate and the AIS；Effect of MICI on projected ice loss",
+      "confidence_note": "高冰崖是否以此方式崩塌仍有争议。",
+      "_source_hash": "0fb96b158f6f914d"
+    },
+    "claim:fl-antarctic-ice-loss-climate-model-uncertainty-some-models-8-degrees-too-warm": {
+      "statement": "一些气候模式使冰架上空气温偏高多达 8 °C。",
+      "scope": "南极冰盖。",
+      "evidence_basis": "与现今气候比较。",
+      "locator": "Near-equilibrium AIS under raw CMIP6 climates",
+      "confidence_note": "高冰崖是否以此方式崩塌仍有争议。",
+      "_source_hash": "208925ec36add3fd"
+    },
+    "claim:fl-antarctic-polynya-daily-edges-dataset-174-polynyas-found": {
+      "statement": "数据集在环南极识别出 174 个冰间湖，为传统数量的三倍。",
+      "scope": "环南极海冰中的开阔水域（冰间湖）。",
+      "evidence_basis": "逐日卫星海冰图。",
+      "locator": "Overview of the polynyas in the DEEP-AA dataset",
+      "confidence_note": "小型冰间湖可能小于 6.25 公里网格而被漏掉。",
+      "_source_hash": "d124f327dc4e7721"
+    },
+    "claim:fl-antarctic-polynya-daily-edges-dataset-few-polynyas-hold-most-area": {
+      "statement": "约 80% 的沿岸冰间湖每年开放不足 120 天，而约 20% 频繁出现的冰间湖约占总面积的 80%。",
+      "scope": "环南极海冰中的开阔水域（冰间湖）。",
+      "evidence_basis": "逐日卫星海冰图。",
+      "locator": "Differences in seasonal cycles between frequent and infrequent polynyas",
+      "confidence_note": "小型冰间湖可能小于 6.25 公里网格而被漏掉。",
+      "_source_hash": "7f38a2db1cdfc59a"
+    },
+    "claim:fl-antarctic-polynya-trends-and-cycles-polynyas-grew-in-most-sectors": {
+      "statement": "44 年间，除阿蒙森与别林斯高晋扇区外，各扇区冰间湖面积均增加，主要因为沿岸冰间湖变大而非数量增多。",
+      "scope": "环南极海冰中的开阔水域（冰间湖）。",
+      "evidence_basis": "卫星海冰图。",
+      "locator": "结果 与 讨论",
+      "confidence_note": "卫星网格会漏掉小型开口，且与气候指数的联系属统计性质。",
+      "_source_hash": "3c6fbb1ec5e2990d"
+    },
+    "claim:fl-antarctic-polynya-trends-and-cycles-ross-sector-16-year-cycle": {
+      "statement": "罗斯扇区沿岸冰间湖呈约 16 年的周期。",
+      "scope": "环南极海冰中的开阔水域（冰间湖）。",
+      "evidence_basis": "卫星图时间序列分析。",
+      "locator": "结果 与 讨论",
+      "confidence_note": "卫星网格会漏掉小型开口，且与气候指数的联系属统计性质。",
+      "_source_hash": "b6eaad939221581c"
+    },
+    "claim:fl-antarctic-sea-ice-decadal-prediction-slow-cycle-in-ross-amundsen-ice": {
+      "statement": "罗斯—阿蒙森扇区海冰以 8—16 年周期波动，以 12—14 年最强，并与太平洋的缓慢周期同步。",
+      "scope": "罗斯—阿蒙森海扇区的海冰。",
+      "evidence_basis": "卫星海冰与海温分析。",
+      "locator": "Decadal oscillation in Antarctic sea ice",
+      "confidence_note": "40 年仅包含 12—14 年周期的寥寥数个循环。",
+      "_source_hash": "a56465eaa88690c1"
+    },
+    "claim:fl-antarctic-sea-ice-decadal-prediction-useful-forecasts-seven-years-ahead": {
+      "statement": "基于这一缓慢周期的统计模型可提前至多 7 年预测罗斯—阿蒙森扇区海冰。",
+      "scope": "罗斯—阿蒙森海扇区的海冰。",
+      "evidence_basis": "以历史数据检验的预测。",
+      "locator": "Antarctic sea ice prediction model",
+      "confidence_note": "40 年仅包含 12—14 年周期的寥寥数个循环。",
+      "_source_hash": "a017de3927fd7d09"
+    },
+    "claim:fl-antarctic-sea-ice-variability-human-influence-deep-mixing-leads-without-growing-forcing": {
+      "statement": "人为影响保持不变时，南大洋深对流在海冰波动中作用最大。",
+      "scope": "南极海冰的逐年波动。",
+      "evidence_basis": "长期气候模式试验。",
+      "locator": "讨论",
+      "confidence_note": "主要基于一个不解析小尺度海洋涡旋的模式。",
+      "_source_hash": "c0a71a99338b6ede"
+    },
+    "claim:fl-antarctic-sea-ice-variability-human-influence-winds-matter-more-as-forcing-grows": {
+      "statement": "随着人为影响增强，深对流减弱，南半球环状模（西风带模态）的作用增大。",
+      "scope": "南极海冰的逐年波动。",
+      "evidence_basis": "强迫增强的气候模式试验。",
+      "locator": "讨论",
+      "confidence_note": "主要基于一个不解析小尺度海洋涡旋的模式。",
+      "_source_hash": "ade689ec3f2584c4"
+    },
+    "claim:fl-antarctic-shelf-bathymetry-gravity-deeper-troughs-under-shelves": {
+      "statement": "重力数据显示，Abbot 冰架下有一条宽 100 公里、深 1500 米的海槽，Brunt 冰架下有两条深 1500 米的水道，比此前图件（IBCSO v2）深 300—400 米。",
+      "scope": "南极周边海底，包括漂浮冰架之下。",
+      "evidence_basis": "重力水深模型与 IBCSO v2 比较。",
+      "locator": "结果",
+      "confidence_note": "重力只能给出平滑图像，并依赖对下伏岩石的假设。",
+      "_source_hash": "783714ea236ad23e"
+    },
+    "claim:fl-antarctic-shelf-bathymetry-gravity-shallow-shelf-edge-shields-brunt": {
+      "statement": "在 Brunt–Stancomb 冰架，暖水位于约 800 米深处，低于 400—600 米深的陆架边缘，因而较难进入。",
+      "scope": "南极周边海底，包括漂浮冰架之下。",
+      "evidence_basis": "水深模型结合海洋数据。",
+      "locator": "讨论",
+      "confidence_note": "重力只能给出平滑图像，并依赖对下伏岩石的假设。",
+      "_source_hash": "28b030f40b34b670"
+    },
+    "claim:fl-antarctica-last-interglacial-sea-level-antarctic-peak-about-6-m": {
+      "statement": "南极对海平面的贡献峰值约为 5.7 米（68% 区间 3.6—8.7 米），很可能出现在 12.6 万年前之前。",
+      "scope": "以西北欧海平面数据反推南极冰盖。",
+      "evidence_basis": "以大量模式试验拟合海平面数据。",
+      "locator": "Antarctic contribution to LIG GMSL",
+      "confidence_note": "结果取决于古海岸线年代与假设的冰量历史。",
+      "_source_hash": "17a0e139efc14ccc"
+    },
+    "claim:fl-antarctica-last-interglacial-sea-level-west-antarctica-alone-unlikely": {
+      "statement": "仅由西南极提供这一水量的概率低于 12%。",
+      "scope": "以西北欧海平面数据反推南极冰盖。",
+      "evidence_basis": "与西南极冰量比较。",
+      "locator": "Antarctic contribution to LIG GMSL",
+      "confidence_note": "结果取决于古海岸线年代与假设的冰量历史。",
+      "_source_hash": "703938890915be7f"
+    },
+    "claim:fl-arctic-atmospheric-river-trends-ocean-cycles-atlantic-side-twice-as-fast": {
+      "statement": "1981—2021 年，北极大气河频率在大西洋一侧每十年增加 0.42%，太平洋一侧为 0.19%。",
+      "scope": "到达北极的大气河流。",
+      "evidence_basis": "ERA5 再分析；第二套数据一致。",
+      "locator": "结果: observed 与 simulated historical trends",
+      "confidence_note": "相对于所研究的海洋循环，四十年偏短。",
+      "_source_hash": "b2e4db10dbf42c10"
+    },
+    "claim:fl-arctic-atmospheric-river-trends-ocean-cycles-ocean-cycles-blur-projections": {
+      "statement": "去除两种缓慢的海洋循环后，北极大气河预估趋势的离散度缩小 24%。",
+      "scope": "到达北极的大气河流。",
+      "evidence_basis": "50 个成员的模式集合。",
+      "locator": "结果: constrained projection",
+      "confidence_note": "相对于所研究的海洋循环，四十年偏短。",
+      "_source_hash": "bb5863514efb4609"
+    },
+    "claim:fl-arctic-char-ringed-seal-diet-change-seals-feed-more-in-open-water": {
+      "statement": "在海水较冷、浮游植物较多的年份，环斑海豹更多在开阔水域摄食。",
+      "scope": "加拿大拉布拉多北部的北极红点鲑与环斑海豹。",
+      "evidence_basis": "碳同位素与卫星海洋数据比较。",
+      "locator": "Influence of environmental change",
+      "confidence_note": "统计联系较弱，且同位素无法指明猎物种类。",
+      "_source_hash": "fd0ff2c37de4091d"
+    },
+    "claim:fl-arctic-char-ringed-seal-diet-change-changes-tied-to-the-environment": {
+      "statement": "作者将两种动物的食性变化与海冰、海温和浮游植物生产力相联系。",
+      "scope": "加拿大拉布拉多北部的北极红点鲑与环斑海豹。",
+      "evidence_basis": "同位素趋势与卫星海洋数据比较。",
+      "locator": "讨论",
+      "confidence_note": "统计联系较弱，且同位素无法指明猎物种类。",
+      "_source_hash": "7bf56e64a5c46410"
+    },
+    "claim:fl-arctic-climate-trends-from-space-arctic-warmed-three-times-faster": {
+      "statement": "1981—2012 年，卫星显示 64°N 以北每十年升温约 0.6 °C，全球约为 0.2 °C。",
+      "scope": "64°N 以北的北极、其海冰及格陵兰冰盖。",
+      "evidence_basis": "已发表的卫星温度记录。",
+      "locator": "Surface temperature",
+      "confidence_note": "趋势止于 2012 年前后，此后已有更新。",
+      "_source_hash": "c5a15bc45a849413"
+    },
+    "claim:fl-arctic-climate-trends-from-space-older-ice-shrank-fastest": {
+      "statement": "年均海冰范围每十年减少 3.8%，而能度过夏季的多年冰每十年减少 11.5%。",
+      "scope": "64°N 以北的北极、其海冰及格陵兰冰盖。",
+      "evidence_basis": "已发表的卫星海冰记录。",
+      "locator": "Sea ice",
+      "confidence_note": "趋势止于 2012 年前后，此后已有更新。",
+      "_source_hash": "bd44c5b39640a44c"
+    },
+    "claim:fl-arctic-coastal-aquifers-carbon-nitrogen-large-fresh-groundwater-flow": {
+      "statement": "每公里海岸每天入海的淡地下水中位数，实测为 1700 立方米，模型为 2900 立方米，低纬度地区为 214 立方米。",
+      "scope": "阿拉斯加波弗特海岸的两处潟湖海滩。",
+      "evidence_basis": "野外数据与地下水模型。",
+      "locator": "Groundwater Fluxes；讨论与结论",
+      "confidence_note": "仅两个站点，且仅限夏季。",
+      "_source_hash": "0cf0a913f402c1d9"
+    },
+    "claim:fl-arctic-coastal-aquifers-carbon-nitrogen-carbon-and-nitrogen-carried": {
+      "statement": "在阿拉斯加两处站点，淡地下水每天每公里海岸入海的溶解有机碳中位数为 225 与 101 千克，溶解有机氮为 10 与 5 千克。",
+      "scope": "阿拉斯加波弗特海岸的两处潟湖海滩。",
+      "evidence_basis": "浓度结合模拟流量。",
+      "locator": "Estimation of Dissolved Carbon and Nitrogen Fluxes",
+      "confidence_note": "仅两个站点，且仅限夏季。",
+      "_source_hash": "4ad323ce7dda4e58"
+    },
+    "claim:fl-arctic-freshwater-amoc-status-prospects-ten-thousand-cubic-km-events": {
+      "statement": "北大西洋副极地海域在约 1965、1980 和 2010 年开始出现持续十年的淡化期，每次涉及约 10,000 立方公里淡水。",
+      "scope": "北冰洋与北大西洋副极地海域。",
+      "evidence_basis": "已发表的淡水估算。",
+      "locator": "结果: sub-polar North Atlantic freshwater",
+      "confidence_note": "作者强调北极在近期淡化中的作用仍不清楚。",
+      "_source_hash": "6c4bcbc98c475bfb"
+    },
+    "claim:fl-arctic-freshwater-amoc-status-prospects-more-arctic-water-in-2016": {
+      "statement": "在追踪流入北大西洋副极地东部水体的模式中，淡水年 2016 年来自北极的水比咸水年 2008 年多 27%。",
+      "scope": "北冰洋与北大西洋副极地海域。",
+      "evidence_basis": "海洋状态估计中的质点追踪。",
+      "locator": "结果: sub-polar North Atlantic freshwater",
+      "confidence_note": "作者强调北极在近期淡化中的作用仍不清楚。",
+      "_source_hash": "605fc71a1fc8dd78"
+    },
+    "claim:fl-arctic-ice-factories-rise-and-fall-kara-laptev-share-falls": {
+      "statement": "模式中喀拉海与拉普捷夫海的产冰量在 2020 年前后达峰，其占北极总量的份额由 20 世纪的 25% 降至 2080 年的 19%。",
+      "scope": "北极陆架冬季海冰生长，主要为喀拉海与拉普捷夫海。",
+      "evidence_basis": "同一气候模式（CESM-LE）的多次试验。",
+      "locator": "讨论",
+      "confidence_note": "仅一个模式；海冰生长观测为间接。",
+      "_source_hash": "dc8db550e7cadb88"
+    },
+    "claim:fl-arctic-ice-factories-rise-and-fall-production-first-rose": {
+      "statement": "喀拉海与拉普捷夫海的产冰量在约 1970 至 2010 年间先缓慢上升，因为较薄的冰生长更快。",
+      "scope": "北极陆架冬季海冰生长，主要为喀拉海与拉普捷夫海。",
+      "evidence_basis": "同一气候模式（CESM-LE）的多次试验。",
+      "locator": "Shrinking growth season, rising growth rate",
+      "confidence_note": "仅一个模式；海冰生长观测为间接。",
+      "_source_hash": "5a5607d74062d457"
+    },
+    "claim:fl-arctic-ice-loss-strong-el-nino-frequency-strong-el-nino-from-14-to-21-percent": {
+      "statement": "在北极季节性无冰时，强厄尔尼诺事件出现频率由 14% 升至 21%。",
+      "scope": "北极与热带太平洋。",
+      "evidence_basis": "耦合模式试验。",
+      "locator": "结果",
+      "confidence_note": "模式对此联系存在分歧；另有试验得到 ENSO 强度相反的变化。",
+      "_source_hash": "82b12436717718db"
+    },
+    "claim:fl-arctic-ice-loss-strong-el-nino-frequency-smaller-loss-no-clear-effect": {
+      "statement": "较小的北极海冰减少对强厄尔尼诺事件的发生频率没有显著影响。",
+      "scope": "北极与热带太平洋。",
+      "evidence_basis": "耦合模式试验。",
+      "locator": "结果",
+      "confidence_note": "模式对此联系存在分歧；另有试验得到 ENSO 强度相反的变化。",
+      "_source_hash": "ba0fd4ebd2309bc5"
+    },
+    "claim:fl-arctic-organic-aerosol-sources-natural-and-human-shares-equal": {
+      "statement": "全年平均，北极大气中的人为有机颗粒（115 ng/m³）与天然有机颗粒（140 ng/m³）丰度大致相当。",
+      "scope": "北极各地八个观测站。",
+      "evidence_basis": "滤膜样品的来源划分。",
+      "locator": "Implications of Arctic OA spatiotemporal variability",
+      "confidence_note": "站点少，且来源划分依赖统计方法。",
+      "_source_hash": "96c4cc7d13704aa4"
+    },
+    "claim:fl-arctic-organic-aerosol-sources-plant-vapours-lead-in-the-taiga-belt": {
+      "statement": "夏季，由植物挥发物形成的颗粒在 Pallas 和 Tiksi 占有机气溶胶的 40%，在 Utqiaġvik 和 Zeppelin 占 20%，其他站点约 9%。",
+      "scope": "北极各地八个观测站。",
+      "evidence_basis": "滤膜样品的来源划分。",
+      "locator": "Natural-dominated OA factors",
+      "confidence_note": "站点少，且来源划分依赖统计方法。",
+      "_source_hash": "12253420d786f6dc"
+    },
+    "claim:fl-arctic-rivers-aquatic-biomass-particulate-carbon-half-is-water-grown": {
+      "statement": "水中自生物质约占六条北极河流每年输出的 4391 Gg 颗粒有机碳的 51%（39%—60%）。",
+      "scope": "鄂毕河、叶尼塞河、勒拿河、科雷马河、育空河与马更些河。",
+      "evidence_basis": "同位素混合模型。",
+      "locator": "结果: POC fluxes from each source",
+      "confidence_note": "各来源的数值有重叠，因此份额范围较宽。",
+      "_source_hash": "2262ec4c3cbed271"
+    },
+    "claim:fl-arctic-rivers-aquatic-biomass-particulate-carbon-old-rock-carbon-nine-percent": {
+      "statement": "在同样六条河流中，来自古老岩石的碳占颗粒有机碳的 9%，主要源于马更些河；浅层土壤占 8%。",
+      "scope": "鄂毕河、叶尼塞河、勒拿河、科雷马河、育空河与马更些河。",
+      "evidence_basis": "同位素混合模型。",
+      "locator": "结果: POC fluxes from each source",
+      "confidence_note": "各来源的数值有重叠，因此份额范围较宽。",
+      "_source_hash": "d2df8f4a4126f60e"
+    },
+    "claim:fl-arctic-sea-ice-air-interactions-weaken-enso-el-nino-12-to-17-percent-weaker": {
+      "statement": "在北极海冰—大气相互作用下，中太平洋的厄尔尼诺与拉尼娜信号减弱 12%—17%。",
+      "scope": "北极与热带太平洋。",
+      "evidence_basis": "耦合与固定海冰试验。",
+      "locator": "结果: weakened ENSO amplitude",
+      "confidence_note": "单一模式，且为工业化前条件。",
+      "_source_hash": "b4a382fc5e98cb24"
+    },
+    "claim:fl-arctic-sea-ice-air-interactions-weaken-enso-events-grow-more-slowly": {
+      "statement": "在北极海冰—大气相互作用下，厄尔尼诺与拉尼娜事件 6—9 月的增长速率约降低 8.5%。",
+      "scope": "北极与热带太平洋。",
+      "evidence_basis": "试验的增长率分析。",
+      "locator": "结果: weakened ENSO amplitude",
+      "confidence_note": "单一模式，且为工业化前条件。",
+      "_source_hash": "9f6576e419e87754"
+    },
+    "claim:fl-arctic-solar-absorption-trends-absorbed-sunlight-is-rising": {
+      "statement": "21 年数据已足以表明北极吸收的日照增多，且海洋趋势大于陆地。",
+      "scope": "60°N 以北的陆地与海洋。",
+      "evidence_basis": "CERES 卫星辐射记录。",
+      "locator": "结果; 讨论 与 结论",
+      "confidence_note": "21 年对于气候趋势而言偏短。",
+      "_source_hash": "e332486797a65283"
+    },
+    "claim:fl-arctic-solar-absorption-trends-clouds-delay-detection": {
+      "statement": "在海洋上，云使检出吸收日照上升所需时间由 11 ± 3 年延长至 16 ± 4 年。",
+      "scope": "60°N 以北的陆地与海洋。",
+      "evidence_basis": "有云与无云趋势比较。",
+      "locator": "结果",
+      "confidence_note": "21 年对于气候趋势而言偏短。",
+      "_source_hash": "2ffb1c0fb9b4c523"
+    },
+    "claim:fl-arctic-summer-mercury-reemission-isotopes-isotopes-point-to-snow": {
+      "statement": "北极大气汞的同位素信号由 6 月峰值降至 7—8 月低值，与春季沉降于雪中的汞再次释放的预期一致。",
+      "scope": "加拿大 Alert、格陵兰 Villum 与斯瓦尔巴 Zeppelin 的大气。",
+      "evidence_basis": "汞同位素的季节变化。",
+      "locator": "结果: Arctic Δ199Hg variability",
+      "confidence_note": "仅三个站点，且部分来源的同位素特征重叠。",
+      "_source_hash": "65408e15a49bf99f"
+    },
+    "claim:fl-arctic-summer-mercury-reemission-isotopes-no-sign-of-river-mercury": {
+      "statement": "北极大气汞同位素未显示夏季峰值来自河流输送的陆地汞。",
+      "scope": "加拿大 Alert、格陵兰 Villum 与斯瓦尔巴 Zeppelin 的大气。",
+      "evidence_basis": "大气与河水同位素比较。",
+      "locator": "结果: cause of the summertime Hg0 maximum",
+      "confidence_note": "仅三个站点，且部分来源的同位素特征重叠。",
+      "_source_hash": "1fdfeb6df54336db"
+    },
+    "claim:fl-arctic-trail-access-projected-decrease-fewer-days-on-ice-trails": {
+      "statement": "在加拿大北部，到本世纪末冰上路径适宜出行的天数由目前每年约 146 天降至中等排放下的 105 天或极高排放下的 61 天。",
+      "scope": "加拿大北部因纽特社区使用的路径。",
+      "evidence_basis": "由气候预估驱动的路径模型。",
+      "locator": "Trends by trail type",
+      "confidence_note": "模型仅使用几类固定的路径使用者，简化了人们的实际出行方式。",
+      "_source_hash": "83aa5a7ada595643"
+    },
+    "claim:fl-arctic-trail-access-projected-decrease-more-days-on-the-water": {
+      "statement": "在加拿大北部，水上路径适宜出行的天数由每年约 86 天升至中等排放下的 117 天或极高排放下的 148 天。",
+      "scope": "加拿大北部因纽特社区使用的路径。",
+      "evidence_basis": "由气候预估驱动的路径模型。",
+      "locator": "Trends by trail type",
+      "confidence_note": "模型仅使用几类固定的路径使用者，简化了人们的实际出行方式。",
+      "_source_hash": "82a4cc07a8107ca7"
+    },
+    "claim:fl-barents-kara-ice-variability-enso-yearly-swings-grew": {
+      "statement": "巴伦支海与喀拉海冬季海冰在 1990—2019 年的逐年波动远大于 1950—1989 年：滤波记录的标准差由 0.58 升至 1.51。",
+      "scope": "巴伦支海与喀拉海的冬季海冰。",
+      "evidence_basis": "滤波后的海冰记录。",
+      "locator": "结果: increased interannual variability",
+      "confidence_note": "卫星时代之前的海冰数据较弱，且部分联系连作者也尚不清楚。",
+      "_source_hash": "c86f429578ad02ed"
+    },
+    "claim:fl-barents-kara-ice-variability-enso-el-nino-link": {
+      "statement": "厄尔尼诺波动从 1950—1989 年到 1990—2019 年增强约 20%，作者认为其通过大西洋与巴伦支—喀拉海海冰波动增大相联系。",
+      "scope": "巴伦支海与喀拉海的冬季海冰。",
+      "evidence_basis": "气候记录的超前—滞后分析。",
+      "locator": "结果: increased interannual variability; ENSO as a driver",
+      "confidence_note": "卫星时代之前的海冰数据较弱，且部分联系连作者也尚不清楚。",
+      "_source_hash": "92c112a33c789849"
+    },
+    "claim:fl-barents-sea-methane-and-oil-leakage-thousands-of-bubble-streams": {
+      "statement": "在约 660 平方公里的测绘海底范围内，回声测深仪发现 Sentralbanken 高地有 4137 处气泡流。",
+      "scope": "巴伦支海北部的 Sentralbanken 高地及邻近区域。",
+      "evidence_basis": "多波束测深调查。",
+      "locator": "Oil 与 gas in seawater",
+      "confidence_note": "调查只覆盖海底的窄条带。",
+      "_source_hash": "1bd4ac567382b502"
+    },
+    "claim:fl-barents-sea-methane-and-oil-leakage-erosion-opened-the-reservoirs": {
+      "statement": "作者将泄漏与油气储层上方岩层的抬升和冰川侵蚀相联系；卫星影像也显示海面存在持续的油膜。",
+      "scope": "巴伦支海北部的 Sentralbanken 高地及邻近区域。",
+      "evidence_basis": "地震资料与海底图。",
+      "locator": "引言; Geological control",
+      "confidence_note": "调查只覆盖海底的窄条带。",
+      "_source_hash": "2febf91146d0d0e8"
+    },
+    "claim:fl-beaufort-seafloor-permafrost-changes-large-hollows-within-years": {
+      "statement": "波弗特海陆架边缘的重复测量之间形成了陡壁凹坑，最大者深达 29 米、长 225 米、宽 95 米。",
+      "scope": "加拿大波弗特海陆架边缘。",
+      "evidence_basis": "重复海底图的差异。",
+      "locator": "Rapid changes in seafloor morphology",
+      "confidence_note": "四次重复测绘的区域仅 4.8 平方公里。",
+      "_source_hash": "dc37996b0ff4031c"
+    },
+    "claim:fl-beaufort-seafloor-permafrost-changes-groundwater-warms-buried-ice": {
+      "statement": "作者认为，在陆架边缘上升的地下水融化了埋藏的冻土冰，从而留下凹坑。",
+      "scope": "加拿大波弗特海陆架边缘。",
+      "evidence_basis": "海底图、岩芯与温度记录。",
+      "locator": "讨论",
+      "confidence_note": "四次重复测绘的区域仅 4.8 平方公里。",
+      "_source_hash": "490c99fad04832a6"
+    },
+    "claim:fl-bowhead-migration-sea-ice-bering-strait-less-ice-later-south-earlier-north": {
+      "statement": "楚科奇海冰较少时，弓头鲸在秋季更晚南下、春季更早北上；各年日期相差约三周。",
+      "scope": "穿越白令海峡的弓头鲸。",
+      "evidence_basis": "鲸鸣与卫星海冰面积比较。",
+      "locator": "Migration timing 与 sea ice",
+      "confidence_note": "仅一个录音站位；不发声的鲸未被计入。",
+      "_source_hash": "21d7287e1d4f314f"
+    },
+    "claim:fl-bowhead-migration-sea-ice-bering-strait-winter-gap-shortened": {
+      "statement": "2011 至 2021 年间，白令海峡冬季少有或没有弓头鲸鸣叫的间隔缩短。",
+      "scope": "穿越白令海峡的弓头鲸。",
+      "evidence_basis": "两次通过之间鲸鸣稀少或缺失的天数。",
+      "locator": "Temporal trends",
+      "confidence_note": "仅一个录音站位；不发声的鲸未被计入。",
+      "_source_hash": "c52b2efe574fa253"
+    },
+    "claim:fl-cadman-glacier-ocean-driven-speed-up-sudden-speed-up-and-collapse": {
+      "statement": "自 2018 年 11 月起，Cadman 冰川接地冰加速 44%（每年 0.96 公里），前方冰架至 2021 年 3 月完全崩解。",
+      "scope": "南极半岛西部 Cadman 冰川。",
+      "evidence_basis": "卫星冰速与影像。",
+      "locator": "讨论; Change in calving front position",
+      "confidence_note": "仅一条冰川；海温来自经邻近陆架船测数据检验的再分析资料。",
+      "_source_hash": "96207e3ba4e45346"
+    },
+    "claim:fl-cadman-glacier-ocean-driven-speed-up-warm-water-at-depth": {
+      "statement": "作者将 Cadman 冰川的变化归因于深层暖水，2016—2021 年较常年高出达 2 °C；浅海槛之后的邻近冰川受影响较小。",
+      "scope": "南极半岛西部 Cadman 冰川。",
+      "evidence_basis": "冰川变化与海温比较。",
+      "locator": "Ocean Temperature; 讨论",
+      "confidence_note": "仅一条冰川；海温来自经邻近陆架船测数据检验的再分析资料。",
+      "_source_hash": "005eea26b6968502"
+    },
+    "claim:fl-canadian-arctic-deglacial-petrogenic-carbon-carbon-burial-six-times-faster": {
+      "statement": "冰消期加拿大波弗特海陆坡有机碳的堆积速率约为晚全新世的六倍。",
+      "scope": "加拿大波弗特海陆坡 ARA04C/37 岩芯。",
+      "evidence_basis": "岩芯堆积速率。",
+      "locator": "讨论",
+      "confidence_note": "全球估算将一个河流系统的速率外推到大范围。",
+      "_source_hash": "32849e4a557ffe9c"
+    },
+    "claim:fl-canadian-arctic-deglacial-petrogenic-carbon-adds-about-8-ppm-co2": {
+      "statement": "在模型中，岩石碳与冻土碳共同使大气 CO2 升高 8 ppm，约为重建变化的 10%。",
+      "scope": "加拿大波弗特海陆坡 ARA04C/37 岩芯。",
+      "evidence_basis": "碳循环模型。",
+      "locator": "讨论",
+      "confidence_note": "全球估算将一个河流系统的速率外推到大范围。",
+      "_source_hash": "e3cc2ec976da5581"
+    },
+    "claim:fl-central-arctic-aerosol-warm-air-intrusion-fine-particle-mass-jumped": {
+      "statement": "2020 年 4 月暖空气入侵期间，北极中部细颗粒物质量在两个峰值分别增至 4 倍和 6 倍。",
+      "scope": "北极中部浮冰上空的空气。",
+      "evidence_basis": "漂流船上的颗粒物测量。",
+      "locator": "Aerosol size distribution, number and mass concentrations",
+      "confidence_note": "仅为单一漂流站点的一次事件。",
+      "_source_hash": "81a55159ff3e9b3b"
+    },
+    "claim:fl-central-arctic-aerosol-warm-air-intrusion-cloud-seeds-four-times-median": {
+      "statement": "事件期间，能形成云滴的颗粒物中位数为每立方厘米 371 个，是 MOSAiC 全部日期中位数（88 个）的 4.2 倍。",
+      "scope": "北极中部浮冰上空的空气。",
+      "evidence_basis": "云凝结核计数。",
+      "locator": "Impact of the warm air mass intrusion event on clouds",
+      "confidence_note": "仅为单一漂流站点的一次事件。",
+      "_source_hash": "1ac981d1e84450cb"
+    },
+    "claim:fl-central-arctic-ice-nucleating-particles-annual-cycle-summer-particles-from-nearby-water": {
+      "statement": "夏季，北极中部上空的成冰颗粒可能来自浮冰区内或附近开阔水中的生物活动，而非更南的无冰海洋。",
+      "scope": "北冰洋中部漂流海冰上方的大气。",
+      "evidence_basis": "颗粒计数结合气流路径与海冰图。",
+      "locator": "结果: annual cycle",
+      "confidence_note": "仅一年、一条漂流轨迹，来源由气流路径推断。",
+      "_source_hash": "7b8bcea254a7d19b"
+    },
+    "claim:fl-central-arctic-ice-nucleating-particles-annual-cycle-winter-particles-from-far-away": {
+      "statement": "冬季表面冻结，北极中部上空的成冰颗粒最可能来自远处。",
+      "scope": "北冰洋中部漂流海冰上方的大气。",
+      "evidence_basis": "颗粒计数结合气象记录。",
+      "locator": "结果: implications for central Arctic clouds",
+      "confidence_note": "仅一年、一条漂流轨迹，来源由气流路径推断。",
+      "_source_hash": "8ad3dd92bf46a523"
+    },
+    "claim:fl-dotson-ice-shelf-seasonal-circulation-summer-heat-three-times-winter": {
+      "statement": "输向多森冰架的热量为每米前缘 51—182 MW，夏季为冬季的三倍以上。",
+      "scope": "阿蒙森海多森冰架前缘。",
+      "evidence_basis": "锚系海流与温度。",
+      "locator": "Relation between heat transport and meltwater flux",
+      "confidence_note": "仅一处冰架两年数据。",
+      "_source_hash": "2b2f484f651e5256"
+    },
+    "claim:fl-dotson-ice-shelf-seasonal-circulation-meltwater-peaks-two-months-later": {
+      "statement": "多森冰架西侧流出的融水在秋季达峰，比东侧暖水流入峰值晚约两个月。",
+      "scope": "阿蒙森海多森冰架前缘。",
+      "evidence_basis": "锚系融水含量与海流。",
+      "locator": "讨论",
+      "confidence_note": "仅一处冰架两年数据。",
+      "_source_hash": "5d01b734be8a1cda"
+    },
+    "claim:fl-east-antarctica-ancient-river-landscape-three-blocks-of-river-valleys": {
+      "statement": "三块被谷地切割的高地可能曾是同一片面积超过 3.2 万平方公里的地表。",
+      "scope": "东南极登曼冰川与托滕冰川内陆的 Highland A。",
+      "evidence_basis": "雷达剖面与冰面卫星影像。",
+      "locator": "结果",
+      "confidence_note": "年代由气候历史推断，并非直接测定。",
+      "_source_hash": "599463a91e685cb7"
+    },
+    "claim:fl-east-antarctica-ancient-river-landscape-older-than-14-million-years": {
+      "statement": "该地表最后一次被切割在约 1400 万年前之前，可能恰在 3400 万年前大规模冰盖首次形成之前。",
+      "scope": "东南极登曼冰川与托滕冰川内陆的 Highland A。",
+      "evidence_basis": "地貌形态与南极气候历史比较。",
+      "locator": "讨论",
+      "confidence_note": "年代由气候历史推断，并非直接测定。",
+      "_source_hash": "88a5fb7d5225cc5a"
+    },
+    "claim:fl-east-antarctica-warm-water-mass-loss-cool-sea-means-gain": {
+      "statement": "若陆架水保持偏冷，东南极冰盖在 200 年内增冰，中等排放下使海平面下降 33 毫米，极高排放下下降 74 毫米。",
+      "scope": "东南极冰盖。",
+      "evidence_basis": "相对于现今参照试验的模式试验。",
+      "locator": "结果",
+      "confidence_note": "海洋变化由人为设定，而非预测所得。",
+      "_source_hash": "cd4f79286c01708d"
+    },
+    "claim:fl-east-antarctica-warm-water-mass-loss-warm-water-means-loss": {
+      "statement": "若暖深层水占据陆架，东南极冰盖转为失冰，中等排放下使海平面上升 48 毫米，极高排放下因降雪增加抵消更多损失而上升 4 毫米。",
+      "scope": "东南极冰盖。",
+      "evidence_basis": "相对于现今参照试验的模式试验。",
+      "locator": "结果；讨论",
+      "confidence_note": "海洋变化由人为设定，而非预测所得。",
+      "_source_hash": "c3361f3dd220f79d"
+    },
+    "claim:fl-eurasian-arctic-nutrient-pathways-nitrate-in-top-100-m-falling": {
+      "statement": "1994—2019 年，巴伦支海与弗拉姆海峡东部夏季上层 100 米硝酸盐每年下降 0.090 ± 0.017 µM。",
+      "scope": "巴伦支海、弗拉姆海峡与西伯利亚河水。",
+      "evidence_basis": "合并记录的线性趋势。",
+      "locator": "结果: seasonal 与 decadal variability",
+      "confidence_note": "各记录的季节和方法不同，原因仅为推测。",
+      "_source_hash": "1fa25fdf141a67fb"
+    },
+    "claim:fl-eurasian-arctic-nutrient-pathways-seafloor-supply-similar": {
+      "statement": "欧亚北极大西洋水与北极水影响站点之间的海底营养盐释放没有明显差异。",
+      "scope": "巴伦支海、弗拉姆海峡与西伯利亚河水。",
+      "evidence_basis": "孔隙水通量。",
+      "locator": "讨论: benthic–pelagic coupling",
+      "confidence_note": "各记录的季节和方法不同，原因仅为推测。",
+      "_source_hash": "b0ff5f2d7690ded0"
+    },
+    "claim:fl-expert-judgement-sea-level-uncertainty-two-processes-dominate": {
+      "statement": "专家认为，西南极冰流加速与格陵兰融水径流是未来海平面最大的不确定性来源。",
+      "scope": "格陵兰与南极冰盖。",
+      "evidence_basis": "加权专家判断。",
+      "locator": "结果",
+      "confidence_note": "这些是判断，而非测量或模式输出。",
+      "_source_hash": "b9f5874be862e40d"
+    },
+    "claim:fl-expert-judgement-sea-level-uncertainty-wide-ranges-for-2100": {
+      "statement": "高升温情景下至 2100 年，西南极冰流的中位数为 15 厘米（5%—95% 范围 0.1—91 厘米），格陵兰径流为 11 厘米（0.2—74 厘米）。",
+      "scope": "格陵兰与南极冰盖。",
+      "evidence_basis": "加权专家判断。",
+      "locator": "结果",
+      "confidence_note": "这些是判断，而非测量或模式输出。",
+      "_source_hash": "9140d02ac0e879fe"
+    },
+    "claim:fl-fur-seal-population-history-krill-sealing-caused-a-crash": {
+      "statement": "南乔治亚南极海狗的遗传学有效种群由捕猎前的约 12500 降至最低时的约 530。",
+      "scope": "南乔治亚伯德岛的南极海狗。",
+      "evidence_basis": "以 DNA 数据拟合的种群模型。",
+      "locator": "结果",
+      "confidence_note": "遗传学数量远低于实际头数，且可能存在其他原因。",
+      "_source_hash": "c4bc8608574d48bc"
+    },
+    "claim:fl-fur-seal-population-history-krill-rebound-doubled-the-original": {
+      "statement": "捕猎停止后，有效种群增至约 29300，约为此前的两倍，符合捕鲸后留给海狗的磷虾增多的假说。",
+      "scope": "南乔治亚伯德岛的南极海狗。",
+      "evidence_basis": "以 DNA 数据拟合的种群模型。",
+      "locator": "结果; 讨论",
+      "confidence_note": "遗传学数量远低于实际头数，且可能存在其他原因。",
+      "_source_hash": "36cb02547a9aa61e"
+    },
+    "claim:fl-greenland-basal-melt-from-surface-water-melt-far-higher-in-summer": {
+      "statement": "在格陵兰一条大型溢出冰川下，底部融化夏季平均每天 20 ± 2.5 毫米，冬季 9.8 ± 0.9 毫米，峰值达 57 ± 10 毫米。",
+      "scope": "西格陵兰一条大型溢出冰川，内陆 30 公里处、约 600 米厚冰下。",
+      "evidence_basis": "重复雷达测量。",
+      "locator": "结果",
+      "confidence_note": "仅一个站位四个月的数据，可能不具代表性。",
+      "_source_hash": "561e8e040532e16e"
+    },
+    "claim:fl-greenland-basal-melt-from-surface-water-surface-water-brings-the-heat": {
+      "statement": "作者认为，使冰体底部融化的热量来自排入冰床的地表融水。",
+      "scope": "西格陵兰一条大型溢出冰川，内陆 30 公里处、约 600 米厚冰下。",
+      "evidence_basis": "融化速率与可能热源比较。",
+      "locator": "讨论",
+      "confidence_note": "仅一个站位四个月的数据，可能不具代表性。",
+      "_source_hash": "9fad1f113b5e500f"
+    },
+    "claim:fl-greenland-clouds-darkening-ice-melt-cloud-effects-now-cancel-out": {
+      "statement": "2003—2020 年，夏季云的增温与遮蔽作用在格陵兰消融区大致相互抵消。",
+      "scope": "格陵兰冰盖上空的夏季云。",
+      "evidence_basis": "基于卫星的辐射图。",
+      "locator": "Cloud radiative effects in a warmer climate",
+      "confidence_note": "未来云量本身也不确定。",
+      "_source_hash": "2908664187c486d9"
+    },
+    "claim:fl-greenland-clouds-darkening-ice-melt-shading-matters-more-later": {
+      "statement": "极高排放下到 2100 年，云量每变化 1%，吸收的日照变化 1.94 W/m²，而云向下的热辐射变化为 1.55 W/m²。",
+      "scope": "格陵兰冰盖上空的夏季云。",
+      "evidence_basis": "卫星结果结合 CMIP6 预估。",
+      "locator": "Cloud radiative effects in a warmer climate",
+      "confidence_note": "未来云量本身也不确定。",
+      "_source_hash": "1c15d5902a874f31"
+    },
+    "claim:fl-greenland-glacial-dust-sources-source-still-open": {
+      "statement": "结果不支持此前关于格陵兰冰期粉尘来自特定明确源区的说法；三种相互竞争的解释仍然可能。",
+      "scope": "NGRIP 冰芯中的粉尘，以及 GISP2 与 GRIP 冰芯中的黏土。",
+      "evidence_basis": "粉尘化学与可能源区对比。",
+      "locator": "讨论",
+      "confidence_note": "样品只覆盖冰期中的一小段时间。",
+      "_source_hash": "1a22bd3d939a01eb"
+    },
+    "claim:fl-greenland-glacial-dust-sources-mostly-illite-clay": {
+      "statement": "格陵兰冰期粉尘中的黏土以伊利石为主（54 ± 6%），并含绿泥石（27 ± 3%）和高岭石（17 ± 5%）。",
+      "scope": "NGRIP 冰芯中的粉尘，以及 GISP2 与 GRIP 冰芯中的黏土。",
+      "evidence_basis": "黏土矿物测量。",
+      "locator": "结果: clay mineralogy",
+      "confidence_note": "样品只覆盖冰期中的一小段时间。",
+      "_source_hash": "b4f711c3ac326679"
+    },
+    "claim:fl-greenland-outlet-glaciers-temperate-ice-motion-varies-within-a-kilometre": {
+      "statement": "格陵兰两条溢出冰川的冰体滑动与内部变形在不足一公里的距离上差异很大。",
+      "scope": "西格陵兰 Sermeq Kujalleq（Store 冰川）与 Isunnguata Sermia 的三个小区域。",
+      "evidence_basis": "三维冰流模拟。",
+      "locator": "讨论",
+      "confidence_note": "冰床形态部分为统计生成，因为尚无足够精细的测量。",
+      "_source_hash": "dd9799a8bc142857"
+    },
+    "claim:fl-greenland-outlet-glaciers-temperate-ice-warm-ice-fills-hollows": {
+      "statement": "在冰床凹处形成厚达 90 米以上、处于融点的冰层，滑动减至每年 15 米以下，而表面仍以每年约 500 米运动。",
+      "scope": "西格陵兰 Sermeq Kujalleq（Store 冰川）与 Isunnguata Sermia 的三个小区域。",
+      "evidence_basis": "西格陵兰钻孔周边的模拟。",
+      "locator": "结果: ice motion through a topographic saddle",
+      "confidence_note": "冰床形态部分为统计生成，因为尚无足够精细的测量。",
+      "_source_hash": "53d4e9041648fc75"
+    },
+    "claim:fl-greenland-summer-circulation-snow-cover-wavier-flow-with-greenland-highs": {
+      "statement": "北大西洋夏季气流越弯曲，格陵兰上空高压越强（r = 0.77）。",
+      "scope": "格陵兰与北大西洋的夏季天气型。",
+      "evidence_basis": "两种环流指数的相关。",
+      "locator": "结果: summer sinuosity over the North Atlantic",
+      "confidence_note": "模式试验为初步结果，土壤水分的联系在统计上并不稳固。",
+      "_source_hash": "6a81d05f6997e591"
+    },
+    "claim:fl-greenland-summer-circulation-snow-cover-low-spring-snow-favours-highs": {
+      "statement": "观测和模式均将北美春季少雪与格陵兰夏季更多高压相联系。",
+      "scope": "格陵兰与北大西洋的夏季天气型。",
+      "evidence_basis": "回归分析与理想化模式试验。",
+      "locator": "结果: preliminary GCM results",
+      "confidence_note": "模式试验为初步结果，土壤水分的联系在统计上并不稳固。",
+      "_source_hash": "dbab8bd7ffdd608c"
+    },
+    "claim:fl-grounding-line-stability-no-general-rule-feedbacks-break-simple-rules": {
+      "statement": "一旦降雪或融化取决于冰面高度，判断冰体起浮线是否稳定的常用规则通常不再成立。",
+      "scope": "边缘坐落于海平面以下基岩上的冰盖。",
+      "evidence_basis": "数学分析。",
+      "locator": "The effect of a feedback on stability of marine ice sheets；讨论",
+      "confidence_note": "针对简化冰盖，而非特定冰川。",
+      "_source_hash": "2ae94978a430a9cb"
+    },
+    "claim:fl-grounding-line-stability-no-general-rule-steady-shape-not-enough": {
+      "statement": "仅凭冰盖的稳态形状无法得出普适的稳定性规则。",
+      "scope": "边缘坐落于海平面以下基岩上的冰盖。",
+      "evidence_basis": "数学分析。",
+      "locator": "The effect of a feedback on stability of marine ice sheets；讨论",
+      "confidence_note": "针对简化冰盖，而非特定冰川。",
+      "_source_hash": "b3d22a1539c1a473"
+    },
+    "claim:fl-helheim-glacier-speed-runoff-front-meltwater-leads-through-the-seasons": {
+      "statement": "在季节尺度上，赫尔海姆冰川流速与融水径流的关系比与前缘位置更密切。",
+      "scope": "格陵兰东南部赫尔海姆冰川。",
+      "evidence_basis": "2009—2017 年滞后相关分析。",
+      "locator": "讨论",
+      "confidence_note": "仅一条冰川的相关分析；原因为推断。",
+      "_source_hash": "cc2a96457eb90038"
+    },
+    "claim:fl-helheim-glacier-speed-runoff-front-front-position-leads-over-years": {
+      "statement": "在多年尺度上，赫尔海姆冰川流速与前缘位置的关系比与径流更密切。",
+      "scope": "格陵兰东南部赫尔海姆冰川。",
+      "evidence_basis": "2009—2017 年滞后相关分析。",
+      "locator": "讨论",
+      "confidence_note": "仅一条冰川的相关分析；原因为推断。",
+      "_source_hash": "af87b77d2e760d94"
+    },
+    "claim:fl-holocene-thinning-central-greenland-ice-stream-started-the-thinning": {
+      "statement": "NGRIP 站点约 200 米的变薄始于格陵兰东北冰流形成之时。",
+      "scope": "格陵兰中北部与东北部，包括 NGRIP 冰芯站点。",
+      "evidence_basis": "与冰芯及野外数据匹配的模拟。",
+      "locator": "引言; Influence of ice stream dynamics",
+      "confidence_note": "仅一个冰盖模式，且冰流区域为预先设定。",
+      "_source_hash": "375a4f10480e957d"
+    },
+    "claim:fl-holocene-thinning-central-greenland-coastal-retreat-spread-inland": {
+      "statement": "随着东北部冰缘在 11700—10200 年前由外海岸退至内海岸，其影响向内陆扩展，格陵兰中部变薄加剧。",
+      "scope": "格陵兰中北部与东北部，包括 NGRIP 冰芯站点。",
+      "evidence_basis": "与冰芯及野外数据匹配的模拟。",
+      "locator": "The Northeast Greenland Holocene retreat",
+      "confidence_note": "仅一个冰盖模式，且冰流区域为预先设定。",
+      "_source_hash": "cc244f81fa520fb1"
+    },
+    "claim:fl-ice-sheet-freshwater-competing-feedbacks-moderate-warming-doubles-loss": {
+      "statement": "在中等变暖下，融水加快失冰，使南极到 2500 年对海平面的贡献加倍。",
+      "scope": "南极冰盖及其周围的海洋与大气。",
+      "evidence_basis": "有、无融水联系的试验。",
+      "locator": "Competition between positive and negative feedbacks in Antarctica",
+      "confidence_note": "仅一套模式系统，海洋分辨率较粗。",
+      "_source_hash": "c79c13820dacc646"
+    },
+    "claim:fl-ice-sheet-freshwater-competing-feedbacks-strong-warming-slows-later-loss": {
+      "statement": "在极强变暖下，融水在 2100 年前加快失冰，此后则减缓：23 世纪中叶西南极的贡献约减少 30%。",
+      "scope": "南极冰盖及其周围的海洋与大气。",
+      "evidence_basis": "有、无融水联系的试验。",
+      "locator": "Competition between positive and negative feedbacks in Antarctica",
+      "confidence_note": "仅一套模式系统，海洋分辨率较粗。",
+      "_source_hash": "567a67058fa9eaaa"
+    },
+    "claim:fl-icelines-ice-shelf-front-positions-fronts-traced-automatically": {
+      "statement": "IceLines 数据集涵盖 2014 年以来的南极冰架前缘位置，并每月自动更新。",
+      "scope": "环南极冰架前缘。",
+      "evidence_basis": "Sentinel-1 雷达影像。",
+      "locator": "Background & Summary",
+      "confidence_note": "前缘附近的海冰、冰山与碎冰可能误导该方法。",
+      "_source_hash": "67ac7a92ff1d0502"
+    },
+    "claim:fl-icelines-ice-shelf-front-positions-movement-accurate-to-about-100-m": {
+      "statement": "在 IceLines 中，前缘移动的精度，双极化影像为 63 ± 68 米，单极化影像为 107 ± 126 米。",
+      "scope": "环南极冰架前缘。",
+      "evidence_basis": "与人工描绘前缘比较。",
+      "locator": "Technical Validation",
+      "confidence_note": "前缘附近的海冰、冰山与碎冰可能误导该方法。",
+      "_source_hash": "4f814a3f14b1cac0"
+    },
+    "claim:fl-indian-ocean-antarctic-spring-sea-ice-indian-ocean-led-before-1999": {
+      "statement": "主导南极春季海冰主要型态的是热带西印度洋，而非厄尔尼诺。",
+      "scope": "南极春季海冰与热带西印度洋。",
+      "evidence_basis": "海冰与海温的统计分析。",
+      "locator": "The tri-polar sea ice pattern dominated by the WTIO SST",
+      "confidence_note": "两个 21 年窗口对于气候波动而言偏短。",
+      "_source_hash": "b880eb445e09887f"
+    },
+    "claim:fl-indian-ocean-antarctic-spring-sea-ice-link-faded-after-1999": {
+      "statement": "西印度洋海温与海冰主要型态的相关系数由 1999 年前的 0.64 降至此后的 0.21。",
+      "scope": "南极春季海冰与热带西印度洋。",
+      "evidence_basis": "滑动 21 年窗口的相关分析。",
+      "locator": "Weakened influence by the WTIO SST after the late 1990s",
+      "confidence_note": "两个 21 年窗口对于气候波动而言偏短。",
+      "_source_hash": "80388e46c61b64d3"
+    },
+    "claim:fl-kara-laptev-winter-freshwater-transport-fresh-plume-under-winter-ice": {
+      "statement": "鄂毕河与叶尼塞河的淡水在冰下流经该海峡 3—4 个月，由 10 月中旬至 1—2 月。",
+      "scope": "喀拉海与拉普捷夫海之间的维利基茨基海峡。",
+      "evidence_basis": "锚系盐度与海流记录。",
+      "locator": "结果",
+      "confidence_note": "仅一个冬季、一处海峡。",
+      "_source_hash": "d088e5d8ab04ee83"
+    },
+    "claim:fl-kara-laptev-winter-freshwater-transport-whole-plume-could-pass": {
+      "statement": "以 0.32 米/秒计，整个冲淡水体可在 110—140 天内由喀拉海进入拉普捷夫海。",
+      "scope": "喀拉海与拉普捷夫海之间的维利基茨基海峡。",
+      "evidence_basis": "流速结合冲淡水体积。",
+      "locator": "讨论",
+      "confidence_note": "仅一个冬季、一处海峡。",
+      "_source_hash": "50b84ae6315506ec"
+    },
+    "claim:fl-larsen-c-melt-tropical-pacific-melt-tied-to-pacific-storms": {
+      "statement": "拉森 C 冰架夏季融化与热带中太平洋雷暴活动相关（r = −0.63），但与南半球环状模无显著关系。",
+      "scope": "南极半岛的拉森 C 冰架与 Esperanza 站。",
+      "evidence_basis": "融化与卫星云资料的相关分析。",
+      "locator": "Larsen C surface melt relationship with large-scale climate variability",
+      "confidence_note": "相关性表明联系，但单凭其不能证明因果。",
+      "_source_hash": "96644643e4fd645d"
+    },
+    "claim:fl-larsen-c-melt-tropical-pacific-same-pattern-during-record-heat": {
+      "statement": "在 Esperanza 站两次创纪录高温日也出现同样的热带太平洋型态：2015 年 3 月 24 日 17.5 °C 与 2020 年 2 月 6 日 18.3 °C。",
+      "scope": "南极半岛的拉森 C 冰架与 Esperanza 站。",
+      "evidence_basis": "台站记录与天气图。",
+      "locator": "Central tropical Pacific convection connected to record warmth and surface melt",
+      "confidence_note": "相关性表明联系，但单凭其不能证明因果。",
+      "_source_hash": "50e4ac8ec3118fbe"
+    },
+    "claim:fl-lena-delta-seasonal-nitrogen-nitrogen-load-for-the-year": {
+      "statement": "采样年度勒拿河输送总氮 242.1 Gg，其中硝酸盐 24.5 Gg。",
+      "scope": "西伯利亚勒拿河三角洲。",
+      "evidence_basis": "浓度结合河流流量。",
+      "locator": "Nutrients at the Samoylov monitoring station",
+      "confidence_note": "仅一条河流一年的数据。",
+      "_source_hash": "b02a56194400f74b"
+    },
+    "claim:fl-lena-delta-seasonal-nitrogen-delta-adds-nitrogen": {
+      "statement": "勒拿河三角洲的氮通量比上游实测平均值高 15%，作者认为其融化的地表是氮的来源之一。",
+      "scope": "西伯利亚勒拿河三角洲。",
+      "evidence_basis": "三角洲样品与上游站位比较。",
+      "locator": "Nitrogen signal in the Lena Delta；结论",
+      "confidence_note": "仅一条河流一年的数据。",
+      "_source_hash": "fe80648da9cf8755"
+    },
+    "claim:fl-marginal-ice-zone-summer-mercury-open-water-factor-largest": {
+      "statement": "在北极中部夏季大气汞的统计模型中，邻近开阔水域权重最大（52%），天气至多占 37%。",
+      "scope": "北冰洋中部上空的汞。",
+      "evidence_basis": "可解释 63.3% 变化的统计模型。",
+      "locator": "Sources of GEM in the central Arctic in summer；Impact of meteorological factors",
+      "confidence_note": "模型仍有约三分之一的变化未能解释。",
+      "_source_hash": "f75ce181e5e4979b"
+    },
+    "claim:fl-marginal-ice-zone-summer-mercury-ice-edge-is-main-source": {
+      "statement": "作者认为，边缘冰区从海水逸出的汞是北极中部大气夏季的主要来源。",
+      "scope": "北冰洋中部上空的汞。",
+      "evidence_basis": "综合气团轨迹、海冰图与统计模型。",
+      "locator": "Sources of GEM in the central Arctic in summer",
+      "confidence_note": "模型仍有约三分之一的变化未能解释。",
+      "_source_hash": "e62b3d8ff6db1b52"
+    },
+    "claim:fl-maud-rise-polynya-wind-driven-salt-wind-moved-salt-was-essential": {
+      "statement": "风力将盐分输运越过锋面是 2017 年莫德隆起冰间湖形成的关键触发因素。",
+      "scope": "威德尔海东部莫德隆起海山。",
+      "evidence_basis": "拟合海洋模式中的盐收支。",
+      "locator": "引言；Surface stresses and density gradients",
+      "confidence_note": "结果来自单一拟合海洋模式。",
+      "_source_hash": "abe87bb3e6c13cfb"
+    },
+    "claim:fl-maud-rise-polynya-wind-driven-salt-layering-weakened-first": {
+      "statement": "莫德隆起海洋层结的减弱可追溯至 2017 年开口之前至多两年。",
+      "scope": "威德尔海东部莫德隆起海山。",
+      "evidence_basis": "拟合海洋模式中的层结。",
+      "locator": "引言；PV as a proxy for stratification",
+      "confidence_note": "结果来自单一拟合海洋模式。",
+      "_source_hash": "691853ab4c80f66d"
+    },
+    "claim:fl-mid-holocene-river-heat-arctic-sea-ice-more-and-warmer-river-water": {
+      "statement": "在 7500—4000 年前的中全新世，俄罗斯北极河流向陆架输送了更多、更暖的水。",
+      "scope": "东西伯利亚北极陆架的两个岩芯。",
+      "evidence_basis": "河流流量与温度的沉积记录。",
+      "locator": "Russian pan-Arctic river heat discharge in the Holocene；讨论",
+      "confidence_note": "以两个岩芯代表非常宽广的陆架。",
+      "_source_hash": "b94c5a4b272fc4a8"
+    },
+    "claim:fl-mid-holocene-river-heat-arctic-sea-ice-river-heat-melted-early-summer-ice": {
+      "statement": "作者认为，中全新世额外的河流热量促进了初夏海冰融化，是夏季日照增强的间接效应。",
+      "scope": "东西伯利亚北极陆架的两个岩芯。",
+      "evidence_basis": "河流与海冰记录对比。",
+      "locator": "讨论",
+      "confidence_note": "以两个岩芯代表非常宽广的陆架。",
+      "_source_hash": "5094e7379096ee2e"
+    },
+    "claim:fl-mosaic-surface-energy-budget-dataset-tower-and-three-stations": {
+      "statement": "在 MOSAiC 浮冰上，塔上 2、6、10 米处及三个移动站的传感器记录了气象、辐射、雪深和热通量。",
+      "scope": "北冰洋中部的漂流海冰。",
+      "evidence_basis": "仪器网络。",
+      "locator": "Background 与 Summary",
+      "confidence_note": "海冰运动迫使站点搬迁，结冰造成数据缺口。",
+      "_source_hash": "cc14b41d8f4a4224"
+    },
+    "claim:fl-mosaic-surface-energy-budget-dataset-ten-percent-of-flux-data-removed": {
+      "statement": "质量控制平均剔除 10.5% 的 MOSAiC 湍流热通量数据，初夏为 0.6%，早春为 23.6%。",
+      "scope": "北冰洋中部的漂流海冰。",
+      "evidence_basis": "质量控制统计。",
+      "locator": "Data: turbulent sensible 与 latent heat",
+      "confidence_note": "海冰运动迫使站点搬迁，结冰造成数据缺口。",
+      "_source_hash": "b73bf716fd648894"
+    },
+    "claim:fl-mosaic-year-of-ocean-turbulence-nearly-1700-profiles": {
+      "statement": "数据集包含 MOSAiC 漂流期间的 1684 条湍流、温度与盐度剖面。",
+      "scope": "MOSAiC 漂流浮冰下方上层 350 米海洋。",
+      "evidence_basis": "穿冰下放的微结构探头。",
+      "locator": "Data acquisition; Data Records",
+      "confidence_note": "极弱湍流低于探头检测下限。",
+      "_source_hash": "1fbe4a53cf77e35f"
+    },
+    "claim:fl-mosaic-year-of-ocean-turbulence-strong-mixing-stays-near-the-top": {
+      "statement": "在 MOSAiC 浮冰下，强湍流大多局限于上层 30 米，即使在漂流后期表层混合层较浅时也是如此。",
+      "scope": "MOSAiC 漂流浮冰下方上层 350 米海洋。",
+      "evidence_basis": "剖面的日平均。",
+      "locator": "Usage Notes",
+      "confidence_note": "极弱湍流低于探头检测下限。",
+      "_source_hash": "c0423786ec376a03"
+    },
+    "claim:fl-mosaic-year-round-trace-gases-year-of-gases-in-one-set": {
+      "statement": "MOSAiC 数据集涵盖 CO2、甲烷、氧化亚氮、臭氧、一氧化碳、二甲基硫、二氧化硫和汞，以及部分挥发性有机物。",
+      "scope": "MOSAiC 漂流沿线北极中部上空的空气。",
+      "evidence_basis": "2019 年 10 月 4 日开始的 MOSAiC 漂流期间的测量。",
+      "locator": "Methods; Data Records",
+      "confidence_note": "单艘漂流船无法代表整个北冰洋。",
+      "_source_hash": "d2020c24cf2189ce"
+    },
+    "claim:fl-mosaic-year-round-trace-gases-cross-checks-caught-offsets": {
+      "statement": "MOSAiC 仪器比对显示，一组一氧化碳数据偏低 17.5%，一组臭氧数据偏低 19.0%。",
+      "scope": "MOSAiC 漂流沿线北极中部上空的空气。",
+      "evidence_basis": "仪器并行比对。",
+      "locator": "Technical Validation",
+      "confidence_note": "单艘漂流船无法代表整个北冰洋。",
+      "_source_hash": "96e07f05be6edfe4"
+    },
+    "claim:fl-nivl-lazarev-ice-shelf-bathymetry-sill-keeps-the-open-sea-out": {
+      "statement": "Nivl 冰架前缘下海底仅深约 200 米，开阔大洋与其后深达 950 米的腔体之间没有真正的通道。",
+      "scope": "毛德皇后地中部的 Nivl 与 Lazarev 冰架。",
+      "evidence_basis": "以地震资料检验的重力海底模型。",
+      "locator": "Nivl 与 Lazarev ice shelves",
+      "confidence_note": "重力给出的海底较平滑，精度约 160 米。",
+      "_source_hash": "af56a36c8af404ee"
+    },
+    "claim:fl-northeast-greenland-ice-crystal-hardening-ice-harder-to-stretch-along-flow": {
+      "statement": "在格陵兰东北冰流内部，冰沿流向拉伸的难度约为外部冰体的 5—25 倍。",
+      "scope": "EGRIP 营地周边的格陵兰东北冰流。",
+      "evidence_basis": "由雷达所得晶体取向换算的硬度。",
+      "locator": "结果",
+      "confidence_note": "晶体组构由雷达推断，仅以一个冰芯检验。",
+      "_source_hash": "fd50b34fc52a5bb7"
+    },
+    "claim:fl-northeast-greenland-ice-crystal-hardening-temperature-cannot-explain-it": {
+      "statement": "温度无法解释这部分冰为何更硬：它需要低 15—30 °C 才行。",
+      "scope": "EGRIP 营地周边的格陵兰东北冰流。",
+      "evidence_basis": "与温度对硬度影响的比较。",
+      "locator": "讨论",
+      "confidence_note": "晶体组构由雷达推断，仅以一个冰芯检验。",
+      "_source_hash": "b99c853b9ca23ec2"
+    },
+    "claim:fl-northeast-greenland-ice-stream-onset-speeding-up-coastal-change-reaches-inland": {
+      "statement": "始于格陵兰东北冰流海岸端的加速已向内陆扩展约 100 公里。",
+      "scope": "格陵兰东北冰流，由海岸至内陆起始处。",
+      "evidence_basis": "1985—2018 年卫星冰速。",
+      "locator": "结果",
+      "confidence_note": "内陆信号较小，且数据不足 10 年的位置已被剔除。",
+      "_source_hash": "342a547876c6100f"
+    },
+    "claim:fl-northeast-greenland-ice-stream-onset-speeding-up-ice-stream-is-widening": {
+      "statement": "更内陆处，格陵兰东北冰流边缘的冰也在加速，意味着冰流正在变宽。",
+      "scope": "格陵兰东北冰流，由海岸至内陆起始处。",
+      "evidence_basis": "卫星与 GPS 冰速。",
+      "locator": "结果",
+      "confidence_note": "内陆信号较小，且数据不足 10 年的位置已被剔除。",
+      "_source_hash": "2fc392d6c359919a"
+    },
+    "claim:fl-northeast-greenland-ice-stream-young-margins-margins-about-2000-years-old": {
+      "statement": "冰内褶皱显示，格陵兰东北冰流上游段的现有边界约 2000 年前才形成。",
+      "scope": "格陵兰东北冰流上半段，EGRIP 营地周边。",
+      "evidence_basis": "有年代的雷达反射层。",
+      "locator": "Timescale of fold formation；Folds reveal the history of NEGIS",
+      "confidence_note": "年代取决于对褶皱的解读。",
+      "_source_hash": "6ff90bf74a4fe99f"
+    },
+    "claim:fl-northeast-greenland-ice-stream-young-margins-flow-speeds-up-downstream": {
+      "statement": "冰流速度由分冰岭附近的约每年 3 米升至 EGRIP 营地的 55 米，比两侧冰体每年快约 40 米。",
+      "scope": "格陵兰东北冰流上半段，EGRIP 营地周边。",
+      "evidence_basis": "表面流速测量。",
+      "locator": "引言",
+      "confidence_note": "年代取决于对褶皱的解读。",
+      "_source_hash": "a234a78c49491db4"
+    },
+    "claim:fl-northeast-greenland-shelf-atlantic-water-warming-atlantic-water-over-1-degree-warmer": {
+      "statement": "格陵兰东北陆架的大西洋水目前比 1990 年代末高 1 °C 以上。",
+      "scope": "格陵兰东北部陆架与峡湾。",
+      "evidence_basis": "按年代统计的陆架剖面。",
+      "locator": "结果: regional scale shelf changes",
+      "confidence_note": "冬季数据少，早期记录仅来自个别年份。",
+      "_source_hash": "1dc7a8d17556e755"
+    },
+    "claim:fl-northeast-greenland-shelf-atlantic-water-warming-cold-layer-halved-in-two-fjords": {
+      "statement": "在格陵兰东北部两个大型峡湾中，最冷水层厚度由 1931 年的近 200 米缩至 2018 年的 90 米。",
+      "scope": "格陵兰东北部陆架与峡湾。",
+      "evidence_basis": "重复的峡湾剖面。",
+      "locator": "结果: changes in fjord water properties",
+      "confidence_note": "冬季数据少，早期记录仅来自个别年份。",
+      "_source_hash": "54307ecedc6f6b39"
+    },
+    "claim:fl-pacific-swings-antarctic-sea-ice-decline-la-nina-like-pacific-led": {
+      "statement": "类拉尼娜的太平洋海温是近期南大洋风场变化以及南大西洋和印度洋扇区表层增温的主要驱动因素。",
+      "scope": "南极海冰与太平洋海温。",
+      "evidence_basis": "跟随观测太平洋海温的模式试验。",
+      "locator": "讨论",
+      "confidence_note": "模式未能在每个季节再现全部观测到的减少。",
+      "_source_hash": "c44558f10c78946d"
+    },
+    "claim:fl-pacific-swings-antarctic-sea-ice-decline-water-below-warmed-too": {
+      "statement": "近期的太平洋趋势也促进了南大洋次表层增温。",
+      "scope": "南极海冰与太平洋海温。",
+      "evidence_basis": "跟随观测太平洋海温的模式试验。",
+      "locator": "讨论",
+      "confidence_note": "模式未能在每个季节再现全部观测到的减少。",
+      "_source_hash": "e4ccef8ceddfb2d4"
+    },
+    "claim:fl-pan-arctic-marine-species-richness-trends-richness-rose-across-the-arctic": {
+      "statement": "就北极平均而言，顶级捕食者、中级捕食者及全部类群的物种数均上升。",
+      "scope": "北极各地 26 种顶级捕食者与 43 种中级捕食者。",
+      "evidence_basis": "物种分布模型。",
+      "locator": "结果: spatial patterns 与 temporal trends",
+      "confidence_note": "地图显示适宜区，而非确认的观察记录。",
+      "_source_hash": "5d9dc492a8ae368a"
+    },
+    "claim:fl-pan-arctic-marine-species-richness-trends-gains-overlap-with-climate-hotspots": {
+      "statement": "物种增加区与气候和生产力变化热点的重叠在波弗特海（31%）和大西洋扇区北极（26%）最高。",
+      "scope": "北极各地 26 种顶级捕食者与 43 种中级捕食者。",
+      "evidence_basis": "模型图与卫星图的重叠。",
+      "locator": "结果: climate 与 productivity hotspots",
+      "confidence_note": "地图显示适宜区，而非确认的观察记录。",
+      "_source_hash": "ce6989975aa069d6"
+    },
+    "claim:fl-past-warm-deep-water-ross-ice-shelf-shelf-edge-passed-the-site": {
+      "statement": "罗斯海冰架边缘约 16600 年前位于 JOIDES 海槽岩芯处，随后在 16000—11000 年前转为开阔、高产的水域。",
+      "scope": "罗斯海 JOIDES 海槽的岩芯。",
+      "evidence_basis": "有年代沉积物中的藻类分子。",
+      "locator": "Ocean-ice shelf interactions",
+      "confidence_note": "仅一个岩芯，温度由间接指标推断。",
+      "_source_hash": "0bef9c882c68985e"
+    },
+    "claim:fl-past-warm-deep-water-ross-ice-shelf-warm-water-arrived-with-the-change": {
+      "statement": "冰架变化期间次表层水温升高约 2 °C，作者将其归因于暖深层水进入 JOIDES 海槽。",
+      "scope": "罗斯海 JOIDES 海槽的岩芯。",
+      "evidence_basis": "有年代沉积物中的温度指标。",
+      "locator": "Ocean-ice shelf interactions",
+      "confidence_note": "仅一个岩芯，温度由间接指标推断。",
+      "_source_hash": "74d91d24639049ca"
+    },
+    "claim:fl-permafrost-carbon-degradation-kolyma-lena-one-percent-permafrost-speeds-loss": {
+      "statement": "仅向河水中加入 1% 的冻土碳，就使有机碳损失加快 20%—60%，视碳类型而定。",
+      "scope": "西伯利亚的科雷马河与勒拿河及其汇入的近岸海域。",
+      "evidence_basis": "河水培养实验。",
+      "locator": "结果: How could future increases",
+      "confidence_note": "以瓶内实验和简单推算代表整条河流。",
+      "_source_hash": "bf9fb19de3d5988c"
+    },
+    "claim:fl-permafrost-carbon-degradation-kolyma-lena-river-flow-already-higher": {
+      "statement": "2010—2020 年科雷马河年流量比 1971—2000 年高 27.7%，勒拿河高 9.9%。",
+      "scope": "西伯利亚的科雷马河与勒拿河及其汇入的近岸海域。",
+      "evidence_basis": "河流测站记录。",
+      "locator": "结果: river hydrology patterns",
+      "confidence_note": "以瓶内实验和简单推算代表整条河流。",
+      "_source_hash": "e18cbbb4f02ddaea"
+    },
+    "claim:fl-russian-arctic-sea-ice-siberian-wildfires-ice-loss-behind-most-drying": {
+      "statement": "2004—2021 年东西伯利亚夏季空气干燥度上升的约 79% 来自与俄罗斯北极海冰减少相关的背景增温，约 21% 来自阻塞高压。",
+      "scope": "东西伯利亚夏季天气与野火，以及俄罗斯以北海冰。",
+      "evidence_basis": "趋势的统计分解。",
+      "locator": "Different contributions of summer Russian Arctic sea ice loss and Siberian blocking events to the increasing trends of eastern Siberian Arctic warming and vapor pressure deficit；讨论",
+      "confidence_note": "记录较短，且划分结果取决于方法。",
+      "_source_hash": "8661ab205a1fe860"
+    },
+    "claim:fl-russian-arctic-sea-ice-siberian-wildfires-same-split-for-hot-days": {
+      "statement": "东西伯利亚日最高气温上升中，约 85% 来自与海冰减少相关的背景增温，15% 来自阻塞高压。",
+      "scope": "东西伯利亚夏季天气与野火，以及俄罗斯以北海冰。",
+      "evidence_basis": "趋势的统计分解。",
+      "locator": "Different contributions of summer Russian Arctic sea ice loss and Siberian blocking events to the increasing trends of eastern Siberian Arctic warming and vapor pressure deficit",
+      "confidence_note": "记录较短，且划分结果取决于方法。",
+      "_source_hash": "0e02dd4be57dad13"
+    },
+    "claim:fl-russian-rivers-mercury-sediment-decline-concentrations-fell-by-about-half": {
+      "statement": "在俄罗斯大型北极河流中，除奥涅加河和科雷马河外，泥沙年均浓度平均下降 51%，颗粒态汞平均下降 53%。",
+      "scope": "从奥涅加河到科雷马河的八条俄罗斯大河。",
+      "evidence_basis": "流量校正趋势分析。",
+      "locator": "结果: multidecadal declines",
+      "confidence_note": "采样稀疏，且方法在数十年间有变化。",
+      "_source_hash": "3811460831ac51a9"
+    },
+    "claim:fl-russian-rivers-mercury-sediment-decline-less-pollution-and-more-dams": {
+      "statement": "作者将俄罗斯河流汞的下降归因于大气汞沉降减少、工业污染减少以及水库拦截泥沙。",
+      "scope": "从奥涅加河到科雷马河的八条俄罗斯大河。",
+      "evidence_basis": "趋势与沉降模型和水库比较。",
+      "locator": "结果: potential drivers of trends",
+      "confidence_note": "采样稀疏，且方法在数十年间有变化。",
+      "_source_hash": "a82c7f394c202fc4"
+    },
+    "claim:fl-scotia-sea-dust-and-productivity-dust-peaked-in-cold-periods": {
+      "statement": "到达斯科舍海的粉尘主要在海平面较低的寒冷冰期达到峰值。",
+      "scope": "斯科舍海 U1537 钻孔站位。",
+      "evidence_basis": "岩芯中的磁性、钙与铁信号。",
+      "locator": "Long-term dust deposition",
+      "confidence_note": "仅一条长记录；粉尘与浮游生物由间接指标推断。",
+      "_source_hash": "20963fbcd9363de0"
+    },
+    "claim:fl-scotia-sea-dust-and-productivity-plankton-grew-more-in-warm-periods": {
+      "statement": "过去 150 万年间，斯科舍海浮游生物生产力在温暖间冰期较高，与粉尘相反。",
+      "scope": "斯科舍海 U1537 钻孔站位。",
+      "evidence_basis": "岩芯中的生物硅。",
+      "locator": "Paleoproductivity proxies",
+      "confidence_note": "仅一条长记录；粉尘与浮游生物由间接指标推断。",
+      "_source_hash": "8c558bbb3fb57282"
+    },
+    "claim:fl-sea-ice-air-interactions-multidecadal-variability-ice-air-link-amplifies-swings": {
+      "statement": "切断冰—气联系后，拉布拉多海与戴维斯海峡冬季气温的缓慢波动减弱约 36%，巴伦支海与喀拉海减弱约 49%。",
+      "scope": "北大西洋及其邻近的北极海域。",
+      "evidence_basis": "有、无该联系的模式试验。",
+      "locator": "结果: multidecadal climate variability",
+      "confidence_note": "结果来自单一气候模式。",
+      "_source_hash": "ebffc48cae3615cc"
+    },
+    "claim:fl-sea-ice-air-interactions-multidecadal-variability-overturning-swings-weaken": {
+      "statement": "切断海冰与大气的联系后，40°N 以北大西洋翻转环流的缓慢波动减弱约 20%。",
+      "scope": "北大西洋及其邻近的北极海域。",
+      "evidence_basis": "有、无该联系的模式试验。",
+      "locator": "结果: multidecadal variability of AMOC",
+      "confidence_note": "结果来自单一气候模式。",
+      "_source_hash": "89a60146517a317f"
+    },
+    "claim:fl-southern-ocean-carbon-heat-impact-climate-summer-surface-layer-deepened": {
+      "statement": "南大洋夏季表层混合层通常每十年加深 5—10 米，尽管其下方的层结增强。",
+      "scope": "南大洋的热量与碳。",
+      "evidence_basis": "1970 年以来的已发表趋势。",
+      "locator": "Q4. How is the thermohaline structure of the Southern Ocean responding to climate change?",
+      "confidence_note": "以单一项目成果为主，对其他研究着墨较少。",
+      "_source_hash": "c8b30fb04b3e09ec"
+    },
+    "claim:fl-southern-ocean-carbon-heat-impact-climate-circulation-offsets-some-uptake": {
+      "statement": "水团与环流变化抵消了 CO2 上升所致额外碳吸收的约 25%。",
+      "scope": "南大洋的热量与碳。",
+      "evidence_basis": "已发表的模式结果。",
+      "locator": "Q5. What are the critical sensitivities and processes that control large-scale Southern Ocean change under climate change?",
+      "confidence_note": "以单一项目成果为主，对其他研究着墨较少。",
+      "_source_hash": "11a048985be86b92"
+    },
+    "claim:fl-southern-ocean-co2-sink-climate-variability-models-miss-slow-swings": {
+      "statement": "在十个海洋模式中，南大洋 CO2 汇的年代际波动偏小 24%—77%，且没有一个能显著再现观测到的波动。",
+      "scope": "南大洋与大气间的 CO2 交换。",
+      "evidence_basis": "十个模式与基于观测的估计比较。",
+      "locator": "Simulated versus observed temporal variability of CO2 and O2 air–sea fluxes",
+      "confidence_note": "冬季观测稀少，基于观测的估计同样不确定。",
+      "_source_hash": "68c4bfdcbb8b1349"
+    },
+    "claim:fl-southern-ocean-co2-sink-climate-variability-winter-deep-water-sets-yearly-swings": {
+      "statement": "南大洋 CO2 汇的逐年波动主要取决于冬季亚南极锋以南有多少深层水到达表面。",
+      "scope": "南大洋与大气间的 CO2 交换。",
+      "evidence_basis": "模式输出与气候指数比较。",
+      "locator": "Interannual variability of the Southern Ocean CO2 sink",
+      "confidence_note": "冬季观测稀少，基于观测的估计同样不确定。",
+      "_source_hash": "14d74740f62efb17"
+    },
+    "claim:fl-southern-ocean-direct-co2-uptake-uptake-stronger-than-estimated": {
+      "statement": "实测南大洋 CO2 吸收量比同时同地的常用船基估计高 25%。",
+      "scope": "大气与南大洋间的 CO2 交换。",
+      "evidence_basis": "直接通量测量与基于 SOCAT 的图件比较。",
+      "locator": "Mean air-sea CO2 fluxes",
+      "confidence_note": "航次仅在 11 月至 4 月进行，未涵盖冬季。",
+      "_source_hash": "2e65570ff383aadb"
+    },
+    "claim:fl-southern-ocean-direct-co2-uptake-gap-shrinks-with-corrections": {
+      "statement": "对船基估计进行校正后，实测 CO2 吸收量仍高 14%。",
+      "scope": "大气与南大洋间的 CO2 交换。",
+      "evidence_basis": "直接通量测量与校正后图件比较。",
+      "locator": "Mean air-sea CO2 fluxes",
+      "confidence_note": "航次仅在 11 月至 4 月进行，未涵盖冬季。",
+      "_source_hash": "9d685e4dd7350f19"
+    },
+    "claim:fl-southern-ocean-freshening-glacier-melt-peak-input-268-gt-a-year": {
+      "statement": "进入南大洋的冰川融水在 20 世纪末至 21 世纪初达峰，每年 268 ± 134 Gt。",
+      "scope": "60°S 以南环南极近岸水域。",
+      "evidence_basis": "基于海水样品化学的估算。",
+      "locator": "Multi-decadal time-series",
+      "confidence_note": "不确定性很大，约为最佳估计的一半。",
+      "_source_hash": "a3977a1af8e4820b"
+    },
+    "claim:fl-southern-ocean-freshening-glacier-melt-share-differs-by-sector": {
+      "statement": "1960—2016 年，冰川融化约占南大洋大西洋扇区淡化的 63%，印度洋扇区 28%，太平洋扇区 92%。",
+      "scope": "60°S 以南环南极近岸水域。",
+      "evidence_basis": "基于海水样品化学的估算。",
+      "locator": "Multi-decadal time-series",
+      "confidence_note": "不确定性很大，约为最佳估计的一半。",
+      "_source_hash": "46491d40e01d8c85"
+    },
+    "claim:fl-southern-ocean-respired-carbon-millennial-co2-more-stored-carbon-when-co2-was-low": {
+      "statement": "亚南极大西洋深层水中由分解留下的碳，在大气 CO2 最高时约为 110 µmol/kg，最低时约为 185 µmol/kg。",
+      "scope": "亚南极大西洋深层水，3770 米水深的 MD07-3076Q 岩芯。",
+      "evidence_basis": "由含氧量重建换算的碳。",
+      "locator": "讨论",
+      "confidence_note": "以一个岩芯代表大范围深海。",
+      "_source_hash": "fe8c64c4379bc7fb"
+    },
+    "claim:fl-southern-ocean-respired-carbon-millennial-co2-ventilation-also-released-co2": {
+      "statement": "仅凭浮游生物生产力变化无法解释冰期 CO2 波动；作者认为深海通风增强也使 CO2 在南极附近逸出。",
+      "scope": "亚南极大西洋深层水，3770 米水深的 MD07-3076Q 岩芯。",
+      "evidence_basis": "综合含氧量、放射性碳和生产力记录。",
+      "locator": "讨论",
+      "confidence_note": "以一个岩芯代表大范围深海。",
+      "_source_hash": "ef878f6a9b01a15e"
+    },
+    "claim:fl-southern-ocean-role-climate-response-cmip6-takes-up-over-40-percent": {
+      "statement": "南大洋吸收了进入全球海洋的人为碳的 44 ± 2% 和热量的 40 ± 5%，而其面积仅占 25.5%。",
+      "scope": "36°S 以南的南大洋及全球。",
+      "evidence_basis": "CMIP6 模式平均。",
+      "locator": "讨论与结论",
+      "confidence_note": "情景为理想化设定，不对应真实历史。",
+      "_source_hash": "13fedf6bb642b2da"
+    },
+    "claim:fl-southern-ocean-role-climate-response-cmip6-warms-less-than-the-globe": {
+      "statement": "121—140 年后，36°S 以南气温升高 3.3 °C，全球为 4.1 °C。",
+      "scope": "36°S 以南的南大洋及全球。",
+      "evidence_basis": "CMIP6 模式平均。",
+      "locator": "Contribution of the Southern Ocean",
+      "confidence_note": "情景为理想化设定，不对应真实历史。",
+      "_source_hash": "fb85b2c72976f7e2"
+    },
+    "claim:fl-southern-ocean-sea-level-under-ice-dataset-daily-maps-include-ice": {
+      "statement": "25 公里网格的逐日图覆盖 2013 年 4 月至 2019 年 7 月 50°S 以南的海平面，包括海冰覆盖区。",
+      "scope": "50°S 以南的南大洋，包括海冰覆盖区。",
+      "evidence_basis": "合并的卫星测高数据。",
+      "locator": "Mapping；Data Records",
+      "confidence_note": "常年有冰处误差最大。",
+      "_source_hash": "a572150194ca5484"
+    },
+    "claim:fl-southern-ocean-sea-level-under-ice-dataset-errors-grow-with-ice": {
+      "statement": "南大洋海平面图的误差在开阔海域约 1 厘米，季节性海冰区约 2 厘米，常年海冰区约 8 厘米。",
+      "scope": "50°S 以南的南大洋，包括海冰覆盖区。",
+      "evidence_basis": "网格图的误差估计。",
+      "locator": "Geophysical corrections",
+      "confidence_note": "常年有冰处误差最大。",
+      "_source_hash": "829eefd3bdc469cb"
+    },
+    "claim:fl-spinning-floes-arctic-eddies-eddies-rose-and-fell-with-the-gyre": {
+      "statement": "涡旋能量随波弗特环流强弱起伏：2008—2010 年与 2016—2018 年较高，2005—2006 年与 2013 年较低。",
+      "scope": "北冰洋西部的波弗特环流。",
+      "evidence_basis": "由浮冰旋转速率换算的涡旋能量。",
+      "locator": "Interannual BG variability",
+      "confidence_note": "云层遮挡许多浮冰，且仅能利用春夏季影像。",
+      "_source_hash": "acfe49ad02ff8751"
+    },
+    "claim:fl-spinning-floes-arctic-eddies-less-ice-more-energetic-ocean": {
+      "statement": "作者预计，随着海冰减少，波弗特环流中的海流与涡旋将变得更加活跃。",
+      "scope": "北冰洋西部的波弗特环流。",
+      "evidence_basis": "海冰覆盖与涡旋的观测联系。",
+      "locator": "讨论",
+      "confidence_note": "云层遮挡许多浮冰，且仅能利用春夏季影像。",
+      "_source_hash": "ae3098c583641af4"
+    },
+    "claim:fl-spring-arctic-cyclones-climate-change-past-warming-changed-little": {
+      "statement": "迄今的变暖尚不足以显著改变北极春季气旋。",
+      "scope": "北极海冰上空的九次春季风暴。",
+      "evidence_basis": "在过去与现今气候中重演的风暴。",
+      "locator": "Recent climate change has not appreciably affected spring Arctic cyclone characteristics",
+      "confidence_note": "仅重演九次风暴，可能遗漏较少见的类型。",
+      "_source_hash": "f1da540e652af38d"
+    },
+    "claim:fl-spring-arctic-cyclones-climate-change-future-storms-stronger-and-longer": {
+      "statement": "在 2070—2099 年气候下，北极春季气旋更强、更持久，平均风速高出 1.5—8 米/秒。",
+      "scope": "北极海冰上空的九次春季风暴。",
+      "evidence_basis": "在未来气候中重演的风暴。",
+      "locator": "Future climate change increases and prolongs cyclone intensity",
+      "confidence_note": "仅重演九次风暴，可能遗漏较少见的类型。",
+      "_source_hash": "77f866357f96e2c9"
+    },
+    "claim:fl-steenstrup-glacier-atlantic-water-retreat-stable-front-then-fast-retreat": {
+      "statement": "前缘稳定数十年后，Steenstrup 冰川 2018 年后退约 3.2 公里，2019 年后退约 3 公里。",
+      "scope": "格陵兰东南部冰川 K.I.V. Steenstrups Nordre Bræ。",
+      "evidence_basis": "卫星影像中的前缘位置。",
+      "locator": "Temporal changes at Steenstrup",
+      "confidence_note": "海温主要来自填补空缺的模式资料。",
+      "_source_hash": "8e367d19c7b29502"
+    },
+    "claim:fl-steenstrup-glacier-atlantic-water-retreat-warm-atlantic-water-was-the-trigger": {
+      "statement": "作者认为触发 Steenstrup 冰川后退的是异常温暖的大西洋水，2018 年 7 月深层水温较常年高 3.3 °C。",
+      "scope": "格陵兰东南部冰川 K.I.V. Steenstrups Nordre Bræ。",
+      "evidence_basis": "冰川变化与海洋再分析比较。",
+      "locator": "Forcing",
+      "confidence_note": "海温主要来自填补空缺的模式资料。",
+      "_source_hash": "ccb09cd2451925d2"
+    },
+    "claim:fl-terra-nova-bay-salty-shelf-water-rate-average-rate-0-43-sv": {
+      "statement": "2017 年特拉诺瓦湾高盐陆架水平均生成速率为 0.43 Sv（范围 0.34—0.55 Sv）。",
+      "scope": "西罗斯海特拉诺瓦湾冰间湖。",
+      "evidence_basis": "锚系盐度结合海湾体积。",
+      "locator": "HSSW production rates from moored salinity time series",
+      "confidence_note": "仅一年、少数锚系的数据。",
+      "_source_hash": "81e85b0dcd5d3cfa"
+    },
+    "claim:fl-terra-nova-bay-salty-shelf-water-rate-well-below-older-estimate": {
+      "statement": "特拉诺瓦湾的新速率明显低于此前 1.2 Sv 的估计。",
+      "scope": "西罗斯海特拉诺瓦湾冰间湖。",
+      "evidence_basis": "与已发表速率比较。",
+      "locator": "Revisiting prior estimates of HSSW production rate",
+      "confidence_note": "仅一年、少数锚系的数据。",
+      "_source_hash": "eae75ddec4e46d5f"
+    },
+    "claim:fl-three-poles-amplification-cmip6-arctic-warms-fastest": {
+      "statement": "在极高排放（SSP5-8.5）下，北极每十年升温 1.55 °C，第三极 0.84 °C，南极 0.65 °C。",
+      "scope": "北极、南极与第三极（青藏高原地区）。",
+      "evidence_basis": "CMIP6 模式平均。",
+      "locator": "结论",
+      "confidence_note": "各模式在极区差异很大。",
+      "_source_hash": "edb1b9b015c8c853"
+    },
+    "claim:fl-three-poles-amplification-cmip6-third-degree-warms-arctic-more": {
+      "statement": "全球变暖由 2 °C 升至 3 °C 时，各情景下北极全年再升温超过 2.3 °C，冬季超过 3 °C。",
+      "scope": "北极、南极与第三极（青藏高原地区）。",
+      "evidence_basis": "CMIP6 模式平均。",
+      "locator": "结论",
+      "confidence_note": "各模式在极区差异很大。",
+      "_source_hash": "b056ad229fa9338a"
+    },
+    "claim:fl-thwaites-glacier-geological-sketch-map-sediment-basins-150-200-km-inland": {
+      "statement": "在思韦茨冰川下，厚层沉积盆地位于内陆 150—200 公里的带状区域，约占流速超过每年 40 米处冰床的 20%。",
+      "scope": "西南极思韦茨冰川的冰床。",
+      "evidence_basis": "重力、磁力与雷达测量。",
+      "locator": "Distribution of sedimentary rocks",
+      "confidence_note": "岩性由空中推断，直接取样极少。",
+      "_source_hash": "74bfa1a80f158fbb"
+    },
+    "claim:fl-thwaites-glacier-geological-sketch-map-bare-bed-may-hold-more-water": {
+      "statement": "作者认为，思韦茨冰川大部分区域下方缺少沉积物，可能使冰底保留更多水。",
+      "scope": "西南极思韦茨冰川的冰床。",
+      "evidence_basis": "对地质图的解释。",
+      "locator": "Future work",
+      "confidence_note": "岩性由空中推断，直接取样极少。",
+      "_source_hash": "e16cb6801d7c7469"
+    },
+    "claim:fl-thwaites-subglacial-lake-discharge-melt-seven-lakes-drained-in-2013": {
+      "statement": "思韦茨冰川下七个湖泊于 2013 年排水，流量峰值达每秒 630 立方米，为通常的八倍。",
+      "scope": "思韦茨冰川下的湖泊及其前缘浮冰。",
+      "evidence_basis": "卫星高程变化。",
+      "locator": "Subglacial discharge",
+      "confidence_note": "仅一次由太空观测的排水事件，缺少冰下实测。",
+      "_source_hash": "f03aec6459ffcab0"
+    },
+    "claim:fl-thwaites-subglacial-lake-discharge-melt-melt-nearly-doubled": {
+      "statement": "思韦茨冰川前缘附近融化近乎加倍，由每年 17.5 ± 0.7 米升至 31.0 ± 0.7 米，邻近接地冰同时加速变薄。",
+      "scope": "思韦茨冰川下的湖泊及其前缘浮冰。",
+      "evidence_basis": "卫星融化速率与模式检验。",
+      "locator": "Basal melt 与 ocean conditions; Rapid grounded ice thinning",
+      "confidence_note": "仅一次由太空观测的排水事件，缺少冰下实测。",
+      "_source_hash": "801970bac98c2758"
+    },
+    "claim:fl-totten-ice-shelf-1960s-speed-up-ice-shelf-sped-up": {
+      "statement": "1963—1973 年至 1973—1989 年间，托滕冰川漂浮冰体流速每年加快 60 ± 11 米（约 7%）。",
+      "scope": "东南极托滕冰川及其冰架。",
+      "evidence_basis": "由早期卫星影像所得冰速。",
+      "locator": "Ice flow kinematics",
+      "confidence_note": "早期影像稀少，且难以精确配准。",
+      "_source_hash": "7f9ac9f7ced11c10"
+    },
+    "claim:fl-totten-ice-shelf-1960s-speed-up-basin-still-gained-ice": {
+      "statement": "强降雪使托滕冰川流域在 1963—1989 年间仍净增 130 ± 27 Gt 冰量。",
+      "scope": "东南极托滕冰川及其冰架。",
+      "evidence_basis": "冰通量与降雪比较。",
+      "locator": "Mass balance",
+      "confidence_note": "早期影像稀少，且难以精确配准。",
+      "_source_hash": "4258c8579d9f5c8d"
+    },
+    "claim:fl-totten-ice-shelf-1960s-speed-up-warm-deep-water-behind-long-speed-up": {
+      "statement": "作者将托滕冰川接地线附近的长期加速归因于暖深层水造成的底部融化。",
+      "scope": "东南极托滕冰川及其冰架。",
+      "evidence_basis": "冰速与海洋及融化数据比较。",
+      "locator": "讨论",
+      "confidence_note": "早期影像稀少，且难以精确配准。",
+      "_source_hash": "7088a26fa5989669"
+    },
+    "claim:fl-upper-arctic-ocean-warming-summer-atmosphere-people-explain-about-half": {
+      "statement": "过去 40 年北冰洋上层增温的 53% 归因于人为强迫，24% 归因于风场驱动的自然变率。",
+      "scope": "北冰洋上层 50 米。",
+      "evidence_basis": "模式试验与海洋再分析比较。",
+      "locator": "结果: wind-nudging experiments",
+      "confidence_note": "作者将风场驱动的份额视为上限。",
+      "_source_hash": "caa86d30393f864e"
+    },
+    "claim:fl-upper-arctic-ocean-warming-summer-atmosphere-winds-mattered-more-after-2000": {
+      "statement": "2000—2018 年，风场驱动的自然变率约解释北冰洋上层增温的 60%。",
+      "scope": "北冰洋上层 50 米。",
+      "evidence_basis": "模式试验与海洋再分析比较。",
+      "locator": "结果: wind-nudging experiments",
+      "confidence_note": "作者将风场驱动的份额视为上限。",
+      "_source_hash": "66cdfa6a706c98c4"
+    },
+    "claim:fl-upper-ocean-eddies-marginal-ice-zone-heat-spikes-around-eddies": {
+      "statement": "在模拟的北极冰缘一个涡旋附近，海洋向海冰的热通量超过 30 W/m²，几乎是模拟区域平均值的十倍。",
+      "scope": "理想化模式中的北极边缘冰区。",
+      "evidence_basis": "高分辨率模拟。",
+      "locator": "结果: enhancement of ocean heat fluxes",
+      "confidence_note": "设定为理想化，数值仅反映量级和方向，而非实际总量。",
+      "_source_hash": "da040a5c9f6947bc"
+    },
+    "claim:fl-upper-ocean-eddies-marginal-ice-zone-melting-ice-frees-eddies": {
+      "statement": "随着海冰融化，涡旋持续更久并带上更多热量，进一步融冰；作者认为该反馈弱于辐射反馈。",
+      "scope": "理想化模式中的北极边缘冰区。",
+      "evidence_basis": "模拟与简单反馈估算。",
+      "locator": "结果: estimating eddy–heat flux feedback",
+      "confidence_note": "设定为理想化，数值仅反映量级和方向，而非实际总量。",
+      "_source_hash": "50d3b3d2777afc9b"
+    },
+    "claim:fl-weddell-dense-water-export-warm-inflow-cold-down-warm-up": {
+      "statement": "在威德尔海南部陆坡，向下的高密度冷水与向上的较暖水同步增强（r = −0.65）。",
+      "scope": "威德尔海南部、菲尔希纳海槽以西的陆坡。",
+      "evidence_basis": "两个锚系的滤波海流记录。",
+      "locator": "结果: correlation between down- 与 upslope flow",
+      "confidence_note": "仅在一条海脊旁的少数锚系，沿岸总量不确定。",
+      "_source_hash": "f33667ca10c33281"
+    },
+    "claim:fl-weddell-dense-water-export-warm-inflow-about-0-3-sv-of-warm-water": {
+      "statement": "若威德尔海陆坡向上的暖水流量与该海脊可承载的 0.3 Sv 高密度水相当，则约为某模式中环南极此类总流量的 4%。",
+      "scope": "威德尔海南部、菲尔希纳海槽以西的陆坡。",
+      "evidence_basis": "由已有理论和模式结果估算。",
+      "locator": "讨论",
+      "confidence_note": "仅在一条海脊旁的少数锚系，沿岸总量不确定。",
+      "_source_hash": "edcccfc50a96c8ed"
+    },
+    "claim:fl-west-antarctic-snowfall-tropical-links-snow-rose-east-fell-west": {
+      "statement": "20 世纪期间，南极半岛与埃尔斯沃思地降雪增加，而玛丽·伯德地减少。",
+      "scope": "西南极与南极半岛的降雪。",
+      "evidence_basis": "冰芯记录的趋势。",
+      "locator": "A dipole-like trend pattern",
+      "confidence_note": "冰芯数量少，早期船测海温记录稀疏。",
+      "_source_hash": "e0b505b8113418dd"
+    },
+    "claim:fl-west-antarctic-snowfall-tropical-links-tropical-seas-drive-the-split": {
+      "statement": "模式中，赤道太平洋变冷与热带大西洋变暖都会加深阿蒙森海低压，使南极半岛降雪增多而玛丽·伯德地减少。",
+      "scope": "西南极与南极半岛的降雪。",
+      "evidence_basis": "改变热带海温的大气模式试验。",
+      "locator": "Simulation results",
+      "confidence_note": "冰芯数量少，早期船测海温记录稀疏。",
+      "_source_hash": "d1c4cc8afc878769"
+    },
+    "claim:fl-west-antarctica-holocene-seasons-summers-warmed-then-cooled": {
+      "statement": "有超过 95% 的概率，夏季在 1.1 万至 4000 年前升温超过 0.7 °C，此后降温超过 0.6 °C。",
+      "scope": "西南极 WAIS Divide 冰芯。",
+      "evidence_basis": "季节性水同位素记录。",
+      "locator": "Seasonal trends",
+      "confidence_note": "仅一个冰芯，且信号因雪层中的缓慢混合而模糊。",
+      "_source_hash": "3a540d5f3addef7e"
+    },
+    "claim:fl-west-antarctica-holocene-seasons-summer-follows-peak-sunlight": {
+      "statement": "夏季温度随夏季最强日照的变化而变化。",
+      "scope": "西南极 WAIS Divide 冰芯。",
+      "evidence_basis": "记录与计算日照及气候模式比较。",
+      "locator": "Moist energy balance model；讨论",
+      "confidence_note": "仅一个冰芯，且信号因雪层中的缓慢混合而模糊。",
+      "_source_hash": "66287e2d36f28c91"
+    },
+    "claim:fl-west-greenland-lakes-after-atmospheric-rivers-lakes-switched-to-co2-source": {
+      "statement": "经历 2022 年秋季极端天气后，十个西格陵兰湖泊的夏季 CO2 通量由吸收（−3.21 mmol/m²·天）转为释放（6.87 mmol/m²·天）。",
+      "scope": "西格陵兰康克鲁斯瓦格周边的十个湖泊。",
+      "evidence_basis": "同一湖泊的配对检验。",
+      "locator": "Implications of lake ecosystem transformation",
+      "confidence_note": "仅涵盖事件后的首个夏季。",
+      "_source_hash": "195d1df3aaf6a687"
+    },
+    "claim:fl-west-greenland-lakes-after-atmospheric-rivers-darker-water-more-phosphorus": {
+      "statement": "在十个西格陵兰湖泊中，2023 年夏季光照透入深度比 2013—2019 年减少 49%，总磷增加 66%。",
+      "scope": "西格陵兰康克鲁斯瓦格周边的十个湖泊。",
+      "evidence_basis": "同一湖泊的配对检验。",
+      "locator": "Altered hydrology; Stronger hydrologic connectivity",
+      "confidence_note": "仅涵盖事件后的首个夏季。",
+      "_source_hash": "39204dd1ad44e3d3"
+    },
+    "claim:fl-wilkes-basin-ice-sheet-past-interglacials-surface-dropped-in-two-warm-periods": {
+      "statement": "在两个过去的间冰期（MIS 5.5 与 9.3），Talos Dome 冰面下降约 100—300 米。",
+      "scope": "威尔克斯冰下盆地附近的 Talos Dome 冰芯。",
+      "evidence_basis": "冰芯中的水同位素。",
+      "locator": "Interglacial elevation decrease",
+      "confidence_note": "高度变化取决于同位素换算为米的方法。",
+      "_source_hash": "1779f00a7f4116c0"
+    },
+    "claim:fl-wilkes-basin-ice-sheet-past-interglacials-small-rise-in-melt-is-enough": {
+      "statement": "在冰盖模式中，浮冰底部融化仅增加 5% 就足以使威尔克斯冰下盆地的冰缘大幅后退。",
+      "scope": "威尔克斯冰下盆地附近的 Talos Dome 冰芯。",
+      "evidence_basis": "冰盖模式试验。",
+      "locator": "讨论",
+      "confidence_note": "高度变化取决于同位素换算为米的方法。",
+      "_source_hash": "d3d36f6703e58c7f"
+    },
+    "claim:fl-wilkes-basin-last-interglacial-ice-loss-two-episodes-later-one-stronger": {
+      "statement": "威尔克斯冰下盆地有两次较明显的失冰，分别在 12.9 万—12.6 万年前和 12.2 万—11.8 万年前，且后一次似乎更强。",
+      "scope": "东南极威尔克斯地外海 3687 米水深处的岩芯。",
+      "evidence_basis": "岩芯中的钕与铍同位素。",
+      "locator": "Two episodes of provenance change during the LIG；Extent of ice-sheet melting in the WSB",
+      "confidence_note": "仅一个岩芯站位；失冰量为间接估计。",
+      "_source_hash": "f6fa4c39bbcbe25e"
+    },
+    "claim:fl-wilkes-basin-last-interglacial-ice-loss-small-part-of-high-sea-level": {
+      "statement": "威尔克斯冰下盆地后一次失冰可能相当于约 0.4—0.8 米海平面，仅占当时高海平面的一小部分。",
+      "scope": "东南极威尔克斯地外海 3687 米水深处的岩芯。",
+      "evidence_basis": "基于已有冰盖模式结果的估计。",
+      "locator": "Contribution of ice loss from the WSB to global sea-level rise",
+      "confidence_note": "仅一个岩芯站位；失冰量为间接估计。",
+      "_source_hash": "d8461a8983dd09d4"
+    },
+    "claim:fl-winter-water-thinning-antarctic-sea-ice-decline-cold-layer-thinned-by-a-fifth": {
+      "statement": "2005 至 2015 年间，冷的冬季水层每年变薄 1.7 米，厚度减少 20%，同时暖深层水上抬。",
+      "scope": "季节性海冰覆盖的南大洋。",
+      "evidence_basis": "温盐剖面。",
+      "locator": "Ocean preconditioning",
+      "confidence_note": "冰下冬季观测仍然稀少。",
+      "_source_hash": "92c40a0e754b2b19"
+    },
+    "claim:fl-winter-water-thinning-antarctic-sea-ice-decline-strong-winds-released-deep-heat": {
+      "statement": "2015 年冬季，异常强风将暖深层水混合上来，提供了融化海冰的热量。",
+      "scope": "季节性海冰覆盖的南大洋。",
+      "evidence_basis": "剖面结合风场数据。",
+      "locator": "Wind-driven trigger in 2015",
+      "confidence_note": "冰下冬季观测仍然稀少。",
+      "_source_hash": "a4e08f969fdf02a4"
+    },
+    "claim:fl-yukon-delta-ocean-organic-carbon-model-settling-removes-half-of-lost-particles": {
+      "statement": "在育空河羽流模型中，沉降占河流与外侧羽流之间颗粒碳损失的 46%。",
+      "scope": "育空河、其三角洲与白令海北部。",
+      "evidence_basis": "降低沉降的模式试验。",
+      "locator": "结论",
+      "confidence_note": "许多过程速率来自其他地区，可用于检验的船舶样品很少。",
+      "_source_hash": "a9e0fde503c1792c"
+    },
+    "claim:fl-yukon-delta-ocean-organic-carbon-model-microbes-and-sunlight-remove-dissolved-carbon": {
+      "statement": "在育空河羽流中，微生物去除的溶解碳最多，光照使流出量减少 9.6%。",
+      "scope": "育空河、其三角洲与白令海北部。",
+      "evidence_basis": "去除各过程的试验。",
+      "locator": "结论",
+      "confidence_note": "许多过程速率来自其他地区，可用于检验的船舶样品很少。",
+      "_source_hash": "3aa257e9d598dee6"
     }
   },
   "concepts": {

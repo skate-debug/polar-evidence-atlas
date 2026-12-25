@@ -1379,7 +1379,7 @@ Zhou, J., & Ning, D. (2017). Stochastic community assembly: Does it matter in mi
 
 ## Arctic and Antarctic eukaryotes / 南北极真核生物
 
-445 classics, 56 foundations and 5 curated baselines.
+445 classics, 56 foundations and 6 curated baselines.
 
 Ackley, S. F., Buck, K. R., & Taguchi, S. (1979). Standing crop of algae in the sea ice of the Weddell Sea region. *Deep Sea Research Part A. Oceanographic Research Papers, 26*(3), 269–281. https://doi.org/10.1016/0198-0149(79)90024-4
 
@@ -1578,6 +1578,8 @@ Conlan, K., Lenihan, H., Kvitek, R., & Oliver, J. (1998). Ice scour disturbance 
 Conover, R. J. (1988). Comparative life histories in the genera *Calanus* and Neocalanus in high latitudes of the northern hemisphere. *Hydrobiologia, 167-168*(1), 127–142. https://doi.org/10.1007/bf00026299 [Foundation]
 
 Constable, A. J., Melbourne‐Thomas, J., Corney, S. P., Arrigo, K. R., Barbraud, C., Barnes, D. K. A., Bindoff, N. L., Boyd, P. W., Brandt, A., Costa, D. P., Davidson, A. T., Ducklow, H. W., Emmerson, L., Fukuchi, M., Gutt, J., Hindell, M. A., Hofmann, E. E., Hosie, G. W., Iida, T., … Ziegler, P. (2014). Climate change and Southern Ocean ecosystems I: How changes in physical habitats directly affect marine biota. *Global Change Biology, 20*(10), 3004–3025. https://doi.org/10.1111/gcb.12623
+
+Convey, P., & Peck, L. S. (2019). Antarctic environmental change and biological responses. *Science Advances, 5*(11), Article eaaz0888. https://doi.org/10.1126/sciadv.aaz0888 [Curated baseline]
 
 Cook, J. M., Tedstone, A. J., Williamson, C., McCutcheon, J., Hodson, A. J., Dayal, A., Skiles, M., Hofer, S., Bryant, R., McAree, O., McGonigle, A., Ryan, J., Anesio, A. M., Irvine-Fynn, T. D. L., Hubbard, A., Hanna, E., Flanner, M., Mayanna, S., Benning, L. G., … Tranter, M. (2020). Glacier algae accelerate melt rates on the south-western Greenland Ice Sheet. *The Cryosphere, 14*(1), 309–330. https://doi.org/10.5194/tc-14-309-2020
 
