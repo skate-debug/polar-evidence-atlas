@@ -19,6 +19,7 @@ from export_cold_seep_references import one, reference
 from prepare_public_data import restricted_paths
 from update_field_library import CACHE_ROOT, CONFIG, DATA, OUTPUT, ROOT, date_class, load_data, write_inventory, curate_memberships
 from update_zh_translations import claim_payload, digest, source_payload
+from evidence_tiers import stamp_sources
 
 FULL_TEXT = {"full_text_extracts", "publisher_full_text_extracts"}
 SEEP_LEDGERS = {"scs-cold-seeps": "cold_seep", "global-cold-seeps": "global_cold_seep"}
@@ -280,6 +281,7 @@ def materialize(library, packets):
     if added or source_title_changed:
         library["records"] = sorted(candidates.values(), key=lambda item: item["doi"])
         metadata["generated_at"] = max(row["reviewed_at"] for row in packets.values())
+        stamp_sources(sources, {item["doi"].lower(): item for item in load_data("sources.json", [])})
         for file, obj in (("sources", sources), ("claims", claims), ("metadata", metadata), ("i18n.zh-CN", translations)):
             dump(DATA / (file + ".json"), obj)
     elif metadata_changed:

@@ -15,6 +15,7 @@ from add_cold_seep_seed import HABITATS, SITE_REGION
 from citation_utils import bibliographic_date_parts
 from export_cold_seep_references import one
 from update_zh_translations import claim_payload, source_payload, concept_payload, digest
+from evidence_tiers import stamp_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -197,6 +198,7 @@ def main():
                 "access_level": source["curation"].get("access_level", "abstract"), "metadata_status": "verified",
                 "evidence_url": "https://doi.org/" + doi, "support_status": "supported_after_narrowing",
                 "reason": "Reviewed source profile retained from the initial SCS release.", "reason_zh": "保留南海冷泉首版中已核查的证据档案。"}
+    stamp_sources(sources, {item["doi"].lower(): item for item in read(DATA / "sources.json")})
     write(DATA / "sources.json", sources)
     write(DATA / "claims.json", claims)
     write(DATA / "concepts.json", concepts)

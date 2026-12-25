@@ -31,8 +31,20 @@ already curated; a second collection must not create a duplicate paper or claim.
    over-cited.
 6. Paraphrase findings. Do not commit copyrighted article text or abstracts
    unless their license clearly permits redistribution.
+7. Keep review depth and open-access status separate. `curation.access_level`
+   records what was inspected. `open_access.status` records gold, hybrid, green,
+   diamond, bronze, closed, or unknown. Do not treat `access_level` as an
+   open-access flag. If open-access status cannot be confirmed, mark it
+   `unknown`.
+8. Open-access papers belong in the full-text tier when the full text is
+   reviewed, with word-level claim extraction and locators. Subscription or
+   otherwise non-open-access papers may be included from the abstract and the
+   findings stated there; tag those records `abstract_only`. Bronze papers are
+   free to read: if the full text was reviewed, keep the full-text tier. An
+   abstract-only record must not present abstract findings as located full-text
+   claims. DOI citation remains available.
 
-提交时请提供 DOI 或其他永久标识符，并注明采样地点、时间、样品类型、分析方法、证据位置及主要局限。请区分实测结果与基因组、统计或模型推断，并以准确转述为主；除非许可证明确允许，不应提交受版权保护的论文原文或摘要。
+提交时请提供 DOI 或其他永久标识符，并注明采样地点、时间、样品类型、分析方法、证据位置及主要局限。请区分实测结果与基因组、统计或模型推断，并以准确转述为主；除非许可证明确允许，不应提交受版权保护的论文原文或摘要。核查深度与开放获取状态须分开记录：`access_level` 表示实际核查范围，不是开放获取标记。开放获取状态无法确认时记为 unknown。开放获取论文在核查全文后进入全文证据层；订阅或非开放获取论文可仅依据摘要及其所述主要发现收录，并标注为仅摘要。Bronze 论文可免费阅读，若已核查全文则保留全文层。仅摘要记录不得把摘要发现写成已定位的全文论断，但仍可按 DOI 引用。
 
 ## Validation / 本地核验
 

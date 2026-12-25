@@ -14,6 +14,13 @@ from datetime import date
 
 from update_zh_translations import claim_payload, concept_payload, digest, source_payload
 from review_releases import review_releases
+from evidence_tiers import (
+    ABSTRACT_LEVELS,
+    EVIDENCE_TIERS,
+    FULL_TEXT_LEVELS,
+    OPEN_ACCESS_STATUSES,
+    evidence_tier_for,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -143,6 +150,23 @@ def main() -> int:
             errors.append(f"{sid}: curated source must have curation.status=curated")
         if not curation.get("basis") or not re.match(r"^\d{4}-\d{2}-\d{2}$", curation.get("last_verified", "")):
             errors.append(f"{sid}: incomplete curation basis or verification date")
+        expected_tier = evidence_tier_for(curation.get("access_level"))
+        if curation.get("evidence_tier") not in EVIDENCE_TIERS:
+            errors.append(f"{sid}: curation.evidence_tier must be full_text, abstract_only, or limited")
+        elif curation.get("evidence_tier") != expected_tier:
+            errors.append(
+                f"{sid}: evidence_tier {curation.get('evidence_tier')!r} does not match "
+                f"review depth access_level {curation.get('access_level')!r}"
+            )
+        open_access = source.get("open_access")
+        if not isinstance(open_access, dict) or open_access.get("status") not in OPEN_ACCESS_STATUSES:
+            errors.append(f"{sid}: open_access.status must be a confirmed OA label or unknown")
+        elif open_access.get("status") == "unknown" and open_access.get("is_oa") is True:
+            errors.append(f"{sid}: unknown open-access status cannot be marked open access")
+        if curation.get("evidence_tier") == "abstract_only" and curation.get("access_level") in FULL_TEXT_LEVELS:
+            errors.append(f"{sid}: abstract-only tier cannot use a full-text access_level")
+        if curation.get("access_level") in ABSTRACT_LEVELS and curation.get("evidence_tier") != "abstract_only":
+            errors.append(f"{sid}: abstract review depth must be tagged abstract_only")
 
     promoted_candidate_ids = [source.get("candidate_id") for source in sources if source.get("candidate_id")]
     if duplicate_values(promoted_candidate_ids):
@@ -175,6 +199,18 @@ def main() -> int:
         for field in ("statement", "scope", "evidence_basis", "locator", "confidence_note"):
             if not isinstance(claim.get(field), str) or len(claim.get(field, "").strip()) < 3:
                 errors.append(f"{cid}: {field} must contain text")
+
+    sources_by_id = {source.get("id"): source for source in sources}
+    for claim in claims:
+        source = sources_by_id.get(claim.get("source_id"))
+        if not source:
+            continue
+        if source.get("curation", {}).get("evidence_tier") == "abstract_only":
+            locator = str(claim.get("locator", "")).lower()
+            if "abstract" not in locator:
+                errors.append(
+                    f"{claim.get('id')}: abstract-only source cannot present a finding as a located full-text claim"
+                )
 
     for sid in sorted(source_ids - claim_sources.keys()):
         errors.append(f"{sid}: curated source has no atomic claim")

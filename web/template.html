@@ -52,6 +52,7 @@
           <a href="#updates" data-i18n="nav_updates">Updates</a>
           <a href="#coverage" data-i18n="nav_regions">Regions</a>
           <a href="#explorer" data-i18n="nav_evidence">Evidence</a>
+          <a href="?view=timeline#timelinePanel" data-timeline-link data-i18n="nav_timeline">Timeline</a>
           <a href="#discovery" data-i18n="nav_literature">Discovery</a>
           <a href="#project" data-i18n="nav_project">Project</a>
         </nav>
@@ -88,6 +89,8 @@
           <div class="folio-facts" role="group" aria-label="Atlas totals" data-i18n-aria="graph_totals">
             <button type="button" id="startCurated"><span data-i18n="stat_sources">Curated papers</span> <strong id="statSources">–</strong></button>
             <button type="button" id="startFullText"><span data-i18n="stat_full_text">Full-text reviewed</span> <strong id="statReviewed">–</strong></button>
+            <button type="button" id="startAbstractOnly"><span data-i18n="stat_abstract_only">Abstract-only evidence</span> <strong id="statAbstractOnly">–</strong></button>
+            <a class="folio-timeline" id="startTimeline" href="?view=timeline#timelinePanel" data-timeline-link data-i18n="stat_timeline">Evidence by year</a>
           </div>
         </div>
         <figure class="field-plate" id="fieldPlate" data-habitat="ice" aria-labelledby="plateTitle">
@@ -189,6 +192,7 @@
         </div>
         <p class="search-note" id="searchNote" role="status" aria-live="polite" hidden></p>
         <button class="review-toggle" id="fullTextFilter" type="button" aria-pressed="false"><span class="review-switch" aria-hidden="true"></span><span data-i18n="full_text_only">Full text only</span></button>
+        <label class="tier-filter" for="evidenceTierFilter"><span data-i18n="evidence_tier_filter">Evidence tier</span><select id="evidenceTierFilter"></select></label>
         <details class="filter-details">
           <summary data-i18n="refine_corpus">Refine corpus</summary>
           <div class="filter-stack">
@@ -217,8 +221,12 @@
           <button type="button" data-desk-mode="graph" aria-pressed="false"><span data-i18n="mode_graph">Connections</span></button>
           <button type="button" data-desk-mode="compare" aria-pressed="false"><span data-i18n="mode_compare">Compare</span> <span id="compareCount" class="mode-count" hidden></span></button>
           <button type="button" data-desk-mode="coverage" aria-pressed="false"><span data-i18n="mode_coverage">Coverage</span></button>
+          <button type="button" data-desk-mode="timeline" aria-pressed="false"><span data-i18n="mode_timeline">Timeline</span></button>
+          <button type="button" data-desk-mode="related" aria-pressed="false"><span data-i18n="mode_related">Related claims</span></button>
         </div>
         <div class="desk-tools">
+          <button class="text-button" type="button" id="exportBibtex" data-i18n="export_bibtex">Export BibTeX</button>
+          <button class="text-button" type="button" id="exportReferences" data-i18n="export_references">Export reference list</button>
           <button class="text-button" type="button" id="copyViewLink" data-i18n="copy_view">Copy link to this view</button>
           <label class="desk-sort" for="curatedSort"><span data-i18n="sort_label">Sort</span><select id="curatedSort"></select></label>
         </div>
@@ -276,6 +284,26 @@
             <div><h2 id="coverageMatrixTitle" data-i18n="coverage_matrix_title">What the evidence covers</h2><p data-i18n="coverage_matrix_intro">Each cell counts curated papers that support at least one claim of that kind. Select a cell to read them; empty cells show where the atlas has nothing yet.</p></div>
           </header>
           <div id="coverageBody"></div>
+        </section>
+
+        <section class="panel timeline-panel" id="timelinePanel" tabindex="-1" aria-labelledby="timelineTitle" hidden>
+          <header class="panel-header">
+            <div><h2 id="timelineTitle" data-i18n="timeline_title">Evidence by year</h2><p data-i18n="timeline_intro">This view counts curated papers and claims already in the atlas, grouped by publication year. It does not add new findings.</p></div>
+          </header>
+          <div class="timeline-controls">
+            <label for="timelineTopic"><span data-i18n="timeline_topic">Topic</span><select id="timelineTopic"></select></label>
+          </div>
+          <div id="timelineBody"></div>
+        </section>
+
+        <section class="panel related-panel" id="relatedPanel" tabindex="-1" aria-labelledby="relatedTitle" hidden>
+          <header class="panel-header">
+            <div><h2 id="relatedTitle" data-i18n="related_title">Related claims</h2><p data-i18n="related_intro">Claims are linked only when they share a recorded concept, subject, or object. The atlas does not infer extra relationships.</p></div>
+          </header>
+          <div class="timeline-controls">
+            <label for="relatedConcept"><span data-i18n="related_concept">Shared concept</span><select id="relatedConcept"></select></label>
+          </div>
+          <div id="relatedBody"></div>
         </section>
       </section>
     </div>
