@@ -11480,6 +11480,790 @@
       "schema:sameAs": "https://doi.org/10.1073/pnas.2207024119"
     },
     {
+      "@id": "src:fl-alaska-permafrost-shallow-groundwater",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The dominance and growth of shallow groundwater resources in continuous permafrost environments",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1073/pnas.2317873121",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2317873121"
+    },
+    {
+      "@id": "src:fl-amoc-weakening-reduces-arctic-warming",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Impacts of Atlantic meridional overturning circulation weakening on Arctic amplification",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1073/pnas.2402322121",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2402322121"
+    },
+    {
+      "@id": "src:fl-antarctic-basal-thaw-mass-loss-sensitivity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ice mass loss sensitivity to the Antarctic ice sheet basal thermal state",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32632-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32632-2"
+    },
+    {
+      "@id": "src:fl-antarctic-coastal-exposure-1979-2020",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Change and variability in Antarctic coastal exposure, 1979–2020",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-28676-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-28676-z"
+    },
+    {
+      "@id": "src:fl-antarctic-environmental-change-biological-responses",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antarctic environmental change and biological responses",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1126/sciadv.aaz0888",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.aaz0888"
+    },
+    {
+      "@id": "src:fl-antarctic-ice-discharge-variability-buttressing",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High spatial and temporal variability in Antarctic ice discharge linked to ice shelf buttressing and bed geometry",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-022-13517-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-022-13517-2"
+    },
+    {
+      "@id": "src:fl-antarctic-ice-loss-climate-model-uncertainty",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate model differences contribute deep uncertainty in future Antarctic ice loss",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.add7082",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.add7082"
+    },
+    {
+      "@id": "src:fl-antarctic-polynya-daily-edges-dataset",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A dataset of the daily edge of each polynya in the Antarctic",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41597-024-03848-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-024-03848-2"
+    },
+    {
+      "@id": "src:fl-antarctic-polynya-trends-and-cycles",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Emerging long-term trends and interdecadal cycles in Antarctic polynyas",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1073/pnas.2321595121",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2321595121"
+    },
+    {
+      "@id": "src:fl-antarctic-sea-ice-decadal-prediction",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Decadal oscillation provides skillful multiyear predictions of Antarctic sea ice",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-44094-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-44094-1"
+    },
+    {
+      "@id": "src:fl-antarctic-sea-ice-variability-human-influence",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Role of anthropogenic forcing in Antarctic sea ice variability simulated in climate models",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-54485-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-54485-7"
+    },
+    {
+      "@id": "src:fl-antarctic-shelf-bathymetry-gravity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bathymetry of the Antarctic continental shelf and ice shelf cavities from circumpolar gravity anomalies and other data",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41598-024-81599-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-024-81599-1"
+    },
+    {
+      "@id": "src:fl-antarctica-last-interglacial-sea-level",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Constraining the contribution of the Antarctic Ice Sheet to Last Interglacial sea level",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.adf0198",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adf0198"
+    },
+    {
+      "@id": "src:fl-arctic-atmospheric-river-trends-ocean-cycles",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The role of interdecadal climate oscillations in driving Arctic atmospheric river trends",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-45159-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-45159-5"
+    },
+    {
+      "@id": "src:fl-arctic-char-ringed-seal-diet-change",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Changing environmental conditions have altered the feeding ecology of two keystone Arctic marine predators",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41598-023-39091-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-023-39091-9"
+    },
+    {
+      "@id": "src:fl-arctic-climate-trends-from-space",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate trends in the Arctic as observed from space",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1002/wcc.277",
+      "schema:sameAs": "https://doi.org/10.1002/wcc.277"
+    },
+    {
+      "@id": "src:fl-arctic-coastal-aquifers-carbon-nitrogen",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Coastal Supra‐Permafrost Aquifers of the Arctic and Their Significant Groundwater, Carbon, and Nitrogen Fluxes",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1029/2024gl109142",
+      "schema:sameAs": "https://doi.org/10.1029/2024gl109142"
+    },
+    {
+      "@id": "src:fl-arctic-freshwater-amoc-status-prospects",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Arctic freshwater impact on the Atlantic Meridional Overturning Circulation: status and prospects",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1098/rsta.2022.0185",
+      "schema:sameAs": "https://doi.org/10.1098/rsta.2022.0185"
+    },
+    {
+      "@id": "src:fl-arctic-ice-factories-rise-and-fall",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rise and fall of sea ice production in the Arctic Ocean’s ice factories",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-34785-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-34785-6"
+    },
+    {
+      "@id": "src:fl-arctic-ice-loss-strong-el-nino-frequency",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Arctic sea-ice loss is projected to lead to more frequent strong El Niño events",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32705-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32705-2"
+    },
+    {
+      "@id": "src:fl-arctic-organic-aerosol-sources",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Equal abundance of summertime natural and wintertime anthropogenic Arctic organic aerosols",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41561-021-00891-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41561-021-00891-1"
+    },
+    {
+      "@id": "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Aquatic biomass is a major source to particulate organic matter export in large Arctic rivers",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1073/pnas.2209883120",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2209883120"
+    },
+    {
+      "@id": "src:fl-arctic-sea-ice-air-interactions-weaken-enso",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Arctic sea ice–air interactions weaken El Niño–Southern Oscillation",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adk3990",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adk3990"
+    },
+    {
+      "@id": "src:fl-arctic-solar-absorption-trends",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Emerging Trends in Arctic Solar Absorption",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1029/2021gl095813",
+      "schema:sameAs": "https://doi.org/10.1029/2021gl095813"
+    },
+    {
+      "@id": "src:fl-arctic-summer-mercury-reemission-isotopes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Mercury isotope evidence for Arctic summertime re-emission of mercury from the cryosphere",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32440-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32440-8"
+    },
+    {
+      "@id": "src:fl-arctic-trail-access-projected-decrease",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Projected decrease in trail access in the Arctic",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s43247-023-00685-w",
+      "schema:sameAs": "https://doi.org/10.1038/s43247-023-00685-w"
+    },
+    {
+      "@id": "src:fl-barents-kara-ice-variability-enso",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Origins of Barents-Kara sea-ice interannual variability modulated by the Atlantic pathway of El Niño–Southern Oscillation",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-36136-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-36136-5"
+    },
+    {
+      "@id": "src:fl-barents-sea-methane-and-oil-leakage",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Widespread natural methane and oil leakage from sub-marine Arctic reservoirs",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37514-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37514-9"
+    },
+    {
+      "@id": "src:fl-beaufort-seafloor-permafrost-changes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rapid seafloor changes associated with the degradation of Arctic submarine permafrost",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1073/pnas.2119105119",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2119105119"
+    },
+    {
+      "@id": "src:fl-bowhead-migration-sea-ice-bering-strait",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sea ice directs changes in bowhead whale phenology through the Bering Strait",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1186/s40462-023-00374-5",
+      "schema:sameAs": "https://doi.org/10.1186/s40462-023-00374-5"
+    },
+    {
+      "@id": "src:fl-cadman-glacier-ocean-driven-speed-up",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ocean warming drives rapid dynamic activation of marine-terminating glacier on the west Antarctic Peninsula",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-42970-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-42970-4"
+    },
+    {
+      "@id": "src:fl-canadian-arctic-deglacial-petrogenic-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deglacial release of petrogenic and permafrost carbon from the Canadian Arctic impacting the carbon cycle",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-34725-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-34725-4"
+    },
+    {
+      "@id": "src:fl-central-arctic-aerosol-warm-air-intrusion",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A central arctic extreme aerosol event triggered by a warm air-mass intrusion",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32872-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32872-2"
+    },
+    {
+      "@id": "src:fl-central-arctic-ice-nucleating-particles-annual-cycle",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Annual cycle observations of aerosols capable of ice formation in central Arctic clouds",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-31182-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-31182-x"
+    },
+    {
+      "@id": "src:fl-dotson-ice-shelf-seasonal-circulation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal variability of ocean circulation near the Dotson Ice Shelf, Antarctica",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-28751-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-28751-5"
+    },
+    {
+      "@id": "src:fl-east-antarctica-ancient-river-landscape",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "An ancient river landscape preserved beneath the East Antarctic Ice Sheet",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-42152-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-42152-2"
+    },
+    {
+      "@id": "src:fl-east-antarctica-warm-water-mass-loss",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Increased warm water intrusions could cause mass loss in East Antarctica during the next 200 years",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37553-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37553-2"
+    },
+    {
+      "@id": "src:fl-eurasian-arctic-nutrient-pathways",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Nutrient pathways and their susceptibility to past and future change in the Eurasian Arctic Ocean",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1007/s13280-021-01673-0",
+      "schema:sameAs": "https://doi.org/10.1007/s13280-021-01673-0"
+    },
+    {
+      "@id": "src:fl-expert-judgement-sea-level-uncertainty",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ice Sheet and Climate Processes Driving the Uncertainty in Projections of Future Sea Level Rise: Findings From a Structured Expert Judgement Approach",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1029/2022ef002772",
+      "schema:sameAs": "https://doi.org/10.1029/2022ef002772"
+    },
+    {
+      "@id": "src:fl-fur-seal-population-history-krill",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Demographic Reconstruction of Antarctic Fur Seals Supports the Krill Surplus Hypothesis",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.3390/genes13030541",
+      "schema:sameAs": "https://doi.org/10.3390/genes13030541"
+    },
+    {
+      "@id": "src:fl-greenland-basal-melt-from-surface-water",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rapid basal melting of the Greenland Ice Sheet from surface meltwater drainage",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1073/pnas.2116036119",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2116036119"
+    },
+    {
+      "@id": "src:fl-greenland-clouds-darkening-ice-melt",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Decreasing surface albedo signifies a growing importance of clouds for Greenland Ice Sheet meltwater production",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-31434-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-31434-w"
+    },
+    {
+      "@id": "src:fl-greenland-glacial-dust-sources",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Greenland Ice Core Record of Last Glacial Dust Sources and Atmospheric Circulation",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1029/2022jd036597",
+      "schema:sameAs": "https://doi.org/10.1029/2022jd036597"
+    },
+    {
+      "@id": "src:fl-greenland-outlet-glaciers-temperate-ice",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Complex motion of Greenland Ice Sheet outlet glaciers with basal temperate ice",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.abq5180",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.abq5180"
+    },
+    {
+      "@id": "src:fl-greenland-summer-circulation-snow-cover",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Summer atmospheric circulation over Greenland in response to Arctic amplification and diminished spring snow cover",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-39466-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-39466-6"
+    },
+    {
+      "@id": "src:fl-grounding-line-stability-no-general-rule",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "No general stability conditions for marine ice-sheet grounding lines in the presence of feedbacks",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-29892-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-29892-3"
+    },
+    {
+      "@id": "src:fl-helheim-glacier-speed-runoff-front",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Helheim Glacier ice velocity variability responds to runoff and terminus position change at different timescales",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-33292-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-33292-y"
+    },
+    {
+      "@id": "src:fl-holocene-thinning-central-greenland",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Holocene thinning in central Greenland controlled by the Northeast Greenland Ice Stream",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-50772-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-50772-5"
+    },
+    {
+      "@id": "src:fl-ice-sheet-freshwater-competing-feedbacks",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Competing climate feedbacks of ice sheet freshwater discharge in a warming world",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-49604-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-49604-3"
+    },
+    {
+      "@id": "src:fl-icelines-ice-shelf-front-positions",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "IceLines – A new data set of Antarctic ice shelf front positions",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41597-023-02045-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-023-02045-x"
+    },
+    {
+      "@id": "src:fl-indian-ocean-antarctic-spring-sea-ice",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Weakened western Indian Ocean dominance on Antarctic sea ice variability in a changing climate",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-47655-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-47655-0"
+    },
+    {
+      "@id": "src:fl-kara-laptev-winter-freshwater-transport",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Intense zonal freshwater transport in the Eurasian Arctic during ice-covered season revealed by in situ measurements",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41598-023-43524-w",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-023-43524-w"
+    },
+    {
+      "@id": "src:fl-larsen-c-melt-tropical-pacific",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Central tropical Pacific convection drives extreme high temperatures and surface melt on the Larsen C Ice Shelf, Antarctic Peninsula",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-31119-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-31119-4"
+    },
+    {
+      "@id": "src:fl-lena-delta-seasonal-nitrogen",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal nitrogen fluxes of the Lena River Delta",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1007/s13280-021-01665-0",
+      "schema:sameAs": "https://doi.org/10.1007/s13280-021-01665-0"
+    },
+    {
+      "@id": "src:fl-marginal-ice-zone-summer-mercury",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Marginal Ice Zone as a dominant source region of atmospheric mercury during central Arctic summertime",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-40660-9",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-40660-9"
+    },
+    {
+      "@id": "src:fl-maud-rise-polynya-wind-driven-salt",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ekman-driven salt transport as a key mechanism for open-ocean polynya formation at Maud Rise",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adj0777",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adj0777"
+    },
+    {
+      "@id": "src:fl-mid-holocene-river-heat-arctic-sea-ice",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Enhanced Arctic sea ice melting controlled by larger heat discharge of mid-Holocene rivers",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-33106-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-33106-1"
+    },
+    {
+      "@id": "src:fl-mosaic-surface-energy-budget-dataset",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Continuous observations of the surface energy budget and meteorology over the Arctic sea ice during MOSAiC",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41597-023-02415-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-023-02415-5"
+    },
+    {
+      "@id": "src:fl-mosaic-year-of-ocean-turbulence",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "A full year of turbulence measurements from a drift campaign in the Arctic Ocean 2019–2020",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41597-022-01574-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-022-01574-1"
+    },
+    {
+      "@id": "src:fl-mosaic-year-round-trace-gases",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Year-round trace gas measurements in the central Arctic during the MOSAiC expedition",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41597-022-01769-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-022-01769-6"
+    },
+    {
+      "@id": "src:fl-nivl-lazarev-ice-shelf-bathymetry",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Coastal bathymetry in central Dronning Maud Land controls ice shelf stability",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41598-024-51882-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-024-51882-2"
+    },
+    {
+      "@id": "src:fl-northeast-greenland-ice-crystal-hardening",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Crystal orientation fabric anisotropy causes directional hardening of the Northeast Greenland Ice Stream",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-38139-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-38139-8"
+    },
+    {
+      "@id": "src:fl-northeast-greenland-ice-stream-onset-speeding-up",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Accelerating ice flow at the onset of the Northeast Greenland Ice Stream",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32999-2",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32999-2"
+    },
+    {
+      "@id": "src:fl-northeast-greenland-ice-stream-young-margins",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Shear margins in upper half of Northeast Greenland Ice Stream were established two millennia ago",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-45021-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-45021-8"
+    },
+    {
+      "@id": "src:fl-northeast-greenland-shelf-atlantic-water-warming",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Vertical redistribution of principle water masses on the Northeast Greenland Shelf",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-35413-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-35413-z"
+    },
+    {
+      "@id": "src:fl-pacific-swings-antarctic-sea-ice-decline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pacific sub-decadal sea surface temperature variations contributed to recent Antarctic Sea ice decline trend",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-58788-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-58788-1"
+    },
+    {
+      "@id": "src:fl-pan-arctic-marine-species-richness-trends",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Pan-Arctic marine biodiversity and species co-occurrence patterns under recent climate",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41598-023-30943-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-023-30943-y"
+    },
+    {
+      "@id": "src:fl-past-warm-deep-water-ross-ice-shelf",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Past intrusion of Circumpolar Deep Water in the Ross Sea: Impacts on the ancient Ross Ice Shelf",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1126/sciadv.adt7075",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adt7075"
+    },
+    {
+      "@id": "src:fl-permafrost-carbon-degradation-kolyma-lena",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Degrading permafrost river catchments and their impact on Arctic Ocean nearshore processes",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1007/s13280-021-01666-z",
+      "schema:sameAs": "https://doi.org/10.1007/s13280-021-01666-z"
+    },
+    {
+      "@id": "src:fl-russian-arctic-sea-ice-siberian-wildfires",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Rapid summer Russian Arctic sea-ice loss enhances the risk of recent Eastern Siberian wildfires",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-024-49677-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-024-49677-0"
+    },
+    {
+      "@id": "src:fl-russian-rivers-mercury-sediment-decline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Multidecadal declines in particulate mercury and sediment export from Russian rivers in the pan-Arctic basin",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1073/pnas.2119857119",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2119857119"
+    },
+    {
+      "@id": "src:fl-scotia-sea-dust-and-productivity",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Antiphased dust deposition and productivity in the Antarctic Zone over 1.5 million years",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-29642-5",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-29642-5"
+    },
+    {
+      "@id": "src:fl-sea-ice-air-interactions-multidecadal-variability",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Sea ice–air interactions amplify multidecadal variability in the North Atlantic and Arctic region",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-29810-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-29810-7"
+    },
+    {
+      "@id": "src:fl-southern-ocean-carbon-heat-impact-climate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Southern ocean carbon and heat impact on climate",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1098/rsta.2022.0056",
+      "schema:sameAs": "https://doi.org/10.1098/rsta.2022.0056"
+    },
+    {
+      "@id": "src:fl-southern-ocean-co2-sink-climate-variability",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Climate-driven variability of the Southern Ocean CO 2 sink",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1098/rsta.2022.0055",
+      "schema:sameAs": "https://doi.org/10.1098/rsta.2022.0055"
+    },
+    {
+      "@id": "src:fl-southern-ocean-direct-co2-uptake",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Direct observational evidence of strong CO 2 uptake in the Southern Ocean",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adn5781",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adn5781"
+    },
+    {
+      "@id": "src:fl-southern-ocean-freshening-glacier-melt",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Intense ocean freshening from melting glacier around the Antarctica during early twenty-first century",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-021-04231-6",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-021-04231-6"
+    },
+    {
+      "@id": "src:fl-southern-ocean-respired-carbon-millennial-co2",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biological and physical controls in the Southern Ocean on past millennial-scale atmospheric CO2 changes",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ncomms11539",
+      "schema:sameAs": "https://doi.org/10.1038/ncomms11539"
+    },
+    {
+      "@id": "src:fl-southern-ocean-role-climate-response-cmip6",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The role of the Southern Ocean in the global climate response to carbon emissions",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1098/rsta.2022.0062",
+      "schema:sameAs": "https://doi.org/10.1098/rsta.2022.0062"
+    },
+    {
+      "@id": "src:fl-southern-ocean-sea-level-under-ice-dataset",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Southern ocean sea level anomaly in the sea ice-covered sector from multimission satellite observations",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41597-022-01166-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41597-022-01166-z"
+    },
+    {
+      "@id": "src:fl-spinning-floes-arctic-eddies",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Spinning ice floes reveal intensification of mesoscale eddies in the western Arctic Ocean",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-022-10712-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-022-10712-z"
+    },
+    {
+      "@id": "src:fl-spring-arctic-cyclones-climate-change",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The influence of recent and future climate change on spring Arctic cyclones",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-34126-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-34126-7"
+    },
+    {
+      "@id": "src:fl-steenstrup-glacier-atlantic-water-retreat",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Atlantic water intrusion triggers rapid retreat and regime change at previously stable Greenland glacier",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37764-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37764-7"
+    },
+    {
+      "@id": "src:fl-terra-nova-bay-salty-shelf-water-rate",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "High Salinity Shelf Water production rates in Terra Nova Bay, Ross Sea from high-resolution salinity observations",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1038/s41467-023-43880-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-43880-1"
+    },
+    {
+      "@id": "src:fl-three-poles-amplification-cmip6",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Polar amplification comparison among Earth’s three poles under different socioeconomic scenarios from CMIP6 surface air temperature",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41598-022-21060-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41598-022-21060-3"
+    },
+    {
+      "@id": "src:fl-thwaites-glacier-geological-sketch-map",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Geological sketch map and implications for ice flow of Thwaites Glacier, West Antarctica, from integrated aerogeophysical observations",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1126/sciadv.adf2639",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adf2639"
+    },
+    {
+      "@id": "src:fl-thwaites-subglacial-lake-discharge-melt",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The influence of subglacial lake discharge on Thwaites Glacier ice-shelf melting and grounding-line retreat",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41467-025-57417-1",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-025-57417-1"
+    },
+    {
+      "@id": "src:fl-totten-ice-shelf-1960s-speed-up",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Satellite record reveals 1960s acceleration of Totten Ice Shelf in East Antarctica",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-39588-x",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-39588-x"
+    },
+    {
+      "@id": "src:fl-upper-arctic-ocean-warming-summer-atmosphere",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Recent upper Arctic Ocean warming expedited by summertime atmospheric processes",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-28047-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-28047-8"
+    },
+    {
+      "@id": "src:fl-upper-ocean-eddies-marginal-ice-zone",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Heavy footprints of upper-ocean eddies on weakened Arctic sea ice in marginal ice zones",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-29663-0",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-29663-0"
+    },
+    {
+      "@id": "src:fl-weddell-dense-water-export-warm-inflow",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Observational evidence for on-shelf heat transport driven by dense water export in the Weddell Sea",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-36580-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-36580-3"
+    },
+    {
+      "@id": "src:fl-west-antarctic-snowfall-tropical-links",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Century-long West Antarctic snow accumulation changes induced by tropical teleconnections",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1126/sciadv.adr2821",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adr2821"
+    },
+    {
+      "@id": "src:fl-west-antarctica-holocene-seasons",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Seasonal temperatures in West Antarctica during the Holocene",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41586-022-05411-8",
+      "schema:sameAs": "https://doi.org/10.1038/s41586-022-05411-8"
+    },
+    {
+      "@id": "src:fl-west-greenland-lakes-after-atmospheric-rivers",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Abrupt transformation of West Greenland lakes following compound climate extremes associated with atmospheric rivers",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1073/pnas.2413855122",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.2413855122"
+    },
+    {
+      "@id": "src:fl-wilkes-basin-ice-sheet-past-interglacials",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Wilkes subglacial basin ice sheet response to Southern Ocean warming during late Pleistocene interglacials",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41467-022-32847-3",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-022-32847-3"
+    },
+    {
+      "@id": "src:fl-wilkes-basin-last-interglacial-ice-loss",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Multiple episodes of ice loss from the Wilkes Subglacial Basin during the Last Interglacial",
+      "schema:datePublished": 2023,
+      "schema:identifier": "10.1038/s41467-023-37325-y",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-023-37325-y"
+    },
+    {
+      "@id": "src:fl-winter-water-thinning-antarctic-sea-ice-decline",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Wind-triggered Antarctic sea-ice decline preconditioned by thinning Winter Water",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1038/s41558-026-02601-4",
+      "schema:sameAs": "https://doi.org/10.1038/s41558-026-02601-4"
+    },
+    {
+      "@id": "src:fl-yukon-delta-ocean-organic-carbon-model",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "The Transformation and Export of Organic Carbon Across an Arctic River‐Delta‐Ocean Continuum",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1029/2022jg007139",
+      "schema:sameAs": "https://doi.org/10.1029/2022jg007139"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -37657,6 +38441,3338 @@
         "@id": "src:fl-young-sound-fjord-metabolism-meltwater"
       },
       "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-alaska-permafrost-shallow-groundwater-young-local-water-dominates",
+      "@type": "pkg:Claim",
+      "schema:text": "Water feeding streams, springs and river ice was mostly young water from local rain and snow.",
+      "pkg:subject": {
+        "@id": "src:fl-alaska-permafrost-shallow-groundwater"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:permafrost"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-alaska-permafrost-shallow-groundwater"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-alaska-permafrost-shallow-groundwater-warm-years-feed-next-winters-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "River ice (aufeis) in northern Alaska tended to be larger after a warm year; the link was significant for two of four ice fields.",
+      "pkg:subject": {
+        "@id": "src:fl-alaska-permafrost-shallow-groundwater"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-alaska-permafrost-shallow-groundwater"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amoc-weakening-reduces-arctic-warming-arctic-warms-more-slowly",
+      "@type": "pkg:Claim",
+      "schema:text": "With the overturning weakening, the Arctic warmed by 0.72 °C per decade; with it held steady, by 0.85 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-amoc-weakening-reduces-arctic-warming"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amoc-weakening-reduces-arctic-warming"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amoc-weakening-reduces-arctic-warming-two-degrees-less-by-late-century",
+      "@type": "pkg:Claim",
+      "schema:text": "The weaker overturning leaves most of the Arctic about 2 °C less warm in 2081–2100.",
+      "pkg:subject": {
+        "@id": "src:fl-amoc-weakening-reduces-arctic-warming"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amoc-weakening-reduces-arctic-warming"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-basal-thaw-mass-loss-sensitivity-two-east-antarctic-regions-lose-most",
+      "@type": "pkg:Claim",
+      "schema:text": "Enderby–Kemp and George V–Adélie lands were the most sensitive, losing about 20 Gt per year in the strongest thaw test.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-basal-thaw-mass-loss-sensitivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-basal-thaw-mass-loss-sensitivity"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-basal-thaw-mass-loss-sensitivity-amundsen-sea-barely-responds",
+      "@type": "pkg:Claim",
+      "schema:text": "The Amundsen Sea Embayment, already losing ice fast, responded little to more thaw at its base.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-basal-thaw-mass-loss-sensitivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:amundsen-sea"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-basal-thaw-mass-loss-sensitivity"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-coastal-exposure-1979-2020-half-the-coast-open-in-february",
+      "@type": "pkg:Claim",
+      "schema:text": "At the yearly peak in late February, about half of the Antarctic coast (8,950 ± 1,210 of 17,850 km) has no sea ice in front of it.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-coastal-exposure-1979-2020"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-coastal-exposure-1979-2020"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-coastal-exposure-1979-2020-only-amundsen-bellingshausen-clearly-more-open",
+      "@type": "pkg:Claim",
+      "schema:text": "The length of Antarctic coast without sea ice grew clearly and for most of the year only in the Amundsen–Bellingshausen sector, by up to 44 km per year at the peak.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-coastal-exposure-1979-2020"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:amundsen-sea"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-coastal-exposure-1979-2020"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-environmental-change-biological-responses-one-degree-doubled-growth",
+      "@type": "pkg:Claim",
+      "schema:text": "On heated panels on the Antarctic seabed, 1 °C of warming doubled growth rates, but 2 °C took some species to or past their limits.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-environmental-change-biological-responses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:antarctic-benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-environmental-change-biological-responses"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-environmental-change-biological-responses-peninsula-warming-paused",
+      "@type": "pkg:Claim",
+      "schema:text": "Strong warming of the air over the Antarctic Peninsula has paused since about 2000 but is expected to resume.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-environmental-change-biological-responses"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-environmental-change-biological-responses"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-discharge-variability-buttressing-amundsen-glaciers-gained-most",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice discharge rose by 21 ± 2% at Thwaites, 14 ± 2% at Pine Island and 29 ± 6% at Smith Glacier.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-discharge-variability-buttressing"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:amundsen-sea"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-discharge-variability-buttressing"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-discharge-variability-buttressing-cook-ninnis-mertz-steady",
+      "@type": "pkg:Claim",
+      "schema:text": "Three large East Antarctic glaciers, Cook, Ninnis and Mertz, changed little.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-discharge-variability-buttressing"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-discharge-variability-buttressing"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-loss-climate-model-uncertainty-cliff-collapse-changes-the-answer",
+      "@type": "pkg:Claim",
+      "schema:text": "By 2100, the median sea-level rise from Antarctica was close to 0.3 m with ice-cliff collapse included and 0.02 m without it.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-loss-climate-model-uncertainty"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:relative-sea-level-change"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-loss-climate-model-uncertainty"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-ice-loss-climate-model-uncertainty-some-models-8-degrees-too-warm",
+      "@type": "pkg:Claim",
+      "schema:text": "Some climate models made the air over the ice shelves up to 8 °C too warm.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-ice-loss-climate-model-uncertainty"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:climate-model-mean-state"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-ice-loss-climate-model-uncertainty"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-polynya-daily-edges-dataset-174-polynyas-found",
+      "@type": "pkg:Claim",
+      "schema:text": "The dataset picks out 174 polynyas around Antarctica, three times the number traditionally counted.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-polynya-daily-edges-dataset"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:coastal-polynya"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-polynya-daily-edges-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-polynya-daily-edges-dataset-few-polynyas-hold-most-area",
+      "@type": "pkg:Claim",
+      "schema:text": "About 80% of coastal polynyas open on fewer than 120 days a year, while the frequent 20% or so make up about 80% of the area.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-polynya-daily-edges-dataset"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:coastal-polynya"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-polynya-daily-edges-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-polynya-trends-and-cycles-polynyas-grew-in-most-sectors",
+      "@type": "pkg:Claim",
+      "schema:text": "Over 44 years polynya area grew in every sector except the Amundsen and Bellingshausen, mostly because coastal polynyas became larger rather than more numerous.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-polynya-trends-and-cycles"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:coastal-polynya"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-polynya-trends-and-cycles"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-polynya-trends-and-cycles-ross-sector-16-year-cycle",
+      "@type": "pkg:Claim",
+      "schema:text": "Coastal polynyas in the Ross sector follow a cycle of about 16 years.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-polynya-trends-and-cycles"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:coastal-polynya"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-polynya-trends-and-cycles"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-decadal-prediction-slow-cycle-in-ross-amundsen-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "Sea ice in the Ross–Amundsen sector swings over 8–16 years, most strongly at 12–14 years, in step with a slow Pacific cycle.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-decadal-prediction"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-decadal-prediction"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-decadal-prediction-useful-forecasts-seven-years-ahead",
+      "@type": "pkg:Claim",
+      "schema:text": "A statistical model built on this slow cycle predicted sea ice in the Ross–Amundsen sector up to 7 years ahead.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-decadal-prediction"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-decadal-prediction"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-variability-human-influence-deep-mixing-leads-without-growing-forcing",
+      "@type": "pkg:Claim",
+      "schema:text": "With human influence held constant, deep mixing in the Southern Ocean plays the largest role in sea-ice swings.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-variability-human-influence"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-variability-human-influence"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-sea-ice-variability-human-influence-winds-matter-more-as-forcing-grows",
+      "@type": "pkg:Claim",
+      "schema:text": "As human influence grows, deep mixing weakens and the Southern Annular Mode, a pattern of westerly winds, plays a larger role.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-sea-ice-variability-human-influence"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:southern-annular-mode"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-sea-ice-variability-human-influence"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-shelf-bathymetry-gravity-deeper-troughs-under-shelves",
+      "@type": "pkg:Claim",
+      "schema:text": "Gravity data point to a trough 100 km wide and 1,500 m deep under the Abbot Ice Shelf and two 1,500 m channels under the Brunt Ice Shelf, 300–400 m deeper than the earlier map (IBCSO v2).",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-shelf-bathymetry-gravity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:bathymetry"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-shelf-bathymetry-gravity"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctic-shelf-bathymetry-gravity-shallow-shelf-edge-shields-brunt",
+      "@type": "pkg:Claim",
+      "schema:text": "At Brunt–Stancomb, warm water sits at about 800 m, below the 400–600 m deep shelf edge, which helps keep it out.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctic-shelf-bathymetry-gravity"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "driver:bathymetry"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctic-shelf-bathymetry-gravity"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctica-last-interglacial-sea-level-antarctic-peak-about-6-m",
+      "@type": "pkg:Claim",
+      "schema:text": "Antarctica's contribution to sea level peaked at about 5.7 m (68% range 3.6–8.7 m), probably before 126,000 years ago.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctica-last-interglacial-sea-level"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:relative-sea-level-change"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctica-last-interglacial-sea-level"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-antarctica-last-interglacial-sea-level-west-antarctica-alone-unlikely",
+      "@type": "pkg:Claim",
+      "schema:text": "There is less than a 12% chance that West Antarctica alone could have supplied that much.",
+      "pkg:subject": {
+        "@id": "src:fl-antarctica-last-interglacial-sea-level"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:west-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-antarctica-last-interglacial-sea-level"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-atmospheric-river-trends-ocean-cycles-atlantic-side-twice-as-fast",
+      "@type": "pkg:Claim",
+      "schema:text": "From 1981 to 2021 Arctic atmospheric rivers became more frequent by 0.42% per decade on the Atlantic side and 0.19% on the Pacific side.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-atmospheric-river-trends-ocean-cycles"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:arctic-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-atmospheric-river-trends-ocean-cycles"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-atmospheric-river-trends-ocean-cycles-ocean-cycles-blur-projections",
+      "@type": "pkg:Claim",
+      "schema:text": "Removing two slow ocean cycles cut the spread of projected trends in Arctic atmospheric rivers by 24%.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-atmospheric-river-trends-ocean-cycles"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "region:arctic-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-atmospheric-river-trends-ocean-cycles"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-char-ringed-seal-diet-change-seals-feed-more-in-open-water",
+      "@type": "pkg:Claim",
+      "schema:text": "Ringed seals fed more in open water in years with cooler sea and more plankton.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-char-ringed-seal-diet-change"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "taxon:pinnipeds"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-char-ringed-seal-diet-change"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-char-ringed-seal-diet-change-changes-tied-to-the-environment",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors tie diet changes in both species to sea ice, sea temperature and plankton growth.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-char-ringed-seal-diet-change"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-char-ringed-seal-diet-change"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-climate-trends-from-space-arctic-warmed-three-times-faster",
+      "@type": "pkg:Claim",
+      "schema:text": "Satellites showed the area north of 64°N warming by about 0.6 °C per decade in 1981–2012, against about 0.2 °C for the whole globe.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-climate-trends-from-space"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-climate-trends-from-space"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-climate-trends-from-space-older-ice-shrank-fastest",
+      "@type": "pkg:Claim",
+      "schema:text": "Yearly average sea-ice extent fell by 3.8% per decade, while the ice that survives summer shrank by 11.5% per decade.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-climate-trends-from-space"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-climate-trends-from-space"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-coastal-aquifers-carbon-nitrogen-large-fresh-groundwater-flow",
+      "@type": "pkg:Claim",
+      "schema:text": "Per kilometre of coast, a median 1,700 m³ of fresh groundwater a day reached the sea in field data and 2,900 m³ in models, against 214 m³ at lower latitudes.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-coastal-aquifers-carbon-nitrogen"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-coastal-aquifers-carbon-nitrogen"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-coastal-aquifers-carbon-nitrogen-carbon-and-nitrogen-carried",
+      "@type": "pkg:Claim",
+      "schema:text": "At two Alaskan sites, fresh groundwater carried a median 225 and 101 kg of dissolved organic carbon, and 10 and 5 kg of dissolved organic nitrogen, to the sea per kilometre of coast each day.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-coastal-aquifers-carbon-nitrogen"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "nutrient:organic-carbon"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-coastal-aquifers-carbon-nitrogen"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-freshwater-amoc-status-prospects-ten-thousand-cubic-km-events",
+      "@type": "pkg:Claim",
+      "schema:text": "Decade-long fresh spells began in the subpolar North Atlantic around 1965, 1980 and 2010, each involving about 10,000 km³ of fresh water.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-freshwater-amoc-status-prospects"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-freshwater-amoc-status-prospects"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-freshwater-amoc-status-prospects-more-arctic-water-in-2016",
+      "@type": "pkg:Claim",
+      "schema:text": "In a model that tracks water into the eastern subpolar North Atlantic, 27% more of it came from the Arctic in the fresh year 2016 than in the salty year 2008.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-freshwater-amoc-status-prospects"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-freshwater-amoc-status-prospects"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-ice-factories-rise-and-fall-kara-laptev-share-falls",
+      "@type": "pkg:Claim",
+      "schema:text": "In the model, ice production in the Kara and Laptev seas passes its peak around 2020, and its share of the Arctic total falls from 25% in the 20th century to 19% by 2080.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-ice-factories-rise-and-fall"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-ice-factories-rise-and-fall"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-ice-factories-rise-and-fall-production-first-rose",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice production in the Kara and Laptev seas first rose gently, from about 1970 to 2010, as thinner ice grew faster.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-ice-factories-rise-and-fall"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-ice-factories-rise-and-fall"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-ice-loss-strong-el-nino-frequency-strong-el-nino-from-14-to-21-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "With a seasonally ice-free Arctic, strong El Niño events occurred 21% of the time instead of 14%.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-ice-loss-strong-el-nino-frequency"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-ice-loss-strong-el-nino-frequency"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-ice-loss-strong-el-nino-frequency-smaller-loss-no-clear-effect",
+      "@type": "pkg:Claim",
+      "schema:text": "A smaller loss of Arctic sea ice made no significant difference to how often strong El Niño events occurred.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-ice-loss-strong-el-nino-frequency"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-ice-loss-strong-el-nino-frequency"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-organic-aerosol-sources-natural-and-human-shares-equal",
+      "@type": "pkg:Claim",
+      "schema:text": "Over the year, human-made organic particles in Arctic air (115 ng per m³ on average) and natural ones (140 ng per m³) were about equally abundant.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-organic-aerosol-sources"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:coastal-aerosol"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-organic-aerosol-sources"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-organic-aerosol-sources-plant-vapours-lead-in-the-taiga-belt",
+      "@type": "pkg:Claim",
+      "schema:text": "In summer, particles formed from plant vapours made up 40% of organic aerosol at Pallas and Tiksi, 20% at Utqiaġvik and Zeppelin and about 9% elsewhere.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-organic-aerosol-sources"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:coastal-aerosol"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-organic-aerosol-sources"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-rivers-aquatic-biomass-particulate-carbon-half-is-water-grown",
+      "@type": "pkg:Claim",
+      "schema:text": "Matter grown in the water made up about 51% (39–60%) of the 4,391 Gg of particulate organic carbon that six Arctic rivers export each year.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-rivers-aquatic-biomass-particulate-carbon-old-rock-carbon-nine-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "In the same six rivers, carbon from ancient rock added 9% of particulate organic carbon, mostly because of the Mackenzie, and shallow soil 8%.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-rivers-aquatic-biomass-particulate-carbon"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-sea-ice-air-interactions-weaken-enso-el-nino-12-to-17-percent-weaker",
+      "@type": "pkg:Claim",
+      "schema:text": "With Arctic sea ice and air interacting, El Niño and La Niña signals in the central Pacific were 12–17% weaker.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-sea-ice-air-interactions-weaken-enso"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-sea-ice-air-interactions-weaken-enso"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-sea-ice-air-interactions-weaken-enso-events-grow-more-slowly",
+      "@type": "pkg:Claim",
+      "schema:text": "With Arctic sea ice and air interacting, El Niño and La Niña events grew about 8.5% more slowly from June to September.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-sea-ice-air-interactions-weaken-enso"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-sea-ice-air-interactions-weaken-enso"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-solar-absorption-trends-absorbed-sunlight-is-rising",
+      "@type": "pkg:Claim",
+      "schema:text": "Twenty-one years of data are now enough to show that the Arctic is absorbing more sunlight, with larger trends over ocean than over land.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-solar-absorption-trends"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-solar-absorption-trends"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-solar-absorption-trends-clouds-delay-detection",
+      "@type": "pkg:Claim",
+      "schema:text": "Over the ocean, clouds lengthen the time needed to detect the rise in absorbed sunlight from 11 ± 3 to 16 ± 4 years.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-solar-absorption-trends"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-solar-absorption-trends"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-summer-mercury-reemission-isotopes-isotopes-point-to-snow",
+      "@type": "pkg:Claim",
+      "schema:text": "The isotope signal of mercury in Arctic air fell from its June peak to a low in July and August, as expected when mercury left in snow by spring deposition escapes again.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-summer-mercury-reemission-isotopes"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:polar-snowpack"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-summer-mercury-reemission-isotopes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-summer-mercury-reemission-isotopes-no-sign-of-river-mercury",
+      "@type": "pkg:Claim",
+      "schema:text": "Mercury isotopes in Arctic air showed no sign that the summer peak comes from land through rivers.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-summer-mercury-reemission-isotopes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-summer-mercury-reemission-isotopes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-trail-access-projected-decrease-fewer-days-on-ice-trails",
+      "@type": "pkg:Claim",
+      "schema:text": "In northern Canada, good days for ice trails fall from about 146 a year now to 105 with medium emissions or 61 with very high emissions by the end of the century.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-trail-access-projected-decrease"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-trail-access-projected-decrease"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-arctic-trail-access-projected-decrease-more-days-on-the-water",
+      "@type": "pkg:Claim",
+      "schema:text": "In northern Canada, good days for water routes rise from about 86 a year to 117 with medium emissions or 148 with very high emissions.",
+      "pkg:subject": {
+        "@id": "src:fl-arctic-trail-access-projected-decrease"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-arctic-trail-access-projected-decrease"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-kara-ice-variability-enso-yearly-swings-grew",
+      "@type": "pkg:Claim",
+      "schema:text": "Winter sea ice in the Barents and Kara seas swung far more from year to year in 1990–2019 than in 1950–1989: the standard deviation of its filtered record rose from 0.58 to 1.51.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-kara-ice-variability-enso"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-kara-ice-variability-enso"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-kara-ice-variability-enso-el-nino-link",
+      "@type": "pkg:Claim",
+      "schema:text": "El Niño swings grew by about 20% from 1950–1989 to 1990–2019, and the authors link them through the Atlantic to the larger Barents–Kara ice swings.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-kara-ice-variability-enso"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-kara-ice-variability-enso"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-methane-and-oil-leakage-thousands-of-bubble-streams",
+      "@type": "pkg:Claim",
+      "schema:text": "Echosounders found 4,137 streams of gas bubbles rising from Sentralbanken high within about 660 km² of mapped seabed.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-methane-and-oil-leakage"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-methane-and-oil-leakage"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-barents-sea-methane-and-oil-leakage-erosion-opened-the-reservoirs",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors tie the leakage to uplift and glacial erosion of the rock above oil and gas reservoirs; satellite images also show lasting oil slicks on the sea surface.",
+      "pkg:subject": {
+        "@id": "src:fl-barents-sea-methane-and-oil-leakage"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-barents-sea-methane-and-oil-leakage"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-beaufort-seafloor-permafrost-changes-large-hollows-within-years",
+      "@type": "pkg:Claim",
+      "schema:text": "Steep-sided hollows formed between repeat surveys of the Beaufort Sea shelf edge, the largest up to 29 m deep, 225 m long and 95 m wide.",
+      "pkg:subject": {
+        "@id": "src:fl-beaufort-seafloor-permafrost-changes"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:permafrost-thaw"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-beaufort-seafloor-permafrost-changes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-beaufort-seafloor-permafrost-changes-groundwater-warms-buried-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors suggest that groundwater rising at the shelf edge melts buried permafrost ice and leaves the hollows.",
+      "pkg:subject": {
+        "@id": "src:fl-beaufort-seafloor-permafrost-changes"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-beaufort-seafloor-permafrost-changes"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bowhead-migration-sea-ice-bering-strait-less-ice-later-south-earlier-north",
+      "@type": "pkg:Claim",
+      "schema:text": "With less ice in the Chukchi Sea, bowhead whales headed south later in autumn and north earlier in spring; dates varied by about three weeks between years.",
+      "pkg:subject": {
+        "@id": "src:fl-bowhead-migration-sea-ice-bering-strait"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bowhead-migration-sea-ice-bering-strait"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-bowhead-migration-sea-ice-bering-strait-winter-gap-shortened",
+      "@type": "pkg:Claim",
+      "schema:text": "The winter gap with few or no bowhead calls in the Bering Strait shortened from 2011 to 2021.",
+      "pkg:subject": {
+        "@id": "src:fl-bowhead-migration-sea-ice-bering-strait"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-bowhead-migration-sea-ice-bering-strait"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cadman-glacier-ocean-driven-speed-up-sudden-speed-up-and-collapse",
+      "@type": "pkg:Claim",
+      "schema:text": "Grounded ice on Cadman Glacier sped up by 44% (0.96 km a year) from November 2018, and the ice shelf in front had completely collapsed by March 2021.",
+      "pkg:subject": {
+        "@id": "src:fl-cadman-glacier-ocean-driven-speed-up"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:glacial-retreat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cadman-glacier-ocean-driven-speed-up"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-cadman-glacier-ocean-driven-speed-up-warm-water-at-depth",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors link the change at Cadman Glacier to warm water at depth, up to 2 °C above normal in 2016–2021; neighbouring glaciers behind shallow sills are less exposed.",
+      "pkg:subject": {
+        "@id": "src:fl-cadman-glacier-ocean-driven-speed-up"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-cadman-glacier-ocean-driven-speed-up"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-canadian-arctic-deglacial-petrogenic-carbon-carbon-burial-six-times-faster",
+      "@type": "pkg:Claim",
+      "schema:text": "Organic carbon built up on the Canadian Beaufort Sea slope about six times faster during the deglaciation than in the late Holocene.",
+      "pkg:subject": {
+        "@id": "src:fl-canadian-arctic-deglacial-petrogenic-carbon"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:coastal-erosion-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-canadian-arctic-deglacial-petrogenic-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-canadian-arctic-deglacial-petrogenic-carbon-adds-about-8-ppm-co2",
+      "@type": "pkg:Claim",
+      "schema:text": "In the model, rock and permafrost carbon together raised atmospheric CO2 by 8 ppm, about 10% of the reconstructed change.",
+      "pkg:subject": {
+        "@id": "src:fl-canadian-arctic-deglacial-petrogenic-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:permafrost-thaw"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-canadian-arctic-deglacial-petrogenic-carbon"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-central-arctic-aerosol-warm-air-intrusion-fine-particle-mass-jumped",
+      "@type": "pkg:Claim",
+      "schema:text": "During a warm-air intrusion in April 2020, the mass of fine particles over the central Arctic rose 4-fold and then 6-fold in two peaks.",
+      "pkg:subject": {
+        "@id": "src:fl-central-arctic-aerosol-warm-air-intrusion"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:central-arctic"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-central-arctic-aerosol-warm-air-intrusion"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-central-arctic-aerosol-warm-air-intrusion-cloud-seeds-four-times-median",
+      "@type": "pkg:Claim",
+      "schema:text": "On the event's days, the median count of particles able to form cloud droplets was 371 per cm³, 4.2 times the median (88) of all MOSAiC days.",
+      "pkg:subject": {
+        "@id": "src:fl-central-arctic-aerosol-warm-air-intrusion"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:central-arctic"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-central-arctic-aerosol-warm-air-intrusion"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-central-arctic-ice-nucleating-particles-annual-cycle-summer-particles-from-nearby-water",
+      "@type": "pkg:Claim",
+      "schema:text": "In summer, ice-forming particles over the central Arctic probably came from life in open water within or beside the pack ice, not from the ice-free ocean farther south.",
+      "pkg:subject": {
+        "@id": "src:fl-central-arctic-ice-nucleating-particles-annual-cycle"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-central-arctic-ice-nucleating-particles-annual-cycle"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-central-arctic-ice-nucleating-particles-annual-cycle-winter-particles-from-far-away",
+      "@type": "pkg:Claim",
+      "schema:text": "In winter, with the surface frozen, ice-forming particles over the central Arctic most plausibly came from distant sources.",
+      "pkg:subject": {
+        "@id": "src:fl-central-arctic-ice-nucleating-particles-annual-cycle"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:central-arctic"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-central-arctic-ice-nucleating-particles-annual-cycle"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dotson-ice-shelf-seasonal-circulation-summer-heat-three-times-winter",
+      "@type": "pkg:Claim",
+      "schema:text": "Heat carried toward the Dotson Ice Shelf ranged from 51 to 182 MW per metre of front, more than three times as high in summer as in winter.",
+      "pkg:subject": {
+        "@id": "src:fl-dotson-ice-shelf-seasonal-circulation"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dotson-ice-shelf-seasonal-circulation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dotson-ice-shelf-seasonal-circulation-meltwater-peaks-two-months-later",
+      "@type": "pkg:Claim",
+      "schema:text": "Meltwater flowing out from under the west side of the Dotson Ice Shelf peaked in autumn, about two months after warm inflow peaked in the east.",
+      "pkg:subject": {
+        "@id": "src:fl-dotson-ice-shelf-seasonal-circulation"
+      },
+      "pkg:predicate": "exports",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dotson-ice-shelf-seasonal-circulation"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctica-ancient-river-landscape-three-blocks-of-river-valleys",
+      "@type": "pkg:Claim",
+      "schema:text": "Three highland blocks cut by valleys probably once formed one land surface of more than 32,000 km².",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctica-ancient-river-landscape"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctica-ancient-river-landscape"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctica-ancient-river-landscape-older-than-14-million-years",
+      "@type": "pkg:Claim",
+      "schema:text": "The surface was last carved before about 14 million years ago, possibly just before large-scale ice first grew 34 million years ago.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctica-ancient-river-landscape"
+      },
+      "pkg:predicate": "formed_by",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctica-ancient-river-landscape"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctica-warm-water-mass-loss-cool-sea-means-gain",
+      "@type": "pkg:Claim",
+      "schema:text": "If the shelf water stays cool, the East Antarctic Ice Sheet gains ice over 200 years, lowering sea level by 33 mm with medium emissions and 74 mm with very high emissions.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctica-warm-water-mass-loss"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctica-warm-water-mass-loss"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-east-antarctica-warm-water-mass-loss-warm-water-means-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "If warm deep water takes over the shelf, the East Antarctic Ice Sheet loses ice instead, adding 48 mm of sea level with medium emissions and 4 mm with very high emissions, when extra snowfall offsets more of the loss.",
+      "pkg:subject": {
+        "@id": "src:fl-east-antarctica-warm-water-mass-loss"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-east-antarctica-warm-water-mass-loss"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eurasian-arctic-nutrient-pathways-nitrate-in-top-100-m-falling",
+      "@type": "pkg:Claim",
+      "schema:text": "Summer nitrate in the top 100 m of the Barents Sea and eastern Fram Strait fell by 0.090 ± 0.017 µM per year from 1994 to 2019.",
+      "pkg:subject": {
+        "@id": "src:fl-eurasian-arctic-nutrient-pathways"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "nutrient:nitrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eurasian-arctic-nutrient-pathways"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-eurasian-arctic-nutrient-pathways-seafloor-supply-similar",
+      "@type": "pkg:Claim",
+      "schema:text": "Nutrient release from the Eurasian Arctic seafloor did not differ clearly between sites under Atlantic and under Arctic water.",
+      "pkg:subject": {
+        "@id": "src:fl-eurasian-arctic-nutrient-pathways"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:benthos"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-eurasian-arctic-nutrient-pathways"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-expert-judgement-sea-level-uncertainty-two-processes-dominate",
+      "@type": "pkg:Claim",
+      "schema:text": "Experts saw faster ice flow in West Antarctica and melt runoff in Greenland as the largest sources of uncertainty in future sea level.",
+      "pkg:subject": {
+        "@id": "src:fl-expert-judgement-sea-level-uncertainty"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:relative-sea-level-change"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-expert-judgement-sea-level-uncertainty"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-expert-judgement-sea-level-uncertainty-wide-ranges-for-2100",
+      "@type": "pkg:Claim",
+      "schema:text": "For 2100 with high warming, the median was 15 cm from West Antarctic ice flow (5–95% range 0.1–91 cm) and 11 cm from Greenland runoff (0.2–74 cm).",
+      "pkg:subject": {
+        "@id": "src:fl-expert-judgement-sea-level-uncertainty"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "process:relative-sea-level-change"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-expert-judgement-sea-level-uncertainty"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fur-seal-population-history-krill-sealing-caused-a-crash",
+      "@type": "pkg:Claim",
+      "schema:text": "The genetically effective population of Antarctic fur seals at South Georgia fell from about 12,500 before sealing to about 530 at its lowest.",
+      "pkg:subject": {
+        "@id": "src:fl-fur-seal-population-history-krill"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "taxon:antarctic-fur-seal"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fur-seal-population-history-krill"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-fur-seal-population-history-krill-rebound-doubled-the-original",
+      "@type": "pkg:Claim",
+      "schema:text": "After sealing, the effective population grew to about 29,300, roughly twice its earlier size, which fits the idea that whaling left more krill for seals.",
+      "pkg:subject": {
+        "@id": "src:fl-fur-seal-population-history-krill"
+      },
+      "pkg:predicate": "supports",
+      "pkg:object": {
+        "@id": "taxon:antarctic-krill"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-fur-seal-population-history-krill"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-basal-melt-from-surface-water-melt-far-higher-in-summer",
+      "@type": "pkg:Claim",
+      "schema:text": "Under a large Greenland outlet glacier, melting from below averaged 20 ± 2.5 mm a day in summer and 9.8 ± 0.9 mm in winter, with a peak of 57 ± 10 mm.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-basal-melt-from-surface-water"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:subglacial-drainage"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-basal-melt-from-surface-water"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-basal-melt-from-surface-water-surface-water-brings-the-heat",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that the heat melting this ice from below came from surface meltwater draining to the bed.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-basal-melt-from-surface-water"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-basal-melt-from-surface-water"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-clouds-darkening-ice-melt-cloud-effects-now-cancel-out",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2003–2020 the warming and shading effects of summer clouds roughly cancelled out over Greenland's melt zone.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-clouds-darkening-ice-melt"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-clouds-darkening-ice-melt"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-clouds-darkening-ice-melt-shading-matters-more-later",
+      "@type": "pkg:Claim",
+      "schema:text": "By 2100 with very high emissions, a 1% change in cloudiness changes absorbed sunlight by 1.94 W/m², against 1.55 W/m² for heat sent down by clouds.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-clouds-darkening-ice-melt"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-clouds-darkening-ice-melt"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-glacial-dust-sources-source-still-open",
+      "@type": "pkg:Claim",
+      "schema:text": "The results do not support earlier claims of specific, well-pinned sources for Greenland's ice-age dust; three competing explanations remain possible.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-glacial-dust-sources"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-glacial-dust-sources"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-glacial-dust-sources-mostly-illite-clay",
+      "@type": "pkg:Claim",
+      "schema:text": "The clay in Greenland's ice-age dust was mostly illite (54 ± 6%), with chlorite (27 ± 3%) and kaolinite (17 ± 5%).",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-glacial-dust-sources"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-glacial-dust-sources"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-outlet-glaciers-temperate-ice-motion-varies-within-a-kilometre",
+      "@type": "pkg:Claim",
+      "schema:text": "Sliding and bending inside the ice of two Greenland outlet glaciers varied widely over distances of less than a kilometre.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-outlet-glaciers-temperate-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-outlet-glaciers-temperate-ice"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-outlet-glaciers-temperate-ice-warm-ice-fills-hollows",
+      "@type": "pkg:Claim",
+      "schema:text": "In hollows of the bed, a layer of ice at melting point more than 90 m thick formed and sliding slowed below 15 m a year, while the surface moved at about 500 m a year.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-outlet-glaciers-temperate-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-outlet-glaciers-temperate-ice"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-summer-circulation-snow-cover-wavier-flow-with-greenland-highs",
+      "@type": "pkg:Claim",
+      "schema:text": "Wavier summer airflow over the North Atlantic went hand in hand with high pressure over Greenland (r = 0.77).",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-summer-circulation-snow-cover"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-summer-circulation-snow-cover"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-greenland-summer-circulation-snow-cover-low-spring-snow-favours-highs",
+      "@type": "pkg:Claim",
+      "schema:text": "Both observations and the model link low spring snow cover in North America to more high pressure over Greenland in summer.",
+      "pkg:subject": {
+        "@id": "src:fl-greenland-summer-circulation-snow-cover"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-greenland-summer-circulation-snow-cover"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-grounding-line-stability-no-general-rule-feedbacks-break-simple-rules",
+      "@type": "pkg:Claim",
+      "schema:text": "The usual rules for whether the line where ice starts to float is stable generally fail once snowfall or melt depends on the height of the ice.",
+      "pkg:subject": {
+        "@id": "src:fl-grounding-line-stability-no-general-rule"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-grounding-line-stability-no-general-rule"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-grounding-line-stability-no-general-rule-steady-shape-not-enough",
+      "@type": "pkg:Claim",
+      "schema:text": "No general rule for stability can be read from the steady shape of an ice sheet alone.",
+      "pkg:subject": {
+        "@id": "src:fl-grounding-line-stability-no-general-rule"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-grounding-line-stability-no-general-rule"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-helheim-glacier-speed-runoff-front-meltwater-leads-through-the-seasons",
+      "@type": "pkg:Claim",
+      "schema:text": "Through the seasons, Helheim Glacier's speed followed meltwater runoff more closely than the position of its front.",
+      "pkg:subject": {
+        "@id": "src:fl-helheim-glacier-speed-runoff-front"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-helheim-glacier-speed-runoff-front"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-helheim-glacier-speed-runoff-front-front-position-leads-over-years",
+      "@type": "pkg:Claim",
+      "schema:text": "Over several years, Helheim Glacier's speed followed the position of its front more closely than runoff.",
+      "pkg:subject": {
+        "@id": "src:fl-helheim-glacier-speed-runoff-front"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:glacial-retreat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-helheim-glacier-speed-runoff-front"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-holocene-thinning-central-greenland-ice-stream-started-the-thinning",
+      "@type": "pkg:Claim",
+      "schema:text": "Thinning at the NGRIP site, estimated at about 200 m, began when the Northeast Greenland Ice Stream formed.",
+      "pkg:subject": {
+        "@id": "src:fl-holocene-thinning-central-greenland"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-holocene-thinning-central-greenland"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-holocene-thinning-central-greenland-coastal-retreat-spread-inland",
+      "@type": "pkg:Claim",
+      "schema:text": "Thinning in central Greenland grew as the northeast ice front pulled back from the outer to the inner coast 11,700–10,200 years ago and the effect spread inland.",
+      "pkg:subject": {
+        "@id": "src:fl-holocene-thinning-central-greenland"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:glacial-retreat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-holocene-thinning-central-greenland"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ice-sheet-freshwater-competing-feedbacks-moderate-warming-doubles-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "With moderate warming, meltwater speeds up ice loss and doubles Antarctica's contribution to sea level by 2500.",
+      "pkg:subject": {
+        "@id": "src:fl-ice-sheet-freshwater-competing-feedbacks"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ice-sheet-freshwater-competing-feedbacks"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ice-sheet-freshwater-competing-feedbacks-strong-warming-slows-later-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "With very high warming, meltwater speeds up loss before 2100 but slows it later: West Antarctica's contribution is about 30% smaller in the mid-2200s.",
+      "pkg:subject": {
+        "@id": "src:fl-ice-sheet-freshwater-competing-feedbacks"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ice-sheet-freshwater-competing-feedbacks"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-icelines-ice-shelf-front-positions-fronts-traced-automatically",
+      "@type": "pkg:Claim",
+      "schema:text": "The IceLines dataset covers Antarctic ice-shelf front positions from 2014 onward and is updated automatically every month.",
+      "pkg:subject": {
+        "@id": "src:fl-icelines-ice-shelf-front-positions"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "region:antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-icelines-ice-shelf-front-positions"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-icelines-ice-shelf-front-positions-movement-accurate-to-about-100-m",
+      "@type": "pkg:Claim",
+      "schema:text": "In IceLines, front movement is accurate to 63 ± 68 m with dual-polarized images and 107 ± 126 m with single-polarized ones.",
+      "pkg:subject": {
+        "@id": "src:fl-icelines-ice-shelf-front-positions"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-icelines-ice-shelf-front-positions"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-indian-ocean-antarctic-spring-sea-ice-indian-ocean-led-before-1999",
+      "@type": "pkg:Claim",
+      "schema:text": "The western tropical Indian Ocean, rather than El Niño, led the main pattern of Antarctic spring sea ice.",
+      "pkg:subject": {
+        "@id": "src:fl-indian-ocean-antarctic-spring-sea-ice"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-indian-ocean-antarctic-spring-sea-ice"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-indian-ocean-antarctic-spring-sea-ice-link-faded-after-1999",
+      "@type": "pkg:Claim",
+      "schema:text": "The correlation between western Indian Ocean temperature and the main sea-ice pattern fell from 0.64 before 1999 to 0.21 afterwards.",
+      "pkg:subject": {
+        "@id": "src:fl-indian-ocean-antarctic-spring-sea-ice"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-indian-ocean-antarctic-spring-sea-ice"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kara-laptev-winter-freshwater-transport-fresh-plume-under-winter-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "Fresh water from the Ob and Yenisei rivers flowed through the strait under the ice for 3–4 months, from mid-October to January–February.",
+      "pkg:subject": {
+        "@id": "src:fl-kara-laptev-winter-freshwater-transport"
+      },
+      "pkg:predicate": "transports",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kara-laptev-winter-freshwater-transport"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-kara-laptev-winter-freshwater-transport-whole-plume-could-pass",
+      "@type": "pkg:Claim",
+      "schema:text": "At 0.32 m/s, the whole plume could pass from the Kara Sea to the Laptev Sea in 110–140 days.",
+      "pkg:subject": {
+        "@id": "src:fl-kara-laptev-winter-freshwater-transport"
+      },
+      "pkg:predicate": "transports",
+      "pkg:object": {
+        "@id": "process:coastal-water-exchange"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-kara-laptev-winter-freshwater-transport"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-larsen-c-melt-tropical-pacific-melt-tied-to-pacific-storms",
+      "@type": "pkg:Claim",
+      "schema:text": "Summer melt on Larsen C went with thunderstorm activity over the central tropical Pacific (r = −0.63), but not significantly with the Southern Annular Mode.",
+      "pkg:subject": {
+        "@id": "src:fl-larsen-c-melt-tropical-pacific"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:surface-melt"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-larsen-c-melt-tropical-pacific"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-larsen-c-melt-tropical-pacific-same-pattern-during-record-heat",
+      "@type": "pkg:Claim",
+      "schema:text": "The same tropical Pacific pattern was in place on the two record-warm days at Esperanza station: 17.5 °C on 24 March 2015 and 18.3 °C on 6 February 2020.",
+      "pkg:subject": {
+        "@id": "src:fl-larsen-c-melt-tropical-pacific"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-larsen-c-melt-tropical-pacific"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lena-delta-seasonal-nitrogen-nitrogen-load-for-the-year",
+      "@type": "pkg:Claim",
+      "schema:text": "The Lena carried 242.1 Gg of total nitrogen in the year sampled, of which 24.5 Gg was nitrate.",
+      "pkg:subject": {
+        "@id": "src:fl-lena-delta-seasonal-nitrogen"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "nutrient:nitrate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lena-delta-seasonal-nitrogen"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-lena-delta-seasonal-nitrogen-delta-adds-nitrogen",
+      "@type": "pkg:Claim",
+      "schema:text": "The Lena Delta's nitrogen load was 15% above the average measured upstream, and the authors see its thawing ground as a source of nitrogen.",
+      "pkg:subject": {
+        "@id": "src:fl-lena-delta-seasonal-nitrogen"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "driver:permafrost-thaw"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-lena-delta-seasonal-nitrogen"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-marginal-ice-zone-summer-mercury-open-water-factor-largest",
+      "@type": "pkg:Claim",
+      "schema:text": "In a statistical model of summer mercury in central Arctic air, nearby open water carried the most weight (52%) and weather up to 37%.",
+      "pkg:subject": {
+        "@id": "src:fl-marginal-ice-zone-summer-mercury"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:mercury-transformation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-marginal-ice-zone-summer-mercury"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-marginal-ice-zone-summer-mercury-ice-edge-is-main-source",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors suggest that mercury escaping from the sea in the marginal ice zone is the main summer source to central Arctic air.",
+      "pkg:subject": {
+        "@id": "src:fl-marginal-ice-zone-summer-mercury"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-marginal-ice-zone-summer-mercury"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-maud-rise-polynya-wind-driven-salt-wind-moved-salt-was-essential",
+      "@type": "pkg:Claim",
+      "schema:text": "Salt moved by the wind across a front was an essential trigger of the 2017 Maud Rise polynya.",
+      "pkg:subject": {
+        "@id": "src:fl-maud-rise-polynya-wind-driven-salt"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:wind"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-maud-rise-polynya-wind-driven-salt"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-maud-rise-polynya-wind-driven-salt-layering-weakened-first",
+      "@type": "pkg:Claim",
+      "schema:text": "The weakening of the ocean's layering at Maud Rise can be traced back up to two years before the 2017 opening.",
+      "pkg:subject": {
+        "@id": "src:fl-maud-rise-polynya-wind-driven-salt"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:salinity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-maud-rise-polynya-wind-driven-salt"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mid-holocene-river-heat-arctic-sea-ice-more-and-warmer-river-water",
+      "@type": "pkg:Claim",
+      "schema:text": "In the mid-Holocene, 7,500–4,000 years ago, Russian Arctic rivers carried more and warmer water to the shelf.",
+      "pkg:subject": {
+        "@id": "src:fl-mid-holocene-river-heat-arctic-sea-ice"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mid-holocene-river-heat-arctic-sea-ice"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mid-holocene-river-heat-arctic-sea-ice-river-heat-melted-early-summer-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors conclude that extra river heat in the mid-Holocene helped melt early-summer sea ice, an indirect effect of stronger summer sun.",
+      "pkg:subject": {
+        "@id": "src:fl-mid-holocene-river-heat-arctic-sea-ice"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mid-holocene-river-heat-arctic-sea-ice"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-surface-energy-budget-dataset-tower-and-three-stations",
+      "@type": "pkg:Claim",
+      "schema:text": "On the MOSAiC ice floe, sensors at 2, 6 and 10 m on a tower and on three mobile stations recorded weather, radiation, snow depth and heat flow.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-surface-energy-budget-dataset"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:sea-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-surface-energy-budget-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-surface-energy-budget-dataset-ten-percent-of-flux-data-removed",
+      "@type": "pkg:Claim",
+      "schema:text": "Quality checks removed 10.5% of MOSAiC turbulent heat-flow data on average, from 0.6% in early summer to 23.6% in early spring.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-surface-energy-budget-dataset"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:turbulence"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-surface-energy-budget-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-year-of-ocean-turbulence-nearly-1700-profiles",
+      "@type": "pkg:Claim",
+      "schema:text": "The dataset holds 1,684 profiles of turbulence, temperature and salinity from the MOSAiC drift.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-year-of-ocean-turbulence"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "driver:turbulence"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-year-of-ocean-turbulence"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-year-of-ocean-turbulence-strong-mixing-stays-near-the-top",
+      "@type": "pkg:Claim",
+      "schema:text": "Under the MOSAiC ice floe, strong turbulence was mostly confined to the upper 30 m, even in the later part of the drift, when the surface mixed layer was shallower.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-year-of-ocean-turbulence"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:turbulence"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-year-of-ocean-turbulence"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-year-round-trace-gases-year-of-gases-in-one-set",
+      "@type": "pkg:Claim",
+      "schema:text": "The MOSAiC dataset covers CO2, methane, nitrous oxide, ozone, carbon monoxide, dimethylsulfide, sulfur dioxide and mercury, with some volatile organic compounds.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-year-round-trace-gases"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "region:central-arctic"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-year-round-trace-gases"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-mosaic-year-round-trace-gases-cross-checks-caught-offsets",
+      "@type": "pkg:Claim",
+      "schema:text": "Comparing MOSAiC instruments showed that one carbon monoxide series read 17.5% too low and one ozone series 19.0% too low.",
+      "pkg:subject": {
+        "@id": "src:fl-mosaic-year-round-trace-gases"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:central-arctic"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-mosaic-year-round-trace-gases"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nivl-lazarev-ice-shelf-bathymetry-sill-keeps-the-open-sea-out",
+      "@type": "pkg:Claim",
+      "schema:text": "Under the front of the Nivl Ice Shelf the seabed is only about 200 m deep, with no real gateway from the open ocean to the deeper cavity behind, which reaches 950 m.",
+      "pkg:subject": {
+        "@id": "src:fl-nivl-lazarev-ice-shelf-bathymetry"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "driver:bathymetry"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nivl-lazarev-ice-shelf-bathymetry"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-crystal-hardening-ice-harder-to-stretch-along-flow",
+      "@type": "pkg:Claim",
+      "schema:text": "Inside the Northeast Greenland Ice Stream, ice is about 5–25 times harder to stretch along the flow than ice outside it.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-crystal-hardening"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:glacial-ice"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-crystal-hardening"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-crystal-hardening-temperature-cannot-explain-it",
+      "@type": "pkg:Claim",
+      "schema:text": "Temperature cannot explain why this ice is stiffer: it would have to be 15–30 °C colder.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-crystal-hardening"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-crystal-hardening"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-stream-onset-speeding-up-coastal-change-reaches-inland",
+      "@type": "pkg:Claim",
+      "schema:text": "The speed-up that began at the coastal end of the Northeast Greenland Ice Stream has spread about 100 km inland.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-stream-onset-speeding-up"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:glacial-retreat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-stream-onset-speeding-up"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-stream-onset-speeding-up-ice-stream-is-widening",
+      "@type": "pkg:Claim",
+      "schema:text": "Farther inland, ice along the edges of the Northeast Greenland Ice Stream is also speeding up, which means that the stream is widening.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-stream-onset-speeding-up"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-stream-onset-speeding-up"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-stream-young-margins-margins-about-2000-years-old",
+      "@type": "pkg:Claim",
+      "schema:text": "Folds in the ice show that the upstream part of the Northeast Greenland Ice Stream got its present edges only about 2,000 years ago.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-stream-young-margins"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-stream-young-margins"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-ice-stream-young-margins-flow-speeds-up-downstream",
+      "@type": "pkg:Claim",
+      "schema:text": "Ice flow rises from about 3 m a year near the ice divide to 55 m at the EGRIP camp, about 40 m a year faster than the ice beside it.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-ice-stream-young-margins"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:greenland"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-ice-stream-young-margins"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-shelf-atlantic-water-warming-atlantic-water-over-1-degree-warmer",
+      "@type": "pkg:Claim",
+      "schema:text": "Atlantic water on the northeast Greenland shelf is now more than 1 °C warmer than in the late 1990s.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-shelf-atlantic-water-warming"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:atlantic-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-shelf-atlantic-water-warming"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-northeast-greenland-shelf-atlantic-water-warming-cold-layer-halved-in-two-fjords",
+      "@type": "pkg:Claim",
+      "schema:text": "In two large northeast Greenland fjords, the coldest layer shrank from almost 200 m thick in 1931 to 90 m in 2018.",
+      "pkg:subject": {
+        "@id": "src:fl-northeast-greenland-shelf-atlantic-water-warming"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:fjord"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-northeast-greenland-shelf-atlantic-water-warming"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-swings-antarctic-sea-ice-decline-la-nina-like-pacific-led",
+      "@type": "pkg:Claim",
+      "schema:text": "La Niña-like Pacific sea temperatures were the main driver of recent changes in Southern Ocean winds and of surface warming in the South Atlantic and Indian sectors.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-swings-antarctic-sea-ice-decline"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-swings-antarctic-sea-ice-decline"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pacific-swings-antarctic-sea-ice-decline-water-below-warmed-too",
+      "@type": "pkg:Claim",
+      "schema:text": "The recent Pacific trend also helped warm the Southern Ocean below the surface.",
+      "pkg:subject": {
+        "@id": "src:fl-pacific-swings-antarctic-sea-ice-decline"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pacific-swings-antarctic-sea-ice-decline"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pan-arctic-marine-species-richness-trends-richness-rose-across-the-arctic",
+      "@type": "pkg:Claim",
+      "schema:text": "Averaged over the Arctic, the number of species rose for top predators, middle predators and all groups together.",
+      "pkg:subject": {
+        "@id": "src:fl-pan-arctic-marine-species-richness-trends"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:arctic-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pan-arctic-marine-species-richness-trends"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-pan-arctic-marine-species-richness-trends-gains-overlap-with-climate-hotspots",
+      "@type": "pkg:Claim",
+      "schema:text": "Areas gaining species overlapped most with hotspots of climate and productivity change in the Beaufort Sea (31% of them) and the Atlantic Arctic (26%).",
+      "pkg:subject": {
+        "@id": "src:fl-pan-arctic-marine-species-richness-trends"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-pan-arctic-marine-species-richness-trends"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-past-warm-deep-water-ross-ice-shelf-shelf-edge-passed-the-site",
+      "@type": "pkg:Claim",
+      "schema:text": "The edge of the Ross Sea ice shelf stood over the JOIDES Trough core about 16,600 years ago, and open, productive water followed between 16,000 and 11,000 years ago.",
+      "pkg:subject": {
+        "@id": "src:fl-past-warm-deep-water-ross-ice-shelf"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:ross-ice-shelf"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-past-warm-deep-water-ross-ice-shelf"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-past-warm-deep-water-ross-ice-shelf-warm-water-arrived-with-the-change",
+      "@type": "pkg:Claim",
+      "schema:text": "Water below the surface was about 2 °C warmer while the ice shelf changed, which the authors link to warm deep water reaching the JOIDES Trough.",
+      "pkg:subject": {
+        "@id": "src:fl-past-warm-deep-water-ross-ice-shelf"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-past-warm-deep-water-ross-ice-shelf"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-permafrost-carbon-degradation-kolyma-lena-one-percent-permafrost-speeds-loss",
+      "@type": "pkg:Claim",
+      "schema:text": "Adding just 1% of permafrost carbon to river water sped up organic carbon loss by 20–60%, depending on the type of carbon.",
+      "pkg:subject": {
+        "@id": "src:fl-permafrost-carbon-degradation-kolyma-lena"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:permafrost-thaw"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-permafrost-carbon-degradation-kolyma-lena"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-permafrost-carbon-degradation-kolyma-lena-river-flow-already-higher",
+      "@type": "pkg:Claim",
+      "schema:text": "In 2010–2020 yearly flow was 27.7% higher in the Kolyma and 9.9% higher in the Lena than in 1971–2000.",
+      "pkg:subject": {
+        "@id": "src:fl-permafrost-carbon-degradation-kolyma-lena"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-permafrost-carbon-degradation-kolyma-lena"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-russian-arctic-sea-ice-siberian-wildfires-ice-loss-behind-most-drying",
+      "@type": "pkg:Claim",
+      "schema:text": "About 79% of the rise in summer air dryness over eastern Siberia in 2004–2021 came from background warming tied to the loss of Russian Arctic sea ice, and about 21% from stalled high-pressure systems.",
+      "pkg:subject": {
+        "@id": "src:fl-russian-arctic-sea-ice-siberian-wildfires"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-russian-arctic-sea-ice-siberian-wildfires"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-russian-arctic-sea-ice-siberian-wildfires-same-split-for-hot-days",
+      "@type": "pkg:Claim",
+      "schema:text": "For the rise in daily maximum temperature over eastern Siberia, about 85% came from the background warming tied to sea-ice loss and 15% from stalled highs.",
+      "pkg:subject": {
+        "@id": "src:fl-russian-arctic-sea-ice-siberian-wildfires"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-russian-arctic-sea-ice-siberian-wildfires"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-russian-rivers-mercury-sediment-decline-concentrations-fell-by-about-half",
+      "@type": "pkg:Claim",
+      "schema:text": "In large Russian Arctic rivers, yearly average concentrations fell by 51% for sediment and 53% for particle-bound mercury on average, except in the Onega and Kolyma.",
+      "pkg:subject": {
+        "@id": "src:fl-russian-rivers-mercury-sediment-decline"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-russian-rivers-mercury-sediment-decline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-russian-rivers-mercury-sediment-decline-less-pollution-and-more-dams",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors link falling mercury in Russian rivers to less mercury falling from the air, less industrial pollution and sediment trapped behind dams.",
+      "pkg:subject": {
+        "@id": "src:fl-russian-rivers-mercury-sediment-decline"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "process:riverine-supply"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-russian-rivers-mercury-sediment-decline"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scotia-sea-dust-and-productivity-dust-peaked-in-cold-periods",
+      "@type": "pkg:Claim",
+      "schema:text": "Dust reaching the Scotia Sea peaked mostly in cold glacial periods, when sea level was low.",
+      "pkg:subject": {
+        "@id": "src:fl-scotia-sea-dust-and-productivity"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "nutrient:iron"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scotia-sea-dust-and-productivity"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scotia-sea-dust-and-productivity-plankton-grew-more-in-warm-periods",
+      "@type": "pkg:Claim",
+      "schema:text": "Plankton growth in the Scotia Sea was higher in warm interglacials, the opposite of dust, throughout the last 1.5 million years.",
+      "pkg:subject": {
+        "@id": "src:fl-scotia-sea-dust-and-productivity"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:biological-carbon-pump"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scotia-sea-dust-and-productivity"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sea-ice-air-interactions-multidecadal-variability-ice-air-link-amplifies-swings",
+      "@type": "pkg:Claim",
+      "schema:text": "Without the ice–air link, slow swings in winter air temperature weakened by about 36% over the Labrador Sea and Davis Strait and 49% over the Barents and Kara seas.",
+      "pkg:subject": {
+        "@id": "src:fl-sea-ice-air-interactions-multidecadal-variability"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sea-ice-air-interactions-multidecadal-variability"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-sea-ice-air-interactions-multidecadal-variability-overturning-swings-weaken",
+      "@type": "pkg:Claim",
+      "schema:text": "Without the link between sea ice and air, slow swings in the Atlantic overturning weakened by about 20% north of 40°N.",
+      "pkg:subject": {
+        "@id": "src:fl-sea-ice-air-interactions-multidecadal-variability"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-sea-ice-air-interactions-multidecadal-variability"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-carbon-heat-impact-climate-summer-surface-layer-deepened",
+      "@type": "pkg:Claim",
+      "schema:text": "The Southern Ocean's summer surface mixed layer deepened by typically 5–10 m per decade, even though the layering below it strengthened.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-carbon-heat-impact-climate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:thermal-stratification"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-carbon-heat-impact-climate"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-carbon-heat-impact-climate-circulation-offsets-some-uptake",
+      "@type": "pkg:Claim",
+      "schema:text": "Changes in water masses and circulation offset about 25% of the extra carbon uptake caused by rising CO2.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-carbon-heat-impact-climate"
+      },
+      "pkg:predicate": "limits",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-carbon-heat-impact-climate"
+      },
+      "pkg:evidenceType": "synthesized",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-co2-sink-climate-variability-models-miss-slow-swings",
+      "@type": "pkg:Claim",
+      "schema:text": "In ten ocean models, decade-scale swings in the Southern Ocean CO2 sink were 24–77% too small, and none tracked the observed ones significantly.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-co2-sink-climate-variability"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:southern-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-co2-sink-climate-variability"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-co2-sink-climate-variability-winter-deep-water-sets-yearly-swings",
+      "@type": "pkg:Claim",
+      "schema:text": "Year-to-year swings in the Southern Ocean CO2 sink depended mainly on how much deep water reached the surface in winter south of the Subantarctic Front.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-co2-sink-climate-variability"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:upwelling"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-co2-sink-climate-variability"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-direct-co2-uptake-uptake-stronger-than-estimated",
+      "@type": "pkg:Claim",
+      "schema:text": "Measured CO2 uptake by the Southern Ocean was 25% greater than the usual ship-based estimate for the same places and times.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-direct-co2-uptake"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:southern-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-direct-co2-uptake"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-direct-co2-uptake-gap-shrinks-with-corrections",
+      "@type": "pkg:Claim",
+      "schema:text": "Once the ship-based estimate was corrected, measured CO2 uptake was still 14% greater.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-direct-co2-uptake"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:southern-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-direct-co2-uptake"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-freshening-glacier-melt-peak-input-268-gt-a-year",
+      "@type": "pkg:Claim",
+      "schema:text": "Glacier meltwater entering the Southern Ocean peaked at 268 ± 134 Gt a year in the late 20th to early 21st centuries.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-freshening-glacier-melt"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "driver:freshwater"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-freshening-glacier-melt"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-freshening-glacier-melt-share-differs-by-sector",
+      "@type": "pkg:Claim",
+      "schema:text": "In 1960–2016 glacier melt accounted for about 63% of the freshening in the Atlantic sector of the Southern Ocean, 28% in the Indian and 92% in the Pacific.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-freshening-glacier-melt"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:salinity"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-freshening-glacier-melt"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-respired-carbon-millennial-co2-more-stored-carbon-when-co2-was-low",
+      "@type": "pkg:Claim",
+      "schema:text": "Carbon left by decay in the deep sub-Antarctic Atlantic ranged from about 110 µmol/kg when atmospheric CO2 peaked to 185 µmol/kg when it was lowest.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-respired-carbon-millennial-co2"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:biological-carbon-pump"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-respired-carbon-millennial-co2"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-respired-carbon-millennial-co2-ventilation-also-released-co2",
+      "@type": "pkg:Claim",
+      "schema:text": "Changes in plankton production alone cannot explain the ice-age swings in CO2; the authors conclude that a better-ventilated deep ocean also let CO2 escape near Antarctica.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-respired-carbon-millennial-co2"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:overturning-circulation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-respired-carbon-millennial-co2"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-role-climate-response-cmip6-takes-up-over-40-percent",
+      "@type": "pkg:Claim",
+      "schema:text": "The Southern Ocean takes up 44 ± 2% of the human-made carbon and 40 ± 5% of the heat entering the global ocean, though it covers only 25.5% of it.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-role-climate-response-cmip6"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:southern-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-role-climate-response-cmip6"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-role-climate-response-cmip6-warms-less-than-the-globe",
+      "@type": "pkg:Claim",
+      "schema:text": "After 121–140 years, air south of 36°S had warmed by 3.3 °C, against 4.1 °C for the globe.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-role-climate-response-cmip6"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-role-climate-response-cmip6"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-sea-level-under-ice-dataset-daily-maps-include-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "Daily maps on a 25 km grid cover sea level south of 50°S from April 2013 to July 2019, including areas under sea ice.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-sea-level-under-ice-dataset"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "region:southern-ocean"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-sea-level-under-ice-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-southern-ocean-sea-level-under-ice-dataset-errors-grow-with-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "Errors in the Southern Ocean sea-level maps are about 1 cm in the open ocean, 2 cm in seasonal ice and 8 cm in permanent ice.",
+      "pkg:subject": {
+        "@id": "src:fl-southern-ocean-sea-level-under-ice-dataset"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-southern-ocean-sea-level-under-ice-dataset"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-spinning-floes-arctic-eddies-eddies-rose-and-fell-with-the-gyre",
+      "@type": "pkg:Claim",
+      "schema:text": "Eddy energy rose and fell with the strength of the Beaufort Gyre: it was high in 2008–2010 and 2016–2018 and low in 2005–2006 and 2013.",
+      "pkg:subject": {
+        "@id": "src:fl-spinning-floes-arctic-eddies"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:turbulence"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-spinning-floes-arctic-eddies"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-spinning-floes-arctic-eddies-less-ice-more-energetic-ocean",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors expect currents and eddies in the Beaufort Gyre to become much more energetic as sea ice shrinks.",
+      "pkg:subject": {
+        "@id": "src:fl-spinning-floes-arctic-eddies"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-spinning-floes-arctic-eddies"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-spring-arctic-cyclones-climate-change-past-warming-changed-little",
+      "@type": "pkg:Claim",
+      "schema:text": "Warming so far has not been enough to change spring Arctic cyclones significantly.",
+      "pkg:subject": {
+        "@id": "src:fl-spring-arctic-cyclones-climate-change"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-spring-arctic-cyclones-climate-change"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-spring-arctic-cyclones-climate-change-future-storms-stronger-and-longer",
+      "@type": "pkg:Claim",
+      "schema:text": "In the climate of 2070–2099, spring Arctic cyclones become stronger and last longer, with average winds 1.5–8 m/s higher.",
+      "pkg:subject": {
+        "@id": "src:fl-spring-arctic-cyclones-climate-change"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:wind"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-spring-arctic-cyclones-climate-change"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-steenstrup-glacier-atlantic-water-retreat-stable-front-then-fast-retreat",
+      "@type": "pkg:Claim",
+      "schema:text": "After decades of a stable front, Steenstrup Glacier retreated about 3.2 km in 2018 and about 3 km in 2019.",
+      "pkg:subject": {
+        "@id": "src:fl-steenstrup-glacier-atlantic-water-retreat"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "driver:glacial-retreat"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-steenstrup-glacier-atlantic-water-retreat"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-steenstrup-glacier-atlantic-water-retreat-warm-atlantic-water-was-the-trigger",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors see unusually warm Atlantic water, 3.3 °C above normal at depth in July 2018, as the trigger of Steenstrup Glacier's retreat.",
+      "pkg:subject": {
+        "@id": "src:fl-steenstrup-glacier-atlantic-water-retreat"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:atlantic-water"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-steenstrup-glacier-atlantic-water-retreat"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-terra-nova-bay-salty-shelf-water-rate-average-rate-0-43-sv",
+      "@type": "pkg:Claim",
+      "schema:text": "In Terra Nova Bay, salty shelf water formed at an average of 0.43 Sv in 2017 (range 0.34–0.55 Sv).",
+      "pkg:subject": {
+        "@id": "src:fl-terra-nova-bay-salty-shelf-water-rate"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:dense-water-formation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-terra-nova-bay-salty-shelf-water-rate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-terra-nova-bay-salty-shelf-water-rate-well-below-older-estimate",
+      "@type": "pkg:Claim",
+      "schema:text": "The new rate for Terra Nova Bay is well below an earlier estimate of 1.2 Sv.",
+      "pkg:subject": {
+        "@id": "src:fl-terra-nova-bay-salty-shelf-water-rate"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:dense-water-formation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-terra-nova-bay-salty-shelf-water-rate"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-three-poles-amplification-cmip6-arctic-warms-fastest",
+      "@type": "pkg:Claim",
+      "schema:text": "With very high emissions (SSP5-8.5), the Arctic warms by 1.55 °C per decade, the Third Pole by 0.84 °C and Antarctica by 0.65 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-three-poles-amplification-cmip6"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-three-poles-amplification-cmip6"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-three-poles-amplification-cmip6-third-degree-warms-arctic-more",
+      "@type": "pkg:Claim",
+      "schema:text": "As global warming goes from 2 to 3 °C, the Arctic warms by a further 2.3 °C or more over the year, and by over 3 °C in winter, in every scenario.",
+      "pkg:subject": {
+        "@id": "src:fl-three-poles-amplification-cmip6"
+      },
+      "pkg:predicate": "projects",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-three-poles-amplification-cmip6"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thwaites-glacier-geological-sketch-map-sediment-basins-150-200-km-inland",
+      "@type": "pkg:Claim",
+      "schema:text": "Under Thwaites Glacier, thick sediment basins lie in a band 150–200 km inland and make up about 20% of the bed where ice moves faster than 40 m a year.",
+      "pkg:subject": {
+        "@id": "src:fl-thwaites-glacier-geological-sketch-map"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:west-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thwaites-glacier-geological-sketch-map"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thwaites-glacier-geological-sketch-map-bare-bed-may-hold-more-water",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors suggest that the lack of sediment under much of Thwaites Glacier may leave more water at the ice base.",
+      "pkg:subject": {
+        "@id": "src:fl-thwaites-glacier-geological-sketch-map"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:subglacial-drainage"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thwaites-glacier-geological-sketch-map"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thwaites-subglacial-lake-discharge-melt-seven-lakes-drained-in-2013",
+      "@type": "pkg:Claim",
+      "schema:text": "Seven lakes under Thwaites Glacier drained in 2013, with flow peaking at 630 m³ a second, eight times the usual rate.",
+      "pkg:subject": {
+        "@id": "src:fl-thwaites-subglacial-lake-discharge-melt"
+      },
+      "pkg:predicate": "supplies",
+      "pkg:object": {
+        "@id": "process:subglacial-drainage"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thwaites-subglacial-lake-discharge-melt"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-thwaites-subglacial-lake-discharge-melt-melt-nearly-doubled",
+      "@type": "pkg:Claim",
+      "schema:text": "Melting near the front of Thwaites Glacier nearly doubled, from 17.5 ± 0.7 to 31.0 ± 0.7 m a year, and nearby grounded ice thinned faster at the same time.",
+      "pkg:subject": {
+        "@id": "src:fl-thwaites-subglacial-lake-discharge-melt"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "process:subglacial-drainage"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-thwaites-subglacial-lake-discharge-melt"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-totten-ice-shelf-1960s-speed-up-ice-shelf-sped-up",
+      "@type": "pkg:Claim",
+      "schema:text": "The floating ice of Totten Glacier sped up by 60 ± 11 m a year (about 7%) between 1963–1973 and 1973–1989.",
+      "pkg:subject": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-totten-ice-shelf-1960s-speed-up-basin-still-gained-ice",
+      "@type": "pkg:Claim",
+      "schema:text": "Heavy snowfall still left the Totten Glacier basin with a net gain of 130 ± 27 Gt of ice in 1963–1989.",
+      "pkg:subject": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-totten-ice-shelf-1960s-speed-up-warm-deep-water-behind-long-speed-up",
+      "@type": "pkg:Claim",
+      "schema:text": "The authors link the long-term speed-up near Totten Glacier's grounding line to melting from below by warm deep water.",
+      "pkg:subject": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-totten-ice-shelf-1960s-speed-up"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-upper-arctic-ocean-warming-summer-atmosphere-people-explain-about-half",
+      "@type": "pkg:Claim",
+      "schema:text": "Human-caused forcing accounted for 53% of the upper Arctic Ocean's warming over the past 40 years, and wind-driven natural variability for 24%.",
+      "pkg:subject": {
+        "@id": "src:fl-upper-arctic-ocean-warming-summer-atmosphere"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-upper-arctic-ocean-warming-summer-atmosphere"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-upper-arctic-ocean-warming-summer-atmosphere-winds-mattered-more-after-2000",
+      "@type": "pkg:Claim",
+      "schema:text": "From 2000 to 2018, wind-driven natural variability explained about 60% of the upper Arctic Ocean's warming.",
+      "pkg:subject": {
+        "@id": "src:fl-upper-arctic-ocean-warming-summer-atmosphere"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:wind"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-upper-arctic-ocean-warming-summer-atmosphere"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-upper-ocean-eddies-marginal-ice-zone-heat-spikes-around-eddies",
+      "@type": "pkg:Claim",
+      "schema:text": "Around one eddy at the modeled Arctic ice edge, heat flow from ocean to ice exceeded 30 W per m², almost ten times the average for the model area.",
+      "pkg:subject": {
+        "@id": "src:fl-upper-ocean-eddies-marginal-ice-zone"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:turbulence"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-upper-ocean-eddies-marginal-ice-zone"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-upper-ocean-eddies-marginal-ice-zone-melting-ice-frees-eddies",
+      "@type": "pkg:Claim",
+      "schema:text": "As ice melts, eddies last longer and bring up more heat, which melts more ice; the authors rate this feedback as weak next to those from radiation.",
+      "pkg:subject": {
+        "@id": "src:fl-upper-ocean-eddies-marginal-ice-zone"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:sea-ice-cover"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-upper-ocean-eddies-marginal-ice-zone"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-dense-water-export-warm-inflow-cold-down-warm-up",
+      "@type": "pkg:Claim",
+      "schema:text": "On the southern Weddell Sea slope, dense cold water flowing down and warmer water flowing up strengthened together (r = −0.65).",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-dense-water-export-warm-inflow"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:dense-water-formation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-dense-water-export-warm-inflow"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-weddell-dense-water-export-warm-inflow-about-0-3-sv-of-warm-water",
+      "@type": "pkg:Claim",
+      "schema:text": "If the warm flow up the Weddell Sea slope matches the 0.3 Sv of dense water the ridge can carry, it equals about 4% of all such flow around Antarctica in one model.",
+      "pkg:subject": {
+        "@id": "src:fl-weddell-dense-water-export-warm-inflow"
+      },
+      "pkg:predicate": "transports",
+      "pkg:object": {
+        "@id": "process:coastal-water-exchange"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-weddell-dense-water-export-warm-inflow"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-antarctic-snowfall-tropical-links-snow-rose-east-fell-west",
+      "@type": "pkg:Claim",
+      "schema:text": "Over the 20th century, snowfall rose over the Antarctic Peninsula and Ellsworth Land but fell over Marie Byrd Land.",
+      "pkg:subject": {
+        "@id": "src:fl-west-antarctic-snowfall-tropical-links"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:west-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-antarctic-snowfall-tropical-links"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-antarctic-snowfall-tropical-links-tropical-seas-drive-the-split",
+      "@type": "pkg:Claim",
+      "schema:text": "In a model, cooling in the equatorial Pacific and warming in the tropical Atlantic both deepen the low over the Amundsen Sea, giving more snow to the Peninsula and less to Marie Byrd Land.",
+      "pkg:subject": {
+        "@id": "src:fl-west-antarctic-snowfall-tropical-links"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:southern-ocean-teleconnection"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-antarctic-snowfall-tropical-links"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-antarctica-holocene-seasons-summers-warmed-then-cooled",
+      "@type": "pkg:Claim",
+      "schema:text": "With more than 95% probability, summers warmed by over 0.7 °C from 11,000 to 4,000 years ago and have since cooled by over 0.6 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-west-antarctica-holocene-seasons"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "driver:temperature"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-antarctica-holocene-seasons"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-antarctica-holocene-seasons-summer-follows-peak-sunlight",
+      "@type": "pkg:Claim",
+      "schema:text": "Summer temperature followed the strength of peak summer sunlight.",
+      "pkg:subject": {
+        "@id": "src:fl-west-antarctica-holocene-seasons"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-antarctica-holocene-seasons"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-greenland-lakes-after-atmospheric-rivers-lakes-switched-to-co2-source",
+      "@type": "pkg:Claim",
+      "schema:text": "After the extreme autumn of 2022, ten West Greenland lakes went from taking up CO2 in summer (−3.21 mmol/m² a day) to releasing it (6.87 mmol/m² a day).",
+      "pkg:subject": {
+        "@id": "src:fl-west-greenland-lakes-after-atmospheric-rivers"
+      },
+      "pkg:predicate": "shifts_to",
+      "pkg:object": {
+        "@id": "habitat:lake"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-greenland-lakes-after-atmospheric-rivers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-west-greenland-lakes-after-atmospheric-rivers-darker-water-more-phosphorus",
+      "@type": "pkg:Claim",
+      "schema:text": "In ten West Greenland lakes, light reached 49% less far down in summer 2023 than in 2013–2019, and total phosphorus was up by 66%.",
+      "pkg:subject": {
+        "@id": "src:fl-west-greenland-lakes-after-atmospheric-rivers"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:light"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-west-greenland-lakes-after-atmospheric-rivers"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wilkes-basin-ice-sheet-past-interglacials-surface-dropped-in-two-warm-periods",
+      "@type": "pkg:Claim",
+      "schema:text": "In two past warm periods (MIS 5.5 and 9.3), the ice surface at Talos Dome dropped by about 100–300 m.",
+      "pkg:subject": {
+        "@id": "src:fl-wilkes-basin-ice-sheet-past-interglacials"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wilkes-basin-ice-sheet-past-interglacials"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wilkes-basin-ice-sheet-past-interglacials-small-rise-in-melt-is-enough",
+      "@type": "pkg:Claim",
+      "schema:text": "In an ice-sheet model, raising melt under the floating ice by just 5% was enough to make the edge of the Wilkes Subglacial Basin ice retreat a long way.",
+      "pkg:subject": {
+        "@id": "src:fl-wilkes-basin-ice-sheet-past-interglacials"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wilkes-basin-ice-sheet-past-interglacials"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wilkes-basin-last-interglacial-ice-loss-two-episodes-later-one-stronger",
+      "@type": "pkg:Claim",
+      "schema:text": "Two episodes of ice loss from the Wilkes Subglacial Basin stand out, 129,000–126,000 and 122,000–118,000 years ago, and the later one looks stronger.",
+      "pkg:subject": {
+        "@id": "src:fl-wilkes-basin-last-interglacial-ice-loss"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "region:east-antarctica"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wilkes-basin-last-interglacial-ice-loss"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-wilkes-basin-last-interglacial-ice-loss-small-part-of-high-sea-level",
+      "@type": "pkg:Claim",
+      "schema:text": "The later ice loss from the Wilkes Subglacial Basin was probably worth about 0.4–0.8 m of sea level, a small part of the high seas of that time.",
+      "pkg:subject": {
+        "@id": "src:fl-wilkes-basin-last-interglacial-ice-loss"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "process:relative-sea-level-change"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-wilkes-basin-last-interglacial-ice-loss"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-winter-water-thinning-antarctic-sea-ice-decline-cold-layer-thinned-by-a-fifth",
+      "@type": "pkg:Claim",
+      "schema:text": "Between 2005 and 2015 the cold Winter Water layer thinned by 1.7 m a year, losing 20% of its thickness as warm deep water rose.",
+      "pkg:subject": {
+        "@id": "src:fl-winter-water-thinning-antarctic-sea-ice-decline"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "driver:water-mass"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-winter-water-thinning-antarctic-sea-ice-decline"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-winter-water-thinning-antarctic-sea-ice-decline-strong-winds-released-deep-heat",
+      "@type": "pkg:Claim",
+      "schema:text": "In winter 2015, unusually strong winds mixed warm deep water up, supplying heat that melted sea ice.",
+      "pkg:subject": {
+        "@id": "src:fl-winter-water-thinning-antarctic-sea-ice-decline"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "driver:wind"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-winter-water-thinning-antarctic-sea-ice-decline"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-yukon-delta-ocean-organic-carbon-model-settling-removes-half-of-lost-particles",
+      "@type": "pkg:Claim",
+      "schema:text": "In a model of the Yukon River plume, sinking accounted for 46% of the particulate carbon lost between the river and the outer plume.",
+      "pkg:subject": {
+        "@id": "src:fl-yukon-delta-ocean-organic-carbon-model"
+      },
+      "pkg:predicate": "drives",
+      "pkg:object": {
+        "@id": "process:carbon-export"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-yukon-delta-ocean-organic-carbon-model"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-yukon-delta-ocean-organic-carbon-model-microbes-and-sunlight-remove-dissolved-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "In the Yukon River plume, microbes removed the most dissolved carbon, and sunlight cut the amount leaving it by 9.6%.",
+      "pkg:subject": {
+        "@id": "src:fl-yukon-delta-ocean-organic-carbon-model"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "process:organic-matter-degradation"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-yukon-delta-ocean-organic-carbon-model"
+      },
+      "pkg:evidenceType": "modeled",
       "pkg:confidence": "moderate"
     }
   ]
