@@ -16835,7 +16835,7 @@
     {
       "@id": "claim:gcs-storfjordrenna-warming-sensitivity",
       "@type": "pkg:Claim",
-      "schema:text": "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres.",
+      "schema:text": "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m.",
       "pkg:subject": {
         "@id": "src:gcs-storfjordrenna-warming-sensitivity"
       },
@@ -17634,7 +17634,7 @@
     {
       "@id": "claim:gcs-anme-lipid-inorganic-carbon",
       "@type": "pkg:Claim",
-      "schema:text": "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids.",
+      "schema:text": "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids.",
       "pkg:subject": {
         "@id": "src:gcs-anme-lipid-inorganic-carbon"
       },
@@ -17651,7 +17651,7 @@
     {
       "@id": "claim:gcs-seep-carbonate-magnesium",
       "@type": "pkg:Claim",
-      "schema:text": "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization.",
+      "schema:text": "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation.",
       "pkg:subject": {
         "@id": "src:gcs-seep-carbonate-magnesium"
       },
@@ -18127,7 +18127,7 @@
     {
       "@id": "claim:scs-haima-sers-cyanide-nitrogen",
       "@type": "pkg:Claim",
-      "schema:text": "In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient.",
+      "schema:text": "In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate.",
       "pkg:subject": {
         "@id": "src:scs-haima-sers-cyanide-nitrogen"
       },
@@ -18433,7 +18433,7 @@
     {
       "@id": "claim:gcs-av-storbanken-transient-seep",
       "@type": "pkg:Claim",
-      "schema:text": "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.",
+      "schema:text": "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites.",
       "pkg:subject": {
         "@id": "src:gcs-av-storbanken-transient-seep"
       },
@@ -18807,7 +18807,7 @@
     {
       "@id": "claim:av-north-water-shotgun-flexibility",
       "@type": "pkg:Claim",
-      "schema:text": "Taxonomic and functional signatures were about 80% similar across the sampled sides, with about 20% of genes associated with local conditions; genomes contained stress-response and hydrocarbon/methane-associated potential.",
+      "schema:text": "A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation.",
       "pkg:subject": {
         "@id": "src:av-north-water-shotgun-flexibility"
       },

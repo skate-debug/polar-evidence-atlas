@@ -15909,8 +15909,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/37009161",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16195,8 +16195,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/31000700",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16263,8 +16263,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/30834326",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16332,8 +16332,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/28628098",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16401,8 +16401,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/31431553",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16471,8 +16471,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/32693727",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16538,8 +16538,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/27762306",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16608,8 +16608,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/28487684",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -17503,14 +17503,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres."
+      "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m."
     ],
     "limitations": [
       "The preference for episodic ventilation of deeper reservoirs applies to the investigated shallow site and does not exclude warming effects in the uppermost sediment or at other depths."
     ],
     "cite_for": [
       "Use as a counterexample to equating every shallow Arctic seep flare with warming-driven hydrate dissociation.",
-      "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres."
+      "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m."
     ],
     "do_not_overcite": [
       "The preference for episodic ventilation of deeper reservoirs applies to the investigated shallow site and does not exclude warming effects in the uppermost sediment or at other depths."
@@ -17518,8 +17518,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1038/ncomms15745",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -17873,8 +17873,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1128/aem.67.4.1922-1934.2001",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18020,8 +18020,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1128/aem.71.1.467-479.2005",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18240,8 +18240,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1038/s41598-019-46209-5",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18512,8 +18512,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1021/cr050362v",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18936,8 +18936,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.3389/feart.2024.1508196",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20592,8 +20592,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.18799/24131830/2024/3/4511",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20662,8 +20662,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.18799/24131830/2025/5/5051",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20732,8 +20732,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.3389/fmars.2026.1819754",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20785,14 +20785,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids."
+      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids."
     ],
     "limitations": [
       "Incubation enrichment does not give in-situ biomass production, and the additional ANME carbon source remains unidentified."
     ],
     "cite_for": [
       "Use as a mechanistic update on carbon flow into ANME-2/SRB lipids, not as an Arctic rate.",
-      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids."
+      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids."
     ],
     "do_not_overcite": [
       "Incubation enrichment does not give in-situ biomass production, and the additional ANME carbon source remains unidentified."
@@ -20800,8 +20800,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://europepmc.org/article/MED/41327581",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20851,14 +20851,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization."
+      "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation."
     ],
     "limitations": [
       "The isotope range is a summary of sparse data. It is not a calibration that identifies every dolomite as seep-related."
     ],
     "cite_for": [
       "Use as magnesium context for both SCS and Arctic seep carbonates, with the kinetic interpretation kept separate from new measurements.",
-      "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization."
+      "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation."
     ],
     "do_not_overcite": [
       "The isotope range is a summary of sparse data. It is not a calibration that identifies every dolomite as seep-related."
@@ -20866,8 +20866,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.3389/fmars.2024.1463328",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -21944,9 +21944,9 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
       "last_verified": "2026-11-05",
-      "access_level": "abstract",
+      "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://doi.org/10.2343/geochemj.gj25004",
       "review_packet": "config/cold_seep_reviewed.json"
     }
@@ -22551,9 +22551,9 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
       "last_verified": "2026-11-05",
-      "access_level": "abstract",
+      "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://doi.org/10.31035/cg2025196",
       "review_packet": "config/cold_seep_reviewed.json"
     }
@@ -22722,7 +22722,7 @@
     "study_profile": {
       "spatial_scope": "Haima cold seep, South China Sea. The deployment section describes ship-based tests about 100 m above the seafloor near 1,400 m and in situ tests near 1,500 m and 1,200 m.",
       "temporal_scope": "Published 14 August 2026. The inspected sections do not give the cruise dates.",
-      "sample_design": "A deep-sea surface-enhanced Raman scattering sensor, with the abstract stating operation at or above 350 °C and 2,000 m and a limit of detection of 5.7 μM, used for cyanide gradients at the seep.",
+      "sample_design": "A deep-sea surface-enhanced Raman scattering sensor, with a reported detection limit below 10−7 M, used for in situ cyanide measurements at the seep.",
       "habitats": [
         "habitat:seep-bottom-water",
         "habitat:seep-water-column"
@@ -22740,7 +22740,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient."
+      "In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate."
     ],
     "limitations": [
       "The nitrogen-fixation pathway and the currency metaphor are interpretations of the cyanide gradient, not measured fixation rates. Sensor limits in the abstract are instrument performance, not seep concentrations, and this profile does not cover every supplementary figure."
@@ -24051,14 +24051,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+      "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites."
     ],
     "limitations": [
       "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
     ],
     "cite_for": [
       "Useful counterexample to assuming that every methane flare supports a persistent, conspicuous chemosynthetic community.",
-      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+      "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites."
     ],
     "do_not_overcite": [
       "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
@@ -24066,8 +24066,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "publisher_abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -24079,7 +24079,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic expedition.",
       "description_zh": "其他北极科考航次。",
-      "locator": "Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.",
+      "locator": "Results: microbial mats with folliculinid characteristics; weak or inactive methane seepage in the depressions; known chemosynthetic fauna were not observed.",
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
       "checked_at": "2026-11-09"
     }
@@ -25010,8 +25010,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
-      "access_level": "abstract",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
       "review_packet": "config/arctic_voyage_reviewed.json"
@@ -25021,7 +25021,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic ROV expedition, not manned Sanya sampling.",
       "description_zh": "其他北极 ROV 航次，非三亚载人采样。",
-      "locator": "Publisher-deposited abstract: 2021 ROV operations and Aurora field description.",
+      "locator": "Article text: three active black smokers, named Hans Tore, Enceladus and Ganymede, and diffuse flow; Aurora vent fauna dominated by small gastropods and amphipods.",
       "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
       "checked_at": "2026-11-09"
     }
@@ -25600,7 +25600,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Taxonomic and functional signatures were about 80% similar across the sampled sides, with about 20% of genes associated with local conditions; genomes contained stress-response and hydrocarbon/methane-associated potential."
+      "A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation."
     ],
     "limitations": [
       "Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations."
@@ -27105,8 +27105,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
-      "access_level": "abstract",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
       "review_packet": "config/arctic_voyage_reviewed.json"
@@ -27116,7 +27116,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic hydrothermal survey.",
       "description_zh": "其他北极热液调查。",
-      "locator": "Abstract: six hydrocasts and plume/background DOM differences.",
+      "locator": "Results 3.3.3: plume samples PL-3500 and PL-3400 had low molecular diversity and low lipid- and protein-like content; background samples had more formulas than plume samples.",
       "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
       "checked_at": "2026-11-09"
     }

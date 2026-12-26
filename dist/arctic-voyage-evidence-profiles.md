@@ -408,7 +408,7 @@ ROV 下潜记录三个活跃黑烟囱及弥散流，并实现以小型腹足类�
 
 其他北极 ROV 航次，非三亚载人采样。
 
-Evidence / 证据：abstract; Publisher-deposited abstract: 2021 ROV operations and Aurora field description. 出版方提交的摘要：2021 年 ROV 作业与 Aurora 热液区描述。
+Evidence / 证据：abstract; Article text: three active black smokers, named Hans Tore, Enceladus and Ganymede, and diffuse flow; Aurora vent fauna dominated by small gastropods and amphipods. 正文：三个活跃黑烟囱，名为 Hans Tore、Enceladus 和 Ganymede，并有弥散流；Aurora 喷口动物以小型腹足类和端足类为主。
 
 [Inspected source / 核查来源](https://doi.org/10.5670/oceanog.2023.103) · `src:av-hacon21-under-ice-rov` · 2026-11-09
 
@@ -1016,7 +1016,7 @@ Aurora 上方六个水文站，涵盖海冰至深层受羽状体影响水体。
 
 其他北极热液调查。
 
-Evidence / 证据：abstract; Abstract: six hydrocasts and plume/background DOM differences. 摘要：六个水文站及羽状体与背景 DOM 差异。
+Evidence / 证据：abstract; Results 3.3.3: plume samples PL-3500 and PL-3400 had low molecular diversity and low lipid- and protein-like content; background samples had more formulas than plume samples. 结果 3.3.3：羽状流样品 PL-3500 和 PL-3400 分子多样性低、脂质和蛋白质类含量低；背景样品的分子式多于羽状流样品。
 
 [Inspected source / 核查来源](https://doi.org/10.5194/bg-19-2101-2022) · `src:av-aurora-dom-water-column` · 2026-11-09
 
@@ -2244,9 +2244,9 @@ Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025
 
 分级过滤海水获得八份宏基因组，比较不同海流、水深和年份的细菌、真核 MAG。
 
-**Finding / 发现**: Taxonomic and functional signatures were about 80% similar across the sampled sides, with about 20% of genes associated with local conditions; genomes contained stress-response and hydrocarbon/methane-associated potential.
+**Finding / 发现**: A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation.
 
-所采两侧的分类与功能信号约 80% 相似，约 20% 的基因与当地条件相关；基因组具有胁迫响应及烃、甲烷相关潜力。
+共鉴定出 1291 个 COG 蛋白，其中略多于 80% 在两侧和两个年份之间共享。MAG 携带耐寒、渗透调节、甲烷氧化和潜在烃降解基因。
 
 **Citation limits / 引用边界**: Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations.
 
@@ -2260,7 +2260,7 @@ Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025
 
 其他北极航次计划。
 
-Evidence / 证据：full_text_extracts; Main text: taxonomic and functional signatures were about 80% similar, with 20% of genes associated with local conditions; Results: metabolic potentials. 正文：分类与功能信号约 80% 相似，20% 的基因与当地条件相关；结果：代谢潜力。
+Evidence / 证据：full_text_extracts; Results: 1291 COG proteins, just over 80% shared between sides and years (Fig. 4, Table S7); MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation (Fig. 7, Table S12). 结果：1291 个 COG 蛋白中略多于 80% 在两侧和年份之间共享（图 4，表 S7）；MAG 携带耐寒、渗透调节、甲烷氧化和潜在烃降解基因（图 7，表 S12）。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11847657) · `src:av-north-water-shotgun-flexibility` · 2026-11-09
 
@@ -2898,9 +2898,9 @@ Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
 
 结合十四次摄像调查、海底影像、多波束及沉积物柱样，将生境分布与甲烷指标联系起来。
 
-**Finding / 发现**: Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.
+**Finding / 发现**: Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites.
 
-间歇性微生物席及相关滤泡虫类纤毛虫出现在较弱甲烷渗漏区；调查的浅水站未发现冷泉特有化能合成大型动物。
+微生物席与居虫类纤毛虫出现在微弱或不活跃的甲烷渗漏处；火山口与非火山口站均未观察到贻贝、蛤和管虫等已知化能合成动物。
 
 **Citation limits / 引用边界**: Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps.
 
@@ -2914,7 +2914,7 @@ Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
 
 其他北极科考航次。
 
-Evidence / 证据：publisher_abstract; Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations. 出版方摘要与要点：CAGE17-2 设计、动物及微生物席观测。
+Evidence / 证据：publisher_abstract; Results: microbial mats with folliculinid characteristics; weak or inactive methane seepage in the depressions; known chemosynthetic fauna were not observed. 结果：具有居虫类特征的微生物席；洼地中甲烷渗漏微弱或不活跃；未观察到已知化能合成动物。
 
 [Inspected source / 核查来源](https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954) · `src:gcs-av-storbanken-transient-seep` · 2026-11-09
 

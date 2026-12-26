@@ -702,11 +702,11 @@ Labbé, D. M., Gartner, H., Dunham, A., Johannessen, S., & Du Preez, C. (2026). 
 
 作为 2026 年关于气候相关性和人类压力的叙述框架，并与较早的北极甲烷综述并列。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Introduction and later sections: seeps channel carbon from subsurface reservoirs; seep communities attenuate and recycle emitted carbon; bottom trawling can destroy the benthic methane filter.
 
-摘要：研究设计与主要发现。
+引言及后文：冷泉把碳从地下储库输送出来；冷泉群落减弱并再循环排出的碳；底拖网可能破坏底栖甲烷过滤。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2026.1819754) · `src:gcs-cold-seep-climate-services` · Mechanistic precedent / 机制先例
 
@@ -1144,13 +1144,13 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 南海海马冷泉。证据档案在南海专题中；此包不另建来源。
 
-**Design / 研究设计**: In situ surface-enhanced Raman measurements of cyanide during the Haima deployment described in the SCS profile.
+**Design / 研究设计**: A deep-sea surface-enhanced Raman scattering sensor, with a reported detection limit below 10−7 M, used for in situ cyanide measurements at the seep.
 
-南海档案所描述的海马部署期间，对氰化物做原位表面增强拉曼测量。
+深海表面增强拉曼散射传感器，报道检测限低于 10−7 M，用于冷泉氰化物的原位测量。
 
-**Finding / 发现**: In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient.
+**Finding / 发现**: In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate.
 
-海马冷泉的原位拉曼测量检出高于 5.7 μM 的氰化物。作者将其解释为一条节能固氮途径的证据，并视为沿所测梯度被消耗的循环氮载体。
+海马冷泉的原位拉曼测量发现总氰浓度高于 5.7 μM，某一位置的无机氰化物浓度估计约为 5.7 μM。作者把氰化物解释为循环氮载体，并作为氮气并非唯一固氮底物的证据。
 
 **Citation limits / 引用边界**: Do not cite this DOI twice. Nitrogen fixation remains an interpretation, and the paper is not an international multi-seep comparison.
 
@@ -1162,9 +1162,9 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Existing SCS claim: Results: Key evidence of nitrogen fixation behavior of cold seep microorganisms; Deep-sea application of the D-SERS sensor, Figure 5.
+Evidence locator / 证据位置：Results: inorganic cyanide at one Haima location estimated at about 5.7 μM; Discussion: in situ total CN above 5.7 μM in cold-seep communities, Figure 5.
 
-复用南海论断：结果：冷泉微生物固氮行为的关键证据；D-SERS 传感器的深海应用，图 5。
+结果：海马某一位置的无机氰化物估计约为 5.7 μM；讨论：冷泉群落中原位总氰高于 5.7 μM，图 5。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aef5836) · `src:scs-haima-sers-cyanide-nitrogen` · Regional comparison / 区域比较
 
@@ -2204,11 +2204,11 @@ Ruban, A. S., Rudmin, M. A., Dudarev, O. V., & Semiletov, I. P. (2025). Authigen
 
 作为拉普捷夫陆坡记录甲烷渗漏活动的矿物指标。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Results and Conclusion: pyrite textures differed between sediment and carbonate crusts; association with methane-derived carbonate supports sulfate-driven anaerobic methane oxidation; pyrite was enriched in the studied trace elements relative to published organoclastic pyrite.
 
-摘要：研究设计与主要发现。
+结果与结论：沉积物与碳酸盐壳中的黄铁矿结构不同；与甲烷成因碳酸盐的伴生支持硫酸盐驱动的厌氧甲烷氧化；相对于已发表的有机碎屑成因黄铁矿，研究区黄铁矿富集所考察的微量元素。
 
 [Inspected source / 核查来源](https://doi.org/10.18799/24131830/2025/5/5051) · `src:gcs-laptev-slope-authigenic-pyrite` · Regional comparison / 区域比较
 
@@ -2862,9 +2862,9 @@ Stock, L., Wegener, G., Wang, Y., Zander, Y., & Elvert, M. (2025). Marine cold s
 
 用 13C 甲烷或 13C 标记溶解无机碳进行 30 天脂质稳定同位素探测。
 
-**Finding / 发现**: Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids.
+**Finding / 发现**: Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids.
 
-脂质从溶解无机碳获得的 13C 多于从甲烷获得的。30 天后，SRB 脂肪酸约达 +417‰，ANME-2 类异戊二烯脂质约达 +126‰，SRB 脂质的无机碳同化约为 ANME 脂质的八倍。
+脂质从溶解无机碳获得的 13C 多于从甲烷获得的。30 天后，SRB 脂肪酸 C16:1ω5c 和 cyC17:0ω5,6 的 Δδ13C 分别达到 +393‰ 和 +258‰，藏红花烷达到 +126‰，SRB 脂质的无机碳同化约为 ANME-2 脂质的八倍。
 
 **Citation limits / 引用边界**: Incubation enrichment does not give in-situ biomass production, and the additional ANME carbon source remains unidentified.
 
@@ -2874,11 +2874,11 @@ Stock, L., Wegener, G., Wang, Y., Zander, Y., & Elvert, M. (2025). Marine cold s
 
 作为 ANME-2／SRB 脂质碳流的机制更新，而不是北极速率。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Results: higher 13C incorporation from dissolved inorganic carbon than from methane; after 30 days SRB fatty acids reached +393‰ and +258‰, crocetane +126‰, and SRB lipid assimilation was about eight times ANME-2 lipid assimilation.
 
-摘要：研究设计与主要发现。
+结果：溶解无机碳的 13C 掺入高于甲烷；30 天后 SRB 脂肪酸达到 +393‰ 和 +258‰，藏红花烷为 +126‰，SRB 脂质同化约为 ANME-2 脂质的八倍。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41327581) · `src:gcs-anme-lipid-inorganic-carbon` · Mechanistic precedent / 机制先例
 
@@ -3578,11 +3578,11 @@ Andreassen, K., Ruppel, C., Liebner, S., Hodson, A., & Knies, J. (2024). Editori
 
 Sampling time / 采样时间：Editorial for work connected to the CAGE conference of 14–16 September 2022. 与 2022 年 9 月 14–16 日 CAGE 会议相关工作的社论。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：OpenAlex abstract: CAGE editorial on Arctic methane accumulations under rapid warming.
+Evidence locator / 证据位置：Editorial text: the Arctic has been warming nearly four times faster than the rest of the planet, and continued warming makes increased methane leakage from these accumulations more likely, including deeper gas if permafrost and hydrates degrade.
 
-OpenAlex 摘要：关于快速增温下北极甲烷储库的 CAGE 社论。
+社论文本：北极变暖速度接近全球其他地区的四倍，持续变暖使这些甲烷聚集更可能增加泄漏，若永久冻土和水合物退化，更深部气体也可能泄漏。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/feart.2024.1508196) · `src:gcs-arctic-methane-editorial` · Regional comparison / 区域比较
 
@@ -3614,11 +3614,11 @@ BCR 连续提取和 ICP-MS，并对残余有机质做热解。
 
 Sampling time / 采样时间：Autumn 2020, AMK-82 on R/V Akademik Mstislav Keldysh. 2020 年秋季，“阿卡德米克·姆斯基斯拉夫·克尔德什”号 AMK-82 航次。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Conclusion: methane emission increased the mobility of most studied elements; fluid discharge enriched authigenic carbonates in U, Ni, Zn and Co and authigenic sulfides in Co, Mn and W.
 
-摘要：研究设计与主要发现。
+结论：甲烷排放增加了大多数所研究元素的活动性；流体卸载使自生碳酸盐富集 U、Ni、Zn 和 Co，使自生硫化物富集 Co、Mn 和 W。
 
 [Inspected source / 核查来源](https://doi.org/10.18799/24131830/2024/3/4511) · `src:gcs-laptev-element-speciation` · Regional comparison / 区域比较
 
@@ -3882,9 +3882,9 @@ Tang, Y., Lu, H., & Yang, H. (2024). Magnesium geochemistry of authigenic carbon
 
 总结冷泉碳酸盐的镁地球化学以及有限的镁同位素数据。
 
-**Finding / 发现**: The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization.
+**Finding / 发现**: Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation.
 
-所综述的冷泉碳酸盐镁同位素范围为 −3.46‰ 至 −2.36‰。快速沉淀与水相配体的竞争被提出为主要动力学控制，厌氧甲烷氧化产生的硫化物被认为促进白云石化。
+冷泉碳酸盐镁同位素范围为 −3.46‰ 至 −2.36‰。与甲烷厌氧氧化和硫酸盐还原相关的溶解硫化物及碳酸盐沉淀速率，被讨论为镁同位素分馏的主要控制因素。
 
 **Citation limits / 引用边界**: The isotope range is a summary of sparse data. It is not a calibration that identifies every dolomite as seep-related.
 
@@ -3894,11 +3894,11 @@ Tang, Y., Lu, H., & Yang, H. (2024). Magnesium geochemistry of authigenic carbon
 
 作为南海和北极冷泉碳酸盐的镁背景，并把动力学解释与新的测量分开。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-05.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Results and Conclusion: seep-carbonate δ26Mg values are −3.46‰ to −2.36‰; dissolved sulfide and precipitation rate associated with AOM-MSR are treated as the main fractionation controls.
 
-摘要：研究设计与主要发现。
+结果与结论：冷泉碳酸盐 δ26Mg 为 −3.46‰ 至 −2.36‰；与 AOM-MSR 相关的溶解硫化物和沉淀速率被视为主要分馏控制因素。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2024.1463328) · `src:gcs-seep-carbonate-magnesium` · Mechanistic precedent / 机制先例
 
@@ -4702,9 +4702,9 @@ Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., M
 
 结合十四次摄像调查、海底影像、多波束及沉积物柱样，将生境分布与甲烷指标联系起来。
 
-**Finding / 发现**: Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.
+**Finding / 发现**: Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites.
 
-间歇性微生物席及相关滤泡虫类纤毛虫出现在较弱甲烷渗漏区；调查的浅水站未发现冷泉特有化能合成大型动物。
+微生物席与居虫类纤毛虫出现在微弱或不活跃的甲烷渗漏处；火山口与非火山口站均未观察到贻贝、蛤和管虫等已知化能合成动物。
 
 **Citation limits / 引用边界**: Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps.
 
@@ -4716,11 +4716,11 @@ Heyl, T. P., Panieri, G., Fornari, D. J., Mattingsdal, R., Sauer, S., Yao, H., M
 
 Sampling time / 采样时间：CAGE17-2, 2017, compared with 2015 observations; RV Helmer Hanssen. Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
 
-Evidence access / 核查材料：publisher_abstract; reviewed / 核查日期：2026-11-09.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-09.
 
-Evidence locator / 证据位置：Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.
+Evidence locator / 证据位置：Results: microbial mats with folliculinid characteristics; weak or inactive methane seepage in the depressions; known chemosynthetic fauna were not observed.
 
-出版方摘要与要点：CAGE17-2 设计、动物及微生物席观测。
+结果：具有居虫类特征的微生物席；洼地中甲烷渗漏微弱或不活跃；未观察到已知化能合成动物。
 
 [Inspected source / 核查来源](https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954) · `src:gcs-av-storbanken-transient-seep` · Regional comparison / 区域比较
 
@@ -4966,11 +4966,11 @@ Cummings, M. E., Ardor Bellucci, L. M., Seabrook, S., Raineault, N. A., McPhail,
 
 支持南海研究的空间梯度比较，以及近冷泉与远处参照的选择。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Discussion: seep influence created transitional ecotone communities; off-seep communities differed by water depth and on-seep communities by seep morphology.
 
-摘要：研究设计与主要发现。
+讨论：冷泉影响形成过渡生态交错带群落；非冷泉群落随水深而异，冷泉群落随冷泉形态而异。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37009161) · `src:gcs-pacific-seep-ecotones` · Regional comparison / 区域比较
 
@@ -6502,11 +6502,11 @@ Thurber, A. R., Seabrook, S., & Welsh, R. M. (2020). Riddles in the cold: Antarc
 
 将南海新生冷泉演替与独立极地实例比较，并保留水深及采样间隔。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results: no ANME were detected in 2012; in 2016 ANME-1 reached at most 4.1% of mat ASVs; methane flux was 3.1 ± 0.9 mmol m−2 d−1.
 
-摘要：研究设计与主要发现。
+结果：2012 年未检出 ANME；2016 年菌席中 ANME-1 最多占 ASV 的 4.1%；甲烷通量为 3.1 ± 0.9 mmol m−2 d−1。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/32693727) · `src:gcs-antarctic-seep-succession` · Regional comparison / 区域比较
 
@@ -6682,11 +6682,11 @@ Laso-Pérez, R., Hahn, C., van Vliet, D. M., Tegetmeyer, H. E., Schubotz, F., Sm
 
 比较产甲烷与非甲烷烃途径，再解释 mcrA 类序列的具体功能。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results and Discussion: Methanoliparia associated primarily with oil droplets and encoded one canonical and one divergent MCR; divergent MCRs may activate mid- or long-chain alkanes coupled to methanogenesis.
 
-摘要：研究设计与主要发现。
+结果与讨论：Methanoliparia 主要与油滴结合，并编码一个经典和一个趋异 MCR；趋异 MCR 可能激活中链或长链烷烃并耦合产甲烷。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/31431553) · `src:gcs-gom-methanoliparia` · Regional comparison / 区域比较
 
@@ -6752,11 +6752,11 @@ ANME-1 与 ANME-2 在不同冷泉流体中占优，尽管两者均表达甲烷�
 
 比较 DNA 与 RNA 证据，讨论不同南海 ANME 支系可能具有不同硫伙伴。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results: ANME-1b was the predominantly active archaeon in PC10 and ANME-2 in PC1; Discussion proposes bacterium-independent ANME-1b methane oxidation coupled to elemental sulfur and polysulfide reduction.
 
-摘要：研究设计与主要发现。
+结果：PC10 中活跃古菌以 ANME-1b 为主，PC1 中以 ANME-2 为主；讨论提出不依赖细菌的 ANME-1b 甲烷氧化与单质硫和多硫化物还原耦合。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/30834326) · `src:gcs-gom-aom-transcripts` · Regional comparison / 区域比较
 
@@ -6822,11 +6822,11 @@ Dong, X., Greening, C., Rattray, J. E., Chakraborty, A., Chuvochina, M., Mayumi,
 
 比较南海宏基因组中的有机底物范围及推定代谢物交换。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results: 82 MAGs, including Aerophobetes, Aminicenantes, TA06 and Bathyarchaeota, encoded anaerobic hydrocarbon degradation; acetate and hydrogen linked community members.
 
-摘要：研究设计与主要发现。
+结果：82 个 MAG，包括 Aerophobetes、Aminicenantes、TA06 和 Bathyarchaeota，编码厌氧烃降解；乙酸和氢连接群落成员。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/31000700) · `src:gcs-gom-petroleum-genomes` · Regional comparison / 区域比较
 
@@ -6856,11 +6856,11 @@ Gründger, F., Carrier, V., Svenning, M. M., Panieri, G., Vonnahme, T. R., Klase
 
 作为北极 ANME-1 生物膜并不组织成经典紧密联合体的实例。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：Crossref abstract: Barents pingo biofilms dominated by ANME-1.
+Evidence locator / 证据位置：Results and Discussion: the GC1048 biofilm archaeal community was exclusively ANME-1b, with SEEP-SRB1 and JS1 bacteria, and ANME-1 strands were only loosely associated with SRB cells.
 
-Crossref 摘要：巴伦支海丘体生物膜由 ANME-1 占优。
+结果与讨论：GC1048 生物膜古菌群落全部为 ANME-1b，并有 SEEP-SRB1 和 JS1 细菌；ANME-1 丝状体仅与硫酸盐还原菌松散结合。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41598-019-46209-5) · `src:gcs-barents-anme1-biofilms` · Regional comparison / 区域比较
 
@@ -7532,11 +7532,11 @@ Bessette, S., Moalic, Y., Gautey, S., Lesongeur, F., Godfroy, A., & Toffin, L. (
 
 为有机物供应及界面甲烷氧化菌多样性提供背景，并保留其与典型活跃冷泉的区别。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results: type I and type II methanotrophs occurred in recent-lobe habitats; MOB cells were not detected at previous-lobe site E by FISH or pmoA amplification.
 
-摘要：研究设计与主要发现。
+结果：近期朵叶体生境中有 I 型和 II 型甲烷氧化菌；先前朵叶体 E 站用 FISH 或 pmoA 扩增均未检出甲烷氧化细菌。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/28487684) · `src:gcs-congo-fan-interface-context` · Habitat context / 生境背景
 
@@ -7554,9 +7554,9 @@ Hong, W.-L., Torres, M. E., Carroll, J., Crémière, A., Panieri, G., Yao, H., &
 
 模拟非稳态孔隙水剖面，描述甲烷来源自生碳酸盐层，并检验短期底层水增温。
 
-**Finding / 发现**: Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres.
+**Finding / 发现**: Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m.
 
-碳酸盐层与孔隙水模型表明甲烷排放持续数百年至数千年；短期增温对数米以下水合物的影响有限。
+碳酸盐层表明甲烷渗漏持续且呈幕式，作者认为渗漏至少已持续数千年。温度模拟发现，短期变暖下除顶部 2.3 m 外，大部分沉积物仍处于水合物稳定域。
 
 **Citation limits / 引用边界**: The preference for episodic ventilation of deeper reservoirs applies to the investigated shallow site and does not exclude warming effects in the uppermost sediment or at other depths.
 
@@ -7566,11 +7566,11 @@ Hong, W.-L., Torres, M. E., Carroll, J., Crémière, A., Panieri, G., Yao, H., &
 
 作为反例，说明并非每一处浅水北极冷泉喷发都等于增温驱动的水合物分解。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：Crossref abstract: centurial to millennial emission and limited deep-hydrate response to short warming.
+Evidence locator / 证据位置：Results and Discussion: carbonate layers indicate prolonged episodic seepage; short-term warming had limited impact, with hydrate stability lost only in the top 2.3 m over the 30-year simulation.
 
-Crossref 摘要：百年至千年排放，以及短期增温对较深水合物的有限影响。
+结果与讨论：碳酸盐层表明持续的幕式渗漏；短期变暖影响有限，30 年模拟中仅顶部 2.3 m 失去水合物稳定。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/ncomms15745) · `src:gcs-storfjordrenna-warming-sensitivity` · Regional comparison / 区域比较
 
@@ -7600,11 +7600,11 @@ Rubin-Blum, M., Antony, C. P., Borowski, C., Sayavedra, L., Pape, T., Sahling, H
 
 用于讨论熟悉类群内部的功能变化及甲烷氧化之外的烃供能动物共生。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results and Discussion: genes for PAH degradation could not be detected in symbiotic Cycloclasticus; the symbionts use short-chain alkanes as an energy and carbon source.
 
-摘要：研究设计与主要发现。
+结果与讨论：共生 Cycloclasticus 中未检出多环芳烃降解基因；这些共生体以短链烷烃作为能源和碳源。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/28628098) · `src:gcs-gom-alkane-symbionts` · Regional comparison / 区域比较
 
@@ -7772,11 +7772,11 @@ Coelho, F. J. R. C., Louvado, A., Domingues, P. M., Cleary, D. F. R., Ferreira, 
 
 比较原核与微真核群落的联动模式，并保留关联层面的证据等级。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-10-13.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract: design and principal findings.
+Evidence locator / 证据位置：Results: Methylococcales and Lobosa were enriched at the active SE M. Ivanov mud volcano, and Methylococcales correlated with Lobosa (R = 0.790).
 
-摘要：研究设计与主要发现。
+结果：活跃的 SE M. Ivanov 泥火山富集 Methylococcales 和 Lobosa，且二者相关（R = 0.790）。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/27762306) · `src:gcs-cadiz-bacteria-protist-communities` · Regional comparison / 区域比较
 
@@ -8334,11 +8334,11 @@ Reeburgh, W. S. (2007). Oceanic methane biogeochemistry. *Chemical Reviews, 107*
 
 用于区分开阔大洋产甲烷与冷泉输入的甲烷，而不是一个全球通量数字。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：OpenAlex abstract: constrained open-ocean methanogenesis and seep, vent, hydrate, and mud-volcano sources.
+Evidence locator / 证据位置：Discussion and section 9: no large-scale methanogenesis is expected in the open-ocean water column; the bulk of ocean methane is added by coastal runoff, seeps, hydrothermal vents, decomposing hydrates and mud volcanoes; the ultimate fate is oxidation.
 
-OpenAlex 摘要：开阔大洋产甲烷受限，以及冷泉、热液、水合物和泥火山来源。
+讨论与第 9 节：开阔大洋水柱中预期没有大规模产甲烷；海洋甲烷主要由沿岸径流、冷泉、热液喷口、分解的水合物和泥火山输入；最终归宿是氧化。
 
 [Inspected source / 核查来源](https://doi.org/10.1021/cr050362v) · `src:gcs-oceanic-methane-review` · Mechanistic precedent / 机制先例
 
@@ -8402,11 +8402,11 @@ Hydrate Ridge 表层沉积物以 ANME-2 聚集体占优，黑海微生物席以 
 
 在解释北极 ANME 调查之前，用于生境特异的 ANME 优势和 ANME-3 的定义。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：Crossref abstract: Hydrate Ridge ANME-2, Black Sea ANME-1, and ANME-3.
+Evidence locator / 证据位置：Results: ANME-2 accounted for 76% of Hydrate Ridge archaeal clones and ANME-2/DSS aggregates for more than 90% of cells; ANME-1 dominated Black Sea mats; ANME-3 was related to Methanococcoides.
 
-Crossref 摘要：Hydrate Ridge 的 ANME-2、黑海的 ANME-1 以及 ANME-3。
+结果：ANME-2 占水合物脊古菌克隆的 76%，ANME-2/DSS 聚集体占细胞的 90% 以上；黑海菌席以 ANME-1 为主；ANME-3 与 Methanococcoides 相关。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/aem.71.1.467-479.2005) · `src:gcs-anme-seep-distribution` · Mechanistic precedent / 机制先例
 
@@ -8612,11 +8612,11 @@ ANME-1、ANME-2 和贫 13C 古菌脂质是稳定的渗漏特征，并在对照�
 
 用于 ANME-1/ANME-2 及渗漏硫酸盐还原菌关联的原始描述；该证据来自加利福尼亚陆缘而非北极。
 
-Evidence access / 核查材料：abstract; reviewed / 核查日期：2026-11-04.
+Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-04.
 
-Evidence locator / 证据位置：Crossref abstract: California-margin ANME-1/ANME-2, depleted lipids, and FISH aggregates.
+Evidence locator / 证据位置：Results: ANME-1 and ANME-2 were significant in methane-laden sediments; 13C-depleted lipids were absent from nonseep controls; FISH showed ANME-2 aggregated with Desulfosarcina-Desulfococcus cells.
 
-Crossref 摘要：加利福尼亚陆缘 ANME-1/ANME-2、贫化脂质与 FISH 聚集体。
+结果：富甲烷沉积物中 ANME-1 和 ANME-2 占显著比例；非冷泉对照中未见 13C 亏损脂质；FISH 显示 ANME-2 与 Desulfosarcina-Desulfococcus 细胞聚集。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/aem.67.4.1922-1934.2001) · `src:gcs-california-anme-groups` · Mechanistic precedent / 机制先例
 

@@ -854,21 +854,21 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 ## Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow
 
-神狐水合物的动态聚集：受流体通量随时间变化约束的两阶段模型
+南海北部神狐地区天然气水合物动态聚集：流体流动随时间变化约束的两阶段演化模型
 
 Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow. *China Geology, 9*(3), 456–467. https://doi.org/10.31035/cg2025196
 
 **Design / 研究设计**: A coupled fluid–heat numerical model with time-varying water flow, compared with the observed hydrate-saturation profile. The open-access abstract and article opening were read.
 
-用随时间变化的水流做流体–热耦合数值模型，并与观测到的水合物饱和度剖面比较。已阅读开放获取摘要和正文开头。
+具有时变水流的耦合流体-热数值模型，与观测到的水合物饱和度剖面进行比较。阅读了开放获取摘要和文章开头。
 
 **Sampling scope / 采样范围**: Pleistocene gas-hydrate-bearing sediments in the Shenhu area, northern South China Sea.
 
-南海北部神狐地区的更新世天然气水合物沉积物。
+北部神狐地区更新世含天然气水合物沉积物南海.
 
 **Time / 时间**: Available online 25 February 2026. Crossref records only the year 2026.
 
-2026 年 2 月 25 日在线发表。Crossref 只记录了 2026 年。
+2026 年 2 月 25 日可在线获取。Crossref 仅记录 2026 年。
 
 **Methods / 方法**: Reactive-transport modeling
 
@@ -876,21 +876,21 @@ Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates i
 
 **Measured or derived / 测量或推导指标**: hydrate saturation and modeled inventory change
 
-水合物饱和度与模拟储量变化
+水合物饱和度和模拟库存变化
 
 **Findings / 发现**: A layer near the base of the present gas-hydrate stability zone reaches 48% saturation and then falls to nearly zero above it. The time-varying flow model reproduces that profile. Under present sedimentation and flow, burial and dissociation of older hydrate below the stability zone outpace new hydrate formation, so the modeled inventory declines.
 
-现今天然气水合物稳定带底部附近有一层饱和度达到 48%，向上迅速降到接近零。随时间变化的流体模型能够重现该剖面。在现今沉积和流体条件下，稳定带之下老水合物的埋藏与分解快于新水合物形成，因此模拟的总量下降。
+目前天然气水合物稳定区底部附近的一层达到了 48% 的饱和度，然后在其上方降至接近零。时变流动模型再现了该轮廓。在目前的沉积和流动下，稳定区以下旧水合物的埋藏和分解速度超过了新水合物的形成速度，因此模拟的库存量下降。
 
 **Citation limits / 引用边界**: This is a Shenhu inventory model. It is not a production forecast and does not give a methane flux to the water column. Deeper saturation details in the article opening are not repeated here.
 
-这是神狐储量模型，不是开采预测，也不给出进入水体的甲烷通量。正文开头中更具体的饱和度细节未写入本档案。
+这是神狐库存模型。它不是产量预测，也不向水体提供甲烷通量。文章开头更深入的饱和细节这里不再重复。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Open-access PDF abstract and the saturation description in the article opening.
+Evidence locator / 证据位置：Results and Discussion: maximum hydrate saturation reaches about 48% near 204 mbsf and decreases sharply upward to nearly zero; the total amount of gas hydrate decreased over time as ancient hydrates were buried.
 
-开放获取 PDF 的摘要，以及正文开头对饱和度的描述。
+结果与讨论：最大水合物饱和度在 204 mbsf 附近达到约 48%，向上急剧下降至接近零；随着古代水合物被掩埋，天然气水合物的总量随着时间的推移而减少。
 
 [Inspected source / 核查来源](https://doi.org/10.31035/cg2025196) · `src:scs-shenhu-two-stage-hydrate`
 
@@ -1572,21 +1572,21 @@ Evidence locator / 证据位置：Methods, deployment at SH1 and signal processi
 
 ## In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling
 
-原位深海表面增强拉曼传感器显示氰化物参与冷泉氮循环
+原位深海表面增强拉曼散射传感器揭示氰化物是冷泉氮循环的关键因素
 
 Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z., Zhang, Z., Li, B., Chen, L., & Zhang, X. (2026). In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling. *Science Advances, 12*(33), Article eaef5836. https://doi.org/10.1126/sciadv.aef5836
 
-**Design / 研究设计**: A deep-sea surface-enhanced Raman scattering sensor, with the abstract stating operation at or above 350 °C and 2,000 m and a limit of detection of 5.7 μM, used for cyanide gradients at the seep.
+**Design / 研究设计**: A deep-sea surface-enhanced Raman scattering sensor, with a reported detection limit below 10−7 M, used for in situ cyanide measurements at the seep.
 
-深海表面增强拉曼散射传感器；摘要称其可在不低于 350 °C 和 2,000 m 的条件下工作，检测限为 5.7 μM，并用于冷泉氰化物梯度。
+深海表面增强拉曼散射传感器，报告检测限低于 10−7 M，用于渗漏处的原位氰化物测量。
 
 **Sampling scope / 采样范围**: Haima cold seep, South China Sea. The deployment section describes ship-based tests about 100 m above the seafloor near 1,400 m and in situ tests near 1,500 m and 1,200 m.
 
-南海海马冷泉。部署章节描述了海底以上约 100 m、水深约 1,400 m 的船基测试，以及约 1,500 m 和 1,200 m 的原位测试。
+海马冷泉，南海。部署部分描述了1,400 m附近海底上方约100 m的船基测试以及1,500 m和1,200 m附近的现场测试。
 
 **Time / 时间**: Published 14 August 2026. The inspected sections do not give the cruise dates.
 
-2026 年 8 月 14 日发表。所查章节未给出航次日期。
+发布于 2026 年 8 月 14 日。检查的部分没有给出航行日期。
 
 **Methods / 方法**: In situ seabed monitoring
 
@@ -1594,21 +1594,21 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 **Measured or derived / 测量或推导指标**: in situ cyanide gradient and sensor performance
 
-原位氰化物梯度与传感器性能
+原位氰化物梯度和传感器性能
 
-**Findings / 发现**: In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient.
+**Findings / 发现**: In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate.
 
-海马冷泉的原位拉曼测量检出高于 5.7 μM 的氰化物。作者将其解释为一条节能固氮途径的证据，并视为沿所测梯度被消耗的循环氮载体。
+海马冷泉的原位拉曼测量发现总 CN 高于 5.7 μM，并且一个位置的无机氰化物浓度估计约为 5.7 μM。作者将氰化物解释为一种循环氮货币，并作为 N2 不是唯一固氮底物的证据。
 
 **Citation limits / 引用边界**: The nitrogen-fixation pathway and the currency metaphor are interpretations of the cyanide gradient, not measured fixation rates. Sensor limits in the abstract are instrument performance, not seep concentrations, and this profile does not cover every supplementary figure.
 
-固氮途径和“流通货币”的说法是对氰化物梯度的解释，不是实测固氮速率。摘要中的传感器限度是仪器性能，不是冷泉浓度；本档案也未覆盖全部补充图。
+固氮途径和货币隐喻是对氰化物梯度的解释，而不是测量的固氮率。摘要中的传感器限制是仪器性能，而不是渗透浓度，并且此配置文件并未涵盖所有补充数据。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Results: Key evidence of nitrogen fixation behavior of cold seep microorganisms; Deep-sea application of the D-SERS sensor, Figure 5.
+Evidence locator / 证据位置：Results: inorganic cyanide at one Haima location estimated at about 5.7 μM; Discussion: in situ total CN above 5.7 μM in cold-seep communities, Figure 5.
 
-结果：冷泉微生物固氮行为的关键证据；D-SERS 传感器的深海应用，图 5。
+结果：海马位置的无机氰化物估计约为 5.7 μM；讨论：冷泉群落中原位总 CN 高于 5.7 μM，图 5。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aef5836) · `src:scs-haima-sers-cyanide-nitrogen`
 
@@ -3908,21 +3908,21 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 ## Formation of the authigenic pyrite in the gas hydrate-bearing layer of the Shenhu region, northern South China Sea: Constraints from geochemical and sulfur isotope compositions
 
-神狐含水合物层自生黄铁矿的硫同位素约束
+北南海神狐地区天然气水合物含层自生黄铁矿的形成：地球化学和硫同位素组成的制约
 
 Cao, J., Liu, X., Feng, J., Deng, Y., Zhou, J., Tian, D., Li, Y., Hu, G., Yang, S., Lu, H., & Zhou, J. (2025). Formation of the authigenic pyrite in the gas hydrate-bearing layer of the Shenhu region, northern South China Sea: Constraints from geochemical and sulfur isotope compositions. *GEOCHEMICAL JOURNAL, 59*(3), Article GJ25004. https://doi.org/10.2343/geochemj.gj25004
 
 **Design / 研究设计**: In-situ elemental and sulfur-isotope analyses of framboidal and subhedral pyrite.
 
-对莓状和半自形黄铁矿做原位元素和硫同位素分析。
+草莓状和六面体黄铁矿的原位元素和硫同位素分析。
 
 **Sampling scope / 采样范围**: Authigenic pyrite in a gas-hydrate-bearing layer from a Shenhu drill core, northern South China Sea.
 
-南海北部神狐钻探岩芯中含水合物层的自生黄铁矿。
+南海北部神狐钻岩心含天然气水合物层中的自生黄铁矿。
 
 **Time / 时间**: Sampling date not specified in the inspected abstract.
 
-所核查摘要未说明采样日期。
+受检摘要中未指定采样日期。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -3930,21 +3930,21 @@ Cao, J., Liu, X., Feng, J., Deng, Y., Zhou, J., Tian, D., Li, Y., Hu, G., Yang, 
 
 **Measured or derived / 测量或推导指标**: pyrite morphology and δ34S
 
-黄铁矿形态与 δ34S
+黄铁矿形态和δ34S
 
 **Findings / 发现**: Framboidal pyrite had negative δ34S from −24.5‰ to −7.1‰ and higher trace-element contents, whereas subhedral pyrite had positive δ34S from 2.7‰ to 41.4‰. The authors link the sequence to sulfate-driven anaerobic methane oxidation in a closed hydrate-bearing system.
 
-莓状黄铁矿 δ34S 为 −24.5‰ 至 −7.1‰，微量元素较高；半自形黄铁矿 δ34S 为 2.7‰ 至 41.4‰。作者把这一序列与封闭的含水合物体系中硫酸盐驱动的厌氧甲烷氧化相联系。
+草莓状黄铁矿的δ34S为负值，范围为-24.5‰至-7.1‰，微量元素含量较高，而面状黄铁矿的δ34S为正值，范围为2.7‰至41.4‰。作者将该序列与封闭的水合物系统中硫酸盐驱动的厌氧甲烷氧化联系起来。
 
 **Citation limits / 引用边界**: Pyrite chemistry can indicate past hydrate-related diagenesis. It does not show that hydrate is still present or provide a methane flux.
 
-黄铁矿化学可以指示过去与水合物相关的成岩作用，不能说明水合物仍然存在，也不提供甲烷通量。
+黄铁矿化学可以表明过去与水合物相关的成岩作用。它没有表明水合物仍然存在或提供甲烷通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Results and Discussion 5.1: Group 1 framboidal pyrite had δ34S of −24.5‰ to −7.1‰, and Group 2 subhedral pyrite had δ34S of 2.7‰ to 41.4‰; the gas-hydrate layer is interpreted as a closed system.
 
-摘要：研究设计与主要发现。
+结果与讨论5.1：第1组草莓状黄铁矿的δ34S为-24.5‰至-7.1‰，第2组片状黄铁矿的δ34S为2.7‰至41.4‰；天然气水合物层被解释为一个封闭系统。
 
 [Inspected source / 核查来源](https://doi.org/10.2343/geochemj.gj25004) · `src:scs-shenhu-hydrate-pyrite`
 
