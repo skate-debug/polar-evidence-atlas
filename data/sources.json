@@ -15387,7 +15387,7 @@
         "method:nanosims"
       ],
       "measured_or_derived": [
-        "CO turnover, sulfate consumption and cell-specific isotope incorporation"
+        "Anoxic microcosms with CO, isotope tracers, metatranscriptomics and FISH–NanoSIMS measurements."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -15820,7 +15820,7 @@
         "method:nanosims"
       ],
       "measured_or_derived": [
-        "partner association, nifH transcripts and cell-specific 15N"
+        "Use 310 amplicon libraries to infer partners, then test associations with sorted consortia, FISH, transcripts and 15N2 NanoSIMS."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -15909,8 +15909,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/37009161",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16195,8 +16195,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/31000700",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16263,8 +16263,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/30834326",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16332,8 +16332,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/28628098",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16401,8 +16401,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/31431553",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16471,8 +16471,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/32693727",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16538,8 +16538,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/27762306",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16608,8 +16608,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-10-13",
       "evidence_url": "https://europepmc.org/article/MED/28487684",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -16950,7 +16950,7 @@
         "method:shotgun-metagenomics"
       ],
       "measured_or_derived": [
-        "viral genomes, inferred hosts and candidate AMGs"
+        "Recover viral sequences, gene-sharing groups, predicted hosts and candidate auxiliary metabolic genes."
       ],
       "focal_taxa": [],
       "focal_processes": [],
@@ -17503,14 +17503,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres."
+      "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m."
     ],
     "limitations": [
       "The preference for episodic ventilation of deeper reservoirs applies to the investigated shallow site and does not exclude warming effects in the uppermost sediment or at other depths."
     ],
     "cite_for": [
       "Use as a counterexample to equating every shallow Arctic seep flare with warming-driven hydrate dissociation.",
-      "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres."
+      "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m."
     ],
     "do_not_overcite": [
       "The preference for episodic ventilation of deeper reservoirs applies to the investigated shallow site and does not exclude warming effects in the uppermost sediment or at other depths."
@@ -17518,8 +17518,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1038/ncomms15745",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -17873,8 +17873,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1128/aem.67.4.1922-1934.2001",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18020,8 +18020,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1128/aem.71.1.467-479.2005",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18240,8 +18240,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1038/s41598-019-46209-5",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18512,8 +18512,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.1021/cr050362v",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -18936,8 +18936,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-04",
       "evidence_url": "https://doi.org/10.3389/feart.2024.1508196",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20592,8 +20592,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.18799/24131830/2024/3/4511",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20662,8 +20662,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.18799/24131830/2025/5/5051",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20732,8 +20732,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.3389/fmars.2026.1819754",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20785,14 +20785,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids."
+      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids."
     ],
     "limitations": [
       "Incubation enrichment does not give in-situ biomass production, and the additional ANME carbon source remains unidentified."
     ],
     "cite_for": [
       "Use as a mechanistic update on carbon flow into ANME-2/SRB lipids, not as an Arctic rate.",
-      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids."
+      "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids."
     ],
     "do_not_overcite": [
       "Incubation enrichment does not give in-situ biomass production, and the additional ANME carbon source remains unidentified."
@@ -20800,8 +20800,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://europepmc.org/article/MED/41327581",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -20851,14 +20851,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization."
+      "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation."
     ],
     "limitations": [
       "The isotope range is a summary of sparse data. It is not a calibration that identifies every dolomite as seep-related."
     ],
     "cite_for": [
       "Use as magnesium context for both SCS and Arctic seep carbonates, with the kinetic interpretation kept separate from new measurements.",
-      "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization."
+      "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation."
     ],
     "do_not_overcite": [
       "The isotope range is a summary of sparse data. It is not a calibration that identifies every dolomite as seep-related."
@@ -20866,8 +20866,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-05",
       "evidence_url": "https://doi.org/10.3389/fmars.2024.1463328",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -21944,9 +21944,9 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
       "last_verified": "2026-11-05",
-      "access_level": "abstract",
+      "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://doi.org/10.2343/geochemj.gj25004",
       "review_packet": "config/cold_seep_reviewed.json"
     }
@@ -22551,9 +22551,9 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "DOI bibliographic metadata and source passage inspected; abstract-scoped evidence only.",
+      "basis": "DOI bibliographic metadata and source passage inspected; specific full-text sections listed in the claim locator.",
       "last_verified": "2026-11-05",
-      "access_level": "abstract",
+      "access_level": "publisher_full_text_extracts",
       "evidence_url": "https://doi.org/10.31035/cg2025196",
       "review_packet": "config/cold_seep_reviewed.json"
     }
@@ -22722,7 +22722,7 @@
     "study_profile": {
       "spatial_scope": "Haima cold seep, South China Sea. The deployment section describes ship-based tests about 100 m above the seafloor near 1,400 m and in situ tests near 1,500 m and 1,200 m.",
       "temporal_scope": "Published 14 August 2026. The inspected sections do not give the cruise dates.",
-      "sample_design": "A deep-sea surface-enhanced Raman scattering sensor, with the abstract stating operation at or above 350 °C and 2,000 m and a limit of detection of 5.7 μM, used for cyanide gradients at the seep.",
+      "sample_design": "A deep-sea surface-enhanced Raman scattering sensor, with a reported detection limit below 10−7 M, used for in situ cyanide measurements at the seep.",
       "habitats": [
         "habitat:seep-bottom-water",
         "habitat:seep-water-column"
@@ -22740,7 +22740,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep."
+      "In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate."
     ],
     "limitations": [
       "The nitrogen-fixation pathway and the currency metaphor are interpretations of the cyanide gradient, not measured fixation rates. Sensor limits in the abstract are instrument performance, not seep concentrations, and this profile does not cover every supplementary figure."
@@ -24051,14 +24051,14 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+      "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites."
     ],
     "limitations": [
       "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
     ],
     "cite_for": [
       "Useful counterexample to assuming that every methane flare supports a persistent, conspicuous chemosynthetic community.",
-      "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites."
+      "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites."
     ],
     "do_not_overcite": [
       "Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps."
@@ -24066,8 +24066,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "International comparison source inspected; abstract-scoped findings only.",
-      "access_level": "publisher_abstract",
+      "basis": "International comparison source inspected; only the full-text sections in the claim locator were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
       "review_packet": "config/global_cold_seep_reviewed.json"
@@ -24079,7 +24079,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic expedition.",
       "description_zh": "其他北极科考航次。",
-      "locator": "Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations.",
+      "locator": "Results: microbial mats with folliculinid characteristics; weak or inactive methane seepage in the depressions; known chemosynthetic fauna were not observed.",
       "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954",
       "checked_at": "2026-11-09"
     }
@@ -25010,8 +25010,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
-      "access_level": "abstract",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "publisher_full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
       "review_packet": "config/arctic_voyage_reviewed.json"
@@ -25021,7 +25021,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic ROV expedition, not manned Sanya sampling.",
       "description_zh": "其他北极 ROV 航次，非三亚载人采样。",
-      "locator": "Publisher-deposited abstract: 2021 ROV operations and Aurora field description.",
+      "locator": "Article text: three active black smokers, named Hans Tore, Enceladus and Ganymede, and diffuse flow; Aurora vent fauna dominated by small gastropods and amphipods.",
       "evidence_url": "https://doi.org/10.5670/oceanog.2023.103",
       "checked_at": "2026-11-09"
     }
@@ -25600,7 +25600,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential."
+      "A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation."
     ],
     "limitations": [
       "Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations."
@@ -27105,8 +27105,8 @@
     "data_accessions": [],
     "curation": {
       "status": "curated",
-      "basis": "Explicit Arctic-voyage evidence review; findings limited to the inspected abstract.",
-      "access_level": "abstract",
+      "basis": "Explicit Arctic-voyage evidence review; only the listed full-text passages were inspected.",
+      "access_level": "full_text_extracts",
       "last_verified": "2026-11-09",
       "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
       "review_packet": "config/arctic_voyage_reviewed.json"
@@ -27116,7 +27116,7 @@
       "classification": "comparison_not_direct_sanya",
       "description": "Other Arctic hydrothermal survey.",
       "description_zh": "其他北极热液调查。",
-      "locator": "Abstract: six hydrocasts and plume/background DOM differences.",
+      "locator": "Results 3.3.3: plume samples PL-3500 and PL-3400 had low molecular diversity and low lipid- and protein-like content; background samples had more formulas than plume samples.",
       "evidence_url": "https://doi.org/10.5194/bg-19-2101-2022",
       "checked_at": "2026-11-09"
     }
@@ -61970,7 +61970,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf.",
+      "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf.",
       "Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage."
     ],
     "limitations": [
@@ -62050,7 +62050,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales.",
+      "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales.",
       "Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales."
     ],
     "limitations": [
@@ -62367,13 +62367,13 @@
     },
     "key_findings": [
       "In sediments below Beggiatoa mats encircling the centre of HMMV, methanotrophic archaea of the ANME-3 clade dominated the zone of anaerobic methane oxidation.",
-      "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface."
+      "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV."
     ],
     "limitations": [
       "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
     ],
     "cite_for": [
-      "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% of microbial biomass at 2–3 cm depth."
+      "Cite for ANME-3 dominance beneath Beggiatoa mats at HMMV and for ANME-3/Desulfobulbus aggregates reaching up to 94% ± 2% of microbial biomass below those mats."
     ],
     "do_not_overcite": [
       "The biomass estimate is from one Beggiatoa-covered zone of one mud volcano, and diversity comparisons are among HMMV habitats rather than a global seep survey."
@@ -63534,8 +63534,8 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
-      "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles."
+      "Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats.",
+      "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%."
     ],
     "limitations": [
       "Arctic and Antarctic samples come from different years and seasons, and cultivation recovers only a subset of the community."
@@ -66550,7 +66550,7 @@
     },
     "key_findings": [
       "Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3.",
-      "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL."
+      "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL."
     ],
     "limitations": [
       "The antibacterial result is a laboratory assay of purified compounds, not a field measurement of seep chemistry."
@@ -82046,6 +82046,1565 @@
       "review_packet": "config/field_reviewed_2026-12-24_release_229_ice_ocean_climate.json",
       "verified_fields": [
         "polar-earth-system"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-dongsha-hydrate-dissociation-mis5e",
+    "doi": "10.1029/2019gl085643",
+    "citation_key": "FLDongshaHydrateDissociationMis5E",
+    "title": "Gas Hydrate Dissociation During Sea‐Level Highstand Inferred From U/Th Dating of Seep Carbonate From the South China Sea",
+    "year": 2019,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:dongsha-hydrates",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "U/Th dating and stable isotopes of seep carbonates from a hydrate drill core",
+    "compartments": [
+      "carbonate",
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "dongsha"
+    ],
+    "study_profile": {
+      "spatial_scope": "GMGS2-08 drill site in the Dongsha area, northern South China Sea, at about 800 m water depth. Two seep-carbonate layers in core 08F were sampled at 58.95–59.46 mbsf and 61.52–62.55 mbsf.",
+      "temporal_scope": "Cores were collected during the GMGS2 expedition in 2013. U/Th ages of the carbonate cements span 133,300 ± 500 to 112,700 ± 400 years BP.",
+      "sample_design": "Measured carbonate mineralogy, carbon and oxygen isotopes, and U/Th ages of microdrilled matrix and cement, then compared the ages with the MIS 5e sea-level highstand and a hydrate-stability calculation.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment",
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "U/Th dating of 36 cement samples and five matrix samples from two carbonate layers.",
+        "Mineralogy and stable-isotope measurements of the two carbonate layers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "U/Th dating of seep-carbonate cements from the GMGS2-08 core yielded ages from 133,300 ± 500 to 112,700 ± 400 years BP, coinciding with the MIS 5e sea-level highstand.",
+      "The two carbonate layers are mainly aragonite, with mean δ13C of −49.9 ± 2.1‰ and −46.6 ± 3.8‰ and positive δ18O values of about 2.9–4.2‰, which the authors link to methane oxidation and hydrate-derived 18O-enriched fluids."
+    ],
+    "limitations": [
+      "The ages date carbonate precipitation at one drill site. The methane-flux estimate uses assumed hydrate area, thickness and saturation, and the paper states that past methane fluxes remain inaccurate."
+    ],
+    "cite_for": [
+      "Cite for Dongsha seep carbonates that record gas-hydrate dissociation during the MIS 5e sea-level highstand."
+    ],
+    "do_not_overcite": [
+      "The ages date carbonate precipitation at one drill site. The methane-flux estimate uses assumed hydrate area, thickness and saturation, and the paper states that past methane fluxes remain inaccurate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://archimer.ifremer.fr/doc/00593/70555/68727.pdf",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-haima-scallop-thiotrophic-ectosymbiont",
+    "doi": "10.1093/ismejo/wrae048",
+    "citation_key": "FLHaimaScallopThiotrophicEctosymbiont",
+    "title": "Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration",
+    "year": 2024,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:haima-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Microscopy, amplicon sequencing and genome analysis of a seep scallop ectosymbiont",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "sulfur",
+      "genomes"
+    ],
+    "sites": [
+      "haima"
+    ],
+    "study_profile": {
+      "spatial_scope": "Three Catillopecten margaritatus individuals collected at the Haima seep, 16°54.04′N, 110°28.47′E, at 1,433–1,441 m.",
+      "temporal_scope": "Samples were collected in September 2022 during an ROV Pioneer dive from R/V Xiangyanghong 01.",
+      "sample_design": "Combined gill histology, FISH, TEM, 16S amplicons, a closed symbiont genome and gill metatranscriptomes.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:amplicon-sequencing",
+        "method:fluorescence-in-situ-hybridization",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "Gill 16S amplicon sequencing plus HE, FISH and TEM imaging.",
+        "Hybrid genome assembly and gill metatranscriptomes from two replicates."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A thiotrophic gammaproteobacterium of the genus Thiodubiliella accounted for 72.5%, 62.8% and 74.6% of 16S reads in the three Haima scallop gill samples, and the bacteria sat on and between gill epithelial microvilli.",
+      "The closed ectosymbiont genome is 1.54 Mb and encodes sulfur-oxidation and Calvin-Benson-Bassham carbon-fixation pathways; sulfur oxidation was the most highly expressed metabolic process in the gill metatranscriptomes."
+    ],
+    "limitations": [
+      "The study describes three individuals from one seep. Transcript abundance is not a measured sulfide-oxidation or carbon-fixation rate, and mixotrophy is inferred from the digestive gland and a published δ15N value."
+    ],
+    "cite_for": [
+      "Cite for a thiotrophic ectosymbiont on Haima glass-scallop gills and its sulfur-oxidation and carbon-fixation potential."
+    ],
+    "do_not_overcite": [
+      "The study describes three individuals from one seep. Transcript abundance is not a measured sulfide-oxidation or carbon-fixation rate, and mixotrophy is inferred from the digestive gland and a published δ15N value."
+    ],
+    "data_accessions": [
+      "gill amplicons and genomes reported in the paper supplement"
+    ],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10999363/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ],
+      "first_publication_date": "2024-01-01",
+      "date_evidence_url": "https://doi.org/10.1093/ismejo/wrae048"
+    }
+  },
+  {
+    "id": "src:fl-site-f-tubeworm-trophosome-microniches",
+    "doi": "10.1126/sciadv.adn3053",
+    "citation_key": "FLSiteFTubewormTrophosomeMicroniches",
+    "title": "Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm",
+    "year": 2024,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:site-f-seep",
+      "region:haima-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "In situ fixation and single-cell RNA sequencing of a seep tubeworm trophosome",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "genomes"
+    ],
+    "sites": [
+      "site-f",
+      "haima"
+    ],
+    "study_profile": {
+      "spatial_scope": "Paraescarpia echinospica. The single-cell specimen was fixed in situ at Site F, 22.11618°N, 119.2853°E, at 1,145 m. Additional worms for other experiments came from Haima.",
+      "temporal_scope": "In situ collection and fixation took place during the R/V Kexue 2020 South China Sea cold-seep expedition. Other worms were collected on Haiyangdizhi 6 cruises in 2021 and 2022.",
+      "sample_design": "Fixed one trophosome in situ, sorted cells, sequenced host single-cell transcriptomes, and validated marker genes by FISH and in situ hybridization.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:host-transcriptomics",
+        "method:fluorescence-in-situ-hybridization",
+        "method:microscopy"
+      ],
+      "measured_or_derived": [
+        "10X Chromium single-cell RNA sequencing of FACS-sorted trophosome cells, with spatial validation of marker transcripts.",
+        "Differential expression between bacteriocyte clusters and in situ hybridization of cathepsin markers."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Single-cell RNA sequencing of a Site F Paraescarpia echinospica trophosome resolved two bacteriocyte clusters, one enriched at the lobule periphery and one at the lobule center.",
+      "Peripheral bacteriocytes expressed higher levels of lysosomal cathepsin transcripts, and in situ hybridization placed those transcripts in bacteriocytes near the lobule periphery."
+    ],
+    "limitations": [
+      "The single-cell atlas is from one trophosome. The polyadenylate-capture method mainly recovered host transcripts, not symbiont transcripts, and the functional split between periphery and center is inferred from marker genes."
+    ],
+    "cite_for": [
+      "Cite for two bacteriocyte populations in the Site F tubeworm trophosome and their different host gene-expression programs."
+    ],
+    "do_not_overcite": [
+      "The single-cell atlas is from one trophosome. The polyadenylate-capture method mainly recovered host transcripts, not symbiont transcripts, and the functional split between periphery and center is inferred from marker genes."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268408/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-site-f-mussel-methane-deprivation-raman",
+    "doi": "10.1021/acs.est.5c13105",
+    "citation_key": "FLSiteFMusselMethaneDeprivationRaman",
+    "title": "Confocal Raman Microscopy Quantitatively Reveals Subcellular Metabolic Adaptation Mechanisms of Deep-Sea Mussels to Methane Deprivation",
+    "year": 2026,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:site-f-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Shipboard methane-deprivation culture and confocal Raman imaging of seep-mussel gills",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "methane"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Gigantidas platifrons collected from an active South China Sea cold seep at 22°06′N, 119°17′E, 1,113 m.",
+      "temporal_scope": "Mussels were collected during the 2020 R/V Kexue expedition and then held without methane, with sampling at 4, 10 and 12 weeks.",
+      "sample_design": "Compared in situ gills with methane-deprived gills using confocal Raman microscopy, metabolomics and earlier microscopy of symbiont loss.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:microscopy",
+        "method:metabolomics"
+      ],
+      "measured_or_derived": [
+        "Methane-deprivation culture plus confocal Raman imaging and prior electron microscopy.",
+        "Normalized Raman peak areas compared with LC–MS and GC–MS metabolomics."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Under methane-deprived culture, the symbiont population in G. platifrons gill cells progressively declined, and the Raman lipid peak at 1,441 cm−1 weakened.",
+      "During methane deprivation, phenylalanine stayed elevated in both Raman and metabolomic data, and by week 10 proline was elevated while early declines in glutamine and carbohydrate signals had reversed."
+    ],
+    "limitations": [
+      "Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements."
+    ],
+    "cite_for": [
+      "Cite for subcellular metabolic changes in Gigantidas platifrons gills from a South China Sea cold seep at 22°06′N, 119°17′E after experimental methane deprivation."
+    ],
+    "do_not_overcite": [
+      "Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854740/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-site-f-mussel-gill-single-nucleus",
+    "doi": "10.7554/elife.88294",
+    "citation_key": "FLSiteFMusselGillSingleNucleus",
+    "title": "Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing",
+    "year": 2024,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:site-f-seep",
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "Single-nucleus RNA sequencing and in situ transplant of seep-mussel gills",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "methane"
+    ],
+    "sites": [
+      "site-f"
+    ],
+    "study_profile": {
+      "spatial_scope": "Gigantidas platifrons at the Site F cold seep. The methane-rich Fanmao site was at 22°06′55.425″N, 119°17′08.287″E and 1,117 m; the starvation site was nearby at 1,147.42 m.",
+      "temporal_scope": "The in situ transplant was conducted during the R/V Kexue 2020 cruise. Mussels stayed at the starvation site for 11 or 14 days, and one group was returned to the methane-rich site for 3 days.",
+      "sample_design": "Sequenced gill nuclei from methane-rich, starved and reconstituted mussels, and mapped bacteriocytes by whole-mount FISH.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-symbiosis"
+      ],
+      "methods": [
+        "method:host-transcriptomics",
+        "method:in-situ-transplant",
+        "method:fluorescence-in-situ-hybridization"
+      ],
+      "measured_or_derived": [
+        "In situ transplant and single-nucleus RNA sequencing of gill tissue.",
+        "Differential expression between reconstituted and starved gill states."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After Site F mussels were moved from a methane-rich site of about 40 μM methane to a methane-limited site of about 0.054 μM for 14 days, starved mussels more actively consumed endosymbionts through the farming pathway.",
+      "Mussels returned to the methane-rich site for 3 days expressed fatty-acid metabolism genes, including ACSBG2-like, ELOVL7-like and FADS1-like, at higher levels than starved mussels."
+    ],
+    "limitations": [
+      "Each state pooled three mussels before sequencing. The transplant lasted only 14 days, and the paper describes the reconstitution result as preliminary."
+    ],
+    "cite_for": [
+      "Cite for cell-type-specific gill responses of Site F mussels after a short move to a methane-limited site."
+    ],
+    "do_not_overcite": [
+      "Each state pooled three mussels before sequencing. The transplant lasted only 14 days, and the paper describes the reconstitution result as preliminary."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299980/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ],
+      "first_publication_date": "2024-08-05",
+      "date_evidence_url": "https://doi.org/10.7554/elife.88294"
+    }
+  },
+  {
+    "id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium",
+    "doi": "10.1038/ncomms12274",
+    "citation_key": "FLSeepCarbonateClumpedIsotopeDisequilibrium",
+    "title": "Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures",
+    "year": 2016,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:northeast-pacific-seeps",
+      "region:costa-rica-seeps",
+      "region:arctic-nordic-seeps",
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Clumped-isotope measurements of modern and ancient seep carbonates",
+    "compartments": [
+      "carbonate"
+    ],
+    "topics": [
+      "geochemistry",
+      "methane"
+    ],
+    "sites": [
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "Modern carbonates from Hydrate Ridge, offshore Costa Rica, the Eel River Basin and the Norwegian Sea, plus ancient seep carbonates from several North American formations.",
+      "temporal_scope": "Modern samples are recently forming seep carbonates. Bottom-water temperatures at the modern sites are about 0–5 °C. The paper was published on 22 July 2016.",
+      "sample_design": "Microdrilled micritic and fibrous carbonate, measured Δ47, δ13C and δ18O, and compared apparent temperatures with measured bottom-water temperatures.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:compound-specific-isotopes"
+      ],
+      "measured_or_derived": [
+        "Clumped-isotope measurements of microdrilled modern seep carbonates.",
+        "Comparison of measured Δ47 with equilibrium calibrations at the measured bottom-water temperatures."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water.",
+      "The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C."
+    ],
+    "limitations": [
+      "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
+    ],
+    "cite_for": [
+      "Cite for disequilibrium clumped-isotope signatures in modern seep carbonates, which yield apparent formation temperatures from −3 to 52 °C while bottom waters are below 5 °C."
+    ],
+    "do_not_overcite": [
+      "The study shows disequilibrium; it does not isolate one cause. Ancient apparent temperatures of more than 100 °C are not accepted as formation temperatures."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4961868/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage",
+    "doi": "10.1038/s41467-020-17289-z",
+    "citation_key": "FLRioGrandeConeHydrateFeatherEdgeSeepage",
+    "title": "Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere",
+    "year": 2020,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:atlantic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seismic, ROV and pore-water survey of hydrate-edge pockmarks and gas flares",
+    "compartments": [
+      "sediment",
+      "bottom-water",
+      "carbonate"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "atlantic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "The upper-slope pockmark field on the Rio Grande Cone, southern Brazilian margin, in water depths of 520–660 m, immediately downslope of a BSR outcrop at 515–520 m.",
+      "temporal_scope": "The CONEGAS project ran from 2010 to 2019. Historical temperature records indicate warming of Antarctic Intermediate Water since at least the 1970s.",
+      "sample_design": "Mapped the BSR and flares, sampled bubbles, hydrate and pore water, and compared advective flare fluxes with diffusive methane fluxes from sulfate profiles.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment",
+        "habitat:cold-seep",
+        "habitat:seep-bottom-water"
+      ],
+      "methods": [
+        "method:marine-geophysics",
+        "method:geochemistry",
+        "method:seismic-reflection-profiling"
+      ],
+      "measured_or_derived": [
+        "ROV bubble-stream observations extrapolated to the mapped flare field, and sulfate-profile diffusion calculations.",
+        "Seismic mapping of the BSR, flare locations and water-column temperature measurements."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
+      "The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m."
+    ],
+    "limitations": [
+      "The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations."
+    ],
+    "cite_for": [
+      "Cite for large advective methane fluxes at the Rio Grande Cone hydrate feather edge and for the mismatch with present-day hydrate stability."
+    ],
+    "do_not_overcite": [
+      "The link to contemporary ocean warming is an interpretation based on water-mass warming and the present GHSZ depth, not a direct time series of hydrate loss. Bubble fluxes come from short ROV observations."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7391661/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures",
+    "doi": "10.1038/s41396-021-01175-7",
+    "citation_key": "FLNankaiAtsumiHydrateMethanogenCultures",
+    "title": "Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site",
+    "year": 2022,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:japan-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Radiotracer assays, sequencing and methanogen isolation from hydrate-bearing subseafloor cores",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "cultivation",
+      "community"
+    ],
+    "sites": [
+      "japan-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Boreholes AT1-GT1 and AT1-C at Daini Atsumi Knoll, 33°56′N, 137°19′E, in the eastern Nankai Trough, at about 997–999 m water depth.",
+      "temporal_scope": "Cores span sediment from near the surface to the concentrated hydrate zone at 271–330 mbsf. Enrichments were incubated for up to about two years.",
+      "sample_design": "Measured methane isotopes and 14C methanogenesis potentials, sequenced archaeal 16S genes, and isolated methanogens from enrichment cultures.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:amplicon-sequencing",
+        "method:geochemistry",
+        "method:isotope-rate-assay"
+      ],
+      "measured_or_derived": [
+        "14C-bicarbonate radiotracer incubations of sediment slurries.",
+        "Stable-carbon-isotope measurements of methane and dissolved inorganic carbon."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Potential hydrogenotrophic methanogenesis was detected in 21 of 30 sediment samples from near the surface to the BSR, with rates of 0.31–170 pmol cm−3 d−1.",
+      "Methane δ13C in the studied sediments ranged from −82.4 to −61.1‰ and was on average 73‰ lighter than DIC, which the authors interpret as dominantly hydrogenotrophic methanogenesis."
+    ],
+    "limitations": [
+      "The radiotracer rates are potential activities in slurries. Contamination tracers could not be used during coring, and the paper notes that risk."
+    ],
+    "cite_for": [
+      "Cite for hydrogenotrophic methanogenesis potentials and cultured methanogens in Nankai hydrate-bearing sediments."
+    ],
+    "do_not_overcite": [
+      "The radiotracer rates are potential activities in slurries. Contamination tracers could not be used during coring, and the paper notes that risk."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9038717/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-nyegga-glacigenic-hydrate-dissociation",
+    "doi": "10.1038/s41467-018-03043-z",
+    "citation_key": "FLNyeggaGlacigenicHydrateDissociation",
+    "title": "Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation",
+    "year": 2018,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:arctic-nordic-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Seismic stratigraphy, radiocarbon dating and heat-flow modelling of a pockmark field",
+    "compartments": [
+      "sediment",
+      "carbonate"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "arctic-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "The Nyegga pockmark field on the southern Vøring Plateau, northern sidewall of the Storegga Slide, Norwegian margin.",
+      "temporal_scope": "The simulations cover 30,000–15,000 years BP. Enhanced seepage indicators and the modelled dissociation maximum cluster around 17,800 years BP.",
+      "sample_design": "Reconstructed sedimentation from seismic reflections and cores, modelled hydrate stability, and compared the model with dated seep fauna and carbonates.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:seismic-reflection-profiling",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Finite-difference heat-flow and hydrate-stability simulations driven by the reconstructed sedimentation history.",
+        "Comparison of the dissociation model with radiocarbon-dated seep indicators."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "In the combined simulation, sedimentation alone would have shoaled the hydrate stability zone by about 47 m, and all factors together produced a net dissociation of about 40 m between 30,000 and 15,000 years BP.",
+      "The modelled maximum of gas-hydrate dissociation at about 17,800 years BP coincides with radiocarbon ages of seep fauna and carbonates that mark enhanced seepage at Nyegga."
+    ],
+    "limitations": [
+      "The 40 m dissociation thickness and the 26–212 Mt seepage potential are model results for part of the hydrate province. The paper states that methane release to the water column is likely but not directly measured."
+    ],
+    "cite_for": [
+      "Cite for post-glacial hydrate dissociation at Nyegga linked to rapid glacigenic sedimentation rather than to bottom-water warming alone."
+    ],
+    "do_not_overcite": [
+      "The 40 m dissociation thickness and the 26–212 Mt seepage potential are model results for part of the hydrate province. The paper states that methane release to the water column is likely but not directly measured."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809418/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ],
+      "correction": {
+        "doi": "10.1038/s41467-018-03587-0",
+        "published": "2018-03-07",
+        "note": [
+          "The publisher correction adds the missing word temperature to one abstract sentence and does not change the ages, modelled dissociation depth or seepage interpretation recorded here.",
+          "出版方更正只在摘要一句中补上缺失的 temperature 一词，不改变本文记录的年龄、模拟分解深度或渗漏解释。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "src:fl-red-sea-seep-sponge-symbiont-genome",
+    "doi": "10.1128/msystems.00184-16",
+    "citation_key": "FLRedSeaSeepSpongeSymbiontGenome",
+    "title": "Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge",
+    "year": 2017,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:red-sea-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Metagenomic genome binning of a sulfur-oxidizing bacterium from a seep sponge",
+    "compartments": [
+      "symbiosis"
+    ],
+    "topics": [
+      "symbioses",
+      "sulfur",
+      "genomes"
+    ],
+    "sites": [
+      "red-sea"
+    ],
+    "study_profile": {
+      "spatial_scope": "A Suberites sponge collected at Thuwal Seep II in the central Red Sea at 850 m.",
+      "temporal_scope": "The sponge was collected in May 2013 during a KAUST cruise. The paper was issued on 21 April 2017.",
+      "sample_design": "Sequenced sponge metagenomes, binned a dominant sulfur-oxidizing gammaproteobacterium, and compared its genome with clam symbionts and free-living sulfur oxidizers.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-symbiosis",
+        "habitat:sponge-holobiont"
+      ],
+      "methods": [
+        "method:shotgun-metagenomics",
+        "method:genome-resolved-analysis"
+      ],
+      "measured_or_derived": [
+        "Metagenomic assembly, coverage binning and 16S phylogeny.",
+        "Genome annotation of the Gsub bin."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:chemosynthetic-symbiosis"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The dominant sponge-associated sulfur oxidizer, called Gsub, was recovered as a 1,371,853 bp genome in 14 contigs and shares 94.5% 16S identity with the clam symbiont Candidatus Ruthia magnifica.",
+      "The Gsub genome contains the reverse dissimilatory sulfate-reduction pathway, the SOX sulfur-oxidation system and the Calvin-Benson cycle, and it lacks flagellar and chemotaxis genes."
+    ],
+    "limitations": [
+      "The genome is a metagenomic bin from one sponge. Pathway presence is genomic potential, not a measured sulfide-oxidation rate."
+    ],
+    "cite_for": [
+      "Cite for a reduced sulfur-oxidizer genome associated with a Red Sea seep sponge."
+    ],
+    "do_not_overcite": [
+      "The genome is a metagenomic bin from one sponge. Pathway presence is genomic potential, not a measured sulfide-oxidation rate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5361782/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-anme3-methanovorans-evolution",
+    "doi": "10.1126/sciadv.adq5232",
+    "citation_key": "FLAnme3MethanovoransEvolution",
+    "title": "Identification of key steps in the evolution of anaerobic methanotrophy in Candidatus Methanovorans (ANME-3) archaea",
+    "year": 2025,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:arctic-nordic-seeps",
+      "region:costa-rica-seeps",
+      "region:atlantic-seeps",
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Comparative genomics of ANME-3 Methanovorans genomes from seep habitats",
+    "compartments": [
+      "sediment",
+      "carbonate"
+    ],
+    "topics": [
+      "genomes",
+      "methane"
+    ],
+    "sites": [
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "Twenty-one Methanovorans genomes from at least seven locations, including Haakon Mosby Mud Volcano, the Scotian Basin and Jaco Scar. Jaco Scar is described as a hydrothermal seep on the Costa Rica margin.",
+      "temporal_scope": "The genome set combines published MAGs with new assemblies. New Jaco Scar carbonates were collected on 18 October 2018. The paper was issued on 20 June 2025.",
+      "sample_design": "Compared ANI, phylogeny, methylamine-pathway remnants, MCR sequences and nitrogenase genes across Methanovorans and related methanogens and ANME-2.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment",
+        "habitat:seep-carbonate"
+      ],
+      "methods": [
+        "method:genome-resolved-analysis",
+        "method:shotgun-metagenomics"
+      ],
+      "measured_or_derived": [
+        "Genome quality assessment and average nucleotide identity clustering.",
+        "Pathway annotation and stop-codon usage across the genome set."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The 21 Methanovorans genomes have median completeness of 88.56% and represent 11 species at ANI values of 80.3–99.9%.",
+      "Seven of the 21 Methanovorans genomes retained relicts of methylamine metabolism or pyrrolysine biosynthesis, and TAG stop-codon usage in Methanovorans was about 17%, similar to taxa that do not use pyrrolysine."
+    ],
+    "limitations": [
+      "Most conclusions are comparative-genomic inferences. One source site, Jaco Scar, is a hydrothermal seep, so the genome set is not exclusively from cold seeps."
+    ],
+    "cite_for": [
+      "Cite for genomic evidence that Methanovorans lost methylamine methanogenesis while retaining ANME-like methane-oxidation features."
+    ],
+    "do_not_overcite": [
+      "Most conclusions are comparative-genomic inferences. One source site, Jaco Scar, is a hydrothermal seep, so the genome set is not exclusively from cold seeps."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180501/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ],
+      "first_publication_date": "2025-06-20",
+      "date_evidence_url": "https://doi.org/10.1126/sciadv.adq5232"
+    }
+  },
+  {
+    "id": "src:fl-hadal-trench-cold-seep-communities",
+    "doi": "10.1038/s41586-025-09317-z",
+    "citation_key": "FLHadalTrenchColdSeepCommunities",
+    "title": "Flourishing chemosynthetic life at the greatest depths of hadal trenches",
+    "year": 2025,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:japan-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Submersible survey and geochemistry of hadal cold-seep communities",
+    "compartments": [
+      "sediment",
+      "interface"
+    ],
+    "topics": [
+      "symbioses",
+      "methane",
+      "geochemistry",
+      "microeukaryotes"
+    ],
+    "sites": [
+      "japan-seeps"
+    ],
+    "study_profile": {
+      "spatial_scope": "Cold-seep communities in the Kuril-Kamchatka Trench, the Kamchatka-Aleutian Transition and the western Aleutian Trench, from 5,662 m to 9,533 m.",
+      "temporal_scope": "Dives were conducted from 8 July to 17 August 2024 from R/V Tansuoyihao with the Fendouzhe submersible.",
+      "sample_design": "Mapped seep communities by submersible, measured methane isotopes and pore-water profiles, and compared community composition among trench sectors.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment",
+        "habitat:benthos"
+      ],
+      "methods": [
+        "method:seafloor-imaging",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Manned-submersible observations during dive FDZ 271.",
+        "Hydrocarbon composition and stable-isotope measurements of push-core gases and sediments."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "A dense chemosynthetic community dominated by frenulate siboglinids was observed at 9,533 m in the Kuril-Kamchatka Trench, the deepest seep site reported in the study.",
+      "Methane made up 100% of hydrocarbons in seep head gases and sediments, with δ13C from −78.1‰ to −95.7‰, indicating a microbial carbonate-reduction origin. Headspace methane reached 118,882 ppm."
+    ],
+    "limitations": [
+      "Community densities are visual counts from dives. Hydrate occurrence is inferred from methane concentration and stability modelling, not from recovered hydrate."
+    ],
+    "cite_for": [
+      "Cite for widespread hadal cold-seep communities and microbial methane in Kuril-Kamchatka and Aleutian trench sediments."
+    ],
+    "do_not_overcite": [
+      "Community densities are visual counts from dives. Hydrate occurrence is inferred from methane concentration and stability modelling, not from recovered hydrate."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12443634/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ],
+      "first_publication_date": "2025-07-30",
+      "date_evidence_url": "https://doi.org/10.1038/s41586-025-09317-z"
+    }
+  },
+  {
+    "id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur",
+    "doi": "10.1128/mbio.00143-22",
+    "citation_key": "FLScsSeepErythrobacterZeroValentSulfur",
+    "title": "Deep-Sea In Situ Insights into the Formation of Zero-Valent Sulfur Driven by a Bacterial Thiosulfate Oxidation Pathway",
+    "year": 2022,
+    "collection": "scs-cold-seeps",
+    "poles": [],
+    "domains": [
+      "South China Sea cold seeps"
+    ],
+    "regions": [
+      "region:south-china-sea"
+    ],
+    "expedition_ids": [],
+    "study_type": "In situ incubation, mutant assays and sediment metagenomes at a South China Sea cold seep",
+    "compartments": [
+      "sediment",
+      "symbiosis"
+    ],
+    "topics": [
+      "sulfur",
+      "cultivation",
+      "genomes"
+    ],
+    "sites": [
+      "regional"
+    ],
+    "study_profile": {
+      "spatial_scope": "A South China Sea cold seep where Erythrobacter flavus 21-3 was isolated. The main text does not name Haima or Site F; the incubation used the ROV of R/V Kexue.",
+      "temporal_scope": "Wild-type and mutant strains were incubated in situ for 10 days. Sediment metagenomes covered 0–20, 20–40 and 40–60 cm below the seafloor.",
+      "sample_design": "Deployed dialysis cultures of wild-type, ΔtsdA and ΔsoxB strains, measured zero-valent sulfur, and surveyed tsdA and soxB homologs in seep-sediment metagenomes.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:shotgun-metagenomics",
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "In situ dialysis incubations, SEM/TEM, EDS and Raman identification of sulfur.",
+        "Metagenomic survey of seep sediments from three depth intervals."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant.",
+      "In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes."
+    ],
+    "limitations": [
+      "The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text."
+    ],
+    "cite_for": [
+      "Cite for in situ zero-valent sulfur formation by E. flavus 21-3 at a South China Sea cold seep."
+    ],
+    "do_not_overcite": [
+      "The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9426585/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "scs-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom",
+    "doi": "10.1073/pnas.1412269111",
+    "citation_key": "FLHydrateRidgeIronOxidesStimulateAom",
+    "title": "Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps",
+    "year": 2014,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:northeast-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Isotope microcosm incubations of Hydrate Ridge seep sediment with hematite",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "sulfur",
+      "geochemistry"
+    ],
+    "sites": [
+      "northeast-pacific"
+    ],
+    "study_profile": {
+      "spatial_scope": "Methane-seep sediments from Hydrate Ridge South on the Cascadia margin.",
+      "temporal_scope": "Microcosm incubations ran for about 6 months. The paper was published in 2014.",
+      "sample_design": "Incubated seep slurries with 13C-labeled methane or glucose, with and without 12.5 mM hematite, and tracked sulfate, DIC and sulfate isotopes.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:geochemistry",
+        "method:isotope-rate-assay",
+        "method:compound-specific-isotopes"
+      ],
+      "measured_or_derived": [
+        "Six-month microcosm incubations with 13C-labeled methane, with and without hematite.",
+        "Sulfate sulfur and oxygen isotope measurements across incubation treatments."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Adding hematite to Hydrate Ridge seep slurries increased δ13C of dissolved inorganic carbon above the methane-only treatment, and mass balance indicated that all labeled methane was converted to labeled DIC.",
+      "Hematite addition lowered sulfur and oxygen isotope fractionation in sulfate by about 50%, while the δ18OSO4 versus δ34SSO4 slope stayed at 0.50."
+    ],
+    "limitations": [
+      "These are slurry incubations, not in situ rates. The paper infers indirect iron stimulation of sulfate-driven AOM rather than direct iron-driven AOM."
+    ],
+    "cite_for": [
+      "Cite for hematite stimulation of sulfate-driven AOM in Hydrate Ridge seep sediments. Crossref citations: 135."
+    ],
+    "do_not_overcite": [
+      "These are slurry incubations, not in situ rates. The paper infers indirect iron stimulation of sulfate-driven AOM rather than direct iron-driven AOM."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209987/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-gulf-mexico-hydrate-associated-microbes",
+    "doi": "10.1128/aem.67.11.5143-5153.2001",
+    "citation_key": "FLGulfMexicoHydrateAssociatedMicrobes",
+    "title": "Bacteria and Archaea Physically Associated with Gulf of Mexico Gas Hydrates",
+    "year": 2001,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:gulf-mexico-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Microscopy, isotopes and clone libraries of Gulf of Mexico gas hydrates",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "genomes"
+    ],
+    "sites": [
+      "gulf-mexico"
+    ],
+    "study_profile": {
+      "spatial_scope": "Gas hydrate and associated sediments from the northern Gulf of Mexico continental slope, at water depths of about 540–2,000 m.",
+      "temporal_scope": "Samples were collected on research cruises from 1998 to 2000. The paper was published in November 2001.",
+      "sample_design": "Counted DAPI-stained cells in hydrate and sediment, measured hydrate-gas isotopes, and sequenced bacterial and archaeal SSU rRNA clones from hydrate sample AT425.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment",
+        "habitat:cold-seep"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:microscopy",
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "DAPI direct counts of decomposed hydrate fluids and associated sediments.",
+        "Archaeal SSU rRNA clone library from hydrate sample AT425."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "DAPI counts averaged about 1.0 × 10^6 cells ml−1 in Gulf of Mexico gas hydrate and 1.5 × 10^9 cells g−1 in hydrate-associated sediments.",
+      "Archaeal clones from sediment-free hydrate AT425 included ANME-1 and ANME-2 sequences, groups previously associated with anaerobic methane oxidation."
+    ],
+    "limitations": [
+      "Clone libraries show presence, not activity. Cell counts are minima because hydrocarbons caused high fluorescence background."
+    ],
+    "cite_for": [
+      "Cite for microbes physically associated with Gulf of Mexico gas hydrates, including ANME-1 and ANME-2. Crossref citations: 213."
+    ],
+    "do_not_overcite": [
+      "Clone libraries show presence, not activity. Cell counts are minima because hydrocarbons caused high fluorescence background."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-amon-guaymas-dss-alkane-degraders",
+    "doi": "10.1038/ismej.2014.51",
+    "citation_key": "FLAmonGuaymasDssAlkaneDegraders",
+    "title": "Diverse sulfate-reducing bacteria of the Desulfosarcina/Desulfococcus clade are the key alkane degraders at marine seeps",
+    "year": 2014,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:mediterranean-seeps",
+      "region:guaymas-basin"
+    ],
+    "expedition_ids": [],
+    "study_type": "Stable-isotope probing of alkane degradation in seep and hydrothermal-seep sediments",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "community",
+      "sulfur",
+      "methane"
+    ],
+    "sites": [
+      "mediterranean",
+      "comparative"
+    ],
+    "study_profile": {
+      "spatial_scope": "Sediments from Amon mud volcano on the Nile deep-sea fan, a gas seep at 1,122 m, and hydrocarbon-rich sediments from Guaymas Basin.",
+      "temporal_scope": "Sediments were collected in 2009 on cruises MSM13-3 and AT15-56. Incubations lasted up to 309 days.",
+      "sample_design": "Incubated anoxic sediments with 13C-labeled butane or dodecane under sulfate-reducing conditions and identified labeled taxa by DNA-, RNA- and protein-SIP.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment",
+        "habitat:benthic-microbial-mat"
+      ],
+      "methods": [
+        "method:isotope-rate-assay",
+        "method:amplicon-sequencing",
+        "method:fluorescence-in-situ-hybridization"
+      ],
+      "measured_or_derived": [
+        "Sulfate-reducing incubations of Amon sediments with labeled and unlabeled butane.",
+        "Stable-isotope probing of 13C-butane and 13C-dodecane incubations."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Amon mud-volcano sediments incubated with butane consumed nearly all of the butane by day 29, producing 6 mM sulfide and 15% 13C-DIC.",
+      "DNA- and rRNA-SIP identified four specialized Desulfobacteraceae clades within Desulfosarcina/Desulfococcus that were active in short- and long-chain alkane oxidation."
+    ],
+    "limitations": [
+      "Guaymas Basin samples are petroleum-rich hydrothermal sediments, not a cold seep. SIP incubations identify active degraders in slurries, not in situ rates."
+    ],
+    "cite_for": [
+      "Cite for Desulfosarcina/Desulfococcus alkane degraders in Amon mud-volcano seep sediments. Crossref citations: 222."
+    ],
+    "do_not_overcite": [
+      "Guaymas Basin samples are petroleum-rich hydrothermal sediments, not a cold seep. SIP incubations identify active degraders in slurries, not in situ rates."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4184016/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-nile-fan-anme-amorphous-carbon",
+    "doi": "10.1126/sciadv.abg9739",
+    "citation_key": "FLNileFanAnmeAmorphousCarbon",
+    "title": "Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens",
+    "year": 2021,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:mediterranean-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Culture, spectroscopy and isotope tracing of amorphous carbon from AOM consortia",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "carbon",
+      "cultivation"
+    ],
+    "sites": [
+      "mediterranean"
+    ],
+    "study_profile": {
+      "spatial_scope": "The AOM20 enrichment came from cold seeps at the Nile deep-sea fan and was dominated by ANME-2a/c and Seep-SRB. A second enrichment came from Guaymas Basin hydrothermal vents.",
+      "temporal_scope": "The paper reports laboratory enrichments derived from seep and vent samples. It was issued in 2021.",
+      "sample_design": "Isolated black particles from AOM biomass, characterized them by Raman, XPS and SEM/EDS, and traced carbon sources with 13C-methane and 13C-DIC.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:cultivation",
+        "method:microscopy",
+        "method:compound-specific-isotopes"
+      ],
+      "measured_or_derived": [
+        "Microscopy, Raman spectroscopy and gravimetric extraction of AOM biomass.",
+        "13C-methane and 13C-DIC labeling of AOM cultures."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "ANME-2a/c and Seep-SRB consortia enriched from Nile deep-sea fan cold seeps produced black amorphous carbon; about 3.2% of dried ANME-2 biomass was recovered as a black pellet.",
+      "In 20-day labeling incubations, 5% of the amorphous carbon formed from dissolved inorganic carbon and 1.2% formed from methane."
+    ],
+    "limitations": [
+      "The carbon was observed in laboratory enrichments, not quantified in undisturbed seep sediment. The Guaymas enrichment is hydrothermal, not a cold seep."
+    ],
+    "cite_for": [
+      "Cite for amorphous carbon produced by ANME-2 consortia enriched from Nile deep-sea fan cold seeps."
+    ],
+    "do_not_overcite": [
+      "The carbon was observed in laboratory enrichments, not quantified in undisturbed seep sediment. The Guaymas enrichment is hydrothermal, not a cold seep."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550235/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-ocean-hydrates-slow-tipping-point",
+    "doi": "10.1073/pnas.0800885105",
+    "citation_key": "FLOceanHydratesSlowTippingPoint",
+    "title": "Ocean methane hydrates as a slow tipping point in the global carbon cycle",
+    "year": 2009,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Global sediment-column and climate-model assessment of ocean methane hydrates",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "geochemistry"
+    ],
+    "sites": [
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "A global model of stratigraphic methane hydrate and bubble inventories in ocean sediments, used as hydrate context for seep and hydrate systems.",
+      "temporal_scope": "The model uses present-day ocean temperature and oxygen fields and climate simulations over millennia. The paper was published in 2008.",
+      "sample_design": "Coupled a one-dimensional hydrate column model to global bathymetry and the CLIMBER climate model under fossil-fuel CO2 scenarios.",
+      "habitats": [
+        "habitat:hydrate-bearing-sediment"
+      ],
+      "methods": [
+        "method:geochemistry"
+      ],
+      "measured_or_derived": [
+        "Global bathymetric hydrate model using ETOPO2 and Levitus temperature and oxygen fields.",
+        "CLIMBER climate simulations with fossil-fuel CO2 forcing and a critical bubble-fraction threshold."
+      ],
+      "focal_taxa": [],
+      "focal_processes": [],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "The bathymetric model estimates the present ocean methane-hydrate inventory at about 1,700 Pg of carbon, within a reported range of about 1,600–2,000 Pg C.",
+      "In the CLIMBER simulations, hydrate methane was released over several thousand years, and the authors conclude that a large release on a human timescale of the coming century has no identified mechanism."
+    ],
+    "limitations": [
+      "This is a global model, not a seep observation. The authors state that the results are a progress report and that structural hydrate deposits were neglected."
+    ],
+    "cite_for": [
+      "Cite for a modeled ocean hydrate inventory of about 1,600–2,000 Pg C and for millennial-scale hydrate release. Crossref citations: 340."
+    ],
+    "do_not_overcite": [
+      "This is a global model, not a seep observation. The authors state that the results are a progress report and that structural hydrate deposits were neglected."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "publisher_full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584575/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+    "doi": "10.1128/mbio.01348-15",
+    "citation_key": "FLHydrateRidgeCarbonateMicrobialAssemblages",
+    "title": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+    "year": 2015,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:northeast-pacific-seeps",
+      "region:costa-rica-seeps",
+      "region:global-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "16S iTag survey and 13-month seafloor carbonate transplants",
+    "compartments": [
+      "carbonate",
+      "sediment",
+      "bottom-water"
+    ],
+    "topics": [
+      "community",
+      "methane",
+      "sulfur"
+    ],
+    "sites": [
+      "northeast-pacific",
+      "costa-rica",
+      "global-comparison"
+    ],
+    "study_profile": {
+      "spatial_scope": "Most samples (114 of 134) are from Hydrate Ridge, Cascadia margin. Additional carbonates came from the Costa Rica margin and the Eel River Basin.",
+      "temporal_scope": "Native samples and 13-month seafloor transplantation and colonization experiments. The paper was first published on 31 December 2015.",
+      "sample_design": "Compared microbial assemblages among carbonates, sediments, nodules, bottom water and wood, then transplanted carbonates between active and low-activity seep stations for 13 months.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-carbonate",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:amplicon-sequencing",
+        "method:in-situ-transplant"
+      ],
+      "measured_or_derived": [
+        "16S iTag sequencing and ordination of 134 native and experimental seep samples.",
+        "OTU overlap between native active carbonates and carbonates transplanted to low-activity stations."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:community-assembly",
+        "process:anaerobic-methane-oxidation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study.",
+      "After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations."
+    ],
+    "limitations": [
+      "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+    ],
+    "cite_for": [
+      "Cite for distinct carbonate-hosted seep assemblages and for OTU loss after carbonates were moved from active to low-activity stations."
+    ],
+    "do_not_overcite": [
+      "The iTag protocol may under-recover ANME-2 and slightly over-recover ANME-1. Transplant results are from four carbonates at Hydrate Ridge, not a global rate of community turnover."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4701829/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
+      ]
+    }
+  },
+  {
+    "id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+    "doi": "10.1038/ismej.2015.145",
+    "citation_key": "FLCostaRicaAnmeDssFishNanosims",
+    "title": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+    "year": 2016,
+    "collection": "global-cold-seeps",
+    "poles": [],
+    "domains": [
+      "Cold seeps across regions"
+    ],
+    "regions": [
+      "region:costa-rica-seeps",
+      "region:northeast-pacific-seeps"
+    ],
+    "expedition_ids": [],
+    "study_type": "Methane and argon incubations with RNA surveys and FISH-NanoSIMS",
+    "compartments": [
+      "sediment"
+    ],
+    "topics": [
+      "methane",
+      "sulfur",
+      "nitrogen",
+      "community"
+    ],
+    "sites": [
+      "costa-rica",
+      "northeast-pacific"
+    ],
+    "study_profile": {
+      "spatial_scope": "Sediment incubations from Mound 12, Costa Rica. ANME-1 FISH-NanoSIMS used Eel River Basin sediment because Mound 12 had few ANME-1 cells.",
+      "temporal_scope": "Costa Rica cores were collected in January 2010 and incubated for up to 275 days. Eel River Basin cores were collected in October 2006. The paper was first published online on 22 September 2015.",
+      "sample_design": "Incubated seep sediment with methane or argon and 15N2 or 15NH4+, then compared DNA and RNA surveys with single-cell FISH-NanoSIMS.",
+      "habitats": [
+        "habitat:cold-seep",
+        "habitat:seep-sediment"
+      ],
+      "methods": [
+        "method:fluorescence-in-situ-hybridization",
+        "method:nanosims",
+        "method:in-situ-incubation"
+      ],
+      "measured_or_derived": [
+        "FISH-NanoSIMS of ANME-2-DSS consortia in the argon and 15NH4+ incubation CR18.",
+        "CARD-FISH and NanoSIMS of single DSS and DSB cells in incubation CR18."
+      ],
+      "focal_taxa": [
+        "taxon:anme"
+      ],
+      "focal_processes": [
+        "process:anaerobic-methane-oxidation",
+        "process:nitrogen-fixation"
+      ],
+      "environmental_drivers": []
+    },
+    "key_findings": [
+      "ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells).",
+      "In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+."
+    ],
+    "limitations": [
+      "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
+    ],
+    "cite_for": [
+      "Cite for methane-dependent anabolic activity of ANME-2-DSS consortia and for continued ammonium uptake by some single DSS and DSB cells without methane."
+    ],
+    "do_not_overcite": [
+      "FISH-NanoSIMS examined a small subset of cells. The authors note that undetected ammonium uptake in unmeasured ANME-2 or ANME-associated DSS cells cannot be excluded."
+    ],
+    "data_accessions": [],
+    "curation": {
+      "status": "curated",
+      "basis": "Inspected Methods, Results and the specified primary-source evidence. Field classification follows sampled scope, not discovery terms.",
+      "access_level": "full_text_extracts",
+      "last_verified": "2026-12-25",
+      "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817681/",
+      "review_packet": "config/field_reviewed_2026-12-25_release_230_scs_and_international_seeps.json",
+      "verified_fields": [
+        "global-cold-seeps"
       ]
     }
   }

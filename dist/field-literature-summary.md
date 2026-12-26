@@ -1,9 +1,9 @@
 # Field literature library: recent works and highly cited classics
 # 领域文献库：近期文献与高被引经典文献
 
-As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 1193 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
+As of / 截至：**2026-11-26**. 16614 unique DOI records across 8 fields; 1213 already have curated evidence profiles. Records can belong to several fields, so field rows are not additive.
 
-共 16608 条唯一 DOI 记录，覆盖 8 个领域，其中 1193 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
+共 16614 条唯一 DOI 记录，覆盖 8 个领域，其中 1213 条已有精选证据档案。同一文献可属于多个领域，各领域条目数不可直接相加。
 
 > Discovery inventory, not a systematic review and not evidence. Every record awaits source review unless it links to a curated profile. Citation counts come from Crossref as retrieved (2026-11-26 – 2026-11-30, UTC) and are lower than Scopus or Google Scholar counts; they rank works within a field and are not quality scores.
 >
@@ -19,8 +19,8 @@ As of / 截至：**2026-11-26**. 16608 unique DOI records across 8 fields; 1193 
 | Arctic prokaryotes / 北极原核生物 | 2021-11-26 → 2026-11-26 | 611 | 184 | 51 | 1 | 169 | ≥75 | 40 | ≥8 |
 | Arctic and Antarctic eukaryotes / 南北极真核生物 | 2021-11-26 → 2026-11-26 | 2216 | 445 | 56 | 6 | 234 | ≥100 | 30 | ≥12 |
 | Polar geography, geology, geochemistry, nutrients and circulation / 极地地理、地质、地球化学、营养盐与环流 | 2021-11-26 → 2026-11-26 | 8088 | 911 | 128 | 9 | 440 | ≥150 | 25 | ≥25 |
-| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 778 | 79 | 134 | 0 | 271 | ≥30 | 40 | ≥12 |
-| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2752 | 586 | 75 | 1 | 276 | ≥75 | 40 | ≥12 |
+| South China Sea cold seeps / 南海冷泉 | 2016-11-26 → 2026-11-26 | 783 | 79 | 133 | 0 | 277 | ≥30 | 40 | ≥12 |
+| Cold seeps across regions / 全球冷泉比较 | 2016-11-26 → 2026-11-26 | 2751 | 586 | 75 | 3 | 290 | ≥75 | 40 | ≥12 |
 
 ## Method / 方法
 
@@ -952,7 +952,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## South China Sea cold seeps / 南海冷泉
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **778** · Classic / 经典 **79** · Foundation / 基础 **134** · Baseline / 基线 **0** · Curated / 已建档 **271**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **783** · Classic / 经典 **79** · Foundation / 基础 **133** · Baseline / 基线 **0** · Curated / 已建档 **277**
 
 Classic routes / 经典入选途径：query rank / 检索排名 71 · cited by recent field papers / 近期领域文献引用 8 · editorial / 编辑补充 0. Reference lists / 参考文献列表：671 of 711 recent journal records / 篇近期期刊记录。
 
@@ -1100,7 +1100,7 @@ Hits are provider matches; retrieved rows are bounded by depth limits; listed co
 
 ## Cold seeps across regions / 全球冷泉比较
 
-Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2752** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **1** · Curated / 已建档 **276**
+Recent window / 近期窗口：2016-11-26 → 2026-11-26 · Recent / 近期 **2751** · Classic / 经典 **586** · Foundation / 基础 **75** · Baseline / 基线 **3** · Curated / 已建档 **290**
 
 Classic routes / 经典入选途径：query rank / 检索排名 328 · cited by recent field papers / 近期领域文献引用 257 · editorial / 编辑补充 1. Reference lists / 参考文献列表：2209 of 2444 recent journal records / 篇近期期刊记录。
 

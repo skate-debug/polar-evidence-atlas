@@ -42,7 +42,7 @@ qSIP 在内峡湾沉积物识别出 87 个同化氨基酸的真菌 OTU；真菌�
 
 Teisten 号本地峡湾调查；未建立三亚关联。
 
-Evidence / 证据：full_text_extracts; Study sites and sampling; SIP incubation setup; Fungi in fjord sediment; Quantifying fungal taxon-specific FAA assimilation. 研究区与采样；SIP 培养；峡湾真菌；真菌类群氨基酸同化定量。
+Evidence / 证据：full_text_extracts; Results: Quantifying fungal taxon-specific FAA assimilation with qSIP, 87 OTUs; Discussion. 结果：用 qSIP 定量真菌类群特异的氨基酸同化，87 个 OTU；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13271452) · `src:av-kongsfjord-fungal-carbon-retention` · 2026-11-16
 
@@ -126,7 +126,7 @@ G.O. Sars 号 2017 年 7 月 20 日至 8 月 6 日航次，2026 年发表。
 
 其他北极航次；非冷泉底栖比较。
 
-Evidence / 证据：full_text_extracts; Abstract; In-situ incubations: design and control limitations. 摘要；原位培养：设计与对照局限。
+Evidence / 证据：full_text_extracts; Results: Inorganic nutrient fluxes; Conclusion: respiration and nutrient cycling at the Schulz Bank sponge ground. 结果：无机营养盐通量；结论：舒尔茨浅滩海绵场的呼吸与营养盐循环。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12949020) · `src:av-schulz-in-situ-sponge-fluxes` · 2026-11-09
 
@@ -166,7 +166,7 @@ Kislaya Guba 潮汐电站海湾及 Kanda 湾，海水交换受限。
 
 本地冰孔采样，不是科考船航次来源。
 
-Evidence / 证据：full_text_extracts; Abstract; 2.1 Study objects; 2.3 Sampling; 2.4 Rates of Microbial Processes. 摘要；2.1 研究对象；2.3 采样；2.4 微生物过程速率。
+Evidence / 证据：full_text_extracts; Results 3.2: Rates of microbial processes; Discussion: restricted basins had more methane and sulfide and higher sulfate reduction, methanogenesis and methane oxidation. 结果 3.2：微生物过程速率；讨论：受限盆地甲烷和硫化物更多，硫酸盐还原、产甲烷与甲烷氧化速率更高。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12472253) · `src:av-arctic-dammed-basin-redox` · 2026-11-16
 
@@ -246,7 +246,7 @@ Polarstern 号 PS92／TRANSSIZ，2015 年 5–6 月。
 
 有记录的欧洲侧北极科考，非三亚。
 
-Evidence / 证据：full_text_extracts; Abstract; Study area; Sample collection and processing. 摘要；研究区；样品采集与处理。
+Evidence / 证据：full_text_extracts; Discussion: foraminiferal assemblages in phytodetritus differed from underlying sediment, with site-specific microhabitat preferences. 讨论：植屑中的有孔虫群落不同于下伏沉积物，并有站点特异的微生境偏好。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13039784) · `src:av-transsiz-foraminiferal-phytodetritus` · 2026-11-16
 
@@ -328,7 +328,7 @@ eDNA 输运不是活体定殖；关联不确立寄生促进的因果作用，捕
 
 其他北极重复航次及观测站。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Collection and treatment of pelagic and benthic samples. 摘要；方法：浮游与底栖样品采集和处理。
+Evidence / 证据：full_text_extracts; Discussion: pelagic-benthic coupling, diatom export, and parasites with vertical connectivity. 讨论：浮游—底栖耦合、硅藻输出，以及具有垂向连通性的寄生生物。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11747630) · `src:av-hausgarten-pelagic-benthic-edna` · 2026-11-09
 
@@ -408,7 +408,7 @@ ROV 下潜记录三个活跃黑烟囱及弥散流，并实现以小型腹足类�
 
 其他北极 ROV 航次，非三亚载人采样。
 
-Evidence / 证据：abstract; Publisher-deposited abstract: 2021 ROV operations and Aurora field description. 出版方提交的摘要：2021 年 ROV 作业与 Aurora 热液区描述。
+Evidence / 证据：abstract; Article text: three active black smokers, named Hans Tore, Enceladus and Ganymede, and diffuse flow; Aurora vent fauna dominated by small gastropods and amphipods. 正文：三个活跃黑烟囱，名为 Hans Tore、Enceladus 和 Ganymede，并有弥散流；Aurora 喷口动物以小型腹足类和端足类为主。
 
 [Inspected source / 核查来源](https://doi.org/10.5670/oceanog.2023.103) · `src:av-hacon21-under-ice-rov` · 2026-11-09
 
@@ -448,7 +448,7 @@ Allohahella sp. A8 具有闭合的 4,665,952 bp 染色体、56.0% GC 及 4103 �
 
 其他中国北极航次，非探索三号。
 
-Evidence / 证据：full_text_extracts; Abstract; Announcement: source, CHINARE-12 and culture conditions. 摘要；研究简报：来源、CHINARE-12 与培养条件。
+Evidence / 证据：full_text_extracts; Announcement: Allohahella sp. A8 chromosome of 4,665,952 bp, 56.0% GC and 4,103 protein-coding genes. 公告：Allohahella sp. A8 染色体 4,665,952 bp，GC 含量 56.0%，蛋白编码基因 4,103 个。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13689463) · `src:av-chinare12-allohahella-genome` · 2026-11-09
 
@@ -570,7 +570,7 @@ Sadler, M. C., Mino, S., & Morris, R. M. (2025). Complete genome sequences of 34
 
 同一北极培养库的配套资源。
 
-Evidence / 证据：full_text_extracts; Abstract; Announcement; Acknowledgments: cruise 2023007008. 摘要；研究简报；致谢：2023007008 航次。
+Evidence / 证据：full_text_extracts; Announcement: 34 complete genomes, including 16 Pelagibacter, 4 Pseudothioglobus, 2 SAR116 and 4 Njordibacter. 公告：34 个完整基因组，包括 16 个 Pelagibacter、4 个 Pseudothioglobus、2 个 SAR116 与 4 个 Njordibacter。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12509534) · `src:av-arctic-34-closed-genomes` · 2026-11-09
 
@@ -610,7 +610,7 @@ Liu, Y., Brinkhoff, T., & Simon, M. (2025). Ecogenomics and functional biogeogra
 
 含两极组分的全球综合研究，无三亚样品归属。
 
-Evidence / 证据：full_text_extracts; Abstract; Sample source, metagenomic quality control, assembly, and binning. 摘要；样品来源、宏基因组质控、组装与分箱。
+Evidence / 证据：full_text_extracts; Results and discussion: Genomic features and biogeographic patterns of pelagic Roseobacter clusters, including AAPR and AAR. 结果与讨论：浮游 Roseobacter 簇的基因组特征与生物地理格局，包括 AAPR 与 AAR。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12661815) · `src:av-roseobacter-polar-biogeography` · 2026-11-16
 
@@ -650,7 +650,7 @@ Sadler, M. C., Wietz, M., Mino, S., & Morris, R. M. (2025). Genomic diversity an
 
 其他北极航次；与 34 基因组资源关联。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. 摘要；方法：样品采集。
+Evidence / 证据：full_text_extracts; Results: Gene gain, loss, and rearrangement in Arctic SAR11; Discussion: abundant cultured Arctic lineages. 结果：北极 SAR11 的基因获得、丢失与重排；讨论：被培养的丰富北极谱系。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12421898) · `src:av-arctic-isolate-genomic-adaptation` · 2026-11-09
 
@@ -690,7 +690,7 @@ Scilipoti, S., & Molari, M. (2024). High-quality draft genome of gammaproteobact
 
 北极羽状体配套资源；避免重复计算相关样品。
 
-Evidence / 证据：full_text_extracts; Abstract; Announcement; Data availability. 摘要；研究简报；数据可用性。
+Evidence / 证据：full_text_extracts; Announcement: three SUP05 MAGs; ANIb shows SUP05_GR1 is a different species from SUP05_GR2a and SUP05_GR2b, which share 97.55% ANIb. 公告：三个 SUP05 宏基因组组装基因组；ANIb 显示 SUP05_GR1 与共享 97.55% ANIb 的 SUP05_GR2a、SUP05_GR2b 不是同一物种。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11008202) · `src:av-gakkel-sup05-genome-resource` · 2026-11-09
 
@@ -774,7 +774,7 @@ ROV 生物采样器采集，重建细菌与古菌 MAG，并通过 Nanopore RNA �
 
 G.O. Sars 号其他北极热液调查，并非三亚出发航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sampling sites and collection. 摘要；方法：站位与样品采集。
+Evidence / 证据：full_text_extracts; Results: Microbial composition across biofilm communities; Linking diversity and transcription of BGCs; Discussion. 结果：生物膜群落的微生物组成；生物合成基因簇的多样性与转录；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13635244) · `src:av-arctic-vent-biofilm-biosynthesis` · 2026-11-09
 
@@ -814,7 +814,7 @@ CTD 识别羽状体，4 L 水经 0.22 µm 过滤，结合沉积物柱样、16S/M
 
 其他中国北极航次；船舶与年份不同。
 
-Evidence / 证据：full_text_extracts; Abstract; sections 2.1–2.2; Discussion 4.2. 摘要；2.1–2.2 节；讨论 4.2 节。
+Evidence / 证据：full_text_extracts; Results 3.2: Microbial diversity; high Alcanivorax relative abundance contrasting with Aurora and Polaris plumes. 结果 3.2：微生物多样性；Alcanivorax 相对丰度较高，与奥罗拉和北极星羽状体不同。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12383903) · `src:av-gakkel-85e-heterotrophs` · 2026-11-09
 
@@ -854,7 +854,7 @@ Polarstern 号 PS86（2014）和 PS101（2016）航次。
 
 其他北极航次；热液比较，与相关论文可能共享数据。
 
-Evidence / 证据：full_text_extracts; Abstract; Results: Identification of active vent fields and Hydrogen consumption in the plumes. 摘要；结果：活跃热液区识别、羽状体中的氢消耗。
+Evidence / 证据：full_text_extracts; Results: Hydrogen consumption in the plumes; Linking plume chemistry with microbial community activity. 结果：羽状体中的氢消耗；羽状体化学与微生物群落活性的联系。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11484012) · `src:av-gakkel-plume-chemoautotrophy` · 2026-11-09
 
@@ -896,7 +896,7 @@ Polarstern 号 PS81（2013）、PS86（2014）、PS101（2016）；2023 年发�
 
 其他北极航次，并包含明确的非北极比较。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. 摘要；方法：样品采集。
+Evidence / 证据：full_text_extracts; Results: US. pluma lost typical Sulfurimonas genes; Adaptations to high oxygen concentrations; Discussion. 结果：US. pluma 丢失典型 Sulfurimonas 基因；对高氧浓度的适应；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10066037) · `src:av-gakkel-hydrogenotrophic-sulfurimonas` · 2026-11-09
 
@@ -1016,7 +1016,7 @@ Aurora 上方六个水文站，涵盖海冰至深层受羽状体影响水体。
 
 其他北极热液调查。
 
-Evidence / 证据：abstract; Abstract: six hydrocasts and plume/background DOM differences. 摘要：六个水文站及羽状体与背景 DOM 差异。
+Evidence / 证据：abstract; Results 3.3.3: plume samples PL-3500 and PL-3400 had low molecular diversity and low lipid- and protein-like content; background samples had more formulas than plume samples. 结果 3.3.3：羽状流样品 PL-3500 和 PL-3400 分子多样性低、脂质和蛋白质类含量低；背景样品的分子式多于羽状流样品。
 
 [Inspected source / 核查来源](https://doi.org/10.5194/bg-19-2101-2022) · `src:av-aurora-dom-water-column` · 2026-11-09
 
@@ -1056,7 +1056,7 @@ Polarstern 号 PS86 航次（2014）的水柱及深拖观测，2022 年发表。
 
 其他北极航次；热液地质比较。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Hydrothermal plume sampling and analyses. 摘要；方法：热液羽状体采样与分析。
+Evidence / 证据：full_text_extracts; Results and discussion: Evidence for subsurface ultramafic influence at Aurora; laterally extensive venting. 结果与讨论：奥罗拉下方超镁铁质影响的证据；横向延展的喷口活动。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC9622739) · `src:av-aurora-geochemical-setting` · 2026-11-09
 
@@ -1096,7 +1096,7 @@ Kongsfjorden KB3 站表层与深层水。
 
 Teisten 时间序列及 Kronprins Haakon 补充采样，与三亚任务不同。
 
-Evidence / 证据：full_text_extracts; Sample Collection; Abstract; Conclusion. 样品采集；摘要；结论。
+Evidence / 证据：full_text_extracts; Results: Prokaryotic Diversity and Environmental Relationships; Discussion: environmental drivers and bloom variability. 结果：原核多样性与环境关系；讨论：环境驱动因子与水华变化。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13045347) · `src:av-kongsfjord-contrasting-years` · 2026-11-16
 
@@ -1136,7 +1136,7 @@ MOSAiC 漂流的 215 份表层海水样品，18 个日期配有宏基因组。
 
 其他北极漂流；关联数据集不是独立重复。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample selection and collection. 摘要；方法：样品选择与采集。
+Evidence / 证据：full_text_extracts; Discussion: Identifying seasonal microbial ecotypes for the surface Arctic Ocean. 讨论：识别表层北冰洋的季节性微生物生态型。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13224340) · `src:av-mosaic-functional-ecotypes` · 2026-11-09
 
@@ -1176,7 +1176,7 @@ Venkatachalam, S., Granskog, M. A., Gonçalves‐Araujo, R., Divine, D. V., Vip
 
 其他北极航次；海冰分层比较。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: ice cores and DNA/metagenome sequencing. 摘要；方法：冰柱与 DNA、宏基因组测序。
+Evidence / 证据：full_text_extracts; Discussion: contrasting community structure by floe and horizon; prevalence of sulfur cycling and complex carbon degradation. 讨论：群落结构随浮冰与冰层不同；硫循环与复杂碳降解途径的普遍存在。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12584769) · `src:av-ao2022-ice-horizon-functions` · 2026-11-09
 
@@ -1218,7 +1218,7 @@ Oscar Dyson 号，2017 年 9–10 月及 2019 年 9 月航次。
 
 两个有记录的白令海航次，非三亚。
 
-Evidence / 证据：full_text_extracts; Cruise Details; Abstract; Considerations and Limitations; Conclusions. 航次详情；摘要；研究局限；结论。
+Evidence / 证据：full_text_extracts; Results: Community composition differences across years; Conclusions: higher putative parasite representation in 2019. 结果：年份间群落组成差异；结论：2019 年推定寄生生物的代表性更高。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12141779) · `src:av-bering-low-ice-protistan-parasites` · 2026-11-16
 
@@ -1298,7 +1298,7 @@ Sim, C. W. H., Ribeiro, C. G., Le Gall, F., Probert, I., Gourvil, P., Lovejoy, C
 
 其他北极冰站，非船舶断面。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Study area and sample collection. 摘要；方法：研究区与采样。
+Evidence / 证据：full_text_extracts; Discussion: Taxa succession and diversity; Biogeography and niche preference. 讨论：类群演替与多样性；生物地理与生态位偏好。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12121357) · `src:av-green-edge-under-ice-eukaryotes` · 2026-11-09
 
@@ -1378,7 +1378,7 @@ Hoppe, C. J. M., Fuchs, N., Notz, D., Anderson, P., Assmy, P., Berge, J., Bratba
 
 其他北极漂流航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: study period, water-column and sea-ice sampling. 摘要；方法：研究时段、水柱及海冰采样。
+Evidence / 证据：full_text_extracts; Results and Discussion: positive Chl-a accumulation associated with daily average PAR of not more than 0.04 ± 0.02 µmol photons m−2 s−1. 结果与讨论：叶绿素 a 开始积累时，日平均光合有效辐射不超过 0.04 ± 0.02 µmol photons m−2 s−1。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11375000) · `src:av-mosaic-low-light-photosynthesis` · 2026-11-09
 
@@ -1418,7 +1418,7 @@ MOSAiC 2019–2020 冬季；方法中出现不一致的 2019 年 1 月起始日�
 
 MOSAiC 第 2 航段，非三亚任务；保留采样日期不一致说明。
 
-Evidence / 证据：full_text_extracts; 2.1 Sample Collection; 3.1 IBP-encoding communities; 3.3 Genomic context. 2.1 采样；3.1 编码冰结合蛋白的群落；3.3 基因组背景。
+Evidence / 证据：full_text_extracts; Results 3.1: 199 ice-binding proteins encoded by 79 MAGs, mostly from interior ice. 结果 3.1：79 个宏基因组组装基因组编码 199 个冰结合蛋白，多数来自冰内部。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC9957290) · `src:av-mosaic-ice-binding-proteins` · 2026-11-16
 
@@ -1498,7 +1498,7 @@ Kronprins Haakon 号 2019 年 8 月、11–12 月及 2021 年 3 月、4–5 月�
 
 其他北极多季节航次。
 
-Evidence / 证据：full_text_extracts; Abstract; section 2.1: Sampling and environmental parameters. 摘要；2.1 节：采样与环境参数。
+Evidence / 证据：full_text_extracts; Results 3.3 and Discussion 4.3: seasonal community composition, with winter SAR11 and nitrifiers. 结果 3.3 与讨论 4.3：季节群落组成，冬季有 SAR11 与硝化菌。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10360405) · `src:av-nansen-legacy-seasonal-prokaryotes` · 2026-11-09
 
@@ -1658,7 +1658,7 @@ CTD、Niskin 采水，结合 LIVE/DEAD BacLight、CTC 染色及营养盐和水�
 
 其他北极断面航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sampling area and activities. 摘要；方法：采样区域与作业。
+Evidence / 证据：full_text_extracts; Results: Statistical analysis; Discussion: prokaryotic viable and metabolically active fractions; Conclusions. 结果：统计分析；讨论：原核生物可存活与代谢活跃组分；结论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12782940) · `src:av-cassandra-greenland-cell-activity` · 2026-11-09
 
@@ -1738,7 +1738,7 @@ Benavides, M., Coët, A., Sebastián, M., Vogts, A., Furbo Reeder, C., Cerdán-G
 
 其他北极 GEOTRACES 航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Particle sampling. 摘要；方法：颗粒采样。
+Evidence / 证据：full_text_extracts; Results and discussion: particle-associated diazotrophs; Arctic particle communities were nearly entirely non-cyanobacterial. 结果与讨论：颗粒相关固氮生物；北极颗粒群落几乎全为非蓝藻固氮生物。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13478305) · `src:av-barents-particle-diazotroph-rates` · 2026-11-09
 
@@ -1778,7 +1778,7 @@ Point Barrow 冰、水为 2023 年 5 月 12–15 日；其他日期需查完整�
 
 其他北极沿岸调查，非跨洋航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: sea ice and seawater around Pt. Barrow. 摘要；方法：Point Barrow 冰、水采样。
+Evidence / 证据：full_text_extracts; Discussion: Potential Source of Diazotrophs in Sea Ice and Seawater; extensive ASV overlap and likely resuspension. 讨论：海冰与海水中固氮生物的潜在来源；广泛的 ASV 重叠与可能的再悬浮。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13238701) · `src:av-pacific-arctic-sediment-ice-diazotrophs` · 2026-11-09
 
@@ -1858,7 +1858,7 @@ von Friesen, L. W., Löscher, C. R., Bertilsson, S., Farnelid, H., Snoeijs‐Lei
 
 其他北极航次；潜力实验。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Study regions and sampling. 摘要；方法：研究区与采样。
+Evidence / 证据：full_text_extracts; Discussion: Potential Nitrogen Fixation Rates in Deep-Sea Arctic Sediment. 讨论：北极深海沉积物中的潜在固氮速率。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12410090) · `src:av-sas-bathypelagic-nitrogen-potential` · 2026-11-09
 
@@ -1898,7 +1898,7 @@ von Friesen, L. W., Farnelid, H., von Appen, W.-J., Benavides, M., Grosso, O., L
 
 其他两次北极航次，非三亚重复航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Study regions; Results: separate cruise analyses. 摘要；方法：研究区；结果：两航次分别分析。
+Evidence / 证据：full_text_extracts; Results: Presence and activity of diazotrophs; Discussion: nitrogen fixation beneath sea ice. 结果：固氮生物的存在与活性；讨论：海冰下的固氮作用。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12537486) · `src:av-sas-atwaice-nitrogen-fixation` · 2026-11-09
 
@@ -1938,7 +1938,7 @@ ArcticNet1502／GEOTRACES GN02，2015 年 7 月 10 日至 8 月 20 日。
 
 有记录的加拿大 GEOTRACES 航次，非三亚。
 
-Evidence / 证据：full_text_extracts; Cruise samples and environmental data; Abstract; Conclusions. Publisher history supplies first-online date. 航次样品与环境数据；摘要；结论。首次在线日期采用出版社历史。
+Evidence / 证据：full_text_extracts; Results: Diazotroph biogeography within the CAG; Conclusions: Labrador Sea versus Baffin Bay separation; Discussion: UCYN-A. 结果：加拿大北极门户内的固氮生物地理；结论：拉布拉多海与巴芬湾的分隔；讨论：UCYN-A。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10656255) · `src:av-geotraces-gn02-diazotrophs` · 2026-11-16
 
@@ -1978,7 +1978,7 @@ CHINARE-13，2023 年 7 月 24 日至 9 月 15 日。
 
 明确的 CHINARE-13 航线，非 2025 年三亚航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Study site; Dissolved organic components associated with primary productivity in the MIZ. 摘要；研究区；边缘冰区初级生产相关溶解有机组分。
+Evidence / 证据：full_text_extracts; Results and discussion: Sources of summertime GEM rebound; Dissolved organic components associated with primary productivity in the MIZ. 结果与讨论：夏季气态单质汞回升的来源；边缘冰区与初级生产力相关的溶解有机组分。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12222476) · `src:av-chinare13-mercury-rebound` · 2026-11-16
 
@@ -2018,7 +2018,7 @@ Wu, M., Hu, Y., Le, C., Lin, F., Gu, T., Deng, P., Jiang, Z.-P., Wang, K., Chen,
 
 多航次综合；193 份航次记录不是 193 篇新增精选论文，也非三亚航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Data sources and processing. 摘要；方法：数据来源与处理。
+Evidence / 证据：full_text_extracts; Results and Discussion: Trends in the biological pump; Physical–biological coupling driving shifts in the biological pump. 结果与讨论：生物泵趋势；驱动生物泵转变的物理—生物耦合。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12644881) · `src:av-arctic-biological-pump-regimes` · 2026-11-09
 
@@ -2058,7 +2058,7 @@ Wang, Y., Feng, Z., Lin, P., Song, H., Zhang, J., Wu, H., Jin, H., Chen, J., Qi,
 
 历史多航次综合，非直接三亚采样。
 
-Evidence / 证据：full_text_extracts; Abstract; Data availability: multi-cruise sources, including CHINARE/Mirai/Araon. 摘要；数据可用性：含 CHINARE、Mirai、Araon 等多航次来源。
+Evidence / 证据：full_text_extracts; Discussion: mixed-layer shoaling reversed after 2007 toward deepening with longer open water and stronger wind mixing. 讨论：2007 年后混合层由变浅转为加深，与更长开阔水域和更强风混合有关。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11607310) · `src:av-pacific-arctic-wind-mixing` · 2026-11-09
 
@@ -2098,7 +2098,7 @@ Nishino, S., Jung, J., Cho, K.-H., Williams, W. J., Fujiwara, A., Murata, A., It
 
 其他北极协同航次。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Ship-based sampling campaign in 2020. 摘要；方法：2020 年船舶采样计划。
+Evidence / 证据：full_text_extracts; Results: Changes in PW and AW circulation; Discussion: low-oxygen, acidified water and the proposed frontal pathway. 结果：太平洋水与大西洋水环流变化；讨论：低氧酸化水体与所提出的锋面路径。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10622542) · `src:av-sas-atlantic-pacific-biogeochemistry` · 2026-11-09
 
@@ -2178,7 +2178,7 @@ Porticoccus arcticus 编码丙酮羧化与蛋白视紫红质，在贫营养表�
 
 其他北极多航次计划。
 
-Evidence / 证据：full_text_extracts; Abstract; Results: acetone growth and gene expression; Joint Ocean Ice Study sample collection paragraph. 摘要；结果：丙酮支持生长及基因表达；Joint Ocean Ice Study 采样段落。
+Evidence / 证据：full_text_extracts; Results: Diversity and expression of acetone carboxylase; Phylogenetic identity and comparative genomics; Discussion. 结果：丙酮羧化酶的多样性与表达；系统发育身份与比较基因组；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC13714315) · `src:av-canada-basin-acetone-carboxylation` · 2026-11-09
 
@@ -2218,7 +2218,7 @@ Sun, J., Zhou, H., Cheng, H., Chen, Z., & Wang, Y. (2025). Archaea show differen
 
 长距离断面，航次身份未确定，不从作者单位推断。
 
-Evidence / 证据：full_text_extracts; Sediment sampling; Microbial distance–decay relationship; Data availability. 沉积物采样；距离衰减关系；数据可用性。
+Evidence / 证据：full_text_extracts; Results: Microbial distance–decay relationship; Discussion: archaeal communities show a faster distance-decay rate. 结果：微生物距离衰减关系；讨论：古菌群落的距离衰减更快。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12042116) · `src:av-bering-arctic-three-domain-biogeography` · 2026-11-16
 
@@ -2244,9 +2244,9 @@ Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025
 
 分级过滤海水获得八份宏基因组，比较不同海流、水深和年份的细菌、真核 MAG。
 
-**Finding / 发现**: Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential.
+**Finding / 发现**: A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation.
 
-多数分类、功能信号共享，局部相关基因占较小部分；基因组具有胁迫响应及烃、甲烷相关潜力。
+共鉴定出 1291 个 COG 蛋白，其中略多于 80% 在两侧和两个年份之间共享。MAG 携带耐寒、渗透调节、甲烷氧化和潜在烃降解基因。
 
 **Citation limits / 引用边界**: Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations.
 
@@ -2260,7 +2260,7 @@ Freyria, N. J., de Oliveira, T. C., Meng, A., Pelletier, E., & Lovejoy, C. (2025
 
 其他北极航次计划。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Field sampling; Results: Environmental setting. 摘要；方法：现场采样；结果：环境背景。
+Evidence / 证据：full_text_extracts; Results: 1291 COG proteins, just over 80% shared between sides and years (Fig. 4, Table S7); MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation (Fig. 7, Table S12). 结果：1291 个 COG 蛋白中略多于 80% 在两侧和年份之间共享（图 4，表 S7）；MAG 携带耐寒、渗透调节、甲烷氧化和潜在烃降解基因（图 7，表 S12）。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC11847657) · `src:av-north-water-shotgun-flexibility` · 2026-11-09
 
@@ -2300,7 +2300,7 @@ Pan, Y., Tao, Y., Yang, X., Du, S., Ding, H., Li, J., Jia, H., & Chen, H. (2025)
 
 其他中国北极航次，非探索三号。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Study area and sample collection. 摘要；方法：研究区与样品采集。
+Evidence / 证据：full_text_extracts; Results: Microbial community assembly mechanisms; Discussion: homogeneous selection in the Arctic Ocean. 结果：微生物群落组装机制；讨论：北冰洋中的同质选择。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12211067) · `src:av-chinare9-japan-arctic-transect` · 2026-11-09
 
@@ -2340,7 +2340,7 @@ Louis S. St-Laurent 号 2004–2012 年采样，2024 年发表。
 
 其他北极重复航次；历史观测。
 
-Evidence / 证据：full_text_extracts; Abstract; Acknowledgements: BGEP and Louis S. St-Laurent sampling. 摘要；致谢：BGEP 和 Louis S. St-Laurent 号采样。
+Evidence / 证据：full_text_extracts; Main text: richness decline and community turnover differed among surface, upper Atlantic and Pacific water layers, Figure 2. 正文：丰富度下降与群落更替在表层、上层大西洋水与太平洋水层之间不同，图 2。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10809757) · `src:av-canada-basin-nine-year-microbiome` · 2026-11-09
 
@@ -2382,7 +2382,7 @@ Xie, C., Ouyang, H., Zheng, H., Wang, M., Gu, J., Wang, Z., Tang, Y., & Xiao, L.
 
 其他中国北极航次；沉积物背景。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. 摘要；方法：样品采集。
+Evidence / 证据：full_text_extracts; Discussion and Conclusion: shelf and deep-sea assemblages differed; Results: potential interactions and keystone classes. 讨论与结论：陆架与深海群落不同；结果：潜在相互作用与关键类群。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10803617) · `src:av-chinare7-bering-chukchi-sediments` · 2026-11-09
 
@@ -2462,7 +2462,7 @@ TTR-19 航次，2020 年夏季。
 
 具名俄罗斯科考航次，不归属三亚。
 
-Evidence / 证据：full_text_extracts; Abstract; 2.1–2.2 Study area and sample collection; 3.1 Sampling-site characteristics. 摘要；2.1–2.2 研究区与采样；3.1 站位特征。
+Evidence / 证据：full_text_extracts; Results 3.2: comparison of microbial communities among sample types; Discussion of sediment thickness and redox. 结果 3.2：不同样品类型微生物群落的比较；讨论沉积物厚度与氧化还原。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10892650) · `src:av-barents-ttr19-benthic-baseline` · 2026-11-16
 
@@ -2502,7 +2502,7 @@ Liu, Q., Li, Y., Wang, H., Yang, G., Kan, J., Yang, M., Yu, X., Guo, C., Wang, M
 
 其他北极断面；航次待核实。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection. 摘要；方法：样品采集。
+Evidence / 证据：full_text_extracts; Discussion: salinity-linked community differences; low-abundance taxa influenced network stability more than abundant taxa. 讨论：与盐度相关的群落差异；低丰度类群对网络稳定性的影响大于高丰度类群。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10100684) · `src:av-lena-laptev-salinity-networks` · 2026-11-09
 
@@ -2542,7 +2542,7 @@ Namsaraev, Z., Kozlova, A., Tuzov, F., Krylova, A., Izotova, A., Makarov, I., Be
 
 两个有记录的俄罗斯航次，不是单次同步三亚断面。
 
-Evidence / 证据：full_text_extracts; Abstract; 2 Materials and Methods; 5 Conclusions. 摘要；2 材料与方法；5 结论。
+Evidence / 证据：full_text_extracts; Results 3.2.2: geography explained more than 30% of community differences; Discussion. 结果 3.2.2：地理位置解释了超过 30% 的群落差异；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC10604488) · `src:av-barents-plankton-community-types` · 2026-11-16
 
@@ -2622,7 +2622,7 @@ Wang, C., Yang, M., He, Y., Xu, Z., Zhao, Y., Zhang, W., & Xiao, T. (2022). Hydr
 
 两次其他中国北极航次，船舶不同。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Study area and sample collection. 摘要；方法：研究区与样品采集。
+Evidence / 证据：full_text_extracts; Conclusion: warmer and saltier 2019 waters had altered ciliate composition and more Pacific-origin tintinnids. 结论：2019 年更暖更咸的水体中纤毛虫组成改变，太平洋来源砂壳虫更多。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC9221986) · `src:av-chinare-ciliate-water-masses` · 2026-11-09
 
@@ -2712,7 +2712,7 @@ Morganti, T. M., Slaby, B. M., de Kluijver, A., Busch, K., Hentschel, U., Middel
 
 其他中央北极航次；古冷泉背景。
 
-Evidence / 证据：full_text_extracts; Abstract; Methods: Sample collection; Discussion: sponges associated with fossil seep detritus. 摘要；方法：样品采集；讨论：海绵与古冷泉碎屑的联系。
+Evidence / 证据：full_text_extracts; Discussion: Sponges associated with fossil seep detritus; The role of fossil detrital matter in the nutrition of the sponge community. 讨论：与化石冷泉碎屑相关的海绵；化石碎屑在海绵群落营养中的作用。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC8826442) · `src:gcs-av-langseth-fossil-seep-sponges` · 2026-11-09
 
@@ -2754,7 +2754,7 @@ G.O. Sars 号第 248 航次／GS23，2023 年 6 月 6–18 日。
 
 有文献记录的特罗姆瑟至斯瓦尔巴航次，非三亚航次。
 
-Evidence / 证据：full_text_extracts; Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes. 研究区与采样；孔隙水地球化学；MAG 基因组成。
+Evidence / 证据：full_text_extracts; Discussion: Metabolic versatility of functional guilds; Hydrocarbon degradation and cross-feeding among versatile acetogens; Conclusion. 讨论：功能类群的代谢多能性；多能乙酸菌之间的烃降解与交叉喂养；结论。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC12869995) · `src:gcs-av-barents-minor-seepage-functions` · 2026-11-16
 
@@ -2898,9 +2898,9 @@ Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
 
 结合十四次摄像调查、海底影像、多波束及沉积物柱样，将生境分布与甲烷指标联系起来。
 
-**Finding / 发现**: Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.
+**Finding / 发现**: Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites.
 
-间歇性微生物席及相关滤泡虫类纤毛虫出现在较弱甲烷渗漏区；调查的浅水站未发现冷泉特有化能合成大型动物。
+微生物席与居虫类纤毛虫出现在微弱或不活跃的甲烷渗漏处；火山口与非火山口站均未观察到贻贝、蛤和管虫等已知化能合成动物。
 
 **Citation limits / 引用边界**: Images do not identify mat metabolism, and absence of observed specialist fauna is limited to the surveyed sites and times, not all Arctic seeps.
 
@@ -2914,7 +2914,7 @@ Helmer Hanssen 号 CAGE17-2 航次（2017），与 2015 年观测比较。
 
 其他北极科考航次。
 
-Evidence / 证据：publisher_abstract; Publisher Abstract and Highlights: CAGE17-2 survey design and fauna/mat observations. 出版方摘要与要点：CAGE17-2 设计、动物及微生物席观测。
+Evidence / 证据：publisher_abstract; Results: microbial mats with folliculinid characteristics; weak or inactive methane seepage in the depressions; known chemosynthetic fauna were not observed. 结果：具有居虫类特征的微生物席；洼地中甲烷渗漏微弱或不活跃；未观察到已知化能合成动物。
 
 [Inspected source / 核查来源](https://www.sciencedirect.com/science/article/abs/pii/S0967063723001954) · `src:gcs-av-storbanken-transient-seep` · 2026-11-09
 
@@ -3034,7 +3034,7 @@ Begmatov, S., Savvichev, A. S., Kadnikov, V. V., Beletsky, A. V., Rusanov, I. I.
 
 其他北极科考航次。
 
-Evidence / 证据：full_text_extracts; Abstract; sections 2.1 and 3.1: station design and seep identification. 摘要；2.1、3.1 节：站位设计及冷泉识别。
+Evidence / 证据：full_text_extracts; Results 3.1 and Discussion 4.1: sampling-site processes and the methane cycle. 结果 3.1 与讨论 4.1：采样站过程与甲烷循环。
 
 [Inspected source / 核查来源](https://europepmc.org/articles/PMC8625253) · `src:gcs-av-barents-methane-sulfur-nitrogen` · 2026-11-09
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:06:02.582136+00:00",
+  "generated_at": "2026-12-25T16:54:21.112727+00:00",
   "policy": "Records aging out of the rolling window retain source and review joins; no scientific claim is removed by discovery",
   "candidates": [
     {
@@ -445,6 +445,101 @@
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
+      "id": "global-seep-candidate:10-1038-ismej-2014-51",
+      "doi": "10.1038/ismej.2014.51",
+      "title": "Diverse sulfate-reducing bacteria of the Desulfosarcina/Desulfococcus clade are the key alkane degraders at marine seeps",
+      "publication_date": "2014-04-10",
+      "year": 2014,
+      "authors": [
+        "Sara Kleindienst",
+        "Florian-Alexander Herbst",
+        "Marion Stagars",
+        "Frederick von Netzer",
+        "Martin von Bergen",
+        "Jana Seifert",
+        "Jörg Peplies",
+        "Rudolf Amann",
+        "Florin Musat",
+        "Tillmann Lueders",
+        "Katrin Knittel"
+      ],
+      "journal": "The ISME Journal",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/ismej.2014.51",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "carbon",
+        "cultivation",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "mediterranean"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1038-ismej-2015-145",
+      "doi": "10.1038/ismej.2015.145",
+      "title": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+      "publication_date": "2015-09-22",
+      "year": 2015,
+      "authors": [
+        "Anne E Dekas",
+        "Stephanie A Connon",
+        "Grayson L Chadwick",
+        "Elizabeth Trembath-Reichert",
+        "Victoria J Orphan"
+      ],
+      "journal": "The ISME Journal",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/ismej.2015.145",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "nitrogen",
+        "phosphorus",
+        "cultivation",
+        "methods"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC4817681",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1038-nature05227",
       "doi": "10.1038/nature05227",
       "title": "Novel microbial communities of the Haakon Mosby mud volcano and their role as a methane sink",
@@ -489,6 +584,55 @@
       "first_discovered_at": "2026-11-04T16:42:44.779167+00:00",
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1038-ncomms12274",
+      "doi": "10.1038/ncomms12274",
+      "title": "Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures",
+      "publication_date": "2016-07-22",
+      "year": 2016,
+      "authors": [
+        "S. J. Loyd",
+        "J. Sample",
+        "R. E. Tripati",
+        "W. F. Defliese",
+        "K. Brooks",
+        "M. Hovland",
+        "M. Torres",
+        "J. Marlow",
+        "L. G. Hancock",
+        "R. Martin",
+        "T. Lyons",
+        "A. E. Tripati"
+      ],
+      "journal": "Nature Communications",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/ncomms12274",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "carbonate"
+      ],
+      "topics": [
+        "methane",
+        "phosphorus",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC4961868",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
@@ -860,6 +1004,90 @@
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
+      "id": "global-seep-candidate:10-1073-pnas-0800885105",
+      "doi": "10.1073/pnas.0800885105",
+      "title": "Ocean methane hydrates as a slow tipping point in the global carbon cycle",
+      "publication_date": "2009-12-08",
+      "year": 2009,
+      "authors": [
+        "David Archer",
+        "Bruce Buffett",
+        "Victor Brovkin"
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1073/pnas.0800885105",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "water-column",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "arctic-seeps",
+        "antarctic-seeps",
+        "global-comparison"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1073-pnas-1412269111",
+      "doi": "10.1073/pnas.1412269111",
+      "title": "Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps",
+      "publication_date": "2014-09-22",
+      "year": 2014,
+      "authors": [
+        "Orit Sivan",
+        "Gilad Antler",
+        "Alexandra V. Turchyn",
+        "Jeffrey J. Marlow",
+        "Victoria J. Orphan"
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1073/pnas.1412269111",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "phosphorus",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1073-pnas-1421865112",
       "doi": "10.1073/pnas.1421865112",
       "title": "Global dispersion and local diversification of the methane seep microbiome",
@@ -1048,6 +1276,50 @@
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {
+      "id": "global-seep-candidate:10-1128-aem-67-11-5143-5153-2001",
+      "doi": "10.1128/aem.67.11.5143-5153.2001",
+      "title": "Bacteria and Archaea Physically Associated with Gulf of Mexico Gas Hydrates",
+      "publication_date": "2001-11",
+      "year": 2001,
+      "authors": [
+        "Brian D. Lanoil",
+        "Roger Sassen",
+        "Myron T. La Duc",
+        "Stephen T. Sweet",
+        "Kenneth H. Nealson"
+      ],
+      "journal": "Applied and Environmental Microbiology",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1128/aem.67.11.5143-5153.2001",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "water-column",
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "phosphorus",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "gulf-mexico"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
       "id": "global-seep-candidate:10-1128-aem-67-4-1922-1934-2001",
       "doi": "10.1128/aem.67.4.1922-1934.2001",
       "title": "Comparative Analysis of Methane-Oxidizing Archaea and Sulfate-Reducing Bacteria in Anoxic Marine Sediments",
@@ -1178,6 +1450,52 @@
       "first_discovered_at": "2026-11-04T16:42:44.779167+00:00",
       "last_seen_at": "2026-11-04T16:42:44.779167+00:00",
       "archived_at": "2026-11-04T16:42:44.779167+00:00",
+      "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
+    },
+    {
+      "id": "global-seep-candidate:10-1128-mbio-01348-15",
+      "doi": "10.1128/mbio.01348-15",
+      "title": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+      "publication_date": "2015-12-31",
+      "year": 2015,
+      "authors": [
+        "David H. Case",
+        "Alexis L. Pasulka",
+        "Jeffrey J. Marlow",
+        "Benjamin M. Grupe",
+        "Lisa A. Levin",
+        "Victoria J. Orphan"
+      ],
+      "journal": "mBio",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1128/mbio.01348-15",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "bottom-water",
+        "sediment",
+        "carbonate"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "sulfur",
+        "geochemistry",
+        "methods"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC4701829",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "archived_at": "2026-12-25T16:54:21.112727+00:00",
       "archive_reason": "Explicit supplementary DOI outside the rolling discovery window; retained for historical or mechanistic citation."
     },
     {

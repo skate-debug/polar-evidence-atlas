@@ -30848,6 +30848,472 @@
       "URL": "https://doi.org/10.1038/ismej.2013.18",
       "relation": {}
     },
+    "10.1038/ismej.2014.51": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "10",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                4,
+                10
+              ]
+            ],
+            "date-time": "2014-04-10T00:00:00Z",
+            "timestamp": 1397088000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                4,
+                10
+              ]
+            ],
+            "date-time": "2014-04-10T00:00:00Z",
+            "timestamp": 1397088000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2014,
+                4,
+                10
+              ]
+            ],
+            "date-time": "2014-04-10T00:00:00Z",
+            "timestamp": 1397088000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            10,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1038/ismej.2014.51",
+      "type": "journal-article",
+      "page": "2029-2044",
+      "title": "Diverse sulfate-reducing bacteria of the\n                    <i>Desulfosarcina/Desulfococcus</i>\n                    clade are the key alkane degraders at marine seeps",
+      "volume": "8",
+      "author": [
+        {
+          "given": "Sara",
+          "family": "Kleindienst",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            },
+            {
+              "name": "Current address: Oak Ridge National Laboratory, Oak Ridge, TN, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Florian-Alexander",
+          "family": "Herbst",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Helmholtz Centre for Environmental Research (UFZ), Department of Proteomics , Leipzig,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marion",
+          "family": "Stagars",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Frederick",
+          "family": "von Netzer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Helmholtz Zentrum München—German Research Center for Environmental Health, Institute for Groundwater Ecology , Neuherberg,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Martin",
+          "family": "von Bergen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Helmholtz Centre for Environmental Research (UFZ), Department of Proteomics , Leipzig,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jana",
+          "family": "Seifert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Helmholtz Centre for Environmental Research (UFZ), Department of Proteomics , Leipzig,",
+              "place": [
+                "Germany"
+              ]
+            },
+            {
+              "name": "Current address: University of Hohenheim, Institute of Animal Nutrition, Stuttgart, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jörg",
+          "family": "Peplies",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Ribocon GmbH , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rudolf",
+          "family": "Amann",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Florin",
+          "family": "Musat",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            },
+            {
+              "name": "Current address: Helmholtz Centre for Environmental Research (UFZ), Department of Isotope Biogeochemistry, Permoserstr. 15, Leipzig, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tillmann",
+          "family": "Lueders",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Helmholtz Zentrum München—German Research Center for Environmental Health, Institute for Groundwater Ecology , Neuherberg,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Katrin",
+          "family": "Knittel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Molecular Ecology, Max Planck Institute for Marine Microbiology , Bremen,",
+              "place": [
+                "Germany"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            4,
+            10
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            4,
+            10
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/ismej.2014.51",
+      "relation": {}
+    },
+    "10.1038/ismej.2015.145": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                18
+              ]
+            ],
+            "date-time": "2024-01-18T00:00:00Z",
+            "timestamp": 1705536000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 3040,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                9,
+                22
+              ]
+            ],
+            "date-time": "2015-09-22T00:00:00Z",
+            "timestamp": 1442880000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            3,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1038/ismej.2015.145",
+      "type": "journal-article",
+      "page": "678-692",
+      "title": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+      "volume": "10",
+      "author": [
+        {
+          "given": "Anne E",
+          "family": "Dekas",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stephanie A",
+          "family": "Connon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Grayson L",
+          "family": "Chadwick",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elizabeth",
+          "family": "Trembath-Reichert",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victoria J",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology , Pasadena, CA, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            22
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            22
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/ismej.2015.145",
+      "relation": {}
+    },
     "10.1038/nature05227": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "7113",
@@ -31044,6 +31510,217 @@
       },
       "URL": "https://doi.org/10.1038/nature05227",
       "relation": {}
+    },
+    "10.1038/ncomms12274": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                22
+              ]
+            ],
+            "date-time": "2016-07-22T00:00:00Z",
+            "timestamp": 1469145600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                22
+              ]
+            ],
+            "date-time": "2016-07-22T00:00:00Z",
+            "timestamp": 1469145600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/ncomms12274",
+      "type": "journal-article",
+      "title": "Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures",
+      "volume": "7",
+      "author": [
+        {
+          "given": "S. J.",
+          "family": "Loyd",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "J.",
+          "family": "Sample",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R. E.",
+          "family": "Tripati",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "W. F.",
+          "family": "Defliese",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "K.",
+          "family": "Brooks",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Hovland",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Torres",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "J.",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "L. G.",
+          "family": "Hancock",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R.",
+          "family": "Martin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "T.",
+          "family": "Lyons",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "A. E.",
+          "family": "Tripati",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2016,
+            7,
+            22
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            7,
+            22
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/ncomms12274",
+      "relation": {},
+      "article-number": "12274"
     },
     "10.1038/ncomms15745": {
       "publisher": "Springer Science and Business Media LLC",
@@ -33625,6 +34302,260 @@
         ]
       }
     },
+    "10.1038/s41396-021-01175-7": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                10
+              ]
+            ],
+            "date-time": "2024-01-10T00:00:00Z",
+            "timestamp": 1704844800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 707,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                2
+              ]
+            ],
+            "date-time": "2022-02-02T00:00:00Z",
+            "timestamp": 1643760000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                2
+              ]
+            ],
+            "date-time": "2022-02-02T00:00:00Z",
+            "timestamp": 1643760000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1038/s41396-021-01175-7",
+      "type": "journal-article",
+      "page": "1464-1472",
+      "title": "Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site",
+      "volume": "16",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-2964-7628",
+          "authenticated-orcid": false,
+          "given": "Taiki",
+          "family": "Katayama",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST) , Tsukuba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0977-6115",
+          "authenticated-orcid": false,
+          "given": "Hideyoshi",
+          "family": "Yoshioka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST) , Tsukuba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Masanori",
+          "family": "Kaneko",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST) , Tsukuba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Miki",
+          "family": "Amo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Technology and Research Center, Japan Oil, Gas and Metals National Corporation , Chiba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tetsuya",
+          "family": "Fujii",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Technology and Research Center, Japan Oil, Gas and Metals National Corporation , Chiba,",
+              "place": [
+                "Japan"
+              ]
+            },
+            {
+              "name": "Present address: Oil & Gas Upstream Business Unit, Japan Oil, Gas and Metals National Corporation, Tokyo, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hiroshi A",
+          "family": "Takahashi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute of Earthquake and Volcano Geology, Geological Survey of Japan, AIST , Tsukuba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Satoshi",
+          "family": "Yoshida",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National Institutes for Quantum Science and Technology , Chiba,",
+              "place": [
+                "Japan"
+              ]
+            },
+            {
+              "name": "Present address: Institute for Environmental Sciences, Aomori, Japan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Susumu",
+          "family": "Sakata",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research Institute for Geo-Resources and Environment, Geological Survey of Japan, National Institute of Advanced Industrial Science and Technology (AIST) , Tsukuba,",
+              "place": [
+                "Japan"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            2
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            2
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41396-021-01175-7",
+      "relation": {}
+    },
     "10.1038/s41396-022-01355-z": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "3",
@@ -34139,6 +35070,191 @@
       "relation": {},
       "article-number": "83"
     },
+    "10.1038/s41467-018-03043-z": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                2,
+                12
+              ]
+            ],
+            "date-time": "2018-02-12T00:00:00Z",
+            "timestamp": 1518393600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                2,
+                12
+              ]
+            ],
+            "date-time": "2018-02-12T00:00:00Z",
+            "timestamp": 1518393600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-018-03043-z",
+      "type": "journal-article",
+      "title": "Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation",
+      "volume": "9",
+      "author": [
+        {
+          "given": "Jens",
+          "family": "Karstens",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haflidi",
+          "family": "Haflidason",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lukas W. M.",
+          "family": "Becker",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5055-0180",
+          "authenticated-orcid": false,
+          "given": "Christian",
+          "family": "Berndt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lars",
+          "family": "Rüpke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sverre",
+          "family": "Planke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Volker",
+          "family": "Liebetrau",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mark",
+          "family": "Schmidt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jürgen",
+          "family": "Mienert",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            2,
+            12
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            2,
+            12
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-018-03043-z",
+      "relation": {
+        "correction": [
+          {
+            "id-type": "doi",
+            "id": "10.1038/s41467-018-03587-0",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "article-number": "635"
+    },
     "10.1038/s41467-018-07418-0": {
       "publisher": "Springer Science and Business Media LLC",
       "issue": "1",
@@ -34486,6 +35602,197 @@
         ]
       },
       "article-number": "1816"
+    },
+    "10.1038/s41467-020-17289-z": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                7,
+                29
+              ]
+            ],
+            "date-time": "2020-07-29T00:00:00Z",
+            "timestamp": 1595980800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2020,
+                7,
+                29
+              ]
+            ],
+            "date-time": "2020-07-29T00:00:00Z",
+            "timestamp": 1595980800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "DOI": "10.1038/s41467-020-17289-z",
+      "type": "journal-article",
+      "title": "Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere",
+      "volume": "11",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4796-8177",
+          "authenticated-orcid": false,
+          "given": "Marcelo",
+          "family": "Ketzer",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1107-3128",
+          "authenticated-orcid": false,
+          "given": "Daniel",
+          "family": "Praeg",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5960-4843",
+          "authenticated-orcid": false,
+          "given": "Luiz F.",
+          "family": "Rodrigues",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Adolpho",
+          "family": "Augustin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3226-8047",
+          "authenticated-orcid": false,
+          "given": "Maria A. G.",
+          "family": "Pivel",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3193-9331",
+          "authenticated-orcid": false,
+          "given": "Mahboubeh",
+          "family": "Rahmati-Abkenar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8587-4182",
+          "authenticated-orcid": false,
+          "given": "Dennis J.",
+          "family": "Miller",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8527-3080",
+          "authenticated-orcid": false,
+          "given": "Adriano R.",
+          "family": "Viana",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1684-1870",
+          "authenticated-orcid": false,
+          "given": "José A.",
+          "family": "Cupertino",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            29
+          ]
+        ]
+      },
+      "container-title": "Nature Communications",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            29
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1038/s41467-020-17289-z",
+      "relation": {},
+      "article-number": "3788"
     },
     "10.1038/s41467-020-17860-8": {
       "publisher": "Springer Science and Business Media LLC",
@@ -38478,6 +39785,542 @@
         ]
       },
       "URL": "https://doi.org/10.1038/s41561-019-0515-3",
+      "relation": {}
+    },
+    "10.1038/s41586-025-09317-z": {
+      "publisher": "Springer Science and Business Media LLC",
+      "issue": "8081",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2025-07-30T00:00:00Z",
+            "timestamp": 1753833600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                7,
+                30
+              ]
+            ],
+            "date-time": "2025-07-30T00:00:00Z",
+            "timestamp": 1753833600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            18
+          ]
+        ]
+      },
+      "DOI": "10.1038/s41586-025-09317-z",
+      "type": "journal-article",
+      "page": "679-685",
+      "title": [
+        "Flourishing chemosynthetic life at the greatest depths of hadal trenches"
+      ],
+      "volume": "645",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5823-3128",
+          "authenticated-orcid": false,
+          "given": "Xiaotong",
+          "family": "Peng",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8862-5256",
+          "authenticated-orcid": false,
+          "given": "Mengran",
+          "family": "Du",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey",
+          "family": "Gebruk",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shuangquan",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoming",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7069-893X",
+          "authenticated-orcid": false,
+          "given": "Ronnie N.",
+          "family": "Glud",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peng",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ruoheng",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ashley A.",
+          "family": "Rowden",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gennady M.",
+          "family": "Kamenev",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0165-9988",
+          "authenticated-orcid": false,
+          "given": "Anastassya S.",
+          "family": "Maiorova",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0063-7514",
+          "authenticated-orcid": false,
+          "given": "Dominic",
+          "family": "Papineau",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3130-1079",
+          "authenticated-orcid": false,
+          "given": "Shun",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jinwei",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Helu",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4258-7770",
+          "authenticated-orcid": false,
+          "given": "Yuan",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1397-8396",
+          "authenticated-orcid": false,
+          "given": "Inna L.",
+          "family": "Alalykina",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Igor Yu.",
+          "family": "Dolmatov",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hanyu",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xuegong",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marina V.",
+          "family": "Malyutina",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shamik",
+          "family": "Dasgupta",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3487-9338",
+          "authenticated-orcid": false,
+          "given": "Anastasiia A.",
+          "family": "Saulenko",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Vladimir A.",
+          "family": "Shilov",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shuting",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tongtong",
+          "family": "Xie",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuangao",
+          "family": "Qu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3335-0029",
+          "authenticated-orcid": false,
+          "given": "Xikun",
+          "family": "Song",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haibin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2785-6434",
+          "authenticated-orcid": false,
+          "given": "Weijia",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaoxia",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hongzhou",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wenjing",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5536-7860",
+          "authenticated-orcid": false,
+          "given": "Vladimir V.",
+          "family": "Mordukhovich",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrey V.",
+          "family": "Adrianov",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            30
+          ]
+        ]
+      },
+      "container-title": [
+        "Nature"
+      ],
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            30
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1038/s41586-025-09317-z",
       "relation": {}
     },
     "10.1038/s41596-022-00735-1": {
@@ -43962,6 +45805,217 @@
         ]
       },
       "URL": "https://doi.org/10.1073/pnas.072210299",
+      "relation": {}
+    },
+    "10.1073/pnas.0800885105": {
+      "publisher": "National Academy of Sciences",
+      "issue": "49",
+      "published-print": {
+        "date-parts": [
+          [
+            2009,
+            12,
+            8
+          ]
+        ]
+      },
+      "DOI": "10.1073/pnas.0800885105",
+      "type": "journal-article",
+      "page": "20596-20601",
+      "title": "Ocean methane hydrates as a slow tipping point in the global carbon cycle",
+      "volume": "106",
+      "author": [
+        {
+          "given": "David",
+          "family": "Archer",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of the Geophysical Sciences, University of Chicago, Chicago, IL 60637;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bruce",
+          "family": "Buffett",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of the Earth and Planetary Science, University of California, Berkeley, CA 94720; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victor",
+          "family": "Brovkin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Max Planck Institute for Meteorology, D-20146 Hamburg, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2009,
+            12,
+            8
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the National Academy of Sciences",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            12,
+            8
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1073/pnas.0800885105",
+      "relation": {}
+    },
+    "10.1073/pnas.1412269111": {
+      "publisher": "National Academy of Sciences",
+      "issue": "40",
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            10,
+            7
+          ]
+        ]
+      },
+      "DOI": "10.1073/pnas.1412269111",
+      "type": "journal-article",
+      "title": "Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps",
+      "volume": "111",
+      "author": [
+        {
+          "given": "Orit",
+          "family": "Sivan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Geological and Environmental Sciences, Ben Gurion University of the Negev, Beer-Sheva 84105, Israel;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gilad",
+          "family": "Antler",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Sciences, University of Cambridge, Cambridge CB2 3EQ, United Kingdom; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexandra V.",
+          "family": "Turchyn",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Sciences, University of Cambridge, Cambridge CB2 3EQ, United Kingdom; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeffrey J.",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            9,
+            22
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the National Academy of Sciences",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2014,
+            9,
+            22
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1073/pnas.1412269111",
       "relation": {}
     },
     "10.1073/pnas.1421865112": {
@@ -62124,6 +64178,175 @@
       },
       "article-number": "eaay8562"
     },
+    "10.1126/sciadv.abg9739": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "44",
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            10,
+            29
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.abg9739",
+      "type": "journal-article",
+      "title": "Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens",
+      "volume": "7",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-6860-659X",
+          "authenticated-orcid": true,
+          "given": "Kylie D.",
+          "family": "Allen",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry, Virginia Tech, Blacksburg, VA 24061, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6819-373X",
+          "authenticated-orcid": true,
+          "given": "Gunter",
+          "family": "Wegener",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MARUM, Center for Marine Environmental Sciences, University Bremen, D-28359 Bremen, Germany."
+            },
+            {
+              "name": "Max Planck Institute for Marine Microbiology, D-28359 Bremen, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "suffix": "Jr",
+          "given": "D.",
+          "family": "Matthew Sublett",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Geosciences, Virginia Tech, Blacksburg, VA 24061, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3549-2071",
+          "authenticated-orcid": true,
+          "given": "Robert J.",
+          "family": "Bodnar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Geosciences, Virginia Tech, Blacksburg, VA 24061, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1945-1605",
+          "authenticated-orcid": true,
+          "given": "Xu",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemistry, Virginia Tech, Blacksburg, VA 24061, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1307-9841",
+          "authenticated-orcid": true,
+          "given": "Jenny",
+          "family": "Wendt",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MARUM, Center for Marine Environmental Sciences, University Bremen, D-28359 Bremen, Germany."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9105-7445",
+          "authenticated-orcid": true,
+          "given": "Robert H.",
+          "family": "White",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biochemistry, Virginia Tech, Blacksburg, VA 24061, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Science Advances",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            10,
+            29
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1126/sciadv.abg9739",
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.3410/f.741061563.793591648",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "article-number": "eabg9739"
+    },
     "10.1126/sciadv.add6688": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
       "issue": "4",
@@ -62533,6 +64756,150 @@
       "URL": "http://dx.doi.org/10.1126/sciadv.adl2281",
       "relation": {},
       "article-number": "eadl2281"
+    },
+    "10.1126/sciadv.adq5232": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "25",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            20
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.adq5232",
+      "type": "journal-article",
+      "title": "Identification of key steps in the evolution of anaerobic methanotrophy in\n                    <i>Candidatus</i>\n                    Methanovorans (ANME-3) archaea",
+      "volume": "11",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-1673-8096",
+          "authenticated-orcid": true,
+          "given": "Philip H.",
+          "family": "Woods",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2361-5935",
+          "authenticated-orcid": true,
+          "given": "Daan R.",
+          "family": "Speth",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6912-7865",
+          "authenticated-orcid": true,
+          "given": "Rafael",
+          "family": "Laso-Pérez",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Biogeochemistry and Microbial Ecology Department, Museo Nacional de Ciencias Naturales (MNCN-CSIC), Madrid, Spain."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3322-7108",
+          "authenticated-orcid": true,
+          "given": "Daniel R.",
+          "family": "Utter",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6872-6188",
+          "authenticated-orcid": true,
+          "given": "S. Emil",
+          "family": "Ruff",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Marine Biological Laboratory, Woods Hole, MA 02543, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5374-6178",
+          "authenticated-orcid": true,
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, CA 91125, USA."
+            },
+            {
+              "name": "Division of Biology and Biological Engineering, California Institute of Technology, Pasadena, CA 91125, USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Science Advances",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            20
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1126/sciadv.adq5232",
+      "relation": {},
+      "article-number": "eadq5232"
     },
     "10.1126/sciadv.adw4289": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
@@ -64943,6 +67310,135 @@
       "relation": {},
       "article-number": "e02490-25"
     },
+    "10.1128/aem.67.11.5143-5153.2001": {
+      "publisher": "American Society for Microbiology",
+      "issue": "11",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2001,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2001-11-01T00:00:00Z",
+            "timestamp": 1004572800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2001,
+            11
+          ]
+        ]
+      },
+      "DOI": "10.1128/aem.67.11.5143-5153.2001",
+      "type": "journal-article",
+      "page": "5143-5153",
+      "title": "<i>Bacteria</i>\n            and\n            <i>Archaea</i>\n            Physically Associated with Gulf of Mexico Gas Hydrates",
+      "volume": "67",
+      "author": [
+        {
+          "given": "Brian D.",
+          "family": "Lanoil",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "<!--label omitted: 1-->Geology and Planetary Sciences Division, California Institute of Technology, Pasadena, California 911251;"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Roger",
+          "family": "Sassen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "<!--label omitted: 2-->Geochemical and Environmental Research Group, Texas A&amp;M University, College Station, Texas 778452; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Myron T.",
+          "family": "La Duc",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "<!--label omitted: 3-->NASA Jet Propulsion Laboratory, Pasadena, California 911093"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stephen T.",
+          "family": "Sweet",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "<!--label omitted: 2-->Geochemical and Environmental Research Group, Texas A&amp;M University, College Station, Texas 778452; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kenneth H.",
+          "family": "Nealson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "<!--label omitted: 3-->NASA Jet Propulsion Laboratory, Pasadena, California 911093"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Applied and Environmental Microbiology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2001,
+            11
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/aem.67.11.5143-5153.2001",
+      "relation": {}
+    },
     "10.1128/aem.67.4.1922-1934.2001": {
       "publisher": "American Society for Microbiology",
       "issue": "4",
@@ -66759,6 +69255,169 @@
       "relation": {},
       "article-number": "e00992-24"
     },
+    "10.1128/mbio.01348-15": {
+      "publisher": "American Society for Microbiology",
+      "issue": "6",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                22
+              ]
+            ],
+            "date-time": "2015-12-22T00:00:00Z",
+            "timestamp": 1450742400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2015,
+                12,
+                31
+              ]
+            ],
+            "date-time": "2015-12-31T00:00:00Z",
+            "timestamp": 1451520000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            31
+          ]
+        ]
+      },
+      "DOI": "10.1128/mbio.01348-15",
+      "type": "journal-article",
+      "title": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+      "volume": "6",
+      "author": [
+        {
+          "given": "David H.",
+          "family": "Case",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexis L.",
+          "family": "Pasulka",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeffrey J.",
+          "family": "Marlow",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Benjamin M.",
+          "family": "Grupe",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Marine Biodiversity and Conservation, Scripps Institution of Oceanography, University of California—San Diego, La Jolla, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lisa A.",
+          "family": "Levin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center for Marine Biodiversity and Conservation, Scripps Institution of Oceanography, University of California—San Diego, La Jolla, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Victoria J.",
+          "family": "Orphan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Geological and Planetary Sciences, California Institute of Technology, Pasadena, California, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "mBio",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            12,
+            31
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/mbio.01348-15",
+      "relation": {},
+      "article-number": "e01348-15"
+    },
     "10.1128/mbio.01814-19": {
       "publisher": "American Society for Microbiology",
       "issue": "4",
@@ -67858,9 +70517,7 @@
       },
       "DOI": "10.1128/msystems.00184-16",
       "type": "journal-article",
-      "title": [
-        "Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge"
-      ],
+      "title": "Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge",
       "volume": "2",
       "author": [
         {
@@ -67960,9 +70617,7 @@
           ]
         }
       ],
-      "container-title": [
-        "mSystems"
-      ],
+      "container-title": "mSystems",
       "language": "en",
       "issued": {
         "date-parts": [
@@ -67973,7 +70628,7 @@
           ]
         ]
       },
-      "URL": "https://doi.org/10.1128/msystems.00184-16",
+      "URL": "http://dx.doi.org/10.1128/msystems.00184-16",
       "relation": {},
       "article-number": "e00184-16"
     },

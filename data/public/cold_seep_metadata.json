@@ -24186,6 +24186,474 @@
       "URL": "https://doi.org/10.1021/acs.est.4c12940",
       "relation": {}
     },
+    "10.1021/acs.est.5c13105": {
+      "publisher": "American Chemical Society (ACS)",
+      "issue": "3",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                9
+              ]
+            ],
+            "date-time": "2025-12-09T00:00:00Z",
+            "timestamp": 1765238400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            27
+          ]
+        ]
+      },
+      "DOI": "10.1021/acs.est.5c13105",
+      "type": "journal-article",
+      "page": "2578-2589",
+      "title": "Confocal Raman Microscopy Quantitatively Reveals Subcellular Metabolic Adaptation Mechanisms of Deep-Sea Mussels to Methane Deprivation",
+      "volume": "60",
+      "author": [
+        {
+          "given": "Wanying",
+          "family": "He",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mengna",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Ecology and Environmental Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "National Deep Sea Center",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6567-3295",
+          "authenticated-orcid": true,
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Ecology and Environmental Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaoxiao",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Ecology and Environmental Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Ecology and Environmental Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shichuan",
+          "family": "Xi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lianfu",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yitong",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jintao",
+          "family": "Zhuo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zengfeng",
+          "family": "Du",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhendong",
+          "family": "Luan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "South China Sea Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Guangzhou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4898-5956",
+          "authenticated-orcid": true,
+          "given": "Xin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Center of Deep Sea Research & Key Laboratory of Marine Geology and Environment, Key Laboratory of Ocean Observation and Forecasting",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            9
+          ]
+        ]
+      },
+      "container-title": "Environmental Science &amp; Technology",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            9
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1021/acs.est.5c13105",
+      "relation": {}
+    },
     "10.1021/acs.est.5c18624": {
       "publisher": "American Chemical Society (ACS)",
       "issue": "16",
@@ -25722,6 +26190,407 @@
           ]
         ]
       }
+    },
+    "10.1029/2019gl085643": {
+      "publisher": "American Geophysical Union (AGU)",
+      "issue": "23",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                6
+              ]
+            ],
+            "date-time": "2019-12-06T00:00:00Z",
+            "timestamp": 1575590400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            16
+          ]
+        ]
+      },
+      "DOI": "10.1029/2019gl085643",
+      "type": "journal-article",
+      "page": "13928-13938",
+      "title": "Gas Hydrate Dissociation During Sea‐Level Highstand Inferred From U/Th Dating of Seep Carbonate From the South China Sea",
+      "volume": "46",
+      "author": [
+        {
+          "given": "Fang",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "MNR Key Laboratory of Marine Mineral Resources Guangzhou Marine Geological Survey, Ministry of Natural Resources  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2707-5075",
+          "authenticated-orcid": false,
+          "given": "Xudong",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laboratory for Marine Mineral Resources Qingdao National Laboratory for Marine Science and Technology  Qingdao China"
+            },
+            {
+              "name": "CAS Key Laboratory of Ocean and Marginal Sea Geology, South China Sea Institute of Oceanology Chinese Academy of Sciences  Guangzhou China"
+            },
+            {
+              "name": "Marine Geosciences Unit IFREMER  Plouzané France"
+            },
+            {
+              "name": "College of Earth and Planetary Sciences University of Chinese Academy of Sciences  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Niu",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Ocean and Marginal Sea Geology, South China Sea Institute of Oceanology Chinese Academy of Sciences  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jun",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MNR Key Laboratory of Marine Mineral Resources Guangzhou Marine Geological Survey, Ministry of Natural Resources  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Germain",
+          "family": "Bayon",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Marine Geosciences Unit IFREMER  Plouzané France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-8572-0060",
+          "authenticated-orcid": false,
+          "given": "Jörn",
+          "family": "Peckmann",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute for Geology, Center for Earth System Research and Sustainability Universität Hamburg  Hamburg Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yu",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Engineering Research Center of Hadal Science and Technology, College of Marine Sciences Shanghai Ocean University  Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shanggui",
+          "family": "Gong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Engineering Research Center of Hadal Science and Technology, College of Marine Sciences Shanghai Ocean University  Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5305-9458",
+          "authenticated-orcid": false,
+          "given": "Hai",
+          "family": "Cheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Sciences University of Minnesota  Minneapolis MN USA"
+            },
+            {
+              "name": "Institute of Global Environmental Change Xi'an Jiaotong University  Xi'an China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R. Lawrence",
+          "family": "Edwards",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Earth Sciences University of Minnesota  Minneapolis MN USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Youfeng",
+          "family": "Ning",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Global Environmental Change Xi'an Jiaotong University  Xi'an China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Meng",
+          "family": "Jin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Ocean and Marginal Sea Geology, South China Sea Institute of Oceanology Chinese Academy of Sciences  Guangzhou China"
+            },
+            {
+              "name": "College of Earth and Planetary Sciences University of Chinese Academy of Sciences  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Huiwen",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Ocean and Marginal Sea Geology, South China Sea Institute of Oceanology Chinese Academy of Sciences  Guangzhou China"
+            },
+            {
+              "name": "College of Earth and Planetary Sciences University of Chinese Academy of Sciences  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cong",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MNR Key Laboratory of Marine Mineral Resources Guangzhou Marine Geological Survey, Ministry of Natural Resources  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuedong",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Ocean and Marginal Sea Geology, South China Sea Institute of Oceanology Chinese Academy of Sciences  Guangzhou China"
+            },
+            {
+              "name": "College of Earth and Planetary Sciences University of Chinese Academy of Sciences  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hong",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MNR Key Laboratory of Marine Mineral Resources Guangzhou Marine Geological Survey, Ministry of Natural Resources  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yang",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "MNR Key Laboratory of Marine Mineral Resources Guangzhou Marine Geological Survey, Ministry of Natural Resources  Guangzhou China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9519-5311",
+          "authenticated-orcid": false,
+          "given": "Duofu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laboratory for Marine Mineral Resources Qingdao National Laboratory for Marine Science and Technology  Qingdao China"
+            },
+            {
+              "name": "Shanghai Engineering Research Center of Hadal Science and Technology, College of Marine Sciences Shanghai Ocean University  Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7612-8823",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Laboratory for Marine Mineral Resources Qingdao National Laboratory for Marine Science and Technology  Qingdao China"
+            },
+            {
+              "name": "Shanghai Engineering Research Center of Hadal Science and Technology, College of Marine Sciences Shanghai Ocean University  Shanghai China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            6
+          ]
+        ]
+      },
+      "container-title": "Geophysical Research Letters",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            6
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1029/2019gl085643",
+      "relation": {}
     },
     "10.1029/2022jb024668": {
       "issue": "9",
@@ -34333,6 +35202,219 @@
       "relation": {},
       "article-number": "ycaf232"
     },
+    "10.1093/ismejo/wrae048": {
+      "publisher": "Oxford University Press (OUP)",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                3,
+                26
+              ]
+            ],
+            "date-time": "2024-03-26T00:00:00Z",
+            "timestamp": 1711411200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 85,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            8
+          ]
+        ]
+      },
+      "DOI": "10.1093/ismejo/wrae048",
+      "type": "journal-article",
+      "title": "Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration",
+      "volume": "18",
+      "author": [
+        {
+          "given": "Yi-Tao",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Biology, Hong Kong Baptist University , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jack Chi-Ho",
+          "family": "Ip",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Science Unit, Lingnan University , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xing",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Evolution & Marine Biodiversity, Ocean University of China , Qingdao 266003 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhao-Ming",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Deep-sea Science Division , Institute of Deep-sea Science and Engineering, , Sanya 572000 , China"
+            },
+            {
+              "name": "Chinese Academy of Sciences , Institute of Deep-sea Science and Engineering, , Sanya 572000 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maeva",
+          "family": "Perez",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology, Hong Kong Baptist University , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ting",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) , Guangzhou 511458 , China"
+            },
+            {
+              "name": "Department of Ocean Science, The Hong Kong University of Science and Technology , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Evolution & Marine Biodiversity, Ocean University of China , Qingdao 266003 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) , Guangzhou 511458 , China"
+            },
+            {
+              "name": "Department of Ocean Science, The Hong Kong University of Science and Technology , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian-Wen",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biology, Hong Kong Baptist University , Hong Kong SAR, 999077 , China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            26
+          ]
+        ]
+      },
+      "container-title": "The ISME Journal",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            1
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1093/ismejo/wrae048",
+      "relation": {},
+      "article-number": "wrae048"
+    },
     "10.1093/molbev/msag262": {
       "publisher": "Oxford University Press (OUP)",
       "issue": "11",
@@ -39492,6 +40574,311 @@
       "relation": {},
       "article-number": "eadn0155"
     },
+    "10.1126/sciadv.adn3053": {
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "issue": "30",
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            26
+          ]
+        ]
+      },
+      "DOI": "10.1126/sciadv.adn3053",
+      "type": "journal-article",
+      "title": "Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm",
+      "volume": "10",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9435-5501",
+          "authenticated-orcid": true,
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao Marine Science and Technology Center, Laoshan Laboratory, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2052-5261",
+          "authenticated-orcid": true,
+          "given": "Hongxiu",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Life Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Buhan",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Life Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5501-1063",
+          "authenticated-orcid": true,
+          "given": "Yi",
+          "family": "Lan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Nansha, Guangzhou, China."
+            },
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4485-8407",
+          "authenticated-orcid": true,
+          "given": "Cheuk Wang",
+          "family": "Fung",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Life Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7269-8004",
+          "authenticated-orcid": true,
+          "given": "Huan",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6603-6351",
+          "authenticated-orcid": true,
+          "given": "Guoyong",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Nansha, Guangzhou, China."
+            },
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-5696-737X",
+          "authenticated-orcid": true,
+          "given": "Chao",
+          "family": "Lian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1643-5407",
+          "authenticated-orcid": true,
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6567-3295",
+          "authenticated-orcid": true,
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3531-4830",
+          "authenticated-orcid": true,
+          "given": "Angela Ruohao",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Life Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            },
+            {
+              "name": "Department of Chemical and Biological Engineering, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1890-0587",
+          "authenticated-orcid": true,
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Oceanology, Chinese Academy of Science, Qingdao, China."
+            },
+            {
+              "name": "South China Sea Institute of Oceanology, Chinese Academy of Science, Guanzhou, China."
+            },
+            {
+              "name": "University of Chinese Academy of Science, Beijing, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4074-9078",
+          "authenticated-orcid": true,
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Division of Life Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            },
+            {
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou), Nansha, Guangzhou, China."
+            },
+            {
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology, Hong Kong SAR, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": "Science Advances",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            26
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1126/sciadv.adn3053",
+      "relation": {},
+      "article-number": "eadn3053"
+    },
     "10.1126/sciadv.aed8728": {
       "publisher": "American Association for the Advancement of Science (AAAS)",
       "issue": "40",
@@ -40867,6 +42254,210 @@
       "URL": "http://dx.doi.org/10.1128/mbio.00117-23",
       "relation": {},
       "article-number": "e00117-23"
+    },
+    "10.1128/mbio.00143-22": {
+      "publisher": "American Society for Microbiology",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                8,
+                30
+              ]
+            ],
+            "date-time": "2022-08-30T00:00:00Z",
+            "timestamp": 1661817600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                8,
+                30
+              ]
+            ],
+            "date-time": "2022-08-30T00:00:00Z",
+            "timestamp": 1661817600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://journals.asm.org/non-commercial-tdm-license"
+        }
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            30
+          ]
+        ]
+      },
+      "DOI": "10.1128/mbio.00143-22",
+      "type": "journal-article",
+      "title": "Deep-Sea\n            <i>In Situ</i>\n            Insights into the Formation of Zero-Valent Sulfur Driven by a Bacterial Thiosulfate Oxidation Pathway",
+      "volume": "13",
+      "author": [
+        {
+          "given": "Ruining",
+          "family": "Cai",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Experimental Marine Biology &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "College of Earth Science, University of Chinese Academy of Sciences, Beijing, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Wanying",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "College of Earth Science, University of Chinese Academy of Sciences, Beijing, China"
+            },
+            {
+              "name": "CAS Key Laboratory of Marine Geology and Environment &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Rui",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Experimental Marine Biology &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Experimental Marine Biology &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "College of Earth Science, University of Chinese Academy of Sciences, Beijing, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Marine Geology and Environment &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4802-184X",
+          "authenticated-orcid": true,
+          "given": "Chaomin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CAS Key Laboratory of Experimental Marine Biology &amp; Center of Deep Sea Research, Institute of Oceanology, Chinese Academy of Sciences, Qingdao, China"
+            },
+            {
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao National Laboratory for Marine Science and Technology, Qingdao, China"
+            },
+            {
+              "name": "Center of Ocean Mega-Science, Chinese Academy of Sciences, Qingdao, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": "mBio",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            30
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.1128/mbio.00143-22",
+      "relation": {},
+      "article-number": "e00143-22"
     },
     "10.1128/mbio.00992-24": {
       "publisher": "American Society for Microbiology",
@@ -64266,6 +65857,981 @@
       "issue": "63",
       "language": "en",
       "URL": ""
+    },
+    "10.7554/elife.88294": {
+      "publisher": "eLife Sciences Publications, Ltd",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                5
+              ]
+            ],
+            "date-time": "2024-08-05T00:00:00Z",
+            "timestamp": 1722816000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                5
+              ]
+            ],
+            "date-time": "2024-08-05T00:00:00Z",
+            "timestamp": 1722816000000
+          },
+          "content-version": "am",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                8,
+                5
+              ]
+            ],
+            "date-time": "2024-08-05T00:00:00Z",
+            "timestamp": 1722816000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "DOI": "10.7554/elife.88294",
+      "type": "journal-article",
+      "title": "Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing",
+      "volume": "12",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9435-5501",
+          "authenticated-orcid": true,
+          "given": "Hao",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/041w4c980",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Laboratory for Marine Biology and Biotechnology, Qingdao Marine Science and Technology Center, Laoshan Laboratory",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00y7mag53",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)",
+              "place": [
+                "Guangzhou, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00q4vv597",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology",
+              "place": [
+                "Hong Kong, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "project-administration",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-original-draft",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-review-editing",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "He",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05ar8rn06",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Key Laboratory of Conservation and Application in Biodiversity of South China, School of Life Sciences, Guangzhou University",
+              "place": [
+                "Guangzhou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "software",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "supervision",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-original-draft",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-review-editing",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Huan",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Quanyong",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00xyeez13",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "State Key Laboratory of Primate Biomedical Research, Institute of Primate Translational Medicine, Kunming University of Science and Technology",
+              "place": [
+                "Kunming, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Cao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Jing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/0192yj155",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "South China Sea Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Guangzhou, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1643-5407",
+          "authenticated-orcid": true,
+          "given": "Zhaoshan",
+          "family": "Zhong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6697-0809",
+          "authenticated-orcid": true,
+          "given": "Hao",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Lian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Minxiao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00xyeez13",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "State Key Laboratory of Primate Biomedical Research, Institute of Primate Translational Medicine, Kunming University of Science and Technology",
+              "place": [
+                "Kunming, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "methodology",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "project-administration",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "software",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "supervision",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "validation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "visualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-original-draft",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-review-editing",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4074-9078",
+          "authenticated-orcid": true,
+          "given": "Pei-Yuan",
+          "family": "Qian",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00y7mag53",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)",
+              "place": [
+                "Guangzhou, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/00q4vv597",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Ocean Science, Hong Kong University of Science and Technology",
+              "place": [
+                "Hong Kong, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "funding-acquisition",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "project-administration",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "supervision",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-original-draft",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "writing-review-editing",
+              "vocabulary": "credit"
+            }
+          ]
+        },
+        {
+          "given": "Chaolun",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/034t30j35",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Center of Deep-Sea Research, Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Qingdao, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/0192yj155",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "South China Sea Institute of Oceanology, Chinese Academy of Sciences",
+              "place": [
+                "Guangzhou, China"
+              ]
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05qbk4x57",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "University of Chinese Academy of Sciences",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            },
+            {
+              "role": "conceptualization",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "data-curation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "formal-analysis",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "funding-acquisition",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "investigation",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "project-administration",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "resources",
+              "vocabulary": "credit"
+            },
+            {
+              "role": "supervision",
+              "vocabulary": "credit"
+            }
+          ]
+        }
+      ],
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            8,
+            5
+          ]
+        ]
+      },
+      "container-title": "eLife",
+      "language": "en",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            8,
+            5
+          ]
+        ]
+      },
+      "URL": "http://dx.doi.org/10.7554/elife.88294",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.1101/2023.05.29.542712",
+            "asserted-by": "subject"
+          }
+        ],
+        "is-same-as": [
+          {
+            "id-type": "doi",
+            "id": "10.7554/eLife.88294.4",
+            "asserted-by": "subject"
+          }
+        ],
+        "is-version-of": [
+          {
+            "id-type": "doi",
+            "id": "10.7554/eLife.88294.1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.7554/eLife.88294.2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.7554/eLife.88294.3",
+            "asserted-by": "subject"
+          }
+        ],
+        "is-supplemented-by": [
+          {
+            "id-type": "accession",
+            "id": "PRJNA755857",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "article-number": "RP88294"
     },
     "10.7717/peerj.3565": {
       "publisher": "PeerJ",
