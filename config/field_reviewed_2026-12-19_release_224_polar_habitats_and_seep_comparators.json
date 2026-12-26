@@ -162,8 +162,8 @@
             "11 月至 7 月的 V4 18S 扩增子。"
           ],
           "locator": [
-            "Abstract and Results: seasonal prasinophyte patterns.",
-            "摘要与结果：青绿藻季节格局。"
+            "Bathycoccus and Micromonas: high representation of Bathycoccus reads from November to December.",
+            "Bathycoccus 与 Micromonas：11 月至 12 月 Bathycoccus 读段代表性较高。"
           ]
         },
         {
@@ -180,8 +180,8 @@
             "2007 年 12 月 13 日 10 米水深的鸟枪法宏基因组。"
           ],
           "locator": [
-            "Abstract and Discussion: Bathycoccus and Micromonas.",
-            "摘要与讨论：巴夫藻与微单胞藻。"
+            "Results: metagenomic contigs aligned to 88.8% of Bathycoccus Ban7 and 21.2% of Micromonas RCC299; reads raised Ban7 coverage to 95.4%.",
+            "结果：宏基因组重叠群比对到 Bathycoccus Ban7 的 88.8% 和 Micromonas RCC299 的 21.2%；读段将 Ban7 覆盖度提高到 95.4%。"
           ]
         }
       ]
@@ -526,8 +526,8 @@
             "晶粒边界液态脉中富集离子的能量与碳收支。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Carbon Supply Limits Population Size: at least 1 cell per cm3 can be maintained in acid veins of the colder glacial ice.",
+            "碳供应限制种群大小：较冷冰川冰的酸性液脉中至少可维持每立方厘米 1 个细胞。"
           ]
         },
         {
@@ -544,8 +544,8 @@
             "文中综述的已发表冰芯细胞计数与活力测定。"
           ],
           "locator": [
-            "Abstract and evidence for microbial life in deep Antarctic glacial ice.",
-            "摘要与深层南极冰川冰中微生物生命的证据。"
+            "Evidence for Microbial Life in Deep Antarctic Glacial Ice: microbes reported down to about 3,600 m.",
+            "深层南极冰川冰中微生物生命的证据：微生物报告深度约至 3,600 米。"
           ]
         }
       ]
@@ -713,8 +713,8 @@
             "北极熊血清的宏基因组 DNA 测序。"
           ],
           "locator": [
-            "Abstract and Results.",
-            "摘要与结果。"
+            "Results: serum of 24 polar bears yielded 48 distinct anelloviruses and no other eukaryotic viruses.",
+            "结果：24 头北极熊血清得到 48 个不同的指环病毒，未见其他真核宿主病毒。"
           ]
         },
         {
@@ -731,8 +731,8 @@
             "北极熊细环病毒组的系统发育与关联分析。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: pairwise genetic and temporal distances were positively correlated, Figure 3.",
+            "结果：成对遗传距离与时间距离正相关，图 3。"
           ]
         }
       ]
@@ -1091,8 +1091,8 @@
             "宏基因组读段映射与核苷酸多态性分析。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Discussion: snow phage fragments carried SNPs identical to western Antarctic Peninsula seawater metagenomes 4,710 and 5,338 km away.",
+            "讨论：雪中噬菌体片段携带的单核苷酸多态性与 4,710 和 5,338 公里外的西南极半岛海水宏基因组相同。"
           ]
         },
         {
@@ -1109,8 +1109,8 @@
             "表层雪宏基因组中的噬菌体基因组重建。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: complete circular phage p12D matched a prophage in Ralstonia pickettii 12D at 99.9% identity.",
+            "结果：完整环状噬菌体 p12D 与 Ralstonia pickettii 12D 中的原噬菌体一致性为 99.9%。"
           ]
         }
       ]
@@ -1180,16 +1180,16 @@
           "predicate": "associated_with",
           "evidence": "reported",
           "statement": [
-            "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
-            "115 株北极分离株中的 33 个北极系统型，多数与已描述的南极物种或作者的南极分离株一致性超过 97%。"
+            "Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats.",
+            "海冰分离株中的 33 个北极系统型里，有 13 个与先前从极地海冰及其他极地环境分离的物种的 16S rRNA 一致性超过 97%。7 个一致性低于 97%，被视为新种；其余 13 个与非极地生境相关。"
           ],
           "basis": [
             "16S sequencing of 115 Arctic and 87 Antarctic pack-ice isolates.",
             "115 株北极与 87 株南极浮冰分离株的 16S 测序。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: thirteen of 33 Arctic phylotypes had >97% identity with previously isolated polar sea-ice species; seven were below 97%; the remaining thirteen were related to nonpolar habitats.",
+            "结果：33 个北极系统型中有 13 个与先前分离的极地海冰物种一致性超过 97%；7 个低于 97%；其余 13 个与非极地生境相关。"
           ]
         },
         {
@@ -1198,16 +1198,16 @@
           "predicate": "associated_with",
           "evidence": "reported",
           "statement": [
-            "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles.",
-            "FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌；两极 α-变形菌与噬纤维菌—黄杆菌类群各约 25%。"
+            "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%.",
+            "FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌。北极样品中 α-变形菌与噬纤维菌—黄杆菌类群约 30% 与 25%；南极样品中该类群与 α-变形菌约 32% 与 25%。"
           ],
           "basis": [
             "Fluorescence in situ hybridization of pack-ice samples.",
             "浮冰样品的荧光原位杂交。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results, Community structure: gamma-proteobacteria were about 50% of Arctic and 36% of Antarctic cells; Arctic alpha-proteobacteria and CF were about 30% and 25%, and Antarctic CF and alpha-proteobacteria about 32% and 25%.",
+            "结果：群落结构：γ-变形菌约占北极细胞的 50%、南极细胞的 36%；北极 α-变形菌与噬纤维菌—黄杆菌类群约 30% 与 25%，南极该类群与 α-变形菌约 32% 与 25%。"
           ]
         }
       ]
@@ -1280,8 +1280,8 @@
             "野外席的光学显微镜与 16S 克隆文库。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results: eight morphotypes by microscopy and 15 phylotypes by molecular analysis.",
+            "结果：显微镜识别 8 个形态型，分子分析得到 15 个系统型。"
           ]
         },
         {
@@ -1298,8 +1298,8 @@
             "回收 16S 序列的系统发育定位。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Diversity and endemism: sequences from this study fell into 11 lineages, including 2 novel lineages and 3 exclusively Antarctic lineages.",
+            "多样性与特有性：本研究序列分属 11 个谱系，其中包括 2 个新谱系和 3 个仅见于南极的谱系。"
           ]
         }
       ]
@@ -1373,8 +1373,8 @@
             "在原位温度与卤水盐度下融化冰样后的 CTC 培养。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results and Discussion, Figure 3: CTC-active cells were 0.5 to 4% of the total and were present at −20 °C.",
+            "结果与讨论、图 3：CTC 活性细胞占总细胞的 0.5% 至 4%，并在 −20 °C 出现。"
           ]
         },
         {
@@ -1391,8 +1391,8 @@
             "冬季冰样的粒径分级与显微观察。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results and Discussion: at −20 °C virtually all active cells were particle associated, and the active particle-associated share increased as temperature decreased.",
+            "结果与讨论：在 −20 °C，几乎所有活性细胞都附着于颗粒，且附着颗粒的活性细菌比例随温度降低而升高。"
           ]
         }
       ]
@@ -1469,8 +1469,8 @@
             "逆转录 PCR 确认与纳米孔基因组测序。"
           ],
           "locator": [
-            "Abstract and The Study.",
-            "摘要与研究部分。"
+            "The Study: H5N1 clade 2.3.4.4b confirmed in 5 brown skuas, with >99.9% HA identity.",
+            "研究部分：5 只棕贼鸥确认感染 H5N1 分支 2.3.4.4b，HA 基因一致性超过 99.9%。"
           ]
         },
         {
@@ -2650,8 +2650,8 @@
             "Percoll 分离与粒径过滤后的无沉积物富集。"
           ],
           "locator": [
-            "Abstract.",
-            "摘要。"
+            "Results and Discussion: sediment-free enrichments of ANME-2a/2b and SEEP-SRB partners grew under defined conditions.",
+            "结果与讨论：ANME-2a/2b 及其 SEEP-SRB 伙伴的无沉积物富集培养在限定条件下生长。"
           ]
         },
         {

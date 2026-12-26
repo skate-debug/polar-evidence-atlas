@@ -22740,7 +22740,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep."
+      "In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient."
     ],
     "limitations": [
       "The nitrogen-fixation pathway and the currency metaphor are interpretations of the cyanide gradient, not measured fixation rates. Sensor limits in the abstract are instrument performance, not seep concentrations, and this profile does not cover every supplementary figure."
@@ -25600,7 +25600,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential."
+      "Taxonomic and functional signatures were about 80% similar across the sampled sides, with about 20% of genes associated with local conditions; genomes contained stress-response and hydrocarbon/methane-associated potential."
     ],
     "limitations": [
       "Eight metagenomes cannot establish pan-Arctic resilience or actual methane oxidation, especially from unexpected eukaryotic annotations."
@@ -61970,7 +61970,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf.",
+      "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf.",
       "Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage."
     ],
     "limitations": [
@@ -62050,7 +62050,7 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales.",
+      "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales.",
       "Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales."
     ],
     "limitations": [
@@ -63534,8 +63534,8 @@
       "environmental_drivers": []
     },
     "key_findings": [
-      "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
-      "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles."
+      "Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats.",
+      "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%."
     ],
     "limitations": [
       "Arctic and Antarctic samples come from different years and seasons, and cultivation recovers only a subset of the community."
@@ -66550,7 +66550,7 @@
     },
     "key_findings": [
       "Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3.",
-      "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL."
+      "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL."
     ],
     "limitations": [
       "The antibacterial result is a laboratory assay of purified compounds, not a field measurement of seep chemistry."

@@ -18127,7 +18127,7 @@
     {
       "@id": "claim:scs-haima-sers-cyanide-nitrogen",
       "@type": "pkg:Claim",
-      "schema:text": "The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep.",
+      "schema:text": "In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient.",
       "pkg:subject": {
         "@id": "src:scs-haima-sers-cyanide-nitrogen"
       },
@@ -18807,7 +18807,7 @@
     {
       "@id": "claim:av-north-water-shotgun-flexibility",
       "@type": "pkg:Claim",
-      "schema:text": "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential.",
+      "schema:text": "Taxonomic and functional signatures were about 80% similar across the sampled sides, with about 20% of genes associated with local conditions; genomes contained stress-response and hydrocarbon/methane-associated potential.",
       "pkg:subject": {
         "@id": "src:av-north-water-shotgun-flexibility"
       },
@@ -31591,7 +31591,7 @@
     {
       "@id": "claim:fl-shenhu-metal-driven-aom-geochemistry-modern-smtz-19-to-25-mbsf",
       "@type": "pkg:Claim",
-      "schema:text": "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf.",
+      "schema:text": "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf.",
       "pkg:subject": {
         "@id": "src:fl-shenhu-metal-driven-aom-geochemistry"
       },
@@ -31625,7 +31625,7 @@
     {
       "@id": "claim:fl-site-f-shinkaia-episymbiont-interactions-methylococcales-thiotrichales-dominate-setae",
       "@type": "pkg:Claim",
-      "schema:text": "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales.",
+      "schema:text": "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales.",
       "pkg:subject": {
         "@id": "src:fl-site-f-shinkaia-episymbiont-interactions"
       },
@@ -32339,7 +32339,7 @@
     {
       "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-arctic-phylotypes-match-antarctic-isolates",
       "@type": "pkg:Claim",
-      "schema:text": "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
+      "schema:text": "Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats.",
       "pkg:subject": {
         "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
       },
@@ -32356,7 +32356,7 @@
     {
       "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-fish-gamma-proteobacteria-50-and-36-percent",
       "@type": "pkg:Claim",
-      "schema:text": "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles.",
+      "schema:text": "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%.",
       "pkg:subject": {
         "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
       },
@@ -33886,7 +33886,7 @@
     {
       "@id": "claim:fl-scs-seep-bacillus-heptapeptides-heptapeptides-inhibit-resistant-staphylococcus",
       "@type": "pkg:Claim",
-      "schema:text": "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL.",
+      "schema:text": "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL.",
       "pkg:subject": {
         "@id": "src:fl-scs-seep-bacillus-heptapeptides"
       },

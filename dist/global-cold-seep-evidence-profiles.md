@@ -280,9 +280,9 @@ Sampling time / 采样时间：Published 30 October 2026. The inspected sections
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract; Introduction; Materials and Methods site description; Data availability. Not every figure or the supplement was reviewed.
+Evidence locator / 证据位置：Results: Methane oxidation in a shallow SMTZ, 12–22 cm; Discussion: Two distinct zones of AOM.
 
-摘要；引言；材料与方法中的站位说明；数据可用性。并未审阅全部图件或补充材料。
+结果：浅层硫酸盐—甲烷转换带 12—22 cm 的甲烷氧化；讨论：两个不同的厌氧甲烷氧化带。
 
 [Inspected source / 核查来源](https://www.science.org/doi/10.1126/sciadv.aei5868) · `src:gcs-bothnian-anme-aom-pathways` · Mechanistic precedent / 机制先例
 
@@ -354,9 +354,9 @@ Sampling time / 采样时间：2018 drilling samples; 2026 publication. 2018 年
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract; Methods: Study area and Sample collection and geochemistry.
+Evidence locator / 证据位置：Results and discussion: A fluid path sustains a minimal AOM biofilm community; Conclusions.
 
-摘要；方法：研究区、样品采集与地球化学。
+结果与讨论：流体通道维持最低限度的厌氧甲烷氧化生物膜群落；结论。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42040505) · `src:gcs-cadiz-deep-biofilm` · Regional comparison / 区域比较
 
@@ -916,9 +916,9 @@ Sampling time / 采样时间：Published online 21 September 2026. Sampling date
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract; Supplementary Figure S3 caption habitat legend only. The results body was not extracted.
+Evidence locator / 证据位置：Results and discussion: Ecological differentiation and environmental adaptation of ANME-1 subclades; Conclusion.
 
-摘要；仅补充图 S3 图注中的生境图例。未提取结果正文。
+结果与讨论：ANME-1 亚分支的生态分化与环境适应；结论。
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40793-026-00968-7) · `src:gcs-anme1-diversification-mags` · Mechanistic precedent / 机制先例
 
@@ -952,9 +952,9 @@ Sampling time / 采样时间：Laboratory genome, transcriptomic and heterologou
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: cluster identification.
+Evidence locator / 证据位置：Results 2.1: Genome mining reveals two homologous naphthopyranone PKS clusters, pig1 and pig2.
 
-摘要与结果：基因簇鉴定。
+结果 2.1：基因组挖掘发现两个同源萘并吡喃酮聚酮合酶簇 pig1 与 pig2。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207265/) · `src:fl-cold-seep-fungus-naphthopyranone-dimers` · Mechanistic precedent / 机制先例
 
@@ -1022,9 +1022,9 @@ Sampling time / 采样时间：G.O. Sars cruise 248 / GS23, 6–18 June 2023. G.
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-16.
 
-Evidence locator / 证据位置：Study area and sampling procedures; Pore water geochemistry; Genetic content of metagenome-assembled genomes.
+Evidence locator / 证据位置：Discussion: Metabolic versatility of functional guilds; Hydrocarbon degradation and cross-feeding among versatile acetogens; Conclusion.
 
-研究区与采样；孔隙水地球化学；MAG 基因组成。
+讨论：功能类群的代谢多能性；多能乙酸菌之间的烃降解与交叉喂养；结论。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41648007) · `src:gcs-av-barents-minor-seepage-functions` · Regional comparison / 区域比较
 
@@ -1148,9 +1148,9 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 南海档案所描述的海马部署期间，对氰化物做原位表面增强拉曼测量。
 
-**Finding / 发现**: The SCS profile records the sensor deployment at Haima and the abstract's interpretation of cyanide in nitrogen cycling.
+**Finding / 发现**: In situ Raman measurements at the Haima cold seep detected cyanide above 5.7 μM. The authors interpret this as evidence for an energy-efficient nitrogen-fixation pathway and as a circulating nitrogen currency consumed along the measured gradient.
 
-南海档案记录了海马的传感器部署，以及摘要对氰化物参与氮循环的解释。
+海马冷泉的原位拉曼测量检出高于 5.7 μM 的氰化物。作者将其解释为一条节能固氮途径的证据，并视为沿所测梯度被消耗的循环氮载体。
 
 **Citation limits / 引用边界**: Do not cite this DOI twice. Nitrogen fixation remains an interpretation, and the paper is not an international multi-seep comparison.
 
@@ -1162,9 +1162,9 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Existing SCS claim: abstract and Haima deployment section.
+Evidence locator / 证据位置：Existing SCS claim: Results: Key evidence of nitrogen fixation behavior of cold seep microorganisms; Deep-sea application of the D-SERS sensor, Figure 5.
 
-复用南海论断：摘要与海马部署章节。
+复用南海论断：结果：冷泉微生物固氮行为的关键证据；D-SERS 传感器的深海应用，图 5。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aef5836) · `src:scs-haima-sers-cyanide-nitrogen` · Regional comparison / 区域比较
 
@@ -1520,9 +1520,9 @@ Sampling time / 采样时间：March 2018 sampling; 2026 publication. 2018 年 3
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods: Sampling; Methane oxidation activity; Metagenomics sequencing and taxonomic profiling; Functional annotation.
+Evidence locator / 证据位置：Discussion: Microbial community composition; Prokaryotic abundance and methane oxidation.
 
-方法：采样；甲烷氧化活性；测序与分类分析；功能注释。
+讨论：微生物群落组成；原核生物丰度与甲烷氧化。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42027295) · `src:gcs-kg-mussel-methanotrophy` · Regional comparison / 区域比较
 
@@ -1558,9 +1558,9 @@ Sampling time / 采样时间：2021 ROV collection; 2026 publication. 2021 年 R
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods: Sample collection and Lipid biomarker proxies; Abstract; Correction note states minor changes do not alter scientific content.
+Evidence locator / 证据位置：Discussion: Microbial and geochemical seep architecture; Results: principal component analysis of lipids and porewater.
 
-方法：采样与脂质代用指标；摘要；更正说明指出轻微修改未改变科学内容。
+讨论：微生物与地球化学冷泉结构；结果：脂质与孔隙水的主成分分析。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41847193) · `src:gcs-scotian-seep-architecture` · Regional comparison / 区域比较
 
@@ -2310,9 +2310,9 @@ Jiang, Q., Cao, L., Han, Y., Li, S., Zhao, R., Zhang, X., Ruff, S. E., Zhao, Z.,
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods: Sampling and geochemical measurements; Determination of nitrogen loss rates; Metagenomic data processing.
+Evidence locator / 证据位置：Results and Discussion: Slurry experiments indicate substantial nitrogen loss rates in cold seep sediments; nitrogen-loss gene diversity.
 
-方法：采样与地球化学测量；氮损失速率测定；宏基因组处理。
+结果与讨论：泥浆实验显示冷泉沉积物有较高氮损失速率；氮损失基因多样性。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/39952920) · `src:gcs-global-nitrogen-loss-evidence` · Regional comparison / 区域比较
 
@@ -2416,9 +2416,9 @@ Sampling time / 采样时间：Collections on eight cruises from 2009 to 2017; p
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: abundance, genome and isotope correlation. Methods, Collections: Gulf of Mexico sites and the 400 m seepage cutoff.
+Evidence locator / 证据位置：Results: Occurrence of Thioglobaceae in corals, water, and sediment; Metabolic capabilities of a coral-associated Thioglobaceae.
 
-摘要：丰度、基因组与同位素相关。方法中的 Collections：墨西哥湾站位和 400 m 渗漏界限。
+结果：Thioglobaceae 在珊瑚、水体与沉积物中的出现；珊瑚相关 Thioglobaceae 的代谢能力。
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40168-025-02254-z) · `src:gcs-gom-coral-thioglobaceae` · Regional comparison / 区域比较
 
@@ -2558,9 +2558,9 @@ Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li,
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Existing verified claim: Abstract; Metagenomic and metatranscriptomic data processing.
+Evidence locator / 证据位置：Existing verified claim: Results and Discussion: Heterologous expression and sediment metabolomics confirmed occurrence of quorum sensing in cold seeps.
 
-复用已核查论断：摘要；宏基因组与宏转录组数据处理。
+复用已核查论断：结果与讨论：异源表达与沉积物代谢组证实冷泉中存在群体感应。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41340071) · `src:scs-seep-quorum-sensing` · Regional comparison / 区域比较
 
@@ -2630,9 +2630,9 @@ Sampling time / 采样时间：A modelling study without a new field sampling ca
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: ATP yields.
+Evidence locator / 证据位置：Results: ATP Synthesis; ANME yield 0.234 mol ATP per mol methane and SRB 0.235 mol ATP per mol sulfate; Discussion: about 60% thermodynamic efficiency.
 
-摘要与结果：ATP 产量。
+结果：ATP 合成；ANME 每摩尔甲烷产生 0.234 摩尔 ATP，硫酸盐还原菌每摩尔硫酸盐产生 0.235 摩尔 ATP；讨论：热力学效率约 60%。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12287890/) · `src:fl-sulfate-aom-energy-conservation-model` · Mechanistic precedent / 机制先例
 
@@ -2734,9 +2734,9 @@ Zhang, Z.-F., Jiang, Y., & Mao, J. (2025). Global distribution patterns of dark 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods 2.1 Data Collection; Discussion 4.3 Limitations of the Study; Abstract.
+Evidence locator / 证据位置：Results 3.1: Distribution and abundance of fungal taxa in cold seeps; Discussion 4.1–4.2.
 
-方法 2.1 数据收集；讨论 4.3 研究局限；摘要。
+结果 3.1：冷泉真菌类群的分布与丰度；讨论 4.1—4.2。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41440703) · `src:gcs-global-fungal-biogeography` · Regional comparison / 区域比较
 
@@ -2806,9 +2806,9 @@ Sampling time / 采样时间：Incubation sediments collected in 2009; paper pub
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract; Methods: Sample Collection and Experimental Set-Up.
+Evidence locator / 证据位置：Results: Assimilation of 13C-labelled alkanes by SCA and LCA cells; Discussion: impact of SCA1, SCA2 and LCA2 on sulfate reduction.
 
-摘要；方法：样品采集与实验设置。
+结果：SCA 与 LCA 细胞对 13C 标记烷烃的同化；讨论：SCA1、SCA2 与 LCA2 对硫酸盐还原的影响。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40728192) · `src:gcs-mediterranean-alkane-srb-rates` · Mechanistic precedent / 机制先例
 
@@ -2842,9 +2842,9 @@ Sampling time / 采样时间：Laboratory assays of infrared-light sensing and z
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: infrared sensing.
+Evidence locator / 证据位置：Results: Infrared light promotes the production of ZVS; Discussion: BPHP-15570 sensing.
 
-摘要与结果：红外感应。
+结果：红外光促进零价硫产生；讨论：BPHP-15570 的感知作用。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12172448/) · `src:fl-seep-bacterium-infrared-sulfur` · Mechanistic precedent / 机制先例
 
@@ -3228,9 +3228,9 @@ Sampling time / 采样时间：April 2019 sampling; 2025 publication. 2019 年 4
 
 Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract; Methods 2.2–2.5: sample collection, incubations, porewater and nucleic acids.
+Evidence locator / 证据位置：Results 3.8: Methane diffusive flux; ANME sequences were below 0.1% of community reads at Clam Field.
 
-摘要；方法 2.2–2.5：采样、培养、孔隙水及核酸。
+结果 3.8：甲烷扩散通量；蛤蜊场 ANME 序列低于群落读段的 0.1%。
 
 [Inspected source / 核查来源](https://bg.copernicus.org/articles/22/385/2025/) · `src:gcs-monterey-scarce-anme` · Regional comparison / 区域比较
 
@@ -3932,9 +3932,9 @@ Sampling time / 采样时间：November 2020 sampling. 2020 年 11 月采样。
 
 Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Abstract; Methods 2.1–2.4: site sampling, sediments, methane and oxidation-rate measurements.
+Evidence locator / 证据位置：Discussion 4.3: Segregation and connectivity; Summary and conclusion.
 
-摘要；方法 2.1–2.4：站位采样、沉积物、甲烷及氧化速率测量。
+讨论 4.3：分隔与连通性；总结与结论。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1287226/full) · `src:gcs-svalbard-water-sediment-connectivity` · Regional comparison / 区域比较
 
@@ -4398,9 +4398,9 @@ Han, Y., Zhang, C., Zhao, Z., Peng, Y., Liao, J., Jiang, Q., Liu, Q., Shao, Z., 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods: Collection of metagenomes; Usage Notes; Abstract.
+Evidence locator / 证据位置：Background & Summary: about 147 million genes and 3,164 species-level MAGs.
 
-方法：宏基因组汇集；使用说明；摘要。
+背景与总结：约 1.47 亿个基因与 3,164 个物种水平宏基因组组装基因组。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/37684262) · `src:gcs-global-genome-reference-catalog` · Regional comparison / 区域比较
 
@@ -4682,9 +4682,9 @@ ANME-1 与 ANME-2 具有不同的深度相关分布与基因组组成，符合�
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Methods: Data collection; Abstract and conclusions.
+Evidence locator / 证据位置：Results and Discussion: Genomic potential of ANME archaea in methane metabolism; ANME-1 and ANME-2 strategies.
 
-方法：数据收集；摘要与结论。
+结果与讨论：ANME 古菌甲烷代谢的基因组潜力；ANME-1 与 ANME-2 的策略。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/36927099) · `src:gcs-global-anme-depth-niches` · Regional comparison / 区域比较
 
@@ -5076,9 +5076,9 @@ Sampling time / 采样时间：Core collected on 7 May 2013; enrichments maintai
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract.
+Evidence locator / 证据位置：Results and Discussion: sediment-free enrichments of ANME-2a/2b and SEEP-SRB partners grew under defined conditions.
 
-摘要。
+结果与讨论：ANME-2a/2b 及其 SEEP-SRB 伙伴的无沉积物富集培养在限定条件下生长。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9195934/) · `src:fl-santa-monica-sediment-free-anme-enrichment` · Mechanistic precedent / 机制先例
 
@@ -5256,9 +5256,9 @@ Sampling time / 采样时间：September–October 2016, RV Polarstern PS101. 20
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-09.
 
-Evidence locator / 证据位置：Abstract; Methods: Sample collection; Discussion: sponges associated with fossil seep detritus.
+Evidence locator / 证据位置：Discussion: Sponges associated with fossil seep detritus; The role of fossil detrital matter in the nutrition of the sponge community.
 
-摘要；方法：样品采集；讨论：海绵与古冷泉碎屑的联系。
+讨论：与化石冷泉碎屑相关的海绵；化石碎屑在海绵群落营养中的作用。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35136058) · `src:gcs-av-langseth-fossil-seep-sponges` · Habitat context / 生境背景
 
@@ -5364,9 +5364,9 @@ Dong, X., Zhang, C., Peng, Y., Zhang, H.-X., Shi, L.-D., Wei, G., Hubert, C. R. 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-10-13.
 
-Evidence locator / 证据位置：Existing verified claim: Abstract; Metagenomic datasets for deep-sea cold seep sediments.
+Evidence locator / 证据位置：Existing verified claim: Results and discussion: Cold seeps harbor canonical and novel nitrogenase gene homologues; Diverse diazotrophs from ten different phyla.
 
-复用已核查论断：摘要；深海冷泉沉积物宏基因组数据集。
+复用已核查论断：结果与讨论：冷泉具有典型与新型固氮酶基因同源物；十个门的多样固氮生物。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35985998) · `src:scs-global-seep-diazotroph-genomes` · Regional comparison / 区域比较
 
@@ -5896,9 +5896,9 @@ Sampling time / 采样时间：August 2020, 80th cruise of RV Akademik Mstislav 
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-11-09.
 
-Evidence locator / 证据位置：Abstract; sections 2.1 and 3.1: station design and seep identification.
+Evidence locator / 证据位置：Results 3.1 and Discussion 4.1: sampling-site processes and the methane cycle.
 
-摘要；2.1、3.1 节：站位设计及冷泉识别。
+结果 3.1 与讨论 4.1：采样站过程与甲烷循环。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/34835487) · `src:gcs-av-barents-methane-sulfur-nitrogen` · Regional comparison / 区域比较
 
@@ -8092,9 +8092,9 @@ Sampling time / 采样时间：Explored during the BIG cruise in June 2010; in-s
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: ANME-2c.
+Evidence locator / 证据位置：Diversity and distribution of ANMEs: ANME-2c dominated sulfate-rich shallow sediment and formed aggregates with bacteria.
 
-摘要与结果：ANME-2c。
+ANME 的多样性与分布：ANME-2c 在富硫酸盐浅层沉积物中占优势，并与细菌形成聚集体。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721105/) · `src:fl-sonora-margin-cold-seep-anme` · Regional comparison / 区域比较
 
@@ -8474,9 +8474,9 @@ Sampling time / 采样时间：Samples collected in summer 2001. 2001 年夏季�
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: ANME-1 lipids.
+Evidence locator / 证据位置：Discussion: Distinction between ANME-1 and ANME-2 by biomarkers; ANME-1 mats yielded cyclized tetraether lipids.
 
-摘要与结果：ANME-1 脂质。
+讨论：用生物标志物区分 ANME-1 与 ANME-2；ANME-1 菌席产生环化四醚脂质。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC503748/) · `src:fl-black-sea-anme-lipid-patterns` · Regional comparison / 区域比较
 
@@ -8510,9 +8510,9 @@ Sampling time / 采样时间：Environmental cores and laboratory incubations an
 
 Evidence access / 核查材料：full_text_extracts; reviewed / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: mcrA assignments.
+Evidence locator / 证据位置：Identification of mcrA in MOA: mcrA groups a and b correspond to ANME-1, and groups c and d to ANME-2.
 
-摘要与结果：mcrA 归属。
+甲烷氧化古菌中 mcrA 的鉴定：mcrA 类群 a 与 b 对应 ANME-1，类群 c 与 d 对应 ANME-2。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC194966/) · `src:fl-eel-river-anme-mcra-genes` · Regional comparison / 区域比较
 
@@ -8580,9 +8580,9 @@ Sampling time / 采样时间：Samples were collected on research cruises from 1
 
 Evidence access / 核查材料：publisher_full_text_extracts; reviewed / 核查日期：2026-12-25.
 
-Evidence locator / 证据位置：Abstract and Results: Direct microscopic counts of cells in hydrate, Table 3.
+Evidence locator / 证据位置：Results, Cell counts and Table 3: about 10^6 cells ml−1 in decomposed hydrate and about 10^9 cells g−1 in sediments.
 
-摘要与结果：水合物中细胞的直接显微计数，表 3。
+结果：细胞计数与表 3：分解水合物中约每毫升 10^6 个细胞，沉积物中约每克 10^9 个细胞。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC93283/) · `src:fl-gulf-mexico-hydrate-associated-microbes` · Regional comparison / 区域比较
 

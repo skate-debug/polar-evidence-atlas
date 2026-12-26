@@ -2247,8 +2247,8 @@ Lee, C. K., Barbier, B. A., Bottos, E. M., McDonald, I. R., & Cary, S. C. (2012)
 
 该调查比较的是代表性土壤，并不解析每个谷地内部的季节变化。
 
-- **reported**: Bacterial communities from the four Dry Valleys were structurally and phylogenetically distinct and had significantly different diversity. (Abstract and Results: among-valley comparison.)
-  四个干谷的细菌群落在结构和系统发育上彼此不同，多样性也显著不同。（摘要与结果：谷间比较。）
+- **reported**: Bacterial communities from the four Dry Valleys were structurally and phylogenetically distinct and had significantly different diversity. (Discussion: ARISA revealed four distinct communities with varied diversity.)
+  四个干谷的细菌群落在结构和系统发育上彼此不同，多样性也显著不同。（讨论：ARISA 显示四个群落明显不同，多样性各异。）
 - **reported**: Only 2 of 214 phylotypes were found in all four valleys, which challenges the idea that Dry Valley soils share a few cosmopolitan species. (Results: shared phylotypes.)
   214 个系统型中只有 2 个在四个谷地都出现，这挑战了干谷土壤由少数广布物种组成的看法。（结果：共有系统型。）
 
@@ -2356,8 +2356,8 @@ Mikucki, J. A., & Priscu, J. C. (2007). Bacterial diversity associated with bloo
 
 - **reported**: 74% of clones and isolates from Blood Falls share high 16S rRNA gene sequence homology with phylotypes from marine systems. (Abstract.)
   血瀑布 74% 的克隆与分离株同海洋系统的系统型具有很高的 16S rRNA 基因序列同源性。（摘要。）
-- **reported**: The clone library was dominated by a phylotype with 99% sequence identity to Thiomicrospira arctica, accounting for 46% of the library. (Abstract.)
-  克隆文库由一个与 Thiomicrospira arctica 序列一致性为 99% 的系统型主导，占文库的 46%。（摘要。）
+- **reported**: The clone library was dominated by a phylotype with 99% sequence identity to Thiomicrospira arctica, accounting for 46% of the library. (Results, Table 4 and Figure 4: clone C55 matched Thiomicrospira arctica and accounted for 45.7% of the library.)
+  克隆文库由一个与 Thiomicrospira arctica 序列一致性为 99% 的系统型主导，占文库的 46%。（结果、表 4 与图 4：克隆 C55 与 Thiomicrospira arctica 匹配，占文库 45.7%。）
 
 ### Diversity and Structure of Bacterial Communitiesin Arctic versus Antarctic PackIce
 
@@ -2389,10 +2389,10 @@ Brinkmeyer, R., Knittel, K., Jürgens, J., Weyland, H., Amann, R., & Helmke, E.
 
 北极与南极样品来自不同年份与季节，培养只能回收群落的一部分。
 
-- **reported**: Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates. (Abstract.)
-  115 株北极分离株中的 33 个北极系统型，多数与已描述的南极物种或作者的南极分离株一致性超过 97%。（摘要。）
-- **reported**: FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles. (Abstract.)
-  FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌；两极 α-变形菌与噬纤维菌—黄杆菌类群各约 25%。（摘要。）
+- **reported**: Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats. (Results: thirteen of 33 Arctic phylotypes had >97% identity with previously isolated polar sea-ice species; seven were below 97%; the remaining thirteen were related to nonpolar habitats.)
+  海冰分离株中的 33 个北极系统型里，有 13 个与先前从极地海冰及其他极地环境分离的物种的 16S rRNA 一致性超过 97%。7 个一致性低于 97%，被视为新种；其余 13 个与非极地生境相关。（结果：33 个北极系统型中有 13 个与先前分离的极地海冰物种一致性超过 97%；7 个低于 97%；其余 13 个与非极地生境相关。）
+- **reported**: FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%. (Results, Community structure: gamma-proteobacteria were about 50% of Arctic and 36% of Antarctic cells; Arctic alpha-proteobacteria and CF were about 30% and 25%, and Antarctic CF and alpha-proteobacteria about 32% and 25%.)
+  FISH 将约 50% 的北极细菌细胞与 36% 的南极细菌细胞归为 γ-变形菌。北极样品中 α-变形菌与噬纤维菌—黄杆菌类群约 30% 与 25%；南极样品中该类群与 α-变形菌约 32% 与 25%。（结果：群落结构：γ-变形菌约占北极细胞的 50%、南极细胞的 36%；北极 α-变形菌与噬纤维菌—黄杆菌类群约 30% 与 25%，南极该类群与 α-变形菌约 32% 与 25%。）
 
 ### Biodiversity, Community Structural Shifts, and Biogeography of Prokaryotes within Antarctic Continental Shelf Sediment
 
@@ -2424,8 +2424,8 @@ Bowman, J. P., & McCuaig, R. D. (2003). Biodiversity, community structural shift
 
 文库来自一根岩芯，克隆丰度只是群落组成的定性指南。
 
-- **reported**: Phylotype groups putatively linked to cycling of oxidized and reduced sulfur compounds made up a large proportion of clones throughout the surficial Mertz Glacier Polynya sediment. (Abstract and Results: sulfur-linked phylotypes.)
-  推定与氧化态和还原态硫化合物循环相关的系统型类群，在默茨冰川冰间湖表层沉积物的各层克隆中占很大比例。（摘要与结果：与硫相关的系统型。）
+- **reported**: Phylotype groups putatively linked to cycling of oxidized and reduced sulfur compounds made up a large proportion of clones throughout the surficial Mertz Glacier Polynya sediment. (Results: phylotype groups linked to oxidized and reduced sulfur cycling made up a large proportion of clones in surficial Mertz sediment.)
+  推定与氧化态和还原态硫化合物循环相关的系统型类群，在默茨冰川冰间湖表层沉积物的各层克隆中占很大比例。（结果：与氧化态和还原态硫循环相关的系统型类群在默茨表层沉积物克隆中占很大比例。）
 - **reported**: About 58% of microscopically detectable cells and 45% of bacterial rRNA could be assigned to known groups including Proteobacteria and Flavobacteria, consistent with the clone libraries. (Results: comparison with cell counts.)
   约 58% 的显微可检测细胞和 45% 的细菌 rRNA 可归入包括变形菌和黄杆菌在内的已知类群，与克隆文库一致。（结果：与细胞计数的比较。）
 
@@ -2459,10 +2459,10 @@ Taton, A., Grubisic, S., Brambilla, E., De Wit, R., & Wilmotte, A. (2003). Cyano
 
 研究仅针对一个湖泊微生物席；形态上见到的节球藻与水线藻未回收到相应序列。
 
-- **reported**: Microscopy identified eight cyanobacterial morphotypes, whereas molecular analysis found 15 phylotypes. (Abstract.)
-  显微观察鉴定出 8 个蓝细菌形态型，分子分析则发现 15 个系统型。（摘要。）
-- **reported**: The 16S sequences from this study fell into 11 phylogenetic lineages, 3 of which were exclusively Antarctic and 2 of which were novel. (Abstract.)
-  本研究的 16S 序列分属 11 个系统发育谱系，其中 3 个仅为南极所有，2 个为新谱系。（摘要。）
+- **reported**: Microscopy identified eight cyanobacterial morphotypes, whereas molecular analysis found 15 phylotypes. (Results: eight morphotypes by microscopy and 15 phylotypes by molecular analysis.)
+  显微观察鉴定出 8 个蓝细菌形态型，分子分析则发现 15 个系统型。（结果：显微镜识别 8 个形态型，分子分析得到 15 个系统型。）
+- **reported**: The 16S sequences from this study fell into 11 phylogenetic lineages, 3 of which were exclusively Antarctic and 2 of which were novel. (Diversity and endemism: sequences from this study fell into 11 lineages, including 2 novel lineages and 3 exclusively Antarctic lineages.)
+  本研究的 16S 序列分属 11 个系统发育谱系，其中 3 个仅为南极所有，2 个为新谱系。（多样性与特有性：本研究序列分属 11 个谱系，其中包括 2 个新谱系和 3 个仅见于南极的谱系。）
 
 ### A habitat for psychrophiles in deep Antarctic ice
 
@@ -2494,10 +2494,10 @@ Price, P. B. (2000). A habitat for psychrophiles in deep Antarctic ice. *Proceed
 
 该文提出栖息地与检测策略，本身并未在未融化的液态脉中观察到活细胞。
 
-- **inferred**: In the colder glacial ice, the author estimates that at least 1 cell per cm3 can be maintained in acid veins. (Abstract.)
-  作者估计，在较冷的冰川冰中，酸性液态脉至少可维持每立方厘米 1 个细胞。（摘要。）
-- **synthesized**: Microbes, some of which may be viable, have been found in Vostok ice cores down to about 3,600 m, near the surface of Lake Vostok. (Abstract and evidence for microbial life in deep Antarctic glacial ice.)
-  在沃斯托克冰芯深至约 3600 米、接近沃斯托克湖表面处，已发现微生物，其中一些可能仍有活力。（摘要与深层南极冰川冰中微生物生命的证据。）
+- **inferred**: In the colder glacial ice, the author estimates that at least 1 cell per cm3 can be maintained in acid veins. (Carbon Supply Limits Population Size: at least 1 cell per cm3 can be maintained in acid veins of the colder glacial ice.)
+  作者估计，在较冷的冰川冰中，酸性液态脉至少可维持每立方厘米 1 个细胞。（碳供应限制种群大小：较冷冰川冰的酸性液脉中至少可维持每立方厘米 1 个细胞。）
+- **synthesized**: Microbes, some of which may be viable, have been found in Vostok ice cores down to about 3,600 m, near the surface of Lake Vostok. (Evidence for Microbial Life in Deep Antarctic Glacial Ice: microbes reported down to about 3,600 m.)
+  在沃斯托克冰芯深至约 3600 米、接近沃斯托克湖表面处，已发现微生物，其中一些可能仍有活力。（深层南极冰川冰中微生物生命的证据：微生物报告深度约至 3,600 米。）
 
 ### Genomic detection of highly pathogenic avian influenza H5N1 in Antarctic seabirds reveals connectivity with South American viral lineages
 
@@ -3085,8 +3085,8 @@ Neira, V., Ariyama, N., Castillo-Torres, P. N., Brito, B., Muñoz, G., Díaz Mor
 
 序列来自一次暴发与一种宿主；贼鸥基因组中未见哺乳动物适应突变。
 
-- **reported**: H5N1 clade 2.3.4.4b was confirmed in 5 brown skuas, and the sequenced genomes shared more than 99.9% identity in the HA genes. (Abstract and The Study.)
-  5 只棕贼鸥确认感染 H5N1 2.3.4.4b；测序基因组的 HA 基因一致性超过 99.9%。（摘要与研究部分。）
+- **reported**: H5N1 clade 2.3.4.4b was confirmed in 5 brown skuas, and the sequenced genomes shared more than 99.9% identity in the HA genes. (The Study: H5N1 clade 2.3.4.4b confirmed in 5 brown skuas, with >99.9% HA identity.)
+  5 只棕贼鸥确认感染 H5N1 2.3.4.4b；测序基因组的 HA 基因一致性超过 99.9%。（研究部分：5 只棕贼鸥确认感染 H5N1 分支 2.3.4.4b，HA 基因一致性超过 99.9%。）
 - **inferred**: Phylogenetic analysis placed the skua genomes in a clade with sequences from South Georgia that derived from South America. (The Study.)
   系统发育分析把贼鸥基因组置于与源自南美的南乔治亚序列同一分支。（研究部分。）
 
@@ -3194,8 +3194,8 @@ Discovery tags not retained / 未沿用的检索标签: Arctic and Antarctic euk
 
 - **reported**: The authors identified 39 RNA-dependent RNA polymerases representing 35 potentially unique virus species across 10 host species and all three host orders sampled. (Results: phylogenetic analysis of Antarctic fish RNA viromes.)
   作者鉴定出 39 条 RNA 依赖的 RNA 聚合酶，代表 10 个宿主物种、全部三个采样目中 35 个可能独特的病毒物种。（结果：南极鱼类 RNA 病毒组的系统发育分析。）
-- **reported**: Despite lower polar host richness, the types and numbers of viruses per host species and individuals sampled were comparable to those of fish in warmer marine environments with higher host community diversity. (Abstract.)
-  尽管极地宿主丰富度较低，按宿主物种和个体计的病毒类型与数量，与宿主群落多样性更高的温暖海域鱼类相当。（摘要。）
+- **reported**: Despite lower polar host richness, the types and numbers of viruses per host species and individuals sampled were comparable to those of fish in warmer marine environments with higher host community diversity. (Discussion: Ross Sea fish virome diversity mirrored that of fish from more diverse and warmer marine environments.)
+  尽管极地宿主丰富度较低，按宿主物种和个体计的病毒类型与数量，与宿主群落多样性更高的温暖海域鱼类相当。（讨论：罗斯海鱼类病毒组多样性与更多样、更暖海域的鱼类相近。）
 
 ### Unexpected Delayed Incursion of Highly Pathogenic Avian Influenza H5N1 (Clade 2.3.4.4b) Into the Antarctic Region
 
@@ -3507,10 +3507,10 @@ Rahlff, J., Bornemann, T. L. V., Lopatina, A., Severinov, K., & Probst, A. J. (2
 
 雪样 DNA 产量很低；相同噬菌体片段本身并不能证明活体运输。
 
-- **reported**: Thirteen highly identical phage genome fragments from the snow stations were detected in seawater from the western Antarctic Peninsula, 5,338 km away. (Abstract.)
-  雪站中 13 个高度一致的噬菌体基因组片段在 5,338 千米外的西南极半岛海水中被检出。（摘要。）
-- **reported**: A complete temperate phage genome was reconstructed and aligned nearly completely to a prophage in the reference genome of Ralstonia pickettii 12D. (Abstract.)
-  重建了一个完整的温和噬菌体基因组，并与 Ralstonia pickettii 12D 参考基因组中的原噬菌体几乎完全比对。（摘要。）
+- **reported**: Thirteen highly identical phage genome fragments from the snow stations were detected in seawater from the western Antarctic Peninsula, 5,338 km away. (Discussion: snow phage fragments carried SNPs identical to western Antarctic Peninsula seawater metagenomes 4,710 and 5,338 km away.)
+  雪站中 13 个高度一致的噬菌体基因组片段在 5,338 千米外的西南极半岛海水中被检出。（讨论：雪中噬菌体片段携带的单核苷酸多态性与 4,710 和 5,338 公里外的西南极半岛海水宏基因组相同。）
+- **reported**: A complete temperate phage genome was reconstructed and aligned nearly completely to a prophage in the reference genome of Ralstonia pickettii 12D. (Results: complete circular phage p12D matched a prophage in Ralstonia pickettii 12D at 99.9% identity.)
+  重建了一个完整的温和噬菌体基因组，并与 Ralstonia pickettii 12D 参考基因组中的原噬菌体几乎完全比对。（结果：完整环状噬菌体 p12D 与 Ralstonia pickettii 12D 中的原噬菌体一致性为 99.9%。）
 
 ### Virus-Host Interactions and Genetic Diversity of Antarctic Sea Ice Bacteriophages
 
@@ -3937,10 +3937,10 @@ Zablocki, O., van Zyl, L., Adriaenssens, E. M., Rubagotti, E., Tuffin, M., Cary,
 
 这些宏病毒组是两种生境的序列调查，并不测量感染率。
 
-- **reported**: Hypolithic communities under quartz pebbles had higher virus diversity than surface soils, matching the higher bacterial diversity previously reported for those communities. (Abstract and Results: habitat comparison.)
-  石英砾石下的石下群落比表层土壤具有更高的病毒多样性，与这些群落先前报道的更高细菌多样性一致。（摘要与结果：生境比较。）
-- **reported**: Tailed phages were the largest viral component in both habitats, with the same family order Siphoviridae, Myoviridae and Podoviridae, and novel virophage-like sequences were found in open soil. (Abstract and Results: viral composition.)
-  有尾噬菌体是两种生境中最大的病毒组分，科的丰度顺序同为长尾噬菌体科、肌尾噬菌体科和短尾噬菌体科；开阔土壤中还发现了新的类病毒噬菌体序列。（摘要与结果：病毒组成。）
+- **reported**: Hypolithic communities under quartz pebbles had higher virus diversity than surface soils, matching the higher bacterial diversity previously reported for those communities. (Discussion: hypolithic virus diversity was about threefold higher than open soil.)
+  石英砾石下的石下群落比表层土壤具有更高的病毒多样性，与这些群落先前报道的更高细菌多样性一致。（讨论：石下病毒多样性约比开阔土壤高三倍。）
+- **reported**: Tailed phages were the largest viral component in both habitats, with the same family order Siphoviridae, Myoviridae and Podoviridae, and novel virophage-like sequences were found in open soil. (Discussion: tailed bacteriophages were the primary virus component, with Siphoviridae > Myoviridae > Podoviridae in both habitats.)
+  有尾噬菌体是两种生境中最大的病毒组分，科的丰度顺序同为长尾噬菌体科、肌尾噬菌体科和短尾噬菌体科；开阔土壤中还发现了新的类病毒噬菌体序列。（讨论：有尾噬菌体是主要病毒组分，两种生境均为 Siphoviridae > Myoviridae > Podoviridae。）
 
 ### Detection of Evolutionarily Distinct Avian Influenza A Viruses in Antarctica
 
@@ -4042,10 +4042,10 @@ Evans, C., & Brussaard, C. P. D. (2012). Regional variation in lytic and lysogen
 
 该比较针对两次断面上的海洋学分区，并不解析每一次季节性水华。
 
-- **reported**: Higher lytic virus activity was recorded in the more productive sub-Antarctic zone than in the iron-limited waters of the Antarctic Circumpolar Current. (Abstract and Results: zonal comparison.)
-  生产力较高的亚南极带记录到的裂解性病毒活性，高于铁限制的南极绕极流水域。（摘要与结果：分区比较。）
-- **reported**: Lytic and lysogenic infection varied among the sub-Antarctic zone, the Antarctic Circumpolar Current and an Antarctic continental sea, so viral production is not uniform across the Southern Ocean. (Abstract and Discussion.)
-  裂解性与溶原性感染在亚南极带、南极绕极流和南极陆缘海之间不同，因此南大洋的病毒生产并不均一。（摘要与讨论。）
+- **reported**: Higher lytic virus activity was recorded in the more productive sub-Antarctic zone than in the iron-limited waters of the Antarctic Circumpolar Current. (Results and Discussion: lytic viral production; higher lytic activity in the sub-Antarctic zone than in iron-limited ACC waters.)
+  生产力较高的亚南极带记录到的裂解性病毒活性，高于铁限制的南极绕极流水域。（结果与讨论：裂解性病毒生产；亚南极带的裂解活性高于铁限制的南极绕极流水域。）
+- **reported**: Lytic and lysogenic infection varied among the sub-Antarctic zone, the Antarctic Circumpolar Current and an Antarctic continental sea, so viral production is not uniform across the Southern Ocean. (Results and Discussion, Table 1: lytic and lysogenic infection varied among Southern Ocean water masses.)
+  裂解性与溶原性感染在亚南极带、南极绕极流和南极陆缘海之间不同，因此南大洋的病毒生产并不均一。（结果与讨论、表 1：裂解性与溶原性感染在南大洋水团之间不同。）
 
 ### An integrative study of a meromictic lake ecosystem in Antarctica
 
@@ -4077,10 +4077,10 @@ Lauro, F. M., DeMaere, M. Z., Yau, S., Brown, M. V., Ng, C., Wilkins, D., Rafter
 
 该研究只针对一个半混合湖，功能归属是基因组与蛋白组潜力。
 
-- **reported**: Ace Lake contained distinct microbial populations in successive layers, from an oxic mixolimnion through an oxycline to an anoxic monimolimnion where a methane cycle has persisted for about 3,000 years. (Abstract and Results: lake layers.)
-  艾斯湖在连续水层中含有不同的微生物种群，从有氧混合层经氧跃层到缺氧均质层，后者的甲烷循环已持续约 3,000 年。（摘要与结果：湖泊水层。）
-- **reported**: The integrative analysis linked viruses and phage resistance to cooperation among community members throughout the lake, not only in the surface water. (Abstract and Discussion: viruses and cooperation.)
-  综合分析把病毒与噬菌体抗性同整个湖泊中群落成员之间的协作联系起来，而不只限于表层水。（摘要与讨论：病毒与协作。）
+- **reported**: Ace Lake contained distinct microbial populations in successive layers, from an oxic mixolimnion through an oxycline to an anoxic monimolimnion where a methane cycle has persisted for about 3,000 years. (Results and discussion: Phylogenetic stratification of the microbial community across Ace Lake layers.)
+  艾斯湖在连续水层中含有不同的微生物种群，从有氧混合层经氧跃层到缺氧均质层，后者的甲烷循环已持续约 3,000 年。（结果与讨论：Ace 湖各层微生物群落的系统发育分层。）
+- **reported**: The integrative analysis linked viruses and phage resistance to cooperation among community members throughout the lake, not only in the surface water. (Results and discussion: viruses, phage and phage resistance influence cooperation throughout the lake.)
+  综合分析把病毒与噬菌体抗性同整个湖泊中群落成员之间的协作联系起来，而不只限于表层水。（结果与讨论：病毒、噬菌体与噬菌体抗性影响全湖范围的合作。）
 
 ### Virophage control of antarctic algal host–virus dynamics
 
@@ -4114,10 +4114,10 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes
 
 水华效应是模型结果；两年后病毒噬菌体衣壳蛋白差异很大（一致性 25%—100%）。
 
-- **reported**: The authors recovered a virophage, related to Sputnik, that preys on phycodnaviruses infecting prasinophyte algae in Organic Lake. (Abstract.)
-  作者获得一种与 Sputnik 相关的病毒噬菌体，它在 Organic Lake 中捕食感染青绿藻的藻类 DNA 病毒。（摘要。）
-- **modeled**: Adding the virophage to a predator–prey model indicated that it stimulates secondary production by reducing overall host mortality and increasing the frequency of blooms during polar summer light periods. (Abstract.)
-  把病毒噬菌体加入捕食—猎物模型后，结果表明它通过降低宿主总死亡率、增加极昼夏季光照期的水华频率来刺激次级生产。（摘要。）
+- **reported**: The authors recovered a virophage, related to Sputnik, that preys on phycodnaviruses infecting prasinophyte algae in Organic Lake. (Results: Organic Lake virophage related to Sputnik and associated with prasinophyte phycodnaviruses, Figure 1.)
+  作者获得一种与 Sputnik 相关的病毒噬菌体，它在 Organic Lake 中捕食感染青绿藻的藻类 DNA 病毒。（结果：与 Sputnik 相关、并与青绿藻藻病毒相关的有机湖病毒噬菌体，图 1。）
+- **modeled**: Adding the virophage to a predator–prey model indicated that it stimulates secondary production by reducing overall host mortality and increasing the frequency of blooms during polar summer light periods. (Role of Virophage in Algal Host–PV Dynamics: the model shows the virophage stimulates secondary production and bloom frequency.)
+  把病毒噬菌体加入捕食—猎物模型后，结果表明它通过降低宿主总死亡率、增加极昼夏季光照期的水华频率来刺激次级生产。（病毒噬菌体在藻类宿主—藻病毒动态中的作用：模型显示病毒噬菌体促进次级生产并增加水华频率。）
 
 ### Stable microbial states in an unstable Arctic landscape
 
@@ -4830,10 +4830,10 @@ Olenin, S., Lukashanets, D., Zaiko, A., Samuilovienė, A., Olenina, I., Grinien�
 
 各方法的观测年份、站位及粒径选择性不同，不能把各表数据视为一一对应的重复样品。
 
-- **reported**: The eDNA series covered eight sites in 2022. Bacterial counts came from 14 sites in 2023, precluding a same-year comparison of those two series. (Experimental Design §§4.1–4.2.)
-  环境 DNA 调查覆盖 2022 年的 8 个站点；细菌计数来自 2023 年的 14 个站点，两者不能作同年对比。（实验设计 4.1、4.2 节。）
-- **reported**: The zooplankton collection comprised 33 samples from 25 sites. At deep sites, the team sampled fresh surface water separately from saline water below the halocline. (Experimental Design §4.4, zooplankton sampling.)
-  浮游动物调查在 25 个站点采集 33 份样品。较深站点将表层淡水和盐跃层下的咸水分开采集。（实验设计 4.4 节，浮游动物采样。）
+- **reported**: The eDNA series covered eight sites in 2022. Bacterial counts came from 14 sites in 2023, precluding a same-year comparison of those two series. (Data collection: eDNA samples were collected at 8 sites in 2022; bacterial counts came from 14 sites in 2023.)
+  环境 DNA 调查覆盖 2022 年的 8 个站点；细菌计数来自 2023 年的 14 个站点，两者不能作同年对比。（数据收集：2022 年在 8 个站点采集环境 DNA；细菌计数来自 2023 年的 14 个站点。）
+- **reported**: The zooplankton collection comprised 33 samples from 25 sites. At deep sites, the team sampled fresh surface water separately from saline water below the halocline. (Data collection: 33 zooplankton samples from 25 sites; deep sites were sampled above and below the halocline.)
+  浮游动物调查在 25 个站点采集 33 份样品。较深站点将表层淡水和盐跃层下的咸水分开采集。（数据收集：25 个站点共 33 个浮游动物样品；深水站点在盐跃层上下分别采样。）
 
 Data / 数据: 10.17632/824yvn82b5.2, 10.17632/hnwmh8zkw4.1
 
@@ -6220,10 +6220,10 @@ Discovery tags not retained / 未沿用的检索标签: Arctic viruses
 
 冬季基因组来自一份 12 月宏基因组；关于病毒抑制微单胞藻的说法是对标记基因比例的解释。
 
-- **reported**: During polar sunset in November and December, a high proportion of DNA and RNA reads belonged to Bathycoccus rather than to the summer-dominant Micromonas. (Abstract and Results: seasonal prasinophyte patterns.)
-  11 月与 12 月极夜期间，DNA 与 RNA 读段中有很高比例属于巴夫藻，而不是夏季占优势的微单胞藻。（摘要与结果：青绿藻季节格局。）
-- **reported**: The December Bathycoccus metagenome-assembled genome covered about 90% of the Ban7 reference genome, whereas only about 20% of a Micromonas reference genome was recovered. (Abstract and Discussion: Bathycoccus and Micromonas.)
-  12 月巴夫藻宏基因组组装基因组覆盖 Ban7 参考基因组约 90%，而微单胞藻参考基因组仅回收约 20%。（摘要与讨论：巴夫藻与微单胞藻。）
+- **reported**: During polar sunset in November and December, a high proportion of DNA and RNA reads belonged to Bathycoccus rather than to the summer-dominant Micromonas. (Bathycoccus and Micromonas: high representation of Bathycoccus reads from November to December.)
+  11 月与 12 月极夜期间，DNA 与 RNA 读段中有很高比例属于巴夫藻，而不是夏季占优势的微单胞藻。（Bathycoccus 与 Micromonas：11 月至 12 月 Bathycoccus 读段代表性较高。）
+- **reported**: The December Bathycoccus metagenome-assembled genome covered about 90% of the Ban7 reference genome, whereas only about 20% of a Micromonas reference genome was recovered. (Results: metagenomic contigs aligned to 88.8% of Bathycoccus Ban7 and 21.2% of Micromonas RCC299; reads raised Ban7 coverage to 95.4%.)
+  12 月巴夫藻宏基因组组装基因组覆盖 Ban7 参考基因组约 90%，而微单胞藻参考基因组仅回收约 20%。（结果：宏基因组重叠群比对到 Bathycoccus Ban7 的 88.8% 和 Micromonas RCC299 的 21.2%；读段将 Ban7 覆盖度提高到 95.4%。）
 
 ### The biogeography of red snow microbiomes and their role in melting arctic glaciers
 
@@ -6541,8 +6541,8 @@ Discovery tags not retained / 未沿用的检索标签: Antarctic prokaryotes
 
 这些温度界限来自一株实验室菌株和冻结微宇宙，并非多年冻土群落的野外普查。
 
-- **reported**: Planococcus halocryophilus Or1 grows and divides at −15 °C and remains metabolically active at −25 °C in frozen permafrost microcosms. (Abstract and Results: subzero growth.)
-  Planococcus halocryophilus Or1 在 −15 °C 生长并分裂，并在冻结多年冻土微宇宙中于 −25 °C 仍保持代谢活性。（摘要与结果：零下生长。）
+- **reported**: Planococcus halocryophilus Or1 grows and divides at −15 °C and remains metabolically active at −25 °C in frozen permafrost microcosms. (Results, Figure 1: growth at −15 °C and metabolic activity in permafrost microcosms down to −25 °C.)
+  Planococcus halocryophilus Or1 在 −15 °C 生长并分裂，并在冻结多年冻土微宇宙中于 −25 °C 仍保持代谢活性。（结果、图 1：在 −15 °C 生长，并在低至 −25 °C 的永久冻土微宇宙中保持代谢活性。）
 - **reported**: The genome and transcriptome indicate that Or1 maintains growth under cold and salt stress in part through multiple copies of osmolyte-uptake genes. (Results: stress physiology and gene expression.)
   基因组与转录组表明，Or1 在低温和盐胁迫下维持生长，部分依靠多拷贝的渗透调节物摄取基因。（结果：胁迫生理与基因表达。）
 
@@ -6576,8 +6576,8 @@ Crump, B. C., Amaral-Zettler, L. A., & Kling, G. W. (2012). Microbial diversity 
 
 该调查是图利克湖周边的一条水文连续体，接种关系由共有类群推断。
 
-- **reported**: Microbial species richness was highest in soil waters and headwater streams and lowest in lake water along the Arctic tundra continuum. (Abstract and Results: downslope richness.)
-  沿北极苔原连续体，微生物物种丰富度在土壤水和源头溪流最高，在湖水最低。（摘要与结果：下坡丰富度。）
+- **reported**: Microbial species richness was highest in soil waters and headwater streams and lowest in lake water along the Arctic tundra continuum. (Results: alpha diversity was low in Toolik Lake and high in upslope environments, Figure 1.)
+  沿北极苔原连续体，微生物物种丰富度在土壤水和源头溪流最高，在湖水最低。（结果：图利克湖的 alpha 多样性低，上坡环境高，图 1。）
 - **reported**: In the downstream lake, 58% of bacterial taxa and 43% of archaeal taxa were also detected in upslope communities, including most numerically dominant lake taxa. (Results: shared taxa.)
   在下游湖泊中，58% 的细菌类群和 43% 的古菌类群也在上坡群落中检出，其中包括湖中大多数数量占优的类群。（结果：共有类群。）
 
@@ -6611,8 +6611,8 @@ Alonso-Sáez, L., Waller, A. S., Mende, D. R., Bakker, K., Farnelid, H., Yager, 
 
 亮氨酸与碳酸氢盐的单细胞活性较低，因此基因存在并不等于高的原位碳同化。
 
-- **reported**: Most polar Thaumarchaeota had the potential to oxidize ammonia, and a large fraction also carried urease genes that enable urea to fuel nitrification. (Abstract and Results: urease genes.)
-  大多数极地奇古菌具有氨氧化潜力，其中很大一部分还携带脲酶基因，使尿素能够支持硝化作用。（摘要与结果：脲酶基因。）
+- **reported**: Most polar Thaumarchaeota had the potential to oxidize ammonia, and a large fraction also carried urease genes that enable urea to fuel nitrification. (Relevance of Urea Degradation for Polar Thaumarchaeota: ureases are widespread, and Thaumarchaeota had the highest urease-gene abundance in the Arctic metagenome.)
+  大多数极地奇古菌具有氨氧化潜力，其中很大一部分还携带脲酶基因，使尿素能够支持硝化作用。（尿素降解对极地奇古菌的意义：脲酶广泛存在，北极宏基因组中奇古菌的脲酶基因丰度最高。）
 - **reported**: In Arctic waters, small prokaryotes incorporated carbon from urea, and urea availability was often higher than ammonium. (Results: urea uptake and availability.)
   在北极海水中，小型原核生物吸收了来自尿素的碳，且尿素的可获得量常常高于铵。（结果：尿素吸收与可获得量。）
 
@@ -6646,10 +6646,10 @@ Ghiglione, J.-F., Galand, P. E., Pommier, T., Pedrós-Alió, C., Maas, E. W., Ba
 
 OTU 特有性取决于测序深度与聚类方法；深层群落在两极之间的差异小于表层群落。
 
-- **reported**: A clear difference between Southern and Arctic Ocean surface communities was evident, with 78% of OTUs unique to the Southern Ocean and 70% unique to the Arctic Ocean. (Abstract.)
-  南大洋与北冰洋表层群落差异明显：78% 的 OTU 仅见于南大洋，70% 仅见于北冰洋。（摘要。）
-- **reported**: Deep ocean communities differed less between the poles and lower-latitude deep waters, and displayed different diversity patterns compared with the surface. (Abstract.)
-  深层海洋群落在两极与较低纬度深层水之间差异较小，其多样性格局也与表层不同。（摘要。）
+- **reported**: A clear difference between Southern and Arctic Ocean surface communities was evident, with 78% of OTUs unique to the Southern Ocean and 70% unique to the Arctic Ocean. (Unique and Shared OTUs Between Polar Microbial Communities: 78% of Southern Ocean and 70% of Arctic surface OTUs were exclusive to each pole.)
+  南大洋与北冰洋表层群落差异明显：78% 的 OTU 仅见于南大洋，70% 仅见于北冰洋。（极地微生物群落之间的独有与共享 OTU：南大洋 78%、北冰洋 70% 的表层 OTU 为各极独有。）
+- **reported**: Deep ocean communities differed less between the poles and lower-latitude deep waters, and displayed different diversity patterns compared with the surface. (Discussion: surface and deep communities had different phylogenetic diversity patterns.)
+  深层海洋群落在两极与较低纬度深层水之间差异较小，其多样性格局也与表层不同。（讨论：表层与深层群落具有不同的系统发育多样性格局。）
 
 ### Metagenomic Analysis of the Bioremediation of Diesel-Contaminated Canadian High Arctic Soils
 
@@ -6751,8 +6751,8 @@ Galand, P. E., Casamayor, E. O., Kirchman, D. L., & Lovejoy, C. (2009). Ecology 
 
 稀有与丰富类别取决于作者的丰度阈值；99% 稀有系统型始终稀有仅限于所分析样品。
 
-- **reported**: Rare phylotypes did not have a cosmopolitan distribution; their composition differed among Arctic Ocean sites in a way similar to the abundant members and the entire community. (Abstract and Discussion.)
-  稀有系统型并非全球广布；其组成在北冰洋不同站点之间的差异方式与丰富成员及整个群落相似。（摘要与讨论。）
+- **reported**: Rare phylotypes did not have a cosmopolitan distribution; their composition differed among Arctic Ocean sites in a way similar to the abundant members and the entire community. (Discussion: rare phylotype composition differed among Arctic sites in a way similar to abundant members.)
+  稀有系统型并非全球广布；其组成在北冰洋不同站点之间的差异方式与丰富成员及整个群落相似。（讨论：稀有系统型组成在北极站点间的差异方式与优势成员相似。）
 - **reported**: The vast majority of rare phylotypes (99%) were always rare, that is, never detected as abundant in any of the samples analysed, including winter and summer, surface and deep waters. (Discussion.)
   绝大多数稀有系统型（99%）始终稀有，即在所分析的任何样品中都未被检测为丰富，包括冬季与夏季、表层与深层水。（讨论。）
 
@@ -6786,10 +6786,10 @@ Junge, K., Eicken, H., & Deming, J. W. (2004). Bacterial activity at −2 to −
 
 CTC 只标记高度活跃的呼吸细胞；完整冰显微观察无法定量卤水孔隙中的 CTC 染色细胞。
 
-- **reported**: CTC-active bacteria, 0.5 to 4% of the total, were found in all ice samples, including the coldest horizon at −20 °C. (Abstract.)
-  所有冰样，包括最冷的 −20 °C 层，都检出 CTC 活性细菌，占总细胞的 0.5% 至 4%。（摘要。）
-- **reported**: At −20 °C, virtually all active cells were particle associated, and the share of active bacteria on particles increased as temperature decreased. (Abstract.)
-  在 −20 °C，几乎所有活性细胞都附着于颗粒；温度越低，附着于颗粒的活性细菌比例越高。（摘要。）
+- **reported**: CTC-active bacteria, 0.5 to 4% of the total, were found in all ice samples, including the coldest horizon at −20 °C. (Results and Discussion, Figure 3: CTC-active cells were 0.5 to 4% of the total and were present at −20 °C.)
+  所有冰样，包括最冷的 −20 °C 层，都检出 CTC 活性细菌，占总细胞的 0.5% 至 4%。（结果与讨论、图 3：CTC 活性细胞占总细胞的 0.5% 至 4%，并在 −20 °C 出现。）
+- **reported**: At −20 °C, virtually all active cells were particle associated, and the share of active bacteria on particles increased as temperature decreased. (Results and Discussion: at −20 °C virtually all active cells were particle associated, and the active particle-associated share increased as temperature decreased.)
+  在 −20 °C，几乎所有活性细胞都附着于颗粒；温度越低，附着于颗粒的活性细菌比例越高。（结果与讨论：在 −20 °C，几乎所有活性细胞都附着于颗粒，且附着颗粒的活性细菌比例随温度降低而升高。）
 
 ### Bacterioplankton Community Shifts in an Arctic Lake Correlate with Seasonal Changes in Organic Matter Source
 
@@ -6823,10 +6823,10 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 DGGE 分辨的是优势条带而非全部稀有群落，且研究只针对一个湖泊。
 
-- **reported**: A bacterioplankton community shift occurred at 4 °C beneath seasonal ice and snow and coincided with the annual peak in bacterial productivity driven by labile terrestrial DOM in snowmelt. (Abstract and Results: spring transition.)
-  季节性冰雪下、水温 4 °C 时发生浮游细菌群落转变，并与融雪带来的易降解陆源溶解有机质所驱动的细菌生产力年峰值同时出现。（摘要与结果：春季转变。）
-- **reported**: A second community shift occurred in early summer after the terrestrial DOM flux ended, as ice left the lake and the phytoplankton community developed. (Abstract and Results: early-summer transition.)
-  陆源溶解有机质输入结束后的初夏，湖冰消退且浮游植物群落发展时，发生了第二次群落转变。（摘要与结果：初夏转变。）
+- **reported**: A bacterioplankton community shift occurred at 4 °C beneath seasonal ice and snow and coincided with the annual peak in bacterial productivity driven by labile terrestrial DOM in snowmelt. (Discussion: the spring bacterial-production peak occurs near 4 °C after snowmelt DOM input.)
+  季节性冰雪下、水温 4 °C 时发生浮游细菌群落转变，并与融雪带来的易降解陆源溶解有机质所驱动的细菌生产力年峰值同时出现。（讨论：融雪溶解有机质输入后，春季细菌生产峰值出现在约 4 °C。）
+- **reported**: A second community shift occurred in early summer after the terrestrial DOM flux ended, as ice left the lake and the phytoplankton community developed. (Conclusions: a different bacterial community produces after ice leaves the lake and phytoplankton develop.)
+  陆源溶解有机质输入结束后的初夏，湖冰消退且浮游植物群落发展时，发生了第二次群落转变。（结论：湖冰离开、浮游植物发展后，由另一细菌群落负责生产。）
 
 ### Microbial Life beneath a High Arctic Glacier
 
@@ -6858,8 +6858,8 @@ Skidmore, M. L., Foght, J. M., & Sharp, M. J. (2000). Microbial life beneath a H
 
 培养说明冰中能够生长的类群，并不定量冰川内部的原位细胞活性。
 
-- **reported**: Debris-rich basal ice contained aerobic chemoheterotrophs and anaerobic nitrate reducers, sulfate reducers and methanogens that could be cultured at 0.3 to 4 °C. (Abstract and Results: cultured metabolic groups.)
-  富含碎屑的底部冰含有可在 0.3—4 °C 培养的好氧化能异养菌，以及厌氧硝酸盐还原菌、硫酸盐还原菌和产甲烷菌。（摘要与结果：培养得到的代谢类群。）
+- **reported**: Debris-rich basal ice contained aerobic chemoheterotrophs and anaerobic nitrate reducers, sulfate reducers and methanogens that could be cultured at 0.3 to 4 °C. (Discussion: debris-rich basal ice harbored culturable aerobic heterotrophs, nitrate and sulfate reducers, and methanogens.)
+  富含碎屑的底部冰含有可在 0.3—4 °C 培养的好氧化能异养菌，以及厌氧硝酸盐还原菌、硫酸盐还原菌和产甲烷菌。（讨论：富碎屑底部冰含有可培养的好氧异养菌、硝酸盐与硫酸盐还原菌以及产甲烷菌。）
 - **reported**: Aerobic chemoheterotrophs produced 14CO2 from radiolabeled acetate at 0.3 °C in unfrozen basal sediment, with only a minimal organic amendment. (Results: acetate respiration at 0.3 °C.)
   好氧化能异养菌在未冻结的底部沉积物中、0.3 °C 条件下，仅需很少有机添加即可把放射性标记乙酸转化为 14CO2。（结果：0.3 °C 下的乙酸呼吸。）
 
@@ -7212,8 +7212,8 @@ Discovery tags not retained / 未沿用的检索标签: Arctic prokaryotes; Pola
 
 - **inferred**: After removing fragmented hits and checking NCBI, 879 NCLDV marker genes remained: 387 from red snow, 298 from snow-algal genome assemblies, 87 from green snow and 82 from dark ice. Major-capsid-protein genes fell from 211 before that screen to 67 after it. (Results and discussion; Methods, Samples collection and preparation.)
   去除片段化命中并经 NCBI 核对后，保留 879 个核质大 DNA 病毒标记基因：红雪 387、雪藻基因组组装 298、绿雪 87、暗冰 82。主要衣壳蛋白基因由筛选前的 211 个降至 67 个。（结果与讨论；方法：样品采集与制备。）
-- **inferred**: Bins were treated as giant-virus metagenome-assembled genomes when they carried at least five marker genes and exceeded 100 kbp. Phylogenetic placement used 10 such genomes together with 1,171 external Nucleocytoviricota genomes. (Methods, Metagenome, metatranscriptome, and GVMAG assembly; Phylogeny of the GVMAGs.)
-  当重叠群分箱至少含五个标记基因且大于 100 kbp 时，将其视为巨型病毒宏基因组组装基因组。系统发育分析把这样的 10 个基因组与 1,171 个外部核质病毒基因组放在一起。（方法：宏基因组、宏转录组与巨型病毒组装基因组；巨型病毒组装基因组的系统发育。）
+- **inferred**: Bins were treated as giant-virus metagenome-assembled genomes when they carried at least five marker genes and exceeded 100 kbp. Phylogenetic placement used 10 such genomes together with 1,171 external Nucleocytoviricota genomes. (Results and discussion, Figure 5: 10 giant-virus MAGs placed with 1,171 external genomes.)
+  当重叠群分箱至少含五个标记基因且大于 100 kbp 时，将其视为巨型病毒宏基因组组装基因组。系统发育分析把这样的 10 个基因组与 1,171 个外部核质病毒基因组放在一起。（结果与讨论、图 5：10 个巨型病毒宏基因组组装基因组与 1,171 个外部基因组一起定位。）
 
 Data / 数据: PRJNA1011216, PRJNA1036577
 
@@ -7286,10 +7286,10 @@ Discovery tags not retained / 未沿用的检索标签: Polar geography, geology
 
 样本为 24 头熊；细环病毒尚不知致病；时间趋势是与采样日期的相关。
 
-- **reported**: Serum from 24 polar bears yielded 48 distinct anelloviruses and no other viruses associated with eukaryotic hosts. (Abstract and Results.)
-  24 头北极熊的血清检出 48 种不同的细环病毒，未检出其他与真核宿主相关的病毒。（摘要与结果。）
-- **reported**: Pairwise genetic distances between anelloviruses were positively correlated with pairwise differences in sampling date, while diversity and load were not associated with the measured demographic, behavioral or physiological variables. (Abstract.)
-  细环病毒两两遗传距离与采样日期差正相关；多样性与载量则与所测种群、行为或生理变量无关。（摘要。）
+- **reported**: Serum from 24 polar bears yielded 48 distinct anelloviruses and no other viruses associated with eukaryotic hosts. (Results: serum of 24 polar bears yielded 48 distinct anelloviruses and no other eukaryotic viruses.)
+  24 头北极熊的血清检出 48 种不同的细环病毒，未检出其他与真核宿主相关的病毒。（结果：24 头北极熊血清得到 48 个不同的指环病毒，未见其他真核宿主病毒。）
+- **reported**: Pairwise genetic distances between anelloviruses were positively correlated with pairwise differences in sampling date, while diversity and load were not associated with the measured demographic, behavioral or physiological variables. (Results: pairwise genetic and temporal distances were positively correlated, Figure 3.)
+  细环病毒两两遗传距离与采样日期差正相关；多样性与载量则与所测种群、行为或生理变量无关。（结果：成对遗传距离与时间距离正相关，图 3。）
 
 ### Lower viral evolutionary pressure under stable versus fluctuating conditions in subzero Arctic brines
 
@@ -8418,8 +8418,8 @@ Li, H., Li, Z., Sun, J., Yang, X., Xing, K., Shi, M., Xiao, F., & Li, W. (2026).
 
 冷泉位置未命名，化学结果来自实验室培养，而非原位沉积物化学。
 
-- **reported**: The genome of Penicillium javanicum OUCF108, isolated from deep-sea cold-seep sediment, contains two homologous naphthopyranone biosynthetic clusters, pig1 and pig2. (Abstract and Results: cluster identification.)
-  从深海冷泉沉积物分离的 Penicillium javanicum OUCF108 基因组含有两个同源的萘并吡喃酮生物合成簇 pig1 和 pig2。（摘要与结果：基因簇鉴定。）
+- **reported**: The genome of Penicillium javanicum OUCF108, isolated from deep-sea cold-seep sediment, contains two homologous naphthopyranone biosynthetic clusters, pig1 and pig2. (Results 2.1: Genome mining reveals two homologous naphthopyranone PKS clusters, pig1 and pig2.)
+  从深海冷泉沉积物分离的 Penicillium javanicum OUCF108 基因组含有两个同源的萘并吡喃酮生物合成簇 pig1 和 pig2。（结果 2.1：基因组挖掘发现两个同源萘并吡喃酮聚酮合酶簇 pig1 与 pig2。）
 - **reported**: A laccase-fasciclin system modulates regioselective dimerization of the naphthopyranone products of those clusters. (Results: functional characterization.)
   漆酶—粘连蛋白系统调节这些基因簇所产萘并吡喃酮的区域选择性二聚化。（结果：功能表征。）
 
@@ -8664,10 +8664,10 @@ Bowman, G., Jensvold, Z., & Jin, Q. (2025). Exploring energy conservation in sul
 
 这些产量是根据酶参数得到的模型预测，并非某个具名冷泉中的直接测量。
 
-- **modeled**: The model predicts that ANME and sulfate-reducing bacteria synthesize ATP with similar yields, 0.23–0.24 mol ATP per mol methane or sulfate, at about 60% thermodynamic efficiency. (Abstract and Results: ATP yields.)
-  模型预测 ANME 与硫酸盐还原菌以相近产量合成 ATP，每摩尔甲烷或硫酸盐为 0.23—0.24 摩尔 ATP，热力学效率约为 60%。（摘要与结果：ATP 产量。）
-- **modeled**: ANME showed a higher modelled return on energy investment, 18%, than the sulfate-reducing partners, 11%, because of more efficient substrate activation. (Abstract and Results: return on investment.)
-  由于底物活化更有效，ANME 的模型能量投资回报为 18%，高于硫酸盐还原伙伴的 11%。（摘要与结果：投资回报。）
+- **modeled**: The model predicts that ANME and sulfate-reducing bacteria synthesize ATP with similar yields, 0.23–0.24 mol ATP per mol methane or sulfate, at about 60% thermodynamic efficiency. (Results: ATP Synthesis; ANME yield 0.234 mol ATP per mol methane and SRB 0.235 mol ATP per mol sulfate; Discussion: about 60% thermodynamic efficiency.)
+  模型预测 ANME 与硫酸盐还原菌以相近产量合成 ATP，每摩尔甲烷或硫酸盐为 0.23—0.24 摩尔 ATP，热力学效率约为 60%。（结果：ATP 合成；ANME 每摩尔甲烷产生 0.234 摩尔 ATP，硫酸盐还原菌每摩尔硫酸盐产生 0.235 摩尔 ATP；讨论：热力学效率约 60%。）
+- **modeled**: ANME showed a higher modelled return on energy investment, 18%, than the sulfate-reducing partners, 11%, because of more efficient substrate activation. (Discussion: Energy Investment in AOM-SR Reactions; ROI 18% for ANME and 11% for SRB.)
+  由于底物活化更有效，ANME 的模型能量投资回报为 18%，高于硫酸盐还原伙伴的 11%。（讨论：厌氧甲烷氧化—硫酸盐还原反应中的能量投入；ANME 的投资回报为 18%，硫酸盐还原菌为 11%。）
 
 ### An Anaerobic Microbial Community Mediates Epigenetic Native Sulfur and Carbonate Formation During Replacement of Messinian Gypsum at Monte Palco, Sicily
 
@@ -8826,10 +8826,10 @@ Zhang, T., Cai, R., & Sun, C. (2025). Light and polyphosphate kinase 2 cooperati
 
 该机理是在实验室培养中测量的，论文并未证明 940 纳米光到达来源冷泉。
 
-- **reported**: Infrared light at 940 nm is sensed by bacteriophytochrome BPHP-15570 in Erythrobacter flavus 21-3 and regulates production of zero-valent sulfur. (Abstract and Results: infrared sensing.)
-  940 纳米红外光由 Erythrobacter flavus 21-3 中的细菌光敏色素 BPHP-15570 感知，并调节零价硫的生产。（摘要与结果：红外感应。）
-- **reported**: Activated BPHP-15570 stimulates diguanylate cyclase DGC-0450, and the resulting c-di-GMP is bound by mPilZ-1753 to trigger the sulfur-production pathway. (Abstract and Results: signal relay.)
-  活化的 BPHP-15570 刺激二鸟苷酸环化酶 DGC-0450，产生的环二鸟苷酸由 mPilZ-1753 结合，从而触发硫生产途径。（摘要与结果：信号传递。）
+- **reported**: Infrared light at 940 nm is sensed by bacteriophytochrome BPHP-15570 in Erythrobacter flavus 21-3 and regulates production of zero-valent sulfur. (Results: Infrared light promotes the production of ZVS; Discussion: BPHP-15570 sensing.)
+  940 纳米红外光由 Erythrobacter flavus 21-3 中的细菌光敏色素 BPHP-15570 感知，并调节零价硫的生产。（结果：红外光促进零价硫产生；讨论：BPHP-15570 的感知作用。）
+- **reported**: Activated BPHP-15570 stimulates diguanylate cyclase DGC-0450, and the resulting c-di-GMP is bound by mPilZ-1753 to trigger the sulfur-production pathway. (Results: BPHP-15570 activates DGC-0450 for c-di-GMP biosynthesis; Discussion: mPilZ-1753 triggers the sulfur pathway.)
+  活化的 BPHP-15570 刺激二鸟苷酸环化酶 DGC-0450，产生的环二鸟苷酸由 mPilZ-1753 结合，从而触发硫生产途径。（结果：BPHP-15570 激活 DGC-0450 以合成 c-di-GMP；讨论：mPilZ-1753 触发硫途径。）
 
 ### The risk of pathogenicity and antibiotic resistance in deep-sea cold seep microorganisms
 
@@ -9833,8 +9833,8 @@ Yu, H., Speth, D. R., Connon, S. A., Goudeau, D., Malmstrom, R. R., Woyke, T., &
 
 只有部分沉积物种系适应富集，因此培养物不是完整的渗漏群落。
 
-- **reported**: Over 3 years, ANME-2a/2b and their syntrophic partners SEEP-SRB1/2 adapted and grew under defined laboratory conditions without sediment. (Abstract.)
-  在 3 年间，ANME-2a/2b 及其互营伙伴 SEEP-SRB1/2 在无沉积物的限定实验室条件下适应并生长。（摘要。）
+- **reported**: Over 3 years, ANME-2a/2b and their syntrophic partners SEEP-SRB1/2 adapted and grew under defined laboratory conditions without sediment. (Results and Discussion: sediment-free enrichments of ANME-2a/2b and SEEP-SRB partners grew under defined conditions.)
+  在 3 年间，ANME-2a/2b 及其互营伙伴 SEEP-SRB1/2 在无沉积物的限定实验室条件下适应并生长。（结果与讨论：ANME-2a/2b 及其 SEEP-SRB 伙伴的无沉积物富集培养在限定条件下生长。）
 - **reported**: The source core was collected at 860 m water depth and 4 °C within a white microbial mat, and the 6 to 12 cm horizons with high sulfate-coupled AOM activity were used for enrichment. (Methods and Results.)
   源岩芯采自水深 860 米、温度 4 °C 的白色微生物席内；富集使用硫酸盐耦合厌氧甲烷氧化活性高的 6 至 12 厘米层。（方法与结果。）
 
@@ -11444,8 +11444,8 @@ Vigneron, A., Cruaud, P., Pignet, P., Caprais, J.-C., Cambon-Bonavita, M.-A., Go
 
 该调查覆盖一条陆缘上的两处菌席和一个动物生境，并不代表瓜伊马斯的每一处冷泉。
 
-- **reported**: ANME-2c dominated the metabolically active archaeal community and was physically associated with syntrophic bacteria in sulfate-rich shallow sediment, including a novel ANME-2c Sonora lineage. (Abstract and Results: ANME-2c.)
-  ANME-2c 在具有代谢活性的古菌群落中占优势，并在富硫酸盐的浅层沉积物中与互营细菌物理结合，其中包括一个新的 ANME-2c Sonora 谱系。（摘要与结果：ANME-2c。）
+- **reported**: ANME-2c dominated the metabolically active archaeal community and was physically associated with syntrophic bacteria in sulfate-rich shallow sediment, including a novel ANME-2c Sonora lineage. (Diversity and distribution of ANMEs: ANME-2c dominated sulfate-rich shallow sediment and formed aggregates with bacteria.)
+  ANME-2c 在具有代谢活性的古菌群落中占优势，并在富硫酸盐的浅层沉积物中与互营细菌物理结合，其中包括一个新的 ANME-2c Sonora 谱系。（ANME 的多样性与分布：ANME-2c 在富硫酸盐浅层沉积物中占优势，并与细菌形成聚集体。）
 - **reported**: ANME-1 were more prevalent in the deepest sediment samples and varied in syntrophic association depending on sulfate concentration. (Results: ANME-1 in deep sediment.)
   ANME-1 在最深的沉积物样品中更为普遍，其互营结合方式随硫酸盐浓度而变化。（结果：深层沉积物中的 ANME-1。）
 
@@ -11571,10 +11571,10 @@ Blumenberg, M., Seifert, R., Reitner, J., Pape, T., & Michaelis, W. (2004). Memb
 
 这些脂质模式来自黑海礁体菌席，未经当地确认不应视为普遍标志物。
 
-- **reported**: Communities dominated by ANME-1 archaea yielded internally cyclized tetraether lipids typical of thermophiles. (Abstract and Results: ANME-1 lipids.)
-  以 ANME-1 古菌为主的群落产生了嗜热生物典型的内部环化四醚脂质。（摘要与结果：ANME-1 脂质。）
-- **reported**: Communities dominated by ANME-2 archaea yielded sn-2-hydroxyarchaeol together with crocetane and crocetenes. (Abstract and Results: ANME-2 lipids.)
-  以 ANME-2 古菌为主的群落产生 sn-2-羟基古菌醇，并伴有藏花烷和藏花烯。（摘要与结果：ANME-2 脂质。）
+- **reported**: Communities dominated by ANME-1 archaea yielded internally cyclized tetraether lipids typical of thermophiles. (Discussion: Distinction between ANME-1 and ANME-2 by biomarkers; ANME-1 mats yielded cyclized tetraether lipids.)
+  以 ANME-1 古菌为主的群落产生了嗜热生物典型的内部环化四醚脂质。（讨论：用生物标志物区分 ANME-1 与 ANME-2；ANME-1 菌席产生环化四醚脂质。）
+- **reported**: Communities dominated by ANME-2 archaea yielded sn-2-hydroxyarchaeol together with crocetane and crocetenes. (Discussion: ANME-2 mats yielded sn-2-hydroxyarchaeol together with crocetane and crocetenes.)
+  以 ANME-2 古菌为主的群落产生 sn-2-羟基古菌醇，并伴有藏花烷和藏花烯。（讨论：ANME-2 菌席产生 sn-2-羟基古菌醇以及藏花烷和藏花烯。）
 
 ### Identification of Methyl Coenzyme M Reductase A ( mcrA ) Genes Associated with Methane-Oxidizing Archaea
 
@@ -11612,8 +11612,8 @@ Hallam, S. J., Girguis, P. R., Preston, C. M., Richardson, P. M., & DeLong, E. F
 
 部分 mcrA 类型的归属依据富集和系统发育一致性，并非每个类群的培养分离株。
 
-- **reported**: Four of five novel mcrA types recovered from seep sediments, incubations and fosmids were associated with ANME-1 or ANME-2. (Abstract and Results: mcrA assignments.)
-  从冷泉沉积物、培养物和 fosmid 中获得的五个新 mcrA 类型里，有四个与 ANME-1 或 ANME-2 相关。（摘要与结果：mcrA 归属。）
+- **reported**: Four of five novel mcrA types recovered from seep sediments, incubations and fosmids were associated with ANME-1 or ANME-2. (Identification of mcrA in MOA: mcrA groups a and b correspond to ANME-1, and groups c and d to ANME-2.)
+  从冷泉沉积物、培养物和 fosmid 中获得的五个新 mcrA 类型里，有四个与 ANME-1 或 ANME-2 相关。（甲烷氧化古菌中 mcrA 的鉴定：mcrA 类群 a 与 b 对应 ANME-1，类群 c 与 d 对应 ANME-2。）
 - **reported**: ANME were not detected in non-seep sediment before incubation, but methane-oxidizing archaea grew in bioreactor enrichments of both seep and non-seep sediments. (Results: seep and non-seep enrichments.)
   培养前在非冷泉沉积物中未检出 ANME，但冷泉与非冷泉沉积物的生物反应器富集中都长出了甲烷氧化古菌。（结果：冷泉与非冷泉富集。）
 
@@ -11653,8 +11653,8 @@ Lanoil, B. D., Sassen, R., La Duc, M. T., Sweet, S. T., & Nealson, K. H. (2001).
 
 克隆文库显示的是存在而非活性。由于烃类造成高荧光背景，细胞计数是最低估计。
 
-- **reported**: DAPI counts averaged about 1.0 × 10^6 cells ml−1 in Gulf of Mexico gas hydrate and 1.5 × 10^9 cells g−1 in hydrate-associated sediments. (Abstract and Results: Direct microscopic counts of cells in hydrate, Table 3.)
-  墨西哥湾天然气水合物中 DAPI 计数平均约 1.0 × 10^6 个细胞/毫升，水合物相关沉积物中约 1.5 × 10^9 个细胞/克。（摘要与结果：水合物中细胞的直接显微计数，表 3。）
+- **reported**: DAPI counts averaged about 1.0 × 10^6 cells ml−1 in Gulf of Mexico gas hydrate and 1.5 × 10^9 cells g−1 in hydrate-associated sediments. (Results, Cell counts and Table 3: about 10^6 cells ml−1 in decomposed hydrate and about 10^9 cells g−1 in sediments.)
+  墨西哥湾天然气水合物中 DAPI 计数平均约 1.0 × 10^6 个细胞/毫升，水合物相关沉积物中约 1.5 × 10^9 个细胞/克。（结果：细胞计数与表 3：分解水合物中约每毫升 10^6 个细胞，沉积物中约每克 10^9 个细胞。）
 - **reported**: Archaeal clones from sediment-free hydrate AT425 included ANME-1 and ANME-2 sequences, groups previously associated with anaerobic methane oxidation. (Results: Archaea from sediment-free hydrate AT425, Figure 3 and Table 4.)
   无沉积物附着的水合物 AT425 的古菌克隆包含 ANME-1 与 ANME-2 序列，这些类群先前与甲烷厌氧氧化相关。（结果：无沉积物附着水合物 AT425 中的古菌，图 3 与表 4。）
 
@@ -15463,8 +15463,8 @@ Trail Valley Creek 的自动箱观测，加上 2018—2021 年手动观测，合
 
 - **reported**: Consumption of atmospheric CH4 occurred at all four sites at a mean rate of 0.092 ± 0.011 mg CH4 m−2 h−1. (Abstract.)
   四个站点都出现大气甲烷消耗，平均速率为 0.092 ± 0.011 mg CH4 m−2 h−1。（摘要。）
-- **inferred**: Soil moisture outweighed temperature as an abiotic control of CH4 uptake, with drier soils taking up more methane. (Abstract and Discussion.)
-  土壤湿度作为甲烷吸收的非生物控制因子超过温度，较干土壤吸收更多甲烷。（摘要与讨论。）
+- **inferred**: Soil moisture outweighed temperature as an abiotic control of CH4 uptake, with drier soils taking up more methane. (Discussion and conclusions: soil moisture is the most important abiotic driver of CH4 uptake, with drier soils taking up more methane.)
+  土壤湿度作为甲烷吸收的非生物控制因子超过温度，较干土壤吸收更多甲烷。（讨论与结论：土壤湿度是甲烷吸收最重要的非生物驱动因子，较干土壤吸收更多甲烷。）
 
 ### Unavoidable future increase in West Antarctic ice-shelf melting over the twenty-first century
 
@@ -15710,8 +15710,8 @@ Macfarlane, A. R., Schneebeli, M., Dadic, R., Tavri, A., Immerz, A., Polashenski
 
 - **reported**: The combined series includes temperature, density, snow water equivalent, salinity and water δ¹⁸O across three observatories. (Technical Validation, Fig. 8a–g and caption.)
   汇总序列涵盖三个观测站的温度、密度、雪水当量、盐度和水体 δ¹⁸O 记录。（技术验证，图 8a—g 及图注。）
-- **reported**: The corrected site maps cover 25 October 2019–15 May 2020 for CO1 and 13 June–30 July 2020 for CO2. (Methods, corrected captions to Figs. 3 and 4; author correction 10.1038/s41597-023-02413-7.)
-  更正后，CO1 站点图覆盖 2019 年 10 月 25 日至 2020 年 5 月 15 日，CO2 覆盖 2020 年 6 月 13 日至 7 月 30 日。（方法中图 3、4 的修订图注；作者更正 10.1038/s41597-023-02413-7。）
+- **reported**: The corrected site maps cover 25 October 2019–15 May 2020 for CO1 and 13 June–30 July 2020 for CO2. (Figure 3 caption: CO1 maps cover 2019-10-25 to 2020-05-15; Figure 4 caption: CO2 maps cover 2020-06-13 to 2020-07-30.)
+  更正后，CO1 站点图覆盖 2019 年 10 月 25 日至 2020 年 5 月 15 日，CO2 覆盖 2020 年 6 月 13 日至 7 月 30 日。（图 3 说明：CO1 地图覆盖 2019-10-25 至 2020-05-15；图 4 说明：CO2 地图覆盖 2020-06-13 至 2020-07-30。）
 
 ### Continuous observations of the surface energy budget and meteorology over the Arctic sea ice during MOSAiC
 
@@ -16060,8 +16060,8 @@ Kang, S. M., Yu, Y., Deser, C., Zhang, X., Kang, I.-S., Lee, S.-S., Rodgers, K. 
 
 该遥相关是模式结果，其强度取决于云反馈与历史强迫，而不是直接的观测归因。
 
-- **modeled**: In the model with stronger subtropical cloud feedbacks, constraining Southern Ocean SSTs to observations produced Antarctic sea-ice expansion, southeastern tropical Pacific cooling, a northward-shifted Hadley circulation, Aleutian low weakening and North Pacific warming. (Abstract and Discussion.)
-  在副热带云反馈较强的模式中，把南大洋海表温度约束到观测后，出现南极海冰扩张、东南热带太平洋降温、哈得来环流北移、阿留申低压减弱和北太平洋增暖。（摘要与讨论。）
+- **modeled**: In the model with stronger subtropical cloud feedbacks, constraining Southern Ocean SSTs to observations produced Antarctic sea-ice expansion, southeastern tropical Pacific cooling, a northward-shifted Hadley circulation, Aleutian low weakening and North Pacific warming. (Discussion: Southern Ocean SST decreases produced Antarctic sea-ice expansion, southeastern tropical Pacific cooling and related circulation changes.)
+  在副热带云反馈较强的模式中，把南大洋海表温度约束到观测后，出现南极海冰扩张、东南热带太平洋降温、哈得来环流北移、阿留申低压减弱和北太平洋增暖。（讨论：南大洋海表温度下降引起南极海冰扩张、东南热带太平洋降温及相关环流变化。）
 - **modeled**: The Southern Ocean teleconnection was largely indiscernible in the CMIP5-generation model with unrealistically weak cloud feedbacks. (Discussion.)
   在云反馈弱得不真实的 CMIP5 一代模式中，南大洋遥相关基本无法辨识。（讨论。）
 
@@ -17149,8 +17149,8 @@ Magnússon, R. Í., Hamm, A., Karsanaev, S. V., Limpens, J., Kleijn, D., Frampto
 
 试验仅覆盖一个西伯利亚站点、一种灌溉处理；作者指出降雨效应可能随土壤质地与层理而变。
 
-- **reported**: A 120% increase (+100 mm) in summer rainfall enhanced thaw depth by up to 35%. (Abstract and field irrigation results.)
-  夏季降雨增加 120%（+100 毫米）使融化深度最多增加 35%。（摘要与野外灌溉结果。）
+- **reported**: A 120% increase (+100 mm) in summer rainfall enhanced thaw depth by up to 35%. (Results and discussion: Field irrigation experiment; thaw depth increased by up to 35% under a 120% rainfall increase.)
+  夏季降雨增加 120%（+100 毫米）使融化深度最多增加 35%。（结果与讨论：田间灌溉实验；降雨增加 120% 时融化深度最多增加 35%。）
 - **reported**: Thaw depths remained higher in irrigated plots than in controls in early August of the two following summers, by 4.3 cm (+18%) in 2019 and 5.6 cm (+35%) in 2020. (Field irrigation experiment.)
   随后两个夏季的 8 月初，灌溉样地融化深度仍高于对照，2019 年高 4.3 厘米（+18%），2020 年高 5.6 厘米（+35%）。（野外灌溉试验。）
 
@@ -18345,8 +18345,8 @@ MOSAiC 漂流沿线北极中部上空的空气。
 
 单艘漂流船无法代表整个北冰洋。
 
-- **reported**: The MOSAiC dataset covers CO2, methane, nitrous oxide, ozone, carbon monoxide, dimethylsulfide, sulfur dioxide and mercury, with some volatile organic compounds. (Methods; Data Records)
-  MOSAiC 数据集涵盖 CO2、甲烷、氧化亚氮、臭氧、一氧化碳、二甲基硫、二氧化硫和汞，以及部分挥发性有机物。（Methods; Data Records）
+- **reported**: The MOSAiC dataset covers CO2, methane, nitrous oxide, ozone, carbon monoxide, dimethylsulfide, sulfur dioxide and mercury, with some volatile organic compounds. (Background & Summary: MOSAiC surface measurements of CO2, CH4, N2O, O3, CO, DMS, SO2, Hg(0) and selected VOCs.)
+  MOSAiC 数据集涵盖 CO2、甲烷、氧化亚氮、臭氧、一氧化碳、二甲基硫、二氧化硫和汞，以及部分挥发性有机物。（背景与总结：MOSAiC 表层测量包括二氧化碳、甲烷、氧化亚氮、臭氧、一氧化碳、二甲基硫、二氧化硫、单质汞和部分挥发性有机物。）
 - **reported**: Comparing MOSAiC instruments showed that one carbon monoxide series read 17.5% too low and one ozone series 19.0% too low. (Technical Validation)
   MOSAiC 仪器比对显示，一组一氧化碳数据偏低 17.5%，一组臭氧数据偏低 19.0%。（Technical Validation）
 
@@ -18907,8 +18907,8 @@ von Appen, W.-J., Waite, A. M., Bergmann, M., Bienhold, C., Boebel, O., Bracher,
 
 对比来自同一锚系的两个年份，年初冰藻输出未被完全计入。
 
-- **reported**: Compared with ice-unaffected conditions, sea-ice-derived meltwater stratification slowed the biological carbon pump by 4 months, shifting the system from export toward retention. (Abstract.)
-  与不受海冰影响的条件相比，海冰融水层结使生物碳泵减缓 4 个月，系统由输出转向滞留。（摘要。）
+- **reported**: Compared with ice-unaffected conditions, sea-ice-derived meltwater stratification slowed the biological carbon pump by 4 months, shifting the system from export toward retention. (Results and Discussion: meltwater regime retained production in the upper ocean for about 4 months, Figure 6d.)
+  与不受海冰影响的条件相比，海冰融水层结使生物碳泵减缓 4 个月，系统由输出转向滞留。（结果与讨论：融水状态使生产在上层海洋保留约 4 个月，图 6d。）
 - **reported**: Between early March and late August, more than twice as much particulate organic carbon reached the seafloor in the mixed-layer regime than in the meltwater regime. (Discussion.)
   3 月初至 8 月底，混合层状态下到达海底的颗粒有机碳是融水状态下的两倍以上。（讨论。）
 
@@ -19226,8 +19226,8 @@ RCP 8.5 情景下 1981—2100 年的模拟。
 
 结果来自一个气候模式和一个高排放情景。
 
-- **modeled**: The overturning weakened by 0.073 ± 0.003 Sv per year in 1981–2100 in the standard projection, against no significant change in the fixed run. (Methods: the NCAR CCSM4)
-  在标准预估中，1981—2100 年翻转环流每年减弱 0.073 ± 0.003 Sv，而固定试验中没有显著变化。（Methods: the NCAR CCSM4）
+- **modeled**: The overturning weakened by 0.073 ± 0.003 Sv per year in 1981–2100 in the standard projection, against no significant change in the fixed run. (Results: during 1981–2100, AMOC weakened by 0.073 ± 0.003 Sv per year in CCSM4, with no significant change in the fixed-AMOC run.)
+  在标准预估中，1981—2100 年翻转环流每年减弱 0.073 ± 0.003 Sv，而固定试验中没有显著变化。（结果：1981—2100 年，CCSM4 中大西洋经向翻转环流每年减弱 0.073 ± 0.003 Sv，固定翻转环流试验无显著变化。）
 - **modeled**: The weakened overturning prevented more than 10% of the loss of summer sea-ice concentration in the central Arctic in 2061–2080. (Results: AMOC impacts on Arctic sea ice)
   翻转环流减弱使 2061—2080 年北冰洋中央夏季海冰密集度的损失减少了 10% 以上。（结果: AMOC impacts on Arctic sea ice）
 
@@ -19736,10 +19736,10 @@ Coumou, D., Di Capua, G., Vavrus, S., Wang, L., & Wang, S. (2018). The influence
 
 该文是综述，并指出这些非线性相互作用尚未得到很好的定量。
 
-- **synthesized**: Three leading hypotheses link Arctic change to mid-latitude summer weather: weakened storm tracks, shifted jet streams and amplified quasi-stationary waves. (Abstract and main review sections.)
-  三个主要假说把北极变化与中纬度夏季天气联系起来：风暴路径减弱、急流移动和准定常波增强。（摘要与主要综述部分。）
-- **synthesized**: Interactions between Arctic teleconnections and other remote and regional feedbacks could favour more persistent hot-dry extremes, but those interactions are not well quantified. (Abstract and Discussion.)
-  北极遥相关与其他远程及区域反馈之间的相互作用，可能有利于更持久的干热极端事件，但这些相互作用尚未得到很好的定量。（摘要与讨论。）
+- **synthesized**: Three leading hypotheses link Arctic change to mid-latitude summer weather: weakened storm tracks, shifted jet streams and amplified quasi-stationary waves. (Review sections: weakened storm tracks, shifted jets and amplified quasi-stationary waves.)
+  三个主要假说把北极变化与中纬度夏季天气联系起来：风暴路径减弱、急流移动和准定常波增强。（综述章节：风暴路径减弱、急流移动与准定常波增强。）
+- **synthesized**: Interactions between Arctic teleconnections and other remote and regional feedbacks could favour more persistent hot-dry extremes, but those interactions are not well quantified. (Combined effects: interactions among Arctic teleconnections and regional feedbacks could favour persistent hot-dry extremes, but are not well quantified.)
+  北极遥相关与其他远程及区域反馈之间的相互作用，可能有利于更持久的干热极端事件，但这些相互作用尚未得到很好的定量。（综合效应：北极遥相关与区域反馈的相互作用可能有利于持续干热极端事件，但尚未很好量化。）
 
 ### Degrading permafrost puts Arctic infrastructure at risk by mid-century
 
@@ -20090,10 +20090,10 @@ Kortsch, S., Primicerio, R., Fossheim, M., Dolgov, A. V., & Aschan, M. (2015). C
 
 该分析是对汇编食性的网络比较，并非对每一条摄食关系的新野外普查。
 
-- **synthesized**: The Arctic Barents Sea food web was more modular and less connected than the boreal food web. (Abstract and Results: structural comparison.)
-  北极巴伦支海食物网比北方食物网具有更高的模块度和更低的连接度。（摘要与结果：结构比较。）
-- **synthesized**: Boreal fish moving poleward into the Arctic Barents Sea are highly generalist, a property that increases connectance and reduces modularity in the Arctic food web. (Abstract and Discussion.)
-  向极进入北极巴伦支海的北方鱼类高度广食，这一特性会提高北极食物网的连接度并降低模块度。（摘要与讨论。）
+- **synthesized**: The Arctic Barents Sea food web was more modular and less connected than the boreal food web. (Results: Topological properties; the boreal web had higher connectance, and the Arctic web was more modular.)
+  北极巴伦支海食物网比北方食物网具有更高的模块度和更低的连接度。（结果：拓扑性质；北方食物网连通度更高，北极食物网模块化更强。）
+- **synthesized**: Boreal fish moving poleward into the Arctic Barents Sea are highly generalist, a property that increases connectance and reduces modularity in the Arctic food web. (Discussion and conclusion: inclusion of boreal super-generalists decreases modularity.)
+  向极进入北极巴伦支海的北方鱼类高度广食，这一特性会提高北极食物网的连接度并降低模块度。（讨论与结论：纳入北方超级广食者会降低模块化。）
 
 ### Climate trends in the Arctic as observed from space
 
@@ -21939,8 +21939,8 @@ Meire, L., Paulsen, M. L., Meire, P., Rysgaard, S., Hopwood, M. J., Sejr, M. K.,
 
 每个峡湾仅有一个站点、一个年份，因此这是配对个案，而不是全格陵兰调查。
 
-- **reported**: The fjord influenced by the land-terminating glacier had only one-third of the annual productivity and half the CO2 uptake of the fjord downstream from marine-terminating glaciers. (Abstract and Main text.)
-  受陆地终止型冰川影响的峡湾，年生产力仅为海洋终止型冰川下游峡湾的三分之一，二氧化碳吸收量为其一半。（摘要与正文。）
+- **reported**: The fjord influenced by the land-terminating glacier had only one-third of the annual productivity and half the CO2 uptake of the fjord downstream from marine-terminating glaciers. (Main text: annual primary production about 90 versus 30 gC m−2 yr−1, and April–September CO2 uptake about 42 versus 24 gC m−2.)
+  受陆地终止型冰川影响的峡湾，年生产力仅为海洋终止型冰川下游峡湾的三分之一，二氧化碳吸收量为其一半。（正文：年初级生产约 90 对 30 gC m−2 yr−1，4—9 月二氧化碳吸收约 42 对 24 gC m−2。）
 - **reported**: From June to September, bacterial abundance in Ameralik surface waters was up to ten times higher than in Nuup Kangerlua, and an August surface sample in Ameralik reached 3.7 × 10^6 cells ml−1. (Main text: heterotrophic microorganisms.)
   6—9 月，Ameralik 表层细菌丰度最高可达 Nuup Kangerlua 的 10 倍；Ameralik 8 月表层样品达到每毫升 3.7 × 10^6 个细胞。（正文：异养微生物。）
 
@@ -23750,10 +23750,10 @@ Near, T. J., Dornburg, A., Kuhn, K. L., Eastman, J. T., Pennington, J. N., Patar
 
 时间判断是系统发育推断，并非对每一支系的直接化石普查。
 
-- **inferred**: Major ecological diversification of Antarctic notothenioids occurred at least 10 million years after the origin of antifreeze glycoproteins, during Late Miocene cooling. (Abstract and Results: timing of diversification.)
-  南极鱼的主要生态多样化发生在抗冻糖蛋白起源至少 1,000 万年之后，处于晚中新世降温期。（摘要与结果：多样化时间。）
-- **inferred**: The delay between antifreeze origin and later diversification indicates that antifreeze glycoproteins were not the sole trigger of the notothenioid adaptive radiation. (Abstract and Discussion.)
-  抗冻蛋白起源与后来多样化之间的时间间隔表明，抗冻糖蛋白并不是南极鱼适应辐射的唯一触发因素。（摘要与讨论。）
+- **inferred**: Major ecological diversification of Antarctic notothenioids occurred at least 10 million years after the origin of antifreeze glycoproteins, during Late Miocene cooling. (Results and Discussion: major living notothenioid diversity originated more than 10 million years after the Antarctic clade, during Late Miocene cooling.)
+  南极鱼的主要生态多样化发生在抗冻糖蛋白起源至少 1,000 万年之后，处于晚中新世降温期。（结果与讨论：现存南极鱼主要多样性起源于南极分支之后一千多万年，与晚中新世降温一致。）
+- **inferred**: The delay between antifreeze origin and later diversification indicates that antifreeze glycoproteins were not the sole trigger of the notothenioid adaptive radiation. (Results and Discussion: the delay after AFGP origin indicates antifreeze was not the sole trigger of the radiation.)
+  抗冻蛋白起源与后来多样化之间的时间间隔表明，抗冻糖蛋白并不是南极鱼适应辐射的唯一触发因素。（结果与讨论：抗冻糖蛋白起源之后的延迟表明抗冻并非辐射演化的唯一触发因素。）
 
 ### The Association of Antarctic Krill Euphausia superba with the Under-Ice Habitat
 
@@ -23822,8 +23822,8 @@ Trivelpiece, W. Z., Hinke, J. T., Miller, A. K., Reiss, C. S., Trivelpiece, S. G
 
 - **reported**: Adélie and chinstrap penguin populations declined more than 50% during the last 30 years at study colonies in the South Shetland Islands. (Results and Discussion (Fig. 1A).)
   南设得兰群岛研究群落中，阿德利企鹅与帽带企鹅种群在过去 30 年下降超过 50%。（结果与讨论（图 1A）。）
-- **synthesized**: The authors attribute both historical increases and recent decreases in Adélie and chinstrap penguin populations to changes in the abundance of Antarctic krill, their main prey. (Abstract and Results and Discussion.)
-  作者把阿德利企鹅与帽带企鹅历史上的增加与近期的减少，都归因于其主要饵料南极磷虾丰度的变化。（摘要与结果和讨论。）
+- **synthesized**: The authors attribute both historical increases and recent decreases in Adélie and chinstrap penguin populations to changes in the abundance of Antarctic krill, their main prey. (Results and Discussion: Adélie and chinstrap declines; Conclusion: krill abundance and penguin populations.)
+  作者把阿德利企鹅与帽带企鹅历史上的增加与近期的减少，都归因于其主要饵料南极磷虾丰度的变化。（结果与讨论：阿德利企鹅与帽带企鹅数量下降；结论：磷虾丰度与企鹅种群。）
 
 ### Super-Aggregations of Krill and Humpback Whales in Wilhelmina Bay, Antarctic Peninsula
 
@@ -23892,8 +23892,8 @@ Griffiths, H. J. (2010). Antarctic marine biodiversity – what do we know about
 
 - **synthesized**: The compiled database of Antarctic marine georeferenced records, drawn from over 100 contributing databases, was described as the largest repository of its kind to date, and SCAR-MarBIN held over 1 million distribution records representing over 5,200 species validated by taxonomic experts. ("Sources of data for analysis"; Fig. 4.)
   汇总的南极海洋地理参照记录数据库来自 100 多个数据库，被描述为迄今同类中最大的资料库；SCAR-MarBIN 拥有超过 100 万条分布记录，代表 5,200 多个经分类专家验证的物种。（"Sources of data for analysis"；图 4。）
-- **synthesized**: The author reports that poorly sampled areas include the western Weddell Sea and the eastern Ross Sea, which are hostile to marine sampling because of sea ice, and that some taxa are considerably better studied than others, with several groups lacking data or possibly sampled but not yet digitized. ("Sampling intensity" and "Which taxa have been adequately sampled and databased?".)
-  作者报告，西威德尔海和东罗斯海因海冰而难以开展海洋采样，属采样不足的区域；一些类群的研究程度明显高于另一些类群，若干类群缺少数据，或已采样但尚未数字化。（"Sampling intensity" 与 "Which taxa have been adequately sampled and databased?"。）
+- **synthesized**: The author reports that poorly sampled areas include the western Weddell Sea and the eastern Ross Sea, which are hostile to marine sampling because of sea ice, and that some taxa are considerably better studied than others, with several groups lacking data or possibly sampled but not yet digitized. (Which taxa have been adequately sampled and which have not?; Known and Unknown: western Weddell Sea and eastern Ross Sea.)
+  作者报告，西威德尔海和东罗斯海因海冰而难以开展海洋采样，属采样不足的区域；一些类群的研究程度明显高于另一些类群，若干类群缺少数据，或已采样但尚未数字化。（哪些类群已被充分采样、哪些没有；已知与未知：威德尔海西部与罗斯海东部。）
 
 ### Diel vertical migration of Arctic zooplankton during the polar night
 
@@ -23960,10 +23960,10 @@ McNeil, B. I., & Matear, R. J. (2008). Southern Ocean acidification: A tipping p
 
 该阈值是碳酸盐化学预估，本身并不测量生物溶解速率。
 
-- **modeled**: A winter minimum in carbonate ion south of the Antarctic Polar Front, combined with anthropogenic CO2 uptake, is projected to cause aragonite undersaturation when atmospheric CO2 reaches about 450 ppm. (Abstract and Results: 450 ppm threshold.)
-  南极极锋以南碳酸根离子的冬季最低值，加上人为二氧化碳吸收，预计在大气二氧化碳达到约 450 ppm 时导致文石不饱和。（摘要与结果：450 ppm 阈值。）
-- **modeled**: Under the IPCC IS92a scenario, Southern Ocean wintertime aragonite undersaturation is projected to occur by 2030 and no later than 2038. (Abstract and Results: IS92a timing.)
-  在 IPCC IS92a 情景下，南大洋冬季文石不饱和预计在 2030 年前出现，且不晚于 2038 年。（摘要与结果：IS92a 时间。）
+- **modeled**: A winter minimum in carbonate ion south of the Antarctic Polar Front, combined with anthropogenic CO2 uptake, is projected to cause aragonite undersaturation when atmospheric CO2 reaches about 450 ppm. (Results: wintertime aragonite undersaturation begins near 450 ppm atmospheric CO2.)
+  南极极锋以南碳酸根离子的冬季最低值，加上人为二氧化碳吸收，预计在大气二氧化碳达到约 450 ppm 时导致文石不饱和。（结果：冬季文石不饱和约在大气二氧化碳 450 ppm 时开始。）
+- **modeled**: Under the IPCC IS92a scenario, Southern Ocean wintertime aragonite undersaturation is projected to occur by 2030 and no later than 2038. (Results: under IS92a, winter undersaturation is projected for 2030, or 2038 after accounting for air–sea CO2 disequilibrium.)
+  在 IPCC IS92a 情景下，南大洋冬季文石不饱和预计在 2030 年前出现，且不晚于 2038 年。（结果：在 IS92a 情景下，冬季不饱和预计出现在 2030 年；计入海气二氧化碳不平衡后为 2038 年。）
 
 ### Confocal Raman Microscopy Quantitatively Reveals Subcellular Metabolic Adaptation Mechanisms of Deep-Sea Mussels to Methane Deprivation
 
@@ -24204,8 +24204,8 @@ Chen (陈浩), H., Li (李梦娜), M., Zhong (钟兆山), Z., Seim, I., Wang (�
 
 该百分比是甲烷单加氧酶基因相对宿主 DNA 的定量 PCR 比值，不是全部共生菌的细胞计数。一次长期移栽不是可逆驯化曲线。
 
-- **reported**: Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average. (Methods, sample collection and the InS versus DeC comparison.)
-  冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。（方法：样品采集及完全共生组与去共生组的比较。）
+- **reported**: Mussels at the seep experienced methane up to 31,227 ppm. After 604 days at a site with about 800 ppm methane, 39-fold lower than the seep, endosymbionts decreased by 76.5% on average. (Results: Gill cell lineage landscape; methane up to 31,227 ppm and a 76.5% symbiont decrease after 604 days.)
+  冷泉处贻贝经历的甲烷浓度最高达 31,227 ppm。在甲烷约 800 ppm、比冷泉低 39 倍的地点放置 604 天后，内共生菌平均减少 76.5%。（结果：鳃细胞谱系图景；甲烷最高 31,227 ppm，604 天后共生体减少 76.5%。）
 
 ### Early holobiont-level divergence and adaptation across seafloor geochemical contrasts in the deep-sea squat lobster Shinkaia crosnieri
 
@@ -24448,10 +24448,10 @@ Discovery tags not retained / 未沿用的检索标签: Cold seeps across region
 
 抗菌结果是纯化化合物的实验室实验，并非冷泉化学的野外测量。
 
-- **reported**: Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3. (Abstract and Results: compound isolation.)
-  对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。（摘要与结果：化合物分离。）
-- **reported**: Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL. (Abstract and Results: antibacterial activity.)
-  诺比酰胺 R3 与已知化合物 A-3302-B 以 3.25—6.5 微克/毫升的最低抑菌浓度抑制多重耐药金黄色葡萄球菌 CCARM 3090。（摘要与结果：抗菌活性。）
+- **reported**: Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3. (Results 2.1 and Conclusions: genome mining of Bacillus subtilis 4-L-22 guided isolation of nobilamide Q3 and R3.)
+  对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。（结果 2.1 与结论：对 Bacillus subtilis 4-L-22 的基因组挖掘指导分离了诺比酰胺 Q3 与 R3。）
+- **reported**: Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL. (Results 2.4: nobilamide R3 and A-3302-B inhibited S. aureus CCARM 3090 with MIC values of 3.25 and 6.25 µg/mL.)
+  诺比酰胺 R3 与已知化合物 A-3302-B 抑制多重耐药金黄色葡萄球菌 CCARM 3090，最低抑菌浓度分别为 3.25 与 6.25 微克/毫升。（结果 2.4：诺比酰胺 R3 与 A-3302-B 抑制金黄色葡萄球菌 CCARM 3090，最低抑菌浓度分别为 3.25 与 6.25 µg/mL。）
 
 ### In situ observations of methane dynamics in an active cold seep of the Formosa Ridge, the South China Sea
 
@@ -24862,8 +24862,8 @@ Sun, S., Mei, Z., & Sha, Z. (2025). *Endoxocrinus (Diplocrinus) kexuei*, a new s
 
 同一块沉木上的两个标本仅证明附着；不能确定其摄食木材、依赖甲烷，或这种关联的出现频率。
 
-- **reported**: The holotype and paratype of Endoxocrinus (Diplocrinus) kexuei, MBM287584 and MBM287585, were collected from a single piece of decaying wood at the Taixinan station. (Materials and methods, sampling; Systematics, Material examined and Habitat.)
-  Endoxocrinus (Diplocrinus) kexuei 的正模和副模（MBM287584 与 MBM287585）均取自台西南该站同一块腐朽沉木。（材料与方法：采样；分类部分：检视标本与生境。）
+- **reported**: The holotype and paratype of Endoxocrinus (Diplocrinus) kexuei, MBM287584 and MBM287585, were collected from a single piece of decaying wood at the Taixinan station. (Results and discussion: Material examined; holotype MBM287584 and paratype MBM287585 from one piece of decaying wood.)
+  Endoxocrinus (Diplocrinus) kexuei 的正模和副模（MBM287584 与 MBM287585）均取自台西南该站同一块腐朽沉木。（结果与讨论：检视材料；正模 MBM287584 与副模 MBM287585 采自同一块腐木。）
 
 ### Taxonomic revision of two dominant Munidopsis species (Decapoda, Anomura, Munidopsidae) from the cold seeps in the northern South China Sea: new records and complementary descriptions
 
@@ -25233,8 +25233,8 @@ Fan Hui, Yi-Tao Lin, Maeva Perez, Jian-Wen Qiu, & Yanan Sun. (2024). A new speci
 
 该文是物种描述，并不定量这种关联的丰度或营养作用。
 
-- **reported**: Natsushima nanhaiensis is described as a new species from specimens collected at the Haima cold seep, living in the mantle cavity of a deep-sea solemyid clam. (Abstract and Results: species description.)
-  根据采自海马冷泉的标本，描述了新种南海幽蚊鳞虫，它生活在深海蛭螂蛤的外套腔中。（摘要与结果：物种描述。）
+- **reported**: Natsushima nanhaiensis is described as a new species from specimens collected at the Haima cold seep, living in the mantle cavity of a deep-sea solemyid clam. (Discussion and Conclusions: Natsushima nanhaiensis n. sp. from the Haima solemyid clam Acharax haimaensis.)
+  根据采自海马冷泉的标本，描述了新种南海幽蚊鳞虫，它生活在深海蛭螂蛤的外套腔中。（讨论与结论：来自海马蛏螂 Acharax haimaensis 的新种 Natsushima nanhaiensis。）
 - **reported**: The Haima record adds a South China Sea cold-seep occurrence to a genus previously known from three species living with bivalves in chemosynthetic habitats. (Introduction and Discussion.)
   海马记录为该属增加了南海冷泉的出现地点；此前该属已知有三个物种，生活在化能合成生境的双壳类中。（引言与讨论。）
 
@@ -25403,8 +25403,8 @@ Discovery tags not retained / 未沿用的检索标签: Cold seeps across region
 
 - **reported**: Phylogenetic analysis separated the symbiont assemblies into three environment-linked clades: two vent-type clades and one seep-type clade from Formosa Ridge mussels. (Results and Discussion.)
   系统发育分析把共生菌组装分成三个与环境相关的分支：两个热液型分支，以及来自福尔摩沙海脊贻贝的一个冷泉型分支。（结果与讨论。）
-- **reported**: Core genes essential for central metabolism and symbiosis were conserved across all clades, whereas clade-specific genes linked to heavy-metal resistance, pH homeostasis and nitrate utilization showed accelerated evolution. (Abstract.)
-  核心代谢与共生所必需的核心基因在所有分支中保守；与重金属抗性、pH 稳态和硝酸盐利用相关的分支特异基因则显示加速演化。（摘要。）
+- **reported**: Core genes essential for central metabolism and symbiosis were conserved across all clades, whereas clade-specific genes linked to heavy-metal resistance, pH homeostasis and nitrate utilization showed accelerated evolution. (Results: Function comparisons among the three clades; Discussion: core genes under purifying selection and clade-specific adaptive genes.)
+  核心代谢与共生所必需的核心基因在所有分支中保守；与重金属抗性、pH 稳态和硝酸盐利用相关的分支特异基因则显示加速演化。（结果：三个分支之间的功能比较；讨论：核心基因受纯化选择，分支特异基因与适应相关。）
 
 ### Changes in community structures and functions of the gut microbiomes of deep-sea cold seep mussels during in situ transplantation experiment
 
@@ -25725,8 +25725,8 @@ Discovery tags not retained / 未沿用的检索标签: Cold seeps across region
 
 许多互作是由互补基因与转录本推断的；原位培养被描述为对该假说的部分检验。
 
-- **reported**: Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales. (Abstract.)
-  潜铠虾刚毛上的外共生群落以甲烷氧化菌目与辫硫菌目为主，其次为弯曲菌目、亚硝化球菌目、黄杆菌目与噬几丁质菌目。（摘要。）
+- **reported**: Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales. (Results and Discussion: Taxonomic composition of S. crosnieri episymbiotic communities, Figure 2.)
+  Methylococcales 与 Thiotrichales 在 Shinkaia crosnieri 刚毛外共生群落中占优势，其后依次为 Campylobacteriales、Flavobacteriales、Chitinophagales 与 Nitrosococcales。（结果与讨论：S. crosnieri 外共生群落的分类组成，图 2。）
 - **inferred**: Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales. (Conclusions.)
   辫硫菌目基因组携带 hao；作者将其解释为可能解毒甲烷氧化菌目产生的副产物羟胺。（结论。）
 
@@ -26592,8 +26592,8 @@ Discovery tags not retained / 未沿用的检索标签: Cold seeps across region
 
 金属驱动 AOM 途径是由沉积地球化学与矿物学推断的，并非实测金属 AOM 速率；本文仅为单根岩芯。
 
-- **reported**: At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf. (Abstract and Results.)
-  在 SH3 站，0—6 mbsf 被解释为以有机碎屑硫酸盐还原为主，7—15 mbsf 为古硫酸盐—甲烷转换带，现代转换带主要位于 19—25 mbsf。（摘要与结果。）
+- **reported**: At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf. (Results and Discussion 5.1–5.2 and Conclusions: modern SMTZ described as 19–25 mbsf in the results and 19–21 mbsf in the conclusions.)
+  在 SH3 站，0—6 mbsf 被解释为以有机碎屑硫酸盐还原为主，7—15 mbsf 为古硫酸盐—甲烷转换带。结果将现代转换带置于约 19—25 mbsf，而结论称其主要位于 19—21 mbsf。（结果与讨论 5.1—5.2 及结论：结果将现代硫酸盐—甲烷转换带写为 19—25 mbsf，结论写为 19—21 mbsf。）
 - **inferred**: Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage. (Conclusions.)
   现代转换带碳酸盐主要为低镁方解石与文石，古转换带碳酸盐主要为高镁矿物；作者把后期高镁矿物解释为金属驱动 AOM 阶段的产物。（结论。）
 

@@ -2130,8 +2130,8 @@
             "对各海区采样强度和数据库类群覆盖度的评估。"
           ],
           "locator": [
-            "\"Sampling intensity\" and \"Which taxa have been adequately sampled and databased?\".",
-            "\"Sampling intensity\" 与 \"Which taxa have been adequately sampled and databased?\"。"
+            "Which taxa have been adequately sampled and which have not?; Known and Unknown: western Weddell Sea and eastern Ross Sea.",
+            "哪些类群已被充分采样、哪些没有；已知与未知：威德尔海西部与罗斯海东部。"
           ]
         }
       ]
