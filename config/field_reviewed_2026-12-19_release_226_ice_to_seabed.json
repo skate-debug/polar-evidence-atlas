@@ -1333,8 +1333,8 @@
             "各方法的采样年份与站点清单。"
           ],
           "locator": [
-            "Experimental Design §§4.1–4.2.",
-            "实验设计 4.1、4.2 节。"
+            "Data collection: eDNA samples were collected at 8 sites in 2022; bacterial counts came from 14 sites in 2023.",
+            "数据收集：2022 年在 8 个站点采集环境 DNA；细菌计数来自 2023 年的 14 个站点。"
           ]
         },
         {
@@ -1350,8 +1350,8 @@
             "浮游动物采样清单。"
           ],
           "locator": [
-            "Experimental Design §4.4, zooplankton sampling.",
-            "实验设计 4.4 节，浮游动物采样。"
+            "Data collection: 33 zooplankton samples from 25 sites; deep sites were sampled above and below the halocline.",
+            "数据收集：25 个站点共 33 个浮游动物样品；深水站点在盐跃层上下分别采样。"
           ]
         }
       ],
@@ -1821,8 +1821,8 @@
             "分布图对应的日期区间，不代表连续无缺测的观测期。"
           ],
           "locator": [
-            "Methods, corrected captions to Figs. 3 and 4; author correction 10.1038/s41597-023-02413-7.",
-            "方法中图 3、4 的修订图注；作者更正 10.1038/s41597-023-02413-7。"
+            "Figure 3 caption: CO1 maps cover 2019-10-25 to 2020-05-15; Figure 4 caption: CO2 maps cover 2020-06-13 to 2020-07-30.",
+            "图 3 说明：CO1 地图覆盖 2019-10-25 至 2020-05-15；图 4 说明：CO2 地图覆盖 2020-06-13 至 2020-07-30。"
           ]
         }
       ],

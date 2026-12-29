@@ -594,6 +594,10 @@
       "classic_top_per_query": 40,
       "classic_min_local_citations": 12,
       "recent_min_local_citations": 6,
+      "supplement_dois": [
+        "10.1128/mbio.01348-15",
+        "10.1038/ismej.2015.145"
+      ],
       "topic": "@seep",
       "foundation_topic": "@seep|@seep_context|seabed fluid flow|fluid escape|chemosynthe",
       "context": "@marine_context",

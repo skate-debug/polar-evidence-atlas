@@ -1,12 +1,14 @@
 # South China Sea cold-seep literature: APA 7
 
-Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-24.
+Publication discovery window: 2016-10-12 to 2026-11-05. Latest source-review ledger: 2026-12-25.
 
-364 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 364 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
+370 unique inventory DOI records. Bibliographic metadata has been independently retrieved for 370 records. This discovery bibliography also preserves screened background, excluded records, notices and preprints; it is not a count of distinct included studies. Inventory membership does not mean full-text review. Scientific claims should be traced to curated profiles or checked directly against the original paper.
 
 Bao, R., Che, Y., Liu, M., Zhang, N., Zhou, Y., Dong, L., Li, S., Sherwood, O. A., Yu, M., Chen, Z., Yang, S., Wang, N., Zhu, L., Chen, J., Bao, M., Li, H., Chen, L., Wu, W., Ma, H., & Burdige, D. J. (2026). Efficient preservation of old methane-derived organic carbon in deep-sea surface sediments. *Nature Communications, 17*(1), Article 7668. https://doi.org/10.1038/s41467-026-74250-2
 
 Cai, C., Feng, J.-C., Wu, G., Hou, R., Chen, X., Liu, J., Zhang, X., & Zhang, S. (2025). Combined uranium-series and trace elements analysis in cold seep bivalves: Possibility in hundred-year-scale reconstruction of deep-sea temperature and acidification. *Frontiers in Marine Science, 12*, Article 1528106. https://doi.org/10.3389/fmars.2025.1528106
+
+Cai, R., He, W., Liu, R., Zhang, J., Zhang, X., & Sun, C. (2022). Deep-sea *In Situ* insights into the formation of zero-valent sulfur driven by a bacterial thiosulfate oxidation pathway. *mBio, 13*(4), Article e00143-22. https://doi.org/10.1128/mbio.00143-22
 
 Cao, C., Wang, H., Ge, Y., Wang, W., Guo, J., Zhou, P., Gao, F., & Chen, J. (2022). Long-term in-situ monitoring and analysis of terrain in gas hydrate trial harvesting area. *Sensors, 22*(4), Article 1351. https://doi.org/10.3390/s22041351
 
@@ -35,6 +37,8 @@ Chen, C., Liu, X., Gu, X., Qiu, J.-W., & Sun, J. (2024). Integrative taxonomy of
 Chen, C., Zhong, L., Wan, Z., Cheng, C., Zhou, W., & Xu, X. (2022). Geochemical characteristics of cold-seep carbonates in Shenhu area, South China Sea. *Journal of Oceanology and Limnology, 40*(3), 969–985. https://doi.org/10.1007/s00343-021-1112-z
 
 Chen, C., Zhong, Z., Qiu, J.-W., & Sun, J. (2023). A new *Paralepetopsis* limpet from a South China Sea seep hints at a paraphyletic Neolepetopsidae. *Zoological Studies, 62*, Article 26. https://doi.org/10.6620/zs.2023.62-26
+
+Chen, F., Wang, X., Li, N., Cao, J., Bayon, G., Peckmann, J., Hu, Y., Gong, S., Cheng, H., Edwards, R. L., Ning, Y., Jin, M., Huang, H., Wu, C., Sun, Y., Chen, H., Zhou, Y., Chen, D., & Feng, D. (2019). Gas hydrate dissociation during sea‐level highstand inferred from u/th dating of seep carbonate from the South China Sea. *Geophysical Research Letters, 46*(23), 13928–13938. https://doi.org/10.1029/2019gl085643
 
 Chen, H., Zhao, J., Liang, Q., Li, J., Feng, J., Xiao, X., Chen, Z., Li, Y., & Xiong, Y. (2025). Methane clumped isotopes of shallow gas hydrates in the Haima cold seeps, South China Sea: Implications for marine carbon cycling and sequestration. *Marine and Petroleum Geology, 180*, Article 107449. https://doi.org/10.1016/j.marpetgeo.2025.107449
 
@@ -149,6 +153,8 @@ Han, Y., Deng, Z., Peng, Y., Peng, J., Cao, L., Xu, Y., Yang, Y., Zhou, H., Zhan
 Han, Y., Liao, J., Li, C., Xing, F., Peng, J., Liu, X., Xie, W., Wu, F., Jian, H., Cheng, R., & Dong, X. (2026). Co-occurrence of diverse defense systems shapes complex microbe-virus relationships in deep-sea cold seeps. *Nature Communications, 17*(1), Article 1427. https://doi.org/10.1038/s41467-025-68174-6
 
 Hao, Q., Jiang, L., Yu, H., Chen, C., Deng, Z., Zhou, H., Deng, Y., Lai, H., Cao, J., & Zhang, C. (2026). Hydrostatic pressure drives metabolic strategies for anaerobic hydrocarbon degradation in cold seep sediments: From autonomy to syntrophic cooperation revealed by metagenomics. *Marine Environmental Research, 221*, Article 108254. https://doi.org/10.1016/j.marenvres.2026.108254
+
+He, W., Li, M., Wang, M., Guo, X., Chen, H., Zhong, Z., Xi, S., Li, L., Zhang, Y., Zhuo, J., Du, Z., Luan, Z., Li, C., & Zhang, X. (2026). Confocal Raman microscopy quantitatively reveals subcellular metabolic adaptation mechanisms of deep-sea mussels to methane deprivation. *Environmental Science & Technology, 60*(3), 2578–2589. https://doi.org/10.1021/acs.est.5c13105
 
 He, X., Xu, T., Chen, C., Liu, X., Li, Y.-X., Zhong, Z., Gu, X., Lin, Y.-T., Lan, Y., Yan, G., Sun, Y., Qiu, J.-W., Qian, P.-Y., & Sun, J. (2023). Same (sea) bed different dreams: Biological community structure of the Haima seep reveals distinct biogeographic affinities. *The Innovation Geoscience, 1*(2), Article 100019. https://doi.org/10.59717/j.xinn-geo.2023.100019
 
@@ -320,6 +326,8 @@ Lin, Y., Sun, J., Zhou, X., Zhong, C., Yang, X., Yu, L., Sun, J., Qian, P.-Y., &
 
 Lin, Y.-T., Han, W., Perez, M., Ip, J. C.-H., Xu, T., Leung, K. S.-Y., Lu, Y., Bao, L., Sun, J., Wang, S., Bao, Z., & Qiu, J.-W. (2026). Glass scallop genome reveals key adaptations to deep-sea environments and ectosymbiosis. *Nature Communications, 17*(1), Article 4713. https://doi.org/10.1038/s41467-026-71169-6
 
+Lin, Y.-T., Ip, J. C.-H., He, X., Gao, Z.-M., Perez, M., Xu, T., Sun, J., Qian, P.-Y., & Qiu, J.-W. (2024). Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration. *The ISME Journal, 18*(1), Article wrae048. https://doi.org/10.1093/ismejo/wrae048
+
 Ling, J., Guan, H., Liu, L., Tao, J., Li, J., Dong, J., & Zhang, S. (2020). The diversity, composition, and putative functions of gill-associated bacteria of bathymodiolin mussel and vesicomyid clam from Haima cold seep, South China Sea. *Microorganisms, 8*(11), Article 1699. https://doi.org/10.3390/microorganisms8111699
 
 Ling, Y., Chen, X., Wu, D., Zhang, Q., Mao, S., Jin, G., Liu, J., Zhai, H., Yang, C., Su, Z., & Wu, N. (2025). The process of trace metals enrichment in pyrite under methane seepage in the northern South China Sea. *Frontiers in Marine Science, 12*, Article 1653453. https://doi.org/10.3389/fmars.2025.1653453
@@ -486,11 +494,15 @@ Wang, F., Mei, S., Bu, X., Yang, F., Chen, J., & Zhao, Z. (2026). Quantifying th
 
 Wang, H., Fu, X., Zhao, C., Luan, Z., & Li, C. (2021). A deep learning model to recognize and quantitatively analyze cold seep substrates and the dominant associated species. *Frontiers in Marine Science, 8*, Article 775433. https://doi.org/10.3389/fmars.2021.775433
 
+Wang, H., He, K., Zhang, H., Zhang, Q., Cao, L., Li, J., Zhong, Z., Chen, H., Zhou, L., Lian, C., Wang, M., Chen, K., Qian, P.-Y., & Li, C. (2024). Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing. *eLife, 12*, Article RP88294. https://doi.org/10.7554/elife.88294
+
 Wang, H., Liu, H., Wang, X., Zhang, J., Sirenko, B. I., Liu, C., Dong, D., & Li, X. (2022). Stirring the deep, disentangling the complexity: Report on the third species of Thermochiton (mollusca: Polyplacophora) from Haima cold seeps. *Frontiers in Marine Science, 9*, Article 889022. https://doi.org/10.3389/fmars.2022.889022
 
 Wang, H., Wang, X., Cao, L., Zhong, Z., Luan, Z., & Li, C. (2023). Macrofauna community of the cold seep area at Site F, South China Sea. *Frontiers in Marine Science, 10*, Article 1068916. https://doi.org/10.3389/fmars.2023.1068916
 
 Wang, H., Wang, X., Wang, M., & Li, C. (2025). Isotopic signatures and nutritional composition of selected macrobenthos from the Site F cold seep in the South China Sea. *Deep Sea Research Part I: Oceanographic Research Papers, 220*, Article 104501. https://doi.org/10.1016/j.dsr.2025.104501
+
+Wang, H., Xiao, H., Feng, B., Lan, Y., Fung, C. W., Zhang, H., Yan, G., Lian, C., Zhong, Z., Li, J., Wang, M., Wu, A. R., Li, C., & Qian, P.-Y. (2024). Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm. *Science Advances, 10*(30), Article eadn3053. https://doi.org/10.1126/sciadv.adn3053
 
 Wang, H., Zhang, H., Zhong, Z., Sun, Y., Wang, M., Chen, H., Zhou, L., Cao, L., Lian, C., & Li, C. (2021). Molecular analyses of the gill symbiosis of the bathymodiolin mussel *Gigantidas platifrons*. *iScience, 24*(1), Article 101894. https://doi.org/10.1016/j.isci.2020.101894
 

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T06:06:02.582136+00:00",
-  "since": "2016-12-19",
-  "until": "2026-12-19",
+  "generated_at": "2026-12-25T16:54:21.112727+00:00",
+  "since": "2016-12-25",
+  "until": "2026-12-25",
   "collection": "global-cold-seeps",
   "queries": [
     {
@@ -12371,6 +12371,75 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-1038-s41586-025-09317-z",
+      "doi": "10.1038/s41586-025-09317-z",
+      "title": "Flourishing chemosynthetic life at the greatest depths of hadal trenches",
+      "publication_date": "2025-07-30",
+      "year": 2025,
+      "authors": [
+        "Xiaotong Peng",
+        "Mengran Du",
+        "Andrey Gebruk",
+        "Shuangquan Liu",
+        "Zhaoming Gao",
+        "Ronnie N. Glud",
+        "Peng Zhou",
+        "Ruoheng Wang",
+        "Ashley A. Rowden",
+        "Gennady M. Kamenev",
+        "Anastassya S. Maiorova",
+        "Dominic Papineau",
+        "Shun Chen",
+        "Jinwei Gao",
+        "Helu Liu",
+        "Yuan He",
+        "Inna L. Alalykina",
+        "Igor Yu. Dolmatov",
+        "Hanyu Zhang",
+        "Xuegong Li",
+        "Marina V. Malyutina",
+        "Shamik Dasgupta",
+        "Anastasiia A. Saulenko",
+        "Vladimir A. Shilov",
+        "Shuting Liu",
+        "Tongtong Xie",
+        "Yuangao Qu",
+        "Xikun Song",
+        "Haibin Zhang",
+        "Hao Liu",
+        "Weijia Zhang",
+        "Xiaoxia Huang",
+        "Hongzhou Xu",
+        "Wenjing Xu",
+        "Vladimir V. Mordukhovich",
+        "Andrey V. Adrianov"
+      ],
+      "journal": "Nature",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41586-025-09317-z",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC12443634",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-1111-eva-70125",
       "doi": "10.1111/eva.70125",
       "title": "Epigenetic Responses to Anthropogenic Versus Natural Sources of Oil Exposure Differ in Wild Arctic Seabird Populations.",
@@ -13140,6 +13209,48 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1126-sciadv-adq5232",
+      "doi": "10.1126/sciadv.adq5232",
+      "title": "Identification of key steps in the evolution of anaerobic methanotrophy in Candidatus Methanovorans (ANME-3) archaea",
+      "publication_date": "2025-06-20",
+      "year": 2025,
+      "authors": [
+        "Philip H. Woods",
+        "Daan R. Speth",
+        "Rafael Laso-Pérez",
+        "Daniel R. Utter",
+        "S. Emil Ruff",
+        "Victoria J. Orphan"
+      ],
+      "journal": "Science Advances",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1126/sciadv.adq5232",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "community",
+        "genomes",
+        "methane",
+        "phosphorus"
+      ],
+      "sites": [
+        "global-comparison"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC12180501",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -38754,6 +38865,50 @@
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
+      "id": "global-seep-candidate:10-1038-s41396-021-01175-7",
+      "doi": "10.1038/s41396-021-01175-7",
+      "title": "Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site",
+      "publication_date": "2022-02-02",
+      "year": 2022,
+      "authors": [
+        "Taiki Katayama",
+        "Hideyoshi Yoshioka",
+        "Masanori Kaneko",
+        "Miki Amo",
+        "Tetsuya Fujii",
+        "Hiroshi A Takahashi",
+        "Satoshi Yoshida",
+        "Susumu Sakata"
+      ],
+      "journal": "The ISME Journal",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41396-021-01175-7",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "community",
+        "methane",
+        "cultivation",
+        "geochemistry"
+      ],
+      "sites": [
+        "japan-seeps"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC9038717",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
       "id": "global-seep-candidate:10-1128-msystems-01279-21",
       "doi": "10.1128/msystems.01279-21",
       "title": "A Deep-Sea Bacterium Senses Blue Light via a BLUF-Dependent Pathway.",
@@ -39701,6 +39856,46 @@
         "crossref:Gulf Mexico cold seep microbiome"
       ],
       "discovery_source": "Crossref publisher-deposited metadata",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1126-sciadv-abg9739",
+      "doi": "10.1126/sciadv.abg9739",
+      "title": "Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens",
+      "publication_date": "2021-10-29",
+      "year": 2021,
+      "authors": [
+        "Kylie D. Allen",
+        "Gunter Wegener",
+        "D. Matthew Sublett",
+        "Robert J. Bodnar",
+        "Xu Feng",
+        "Jenny Wendt",
+        "Robert H. White"
+      ],
+      "journal": "Science Advances",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1126/sciadv.abg9739",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "unspecified"
+      ],
+      "topics": [
+        "methane"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "microbial",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC8550235",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -47850,6 +48045,50 @@
         "seep_microbiology"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s41467-020-17289-z",
+      "doi": "10.1038/s41467-020-17289-z",
+      "title": "Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere",
+      "publication_date": "2020-07-29",
+      "year": 2020,
+      "authors": [
+        "Marcelo Ketzer",
+        "Daniel Praeg",
+        "Luiz F. Rodrigues",
+        "Adolpho Augustin",
+        "Maria A. G. Pivel",
+        "Mahboubeh Rahmati-Abkenar",
+        "Dennis J. Miller",
+        "Adriano R. Viana",
+        "José A. Cupertino"
+      ],
+      "journal": "Nature Communications",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41467-020-17289-z",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "sulfur",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC7391661",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {
@@ -59429,6 +59668,52 @@
         "atlantic_polar"
       ],
       "discovery_source": "Europe PMC core API",
+      "discovery_scope_screen": "lexical_or_editorial"
+    },
+    {
+      "id": "global-seep-candidate:10-1038-s41467-018-03043-z",
+      "doi": "10.1038/s41467-018-03043-z",
+      "title": "Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation",
+      "publication_date": "2018-02-12",
+      "year": 2018,
+      "authors": [
+        "Jens Karstens",
+        "Haflidi Haflidason",
+        "Lukas W. M. Becker",
+        "Christian Berndt",
+        "Lars Rüpke",
+        "Sverre Planke",
+        "Volker Liebetrau",
+        "Mark Schmidt",
+        "Jürgen Mienert"
+      ],
+      "journal": "Nature Communications",
+      "collection": "global-cold-seeps",
+      "url": "https://doi.org/10.1038/s41467-018-03043-z",
+      "publication_stage": "journal_record",
+      "compartments": [
+        "bottom-water",
+        "sediment"
+      ],
+      "topics": [
+        "methane",
+        "phosphorus",
+        "carbon",
+        "geochemistry"
+      ],
+      "sites": [
+        "global-unspecified"
+      ],
+      "priority": "context",
+      "classification_basis": "Provisional title/abstract tags; sample geography and evidence require source review",
+      "pmid": "",
+      "pmcid": "PMC5809418",
+      "matched_queries": [
+        "explicit-comparison-supplement"
+      ],
+      "discovery_source": "Inspected primary-source DOI follow-up",
+      "first_discovered_at": "2026-12-25T16:54:21.112727+00:00",
+      "last_seen_at": "2026-12-25T16:54:21.112727+00:00",
       "discovery_scope_screen": "lexical_or_editorial"
     },
     {

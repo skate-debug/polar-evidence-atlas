@@ -1,10 +1,14 @@
 # International discussion studies: APA 7 / 国际冷泉讨论精选文献
 
-232 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 232 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+246 inspected comparison profiles; 7 reuse existing atlas sources by DOI. / 共 246 篇已核查比较档案，7 篇按 DOI 复用已有来源。
+
+Allen, K. D., Wegener, G., Matthew Sublett, D., Bodnar, R. J., Feng, X., Wendt, J., & White, R. H. (2021). Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens. *Science Advances, 7*(44), Article eabg9739. https://doi.org/10.1126/sciadv.abg9739
 
 Andreassen, K., Hubbard, A., Winsborrow, M., Patton, H., Vadakkepuliyambatta, S., Plaza-Faverola, A., Gudlaugsson, E., Serov, P., Deryabin, A., Mattingsdal, R., Mienert, J., & Bünz, S. (2017). Massive blow-out craters formed by hydrate-controlled methane expulsion from the Arctic seafloor. *Science, 356*(6341), 948–953. https://doi.org/10.1126/science.aal4500
 
 Andreassen, K., Ruppel, C., Liebner, S., Hodson, A., & Knies, J. (2024). Editorial: Natural methane emissions in a changing Arctic – implications for climate and environment. *Frontiers in Earth Science, 12*, Article 1508196. https://doi.org/10.3389/feart.2024.1508196
+
+Archer, D., Buffett, B., & Brovkin, V. (2009). Ocean methane hydrates as a slow tipping point in the global carbon cycle. *Proceedings of the National Academy of Sciences, 106*(49), 20596–20601. https://doi.org/10.1073/pnas.0800885105
 
 Argentino, C., Borrelli, C., Akinselure, A., Correa-Diaz, M., & Panieri, G. (2024). Biogeochemical investigations of methane seepage at the ultraslow-spreading Arctic mid-ocean ridge: Svyatogor ridge, Fram Strait. *Marine and Petroleum Geology, 162*, Article 106761. https://doi.org/10.1016/j.marpetgeo.2024.106761
 
@@ -50,6 +54,8 @@ Brzechffa, C., & Goffredi, S. K. (2021). Contrasting influences on bacterial sym
 
 Carrier, V., Svenning, M. M., Gründger, F., Niemann, H., Dessandier, P.-A., Panieri, G., & Kalenitchenko, D. (2020). The impact of methane on microbial communities at marine Arctic gas hydrate bearing sediment. *Frontiers in Microbiology, 11*, Article 1932. https://doi.org/10.3389/fmicb.2020.01932
 
+Case, D. H., Pasulka, A. L., Marlow, J. J., Grupe, B. M., Levin, L. A., & Orphan, V. J. (2015). Methane seep carbonates host distinct, diverse, and dynamic microbial assemblages. *mBio, 6*(6), Article e01348-15. https://doi.org/10.1128/mbio.01348-15
+
 Chakraborty, A., Ruff, S. E., Dong, X., Ellefson, E. D., Li, C., Brooks, J. M., McBee, J., Bernard, B. B., & Hubert, C. R. J. (2020). Hydrocarbon seepage in the deep seabed links subsurface and seafloor biospheres. *Proceedings of the National Academy of Sciences, 117*(20), 11029–11037. https://doi.org/10.1073/pnas.2002289117
 
 Chen, J., Li, Y., Zhong, C., Xu, Z., Lu, G., Jing, H., & Liu, H. (2023). Genomic insights into niche partitioning across sediment depth among anaerobic methane-oxidizing archaea in global methane seeps. *mSystems, 8*(2), Article e01179-22. https://doi.org/10.1128/msystems.01179-22
@@ -83,6 +89,8 @@ Dal Bó, B., Guo, Y., Mayr, M. J., Pereira, O. S., Levin, L. A., Orphan, V. J., 
 de Groot, T. R., Kalenitchenko, D., Moser, M., Argentino, C., Panieri, G., Lindgren, M., Dølven, K. O., Ferré, B., Svenning, M. M., & Niemann, H. (2024). Methanotroph activity and connectivity between two seep systems north off Svalbard. *Frontiers in Earth Science, 12*, Article 1287226. https://doi.org/10.3389/feart.2024.1287226
 
 de Groot, T. R., Menoud, M., van Bleijswijk, J., van Leeuwen, S. M., van der Molen, J., Hernando-Morales, V., Czerski, H., Maazallahi, H., Walter, S., Rush, D., Röckmann, T., & Niemann, H. (2024). Tidal and seasonal influence on cold seep activity and methanotroph efficiency in the North Sea. *Communications Earth & Environment, 5*(1), Article 368. https://doi.org/10.1038/s43247-024-01483-8
+
+Dekas, A. E., Connon, S. A., Chadwick, G. L., Trembath-Reichert, E., & Orphan, V. J. (2016). Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses. *The ISME Journal, 10*(3), 678–692. https://doi.org/10.1038/ismej.2015.145
 
 Delpech, L.-M., Tveit, A. T., Hodson, A. J., Hand, K. P., & Kalenitchenko, D. (2024). Chemolithoautotrophic bacteria flourish at dark water–ice interfaces of an emerged Arctic cold seep. *The ISME Journal, 18*(1), Article wrae170. https://doi.org/10.1093/ismejo/wrae170
 
@@ -158,7 +166,13 @@ Joung, D., Weber, T., Gregory, K., Dugan, J., & Kessler, J. (2025). Deep Gulf of
 
 Kadnikov, V. V., Mardanov, A. V., Beletsky, A. V., & Ravin, N. V. (2026). Metagenomic insights into microbial communities of terrestrial mud volcanos: Functional diversity of subsurface archaea and bacteria. *Frontiers in Microbiology, 17*, Article 1892847. https://doi.org/10.3389/fmicb.2026.1892847
 
+Karstens, J., Haflidason, H., Becker, L. W. M., Berndt, C., Rüpke, L., Planke, S., Liebetrau, V., Schmidt, M., & Mienert, J. (2018). Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation. *Nature Communications, 9*(1), Article 635. https://doi.org/10.1038/s41467-018-03043-z
+
+Katayama, T., Yoshioka, H., Kaneko, M., Amo, M., Fujii, T., Takahashi, H. A., Yoshida, S., & Sakata, S. (2022). Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site. *The ISME Journal, 16*(5), 1464–1472. https://doi.org/10.1038/s41396-021-01175-7
+
 Kefela, T., Li, D., Van De Werfhorst, L. C., Reynolds, R. M., Behrens, R., Floyd, Y., Brown, J. L., Smith, J., O’Malley, M. A., & Holden, P. A. (2026). Bacterial community colonization with minimal alteration of plastics in suboxic sediments from a marine methane seep. *Applied and Environmental Microbiology, 92*(7), Article e02490-25. https://doi.org/10.1128/aem.02490-25
+
+Ketzer, M., Praeg, D., Rodrigues, L. F., Augustin, A., Pivel, M. A. G., Rahmati-Abkenar, M., Miller, D. J., Viana, A. R., & Cupertino, J. A. (2020). Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere. *Nature Communications, 11*(1), Article 3788. https://doi.org/10.1038/s41467-020-17289-z
 
 Khan, R., Bhardwaj, T., Li, C., Chakraborty, A., Seoane, J. M., Brooks, J. M., Bernard, B. B., MacDonald, A., MacAdam, N., Campbell, C., Fowler, M., & Hubert, C. R. J. (2025). Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy. *Microbiology Spectrum, 13*(10), Article e03033-24. https://doi.org/10.1128/spectrum.03033-24
 
@@ -174,6 +188,8 @@ Kim, J.-H., Ryu, J.-S., Lee, D.-H., Hong, W.-L., Paull, C. K., Hur, J., Hachikub
 
 Klasek, S. A., Hong, W.-L., Torres, M. E., Ross, S., Hostetler, K., Portnov, A., Gründger, F., & Colwell, F. S. (2021). Distinct methane-dependent biogeochemical states in Arctic seafloor gas hydrate mounds. *Nature Communications, 12*(1), Article 6296. https://doi.org/10.1038/s41467-021-26549-5
 
+Kleindienst, S., Herbst, F.-A., Stagars, M., von Netzer, F., von Bergen, M., Seifert, J., Peplies, J., Amann, R., Musat, F., Lueders, T., & Knittel, K. (2014). Diverse sulfate-reducing bacteria of the *Desulfosarcina/Desulfococcus* clade are the key alkane degraders at marine seeps. *The ISME Journal, 8*(10), 2029–2044. https://doi.org/10.1038/ismej.2014.51
+
 Kleindienst, S., Polerecky, L., Amann, R., Musat, F., & Knittel, K. (2025). In situ metabolic rates of alkane‐degrading sulphate‐reducing bacteria in hydrocarbon seep sediments revealed by combining CARD-FISH, NanoSIMS, and mathematical modelling. *Environmental Microbiology, 27*(8), Article e70151. https://doi.org/10.1111/1462-2920.70151
 
 Klomp, R., Wallenius, A. J., Schutgens, M. A. W., van Alen, T., Röckmann, T., Jetten, M. S. M., & Slomp, C. P. (2026). ANME-2a perform methane oxidation in brackish coastal sediments via multiple pathways. *Science Advances, 12*(44), Article eaei5868. https://doi.org/10.1126/sciadv.aei5868
@@ -185,6 +201,8 @@ Knittel, K., & Boetius, A. (2009). Anaerobic oxidation of methane: Progress with
 Knittel, K., Lösekann, T., Boetius, A., Kort, R., & Amann, R. (2005). Diversity and distribution of methanotrophic archaea at cold seeps. *Applied and Environmental Microbiology, 71*(1), 467–479. https://doi.org/10.1128/aem.71.1.467-479.2005
 
 Labbé, D. M., Gartner, H., Dunham, A., Johannessen, S., & Du Preez, C. (2026). Cold seeps: Climate relevance and anthropogenic impacts. *Frontiers in Marine Science, 13*, Article 1819754. https://doi.org/10.3389/fmars.2026.1819754
+
+Lanoil, B. D., Sassen, R., La Duc, M. T., Sweet, S. T., & Nealson, K. H. (2001). *Bacteria* and *Archaea* physically associated with Gulf of Mexico gas hydrates. *Applied and Environmental Microbiology, 67*(11), 5143–5153. https://doi.org/10.1128/aem.67.11.5143-5153.2001
 
 Laso-Pérez, R., Hahn, C., van Vliet, D. M., Tegetmeyer, H. E., Schubotz, F., Smit, N. T., Pape, T., Sahling, H., Bohrmann, G., Boetius, A., Knittel, K., & Wegener, G. (2019). Anaerobic degradation of non-methane alkanes by “ *Candidatus* Methanoliparia” in hydrocarbon seeps of the Gulf of Mexico. *mBio, 10*(4), Article e01814-19. https://doi.org/10.1128/mbio.01814-19
 
@@ -213,6 +231,8 @@ Li, Z., Pan, D., Wei, G., Pi, W., Zhang, C., Wang, J.-H., Peng, Y., Zhang, L., W
 Linse, K., Boehringer, L., Brix, S., Dannheim, J., Hagemann, J., Hemmateenejad, F., Láruson, Á. J., Panieri, G., Schmidt, L. A., Schrade, M., Uhlir, C., & Purser, A. (2026). Discovery of a bathyal methane seep field at the north-western Vestnesa Ridge, Fram Strait. *Deep Sea Research Part II: Topical Studies in Oceanography, 227*, Article 105620. https://doi.org/10.1016/j.dsr2.2026.105620
 
 Lopes Simão, T. L., Felix Ribeiro, K. A., Dias, R., Augustin, A. H., Rodrigues, L. F., Miller, D. J., Viana, A. R., Triplett, E. W., Ketzer, J. M. M., Giongo, A., Eizirik, E., & Medina‐Silva, R. (2026). Structure and spatial heterogeneity of chemosynthesis‐based deep‐sea archaeal and bacterial communities in western South Atlantic. *Ecology and Evolution, 16*(2), Article e72973. https://doi.org/10.1002/ece3.72973
+
+Loyd, S. J., Sample, J., Tripati, R. E., Defliese, W. F., Brooks, K., Hovland, M., Torres, M., Marlow, J., Hancock, L. G., Martin, R., Lyons, T., & Tripati, A. E. (2016). Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures. *Nature Communications, 7*(1), Article 12274. https://doi.org/10.1038/ncomms12274
 
 Lösekann, T., Knittel, K., Nadalig, T., Fuchs, B., Niemann, H., Boetius, A., & Amann, R. (2007). Diversity and abundance of aerobic and anaerobic methane oxidizers at the Haakon Mosby mud volcano, Barents Sea. *Applied and Environmental Microbiology, 73*(10), 3348–3362. https://doi.org/10.1128/aem.00016-07
 
@@ -263,6 +283,8 @@ Panieri, G., Copley, J. T., Linse, K., Nye, V., Ramirez-Llodra, E., Argentino, C
 Patil, S. K., Islam, T., Tveit, A., Hodson, A., & Øvreås, L. (2024). Targeting methanotrophs and isolation of a novel psychrophilic Methylobacter species from a terrestrial Arctic alkaline methane seep in lagoon pingo, central Spitsbergen (78° n). *Antonie van Leeuwenhoek, 117*(1), Article 60. https://doi.org/10.1007/s10482-024-01953-1
 
 Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li, C., Rubin-Blum, M., Ma, Q., & Dong, X. (2025). Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps. *Microbiome, 14*(1), Article 16. https://doi.org/10.1186/s40168-025-02280-x
+
+Peng, X., Du, M., Gebruk, A., Liu, S., Gao, Z., Glud, R. N., Zhou, P., Wang, R., Rowden, A. A., Kamenev, G. M., Maiorova, A. S., Papineau, D., Chen, S., Gao, J., Liu, H., He, Y., Alalykina, I. L., Dolmatov, I. Y., Zhang, H., … Adrianov, A. V. (2025). Flourishing chemosynthetic life at the greatest depths of hadal trenches. *Nature, 645*(8081), 679–685. https://doi.org/10.1038/s41586-025-09317-z
 
 Pereira, O. S., Gonzalez, J., Mendoza, G., Le, J., McNeill, M., Ontiveros, J., Lee, R. W., Rouse, G. W., Cortés, J., & Levin, L. A. (2022). Does substrate matter in the deep sea? a comparison of bone, wood, and carbonate rock colonizers. *PLOS ONE, 17*(7), Article e0271635. https://doi.org/10.1371/journal.pone.0271635
 
@@ -358,6 +380,8 @@ Shi, Y., Schroedl, P., Marlow, J., Cui, D., Weitz, D. A., & Song, Y. (2026). Pro
 
 Sibuet, M., & Olu, K. (1998). Biogeography, biodiversity and fluid dependence of deep-sea cold-seep communities at active and passive margins. *Deep Sea Research Part II: Topical Studies in Oceanography, 45*(1-3), 517–567. https://doi.org/10.1016/s0967-0645(97)00074-x
 
+Sivan, O., Antler, G., Turchyn, A. V., Marlow, J. J., & Orphan, V. J. (2014). Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps. *Proceedings of the National Academy of Sciences, 111*(40). https://doi.org/10.1073/pnas.1412269111
+
 Soerensen, A. L., Jacob, D. J., Schartup, A. T., Fisher, J. A., Lehnherr, I., St. Louis, V. L., Heimbürger, L.-E., Sonke, J. E., Krabbenhoft, D. P., & Sunderland, E. M. (2016). A mass budget for mercury and methylmercury in the Arctic Ocean. *Global Biogeochemical Cycles, 30*(4), 560–575. https://doi.org/10.1002/2015gb005280
 
 Song, Q., Zhao, J., Wang, J., Algeo, T. J., Wang, Z., & Chen, C. (2026). Authigenic pyrite-magnetic susceptibility relationships influenced by methane seepage (site U1445, Bay of Bengal). *Frontiers in Marine Science, 13*, Article 1870291. https://doi.org/10.3389/fmars.2026.1870291
@@ -392,6 +416,8 @@ Teske, A., Wegener, G., Chanton, J. P., White, D., MacGregor, B., Hoer, D., de B
 
 Thurber, A. R., Seabrook, S., & Welsh, R. M. (2020). Riddles in the cold: Antarctic endemism and microbial succession impact methane cycling in the Southern Ocean. *Proceedings of the Royal Society B: Biological Sciences, 287*(1931), Article 20201134. https://doi.org/10.1098/rspb.2020.1134
 
+Tian, R.-M., Zhang, W., Cai, L., Wong, Y.-H., Ding, W., & Qian, P.-Y. (2017). Genome reduction and microbe-host interactions drive adaptation of a sulfur-oxidizing bacterium associated with a cold seep sponge. *mSystems, 2*(2), Article e00184-16. https://doi.org/10.1128/msystems.00184-16
+
 Torset, S., Stock, L., Elvert, M., Liebeke, M., & Wegener, G. (2026). Alkane-oxidizing consortia produce substantial amounts of disaccharides. *Frontiers in Microbiology, 17*, Article 1877669. https://doi.org/10.3389/fmicb.2026.1877669
 
 Vedenin, A. A., Kokarev, V. N., Chikina, M. V., Basin, A. B., Galkin, S. V., & Gebruk, A. V. (2020). Fauna associated with shallow-water methane seeps in the Laptev Sea. *PeerJ, 8*, Article e9018. https://doi.org/10.7717/peerj.9018
@@ -421,6 +447,8 @@ Wieman, S. T., Skarke, A., Beeson, J., Frates, E., Villar‐Muñoz, L., Oppo, D.
 Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
 
 Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+
+Woods, P. H., Speth, D. R., Laso-Pérez, R., Utter, D. R., Ruff, S. E., & Orphan, V. J. (2025). Identification of key steps in the evolution of anaerobic methanotrophy in *Candidatus* methanovorans (ANME-3) archaea. *Science Advances, 11*(25), Article eadq5232. https://doi.org/10.1126/sciadv.adq5232
 
 Wu, T., & He, R. (2024). Gulf stream mesoscale variabilities drive bottom marine heatwaves in northwest Atlantic continental margin methane seeps. *Communications Earth & Environment, 5*(1), Article 574. https://doi.org/10.1038/s43247-024-01742-8
 

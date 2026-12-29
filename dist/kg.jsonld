@@ -2630,6 +2630,12 @@
       "schema:description": "Sedimented rift basin in the Gulf of California with hydrothermal sediments and off-axis cold seeps, including the Central Seep at Octopus Mound."
     },
     {
+      "@id": "region:red-sea-seeps",
+      "@type": "pkg:Region",
+      "rdfs:label": "Red Sea cold seeps",
+      "schema:description": "Cold-seep comparison area in the Red Sea, including the Thuwal seep field. Exact stations follow each source."
+    },
+    {
       "@id": "domain:antarctic-prokaryotes",
       "@type": "pkg:Domain",
       "rdfs:label": "Antarctic prokaryotes",
@@ -12264,6 +12270,166 @@
       "schema:sameAs": "https://doi.org/10.1029/2022jg007139"
     },
     {
+      "@id": "src:fl-dongsha-hydrate-dissociation-mis5e",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gas Hydrate Dissociation During Sea‐Level Highstand Inferred From U/Th Dating of Seep Carbonate From the South China Sea",
+      "schema:datePublished": 2019,
+      "schema:identifier": "10.1029/2019gl085643",
+      "schema:sameAs": "https://doi.org/10.1029/2019gl085643"
+    },
+    {
+      "@id": "src:fl-haima-scallop-thiotrophic-ectosymbiont",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1093/ismejo/wrae048",
+      "schema:sameAs": "https://doi.org/10.1093/ismejo/wrae048"
+    },
+    {
+      "@id": "src:fl-site-f-tubeworm-trophosome-microniches",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.1126/sciadv.adn3053",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adn3053"
+    },
+    {
+      "@id": "src:fl-site-f-mussel-methane-deprivation-raman",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Confocal Raman Microscopy Quantitatively Reveals Subcellular Metabolic Adaptation Mechanisms of Deep-Sea Mussels to Methane Deprivation",
+      "schema:datePublished": 2026,
+      "schema:identifier": "10.1021/acs.est.5c13105",
+      "schema:sameAs": "https://doi.org/10.1021/acs.est.5c13105"
+    },
+    {
+      "@id": "src:fl-site-f-mussel-gill-single-nucleus",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing",
+      "schema:datePublished": 2024,
+      "schema:identifier": "10.7554/elife.88294",
+      "schema:sameAs": "https://doi.org/10.7554/elife.88294"
+    },
+    {
+      "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methane seep carbonates yield clumped isotope signatures out of equilibrium with formation temperatures",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ncomms12274",
+      "schema:sameAs": "https://doi.org/10.1038/ncomms12274"
+    },
+    {
+      "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere",
+      "schema:datePublished": 2020,
+      "schema:identifier": "10.1038/s41467-020-17289-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-020-17289-z"
+    },
+    {
+      "@id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1038/s41396-021-01175-7",
+      "schema:sameAs": "https://doi.org/10.1038/s41396-021-01175-7"
+    },
+    {
+      "@id": "src:fl-nyegga-glacigenic-hydrate-dissociation",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation",
+      "schema:datePublished": 2018,
+      "schema:identifier": "10.1038/s41467-018-03043-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41467-018-03043-z"
+    },
+    {
+      "@id": "src:fl-red-sea-seep-sponge-symbiont-genome",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Genome Reduction and Microbe-Host Interactions Drive Adaptation of a Sulfur-Oxidizing Bacterium Associated with a Cold Seep Sponge",
+      "schema:datePublished": 2017,
+      "schema:identifier": "10.1128/msystems.00184-16",
+      "schema:sameAs": "https://doi.org/10.1128/msystems.00184-16"
+    },
+    {
+      "@id": "src:fl-anme3-methanovorans-evolution",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Identification of key steps in the evolution of anaerobic methanotrophy in Candidatus Methanovorans (ANME-3) archaea",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1126/sciadv.adq5232",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.adq5232"
+    },
+    {
+      "@id": "src:fl-hadal-trench-cold-seep-communities",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Flourishing chemosynthetic life at the greatest depths of hadal trenches",
+      "schema:datePublished": 2025,
+      "schema:identifier": "10.1038/s41586-025-09317-z",
+      "schema:sameAs": "https://doi.org/10.1038/s41586-025-09317-z"
+    },
+    {
+      "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Deep-Sea In Situ Insights into the Formation of Zero-Valent Sulfur Driven by a Bacterial Thiosulfate Oxidation Pathway",
+      "schema:datePublished": 2022,
+      "schema:identifier": "10.1128/mbio.00143-22",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.00143-22"
+    },
+    {
+      "@id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Iron oxides stimulate sulfate-driven anaerobic methane oxidation in seeps",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1073/pnas.1412269111",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.1412269111"
+    },
+    {
+      "@id": "src:fl-gulf-mexico-hydrate-associated-microbes",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Bacteria and Archaea Physically Associated with Gulf of Mexico Gas Hydrates",
+      "schema:datePublished": 2001,
+      "schema:identifier": "10.1128/aem.67.11.5143-5153.2001",
+      "schema:sameAs": "https://doi.org/10.1128/aem.67.11.5143-5153.2001"
+    },
+    {
+      "@id": "src:fl-amon-guaymas-dss-alkane-degraders",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Diverse sulfate-reducing bacteria of the Desulfosarcina/Desulfococcus clade are the key alkane degraders at marine seeps",
+      "schema:datePublished": 2014,
+      "schema:identifier": "10.1038/ismej.2014.51",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2014.51"
+    },
+    {
+      "@id": "src:fl-nile-fan-anme-amorphous-carbon",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens",
+      "schema:datePublished": 2021,
+      "schema:identifier": "10.1126/sciadv.abg9739",
+      "schema:sameAs": "https://doi.org/10.1126/sciadv.abg9739"
+    },
+    {
+      "@id": "src:fl-ocean-hydrates-slow-tipping-point",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Ocean methane hydrates as a slow tipping point in the global carbon cycle",
+      "schema:datePublished": 2009,
+      "schema:identifier": "10.1073/pnas.0800885105",
+      "schema:sameAs": "https://doi.org/10.1073/pnas.0800885105"
+    },
+    {
+      "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Methane Seep Carbonates Host Distinct, Diverse, and Dynamic Microbial Assemblages",
+      "schema:datePublished": 2015,
+      "schema:identifier": "10.1128/mbio.01348-15",
+      "schema:sameAs": "https://doi.org/10.1128/mbio.01348-15"
+    },
+    {
+      "@id": "src:fl-costa-rica-anme-dss-fish-nanosims",
+      "@type": "schema:ScholarlyArticle",
+      "schema:name": "Activity and interactions of methane seep microorganisms assessed by parallel transcription and FISH-NanoSIMS analyses",
+      "schema:datePublished": 2016,
+      "schema:identifier": "10.1038/ismej.2015.145",
+      "schema:sameAs": "https://doi.org/10.1038/ismej.2015.145"
+    },
+    {
       "@id": "claim:001-rothera-viral-novelty",
       "@type": "pkg:Claim",
       "schema:text": "The Rothera coastal time series yielded 7,957 mid- to high-quality vOTUs, about 75% of which lacked species-level representation in the comparison ocean-virus catalogues.",
@@ -16669,7 +16835,7 @@
     {
       "@id": "claim:gcs-storfjordrenna-warming-sensitivity",
       "@type": "pkg:Claim",
-      "schema:text": "Carbonate layers and porewater models indicate centuries to millennia of methane emission, while short-term warming has limited effect on hydrate deeper than a few metres.",
+      "schema:text": "Carbonate layers indicate prolonged and episodic methane seepage, and the authors conclude that emissions have occurred since at least several millennia ago. Temperature modelling found that short-term warming left most sediment within the hydrate stability field except the top 2.3 m.",
       "pkg:subject": {
         "@id": "src:gcs-storfjordrenna-warming-sensitivity"
       },
@@ -17468,7 +17634,7 @@
     {
       "@id": "claim:gcs-anme-lipid-inorganic-carbon",
       "@type": "pkg:Claim",
-      "schema:text": "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, SRB fatty acids reached about +417‰ and ANME-2 isoprenoid lipids about +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME lipids.",
+      "schema:text": "Lipids incorporated more 13C from dissolved inorganic carbon than from methane. After 30 days, the SRB fatty acids C16:1ω5c and cyC17:0ω5,6 reached Δδ13C values of +393‰ and +258‰, crocetane reached +126‰, and inorganic-carbon assimilation into SRB lipids was about eight times that into ANME-2 lipids.",
       "pkg:subject": {
         "@id": "src:gcs-anme-lipid-inorganic-carbon"
       },
@@ -17485,7 +17651,7 @@
     {
       "@id": "claim:gcs-seep-carbonate-magnesium",
       "@type": "pkg:Claim",
-      "schema:text": "The summarized seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Rapid precipitation versus aqueous ligands is proposed as the main kinetic control, and sulfide from anaerobic methane oxidation is argued to promote dolomitization.",
+      "schema:text": "Seep-carbonate magnesium isotopes span −3.46‰ to −2.36‰. Dissolved sulfide and carbonate precipitation rate, associated with anaerobic oxidation of methane and sulfate reduction, are discussed as the main controls on magnesium isotope fractionation.",
       "pkg:subject": {
         "@id": "src:gcs-seep-carbonate-magnesium"
       },
@@ -17961,7 +18127,7 @@
     {
       "@id": "claim:scs-haima-sers-cyanide-nitrogen",
       "@type": "pkg:Claim",
-      "schema:text": "The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep.",
+      "schema:text": "In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate.",
       "pkg:subject": {
         "@id": "src:scs-haima-sers-cyanide-nitrogen"
       },
@@ -18267,7 +18433,7 @@
     {
       "@id": "claim:gcs-av-storbanken-transient-seep",
       "@type": "pkg:Claim",
-      "schema:text": "Intermittent microbial mats and associated folliculinid ciliates occurred with relatively weak methane expression; no seep-endemic chemosynthetic megafauna was observed in the surveyed shallow sites.",
+      "schema:text": "Microbial mats with folliculinid ciliates occurred with weak or inactive methane seepage; no known chemosynthetic fauna, including mussels, clams and tubeworms, was observed at the crater or non-crater sites.",
       "pkg:subject": {
         "@id": "src:gcs-av-storbanken-transient-seep"
       },
@@ -18641,7 +18807,7 @@
     {
       "@id": "claim:av-north-water-shotgun-flexibility",
       "@type": "pkg:Claim",
-      "schema:text": "Most taxonomic/functional signatures were shared, with a smaller locally associated gene fraction; genomes contained stress-response and hydrocarbon/methane-associated potential.",
+      "schema:text": "A total of 1291 COG proteins were identified, with just over 80% shared between sides and years. MAGs carried genes for cold tolerance, osmoregulation, methane oxidation and potential hydrocarbon degradation.",
       "pkg:subject": {
         "@id": "src:av-north-water-shotgun-flexibility"
       },
@@ -31425,7 +31591,7 @@
     {
       "@id": "claim:fl-shenhu-metal-driven-aom-geochemistry-modern-smtz-19-to-25-mbsf",
       "@type": "pkg:Claim",
-      "schema:text": "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf.",
+      "schema:text": "At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf.",
       "pkg:subject": {
         "@id": "src:fl-shenhu-metal-driven-aom-geochemistry"
       },
@@ -31459,7 +31625,7 @@
     {
       "@id": "claim:fl-site-f-shinkaia-episymbiont-interactions-methylococcales-thiotrichales-dominate-setae",
       "@type": "pkg:Claim",
-      "schema:text": "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales.",
+      "schema:text": "Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales.",
       "pkg:subject": {
         "@id": "src:fl-site-f-shinkaia-episymbiont-interactions"
       },
@@ -31612,7 +31778,7 @@
     {
       "@id": "claim:fl-haakon-mosby-anme3-methane-oxidizers-anme3-dbb-aggregates-up-to-94-percent",
       "@type": "pkg:Claim",
-      "schema:text": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of total microbial biomass at 2 to 3 cm below the surface.",
+      "schema:text": "ANME-3/Desulfobulbus aggregates accounted for up to 94% ± 2% of the microbial biomass below Beggiatoa mats at HMMV.",
       "pkg:subject": {
         "@id": "src:fl-haakon-mosby-anme3-methane-oxidizers"
       },
@@ -32173,7 +32339,7 @@
     {
       "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-arctic-phylotypes-match-antarctic-isolates",
       "@type": "pkg:Claim",
-      "schema:text": "Most of 33 Arctic phylotypes from 115 Arctic isolates were more than 97% identical to previously described Antarctic species or to the authors' Antarctic isolates.",
+      "schema:text": "Of 33 Arctic phylotypes from pack-ice isolates, thirteen had more than 97% 16S rRNA identity with species previously isolated from polar sea ice and other polar environments. Seven shared less than 97% identity and were treated as new species, and the remaining thirteen were related to nonpolar habitats.",
       "pkg:subject": {
         "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
       },
@@ -32190,7 +32356,7 @@
     {
       "@id": "claim:fl-arctic-antarctic-pack-ice-bacterial-overlap-fish-gamma-proteobacteria-50-and-36-percent",
       "@type": "pkg:Claim",
-      "schema:text": "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria, with about 25% alpha-proteobacteria and 25% Cytophaga-Flavobacterium at both poles.",
+      "schema:text": "FISH assigned about 50% of Arctic and 36% of Antarctic bacterial cells to gamma-proteobacteria. In Arctic samples, alpha-proteobacteria and the Cytophaga-Flavobacterium group were about 30% and 25%; in Antarctic samples, the CF group and alpha-proteobacteria were about 32% and 25%.",
       "pkg:subject": {
         "@id": "src:fl-arctic-antarctic-pack-ice-bacterial-overlap"
       },
@@ -33720,7 +33886,7 @@
     {
       "@id": "claim:fl-scs-seep-bacillus-heptapeptides-heptapeptides-inhibit-resistant-staphylococcus",
       "@type": "pkg:Claim",
-      "schema:text": "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL.",
+      "schema:text": "Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL.",
       "pkg:subject": {
         "@id": "src:fl-scs-seep-bacillus-heptapeptides"
       },
@@ -41773,6 +41939,686 @@
         "@id": "src:fl-yukon-delta-ocean-organic-carbon-model"
       },
       "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dongsha-hydrate-dissociation-mis5e-dongsha-carbonates-date-to-mis5e",
+      "@type": "pkg:Claim",
+      "schema:text": "U/Th dating of seep-carbonate cements from the GMGS2-08 core yielded ages from 133,300 ± 500 to 112,700 ± 400 years BP, coinciding with the MIS 5e sea-level highstand.",
+      "pkg:subject": {
+        "@id": "src:fl-dongsha-hydrate-dissociation-mis5e"
+      },
+      "pkg:predicate": "formed_by",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dongsha-hydrate-dissociation-mis5e"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-dongsha-hydrate-dissociation-mis5e-dongsha-carbonates-are-methane-derived-and-oxygen-18-enriched",
+      "@type": "pkg:Claim",
+      "schema:text": "The two carbonate layers are mainly aragonite, with mean δ13C of −49.9 ± 2.1‰ and −46.6 ± 3.8‰ and positive δ18O values of about 2.9–4.2‰, which the authors link to methane oxidation and hydrate-derived 18O-enriched fluids.",
+      "pkg:subject": {
+        "@id": "src:fl-dongsha-hydrate-dissociation-mis5e"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-dongsha-hydrate-dissociation-mis5e"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-scallop-thiotrophic-ectosymbiont-haima-scallop-gill-dominated-by-thiodubiliella",
+      "@type": "pkg:Claim",
+      "schema:text": "A thiotrophic gammaproteobacterium of the genus Thiodubiliella accounted for 72.5%, 62.8% and 74.6% of 16S reads in the three Haima scallop gill samples, and the bacteria sat on and between gill epithelial microvilli.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-scallop-thiotrophic-ectosymbiont"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-scallop-thiotrophic-ectosymbiont"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-haima-scallop-thiotrophic-ectosymbiont-haima-scallop-symbiont-genome-encodes-sulfur-oxidation",
+      "@type": "pkg:Claim",
+      "schema:text": "The closed ectosymbiont genome is 1.54 Mb and encodes sulfur-oxidation and Calvin-Benson-Bassham carbon-fixation pathways; sulfur oxidation was the most highly expressed metabolic process in the gill metatranscriptomes.",
+      "pkg:subject": {
+        "@id": "src:fl-haima-scallop-thiotrophic-ectosymbiont"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-haima-scallop-thiotrophic-ectosymbiont"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-tubeworm-trophosome-microniches-site-f-trophosome-has-two-bacteriocyte-clusters",
+      "@type": "pkg:Claim",
+      "schema:text": "Single-cell RNA sequencing of a Site F Paraescarpia echinospica trophosome resolved two bacteriocyte clusters, one enriched at the lobule periphery and one at the lobule center.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-tubeworm-trophosome-microniches"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-tubeworm-trophosome-microniches"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-tubeworm-trophosome-microniches-peripheral-bacteriocytes-express-cathepsins",
+      "@type": "pkg:Claim",
+      "schema:text": "Peripheral bacteriocytes expressed higher levels of lysosomal cathepsin transcripts, and in situ hybridization placed those transcripts in bacteriocytes near the lobule periphery.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-tubeworm-trophosome-microniches"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-tubeworm-trophosome-microniches"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-methane-deprivation-raman-methane-deprivation-reduces-gill-symbionts",
+      "@type": "pkg:Claim",
+      "schema:text": "Under methane-deprived culture, the symbiont population in G. platifrons gill cells progressively declined, and the Raman lipid peak at 1,441 cm−1 weakened.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-methane-deprivation-raman"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-methane-deprivation-raman"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-methane-deprivation-raman-late-deprivation-raises-phenylalanine-and-proline",
+      "@type": "pkg:Claim",
+      "schema:text": "During methane deprivation, phenylalanine stayed elevated in both Raman and metabolomic data, and by week 10 proline was elevated while early declines in glutamine and carbohydrate signals had reversed.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-methane-deprivation-raman"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-methane-deprivation-raman"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-gill-single-nucleus-site-f-mussel-transplant-changes-bacteriocyte-state",
+      "@type": "pkg:Claim",
+      "schema:text": "After Site F mussels were moved from a methane-rich site of about 40 μM methane to a methane-limited site of about 0.054 μM for 14 days, starved mussels more actively consumed endosymbionts through the farming pathway.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-gill-single-nucleus"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-gill-single-nucleus"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-site-f-mussel-gill-single-nucleus-returned-mussels-raise-fatty-acid-genes",
+      "@type": "pkg:Claim",
+      "schema:text": "Mussels returned to the methane-rich site for 3 days expressed fatty-acid metabolism genes, including ACSBG2-like, ELOVL7-like and FADS1-like, at higher levels than starved mussels.",
+      "pkg:subject": {
+        "@id": "src:fl-site-f-mussel-gill-single-nucleus"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-site-f-mussel-gill-single-nucleus"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-modern-seep-carbonates-have-low-delta47",
+      "@type": "pkg:Claim",
+      "schema:text": "Modern seep carbonates had Δ47 values of 0.620–0.679‰ at Hydrate Ridge, 0.639–0.677‰ off Costa Rica, 0.706–0.740‰ in the Eel River Basin and 0.705–0.783‰ in the Norwegian Sea. The authors report that these compositions yield temperatures always warmer than ambient bottom water.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-seep-carbonate-clumped-isotope-disequilibrium-disequilibrium-implies-apparent-temperatures-too-warm",
+      "@type": "pkg:Claim",
+      "schema:text": "The Δ47 values are on the order of about 0.1‰ lower than expected for equilibrium precipitation. This disequilibrium translates into apparent formation temperatures from −3 to 52 °C, while modern seep-proximal bottom waters are all below 5 °C.",
+      "pkg:subject": {
+        "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-seep-carbonate-clumped-isotope-disequilibrium"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-rio-grande-cone-hydrate-feather-edge-seepage-rio-grande-advective-flux-exceeds-diffusion",
+      "@type": "pkg:Claim",
+      "schema:text": "After applying observed bubble-stream rates to all 394 mapped flares and assuming five bubble streams per flare, the paper estimates an advective methane flux of 25.2–115.9 mmol cm−2 year−1, up to three orders of magnitude higher than the maximum calculated diffusive methane flux of 35.6 × 10−3 mmol cm−2 year−1.",
+      "pkg:subject": {
+        "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage"
+      },
+      "pkg:predicate": "exports",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-rio-grande-cone-hydrate-feather-edge-seepage-rio-grande-hydrate-edge-shallower-than-present-ghsz",
+      "@type": "pkg:Claim",
+      "schema:text": "The pockmark field and flares lie downslope of the BSR outcrop at 515–520 m, while present-day temperatures place the upper limit of gas-hydrate stability at 550–585 m.",
+      "pkg:subject": {
+        "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-rio-grande-cone-hydrate-feather-edge-seepage"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nankai-atsumi-hydrate-methanogen-cultures-atsumi-hydrogenotrophic-rates-reach-170",
+      "@type": "pkg:Claim",
+      "schema:text": "Potential hydrogenotrophic methanogenesis was detected in 21 of 30 sediment samples from near the surface to the BSR, with rates of 0.31–170 pmol cm−3 d−1.",
+      "pkg:subject": {
+        "@id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nankai-atsumi-hydrate-methanogen-cultures-atsumi-methane-isotopes-indicate-biogenic-origin",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane δ13C in the studied sediments ranged from −82.4 to −61.1‰ and was on average 73‰ lighter than DIC, which the authors interpret as dominantly hydrogenotrophic methanogenesis.",
+      "pkg:subject": {
+        "@id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nankai-atsumi-hydrate-methanogen-cultures"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nyegga-glacigenic-hydrate-dissociation-nyegga-sedimentation-drives-forty-metre-dissociation",
+      "@type": "pkg:Claim",
+      "schema:text": "In the combined simulation, sedimentation alone would have shoaled the hydrate stability zone by about 47 m, and all factors together produced a net dissociation of about 40 m between 30,000 and 15,000 years BP.",
+      "pkg:subject": {
+        "@id": "src:fl-nyegga-glacigenic-hydrate-dissociation"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nyegga-glacigenic-hydrate-dissociation"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nyegga-glacigenic-hydrate-dissociation-nyegga-dissociation-peak-matches-seepage-timing",
+      "@type": "pkg:Claim",
+      "schema:text": "The modelled maximum of gas-hydrate dissociation at about 17,800 years BP coincides with radiocarbon ages of seep fauna and carbonates that mark enhanced seepage at Nyegga.",
+      "pkg:subject": {
+        "@id": "src:fl-nyegga-glacigenic-hydrate-dissociation"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nyegga-glacigenic-hydrate-dissociation"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-red-sea-seep-sponge-symbiont-genome-thuwal-sponge-symbiont-genome-is-1-37-mb",
+      "@type": "pkg:Claim",
+      "schema:text": "The dominant sponge-associated sulfur oxidizer, called Gsub, was recovered as a 1,371,853 bp genome in 14 contigs and shares 94.5% 16S identity with the clam symbiont Candidatus Ruthia magnifica.",
+      "pkg:subject": {
+        "@id": "src:fl-red-sea-seep-sponge-symbiont-genome"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-red-sea-seep-sponge-symbiont-genome"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-red-sea-seep-sponge-symbiont-genome-thuwal-gsub-encodes-sulfur-oxidation-and-cbb",
+      "@type": "pkg:Claim",
+      "schema:text": "The Gsub genome contains the reverse dissimilatory sulfate-reduction pathway, the SOX sulfur-oxidation system and the Calvin-Benson cycle, and it lacks flagellar and chemotaxis genes.",
+      "pkg:subject": {
+        "@id": "src:fl-red-sea-seep-sponge-symbiont-genome"
+      },
+      "pkg:predicate": "encodes_potential_for",
+      "pkg:object": {
+        "@id": "habitat:seep-symbiosis"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-red-sea-seep-sponge-symbiont-genome"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme3-methanovorans-evolution-methanovorans-genomes-represent-eleven-species",
+      "@type": "pkg:Claim",
+      "schema:text": "The 21 Methanovorans genomes have median completeness of 88.56% and represent 11 species at ANI values of 80.3–99.9%.",
+      "pkg:subject": {
+        "@id": "src:fl-anme3-methanovorans-evolution"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme3-methanovorans-evolution"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-anme3-methanovorans-evolution-methanovorans-lose-methylamine-pathways",
+      "@type": "pkg:Claim",
+      "schema:text": "Seven of the 21 Methanovorans genomes retained relicts of methylamine metabolism or pyrrolysine biosynthesis, and TAG stop-codon usage in Methanovorans was about 17%, similar to taxa that do not use pyrrolysine.",
+      "pkg:subject": {
+        "@id": "src:fl-anme3-methanovorans-evolution"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-anme3-methanovorans-evolution"
+      },
+      "pkg:evidenceType": "inferred",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hadal-trench-cold-seep-communities-deepest-seep-community-at-9533-m",
+      "@type": "pkg:Claim",
+      "schema:text": "A dense chemosynthetic community dominated by frenulate siboglinids was observed at 9,533 m in the Kuril-Kamchatka Trench, the deepest seep site reported in the study.",
+      "pkg:subject": {
+        "@id": "src:fl-hadal-trench-cold-seep-communities"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hadal-trench-cold-seep-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hadal-trench-cold-seep-communities-hadal-seep-methane-is-microbial",
+      "@type": "pkg:Claim",
+      "schema:text": "Methane made up 100% of hydrocarbons in seep head gases and sediments, with δ13C from −78.1‰ to −95.7‰, indicating a microbial carbonate-reduction origin. Headspace methane reached 118,882 ppm.",
+      "pkg:subject": {
+        "@id": "src:fl-hadal-trench-cold-seep-communities"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hadal-trench-cold-seep-communities"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-eflavus-forms-zvs-in-situ",
+      "@type": "pkg:Claim",
+      "schema:text": "After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:cold-seep"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-scs-seep-erythrobacter-zero-valent-sulfur-scs-seep-tsda-soxb-in-quarter-of-mags",
+      "@type": "pkg:Claim",
+      "schema:text": "In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes.",
+      "pkg:subject": {
+        "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-scs-seep-erythrobacter-zero-valent-sulfur"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-iron-oxides-stimulate-aom-hematite-increases-labeled-dic-from-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "Adding hematite to Hydrate Ridge seep slurries increased δ13C of dissolved inorganic carbon above the methane-only treatment, and mass balance indicated that all labeled methane was converted to labeled DIC.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom"
+      },
+      "pkg:predicate": "increases",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-iron-oxides-stimulate-aom-hematite-lowers-sulfate-isotope-fractionation",
+      "@type": "pkg:Claim",
+      "schema:text": "Hematite addition lowered sulfur and oxygen isotope fractionation in sulfate by about 50%, while the δ18OSO4 versus δ34SSO4 slope stayed at 0.50.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-iron-oxides-stimulate-aom"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gulf-mexico-hydrate-associated-microbes-gom-hydrate-contains-about-million-cells",
+      "@type": "pkg:Claim",
+      "schema:text": "DAPI counts averaged about 1.0 × 10^6 cells ml−1 in Gulf of Mexico gas hydrate and 1.5 × 10^9 cells g−1 in hydrate-associated sediments.",
+      "pkg:subject": {
+        "@id": "src:fl-gulf-mexico-hydrate-associated-microbes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gulf-mexico-hydrate-associated-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-gulf-mexico-hydrate-associated-microbes-gom-hydrate-at425-contains-anme",
+      "@type": "pkg:Claim",
+      "schema:text": "Archaeal clones from sediment-free hydrate AT425 included ANME-1 and ANME-2 sequences, groups previously associated with anaerobic methane oxidation.",
+      "pkg:subject": {
+        "@id": "src:fl-gulf-mexico-hydrate-associated-microbes"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-gulf-mexico-hydrate-associated-microbes"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amon-guaymas-dss-alkane-degraders-amon-butane-consumed-within-29-days",
+      "@type": "pkg:Claim",
+      "schema:text": "Amon mud-volcano sediments incubated with butane consumed nearly all of the butane by day 29, producing 6 mM sulfide and 15% 13C-DIC.",
+      "pkg:subject": {
+        "@id": "src:fl-amon-guaymas-dss-alkane-degraders"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amon-guaymas-dss-alkane-degraders"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-amon-guaymas-dss-alkane-degraders-dss-clades-labeled-by-butane-and-dodecane",
+      "@type": "pkg:Claim",
+      "schema:text": "DNA- and rRNA-SIP identified four specialized Desulfobacteraceae clades within Desulfosarcina/Desulfococcus that were active in short- and long-chain alkane oxidation.",
+      "pkg:subject": {
+        "@id": "src:fl-amon-guaymas-dss-alkane-degraders"
+      },
+      "pkg:predicate": "harbours",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-amon-guaymas-dss-alkane-degraders"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nile-fan-anme-amorphous-carbon-nile-aom-enrichment-makes-amorphous-carbon",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-2a/c and Seep-SRB consortia enriched from Nile deep-sea fan cold seeps produced black amorphous carbon; about 3.2% of dried ANME-2 biomass was recovered as a black pellet.",
+      "pkg:subject": {
+        "@id": "src:fl-nile-fan-anme-amorphous-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nile-fan-anme-amorphous-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-nile-fan-anme-amorphous-carbon-amorphous-carbon-incorporates-methane-and-dic",
+      "@type": "pkg:Claim",
+      "schema:text": "In 20-day labeling incubations, 5% of the amorphous carbon formed from dissolved inorganic carbon and 1.2% formed from methane.",
+      "pkg:subject": {
+        "@id": "src:fl-nile-fan-anme-amorphous-carbon"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-nile-fan-anme-amorphous-carbon"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ocean-hydrates-slow-tipping-point-modeled-ocean-hydrate-inventory-about-1700-pg",
+      "@type": "pkg:Claim",
+      "schema:text": "The bathymetric model estimates the present ocean methane-hydrate inventory at about 1,700 Pg of carbon, within a reported range of about 1,600–2,000 Pg C.",
+      "pkg:subject": {
+        "@id": "src:fl-ocean-hydrates-slow-tipping-point"
+      },
+      "pkg:predicate": "catalogues",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ocean-hydrates-slow-tipping-point"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-ocean-hydrates-slow-tipping-point-hydrate-release-modeled-over-millennia",
+      "@type": "pkg:Claim",
+      "schema:text": "In the CLIMBER simulations, hydrate methane was released over several thousand years, and the authors conclude that a large release on a human timescale of the coming century has no identified mechanism.",
+      "pkg:subject": {
+        "@id": "src:fl-ocean-hydrates-slow-tipping-point"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:hydrate-bearing-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-ocean-hydrates-slow-tipping-point"
+      },
+      "pkg:evidenceType": "modeled",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-carbonate-assemblages-differ-by-substrate",
+      "@type": "pkg:Claim",
+      "schema:text": "Microbial assemblages were most strongly differentiated by habitat substrate (R = 0.49; P < 0.001), and carbonates had higher OTU richness than the other substrates in the study.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-hydrate-ridge-carbonate-microbial-assemblages-transplant-to-low-activity-loses-native-otus",
+      "@type": "pkg:Claim",
+      "schema:text": "After 13 months, carbonates moved from active to low-activity Hydrate Ridge stations lost 68% and 52% of the OTUs recovered from native active control carbonates at the paired HR-3/-4 and HR-7/-8 stations.",
+      "pkg:subject": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:predicate": "decreases",
+      "pkg:object": {
+        "@id": "habitat:seep-carbonate"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-hydrate-ridge-carbonate-microbial-assemblages"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-anme-dss-fish-nanosims-anme2-dss-dormant-without-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "ANME-2-DSS consortia persisted without methane, but 15NH4+ uptake by those consortia was below detection after incubation without methane (n = 4 consortia, about 550 cells).",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "taxon:anme"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:evidenceType": "reported",
+      "pkg:confidence": "moderate"
+    },
+    {
+      "@id": "claim:fl-costa-rica-anme-dss-fish-nanosims-single-dss-and-dsb-active-without-methane",
+      "@type": "pkg:Claim",
+      "schema:text": "In the same methane-free incubation, all seven measured single DSS cells and four of seven single DSB cells were enriched in 15N from 15NH4+.",
+      "pkg:subject": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:predicate": "associated_with",
+      "pkg:object": {
+        "@id": "habitat:seep-sediment"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "src:fl-costa-rica-anme-dss-fish-nanosims"
+      },
+      "pkg:evidenceType": "reported",
       "pkg:confidence": "moderate"
     }
   ]

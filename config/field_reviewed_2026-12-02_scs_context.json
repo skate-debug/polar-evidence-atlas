@@ -145,7 +145,7 @@
         {"id": "crinoid-on-decaying-wood", "object": "habitat:seep-organic-substrate", "evidence": "reported",
          "statement": ["The holotype and paratype of Endoxocrinus (Diplocrinus) kexuei, MBM287584 and MBM287585, were collected from a single piece of decaying wood at the Taixinan station.", "Endoxocrinus (Diplocrinus) kexuei 的正模和副模（MBM287584 与 MBM287585）均取自台西南该站同一块腐朽沉木。"],
          "basis": ["Taxonomic type vouchers with direct documentary evidence of their recorded substrate.", "具有明确附着基质记录的分类模式标本。"],
-         "locator": ["Materials and methods, sampling; Systematics, Material examined and Habitat.", "材料与方法：采样；分类部分：检视标本与生境。"]}
+         "locator": ["Results and discussion: Material examined; holotype MBM287584 and paratype MBM287585 from one piece of decaying wood.", "结果与讨论：检视材料；正模 MBM287584 与副模 MBM287585 采自同一块腐木。"]}
       ]
     },
     {

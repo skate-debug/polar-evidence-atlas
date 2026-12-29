@@ -1,8 +1,10 @@
 # International cold-seep inventory: APA 7 / 国际冷泉目录参考文献
 
-Discovery window: 2016-12-19–2026-12-19; 533 DOI records.
+Discovery window: 2016-12-25–2026-12-25; 539 DOI records.
 
 Discovery records include unreviewed candidates and retained preprints. Use the curated bibliography for extracted evidence. / 发现记录包括未核查候选及保留的预印本。已提取证据请使用精选参考文献。
+
+Allen, K. D., Wegener, G., Matthew Sublett, D., Bodnar, R. J., Feng, X., Wendt, J., & White, R. H. (2021). Biogenic formation of amorphous carbon by anaerobic methanotrophs and select methanogens. *Science Advances, 7*(44), Article eabg9739. https://doi.org/10.1126/sciadv.abg9739
 
 Allen, R., Foggo, A., Fabricius, K., Balistreri, A., & Hall-Spencer, J. M. (2017). Tropical CO2 seeps reveal the impact of ocean acidification on coral reef invertebrate recruitment. *Marine Pollution Bulletin, 124*(2), 607–613. https://doi.org/10.1016/j.marpolbul.2016.12.031
 
@@ -358,7 +360,11 @@ Kalinchuk, V., Charkin, A., & Semiletov, I. (2026). Atmospheric distribution, so
 
 Kamei, H., Okamoto, K., Ohta, M., Itoh, H., Watanabe, H. K., Komatsu, H., & Kojima, S. (2023). Discovery and genetic characterization of a vestimentiferan, lamellibrachia satsuma, from the submarine volcano omuro dashi in the izu-ogasawara arc. *Zoological Science, 40*(6), 437–443. https://doi.org/10.2108/zs230066
 
+Karstens, J., Haflidason, H., Becker, L. W. M., Berndt, C., Rüpke, L., Planke, S., Liebetrau, V., Schmidt, M., & Mienert, J. (2018). Glacigenic sedimentation pulses triggered post-glacial gas hydrate dissociation. *Nature Communications, 9*(1), Article 635. https://doi.org/10.1038/s41467-018-03043-z
+
 Karthikeyan, S., Hatt, J. K., Kim, M., Spain, J. C., Huettel, M., Kostka, J. E., & Konstantinidis, K. T. (2021). A novel, divergent alkane monooxygenase ( *alkB* ) clade involved in crude oil biodegradation. *Environmental Microbiology Reports, 13*(6), 830–840. https://doi.org/10.1111/1758-2229.13018
+
+Katayama, T., Yoshioka, H., Kaneko, M., Amo, M., Fujii, T., Takahashi, H. A., Yoshida, S., & Sakata, S. (2022). Cultivation and biogeochemical analyses reveal insights into methanogenesis in deep subseafloor sediment at a biogenic gas hydrate site. *The ISME Journal, 16*(5), 1464–1472. https://doi.org/10.1038/s41396-021-01175-7
 
 Kato, S., Nakano, S., Kouduka, M., Hirai, M., Suzuki, K., Itoh, T., Ohkuma, M., & Suzuki, Y. (2019). Metabolic potential of as-yet-uncultured archaeal lineages of Candidatus hydrothermarchaeota thriving in deep-sea metal sulfide deposits. *Microbes and Environments, 34*(3), 293–303. https://doi.org/10.1264/jsme2.me19021
 
@@ -367,6 +373,8 @@ Kefela, T., Li, D., Van De Werfhorst, L. C., Reynolds, R. M., Behrens, R., Floyd
 Keller, K. J., Baum, M. M., Liu, X.-L., Ashing-Giwa, K., Baker, I. R., Blewett, J., & Pearson, A. (2025). Constraining the sources of archaeal tetraether lipids in multiple cold seep provinces of the cascadia margin. *Organic Geochemistry, 200*, Article 104882. https://doi.org/10.1016/j.orggeochem.2024.104882
 
 Kelly, M., & Rowden, A. A. (2019). New sponge species from hydrothermal vent and cold seep sites off New Zealand. *Zootaxa, 4576*(3), zootaxa.4576.3.1. https://doi.org/10.11646/zootaxa.4576.3.1
+
+Ketzer, M., Praeg, D., Rodrigues, L. F., Augustin, A., Pivel, M. A. G., Rahmati-Abkenar, M., Miller, D. J., Viana, A. R., & Cupertino, J. A. (2020). Gas hydrate dissociation linked to contemporary ocean warming in the southern hemisphere. *Nature Communications, 11*(1), Article 3788. https://doi.org/10.1038/s41467-020-17289-z
 
 Khan, R., Bhardwaj, T., Li, C., Chakraborty, A., Seoane, J. M., Brooks, J. M., Bernard, B. B., MacDonald, A., MacAdam, N., Campbell, C., Fowler, M., & Hubert, C. R. J. (2025). Predicting hydrocarbon presence in marine cold seep sediments using machine learning models trained with benthic bacterial 16S rRNA taxonomy. *Microbiology Spectrum, 13*(10), Article e03033-24. https://doi.org/10.1128/spectrum.03033-24
 
@@ -623,6 +631,8 @@ Peketi, A., Mazumdar, A., Sawant, B., Manaskanya, A., & Zatale, A. (2022). Bioge
 Peketi, A., Sriram, G., Ramesh, S., Ramesh, N. R., Mishra, S., Dewangan, P., Raj, V. B. S., Lal, M. A. S., Zatale, A., & Mazumdar, A. (2026). Cold seep induced elevated water column methane concentrations in Krishna-Godavari basin, Bay of Bengal. *Geo-Marine Letters, 46*(1), Article 4. https://doi.org/10.1007/s00367-025-00837-1
 
 Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li, C., Rubin-Blum, M., Ma, Q., & Dong, X. (2025). Diverse quorum sensing systems regulate microbial communication and biogeochemical processes in deep-sea cold seeps. *Microbiome, 14*(1), Article 16. https://doi.org/10.1186/s40168-025-02280-x
+
+Peng, X., Du, M., Gebruk, A., Liu, S., Gao, Z., Glud, R. N., Zhou, P., Wang, R., Rowden, A. A., Kamenev, G. M., Maiorova, A. S., Papineau, D., Chen, S., Gao, J., Liu, H., He, Y., Alalykina, I. L., Dolmatov, I. Y., Zhang, H., … Adrianov, A. V. (2025). Flourishing chemosynthetic life at the greatest depths of hadal trenches. *Nature, 645*(8081), 679–685. https://doi.org/10.1038/s41586-025-09317-z
 
 Pereira, O. S., Gonzalez, J., Mendoza, G., Le, J., McNeill, M., Ontiveros, J., Lee, R. W., Rouse, G. W., Cortés, J., & Levin, L. A. (2022). Does substrate matter in the deep sea? a comparison of bone, wood, and carbonate rock colonizers. *PLOS ONE, 17*(7), Article e0271635. https://doi.org/10.1371/journal.pone.0271635
 
@@ -931,6 +941,8 @@ Wieman, S. T., Skarke, A., Beeson, J., Frates, E., Villar‐Muñoz, L., Oppo, D.
 Winkel, M., Mitzscherling, J., Overduin, P. P., Horn, F., Winterfeld, M., Rijkers, R., Grigoriev, M. N., Knoblauch, C., Mangelsdorf, K., Wagner, D., & Liebner, S. (2018). Anaerobic methanotrophic communities thrive in deep submarine permafrost. *Scientific Reports, 8*(1), Article 1291. https://doi.org/10.1038/s41598-018-19505-9
 
 Wittig, C., Argentino, C., & Panieri, G. (2024). Formation of non-evaporitic gypsum in gas hydrate-bearing sediments at Håkon Mosby Mud Volcano, SW Barents Sea. *Marine and Petroleum Geology, 165*, Article 106875. https://doi.org/10.1016/j.marpetgeo.2024.106875
+
+Woods, P. H., Speth, D. R., Laso-Pérez, R., Utter, D. R., Ruff, S. E., & Orphan, V. J. (2025). Identification of key steps in the evolution of anaerobic methanotrophy in *Candidatus* methanovorans (ANME-3) archaea. *Science Advances, 11*(25), Article eadq5232. https://doi.org/10.1126/sciadv.adq5232
 
 Wu, T., & He, R. (2024). Gulf stream mesoscale variabilities drive bottom marine heatwaves in northwest Atlantic continental margin methane seeps. *Communications Earth & Environment, 5*(1), Article 574. https://doi.org/10.1038/s43247-024-01742-8
 

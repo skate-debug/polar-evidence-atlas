@@ -376,9 +376,9 @@ Han, Y., Liao, J., Li, C., Xing, F., Peng, J., Liu, X., Xie, W., Wu, F., Jian, H
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Methods: Metagenomic datasets
+Evidence locator / 证据位置：Results and discussion: candidate defense systems and experimental validation, including plaque assays in Figure 1b.
 
-摘要；方法：宏基因组数据集
+结果与讨论：候选防御系统与实验验证，包括图 1b 的噬菌斑实验。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-025-68174-6) · `src:scs-seep-defense-systems`
 
@@ -423,6 +423,52 @@ Evidence locator / 证据位置：Methods, Sample Collection and Genetic Differe
 方法：样品采集、遗传分化与群体分化；结果：群体间遗传分化，表 2。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12971625/) · `src:fl-haima-sitef-alvinocaris-population-genetics`
+
+## Confocal Raman Microscopy Quantitatively Reveals Subcellular Metabolic Adaptation Mechanisms of Deep-Sea Mussels to Methane Deprivation
+
+共聚焦拉曼显微术定量揭示深海贻贝对甲烷匮乏的亚细胞代谢适应
+
+He, W., Li, M., Wang, M., Guo, X., Chen, H., Zhong, Z., Xi, S., Li, L., Zhang, Y., Zhuo, J., Du, Z., Luan, Z., Li, C., & Zhang, X. (2026). Confocal Raman microscopy quantitatively reveals subcellular metabolic adaptation mechanisms of deep-sea mussels to methane deprivation. *Environmental Science & Technology, 60*(3), 2578–2589. https://doi.org/10.1021/acs.est.5c13105
+
+**Design / 研究设计**: Compared in situ gills with methane-deprived gills using confocal Raman microscopy, metabolomics and earlier microscopy of symbiont loss.
+
+用共聚焦拉曼显微术、代谢组学以及先前关于共生体减少的显微观察，比较原位鳃与甲烷匮乏鳃。
+
+**Sampling scope / 采样范围**: Gigantidas platifrons collected from an active South China Sea cold seep at 22°06′N, 119°17′E, 1,113 m.
+
+采自南海活动冷泉（22°06′N，119°17′E，水深 1,113 米）的 Gigantidas platifrons。
+
+**Time / 时间**: Mussels were collected during the 2020 R/V Kexue expedition and then held without methane, with sampling at 4, 10 and 12 weeks.
+
+贻贝于 2020 年科学号航次采集，随后在无甲烷条件下培养，并在第 4、10 和 12 周取样。
+
+**Methods / 方法**: Microscopy and cell imaging; Metabolomics
+
+显微观察与细胞成像；代谢组学
+
+**Measured or derived / 测量或推导指标**: Methane-deprivation culture plus confocal Raman imaging and prior electron microscopy.; Normalized Raman peak areas compared with LC–MS and GC–MS metabolomics.
+
+甲烷匮乏培养，结合共聚焦拉曼成像与先前的电子显微镜观察。；归一化拉曼峰面积与液相色谱—质谱及气相色谱—质谱代谢组的比较。
+
+**Findings / 发现**: Under methane-deprived culture, the symbiont population in G. platifrons gill cells progressively declined, and the Raman lipid peak at 1,441 cm−1 weakened. During methane deprivation, phenylalanine stayed elevated in both Raman and metabolomic data, and by week 10 proline was elevated while early declines in glutamine and carbohydrate signals had reversed.
+
+在甲烷匮乏培养下，G. platifrons 鳃细胞中的共生体数量逐渐下降，1,441 cm−1 处的拉曼脂质峰减弱。 甲烷匮乏期间，苯丙氨酸在拉曼与代谢组数据中持续升高；到第 10 周脯氨酸升高，而早期下降的谷氨酰胺和碳水化合物信号已经回升。
+
+**Citation limits / 引用边界**: Methane deprivation was imposed in shipboard and laboratory tanks, not by stopping seepage at the seep. Several metabolite assignments are Raman peak interpretations supported by metabolomics, not direct flux measurements.
+
+甲烷匮乏是在船上和实验室水槽中施加的，并非在冷泉现场停止渗漏。若干代谢物归属是拉曼峰解释并有代谢组学支持，不是直接通量测量。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: Raman spectroscopy analysis reveals subcellular metabolic dysregulation during methane deprivation.
+
+结果：拉曼光谱分析揭示甲烷匮乏期间的亚细胞代谢失调。
+
+Evidence locator / 证据位置：Results: Quantitative spectral analysis elucidates metabolic reprogramming during methane deprivation, Des-4w to Des-10w.
+
+结果：定量光谱分析阐明甲烷匮乏期间的代谢重编程，Des-4w 至 Des-10w。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12854740/) · `src:fl-site-f-mussel-methane-deprivation-raman`
 
 ## Content gradient of “Haima” cold seep sediments controls methane hydrate formation patterns: multi-mechanism regulatory analysis
 
@@ -670,9 +716,9 @@ ANME-1 可变热点涉及防御、转运和甲烷代谢基因；异源 hicAB 实
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling, DNA extraction, metagenomic library preparations and sequencing
+Evidence locator / 证据位置：Results: Structural variations shape the diversity of ANME-1; genomic differentiation and hicAB selection; Discussion.
 
-摘要；采样、DNA提取、宏基因组文库制备和测序
+结果：结构变异塑造 ANME-1 多样性；基因组分化与 hicAB 选择；讨论。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-026-73573-4) · `src:scs-haima-anme1-hotspots`
 
@@ -808,21 +854,21 @@ Evidence locator / 证据位置：Abstract: design and primary findings.
 
 ## Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow
 
-神狐水合物的动态聚集：受流体通量随时间变化约束的两阶段模型
+南海北部神狐地区天然气水合物动态聚集：流体流动随时间变化约束的两阶段演化模型
 
 Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates in the Shenhu area, northern South China Sea: A two-stage evolution model constrained by temporally varying fluid flow. *China Geology, 9*(3), 456–467. https://doi.org/10.31035/cg2025196
 
 **Design / 研究设计**: A coupled fluid–heat numerical model with time-varying water flow, compared with the observed hydrate-saturation profile. The open-access abstract and article opening were read.
 
-用随时间变化的水流做流体–热耦合数值模型，并与观测到的水合物饱和度剖面比较。已阅读开放获取摘要和正文开头。
+具有时变水流的耦合流体-热数值模型，与观测到的水合物饱和度剖面进行比较。阅读了开放获取摘要和文章开头。
 
 **Sampling scope / 采样范围**: Pleistocene gas-hydrate-bearing sediments in the Shenhu area, northern South China Sea.
 
-南海北部神狐地区的更新世天然气水合物沉积物。
+北部神狐地区更新世含天然气水合物沉积物南海.
 
 **Time / 时间**: Available online 25 February 2026. Crossref records only the year 2026.
 
-2026 年 2 月 25 日在线发表。Crossref 只记录了 2026 年。
+2026 年 2 月 25 日可在线获取。Crossref 仅记录 2026 年。
 
 **Methods / 方法**: Reactive-transport modeling
 
@@ -830,21 +876,21 @@ Zheng, S., Wu, Y.-F., & Wu, N.-Y. (2026). Dynamic accumulation of gas hydrates i
 
 **Measured or derived / 测量或推导指标**: hydrate saturation and modeled inventory change
 
-水合物饱和度与模拟储量变化
+水合物饱和度和模拟库存变化
 
 **Findings / 发现**: A layer near the base of the present gas-hydrate stability zone reaches 48% saturation and then falls to nearly zero above it. The time-varying flow model reproduces that profile. Under present sedimentation and flow, burial and dissociation of older hydrate below the stability zone outpace new hydrate formation, so the modeled inventory declines.
 
-现今天然气水合物稳定带底部附近有一层饱和度达到 48%，向上迅速降到接近零。随时间变化的流体模型能够重现该剖面。在现今沉积和流体条件下，稳定带之下老水合物的埋藏与分解快于新水合物形成，因此模拟的总量下降。
+目前天然气水合物稳定区底部附近的一层达到了 48% 的饱和度，然后在其上方降至接近零。时变流动模型再现了该轮廓。在目前的沉积和流动下，稳定区以下旧水合物的埋藏和分解速度超过了新水合物的形成速度，因此模拟的库存量下降。
 
 **Citation limits / 引用边界**: This is a Shenhu inventory model. It is not a production forecast and does not give a methane flux to the water column. Deeper saturation details in the article opening are not repeated here.
 
-这是神狐储量模型，不是开采预测，也不给出进入水体的甲烷通量。正文开头中更具体的饱和度细节未写入本档案。
+这是神狐库存模型。它不是产量预测，也不向水体提供甲烷通量。文章开头更深入的饱和细节这里不再重复。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Open-access PDF abstract and the saturation description in the article opening.
+Evidence locator / 证据位置：Results and Discussion: maximum hydrate saturation reaches about 48% near 204 mbsf and decreases sharply upward to nearly zero; the total amount of gas hydrate decreased over time as ancient hydrates were buried.
 
-开放获取 PDF 的摘要，以及正文开头对饱和度的描述。
+结果与讨论：最大水合物饱和度在 204 mbsf 附近达到约 48%，向上急剧下降至接近零；随着古代水合物被掩埋，天然气水合物的总量随着时间的推移而减少。
 
 [Inspected source / 核查来源](https://doi.org/10.31035/cg2025196) · `src:scs-shenhu-two-stage-hydrate`
 
@@ -1178,9 +1224,9 @@ Chen (陈浩), H., Li (李梦娜), M., Zhong (钟兆山), Z., Seim, I., Wang (�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-05.
 
-Evidence locator / 证据位置：Methods, sample collection and the InS versus DeC comparison.
+Evidence locator / 证据位置：Results: Gill cell lineage landscape; methane up to 31,227 ppm and a 76.5% symbiont decrease after 604 days.
 
-方法：样品采集及完全共生组与去共生组的比较。
+结果：鳃细胞谱系图景；甲烷最高 31,227 ppm，604 天后共生体减少 76.5%。
 
 [Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13401447/) · `src:fl-site-f-mussel-bacteriocytes`
 
@@ -1294,9 +1340,9 @@ Li, H., Cheng, Y., Xing, K., Li, W., & Xiao, F. (2026). Genome-driven discovery 
 
 基因组挖掘、发酵与结构解析。；针对耐药菌株的抗菌实验。
 
-**Findings / 发现**: Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3. Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25–6.5 μg/mL.
+**Findings / 发现**: Genome mining of Bacillus subtilis 4-L-22, isolated from a South China Sea cold seep, guided isolation of two new heptapeptides, nobilamide Q3 and R3. Nobilamide R3 and the known compound A-3302-B inhibited multidrug-resistant Staphylococcus aureus CCARM 3090 with MIC values of 3.25 and 6.25 μg/mL.
 
-对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。 诺比酰胺 R3 与已知化合物 A-3302-B 以 3.25—6.5 微克/毫升的最低抑菌浓度抑制多重耐药金黄色葡萄球菌 CCARM 3090。
+对从南海冷泉分离的枯草芽孢杆菌 4-L-22 进行基因组挖掘，指导分离出两个新七肽：诺比酰胺 Q3 和 R3。 诺比酰胺 R3 与已知化合物 A-3302-B 抑制多重耐药金黄色葡萄球菌 CCARM 3090，最低抑菌浓度分别为 3.25 与 6.25 微克/毫升。
 
 **Citation limits / 引用边界**: The antibacterial result is a laboratory assay of purified compounds, not a field measurement of seep chemistry.
 
@@ -1304,13 +1350,13 @@ Li, H., Cheng, Y., Xing, K., Li, W., & Xiao, F. (2026). Genome-driven discovery 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: compound isolation.
+Evidence locator / 证据位置：Results 2.1 and Conclusions: genome mining of Bacillus subtilis 4-L-22 guided isolation of nobilamide Q3 and R3.
 
-摘要与结果：化合物分离。
+结果 2.1 与结论：对 Bacillus subtilis 4-L-22 的基因组挖掘指导分离了诺比酰胺 Q3 与 R3。
 
-Evidence locator / 证据位置：Abstract and Results: antibacterial activity.
+Evidence locator / 证据位置：Results 2.4: nobilamide R3 and A-3302-B inhibited S. aureus CCARM 3090 with MIC values of 3.25 and 6.25 µg/mL.
 
-摘要与结果：抗菌活性。
+结果 2.4：诺比酰胺 R3 与 A-3302-B 抑制金黄色葡萄球菌 CCARM 3090，最低抑菌浓度分别为 3.25 与 6.25 µg/mL。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12899971/) · `src:fl-scs-seep-bacillus-heptapeptides`
 
@@ -1526,21 +1572,21 @@ Evidence locator / 证据位置：Methods, deployment at SH1 and signal processi
 
 ## In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling
 
-原位深海表面增强拉曼传感器显示氰化物参与冷泉氮循环
+原位深海表面增强拉曼散射传感器揭示氰化物是冷泉氮循环的关键因素
 
 Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z., Zhang, Z., Li, B., Chen, L., & Zhang, X. (2026). In situ deep-sea surface-enhanced Raman scattering sensor reveals cyanide as a key factor in cold seep nitrogen cycling. *Science Advances, 12*(33), Article eaef5836. https://doi.org/10.1126/sciadv.aef5836
 
-**Design / 研究设计**: A deep-sea surface-enhanced Raman scattering sensor, with the abstract stating operation at or above 350 °C and 2,000 m and a limit of detection of 5.7 μM, used for cyanide gradients at the seep.
+**Design / 研究设计**: A deep-sea surface-enhanced Raman scattering sensor, with a reported detection limit below 10−7 M, used for in situ cyanide measurements at the seep.
 
-深海表面增强拉曼散射传感器；摘要称其可在不低于 350 °C 和 2,000 m 的条件下工作，检测限为 5.7 μM，并用于冷泉氰化物梯度。
+深海表面增强拉曼散射传感器，报告检测限低于 10−7 M，用于渗漏处的原位氰化物测量。
 
 **Sampling scope / 采样范围**: Haima cold seep, South China Sea. The deployment section describes ship-based tests about 100 m above the seafloor near 1,400 m and in situ tests near 1,500 m and 1,200 m.
 
-南海海马冷泉。部署章节描述了海底以上约 100 m、水深约 1,400 m 的船基测试，以及约 1,500 m 和 1,200 m 的原位测试。
+海马冷泉，南海。部署部分描述了1,400 m附近海底上方约100 m的船基测试以及1,500 m和1,200 m附近的现场测试。
 
 **Time / 时间**: Published 14 August 2026. The inspected sections do not give the cruise dates.
 
-2026 年 8 月 14 日发表。所查章节未给出航次日期。
+发布于 2026 年 8 月 14 日。检查的部分没有给出航行日期。
 
 **Methods / 方法**: In situ seabed monitoring
 
@@ -1548,21 +1594,21 @@ Wang, S., Zhao, T., He, W., Li, F., Wang, Z., Pan, R., Li, L., Xi, S., Luan, Z.,
 
 **Measured or derived / 测量或推导指标**: in situ cyanide gradient and sensor performance
 
-原位氰化物梯度与传感器性能
+原位氰化物梯度和传感器性能
 
-**Findings / 发现**: The abstract presents the sensor record as in situ evidence for an energy-efficient nitrogen-fixation pathway and interprets cyanide as a microbial circulating currency that was consumed along the measured gradient. The deployment section and Figure 5 place those tests at the Haima cold seep.
+**Findings / 发现**: In situ Raman measurements at the Haima cold seep found total CN above 5.7 μM, and the inorganic cyanide concentration at one location was estimated at about 5.7 μM. The authors interpret cyanide as a circulating nitrogen currency and as evidence that N2 is not the sole nitrogen-fixation substrate.
 
-摘要把传感器记录作为一条节能固氮途径的原位证据，并把氰化物解释为沿所测梯度被消耗的微生物“流通货币”。部署章节和图 5 将这些测试放在海马冷泉。
+海马冷泉的原位拉曼测量发现总 CN 高于 5.7 μM，并且一个位置的无机氰化物浓度估计约为 5.7 μM。作者将氰化物解释为一种循环氮货币，并作为 N2 不是唯一固氮底物的证据。
 
 **Citation limits / 引用边界**: The nitrogen-fixation pathway and the currency metaphor are interpretations of the cyanide gradient, not measured fixation rates. Sensor limits in the abstract are instrument performance, not seep concentrations, and this profile does not cover every supplementary figure.
 
-固氮途径和“流通货币”的说法是对氰化物梯度的解释，不是实测固氮速率。摘要中的传感器限度是仪器性能，不是冷泉浓度；本档案也未覆盖全部补充图。
+固氮途径和货币隐喻是对氰化物梯度的解释，而不是测量的固氮率。摘要中的传感器限制是仪器性能，而不是渗透浓度，并且此配置文件并未涵盖所有补充数据。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: sensor performance and the cyanide interpretation. Section “Deep-sea application of the D-SERS sensor” and Figure 5 caption: Haima deployment.
+Evidence locator / 证据位置：Results: inorganic cyanide at one Haima location estimated at about 5.7 μM; Discussion: in situ total CN above 5.7 μM in cold-seep communities, Figure 5.
 
-摘要：传感器性能与氰化物解释。章节“Deep-sea application of the D-SERS sensor”和图 5 说明：海马部署。
+结果：海马位置的无机氰化物估计约为 5.7 μM；讨论：冷泉群落中原位总 CN 高于 5.7 μM，图 5。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aef5836) · `src:scs-haima-sers-cyanide-nitrogen`
 
@@ -1602,9 +1648,9 @@ Lan, Y., Yan, G., Wang, H., Gao, K., Lin, Y., Bhardwaj, T., Lian, C., Wu, B.-Z.,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract
+Evidence locator / 证据位置：Results and discussion: Symbiont abundance responses to moderate (HM-3) and severe (HM-2) sulfide depletion; Host responses.
 
-摘要
+结果与讨论：中度（HM-3）与重度（HM-2）硫化物耗竭下的共生菌丰度响应；宿主响应。
 
 [Inspected source / 核查来源](https://doi.org/10.1126/sciadv.aed8728) · `src:scs-haima-clam-sulfide-2026`
 
@@ -1900,9 +1946,9 @@ Sui, W., Deng, L., Wu, B.-Z., Zhuang, G.-C., Tong, Z., Lu, N., Huang, D., Xiong,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and geochemical analysis
+Evidence locator / 证据位置：Results: Potential rates of nitrate/nitrite-coupled methane oxidation; Methane-stimulated N2O production.
 
-摘要；样品采集和地球化学分析
+结果：硝酸盐/亚硝酸盐耦合甲烷氧化的潜在速率；甲烷刺激的 N2O 产生。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/mbio.01446-26) · `src:scs-seep-nitrogen-methane-n2o`
 
@@ -2152,9 +2198,9 @@ F 站位模型估算每年约有 0.34—2.77 公吨甲烷进入水合物壳，�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-09.
 
-Evidence locator / 证据位置：Sample collection and analysis; Kinetic modeling; Environmental implications for cold-seep methane sequestration; Supporting Information Text S3.
+Evidence locator / 证据位置：Environmental Implications for Cold-Seep Methane Sequestration: 0.34–2.77 t yr−1, about 3.3–26.9% of the leakage flux.
 
-样品采集与分析；动力学模型；冷泉甲烷封存的环境意义；补充材料正文 S3。
+冷泉甲烷封存的环境意义：每年 0.34—2.77 吨，约占泄漏通量的 3.3%—26.9%。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738783/) · `src:scs-site-f-hydrate-bubble-sequestration`
 
@@ -2236,9 +2282,9 @@ Liang, Q., Deng, L., Xie, R., Liu, X., Xiao, X., Hou, J., Wang, J., Sui, W., Lu,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sediment and porewater sampling
+Evidence locator / 证据位置：Results and discussion: Swift de novo assembly of a methane-consuming microbiome; Effective methane removal by animal-microbe synergy.
 
-摘要；沉积物及孔隙水取样
+结果与讨论：甲烷消耗微生物组的快速从头组装；动物—微生物协同的有效甲烷去除。
 
 [Inspected source / 核查来源](https://doi.org/10.1093/nsr/nwag266) · `src:scs-newborn-seep-biofilter`
 
@@ -2406,9 +2452,9 @@ F 站位近渗漏口区域及约 1 km 外站位。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Water Samples Collection and Pretreatment
+Evidence locator / 证据位置：Conclusion: vertical and horizontal partitioning of Site F water-column communities; Discussion: pmo and methylotroph abundances.
 
-摘要；水样采集和预处理
+结论：F 站水柱群落的垂向与水平分异；讨论：pmo 与甲基营养菌丰度。
 
 [Inspected source / 核查来源](https://doi.org/10.1007/s00248-026-02722-5) · `src:scs-site-f-water-spatial-2026`
 
@@ -2448,9 +2494,9 @@ Jiang, D.-H., Xu, T., Zhang, K., Song, W.-Z., & Qian, P.-Y. (2026). Specialised 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract; Materials and methods (Sample collections and metagenomic sequencing); Results (taxonomic composition, and the methane, sulfur and carbohydrate sections).
+Evidence locator / 证据位置：Results: Taxonomic composition and genomic characteristics of the gut microbiota; metabolic versatility.
 
-摘要；材料与方法（样品采集与宏基因组测序）；结果（类群组成，以及甲烷、硫和碳水化合物部分）。
+结果：肠道微生物群的分类组成与基因组特征；代谢多样性。
 
 [Inspected source / 核查来源](https://doi.org/10.1007/s42995-026-00368-3) · `src:scs-haima-chiridota-gut-symbionts`
 
@@ -2490,9 +2536,9 @@ Jiang, Q., Liu, H., Jing, H., & Zhang, Y. (2026). Syntrophic interactions drivin
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and chemical analysis; SIP microcosms incubations for identification of microbes involved in the AOM.
+Evidence locator / 证据位置：Results and discussion: Potential rates of anaerobic methane oxidation; DNA-SIP shifts with bacterial inhibition.
 
-摘要；Sample collection and chemical analysis；SIP microcosms incubations。
+结果与讨论：厌氧甲烷氧化的潜在速率；细菌抑制下 DNA-SIP 所示活性类群变化。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/42375521) · `src:scs-aom-dna-sip-partnerships`
 
@@ -2574,9 +2620,9 @@ Zhu, C., Wei, T., Lin, Y., Yan, G., & Qian, P.-Y. (2026). The patterns of microb
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and measurement of environmental factors
+Evidence locator / 证据位置：Discussion: distribution, co-occurrence, and shaping factors of water-column and sediment communities.
 
-摘要；环境因素的样品采集和测量
+讨论：水柱与沉积物群落的分布、共现与塑造因子。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/spectrum.00256-26) · `src:scs-haima-domains-water-sediment-2026`
 
@@ -3122,9 +3168,9 @@ Na/Ca 与 U/Ca 尚未被证实为可用的酸化代用指标；年龄是带有�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract; section 2.1 Sample acquisition and pretreatment; opening of section 3.1 on element heterogeneity.
+Evidence locator / 证据位置：Results 3.2 and Conclusions: median U-series ages of 229.5 and 323.5 years; age bias assigned to low initial 230Th/232Th.
 
-摘要；2.1 节样品采集与前处理；3.1 节关于元素异质性的开头。
+结果 3.2 与结论：铀系中位年龄 229.5 与 323.5 年；年龄偏差归因于较低的初始 230Th/232Th。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2025.1528106) · `src:scs-formosa-haima-bivalve-shell-archives`
 
@@ -3164,9 +3210,9 @@ Zhang, Y., Liu, H., & Jing, H. (2025). Community differences and potential funct
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection, genomic DNA extraction, and sequencing; Chemical analysis of the seawater samples.
+Evidence locator / 证据位置：Discussion: Effect of particle size on the microbial community; Results: population shifts associated with particulate organic matter.
 
-摘要；Sample collection, genomic DNA extraction, and sequencing；海水化学分析。
+讨论：颗粒粒径对微生物群落的影响；结果：与颗粒有机物相关的类群变化。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/40369676) · `src:scs-twilight-particle-size-microbiomes`
 
@@ -3206,9 +3252,9 @@ F 站位海绵相关、海水及沉积物微生物组。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample and Data Collections
+Evidence locator / 证据位置：Discussion 4.1–4.3: sponge-associated microbiomes differed from environmental microbiomes and had lower diversity.
 
-摘要；样本和数据收集
+讨论 4.1—4.3：海绵相关微生物组不同于环境微生物组，且多样性更低。
 
 [Inspected source / 核查来源](https://doi.org/10.3390/microorganisms13122672) · `src:scs-site-f-sponge-partitioning`
 
@@ -3336,9 +3382,9 @@ RNA 信号不能直接等同于生物量生产或个体存活。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling collection and measurement of environmental factors
+Evidence locator / 证据位置：Results: Diversity pattern and regulating factors of microbial communities.
 
-摘要；环境因素的采样和测量
+结果：微生物群落的多样性格局与调控因子。
 
 [Inspected source / 核查来源](https://doi.org/10.1093/ismeco/ycaf002) · `src:scs-haima-microeukaryote-dna-rna`
 
@@ -3472,9 +3518,9 @@ RNA 检出和基因表达不能量化感染速率或群落碳周转；位置与�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and total organic carbon measurement; Results on the four-site comparison.
+Evidence locator / 证据位置：Results: DNA viral community diversity and potential impacts of viral functional genes on COM degradation; Discussion.
 
-摘要；Sample collection and total organic carbon measurement；四站位比较结果。
+结果：DNA 病毒群落多样性及病毒功能基因对复杂有机质降解的潜在影响；讨论。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41258100) · `src:scs-scs-dna-rna-viral-carbon`
 
@@ -3642,9 +3688,9 @@ Peng, J., Liu, X., Wang, J., Meng, N., Cai, R., Peng, Y., Han, Y., Liao, J., Li,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Metagenomic and metatranscriptomic data processing
+Evidence locator / 证据位置：Results and Discussion: Heterologous expression and sediment metabolomics confirmed occurrence of quorum sensing in cold seeps.
 
-摘要； 宏基因组和宏转录组数据处理
+结果与讨论：异源表达与沉积物代谢组证实冷泉中存在群体感应。
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40168-025-02280-x) · `src:scs-seep-quorum-sensing`
 
@@ -3728,9 +3774,9 @@ Endoxocrinus (Diplocrinus) kexuei 的正模和副模（MBM287584 与 MBM287585�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-02.
 
-Evidence locator / 证据位置：Materials and methods, sampling; Systematics, Material examined and Habitat.
+Evidence locator / 证据位置：Results and discussion: Material examined; holotype MBM287584 and paratype MBM287585 from one piece of decaying wood.
 
-材料与方法：采样；分类部分：检视标本与生境。
+结果与讨论：检视材料；正模 MBM287584 与副模 MBM287585 采自同一块腐木。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179643/) · `src:fl-taixinan-crinoid-wood-fall`
 
@@ -3770,9 +3816,9 @@ RdhA 样基因的多样性与表达；有机卤化物化学；培养与代谢组
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Metagenomic and metatranscriptomic datasets from cold seep sediments
+Evidence locator / 证据位置：Results and discussion: Potential organohalide reducers span across 4 archaeal and 36 bacterial phyla; Conclusions.
 
-摘要； 宏基因组和来自冷泉沉积物的宏转录组数据集
+结果与讨论：潜在有机卤还原者分布于 4 个古菌门和 36 个细菌门；结论。
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40168-025-02147-1) · `src:scs-seep-dehalogenation`
 
@@ -3862,21 +3908,21 @@ Evidence locator / 证据位置：Abstract: study design and principal results.
 
 ## Formation of the authigenic pyrite in the gas hydrate-bearing layer of the Shenhu region, northern South China Sea: Constraints from geochemical and sulfur isotope compositions
 
-神狐含水合物层自生黄铁矿的硫同位素约束
+北南海神狐地区天然气水合物含层自生黄铁矿的形成：地球化学和硫同位素组成的制约
 
 Cao, J., Liu, X., Feng, J., Deng, Y., Zhou, J., Tian, D., Li, Y., Hu, G., Yang, S., Lu, H., & Zhou, J. (2025). Formation of the authigenic pyrite in the gas hydrate-bearing layer of the Shenhu region, northern South China Sea: Constraints from geochemical and sulfur isotope compositions. *GEOCHEMICAL JOURNAL, 59*(3), Article GJ25004. https://doi.org/10.2343/geochemj.gj25004
 
 **Design / 研究设计**: In-situ elemental and sulfur-isotope analyses of framboidal and subhedral pyrite.
 
-对莓状和半自形黄铁矿做原位元素和硫同位素分析。
+草莓状和六面体黄铁矿的原位元素和硫同位素分析。
 
 **Sampling scope / 采样范围**: Authigenic pyrite in a gas-hydrate-bearing layer from a Shenhu drill core, northern South China Sea.
 
-南海北部神狐钻探岩芯中含水合物层的自生黄铁矿。
+南海北部神狐钻岩心含天然气水合物层中的自生黄铁矿。
 
 **Time / 时间**: Sampling date not specified in the inspected abstract.
 
-所核查摘要未说明采样日期。
+受检摘要中未指定采样日期。
 
 **Methods / 方法**: Porewater and water geochemistry
 
@@ -3884,21 +3930,21 @@ Cao, J., Liu, X., Feng, J., Deng, Y., Zhou, J., Tian, D., Li, Y., Hu, G., Yang, 
 
 **Measured or derived / 测量或推导指标**: pyrite morphology and δ34S
 
-黄铁矿形态与 δ34S
+黄铁矿形态和δ34S
 
 **Findings / 发现**: Framboidal pyrite had negative δ34S from −24.5‰ to −7.1‰ and higher trace-element contents, whereas subhedral pyrite had positive δ34S from 2.7‰ to 41.4‰. The authors link the sequence to sulfate-driven anaerobic methane oxidation in a closed hydrate-bearing system.
 
-莓状黄铁矿 δ34S 为 −24.5‰ 至 −7.1‰，微量元素较高；半自形黄铁矿 δ34S 为 2.7‰ 至 41.4‰。作者把这一序列与封闭的含水合物体系中硫酸盐驱动的厌氧甲烷氧化相联系。
+草莓状黄铁矿的δ34S为负值，范围为-24.5‰至-7.1‰，微量元素含量较高，而面状黄铁矿的δ34S为正值，范围为2.7‰至41.4‰。作者将该序列与封闭的水合物系统中硫酸盐驱动的厌氧甲烷氧化联系起来。
 
 **Citation limits / 引用边界**: Pyrite chemistry can indicate past hydrate-related diagenesis. It does not show that hydrate is still present or provide a methane flux.
 
-黄铁矿化学可以指示过去与水合物相关的成岩作用，不能说明水合物仍然存在，也不提供甲烷通量。
+黄铁矿化学可以表明过去与水合物相关的成岩作用。它没有表明水合物仍然存在或提供甲烷通量。
 
-Evidence access / 核查材料：abstract-scoped / 限于摘要; verified / 核查日期：2026-11-05.
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-11-05.
 
-Evidence locator / 证据位置：Abstract: design and primary findings.
+Evidence locator / 证据位置：Results and Discussion 5.1: Group 1 framboidal pyrite had δ34S of −24.5‰ to −7.1‰, and Group 2 subhedral pyrite had δ34S of 2.7‰ to 41.4‰; the gas-hydrate layer is interpreted as a closed system.
 
-摘要：研究设计与主要发现。
+结果与讨论5.1：第1组草莓状黄铁矿的δ34S为-24.5‰至-7.1‰，第2组片状黄铁矿的δ34S为2.7‰至41.4‰；天然气水合物层被解释为一个封闭系统。
 
 [Inspected source / 核查来源](https://doi.org/10.2343/geochemj.gj25004) · `src:scs-shenhu-hydrate-pyrite`
 
@@ -4152,9 +4198,9 @@ LucaPCycle 扩展了磷循环蛋白检出范围，揭示古菌及病毒相关遗
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Metagenomic and metatranscriptomic datasets and processing
+Evidence locator / 证据位置：Results and discussion: Remote homology detection of alkaline phosphatases; Archaea are key players; viral phosphorus-cycling AMGs.
 
-摘要； 宏基因组和宏转录组数据集和处理
+结果与讨论：碱性磷酸酶的远程同源检测；古菌是关键参与者；病毒磷循环辅助代谢基因。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-025-60142-4) · `src:scs-phosphorus-lucapcycle`
 
@@ -4280,9 +4326,9 @@ F 站位约 1150 m 水深区域的表层、中层及近渗漏口水体。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection; The metabolic potential and interaction of water column microbes
+Evidence locator / 证据位置：Results and discussion: Ecological niche differentiation of Methylococcales; 377 MAGs.
 
-摘要；样品采集； 水体微生物的代谢潜力和相互作用
+结果与讨论：Methylococcales 的生态位分化；377 个宏基因组组装基因组。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s42003-025-08471-4) · `src:scs-site-f-water-metabolism`
 
@@ -4408,9 +4454,9 @@ F 站位铠甲虾区、贻贝区及低活性生境的八件碳酸盐样品，并
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Sampling; Geochemical conditions of the sampling sites; Microbiome community structure of carbonate samples based on PhyloFlash.
+Evidence locator / 证据位置：Results: Microbiome community structure of carbonate samples based on PhyloFlash; Conclusions on ANME-2c and ANME-1b.
 
-Sampling；采样点地球化学条件；基于 PhyloFlash 的碳酸盐微生物群落结构。
+结果：基于 PhyloFlash 的碳酸盐样品微生物群落结构；结论中的 ANME-2c 与 ANME-1b。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/41480263) · `src:scs-sitef-carbonate-spatial-microbiomes`
 
@@ -5084,9 +5130,9 @@ Fan Hui, Yi-Tao Lin, Maeva Perez, Jian-Wen Qiu, & Yanan Sun. (2024). A new speci
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results: species description.
+Evidence locator / 证据位置：Discussion and Conclusions: Natsushima nanhaiensis n. sp. from the Haima solemyid clam Acharax haimaensis.
 
-摘要与结果：物种描述。
+讨论与结论：来自海马蛏螂 Acharax haimaensis 的新种 Natsushima nanhaiensis。
 
 Evidence locator / 证据位置：Introduction and Discussion.
 
@@ -5260,9 +5306,9 @@ Quan, Q., Liu, J., Xia, X., Zhang, S., Ke, Z., Wang, M., & Tan, Y. (2024). Cold 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract
+Evidence locator / 证据位置：Discussion: diazotrophic responses to DOM additions; Dechloromonas genes for nitrogen fixation and sulfur oxidation; Conclusion.
 
-摘要
+讨论：固氮生物对溶解有机质添加的响应；Dechloromonas 的固氮与硫氧化基因；结论。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/spectrum.00536-24) · `src:scs-haima-water-nitrogen-fixation`
 
@@ -5309,6 +5355,52 @@ Evidence locator / 证据位置：Materials and methods, Sample collection and L
 材料与方法：样品采集与液相色谱–质谱方法；结果：蛋白质组数据概要及鳃差异蛋白，表 1—2。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1294736/full) · `src:scs-haima-clam-tissue-quantitative-proteome`
+
+## Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing
+
+单核 RNA 测序解析深海化能合成共生
+
+Wang, H., He, K., Zhang, H., Zhang, Q., Cao, L., Li, J., Zhong, Z., Chen, H., Zhou, L., Lian, C., Wang, M., Chen, K., Qian, P.-Y., & Li, C. (2024). Deciphering deep-sea chemosynthetic symbiosis by single-nucleus RNA-sequencing. *eLife, 12*, Article RP88294. https://doi.org/10.7554/elife.88294
+
+**Design / 研究设计**: Sequenced gill nuclei from methane-rich, starved and reconstituted mussels, and mapped bacteriocytes by whole-mount FISH.
+
+对富甲烷、饥饿和重建状态贻贝的鳃细胞核测序，并用整体荧光原位杂交定位含菌细胞。
+
+**Sampling scope / 采样范围**: Gigantidas platifrons at the Site F cold seep. The methane-rich Fanmao site was at 22°06′55.425″N, 119°17′08.287″E and 1,117 m; the starvation site was nearby at 1,147.42 m.
+
+F 站位冷泉的 Gigantidas platifrons。富甲烷繁茂位点位于 22°06′55.425″N，119°17′08.287″E，水深 1,117 米；饥饿位点在附近，水深 1,147.42 米。
+
+**Time / 时间**: The in situ transplant was conducted during the R/V Kexue 2020 cruise. Mussels stayed at the starvation site for 11 or 14 days, and one group was returned to the methane-rich site for 3 days.
+
+原位移植在 2020 年科学号航次进行。贻贝在饥饿位点停留 11 或 14 天，其中一组回到富甲烷位点 3 天。
+
+**Methods / 方法**: Host transcriptomics; In situ transplant experiment; Fluorescence in situ hybridization (FISH)
+
+宿主转录组学；原位移植实验；荧光原位杂交（FISH）
+
+**Measured or derived / 测量或推导指标**: In situ transplant and single-nucleus RNA sequencing of gill tissue.; Differential expression between reconstituted and starved gill states.
+
+原位移植与鳃组织单核 RNA 测序。；重建状态与饥饿状态鳃之间的差异表达。
+
+**Findings / 发现**: After Site F mussels were moved from a methane-rich site of about 40 μM methane to a methane-limited site of about 0.054 μM for 14 days, starved mussels more actively consumed endosymbionts through the farming pathway. Mussels returned to the methane-rich site for 3 days expressed fatty-acid metabolism genes, including ACSBG2-like, ELOVL7-like and FADS1-like, at higher levels than starved mussels.
+
+F 站位贻贝从约 40 μM 甲烷的富甲烷位点移到约 0.054 μM 的甲烷限制位点 14 天后，饥饿贻贝更活跃地通过养殖途径消耗内共生菌。 回到富甲烷位点 3 天的贻贝，其脂肪酸代谢基因（包括 ACSBG2 样、ELOVL7 样和 FADS1 样基因）表达高于饥饿贻贝。
+
+**Citation limits / 引用边界**: Each state pooled three mussels before sequencing. The transplant lasted only 14 days, and the paper describes the reconstitution result as preliminary.
+
+每个状态在测序前合并了三只贻贝。移植仅持续 14 天，论文将重建结果表述为初步发现。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: Cell-type-specific response to environmental stresses; Materials and methods: in situ transplant.
+
+结果：对环境胁迫的细胞类型特异性响应；材料与方法：原位移植。
+
+Evidence locator / 证据位置：Results: reconstitution after return to the methane-rich site, fatty-acid metabolism genes including ACSBG2-like, ELOVL7-like and FADS1-like.
+
+结果：返回富甲烷站位后的重建，脂肪酸代谢基因包括 ACSBG2-like、ELOVL7-like 与 FADS1-like。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11299980/) · `src:fl-site-f-mussel-gill-single-nucleus`
 
 ## Deep sea cold seeps are a sink for mercury and source for methylmercury
 
@@ -5600,9 +5692,9 @@ F 站位九只 Gigantidas platifrons，高、中、低甲烷生境各三只。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection; Relative abundance and composition of viruses of G. platifrons.
+Evidence locator / 证据位置：Results and discussion: Relative abundance and composition of viruses; Gene expression of virus in G. platifrons; Virus–host interaction.
 
-摘要；Sample collection；G. platifrons 病毒相对丰度与组成。
+结果与讨论：病毒相对丰度与组成；G. platifrons 中病毒基因表达；病毒—宿主相互作用。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38719945) · `src:scs-sitef-mussel-phage-expression`
 
@@ -5642,9 +5734,9 @@ Quan, Q., Liu, J., Li, C., Ke, Z., & Tan, Y. (2024). Insights into prokaryotic c
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection; DOM enrichment experiments.
+Evidence locator / 证据位置：Discussion Conclusion: near-bottom communities resembled other water layers more than sediments; DOM additions changed composition.
 
-摘要；Sample collection；DOM enrichment experiments。
+讨论结论：近底群落更接近其他水层而非沉积物；溶解有机质添加改变了群落组成。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/39269181) · `src:scs-haima-dom-water-enrichment`
 
@@ -5684,9 +5776,9 @@ MAG 编码多种碳、氮途径及氧相关基因，支持 Heimdallarchaeia 具�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Phylogenetic status and eukaryotic signatures; Sample collection and processing.
+Evidence locator / 证据位置：Results and discussion: mixotrophic and aerobic lifestyle; diverse nitrogen compounds used by Heimdallarchaeia clades.
 
-摘要；系统发育与真核特征；Sample collection and processing。
+结果与讨论：混合营养与有氧生活方式；Heimdallarchaeia 分支利用多样氮化合物。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/38909236) · `src:scs-scs-heimdallarchaeia-genomes`
 
@@ -6026,6 +6118,54 @@ Evidence locator / 证据位置：Results, carbonate isotopes and empirical temp
 
 [Inspected source / 核查来源](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11135390/) · `src:fl-formosa-ridge-carbonate-clumped-isotopes`
 
+## Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration
+
+深海扇贝与细菌共生显示在缺乏细胞整合时仍有紧密的基因组耦合
+
+Lin, Y.-T., Ip, J. C.-H., He, X., Gao, Z.-M., Perez, M., Xu, T., Sun, J., Qian, P.-Y., & Qiu, J.-W. (2024). Scallop-bacteria symbiosis from the deep sea reveals strong genomic coupling in the absence of cellular integration. *The ISME Journal, 18*(1), Article wrae048. https://doi.org/10.1093/ismejo/wrae048
+
+**Design / 研究设计**: Combined gill histology, FISH, TEM, 16S amplicons, a closed symbiont genome and gill metatranscriptomes.
+
+结合鳃组织切片、荧光原位杂交、透射电镜、16S 扩增子、闭合共生体基因组与鳃宏转录组。
+
+**Sampling scope / 采样范围**: Three Catillopecten margaritatus individuals collected at the Haima seep, 16°54.04′N, 110°28.47′E, at 1,433–1,441 m.
+
+在海马冷泉（16°54.04′N，110°28.47′E，水深 1,433—1,441 米）采集的三只 Catillopecten margaritatus。
+
+**Time / 时间**: Samples were collected in September 2022 during an ROV Pioneer dive from R/V Xiangyanghong 01.
+
+样品于 2022 年 9 月由向阳红 01 船的先锋号遥控潜水器采集。
+
+**Methods / 方法**: Shotgun metagenomics; Marker-gene amplicon sequencing; Fluorescence in situ hybridization (FISH); Microscopy and cell imaging
+
+鸟枪法宏基因组测序；标记基因扩增子测序；荧光原位杂交（FISH）；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: Gill 16S amplicon sequencing plus HE, FISH and TEM imaging.; Hybrid genome assembly and gill metatranscriptomes from two replicates.
+
+鳃 16S 扩增子测序，以及 HE、荧光原位杂交和透射电镜成像。；混合基因组组装与两个重复的鳃宏转录组。
+
+**Findings / 发现**: A thiotrophic gammaproteobacterium of the genus Thiodubiliella accounted for 72.5%, 62.8% and 74.6% of 16S reads in the three Haima scallop gill samples, and the bacteria sat on and between gill epithelial microvilli. The closed ectosymbiont genome is 1.54 Mb and encodes sulfur-oxidation and Calvin-Benson-Bassham carbon-fixation pathways; sulfur oxidation was the most highly expressed metabolic process in the gill metatranscriptomes.
+
+硫营养 γ-变形菌 Thiodubiliella 分别占三个海马扇贝鳃样品 16S 读段的 72.5%、62.8% 和 74.6%，细菌位于鳃上皮微绒毛表面及之间。 闭合外共生体基因组为 1.54 Mb，编码硫氧化与卡尔文循环固碳途径；在鳃宏转录组中，硫氧化是表达最高的代谢过程。
+
+**Citation limits / 引用边界**: The study describes three individuals from one seep. Transcript abundance is not a measured sulfide-oxidation or carbon-fixation rate, and mixotrophy is inferred from the digestive gland and a published δ15N value.
+
+研究仅描述一个冷泉的三个个体。转录丰度不是实测的硫氧化或固碳速率；混合营养是根据消化腺和已发表的 δ15N 值推断的。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: Symbionts are thiotrophic and located outside the scallop’s gill cells; Scallop gill harbors one dominant thiotrophic symbiont strain, Figures 1 and 3.
+
+结果：共生体为硫营养型并位于扇贝鳃细胞之外；扇贝鳃含有一个优势硫营养共生菌株，图 1 与图 3。
+
+Evidence locator / 证据位置：Results: Glass scallop ectosymbiont genome and chemosynthetic capabilities, Figures 3, 6 and 7.
+
+结果：玻璃扇贝外共生体基因组与化能合成能力，图 3、图 6 与图 7。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10999363/) · `src:fl-haima-scallop-thiotrophic-ectosymbiont`
+
+Data accessions / 数据登录号：gill amplicons and genomes reported in the paper supplement
+
 ## Seep carbonate clumped isotopes revealing ocean warming-induced gas hydrate dissociation
 
 冷泉碳酸盐团簇同位素揭示变暖诱发的天然气水合物分解
@@ -6067,6 +6207,52 @@ Evidence locator / 证据位置：Verified DOI bibliographic record and title; n
 经核验的 DOI 书目记录与标题；未检索到摘要。
 
 [Inspected source / 核查来源](https://doi.org/10.1016/j.gloplacha.2024.104439) · `src:scs-scs-carbonate-clumped-isotopes`
+
+## Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm
+
+单细胞 RNA 测序揭示深海化能合成管状蠕虫的代谢微生境与宿主—共生体互作
+
+Wang, H., Xiao, H., Feng, B., Lan, Y., Fung, C. W., Zhang, H., Yan, G., Lian, C., Zhong, Z., Li, J., Wang, M., Wu, A. R., Li, C., & Qian, P.-Y. (2024). Single-cell RNA-seq reveals distinct metabolic “microniches” and close host-symbiont interactions in deep-sea chemosynthetic tubeworm. *Science Advances, 10*(30), Article eadn3053. https://doi.org/10.1126/sciadv.adn3053
+
+**Design / 研究设计**: Fixed one trophosome in situ, sorted cells, sequenced host single-cell transcriptomes, and validated marker genes by FISH and in situ hybridization.
+
+原位固定一个营养体，分选细胞，测定宿主单细胞转录组，并用荧光原位杂交与原位杂交验证标记基因。
+
+**Sampling scope / 采样范围**: Paraescarpia echinospica. The single-cell specimen was fixed in situ at Site F, 22.11618°N, 119.2853°E, at 1,145 m. Additional worms for other experiments came from Haima.
+
+研究对象为 Paraescarpia echinospica。单细胞标本在 F 站位（22.11618°N，119.2853°E，水深 1,145 米）原位固定。其他实验用蠕虫采自海马。
+
+**Time / 时间**: In situ collection and fixation took place during the R/V Kexue 2020 South China Sea cold-seep expedition. Other worms were collected on Haiyangdizhi 6 cruises in 2021 and 2022.
+
+原位采集与固定在 2020 年科学号南海冷泉航次完成。其他蠕虫于 2021 年和 2022 年海洋地质六号航次采集。
+
+**Methods / 方法**: Host transcriptomics; Fluorescence in situ hybridization (FISH); Microscopy and cell imaging
+
+宿主转录组学；荧光原位杂交（FISH）；显微观察与细胞成像
+
+**Measured or derived / 测量或推导指标**: 10X Chromium single-cell RNA sequencing of FACS-sorted trophosome cells, with spatial validation of marker transcripts.; Differential expression between bacteriocyte clusters and in situ hybridization of cathepsin markers.
+
+对流式分选营养体细胞进行 10X Chromium 单细胞 RNA 测序，并对标记转录本做空间验证。；含菌细胞簇之间的差异表达，以及组织蛋白酶标记的原位杂交。
+
+**Findings / 发现**: Single-cell RNA sequencing of a Site F Paraescarpia echinospica trophosome resolved two bacteriocyte clusters, one enriched at the lobule periphery and one at the lobule center. Peripheral bacteriocytes expressed higher levels of lysosomal cathepsin transcripts, and in situ hybridization placed those transcripts in bacteriocytes near the lobule periphery.
+
+对 F 站位 Paraescarpia echinospica 营养体的单细胞 RNA 测序分辨出两类含菌细胞，一类富集于小叶边缘，一类富集于小叶中心。 边缘含菌细胞表达更高水平的溶酶体组织蛋白酶转录本，原位杂交显示这些转录本位于小叶边缘附近的含菌细胞中。
+
+**Citation limits / 引用边界**: The single-cell atlas is from one trophosome. The polyadenylate-capture method mainly recovered host transcripts, not symbiont transcripts, and the functional split between periphery and center is inferred from marker genes.
+
+单细胞图谱来自一个营养体。多聚腺苷酸捕获主要获得宿主转录本而非共生体转录本；边缘与中心的功能分工是根据标记基因推断的。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: Bacteriocytes and microniches in the trophosome, Figure 4A–B.
+
+结果：营养体中的含菌细胞与微生境，图 4A—B。
+
+Evidence locator / 证据位置：Results: Bacteriocytes and microniches in the trophosome, Figure 4B and 4I–J.
+
+结果：营养体中的含菌细胞与微生境，图 4B 与图 4I—J。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC11268408/) · `src:fl-site-f-tubeworm-trophosome-microniches`
 
 ## Speciation and distribution of arsenic in cold seep sediments of the South China Sea
 
@@ -6192,9 +6378,9 @@ F 站位及陵水冷泉的七个界面水样。
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Samples collection and geochemistry measurement
+Evidence locator / 证据位置：Results: compositions of microbial communities; Discussion: community composition varied among interface habitats at Lingshui and Site F.
 
-摘要；样品采集和地球化学测量
+结果：微生物群落组成；讨论：陵水和 F 站界面生境的群落组成不同。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmicb.2024.1287147) · `src:scs-lingshui-sitef-interface`
 
@@ -6406,9 +6592,9 @@ Jiang, Q., Jing, H., Li, X., Wan, Y., Chou, I.-M., Hou, L., Dong, H., Niu, Y., &
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample collection and chemical analysis; Measurement of AOM rates
+Evidence locator / 证据位置：Discussion: Potential AOM rates in the cold seeps and trough; Nr-DAMO and N-DAMO evidence.
 
-抽象的;样品采集和化学分析； AOM 率的测量
+讨论：冷泉与海槽的潜在厌氧甲烷氧化速率；硝酸盐/亚硝酸盐依赖型厌氧甲烷氧化证据。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/spectrum.02505-23) · `src:scs-active-aom-pathways`
 
@@ -6576,9 +6762,9 @@ Zhong, S., Feng, J., Kong, J., Huang, Y., Chen, X., & Zhang, S. (2023). Differen
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Samples Collection
+Evidence locator / 证据位置：Results 3.2 and Discussion 4.1–4.2: seep effects on elements, bacterial structure and co-occurrence networks.
 
-摘要；样品采集
+结果 3.2 与讨论 4.1—4.2：渗漏对元素、细菌结构与共现网络的影响。
 
 [Inspected source / 核查来源](https://doi.org/10.3390/microorganisms11123001) · `src:scs-haima-water-sediment-networks`
 
@@ -6620,9 +6806,9 @@ Shekarriz, E., Chen, J., Xu, Z., & Liu, H. (2023). Disentangling the functional 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Environmental context of cold seep and control samples
+Evidence locator / 证据位置：Results: Fungi enhance robustness, information transfer, and connectivity of cold seep networks; Discussion: transcription of fungal genes.
 
-摘要； 冷泉和对照样品的环境背景
+结果：真菌增强冷泉网络的稳健性、信息传递与连通性；讨论：真菌基因的转录。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/spectrum.01978-22) · `src:scs-haima-fungal-networks`
 
@@ -6876,9 +7062,9 @@ Dong, X., Peng, Y., Wang, M., Woods, L., Wu, W., Wang, Y., Xiao, X., Li, J., Jia
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Methods: Metagenomes for deep-sea cold seep sediments
+Evidence locator / 证据位置：Results: Genomic variations across different phylogenetic groups; depth-dependent microdiversity.
 
-摘要；方法：深海冷泉沉积物的宏基因组
+结果：不同系统发育类群的基因组变异；随深度变化的微多样性。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41467-023-36877-3) · `src:scs-seep-population-evolution`
 
@@ -6960,9 +7146,9 @@ Wang, Y., Gong, L., Gao, Z., Wang, Y., Zhao, F., Fu, L., & Li, X. (2023). Host-s
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; 2.1 Sample collection; 2.3 16S rRNA gene amplicon sequencing and processing
+Evidence locator / 证据位置：Conclusion: six sponge species hosted distinct bacterial communities, with SUP05 and Methylomonadaceae prominent.
 
-抽象的; 2.1 样品采集； 2.3 16S rRNA基因扩增子测序及加工
+结论：六种海绵宿主的细菌群落不同，SUP05 与 Methylomonadaceae 占重要比例。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2023.1243952) · `src:scs-site-f-sponge-host-specificity`
 
@@ -7172,9 +7358,9 @@ Xiao, X., Luo, M., Zhang, C., Zhang, T., Yin, X., Wu, X., Zhao, J., Tao, J., Che
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling and geochemical analyses
+Evidence locator / 证据位置：Results and discussion: Contribution of metal-AOM to methane consumption.
 
-摘要；取样和地球化学分析
+结果与讨论：金属驱动厌氧甲烷氧化对甲烷消耗的贡献。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/spectrum.05337-22) · `src:scs-metal-dependent-aom`
 
@@ -7348,9 +7534,9 @@ Evidence locator / 证据位置：Results and Discussion.
 
 结果与讨论。
 
-Evidence locator / 证据位置：Abstract.
+Evidence locator / 证据位置：Results: Function comparisons among the three clades; Discussion: core genes under purifying selection and clade-specific adaptive genes.
 
-摘要。
+结果：三个分支之间的功能比较；讨论：核心基因受纯化选择，分支特异基因与适应相关。
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC10652631/) · `src:fl-formosa-ridge-gigantidas-symbiont-evolution`
 
@@ -7390,9 +7576,9 @@ Sun, Q.-L., Xu, K., Cao, L., Du, Z., Wang, M., & Sun, L. (2023). Nitrogen and su
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling and
+Evidence locator / 证据位置：Results: Hydrogen oxidation; Sulfur oxidation; Microbe-mediated nitrate consumption; Metatranscriptomic analysis.
 
-摘要；取样和
+结果：氢氧化；硫氧化；微生物介导的硝酸盐消耗；宏转录组分析。
 
 [Inspected source / 核查来源](https://doi.org/10.1128/mbio.00117-23) · `src:scs-campylobacterota-interface`
 
@@ -7688,9 +7874,9 @@ MAG 代谢通路；转录本丰度；硫酸盐–甲烷分带
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling sites
+Evidence locator / 证据位置：Conclusion: fermentation of macromolecules sustains abundant archaea and bacteria; methanogens and sulfate reducers are of minor abundance.
 
-摘要；采样点
+结论：大分子发酵维持大量古菌和细菌；产甲烷菌与硫酸盐还原菌丰度较低。
 
 [Inspected source / 核查来源](https://doi.org/10.1186/s40168-023-01482-5) · `src:scs-deep-hydrate-fermentation`
 
@@ -7778,9 +7964,9 @@ Peng, Y., Lu, Z., Pan, D., Shi, L.-D., Zhao, Z., Liu, Q., Zhang, C., Jia, K., Li
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sample description, metagenomic sequencing and analysis
+Evidence locator / 证据位置：Results and discussion: Novel viral genomes linked to 36 microbial phyla; Cold seep viruses are genetically conserved.
 
-摘要；样品描述，宏基因组测序与分析
+结果与讨论：与 36 个微生物门相关的新病毒基因组；冷泉病毒在遗传上保守。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41396-023-01491-0) · `src:scs-haima-viral-evolution`
 
@@ -8043,6 +8229,52 @@ Evidence locator / 证据位置：Methods, RAD-Seq for SNP Calling; Results, Fig
 方法：RAD 测序及 SNP 检测；结果：图 5–6 和补充图 S4。
 
 [Inspected source / 核查来源](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.920327/full) · `src:fl-haima-five-station-macrobenthos-baseline`
+
+## Deep-Sea In Situ Insights into the Formation of Zero-Valent Sulfur Driven by a Bacterial Thiosulfate Oxidation Pathway
+
+深海原位观察细菌硫代硫酸盐氧化途径驱动的零价硫形成
+
+Cai, R., He, W., Liu, R., Zhang, J., Zhang, X., & Sun, C. (2022). Deep-sea *In Situ* insights into the formation of zero-valent sulfur driven by a bacterial thiosulfate oxidation pathway. *mBio, 13*(4), Article e00143-22. https://doi.org/10.1128/mbio.00143-22
+
+**Design / 研究设计**: Deployed dialysis cultures of wild-type, ΔtsdA and ΔsoxB strains, measured zero-valent sulfur, and surveyed tsdA and soxB homologs in seep-sediment metagenomes.
+
+布放野生型、ΔtsdA 与 ΔsoxB 菌株的透析培养，测定零价硫，并在冷泉沉积物宏基因组中调查 tsdA 与 soxB 同源基因。
+
+**Sampling scope / 采样范围**: A South China Sea cold seep where Erythrobacter flavus 21-3 was isolated. The main text does not name Haima or Site F; the incubation used the ROV of R/V Kexue.
+
+分离到 Erythrobacter flavus 21-3 的南海冷泉。正文未点名海马或 F 站位；培养使用科学号遥控潜水器。
+
+**Time / 时间**: Wild-type and mutant strains were incubated in situ for 10 days. Sediment metagenomes covered 0–20, 20–40 and 40–60 cm below the seafloor.
+
+野生型与突变株原位培养 10 天。沉积物宏基因组覆盖海底以下 0—20、20—40 与 40—60 厘米。
+
+**Methods / 方法**: Microbial cultivation; Shotgun metagenomics; Microscopy and cell imaging; Porewater and water geochemistry
+
+微生物培养；鸟枪法宏基因组测序；显微观察与细胞成像；孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: In situ dialysis incubations, SEM/TEM, EDS and Raman identification of sulfur.; Metagenomic survey of seep sediments from three depth intervals.
+
+原位透析培养，以及扫描电镜/透射电镜、能谱与拉曼对硫的鉴定。；对三个深度段冷泉沉积物的宏基因组调查。
+
+**Findings / 发现**: After 10 days of in situ incubation at a South China Sea cold seep, wild-type E. flavus 21-3 produced zero-valent sulfur identified as S8, while almost no zero-valent sulfur was detected on the ΔsoxB mutant. In 0–40 cm seep sediments, metagenomes containing both tsdA and soxB homologs constituted about 25% of all bacterial metagenomes.
+
+在南海冷泉原位培养 10 天后，野生型 E. flavus 21-3 产生了鉴定为 S8 的零价硫，而 ΔsoxB 突变株上几乎检测不到零价硫。 在 0—40 厘米冷泉沉积物中，同时含有 tsdA 与 soxB 同源基因的宏基因组约占全部细菌宏基因组的 25%。
+
+**Citation limits / 引用边界**: The incubated cells were a laboratory isolate returned to the seep, not an undisturbed community rate. The paper does not name the seep field in the main text.
+
+培养细胞是送回冷泉的实验室分离株，不是未扰动群落速率。论文正文未给出冷泉区名称。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results: in situ ZVS formation by E. flavus 21-3, Figures 1 and 2.
+
+结果：E. flavus 21-3 的原位零价硫形成，图 1 与图 2。
+
+Evidence locator / 证据位置：Results: Broad distribution of the novel thiosulfate oxidation pathway, Figure 7.
+
+结果：新型硫代硫酸盐氧化途径的广泛分布，图 7。
+
+[Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC9426585/) · `src:fl-scs-seep-erythrobacter-zero-valent-sulfur`
 
 ## Degradation potential of alkanes by diverse oil-degrading bacteria from deep-sea sediments of Haima cold seep areas, South China Sea
 
@@ -8452,9 +8684,9 @@ Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu,
 
 刚毛生物膜的宏基因组群落组成。；MAG 注释与宏转录组。
 
-**Findings / 发现**: Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacterales, Nitrosococcales, Flavobacteriales and Chitinophagales. Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales.
+**Findings / 发现**: Methylococcales and Thiotrichales dominated the episymbiont community on Shinkaia crosnieri setae, followed by Campylobacteriales, Flavobacteriales, Chitinophagales and Nitrosococcales. Thiotrichales genomes carried hao, which the authors interpret as potentially detoxifying hydroxylamine produced as a by-product of Methylococcales.
 
-潜铠虾刚毛上的外共生群落以甲烷氧化菌目与辫硫菌目为主，其次为弯曲菌目、亚硝化球菌目、黄杆菌目与噬几丁质菌目。 辫硫菌目基因组携带 hao；作者将其解释为可能解毒甲烷氧化菌目产生的副产物羟胺。
+Methylococcales 与 Thiotrichales 在 Shinkaia crosnieri 刚毛外共生群落中占优势，其后依次为 Campylobacteriales、Flavobacteriales、Chitinophagales 与 Nitrosococcales。 辫硫菌目基因组携带 hao；作者将其解释为可能解毒甲烷氧化菌目产生的副产物羟胺。
 
 **Citation limits / 引用边界**: Many interactions are inferred from complementary genes and transcripts; the in situ incubation is described as a partial test of the hypothesis.
 
@@ -8462,9 +8694,9 @@ Xu, Z., Wang, M., Zhang, H., He, W., Cao, L., Lian, C., Zhong, Z., Wang, H., Fu,
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract.
+Evidence locator / 证据位置：Results and Discussion: Taxonomic composition of S. crosnieri episymbiotic communities, Figure 2.
 
-摘要。
+结果与讨论：S. crosnieri 外共生群落的分类组成，图 2。
 
 Evidence locator / 证据位置：Conclusions.
 
@@ -8508,9 +8740,9 @@ MAG 完整度不一；恢复的基因组数不能等同于活微生物物种数�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Sampling; Data Records
+Evidence locator / 证据位置：Background & Summary, Figure 2: 768 metagenome-assembled genomes from the Site F cold seep.
 
-摘要；采样;数据记录
+背景与总结、图 2：F 站冷泉的 768 个宏基因组组装基因组。
 
 [Inspected source / 核查来源](https://doi.org/10.1038/s41597-022-01586-x) · `src:scs-site-f-mag-resource`
 
@@ -8684,9 +8916,9 @@ Dong, X., Zhang, C., Peng, Y., Zhang, H.-X., Shi, L.-D., Wei, G., Hubert, C. R. 
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Metagenomic datasets for deep-sea cold seep sediments; Introduction describing dataset composition.
+Evidence locator / 证据位置：Results and discussion: Cold seeps harbor canonical and novel nitrogenase gene homologues; Diverse diazotrophs from ten different phyla.
 
-摘要；Metagenomic datasets for deep-sea cold seep sediments；引言中的数据集组成。
+结果与讨论：冷泉具有典型与新型固氮酶基因同源物；十个门的多样固氮生物。
 
 [Inspected source / 核查来源](https://europepmc.org/article/MED/35985998) · `src:scs-global-seep-diazotroph-genomes`
 
@@ -9324,9 +9556,9 @@ Li, X., Dai, Z., Di, P., Feng, J., Tao, J., Chen, D., Li, N., & Li, Y. (2021). D
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Collection of Bottom-Water Samples and Geochemical Analysis
+Evidence locator / 证据位置：Results and Conclusion: bacterial composition differed among sites; the high-intensity site had the lowest alpha diversity and communities correlated with methane.
 
-摘要；底层水样品的采集和地球化学分析
+结果与结论：各站细菌组成不同；高强度站 alpha 多样性最低，群落与甲烷相关。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmars.2021.753952) · `src:scs-haima-bottom-water-intensity`
 
@@ -9928,9 +10160,9 @@ RNA 富集仅是活性指示，不能替代厌氧甲烷氧化速率测量；引�
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-10-12.
 
-Evidence locator / 证据位置：Abstract; Site Description and Sampling
+Evidence locator / 证据位置：Discussion: DNA and RNA libraries differed, with RNA libraries richer in methane-metabolizing archaea and sulfate reducers.
 
-摘要；场地描述和抽样
+讨论：DNA 与 RNA 文库不同，RNA 文库中甲烷代谢古菌和硫酸盐还原菌更丰富。
 
 [Inspected source / 核查来源](https://doi.org/10.3389/fmicb.2020.612135) · `src:scs-new-seep-dna-rna`
 
@@ -10628,6 +10860,52 @@ Evidence locator / 证据位置：Section 2.2; Results §3.3, Figure 4 and Appen
 
 [Inspected source / 核查来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC6650871/) · `src:fl-jiulong-sulfur-mineral-core`
 
+## Gas Hydrate Dissociation During Sea‐Level Highstand Inferred From U/Th Dating of Seep Carbonate From the South China Sea
+
+南海冷泉碳酸盐铀钍定年指示末次间冰期高海平面期间的天然气水合物分解
+
+Chen, F., Wang, X., Li, N., Cao, J., Bayon, G., Peckmann, J., Hu, Y., Gong, S., Cheng, H., Edwards, R. L., Ning, Y., Jin, M., Huang, H., Wu, C., Sun, Y., Chen, H., Zhou, Y., Chen, D., & Feng, D. (2019). Gas hydrate dissociation during sea‐level highstand inferred from u/th dating of seep carbonate from the South China Sea. *Geophysical Research Letters, 46*(23), 13928–13938. https://doi.org/10.1029/2019gl085643
+
+**Design / 研究设计**: Measured carbonate mineralogy, carbon and oxygen isotopes, and U/Th ages of microdrilled matrix and cement, then compared the ages with the MIS 5e sea-level highstand and a hydrate-stability calculation.
+
+测定碳酸盐矿物组成、碳氧同位素，并对微钻基质与胶结物做铀钍定年，再与 MIS 5e 高海平面及水合物稳定域计算对照。
+
+**Sampling scope / 采样范围**: GMGS2-08 drill site in the Dongsha area, northern South China Sea, at about 800 m water depth. Two seep-carbonate layers in core 08F were sampled at 58.95–59.46 mbsf and 61.52–62.55 mbsf.
+
+南海北部东沙海域 GMGS2-08 钻位，水深约 800 米。08F 岩芯中两层冷泉碳酸盐分别采自海底以下 58.95—59.46 米和 61.52—62.55 米。
+
+**Time / 时间**: Cores were collected during the GMGS2 expedition in 2013. U/Th ages of the carbonate cements span 133,300 ± 500 to 112,700 ± 400 years BP.
+
+岩芯于 2013 年 GMGS2 航次采集。碳酸盐胶结物的铀钍年龄为距今 133,300 ± 500 年至 112,700 ± 400 年。
+
+**Methods / 方法**: Porewater and water geochemistry
+
+孔隙水与水体地球化学
+
+**Measured or derived / 测量或推导指标**: U/Th dating of 36 cement samples and five matrix samples from two carbonate layers.; Mineralogy and stable-isotope measurements of the two carbonate layers.
+
+对两层碳酸盐中 36 个胶结物样品和 5 个基质样品的铀钍定年。；两层碳酸盐的矿物学与稳定同位素测定。
+
+**Findings / 发现**: U/Th dating of seep-carbonate cements from the GMGS2-08 core yielded ages from 133,300 ± 500 to 112,700 ± 400 years BP, coinciding with the MIS 5e sea-level highstand. The two carbonate layers are mainly aragonite, with mean δ13C of −49.9 ± 2.1‰ and −46.6 ± 3.8‰ and positive δ18O values of about 2.9–4.2‰, which the authors link to methane oxidation and hydrate-derived 18O-enriched fluids.
+
+GMGS2-08 岩芯冷泉碳酸盐胶结物的铀钍年龄为距今 133,300 ± 500 年至 112,700 ± 400 年，与 MIS 5e 高海平面期吻合。 两层碳酸盐以文石为主，平均 δ13C 分别为 −49.9 ± 2.1‰ 和 −46.6 ± 3.8‰，δ18O 约为 2.9—4.2‰；作者将其与甲烷氧化及水合物来源的富 18O 流体联系起来。
+
+**Citation limits / 引用边界**: The ages date carbonate precipitation at one drill site. The methane-flux estimate uses assumed hydrate area, thickness and saturation, and the paper states that past methane fluxes remain inaccurate.
+
+年龄记录的是一个钻位的碳酸盐沉淀。甲烷通量估算依赖假定的水合物面积、厚度与饱和度，论文也说明过去甲烷通量估计仍不准确。
+
+Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-25.
+
+Evidence locator / 证据位置：Results section 3.2, Carbonate U-Th ages, Table S3 and Figure 4.
+
+结果第 3.2 节：碳酸盐铀钍年龄，表 S3 与图 4。
+
+Evidence locator / 证据位置：Results section 3.1 and Discussion section 4.1.
+
+结果第 3.1 节与讨论第 4.1 节。
+
+[Inspected source / 核查来源](https://archimer.ifremer.fr/doc/00593/70555/68727.pdf) · `src:fl-dongsha-hydrate-dissociation-mis5e`
+
 ## Geochemical Evidence of Metal-Driven Anaerobic Oxidation of Methane in the Shenhu Area, the South China Sea
 
 南海神狐海域金属驱动甲烷厌氧氧化的地球化学证据
@@ -10654,9 +10932,9 @@ Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidenc
 
 孔隙水硫酸盐与甲烷剖面，加上硫同位素与元素比值。；现代与古转换带层段的碳酸盐矿物比较。
 
-**Findings / 发现**: At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction, 7–15 mbsf as a paleo-SMTZ, and the modern SMTZ as mainly at 19–25 mbsf. Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage.
+**Findings / 发现**: At site SH3, 0–6 mbsf was interpreted as dominated by organoclastic sulfate reduction and 7–15 mbsf as a paleo-SMTZ. The results place the modern SMTZ around 19–25 mbsf, while the conclusions state that it was mainly at 19–21 mbsf. Modern SMTZ carbonates were mainly low-Mg calcite and aragonite, whereas paleo-SMTZ carbonates were mainly high-Mg minerals; the authors interpret the later high-Mg minerals as products of a metal-AOM stage.
 
-在 SH3 站，0—6 mbsf 被解释为以有机碎屑硫酸盐还原为主，7—15 mbsf 为古硫酸盐—甲烷转换带，现代转换带主要位于 19—25 mbsf。 现代转换带碳酸盐主要为低镁方解石与文石，古转换带碳酸盐主要为高镁矿物；作者把后期高镁矿物解释为金属驱动 AOM 阶段的产物。
+在 SH3 站，0—6 mbsf 被解释为以有机碎屑硫酸盐还原为主，7—15 mbsf 为古硫酸盐—甲烷转换带。结果将现代转换带置于约 19—25 mbsf，而结论称其主要位于 19—21 mbsf。 现代转换带碳酸盐主要为低镁方解石与文石，古转换带碳酸盐主要为高镁矿物；作者把后期高镁矿物解释为金属驱动 AOM 阶段的产物。
 
 **Citation limits / 引用边界**: The metal-AOM pathway is inferred from sediment geochemistry and mineralogy, not from measured metal-AOM rates, and the paper is a single core.
 
@@ -10664,9 +10942,9 @@ Xie, R., Wu, D., Liu, J., Sun, T., Liu, L., & Wu, N. (2019). Geochemical evidenc
 
 Evidence access / 核查材料：inspected full-text excerpts / 已核查相关全文段落; verified / 核查日期：2026-12-19.
 
-Evidence locator / 证据位置：Abstract and Results.
+Evidence locator / 证据位置：Results and Discussion 5.1–5.2 and Conclusions: modern SMTZ described as 19–25 mbsf in the results and 19–21 mbsf in the conclusions.
 
-摘要与结果。
+结果与讨论 5.1—5.2 及结论：结果将现代硫酸盐—甲烷转换带写为 19—25 mbsf，结论写为 19—21 mbsf。
 
 Evidence locator / 证据位置：Conclusions.
 
